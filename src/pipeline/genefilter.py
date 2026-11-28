@@ -48,7 +48,7 @@ def exclusion_category(symbol: str, universe: Collection[str] | None = None) -> 
 
 
 def is_excluded(symbol: str, universe: Collection[str] | None = None) -> bool:
-    """True if ``symbol`` belongs to an excluded category (see :data:`RULES`)."""
+    """Return True if ``symbol`` belongs to an excluded category (see :data:`RULES`)."""
     return exclusion_category(symbol, universe) is not None
 
 

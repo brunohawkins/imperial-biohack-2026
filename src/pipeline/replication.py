@@ -1,4 +1,4 @@
-"""Cross-dataset replication: does a ranked target also move in a second dataset?
+"""Cross-dataset replication: check whether a ranked target also moves in a second dataset.
 
 Intended use: a target found in Crohn's ileum (IBDverse) checked against UC
 colon (Smillie). The reference is used for validation only; nothing is
@@ -55,21 +55,42 @@ def differential_expression(pseudobulk: Pseudobulk, contrast: Contrast, *, min_d
     samples, counts = pseudobulk.samples, pseudobulk.counts
     for column in (contrast.column, contrast.donor):
         if column not in samples.columns:
-            raise KeyError(f"differential_expression: sample table has no column {column!r} (has {list(samples.columns)})")
+            raise KeyError(
+                f"differential_expression: sample table has no column {column!r} (has {list(samples.columns)})"
+            )
     levels = set(samples[contrast.column])
-    expect({contrast.case, contrast.control} <= levels, f"differential_expression: {contrast.column!r} has levels {sorted(levels)}, need {contrast.case!r} and {contrast.control!r}")
+    expect(
+        {contrast.case, contrast.control} <= levels,
+        f"differential_expression: {contrast.column!r} has levels {sorted(levels)}, need {contrast.case!r} and {contrast.control!r}",
+    )
     used = samples[contrast.column].isin([contrast.case, contrast.control])
-    log_loss(f"differential_expression samples in {contrast.case} vs {contrast.control}", len(samples), int(used.sum()), unit="samples")
-    donor_level = counts[used.to_numpy()].groupby([samples.loc[used, contrast.donor].to_numpy(), samples.loc[used, contrast.column].to_numpy()]).sum()
+    log_loss(
+        f"differential_expression samples in {contrast.case} vs {contrast.control}",
+        len(samples),
+        int(used.sum()),
+        unit="samples",
+    )
+    donor_level = (
+        counts[used.to_numpy()]
+        .groupby([samples.loc[used, contrast.donor].to_numpy(), samples.loc[used, contrast.column].to_numpy()])
+        .sum()
+    )
     logcpm = normalise(donor_level)
     case = logcpm.xs(contrast.case, level=1)
     control = logcpm.xs(contrast.control, level=1)
     if contrast.paired:
         both = case.index.intersection(control.index)
-        log_loss("differential_expression donors with both conditions (paired)", len(case.index.union(control.index)), len(both), unit="donors")
+        log_loss(
+            "differential_expression donors with both conditions (paired)",
+            len(case.index.union(control.index)),
+            len(both),
+            unit="donors",
+        )
         case, control = case.loc[both], control.loc[both]
     if len(case) < min_donors or len(control) < min_donors:
-        raise ValueError(f"differential_expression: need >= {min_donors} donors per group, got {len(case)} {contrast.case} and {len(control)} {contrast.control}")
+        raise ValueError(
+            f"differential_expression: need >= {min_donors} donors per group, got {len(case)} {contrast.case} and {len(control)} {contrast.control}"
+        )
     with np.errstate(divide="ignore", invalid="ignore"):
         if contrast.paired:
             pvalue = stats.ttest_rel(case.to_numpy(), control.to_numpy(), axis=0).pvalue
@@ -84,7 +105,12 @@ def differential_expression(pseudobulk: Pseudobulk, contrast: Contrast, *, min_d
 
 
 def check_replication(
-    ranking: pd.DataFrame, reference_pseudobulk: Pseudobulk, contrast: Contrast, *, top_n: int = 100, alpha: float = 0.05
+    ranking: pd.DataFrame,
+    reference_pseudobulk: Pseudobulk,
+    contrast: Contrast,
+    *,
+    top_n: int = 100,
+    alpha: float = 0.05,
 ) -> Replication:
     """Check whether the top-ranked genes are DE in the same direction in a reference dataset.
 
@@ -121,11 +147,25 @@ def check_replication(
         significant & same_sign,
         significant & ~same_sign,
     ]
-    reasons = ["absent_from_reference", "no_primary_direction", "not_expressed_in_reference", "same_direction", "opposite_direction"]
+    reasons = [
+        "absent_from_reference",
+        "no_primary_direction",
+        "not_expressed_in_reference",
+        "same_direction",
+        "opposite_direction",
+    ]
     top["reason"] = np.select(conditions, reasons, default="not_significant")
-    top["status"] = top["reason"].map(
-        {"same_direction": "replicated", "opposite_direction": "not_replicated", "not_significant": "not_replicated"}
-    ).fillna("not_testable")
+    top["status"] = (
+        top["reason"]
+        .map(
+            {
+                "same_direction": "replicated",
+                "opposite_direction": "not_replicated",
+                "not_significant": "not_replicated",
+            }
+        )
+        .fillna("not_testable")
+    )
 
     n = top["status"].value_counts().reindex(STATUSES, fill_value=0)
     n_testable = int(n["replicated"] + n["not_replicated"])
@@ -137,5 +177,12 @@ def check_replication(
         "fraction_replicated": float(n["replicated"] / top_n),
         "fraction_replicated_of_testable": float(n["replicated"] / n_testable) if n_testable else float("nan"),
     }
-    log.info("check_replication (%s %s vs %s): %s; reasons %s", contrast.column, contrast.case, contrast.control, summary, top["reason"].value_counts().to_dict())
+    log.info(
+        "check_replication (%s %s vs %s): %s; reasons %s",
+        contrast.column,
+        contrast.case,
+        contrast.control,
+        summary,
+        top["reason"].value_counts().to_dict(),
+    )
     return Replication(table=top, summary=summary)

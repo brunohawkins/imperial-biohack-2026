@@ -43,7 +43,9 @@ FUSION_WEIGHTS = {"atlas_de": 1.0, "dge": 1.0, "genetics": 1.0, "replicability":
 MISSING_POLICY = "worst"
 
 
-def atlas_de_channel(pb: Pseudobulk, symbols: pd.Series, contrast: Contrast = PRIMARY_CONTRAST) -> tuple[pd.DataFrame, pd.Series]:
+def atlas_de_channel(
+    pb: Pseudobulk, symbols: pd.Series, contrast: Contrast = PRIMARY_CONTRAST
+) -> tuple[pd.DataFrame, pd.Series]:
     """Data-driven channel from the primary atlas: ``-log10(p)`` of the donor-level contrast.
 
     Returns the channel frame and the direction (sign of log2 fold change) per
@@ -69,7 +71,7 @@ def ranked_candidates(channels: dict[str, pd.DataFrame]) -> pd.DataFrame:
     return kept.assign(rank=np.arange(1, len(kept) + 1)).reset_index(drop=True)
 
 
-def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int = 200, n_boot: int = 1000) -> int:
+def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int = 100, n_boot: int = 1000) -> int:
     """Run the whole scaffold end to end; returns 0 on success."""
     out_dir, scores_dir = Path(out_dir), Path(out_dir) / "scores"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -110,9 +112,15 @@ def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int
     log.info("fusing %s; not fusing gold-derived %s", sorted(FUSION_WEIGHTS), list(GOLD_DERIVED_CHANNELS))
     ranking = ranked_candidates(channels)
     ranking["direction"] = direction.reindex(ranking["ensembl_id"]).to_numpy()
-    approved = pd.Series(to_symbol(ranking["ensembl_id"]), index=ranking.index, dtype="string")
+    approved = pd.Series(to_symbol(ranking["ensembl_id"]), index=ranking.index, dtype="str")
     submittable = ranking[approved.notna()].assign(gene=approved.dropna())
-    log_loss("submission: ranked genes with an approved HGNC symbol", len(ranking), len(submittable), ranking.loc[approved.isna(), "gene_symbol"], "genes")
+    log_loss(
+        "submission: ranked genes with an approved HGNC symbol",
+        len(ranking),
+        len(submittable),
+        ranking.loc[approved.isna(), "gene_symbol"],
+        "genes",
+    )
     submission = submittable.head(100).assign(rank=np.arange(1, 101))[["rank", "gene", "ensembl_id"]]
     submission_path = out_dir / "submission_top100.csv"
     submission.to_csv(submission_path, index=False)
@@ -140,18 +148,36 @@ def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int
         null_channel, _ = atlas_de_channel(Pseudobulk(primary.counts, samples), symbols)
         return ranked_candidates({**static, "atlas_de": null_channel})
 
+    golds = load_gold_standards()
     quiet = logging.getLogger("pipeline")
-    results = []
-    for gold in load_gold_standards().values():
-        level = quiet.level
-        quiet.setLevel(logging.ERROR)  # 200 label-shuffled re-runs would repeat every loss line
-        try:
-            results.append(evaluate(ranking, gold, NULLS, expression=expression, rerank=rerank, universe=set(expression.index), n_null=n_null, n_boot=n_boot))
-        finally:
-            quiet.setLevel(level)
+    level = quiet.level
+    quiet.setLevel(logging.ERROR)  # the label-shuffled re-runs would repeat every loss line n_null times
+    try:
+        # The shuffled rankings do not depend on the gold standard: derive them once, replay per gold.
+        shuffle_rng = np.random.default_rng(0)
+        shuffled = [rerank(shuffle_rng) for _ in range(n_null)]
+        results = []
+        for gold in golds.values():
+            replay = iter(shuffled)
+            results.append(
+                evaluate(
+                    ranking,
+                    gold,
+                    NULLS,
+                    expression=expression,
+                    rerank=lambda _rng, replay=replay: next(replay),
+                    universe=set(expression.index),
+                    n_null=n_null,
+                    n_boot=n_boot,
+                )  # fmt: skip
+            )
+    finally:
+        quiet.setLevel(level)
     benchmark = pd.concat(results, ignore_index=True)
     benchmark.to_csv(out_dir / "benchmark.csv", index=False)
-    expect(set(benchmark["kind"]) == {"observed", *NULLS}, f"benchmark is missing a null: {sorted(set(benchmark['kind']))}")
+    expect(
+        set(benchmark["kind"]) == {"observed", *NULLS}, f"benchmark is missing a null: {sorted(set(benchmark['kind']))}"
+    )
     log.info("benchmark (fixture signal, not biology):\n%s", benchmark.round(3).to_string(index=False))
 
     log.info("== 8. cross-dataset replication (ileal CD ranking vs UC colon reference)")

@@ -18,7 +18,8 @@ SMOKE_DIR = OUTPUT_DIR / "smoke"
 ATLAS_PATHS: dict[str, Path] = {
     "ibdverse": FIXTURE_DIR / "fake_ibdverse.h5ad",  # data/atlas/IBDverse_TI_atlas_300k_cells.h5ad
     "smillie": FIXTURE_DIR / "fake_smillie.h5ad",  # data/atlas/smillie_2019_colon_UC_atlas_365k.h5ad
-    "garrido": FIXTURE_DIR / "fake_garrido.h5ad",  # data/atlas/garrido_trigo_2023/garrido_trigo_2023_ibd_colon.fine_annotated.h5ad
+    "garrido": FIXTURE_DIR
+    / "fake_garrido.h5ad",  # data/atlas/garrido_trigo_2023/garrido_trigo_2023_ibd_colon.fine_annotated.h5ad
 }
 
 

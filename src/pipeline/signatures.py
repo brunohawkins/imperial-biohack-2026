@@ -121,7 +121,9 @@ def score_signature(
     lost = [g for g, p in zip(genes, positions, strict=True) if p < 0 or not expressed[p]]
     log_loss("score_signature genes present and expressed", len(genes), len(usable), lost, "genes")
     if len(usable) < min_genes:
-        raise ValueError(f"score_signature: only {len(usable)} of {len(genes)} signature genes usable (need {min_genes}); missing {lost}")
+        raise ValueError(
+            f"score_signature: only {len(usable)} of {len(genes)} signature genes usable (need {min_genes}); missing {lost}"
+        )
 
     controls = select_controls(means, usable, control_size=control_size, n_bins=n_bins, eligible=expressed, seed=seed)
     weights = np.zeros(adata.n_vars)

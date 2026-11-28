@@ -117,7 +117,7 @@ def load_gene_map(path: Path = GENE_MAP_PATH) -> GeneMap:
 
 
 def is_ensembl_id(value: str) -> bool:
-    """True if ``value`` looks like an Ensembl gene ID (optionally versioned)."""
+    """Return True if ``value`` looks like an Ensembl gene ID (optionally versioned)."""
     return bool(ENSEMBL_RE.match(str(value)))
 
 
@@ -224,8 +224,43 @@ class Harmonised(dict):
 def _sum_columns(matrix: sp.spmatrix | np.ndarray, groups: np.ndarray, n_groups: int) -> sp.csr_matrix:
     """Sum the columns of ``matrix`` that share a group code (genes that collide on one ID)."""
     n_cols = matrix.shape[1]
-    collapse = sp.csr_matrix((np.ones(n_cols, dtype=matrix.dtype), (np.arange(n_cols), groups)), shape=(n_cols, n_groups))
+    collapse = sp.csr_matrix(
+        (np.ones(n_cols, dtype=matrix.dtype), (np.arange(n_cols), groups)), shape=(n_cols, n_groups)
+    )
     return sp.csr_matrix(sp.csr_matrix(matrix) @ collapse)
+
+
+def _refresh_retired_ids(name: str, ensembl: list[str], symbols: list[str]) -> list[str]:
+    """Bring Ensembl IDs that HGNC no longer lists up to the current ID of the same symbol.
+
+    An atlas annotated years ago carries a few retired IDs (IBDverse: SOD2 is
+    ENSG00000112096, today ENSG00000291237), which would never join to evidence
+    keyed on current IDs. An ID is replaced only if HGNC does not know it, the
+    gene's own symbol resolves to exactly one current ID, and no other gene in
+    the dataset already uses or claims that ID. Every replacement is logged.
+    """
+    gmap = load_gene_map()
+    taken = set(ensembl)
+    proposals = {}
+    for position, (ensembl_id, symbol) in enumerate(zip(ensembl, symbols, strict=True)):
+        if ensembl_id not in gmap.symbol_of:
+            current, how, _ = _resolve(symbol, gmap)
+            if how in ("current", "previous") and current not in taken:  # aliases are too loose to re-identify a gene
+                proposals[position] = current
+    claims = pd.Series(proposals).value_counts() if proposals else pd.Series(dtype=int)
+    refreshed = list(ensembl)
+    examples = []
+    for position, current in proposals.items():
+        if claims[current] == 1:
+            examples.append(f"{symbols[position]} {ensembl[position]} -> {current}")
+            refreshed[position] = current
+    log.info(
+        "harmonise[%s]: %d retired Ensembl IDs replaced by the current ID of the same symbol%s",
+        name,
+        len(examples),
+        f", e.g. {examples[:8]}" if examples else "",
+    )
+    return refreshed
 
 
 def _harmonise_one(name: str, adata: ad.AnnData, min_rate: float) -> tuple[ad.AnnData, MappingReport | None]:
@@ -252,8 +287,13 @@ def _harmonise_one(name: str, adata: ad.AnnData, min_rate: float) -> tuple[ad.An
         mapped, report = to_ensembl(index, min_rate=min_rate)
         ensembl, symbols = mapped, index.tolist()  # type: ignore[assignment]
 
+    source_ids = [strip_version(v) if is_ensembl_id(v) else v for v in (index if report else ensembl)]
+    if report is None:
+        ensembl = _refresh_retired_ids(name, ensembl, symbols)
     keep = np.array([e is not None for e in ensembl])
-    log_loss(f"harmonise[{name}] genes with an Ensembl ID ({source})", len(index), int(keep.sum()), index[~keep], "genes")
+    log_loss(
+        f"harmonise[{name}] genes with an Ensembl ID ({source})", len(index), int(keep.sum()), index[~keep], "genes"
+    )
     kept_ids = pd.Series([e for e in ensembl if e is not None], dtype=str)
     kept_symbols = pd.Series(symbols, dtype=str)[keep].reset_index(drop=True)
     codes, unique_ids = pd.factorize(kept_ids)
@@ -262,10 +302,19 @@ def _harmonise_one(name: str, adata: ad.AnnData, min_rate: float) -> tuple[ad.An
         if report is None:
             dup = kept_ids[kept_ids.duplicated()].tolist()
             raise ValueError(f"{name}: {source} has duplicated Ensembl IDs, e.g. {dup[:5]}")
-        log_loss(f"harmonise[{name}] columns after summing symbols that share an Ensembl ID", len(kept_ids), len(unique_ids), unit="genes")
+        log_loss(
+            f"harmonise[{name}] columns after summing symbols that share an Ensembl ID",
+            len(kept_ids),
+            len(unique_ids),
+            unit="genes",
+        )
         matrix = _sum_columns(matrix, codes, len(unique_ids))
+    kept_sources = pd.Series(source_ids, dtype=str)[keep].reset_index(drop=True)
     var = pd.DataFrame(
-        {"gene_symbol": kept_symbols.groupby(codes).first().to_numpy()},
+        {
+            "gene_symbol": kept_symbols.groupby(codes).first().to_numpy(),
+            "source_id": kept_sources.groupby(codes).first().to_numpy(),
+        },
         index=pd.Index(unique_ids, name="ensembl_id"),
     )
     out = ad.AnnData(X=matrix, obs=adata.obs.copy(), var=var)
@@ -274,13 +323,18 @@ def _harmonise_one(name: str, adata: ad.AnnData, min_rate: float) -> tuple[ad.An
 
 
 def harmonise(adatas: dict[str, ad.AnnData], *, min_rate: float = MIN_MAPPING_RATE) -> Harmonised:
-    """Put every dataset on Ensembl gene IDs (``var_names``) with ``var['gene_symbol']``.
+    """Put every dataset on current Ensembl gene IDs (``var_names``).
+
+    ``var['gene_symbol']`` keeps the dataset's own symbol and ``var['source_id']``
+    its original identifier (the atlas's Ensembl ID, or the symbol for Smillie).
 
     IDs come from the var index if it already holds Ensembl IDs (Garrido), else
     from an Ensembl column in ``.var`` (IBDverse ``gene_ids``), else from
     :func:`to_ensembl` on the symbols (Smillie). Genes that cannot be mapped are
     dropped and logged; symbols that collapse onto one ID have their counts
-    summed. The datasets are **not** integrated: each keeps its own matrix.
+    summed; IDs retired since the atlas was annotated are refreshed (see
+    ``_refresh_retired_ids``). The datasets are **not** integrated: each keeps
+    its own matrix.
 
     Returns a :class:`Harmonised` dict; its ``intersections`` attribute holds the
     number of shared Ensembl IDs for each pair of datasets.
@@ -292,7 +346,14 @@ def harmonise(adatas: dict[str, ad.AnnData], *, min_rate: float = MIN_MAPPING_RA
     for a, b in combinations(out, 2):
         shared = len(out[a].var_names.intersection(out[b].var_names))
         out.intersections[(a, b)] = shared
-        log.info("harmonise: %s (%d genes) and %s (%d genes) share %d Ensembl IDs", a, out[a].n_vars, b, out[b].n_vars, shared)
+        log.info(
+            "harmonise: %s (%d genes) and %s (%d genes) share %d Ensembl IDs",
+            a,
+            out[a].n_vars,
+            b,
+            out[b].n_vars,
+            shared,
+        )
     return out
 
 
@@ -306,4 +367,4 @@ def ensembl_frame(symbols: Sequence[str], *, source: str, min_rate: float = MIN_
     mapped, report = to_ensembl(unique, min_rate=min_rate)
     lost = [*report.unmapped, *report.ambiguous, *report.unnamed_loci]
     log_loss(f"{source}: symbols with an Ensembl ID", len(unique), report.n_mapped, lost, "symbols")
-    return pd.DataFrame({"gene_symbol": unique, "ensembl_id": pd.array(mapped, dtype="string")})
+    return pd.DataFrame({"gene_symbol": unique, "ensembl_id": pd.Series(mapped, dtype="str")})

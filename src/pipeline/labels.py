@@ -48,7 +48,9 @@ def to_h5ad(labels: Iterable[str], path: Path = LABEL_MAP_PATH) -> list[str]:
     return [reverse.get(label, label) for label in labels]
 
 
-def add_h5ad_label(table: pd.DataFrame, source: str, suppl_col: str = "manual_annotation", path: Path = LABEL_MAP_PATH) -> pd.DataFrame:
+def add_h5ad_label(
+    table: pd.DataFrame, source: str, suppl_col: str = "manual_annotation", path: Path = LABEL_MAP_PATH
+) -> pd.DataFrame:
     """Add a ``label`` column (atlas naming) to a supplementary table.
 
     Asserts that all nine renamed labels are actually present under their

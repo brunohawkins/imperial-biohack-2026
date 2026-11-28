@@ -47,9 +47,13 @@ class GoldStandard:
     def __post_init__(self) -> None:
         missing = always_positive_ids() - self.positives
         if missing:
-            raise ValueError(f"gold standard {self.name!r} lacks hard-coded positives {ALWAYS_POSITIVE} ({sorted(missing)})")
+            raise ValueError(
+                f"gold standard {self.name!r} lacks hard-coded positives {ALWAYS_POSITIVE} ({sorted(missing)})"
+            )
         if self.positives & self.negatives:
-            raise ValueError(f"gold standard {self.name!r}: {len(self.positives & self.negatives)} genes are both positive and negative")
+            raise ValueError(
+                f"gold standard {self.name!r}: {len(self.positives & self.negatives)} genes are both positive and negative"
+            )
 
 
 def gold_standard(name: str, positives: Collection[str], negatives: Collection[str] = ()) -> GoldStandard:
@@ -62,12 +66,14 @@ def gold_standard(name: str, positives: Collection[str], negatives: Collection[s
 
 
 def load_gold_standards() -> dict[str, GoldStandard]:
-    """The two gold standards: PINNACLE 136 (with its 1,377 negatives) and Open Targets tiers 1-2."""
+    """Load both gold standards: PINNACLE 136 (with its 1,377 negatives) and Open Targets tiers 1-2."""
     pinnacle = load_pinnacle(out_dir=None).dropna(subset=["ensembl_id"])
     clinical = load_clinical_precedence(out_dir=None).dropna(subset=["ensembl_id"])
     return {
         "pinnacle_136": gold_standard(
-            "pinnacle_136", pinnacle.loc[pinnacle["label"] == 1, "ensembl_id"], pinnacle.loc[pinnacle["label"] == 0, "ensembl_id"]
+            "pinnacle_136",
+            pinnacle.loc[pinnacle["label"] == 1, "ensembl_id"],
+            pinnacle.loc[pinnacle["label"] == 0, "ensembl_id"],
         ),
         "opentargets_tier1_2": gold_standard("opentargets_tier1_2", clinical.loc[clinical["tier"] <= 2, "ensembl_id"]),
     }
@@ -163,7 +169,12 @@ def evaluate(
     ids = _ordered_ids(ranking, universe, "ranking")
     is_positive = np.isin(ids, list(gold.positives))
     n_unranked = len(gold.positives) - int(is_positive.sum())
-    log_loss(f"evaluate[{gold.name}]: gold positives present in the ranking", len(gold.positives), int(is_positive.sum()), unit="genes")
+    log_loss(
+        f"evaluate[{gold.name}]: gold positives present in the ranking",
+        len(gold.positives),
+        int(is_positive.sum()),
+        unit="genes",
+    )
     rng = np.random.default_rng(seed)
     n = len(ids)
     observed = _metrics(is_positive, n_unranked)
@@ -177,7 +188,9 @@ def evaluate(
             raise ValueError("evaluate: the expression_matched null needs expression=")
         absent = sorted(set(ids) - set(expression.index))
         if absent:
-            raise ValueError(f"evaluate: {len(absent)} ranked genes have no expression statistics (e.g. {absent[:5]}); restrict with universe=")
+            raise ValueError(
+                f"evaluate: {len(absent)} ranked genes have no expression statistics (e.g. {absent[:5]}); restrict with universe="
+            )
         strata = expression_strata(expression).reindex(ids).to_numpy()
         slots = np.argsort(strata, kind="stable")
         matched = []

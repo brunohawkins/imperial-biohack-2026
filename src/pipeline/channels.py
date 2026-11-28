@@ -36,14 +36,22 @@ def check_channel(frame: pd.DataFrame, channel: str) -> pd.DataFrame:
     ids = frame["ensembl_id"].astype(str)
     bad = ids[~ids.str.fullmatch(ENSEMBL_RE.pattern) | ids.str.contains(".", regex=False)]
     if len(bad):
-        raise ValueError(f"channel {channel!r}: {len(bad)} values in 'ensembl_id' are not unversioned Ensembl gene IDs, e.g. {bad.head(5).tolist()}")
+        raise ValueError(
+            f"channel {channel!r}: {len(bad)} values in 'ensembl_id' are not unversioned Ensembl gene IDs, e.g. {bad.head(5).tolist()}"
+        )
     if ids.duplicated().any():
         raise ValueError(f"channel {channel!r}: duplicated 'ensembl_id', e.g. {ids[ids.duplicated()].head(5).tolist()}")
     score = pd.to_numeric(frame["score"], errors="raise").astype("float64")
     if not np.isfinite(score.to_numpy()).all():
-        raise ValueError(f"channel {channel!r}: {int((~np.isfinite(score.to_numpy())).sum())} non-finite values in 'score'")
+        raise ValueError(
+            f"channel {channel!r}: {int((~np.isfinite(score.to_numpy())).sum())} non-finite values in 'score'"
+        )
     return pd.DataFrame(
-        {"ensembl_id": ids.to_numpy(), "gene_symbol": frame["gene_symbol"].astype(str).to_numpy(), "score": score.to_numpy()}
+        {
+            "ensembl_id": ids.to_numpy(),
+            "gene_symbol": frame["gene_symbol"].astype(str).to_numpy(),
+            "score": score.to_numpy(),
+        }
     )
 
 
@@ -76,7 +84,9 @@ def read_channel(path: Path) -> pd.DataFrame:
     """Read a channel parquet, failing if it breaks the three-column contract."""
     path = require_file(Path(path), "channel parquet")
     if not _is_channel_file(path):
-        raise ValueError(f"{path}: channel schema must be {[(f.name, str(f.type)) for f in CHANNEL_SCHEMA]}, got {_schema(path)}")
+        raise ValueError(
+            f"{path}: channel schema must be {[(f.name, str(f.type)) for f in CHANNEL_SCHEMA]}, got {_schema(path)}"
+        )
     return check_channel(pq.read_table(path).to_pandas(), path.stem)
 
 

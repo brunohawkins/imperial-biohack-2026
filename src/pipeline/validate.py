@@ -53,7 +53,9 @@ def validate_submission(
     table = pd.read_csv(require_file(Path(path), "submission CSV"), dtype=str, keep_default_na=False)
     gene_columns = [c for c in GENE_COLUMNS if c in table.columns]
     if "rank" not in table.columns or len(gene_columns) != 1:
-        return Validation([f"need a 'rank' column and exactly one of {GENE_COLUMNS}; found {list(table.columns)}"], warnings)
+        return Validation(
+            [f"need a 'rank' column and exactly one of {GENE_COLUMNS}; found {list(table.columns)}"], warnings
+        )
     table = table.rename(columns={gene_columns[0]: "gene"})
     if len(table) != N_ROWS:
         errors.append(f"expected exactly {N_ROWS} rows, got {len(table)}")
@@ -61,7 +63,9 @@ def validate_submission(
     if ranks.isna().any() or sorted(ranks.tolist()) != list(range(1, len(table) + 1)):
         dup = sorted({int(r) for r in ranks[ranks.duplicated()].dropna()})
         gaps = sorted(set(range(1, len(table) + 1)) - {int(r) for r in ranks.dropna()})
-        errors.append(f"'rank' must be 1..{len(table)} with no gaps or duplicates (duplicated: {dup[:10]}, missing: {gaps[:10]})")
+        errors.append(
+            f"'rank' must be 1..{len(table)} with no gaps or duplicates (duplicated: {dup[:10]}, missing: {gaps[:10]})"
+        )
     genes = table["gene"].str.strip()
     if (genes == "").any():
         errors.append(f"{int((genes == '').sum())} empty value(s) in 'gene'")
@@ -78,7 +82,7 @@ def validate_submission(
         if strip_version(gene) not in gene_map.symbol_of:
             errors.append(f"gene {gene!r} is not a current Ensembl gene ID in the HGNC table")
 
-    resolved_ids = pd.Series(resolved, index=table.index, dtype="string")
+    resolved_ids = pd.Series(resolved, index=table.index, dtype="str")
     for ensembl_id, group in genes[resolved_ids.notna()].groupby(resolved_ids[resolved_ids.notna()]):
         if len(group) > 1:
             errors.append(f"duplicate gene: {group.tolist()} all resolve to {ensembl_id}")
@@ -104,7 +108,9 @@ def validate_submission(
     members = lookup[lookup["ensembl_id"].isin(set(resolved_ids.dropna()))]
     for pathway, group in members.groupby("pathway_name"):
         if group["ensembl_id"].nunique() > max_per_pathway:
-            warnings.append(f"pathway {pathway!r} has {group['ensembl_id'].nunique()} genes (> {max_per_pathway}): {sorted(group['gene_symbol'].unique())}")
+            warnings.append(
+                f"pathway {pathway!r} has {group['ensembl_id'].nunique()} genes (> {max_per_pathway}): {sorted(group['gene_symbol'].unique())}"
+            )
     return Validation(errors, warnings)
 
 
@@ -119,7 +125,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f"WARNING {warning}")
     for error in result.errors:
         print(f"ERROR   {error}")
-    print(f"{argv[0]}: {'OK' if result.ok else 'FAILED'} ({len(result.errors)} errors, {len(result.warnings)} warnings)")
+    print(
+        f"{argv[0]}: {'OK' if result.ok else 'FAILED'} ({len(result.errors)} errors, {len(result.warnings)} warnings)"
+    )
     return 0 if result.ok else 1
 
 

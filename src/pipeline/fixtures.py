@@ -178,7 +178,7 @@ def _catalogue() -> pd.DataFrame:
 
 
 def _select(filler: slice, drop_every: int | None = None, offset: int = 0) -> pd.DataFrame:
-    """Required genes + evidence genes (optionally thinned) + a slice of the filler genes."""
+    """Pick the required genes, the evidence genes (optionally thinned) and a slice of the filler genes."""
     cat = _catalogue()
     evidence = cat[cat.role == "evidence"]
     if drop_every:
@@ -214,7 +214,9 @@ def _programme(genes: pd.Index, levels: list[str], spec: dict[str, list[tuple[li
     return matrix
 
 
-def _simulate(rng: np.random.Generator, base: np.ndarray, effects: list[tuple[np.ndarray, np.ndarray]]) -> sp.csr_matrix:
+def _simulate(
+    rng: np.random.Generator, base: np.ndarray, effects: list[tuple[np.ndarray, np.ndarray]]
+) -> sp.csr_matrix:
     """Poisson counts from log-rates ``base + sum(effect[codes])``, ~3,500 UMIs per cell."""
     eta = np.tile(base, (len(effects[0][0]), 1))
     for codes, matrix in effects:
@@ -314,7 +316,10 @@ def make_fake_ibdverse(n_cells: int = 2000, seed: int = 0, n_donors: int = 12) -
     obs = _categorical(obs[columns], skip=("age_binned_10",))
     suffix = obs["sanger_sample_id"].astype(str)
     obs.index = pd.Index(
-        [f"{b}-1-{s}__41618__cellranger720_count_{s}_GRCh38-3_0_0" for b, s in zip(_barcodes(rng, n_cells, 16), suffix, strict=True)],
+        [
+            f"{b}-1-{s}__41618__cellranger720_count_{s}_GRCh38-3_0_0"
+            for b, s in zip(_barcodes(rng, n_cells, 16), suffix, strict=True)
+        ],
         name="cell_id",
     )
 
@@ -340,7 +345,9 @@ def make_fake_ibdverse(n_cells: int = 2000, seed: int = 0, n_donors: int = 12) -
         (pd.Index(conditions).get_indexer(obs["condition"].astype(str)), disease),
         (donor_code, donor_noise),
     ])  # fmt: skip
-    var = pd.DataFrame({"gene_ids": ensembl, "feature_types": pd.Categorical(["Gene Expression"] * len(ensembl))}, index=var_names)
+    var = pd.DataFrame(
+        {"gene_ids": ensembl, "feature_types": pd.Categorical(["Gene Expression"] * len(ensembl))}, index=var_names
+    )
     adata = ad.AnnData(X=matrix, obs=obs, var=var)
     adata.uns["source"] = "synthetic fixture (pipeline.fixtures.make_fake_ibdverse)"
     return adata
@@ -360,7 +367,11 @@ def make_fake_smillie(n_cells: int = 2000, seed: int = 1, n_subjects: int = 10) 
     aged = (genes.legacy != "") & ((np.arange(len(genes)) % 5 == 0) | genes.symbol.isin(LEGACY_NAMES))
     names = genes.symbol.where(~aged, genes.legacy).tolist()
     n_clone = int(0.19 * len(names) / 0.81)
-    clones = [f"RP11-{rng.integers(1, 999)}{'ABCDEFGHKLMNP'[i % 13]}{rng.integers(1, 24)}.{i % 9 + 1}" for i in range(n_clone)]
+    naming = np.random.default_rng(CATALOGUE_SEED)  # the gene axis must not change with the cell seed
+    clones = [
+        f"RP11-{naming.integers(1, 999)}{'ABCDEFGHKLMNP'[i % 13]}{naming.integers(1, 24)}.{i % 9 + 1}"
+        for i in range(n_clone)
+    ]
     oddities = [*SMILLIE_AMBIGUOUS, SMILLIE_COLLISION[0]]
     var_names = [*names, *dict.fromkeys(clones), *oddities]
     n_extra = len(var_names) - len(names)
@@ -379,7 +390,9 @@ def make_fake_smillie(n_cells: int = 2000, seed: int = 1, n_subjects: int = 10) 
     boosted = {"Inflammatory Fibroblasts": 0.10, "WNT2B+ Fos-lo 1": 0.10, "WNT2B+ Fos-hi": 0.05, "WNT2B+ Fos-lo 2": 0.04,
                "WNT5B+ 1": 0.05, "WNT5B+ 2": 0.05, "RSPO3+": 0.03, "Myofibroblasts": 0.05, "Macrophages": 0.10,
                "Inflammatory Monocytes": 0.06}  # fmt: skip
-    weights = pd.DataFrame((1 - sum(boosted.values())) / (len(clusters) - len(boosted)), index=clusters, columns=health_levels)
+    weights = pd.DataFrame(
+        (1 - sum(boosted.values())) / (len(clusters) - len(boosted)), index=clusters, columns=health_levels
+    )
     for cluster, weight in boosted.items():
         weights.loc[cluster] = weight
     weights.loc["Inflammatory Fibroblasts", ["Healthy", "Non-inflamed"]] *= [0.02, 0.6]
@@ -414,9 +427,22 @@ def make_fake_smillie(n_cells: int = 2000, seed: int = 1, n_subjects: int = 10) 
     ])  # fmt: skip
     obs["nGene"] = np.asarray((matrix > 0).sum(axis=1)).ravel().astype(np.int64)
     obs["nUMI"] = np.asarray(matrix.sum(axis=1)).ravel().astype(np.int64)
-    columns = ["Cluster", "nGene", "nUMI", "Subject", "Health", "Location", "Sample", "compartment", "disease", "lineage"]
+    columns = [
+        "Cluster",
+        "nGene",
+        "nUMI",
+        "Subject",
+        "Health",
+        "Location",
+        "Sample",
+        "compartment",
+        "disease",
+        "lineage",
+    ]
     obs = _categorical(obs[columns], skip=("nGene", "nUMI"))
-    obs.index = pd.Index([f"{s}.{b}" for s, b in zip(obs["Sample"].astype(str), _barcodes(rng, n_cells, 14), strict=True)])
+    obs.index = pd.Index(
+        [f"{s}.{b}" for s, b in zip(obs["Sample"].astype(str), _barcodes(rng, n_cells, 14), strict=True)]
+    )
     adata = ad.AnnData(X=matrix, obs=obs, var=pd.DataFrame(index=pd.Index(var_names)))
     adata.uns["X_is"] = "raw UMI counts"
     adata.uns["source"] = "synthetic fixture (pipeline.fixtures.make_fake_smillie)"
@@ -440,7 +466,11 @@ def make_fake_garrido(n_cells: int = 1000, seed: int = 2, n_donors: int = 9) -> 
 
     donors = pd.DataFrame({"donor_id": [f"{('HC', 'CD', 'UC')[i % 3]}_{i // 3 + 1}" for i in range(n_donors)]})
     donors["disease"] = donors["donor_id"].str[:2].map(GARRIDO_DISEASE)
-    donors["treatment"] = np.where(donors.disease == "normal", "na", rng.choice(["Mesalazine", "Ustekinumab", "Vedolizumab", "Adalimumab"], n_donors))
+    donors["treatment"] = np.where(
+        donors.disease == "normal",
+        "na",
+        rng.choice(["Mesalazine", "Ustekinumab", "Vedolizumab", "Adalimumab"], n_donors),
+    )
     donors["sex"] = rng.choice(["male", "female"], n_donors)
     donors["tissue"] = rng.choice(["mucosa of sigmoid colon", "mucosa of rectum"], n_donors)
     donor_code = rng.integers(0, n_donors, n_cells)
@@ -455,7 +485,17 @@ def make_fake_garrido(n_cells: int = 1000, seed: int = 2, n_donors: int = 9) -> 
     obs["cell_type"] = obs["annotation_fine"].map(GARRIDO_FINE)
     obs["assay"] = "10x 3' v3"
     obs["suspension_type"] = "cell"
-    columns = ["donor_id", "cell_type", "annotation_fine", "disease", "treatment", "sex", "tissue", "assay", "suspension_type"]
+    columns = [
+        "donor_id",
+        "cell_type",
+        "annotation_fine",
+        "disease",
+        "treatment",
+        "sex",
+        "tissue",
+        "assay",
+        "suspension_type",
+    ]
     obs = _categorical(obs[columns])
     obs["is_primary_data"] = True
     obs.index = pd.Index([f"cell{i + 1}" for i in range(n_cells)])

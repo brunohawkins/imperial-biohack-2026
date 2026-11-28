@@ -66,7 +66,12 @@ def fuse(
     table = pd.DataFrame(points).reindex(symbols.index)
     present = table.notna()
     n_missing = (~present).sum()
-    log.info("fuse: %d genes in the union of %d channels; missing per channel %s", len(table), len(frames), n_missing.to_dict())
+    log.info(
+        "fuse: %d genes in the union of %d channels; missing per channel %s",
+        len(table),
+        len(frames),
+        n_missing.to_dict(),
+    )
 
     if missing == "error" and n_missing.any():
         raise ValueError(
@@ -80,12 +85,16 @@ def fuse(
         if table.empty:
             raise ValueError("fuse(missing='drop'): no gene is scored by every channel")
     if missing == "worst" and n_missing.any():
-        log.warning("fuse(missing='worst'): %d gene-channel gaps scored 0, below every scored gene", int(n_missing.sum()))
+        log.warning(
+            "fuse(missing='worst'): %d gene-channel gaps scored 0, below every scored gene", int(n_missing.sum())
+        )
         table = table.where(present, 0.0)
     weight = pd.Series(weights, dtype=float).reindex(table.columns)
     weighted = table.mul(weight, axis=1).sum(axis=1, skipna=True)  # gaps remain only under missing='ignore'
     if missing == "ignore":
-        score = weighted / present.mul(weight, axis=1).sum(axis=1) * (1.0 if method == "weighted_rank" else weight.sum())
+        score = (
+            weighted / present.mul(weight, axis=1).sum(axis=1) * (1.0 if method == "weighted_rank" else weight.sum())
+        )
     else:
         if table.isna().any().any():
             raise AssertionError(f"fuse(missing={missing!r}): unhandled gaps remain")
@@ -99,7 +108,9 @@ def fuse(
         }
     )
     if fused["score"].isna().any():
-        raise ValueError(f"fuse: {int(fused['score'].isna().sum())} genes have no score (all their channels have weight 0)")
+        raise ValueError(
+            f"fuse: {int(fused['score'].isna().sum())} genes have no score (all their channels have weight 0)"
+        )
     fused = fused.sort_values(["score", "ensembl_id"], ascending=[False, True], ignore_index=True)
     fused.insert(3, "rank", range(1, len(fused) + 1))
     return fused

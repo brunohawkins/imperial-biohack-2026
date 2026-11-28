@@ -60,10 +60,19 @@ def pseudobulk(adata: ad.AnnData, group_keys: Sequence[str], min_cells: int = 10
     if not keep.any():
         raise ValueError(f"pseudobulk: no group has >= {min_cells} cells (largest has {int(n_cells.max())})")
 
-    indicator = sp.csr_matrix((np.ones(adata.n_obs), (codes, np.arange(adata.n_obs))), shape=(len(uniques), adata.n_obs))
+    indicator = sp.csr_matrix(
+        (np.ones(adata.n_obs), (codes, np.arange(adata.n_obs))), shape=(len(uniques), adata.n_obs)
+    )
     summed = np.asarray((indicator @ sp.csr_matrix(adata.X, dtype=np.float64)).todense())[keep]
-    counts = pd.DataFrame(np.rint(summed).astype(np.int64), index=pd.Index(uniques[keep], name="sample_id"), columns=adata.var_names)
-    samples = obs.assign(sample_id=sample_ids.to_numpy()).drop_duplicates("sample_id").set_index("sample_id").loc[counts.index]
+    counts = pd.DataFrame(
+        np.rint(summed).astype(np.int64), index=pd.Index(uniques[keep], name="sample_id"), columns=adata.var_names
+    )
+    samples = (
+        obs.assign(sample_id=sample_ids.to_numpy())
+        .drop_duplicates("sample_id")
+        .set_index("sample_id")
+        .loc[counts.index]
+    )
     samples["n_cells"] = n_cells[keep]
     if int(counts.to_numpy().sum()) != int(np.asarray(adata.X[np.isin(codes, np.flatnonzero(keep))].sum())):
         raise AssertionError("pseudobulk: summed counts do not match the counts of the cells kept")

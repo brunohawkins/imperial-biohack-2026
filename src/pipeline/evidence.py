@@ -47,7 +47,10 @@ UNSCORED_CLINICAL = {"TNFSF15"}  # tier 1 by hand; Open Targets has no clinical 
 def _columns(table: pd.DataFrame, required: list[str], source: str, exact: bool = False) -> None:
     missing = [c for c in required if c not in table.columns]
     expect(not missing, f"{source}: missing column(s) {missing}; found {list(table.columns)}")
-    expect(not exact or list(table.columns) == required, f"{source}: expected columns {required}, found {list(table.columns)}")
+    expect(
+        not exact or list(table.columns) == required,
+        f"{source}: expected columns {required}, found {list(table.columns)}",
+    )
 
 
 def _with_ensembl(table: pd.DataFrame, source: str) -> pd.DataFrame:
@@ -65,8 +68,15 @@ def _emit(table: pd.DataFrame, channel: str, source: str, out_dir: Path | None) 
     if out_dir is None:
         return
     mapped = table.dropna(subset=["ensembl_id"])
-    log_loss(f"{source} -> channel {channel!r}: rows with an Ensembl ID", len(table), len(mapped), table.loc[table["ensembl_id"].isna(), "gene_symbol"].unique())
-    gene_level = mapped.groupby("ensembl_id", sort=True).agg(gene_symbol=("gene_symbol", "first"), score=("score", "max"))
+    log_loss(
+        f"{source} -> channel {channel!r}: rows with an Ensembl ID",
+        len(table),
+        len(mapped),
+        table.loc[table["ensembl_id"].isna(), "gene_symbol"].unique(),
+    )
+    gene_level = mapped.groupby("ensembl_id", sort=True).agg(
+        gene_symbol=("gene_symbol", "first"), score=("score", "max")
+    )
     write_channel(gene_level.reset_index()[["ensembl_id", "gene_symbol", "score"]], channel, out_dir)
 
 
@@ -78,11 +88,16 @@ def _explode(table: pd.DataFrame, list_columns: list[str], row_id: str, source: 
     ragged = table.loc[lengths.nunique(axis=1) > 1, row_id].tolist()
     expect(not ragged, f"{source}: parallel lists {list_columns} differ in length for {row_id} {ragged[:10]}")
     exploded = table.assign(**lists).explode(list_columns, ignore_index=True)
-    expect(len(exploded) == int(lengths.iloc[:, 0].sum()), f"{source}: explode produced {len(exploded)} rows, expected {int(lengths.iloc[:, 0].sum())}")
+    expect(
+        len(exploded) == int(lengths.iloc[:, 0].sum()),
+        f"{source}: explode produced {len(exploded)} rows, expected {int(lengths.iloc[:, 0].sum())}",
+    )
     return exploded
 
 
-def load_dge(path: Path = DGE_PATH, *, contrast: str = "cd_inflamed_vs_healthy", out_dir: Path | None = SCORES_DIR) -> pd.DataFrame:
+def load_dge(
+    path: Path = DGE_PATH, *, contrast: str = "cd_inflamed_vs_healthy", out_dir: Path | None = SCORES_DIR
+) -> pd.DataFrame:
     """Krzak et al. per-cell-type differential expression for one ``contrast``.
 
     Tidy frame: the sheet's ten columns plus ``label`` (atlas spelling of
@@ -96,10 +111,21 @@ def load_dge(path: Path = DGE_PATH, *, contrast: str = "cd_inflamed_vs_healthy",
     table = pd.read_excel(require_file(path, "DGE workbook"), sheet_name=sheet)
     _columns(table, DGE_COLUMNS, source, exact=True)
     expect(len(table) == n_rows, f"{source}: expected {n_rows} rows, got {len(table)}")
-    expect(set(table["cohort"]) == {"Full", "Discovery", "Replication"}, f"{source}: unexpected 'cohort' values {sorted(set(table['cohort']))}")
-    expect(not table.duplicated(["cohort", "manual_annotation", "gene_symbol"]).any(), f"{source}: duplicated (cohort, manual_annotation, gene_symbol)")
-    expect(table["manual_annotation"].nunique() == N_CELL_TYPES, f"{source}: expected {N_CELL_TYPES} cell types, got {table['manual_annotation'].nunique()}")
-    expect(bool((table["qvalue_bh_allcelltypes"] > 0).all()), f"{source}: non-positive values in 'qvalue_bh_allcelltypes'")
+    expect(
+        set(table["cohort"]) == {"Full", "Discovery", "Replication"},
+        f"{source}: unexpected 'cohort' values {sorted(set(table['cohort']))}",
+    )
+    expect(
+        not table.duplicated(["cohort", "manual_annotation", "gene_symbol"]).any(),
+        f"{source}: duplicated (cohort, manual_annotation, gene_symbol)",
+    )
+    expect(
+        table["manual_annotation"].nunique() == N_CELL_TYPES,
+        f"{source}: expected {N_CELL_TYPES} cell types, got {table['manual_annotation'].nunique()}",
+    )
+    expect(
+        bool((table["qvalue_bh_allcelltypes"] > 0).all()), f"{source}: non-positive values in 'qvalue_bh_allcelltypes'"
+    )
     table = _with_ensembl(add_h5ad_label(table, source), source)
     full = table[table["cohort"] == "Full"]
     _emit(full.assign(score=-np.log10(full["qvalue_bh_allcelltypes"])), "dge", source, out_dir)
@@ -107,7 +133,11 @@ def load_dge(path: Path = DGE_PATH, *, contrast: str = "cd_inflamed_vs_healthy",
 
 
 def load_replicability(
-    path: Path = SUPPL_TABLES_PATH, *, dge: pd.DataFrame | None = None, min_r: float = 0.5, out_dir: Path | None = SCORES_DIR
+    path: Path = SUPPL_TABLES_PATH,
+    *,
+    dge: pd.DataFrame | None = None,
+    min_r: float = 0.5,
+    out_dir: Path | None = SCORES_DIR,
 ) -> pd.DataFrame:
     """Discovery-vs-replication agreement R per cell type (Krzak Table S5).
 
@@ -119,13 +149,18 @@ def load_replicability(
     source = f"{Path(path).name}[TableS5]"
     table = pd.read_excel(require_file(path, "supplementary tables workbook"), sheet_name="TableS5")
     _columns(table, ["R", "manual_annotation", "category"], source, exact=True)
-    expect(len(table) == N_CELL_TYPES and table["manual_annotation"].is_unique, f"{source}: expected {N_CELL_TYPES} unique cell types, got {len(table)}")
+    expect(
+        len(table) == N_CELL_TYPES and table["manual_annotation"].is_unique,
+        f"{source}: expected {N_CELL_TYPES} unique cell types, got {len(table)}",
+    )
     expect(bool(table["R"].between(0, 1).all()), f"{source}: 'R' outside [0, 1]")
     table = add_h5ad_label(table, source).assign(replicable=lambda t: t["R"] >= min_r)
     if out_dir is not None:
         dge = load_dge(out_dir=None) if dge is None else dge
         full = dge[dge["cohort"] == "Full"]
-        merged = full.merge(table[["manual_annotation", "R"]], on="manual_annotation", how="left", validate="many_to_one")
+        merged = full.merge(
+            table[["manual_annotation", "R"]], on="manual_annotation", how="left", validate="many_to_one"
+        )
         orphans = sorted(set(merged.loc[merged["R"].isna(), "manual_annotation"]))
         expect(not orphans, f"{source}: DGE cell types without a replicability R: {orphans}")
         log_loss("replicability: DGE rows joined to a cell-type R", len(full), len(merged))
@@ -167,7 +202,10 @@ def load_celltype_variance(path: Path = CELLTYPE_VARIANCE_PATH) -> pd.DataFrame:
     for column in ("variance_explained", "median_expression"):
         tidy[column] = pd.to_numeric(tidy[column], errors="raise")
     n_symbols = tidy["gene_symbol"].nunique()
-    expect(n_symbols == N_CELLTYPE_VARIANCE_SYMBOLS, f"{source}: expected {N_CELLTYPE_VARIANCE_SYMBOLS} unique symbols, got {n_symbols}")
+    expect(
+        n_symbols == N_CELLTYPE_VARIANCE_SYMBOLS,
+        f"{source}: expected {N_CELLTYPE_VARIANCE_SYMBOLS} unique symbols, got {n_symbols}",
+    )
     return _with_ensembl(tidy, source)
 
 
@@ -185,7 +223,10 @@ def load_clinical_precedence(path: Path = CLINICAL_PATH, *, out_dir: Path | None
     expect(table["gene_symbol"].is_unique, f"{source}: duplicated 'gene_symbol'")
     expect(set(table["tier"]) <= {1, 2, 3}, f"{source}: unexpected 'tier' values {sorted(set(table['tier']))}")
     unscored = set(table.loc[table["clinical_precedence_score"].isna(), "gene_symbol"])
-    expect(unscored == UNSCORED_CLINICAL, f"{source}: genes without 'clinical_precedence_score' are {sorted(unscored)}, expected {sorted(UNSCORED_CLINICAL)}")
+    expect(
+        unscored == UNSCORED_CLINICAL,
+        f"{source}: genes without 'clinical_precedence_score' are {sorted(unscored)}, expected {sorted(UNSCORED_CLINICAL)}",
+    )
     table = _with_ensembl(table, source)
     scored = table.dropna(subset=["clinical_precedence_score"])
     log_loss(f"{source}: rows with a clinical precedence score", len(table), len(scored), sorted(unscored))
@@ -194,7 +235,10 @@ def load_clinical_precedence(path: Path = CLINICAL_PATH, *, out_dir: Path | None
 
 
 def load_pinnacle(
-    positives_path: Path = PINNACLE_POSITIVES_PATH, negatives_path: Path = PINNACLE_NEGATIVES_PATH, *, out_dir: Path | None = SCORES_DIR
+    positives_path: Path = PINNACLE_POSITIVES_PATH,
+    negatives_path: Path = PINNACLE_NEGATIVES_PATH,
+    *,
+    out_dir: Path | None = SCORES_DIR,
 ) -> pd.DataFrame:
     """PINNACLE IBD labels: 136 positives (phase 2+) and 1,377 druggable non-IBD negatives.
 
@@ -206,16 +250,27 @@ def load_pinnacle(
     negatives = pd.read_csv(require_file(negatives_path, "PINNACLE negatives"), sep="\t")
     _columns(positives, ["gene_symbol", "in_pinnacle_114"], pos_source, exact=True)
     _columns(negatives, ["gene_symbol", "label"], neg_source)
-    expect(len(positives) == N_PINNACLE_POSITIVES and positives["gene_symbol"].is_unique, f"{pos_source}: expected {N_PINNACLE_POSITIVES} unique positives, got {len(positives)}")
-    expect("IL12B" in set(positives["gene_symbol"]), f"{pos_source}: IL12B missing - this looks like the 114-gene version, use the 136")
-    expect(len(negatives) == N_PINNACLE_NEGATIVES and negatives["gene_symbol"].is_unique, f"{neg_source}: expected {N_PINNACLE_NEGATIVES} unique negatives, got {len(negatives)}")
+    expect(
+        len(positives) == N_PINNACLE_POSITIVES and positives["gene_symbol"].is_unique,
+        f"{pos_source}: expected {N_PINNACLE_POSITIVES} unique positives, got {len(positives)}",
+    )
+    expect(
+        "IL12B" in set(positives["gene_symbol"]),
+        f"{pos_source}: IL12B missing - this looks like the 114-gene version, use the 136",
+    )
+    expect(
+        len(negatives) == N_PINNACLE_NEGATIVES and negatives["gene_symbol"].is_unique,
+        f"{neg_source}: expected {N_PINNACLE_NEGATIVES} unique negatives, got {len(negatives)}",
+    )
     expect(bool((negatives["label"] == 0).all()), f"{neg_source}: 'label' is not 0 everywhere")
     overlap = sorted(set(positives["gene_symbol"]) & set(negatives["gene_symbol"]))
     expect(not overlap, f"{pos_source} and {neg_source} share genes: {overlap[:10]}")
     tidy = pd.concat(
         [
             positives.assign(label=1, in_pinnacle_114=positives["in_pinnacle_114"].astype("Int64")),
-            negatives[["gene_symbol"]].assign(label=0, in_pinnacle_114=pd.array([pd.NA] * len(negatives), dtype="Int64")),
+            negatives[["gene_symbol"]].assign(
+                label=0, in_pinnacle_114=pd.array([pd.NA] * len(negatives), dtype="Int64")
+            ),
         ],
         ignore_index=True,
     )
