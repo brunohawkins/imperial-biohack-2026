@@ -1,0 +1,244 @@
+{
+ "core": "biomedcore",
+ "query": "ADCY3 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_WSFr2gK9YhYvzjPAKtlFJq23I0r",
+    "pmid": "30814930",
+    "pmcid": "PMC6381875",
+    "doi": "10.3389/fncel.2019.00034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30814930/",
+    "title": "Comparative Phosphoproteomic Profiling of Type III Adenylyl Cyclase Knockout and Control, Male, and Female Mice",
+    "abstract": "Type III adenylyl cyclase (AC3, ADCY3) is predominantly enriched in neuronal primary cilia throughout the central nervous system (CNS). Genome-wide association studies in humans have associated ADCY3 with major depressive disorder and autistic spectrum disorder, both of which exhibit sexual dimorphism. To date, it is unclear how AC3 affects protein phosphorylation and signal networks in central neurons, and what causes the sexual dimorphism of autism. We employed a mass spectrometry (MS)-based phosphoproteomic approach to quantitatively profile differences in phosphorylation between inducible AC3 knockout (KO) and wild type (WT), male and female mice. In total, we identified 4,655 phosphopeptides from 1,756 proteins, among which 565 phosphopeptides from 322 proteins were repetitively detected in all samples. Over 46% phosphopeptides were identified in at least three out of eight biological replicas. Comparison of AC3 KO and WT datasets revealed that phosphopeptides with motifs matching proline-directed kinases' recognition sites had a lower abundance in the KO dataset than in WTs. We detected 14 phosphopeptides restricted to WT dataset (i.e., Rabl6, Spast and Ppp1r14a) and 35 exclusively in KOs (i.e., Sptan1, Arhgap20, Arhgap44, and Pde1b). Moreover, 95 phosphopeptides (out of 90 proteins) were identified only in female dataset and 26 only in males. Label-free MS spectrum quantification using Skyline further identified phosphopeptides that had higher abundance in each sample group. In total, 204 proteins had sex-biased phosphorylation and 167 of them had increased expression in females relative to males. Interestingly, among the 204 gender-biased phosphoproteins, 31% were found to be associated with autism, including Dlg1, Dlgap2, Syn1, Syngap1, Ctnna1, Ctnnd1, Ctnnd2, Pkp4, and Arvcf. Therefore, this study also provides the first phosphoproteomics evidence suggesting that gender-biased post-translational phosphorylation may be implicated in the sexual dimorphism of autism.",
+    "authors": [
+     "Yuxin Zhou",
+     "Liyan Qiu",
+     "Ashley Sterpka",
+     "HaiYing Wang",
+     "Feixia Chu",
+     "Xuanmao Chen"
+    ],
+    "journal": "Frontiers in cellular neuroscience",
+    "issn": "1662-5102",
+    "volumeIssue": "13",
+    "language": "eng",
+    "publicationDate": "2019-02-13",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 19,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "Type III adenylyl cyclase (AC3)",
+     "autistic spectrum disorder (ASD)",
+     "delta catenin",
+     "gender-biased phosphorylation",
+     "major depressive disorder (MDD)",
+     "phosphoproteomics",
+     "primary cilia",
+     "sexual dimorphism of autism"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_e5CHYxpSgkJ84ooRJPGHXFQDSB",
+    "pmid": "39050703",
+    "pmcid": "PMC11267094",
+    "doi": "10.1016/j.isci.2024.110293",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39050703/",
+    "title": "Type III adenylyl cyclase is essential for follicular development in female mice and their reproductive lifespan",
+    "abstract": "Premature ovarian failure (POF) is a complex and heterogeneous disease that causes infertility and subfertility. However, the molecular mechanism of POF has not been fully elucidated. Here, we show that the loss of adenylyl cyclase III (Adcy3) in female mice leads to POF and a shortened reproductive lifespan. We found that Adcy3 is abundantly expressed in mouse oocytes. Adcy3 knockout mice exhibited the excessive activation of primordial follicles, progressive follicle loss, follicular atresia, and ultimately POF. Mechanistically, we found that mitochondrial oxidative stress in oocytes significantly increased with age in Adcy3-deficient mice and was accompanied by oocyte apoptosis and defective folliculogenesis. In contrast, compared with wild-type female mice, humanized ADCY3 knock-in female mice exhibited improved fertility with age. Collectively, these results reveal that the previously unrecognized Adcy3 signaling pathway is tightly linked to female ovarian aging, providing potential pharmaceutical targets for preventing and treating POF.",
+    "authors": [
+     "Baofang Zheng",
+     "Xiaoyu Hu",
+     "Yuanhui Hu",
+     "Sheng Dong",
+     "Xin Xiao",
+     "Haoming Qi",
+     "Yongdi Wang",
+     "Weina Wang",
+     "Zhenshan Wang"
+    ],
+    "journal": "iScience",
+    "issn": "2589-0042",
+    "volumeIssue": "27(7)",
+    "language": "eng",
+    "publicationDate": "2024-06-17",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 4,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "molecular biology",
+     "molecular physiology",
+     "physiology",
+     "reproductive medicine"
+    ],
+    "substances": [],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_3QbnwbNujXUEEvyLOxyNf4037SJ",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1096/fasebj.2022.36.s1.r2878",
+    "url": "https://doi.org/10.1096/fasebj.2022.36.s1.r2878",
+    "title": "Loss of ciliary adenylyl cyclase 3 in the ventromedial hypothalamus resulted in a sex\u2010dependent obese phenotype",
+    "abstract": "Obesity, a metabolic disorder characterized by an excessive accumulation of body fat, continues to be a major economic and health burden to the global populace, as it is the most significant risk factor for heart disease, diabetes, and hypertension. Genome\u2010wide association studies have identified several genes involved in obesity development, including ADCY3 , a gene encoding for the enzyme adenylyl cyclase 3 (AC3). AC3 is a critical mediator of the cyclic adenosine monophosphate (cAMP) signaling pathway and is enriched in the primary cilium, a solitary immotile organelle protruding from most mammalian cells, including neurons. The primary cilia act as the cellular antenna to sense and relay changes in the extracellular microenvironment and mounting evidence support a role for the primary cilia as a critical regulator of the energy homeostasis. Patients carrying loss\u2010of\u2010function ADCY3 variants are obese and are at increased risk of developing type II diabetes mellitus (T2DM). Consistently, whole\u2010body Adcy3 knockout mice also develop obesity; however, the underlying mechanisms by which AC3 affects metabolic homeostasis remain unclear. Here, we examined the impact of AC3 loss within the ventromedial nucleus of hypothalamus (VMH), a brain region critical for coordinated control of energy and glucose homeostasis, on energy metabolism. We generated mice with VMH\u2010specific Adcy3 loss (Adcy3SF\u20101KO mice) by crossing SF\u20101 Cre+ mice with Adcy3F/F mice and subjected them to metabolic phenotyping to assess energy balance and glucose homeostasis. We observed a sexually dimorphic effect on body weight under standard chow diet; male Adcy3SF\u20101KO mice displayed normal body weight gain comparable to control littermates, whereas female Adcy3SF\u20101KO mice gained a significant more weight compared to control littermates (Con 24.34g v KO 30.61g, p < 0.0001). Strikingly, however, both sexes of Adcy3SF\u20101KOmice exhibited improved glucose tolerance (AUC: M Con 17,826 v KO 15,165, p = 0.02; F Con 15,263 v KO 13,238, p = 0.03) without affecting fed and overnight fasting blood glucose levels. Taken together, these results underscore the importance of AC3\u2010mediated ciliary cAMP signaling in VMH neurons for the regulation of energy balance and glucose homeostasis in a sex\u2010dependent manner.",
+    "authors": [
+     "Guorui Deng",
+     "Kenji Saito",
+     "Uday Singh",
+     "Yue Deng",
+     "Jacob E. Dickey",
+     "Jingwei Jiang",
+     "Huxing Cui"
+    ],
+    "journal": "The FASEB Journal",
+    "issn": "0892-6638",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2022-05-01",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Endocrinology",
+     "Internal medicine",
+     "Adenylyl cyclase",
+     "Energy homeostasis",
+     "Biology",
+     "ADCY3",
+     "Glucose homeostasis",
+     "Homeostasis",
+     "Hypothalamus",
+     "Diabetes mellitus",
+     "Insulin resistance",
+     "Obesity",
+     "Medicine",
+     "ADCY9"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_QgLk5UpkUrxZggN6CmUgcPxjZF0",
+    "pmid": "26868444",
+    "pmcid": "PMC5972377",
+    "doi": "10.1016/j.biopsych.2015.12.012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26868444/",
+    "title": "Ablation of Type III Adenylyl Cyclase in Mice Causes Reduced Neuronal Activity, Altered Sleep Pattern, and Depression-like Phenotypes",
+    "abstract": "BACKGROUND: \nAlthough major depressive disorder (MDD) has low heritability, a genome-wide association study in humans has recently implicated type 3 adenylyl cyclase (AC3; ADCY3) in MDD. Moreover, the expression level of AC3 in blood has been considered as a MDD biomarker in humans. Nevertheless, there is a lack of supporting evidence from animal studies.\nMETHODS: \nWe employed multiple approaches to experimentally evaluate if AC3 is a contributing factor for major depression using mouse models lacking the Adcy3 gene.\nRESULTS: \nWe found that conventional AC3 knockout (KO) mice exhibited phenotypes associated with MDD in behavioral assays. Electroencephalography/electromyography recordings indicated that AC3 KO mice have altered sleep patterns characterized by increased percentage of rapid eye movement sleep. AC3 KO mice also exhibit neuronal atrophy. Furthermore, synaptic activity at cornu ammonis 3-cornu ammonis 1 synapses was significantly lower in AC3 KO mice, and they also exhibited attenuated long-term potentiation as well as deficits in spatial navigation. To confirm that these defects are not secondary responses to anosmia or developmental defects, we generated a conditional AC3 floxed mouse strain. This enabled us to inactivate AC3 function selectively in the forebrain and to inducibly ablate it in adult mice. Both AC3 forebrain-specific and AC3 inducible knockout mice exhibited prodepression phenotypes without anosmia.\nCONCLUSIONS: \nThis study demonstrates that loss of AC3 in mice leads to decreased neuronal activity, altered sleep pattern, and depression-like behaviors, providing strong evidence supporting AC3 as a contributing factor for MDD.",
+    "authors": [
+     "Xuanmao Chen",
+     "Jie Luo",
+     "Yihua Leng",
+     "Yimei Yang",
+     "Larry S. Zweifel",
+     "Richard D. Palmiter",
+     "Daniel R. Storm"
+    ],
+    "journal": "Biological psychiatry",
+    "issn": "0006-3223",
+    "volumeIssue": "80(11)",
+    "language": "eng",
+    "publicationDate": "2015-12-19",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 82,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Adenylyl Cyclases",
+     "Animals",
+     "Behavior, Animal",
+     "Major Depressive Disorder",
+     "Disease Models, Animal",
+     "Long-Term Potentiation",
+     "Mice",
+     "Mice, Knockout",
+     "Phenotype",
+     "Sleep Wake Disorders",
+     "Spatial Navigation"
+    ],
+    "keywords": [
+     "ADCY3)",
+     "Ciliopathies",
+     "Major depressive disorder (MDD)",
+     "Neuronal activity",
+     "Primary cilia",
+     "Sleep alteration",
+     "Type III adenylyl cyclase (AC3"
+    ],
+    "substances": [
+     "Adenylyl Cyclases",
+     "adenylate cyclase 3"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_F0tXkpxEgZV4fbVjgOoSfFmywWQ",
+    "pmid": "28154525",
+    "pmcid": "PMC5243839",
+    "doi": "10.3389/fncel.2017.00001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28154525/",
+    "title": "Deletion of Type 3 Adenylyl Cyclase Perturbs the Postnatal Maturation of Olfactory Sensory Neurons and Olfactory Cilium Ultrastructure in Mice",
+    "abstract": "Type 3 adenylyl cyclase (Adcy3) is localized to the cilia of olfactory sensory neurons (OSNs) and is an essential component of the olfactory cyclic adenosine monophosphate (cAMP) signaling pathway. Although the role of this enzyme in odor detection and axonal projection in OSNs was previously characterized, researchers will still have to determine its function in the maturation of postnatal OSNs and olfactory cilium ultrastructure. Previous studies on newborns showed that the anatomic structure of the main olfactory epithelium (MOE) of Adcy3 knockout mice (Adcy3-/-) is indistinguishable from that of their wild-type littermates (Adcy3+/+), whereas the architecture and associated composition of MOE are relatively underdeveloped at this early age. The full effects of sensory deprivation on OSNs may not also be exhibited in such age. In the present study, following a comparison of postnatal OSNs in seven-, 30-, and 90-day-old Adcy3-/- mice and wild-type controls (Adcy3+/+), we observed that the absence of Adcy3 leads to cumulative defects in the maturation of OSNs. Upon aging, Adcy3-/- OSNs exhibited increase in immature cells and reduction in mature cells along with elevated apoptosis levels. The density and ultrastructure of Adcy3-/- cilia were also disrupted in mice upon aging. Collectively, our results reveal an indispensable role of Adcy3 in postnatal maturation of OSNs and maintenance of olfactory cilium ultrastructure in mice through adulthood.",
+    "authors": [
+     "Zhe Zhang",
+     "Dong Yang",
+     "Mengdi Zhang",
+     "Ning Zhu",
+     "Yanfen Zhou",
+     "Daniel R. Storm",
+     "Zhenshan Wang"
+    ],
+    "journal": "Frontiers in cellular neuroscience",
+    "issn": "1662-5102",
+    "volumeIssue": "11",
+    "language": "eng",
+    "publicationDate": "2017-01-19",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 221,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "apoptosis",
+     "main olfactory epithelium",
+     "olfactory cilia",
+     "olfactory sensory neurons",
+     "type 3 adenylyl cyclase"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

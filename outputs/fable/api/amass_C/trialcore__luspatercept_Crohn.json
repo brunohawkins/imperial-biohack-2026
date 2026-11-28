@@ -1,0 +1,954 @@
+{
+ "core": "trialcore",
+ "query": "luspatercept Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_ZU6aJBLIMqYL2SUQQZs3QU1g3bB",
+    "nctId": null,
+    "registryId": "CTRI/2023/03/050272",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=68468",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=68468",
+    "briefTitle": "luspatercept (drug to treat anemia) in patients to treat anemia associated with myelodysplastic syndromes (MDS-RS) and beta-thalassemia (Beta-Thal) in India",
+    "officialTitle": "A Phase IV study of luspatercept for the treatment of transfusion-dependent anemia associated with myelodysplastic syndromes (MDS) & beta-thalassemia (Beta-Thal) in India",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-03-15",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "BRISTOL MYERS SQUIBB INDIA PRIVATE LIMITED",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "BRISTOL MYERS SQUIBB INDIA PRIVATE LIMITED",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_5aOra56AtGSYMXXh4xgwy5oKRkH",
+      "name": "Bristol-Myers Squibb (India)",
+      "rorId": "03zmqr331",
+      "root": {
+       "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+       "name": "Bristol-Myers Squibb (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Other specified diseases of bloodand blood-forming organs"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "luspatercept"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CA056023 ,Amendment no 01 dated 02 Sep 2022"
+    ],
+    "primaryOutcomeMeasures": [
+     "Beta-Thalassemia Incidence of treatment related adverse events of grade 3 or higher adverse events: during the treatment period (up to 48 weeks) & during a 9-week follow-up period after the last cycle of study drug in B-Thalassemia. MDS Incidence of treatment related adverse events of grade 3 or higher adverse events: during the treatment period (up to 48 weeks) & during a 6-week follow-up period after the last cycle of study drug in MDS (Timepoint: screening visit,every 3 weeks (up to 48 weeks) & 9-week follow-up period after the last cycle of study drug in B-Thalassemia. MDS Screening visit, every 3 week (up to 48 weeks) & 6-week follow-up period after the last cycle of study drug in MDS)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Beta-Thalassemia % of Participants Who Achieved RBC Transfusion Burden Reduction (=33% Reduction from Baseline) from Week 13 to Week 24 with a reduction of at least 2 red-cell units over this 12-week interval. % of Participants Who Achieved RBC Transfusion Burden reduction of at least 33% from baseline during any 12-week interval with a reduction of at least 2 red-cell units over the interval Incidence of all treatment related AEs in B-Thalassemia as defined as Type, frequency, severity, seriousness of AEs and relationship of AEs to Luspatercept. From Screening through 9 weeks post Luspatercept last cycle. MDS % Of Participants Who Achieved Red Blood Cell Transfusion Independence (RBC-TI) during any consecutive 56 day period from Week 1 Through Week 24. Incidence of all treatment related AEs in MDS as defined as Type, frequency, severity, seriousness of AEs and relationship of AEs to Luspatercept. From Screening through 6 weeks post Luspatercept last cycle. (Timepoint: Beta-thalassemia Week 13 to Week 24 MDS 56 day period from Week 1 Through Week 24)",
+     "Beta-Thalassemia % of Participants Who Achieved RBC Transfusion Burden Reduction (=33% Reduction from Baseline) from Week 13 to Week 24 with a reduction of at least 2 red-cell units over this 12-week interval. % of Participants Who Achieved RBC Transfusion Burden reduction of at least 33% from baseline during any 12-week interval with a reduction of at least 2 red-cell units over the interval Incidence of all treatment related AEs in B-Thalassemia as defined as Type, frequency, severity, seriousness of AEs and relationship of AEs to Luspatercept. From Screening through 9 weeks post Luspatercept last cycle. MDS % Of Participants Who Achieved Red Blood Cell Transfusion Independence (RBC-TI) during any consecutive 56 day period from Week 1 Through Week 24. Incidence of all treatment related AEs in MDS as defined as Type, frequency, severity, seriousness of AEs and relationship of AEs to Luspatercept. From Screening through 6 weeks post Luspatercept last cycle. (Timepoint: Beta-thalassemia Week 13 to Week 24 MDS 56 day period from Week 1 Through Week 24)",
+     "Beta-Thalassemia % of Participants Who Achieved RBC Transfusion Burden Reduction (=33% Reduction from Baseline) from Week 13 to Week 24 with a reduction of at least 2 red-cell units over this 12-week interval. % of Participants Who Achieved RBC Transfusion Burden reduction of at least 33% from baseline during any 12-week interval with a reduction of at least 2 red-cell units over the interval Incidence of all treatment related AEs in B-Thalassemia as defined as Type, frequency, severity, seriousness of AEs and relationship of AEs to Luspatercept. From Screening through 9 weeks post Luspatercept last cycle. MDS % Of Participants Who Achieved Red Blood Cell Transfusion Independence (RBC-TI) during any consecutive 56 day period from Week 1 Through Week 24. Incidence of all treatment related AEs in MDS as defined as Type, frequency, severity, seriousness of AEs and relationship of AEs to Luspatercept. From Screening through 6 weeks post Luspatercept last cycle. (Timepoint: Beta-thalassemia Week 13 to Week 24 MDS 56 day period from Week 1 Through Week 24)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_TqUwiZpiJNbKV19Uglj8VpQ9a2p",
+    "nctId": null,
+    "registryId": "ChiCTR2600132358",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=343208",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=343208",
+    "briefTitle": "A Clinical Study on the Efficacy and Safety of Luspatercept Monotherapy for Cancer-Related Anemia (Single-Arm, Multicenter)",
+    "officialTitle": "A Single-Arm, Multicenter Study on the Efficacy and Safety of Luspatercept Monotherapy for Cancer-Related Anemia",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-09-16",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-10-24",
+    "hasResults": false,
+    "enrollment": 42,
+    "enrollmentType": null,
+    "sponsorName": "Zhejiang Cancer Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Zhejiang Cancer Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8N7jDeVb3h4plRVG1qyLZoGBqqA",
+      "name": "Zhejiang Cancer Hospital",
+      "rorId": "0144s0951",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "malignancy (including but not limited to hematologic malignancies, lung cancer, gastric cancer, colorectal cancer, breast cancer, pancreatic cancer, etc.) and developed anemia after receiving anti-tumor therapy (including but not limited to targeted therapy, immunotherapy, chemotherapy, etc.)"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Luspatercept"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Maximum Hb change from baseline over 24 weeks (without RBC transfusion)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "EORTC QLQ-C30 score change from baseline",
+     "Transfusion frequency and total units of red blood cells transfused",
+     "Percentage of patients requiring RBC transfusions from Week 5 to Week 24",
+     "Time to Hb = 10 g/dL",
+     "Changes in iron parameters (ferritin, TSAT)",
+     "Changes in ARC, ANC, and platelet count",
+     "% subjects with Hb increase = 2 g/dL from baseline",
+     "Duration of Hb increase = 2 g/dL from baseline",
+     "Efficacy by malignancy subtype"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JqNA63EeyiC6LDwD1crHRV4l9y3",
+    "nctId": null,
+    "registryId": "ChiCTR2300078105",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=212848",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=212848",
+    "briefTitle": "Luspatercept in the treatment of anemia with myelofibrosis on the early efficacy and safety",
+    "officialTitle": "Luspatercept in the treatment of anemia with myelofibrosis on the early efficacy and safety",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-11-29",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 25,
+    "enrollmentType": null,
+    "sponsorName": "West China Hospital,Sichuan University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "West China Hospital,Sichuan University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_QsfUJ69eZjFTKtdxORWd79RtfgV",
+      "name": "West China Hospital of Sichuan University",
+      "rorId": "007mrxy13",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "myelofibrosis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Luspatercept 1.0mg/kg ,injection every 21 days,Two injections"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Hb"
+    ],
+    "secondaryOutcomeMeasures": [
+     "safety"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_RS5Eu9SWX2H8Pb4LBrIpQg9CttU",
+    "nctId": null,
+    "registryId": "EUCTR2018-002915-93-ES",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2018-002915-93",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2018-002915-93",
+    "briefTitle": "A phase 3B, open-label, single-arm, rollover study to evaluate long-term safety of Luspatercept in subjects who have participated in other Luspatercept (ACE-536) clinical trials.",
+    "officialTitle": "A phase 3B, open-label, single-arm, rollover study to evaluate long-term safety in subjects who have participated in other Luspatercept (ACE-536) clinical trials.",
+    "briefSummary": "Main Objective: To evaluate the long-term safety (including progression to acute myeloid leukemia (AML) and/or other malignancies/pre-malignancies) of luspatercept in subjects who have participated in other luspatercept clinical trials.\n\nSecondary Objective: To follow subjects for overall survival",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-04-26",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 742,
+    "enrollmentType": null,
+    "sponsorName": "Celgene Corporation",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene Corporation",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Prior participation on a clinical trial of luspatercept (ACE-536) in protocols eligible for participation in this study ACE-536-LTFU-001 with the following medical conditions: - myelodysplastic syndrome (MDS) - beta (\u00df)-thalassemia (THAL) - myelofibrosis (MF)",
+     "Blood and lymphatic diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Luspatercept"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "TW",
+     "GR",
+     "ES",
+     "TH",
+     "LB",
+     "TR",
+     "IL",
+     "IT",
+     "GB",
+     "FR",
+     "CA",
+     "MY",
+     "BE",
+     "AU",
+     "BG",
+     "NL",
+     "DE",
+     "TN",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "ACE-536-LTFU-001",
+     "2018-002915-93-SE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): 1) Adverse events (AEs) - Type, frequency, severity of AEs, relationship of treatment emergent adverse events to luspatercept. 2) Progression to high/very high risk myelodysplastic syndrome (MDS) or acute myeloid leukemia (AML) (MDS and myelofibrosis [MF] only) - Number and percentage of subjects progressing to high/very high risk MDS or AML. 3) Development of other malignancies/pre-malignancies - Number and percentage of subjects developing other malignancies/premalignancies.",
+     "Timepoint(s) of evaluation of this end point: 1) Adverse events (AEs) - Timeframe: Enrollment to 42 days post last dose 2) Progression to high/very high risk myelodysplastic syndrome (MDS) or acute myeloid leukemia (AML) (MDS and myelofibrosis [MF] only) - Timeframe: Enrollment to Long-term Post-treatment Follow-up 3) Development of other malignancies/pre-malignancies - Timeframe: Enrollment to Long-term Post-treatment Follow-up"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): Overall survival - Time from date of randomization until death from any cause",
+     "Timepoint(s) of evaluation of this end point: Enrollment to Long-term Post-treatment Follow-up"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_STqhsa727z7X3Pd5HpVxMgbx5qf",
+    "nctId": "NCT04064060",
+    "registryId": "NCT04064060",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04064060",
+    "url": "https://clinicaltrials.gov/study/NCT04064060",
+    "briefTitle": "A Study to Evaluate Long-term Safety in Participants Who Have Participated in Other Luspatercept (ACE-536) Clinical Trials",
+    "officialTitle": "A Phase 3b, Open-label, Single-arm, Rollover Study to Evaluate Long-term Safety in Subjects Who Have Participated in Other Luspatercept (ACE-536) Clinical Trials",
+    "briefSummary": "A Phase 3b, open-label, single-arm, rollover study to evaluate the long-term safety of luspatercept, to the following participants:\n* Participants receiving luspatercept on a parent protocol at the time of their transition to the rollover study, who tolerate the protocol-prescribed regimen in the parent trial and, in the opinion of the investigator, may derive clinical benefit from continuing treatment with luspatercept\n* Participants in the follow-up phase previously treated with luspatercept or placebo in the parent protocol will continue into long-term post-treatment follow-up in the rollover study until the follow-up commitments are met\n* The study design is divided into the Transition Phase, Treatment Phase and Follow-up Phase. Participants will enter transition phase and depending on their background will enter either the treatment phase or the Long-term Post-treatment Follow-up (LTPTFU) phase\n* Transition Phase is defined as one Enrollment visit\n* Treatment Phase: For participants in luspatercept treatment the dose and schedule of luspatercept in this study will be the same as the last dose and schedule in the parent luspatercept study. This does not apply to participants that are in long-term follow-up from the parent protocol\n* Follow-up Phase includes:\n  \\- 42 Day Safety Follow-up Visit\n* During the Safety Follow up, the participants will be followed for 42 days after the last dose of luspatercept, for the assessment of safety-related parameters and adverse event (AE) reporting\n  \\- Long-term Post-treatment Follow-up (LTPTFU) Phase\n* Participants will be followed for overall survival every 6 months for at least 5 years from first dose of luspatercept in the parent protocol, or 3 years of post-treatment from last dose, whichever occurs later, or until death, withdrawal of consent, study termination, or until a subject is lost to follow-up. Participants will also be monitored for progression to AML or any malignancies/pre-malignancies. New anticancer or disease related therapies should be collected at the same time schedule\nParticipants transitioning from a parent luspatercept study in post-treatment follow-up (safety or LTPTFU) will continue from the same equivalent point in this rollover study.\nThe ACE-536-LTFU-001 rollover study will be terminated, and relevant participants will discontinue from the study when all participants fulfill 5 years on the study, including treatment and follow-up.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-08-12",
+    "primaryCompletionDate": "2028-05-12",
+    "completionDate": "2028-05-12",
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 665,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Beta-thalassemia",
+     "Myelodysplastic Syndromes (MDS)",
+     "Myeloproliferative Neoplasm(MPN)-Associated Myelofibrosis"
+    ],
+    "conditionMeshTerms": [
+     "beta-Thalassemia",
+     "Myelodysplastic Syndromes",
+     "Myeloproliferative Disorders"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Luspatercept"
+    ],
+    "interventionMeshTerms": [
+     "luspatercept"
+    ],
+    "facilityCountries": [
+     "GB",
+     "TR",
+     "AU",
+     "IL",
+     "IT",
+     "MY",
+     "NL",
+     "FR",
+     "GR",
+     "TH",
+     "ES",
+     "CN",
+     "DE",
+     "US",
+     "BG",
+     "BE",
+     "JP",
+     "SE",
+     "LB",
+     "TW",
+     "TN",
+     "CA"
+    ],
+    "keywords": [
+     "ACE-536",
+     "Beta-thalassemia",
+     "Luspatercept",
+     "MDS",
+     "Myeloproliferative neoplasm (MPN)-associated myelofibrosis"
+    ],
+    "orgStudyId": "ACE-536-LTFU-001",
+    "secondaryIds": [
+     "2022-502498-40",
+     "U1111-1235-8123"
+    ],
+    "primaryOutcomeMeasures": [
+     "Adverse Events (AEs)",
+     "Number of participants developing other malignancies/pre-malignancies",
+     "Number of participants progressing to high/very high risk MDS or AML.",
+     "Percentage of participants developing other malignancies/pre-malignancies",
+     "Percentage of participants progressing to high/very high risk MDS or AML"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of participants developing treatment emergent extramedullary hematopoiesis (EMH) masses",
+     "Overall Survival",
+     "Percentage of participants developing treatment emergent EMH masses"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "ACE-536",
+      "description": "Luspatercept will be administered as a subcutaneous (SC) injection to participants by the study staff at the clinical site and administration will be documented in the subject's source record."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_UuP87z7UChJbg6cUu5pyJh6ROxD",
+    "nctId": null,
+    "registryId": "ChiCTR2300076920",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=209719",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=209719",
+    "briefTitle": "Luspatercept for the treatment of anaaemia with mild to moderate beta-thalassemia in china",
+    "officialTitle": "Luspatercept for the treatment of anaaemia with mild to moderate beta-thalassemia in china",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-10-25",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 70,
+    "enrollmentType": null,
+    "sponsorName": "West China Hospital,Sichuan University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "West China Hospital,Sichuan University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_QsfUJ69eZjFTKtdxORWd79RtfgV",
+      "name": "West China Hospital of Sichuan University",
+      "rorId": "007mrxy13",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Beta thalassemia"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Luspatercept 1.0mg/kg ,injection every 21 days"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Hb",
+     "Proportion of patients with mean Hb increase of 1.0 g/d or more from baseline without blood transfusion"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Mean changes in Hb concentration from baseline in patients without blood transfusion",
+     "Proportion of patients with mean Hb increase of 1.0 g/d or more without blood transfusion",
+     "Proportion of patients who maintain transfusion independence for 12 weeks and 16 weeks",
+     "Changes in SF from baseline"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_G5RnfL3s6bmL60lmV6pLz58dbiO",
+    "nctId": null,
+    "registryId": "EUCTR2020-005736-30-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2020-005736-30",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2020-005736-30",
+    "briefTitle": "The study is a Phase 2, open-label, multicenter study to determine the efficacy and safety of Luspatercept (ACE-536) in adults with congenital dyserythropoietic anemia type II (CDA II).",
+    "officialTitle": "A phase II, multicenter, open label study to evaluate the efficacy and safety of Luspatercept (ACE-536) in adult patients with Congenital Dyserythropoietic Anemia type Il (CDA ll). - CDAII-LUSPATERCEPT",
+    "briefSummary": "Main Objective: - in transfusion dependent patients: the proportion of patients achieving any reduction of transfusion burden for at least 12 weeks during the treatment period; - in non-transfusion dependent patients: the proportion of subjects who achieve a mean hemoglobin increase by 1.0 g/dl sustained for 12 weeks within the first 24 weeks (in the absence of RBC transfusions).\n\nSecondary Objective: Proportion of transfusion dependent subjects who achieve>=50%transfusion burden reduction over12and24weeks during treatment period as well duration of response Proportion of transfusion dependent subjects who achieve transfusion independency within 12 weeks and the duration of transfusion independence response up to week 48 Mean change in Hb level in NTD patients from baseline to week24 Main changes in biomarkers of erythropoiesis, markers of hemolysis, iron metabolism including Hepcidin and bone metabolism from baseline to Week 24 Mean change from baseline in LIC from baseline to Week48 Mean change from baseline in mean daily dose of ICT used Relative change (%) from baseline in serum ferritin level to Week 24 [serum levels were drawn at the baseline and at week 24. Levels were analyzed for serum ferritin measured in mg/L] Duration of reduction in transfusion burden or transfusion independence Duration of response in non-TD patients Ancillary studies on red cell before/after treatment",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-07-17",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": null,
+    "sponsorName": "FOndazione per la Ricerca sulle ANemie ed EMoglobinopatie in ItaliA - For Anemia",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "FOndazione per la Ricerca sulle ANemie ed EMoglobinopatie in ItaliA - For Anemia",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Congenital Dyserythropoietic Anemia type II (CDAII)",
+     "Congenital dyserythropoietic anaemia",
+     "Blood and lymphatic diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Reblozyl",
+     "Luspatercept"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CDAII-LUSPA_FA02-2020"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): - in transfusion dependent patients: the proportion of patients achieving any reduction of transfusion burden for at least 12 weeks during the treatment period",
+     "- in non-transfusion dependent patients: the proportion of subjects who achieve a mean hemoglobin increase by 1.0 g/dl sustained for 12 weeks within the first 24 weeks (in the absence of RBC transfusions).",
+     "Timepoint(s) of evaluation of this end point: - in transfusion dependent patients at least 12 weeks during the treatment period - in non-transfusion dependent patients for 12 weeks within the first 24 weeks"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_KKK65k25uYD1sFPaG2juSjz4R4z",
+    "nctId": "NCT02631070",
+    "registryId": "NCT02631070",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02631070",
+    "url": "https://clinicaltrials.gov/study/NCT02631070",
+    "briefTitle": "A Study of Luspatercept (ACE-536) to Treat Anemia Due to Very Low, Low, or Intermediate Risk Myelodysplastic Syndromes",
+    "officialTitle": "A Phase 3, Double-blind, Randomized Study to Compare the Efficacy and Safety of Luspatercept (ACE-536) Versus Placebo for the Treatment of Anemia Due to the IPSS-R Very Low, Low, or Intermediate Risk Myelodysplastic Syndromes in Subjects With Ring Sideroblasts Who Require Red Blood Cell Transfusions.",
+    "briefSummary": "The study will be conducted in compliance with the International Council on Harmonisation (ICH) of Technical Requirements for Registration of Pharmaceuticals for Human Use/Good Clinical Practice (GCP) and applicable regulatory requirements.\nThis is a Phase 3, double-blind, randomized, placebo-controlled, multicenter study to determine the efficacy and safety of luspatercept (ACE-536) versus placebo in participants with anemia due to the Revised International Prognostic Scoring System (IPSS-R) very low, low, or intermediate MDS with ring sideroblasts who require red blood cell (RBC) transfusions.",
+    "acronym": "MEDALIST",
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-02-09",
+    "primaryCompletionDate": "2019-06-18",
+    "completionDate": "2020-11-26",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 229,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Acceleron Pharma, Inc., a wholly-owned subsidiary of Merck & Co., Inc., Rahway, NJ USA"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Acceleron Pharma, Inc., a wholly-owned subsidiary of Merck & Co., Inc., Rahway, NJ USA",
+      "organization": {
+       "amassId": "AMOC_NeFXv0oSR3BPhlVZm09xPd4Sy2P",
+       "name": "Acceleron Pharma (United States)",
+       "rorId": "023annq56",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Myelodysplastic Syndromes"
+    ],
+    "conditionMeshTerms": [
+     "Anemia",
+     "Myelodysplastic Syndromes"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Luspatercept",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "luspatercept"
+    ],
+    "facilityCountries": [
+     "GB",
+     "TR",
+     "IT",
+     "NL",
+     "FR",
+     "US",
+     "ES",
+     "DE",
+     "BE",
+     "CA",
+     "SE"
+    ],
+    "keywords": [
+     "ACE-536",
+     "Anemia",
+     "ESA ineligible",
+     "ESA intolerant",
+     "ESA refractory",
+     "IPSS-R very low/IPSS-R low/IPSS-R intermediate",
+     "Low risk",
+     "Lower risk",
+     "Luspatercept",
+     "MDS",
+     "MEDALIST",
+     "Myelodysplastic Syndromes",
+     "Require Red Blood Cell Transfusions",
+     "Ring Sideroblasts",
+     "Transfusion dependent"
+    ],
+    "orgStudyId": "ACE-536-MDS-001",
+    "secondaryIds": [
+     "2015-003454-41"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage Of Participants Who Achieved Red Blood Cell Transfusion Independence (RBC-TI) \u2265 8 Weeks From Week 1 to Week 24"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Mean Daily Dose of Iron Chelation Therapy (ICT)",
+     "Change From Baseline in Mean Serum Ferritin",
+     "Change From Baseline in RBC Units Transfused Over Fixed 16-Week Period",
+     "Duration of Red Blood Cell Transfusion Independence (RBC-TI) - Week 1 Through Week 24",
+     "Duration of Red Blood Cell Transfusion Independence (RBC-TI) - Week 1 Through Week 48",
+     "Mean Change From Baseline in the European Organization for Research and Treatment of Cancer Quality of Life Questionnaire (EORTC QLQ-C30) Global Quality of Life Score",
+     "Number of Participants With Treatment Emergent Adverse Events (TEAEs)",
+     "Overall Survival",
+     "Participants With Pre-Existing and/or Treatment-Emergent Antidrug Antibodies (ADA)",
+     "Percentage of Participants Who Achieved Red Blood Cell Transfusion Independence (RBC-TI) \u2265 12 Weeks From Week 1 to Week 24",
+     "Percentage of Participants Who Achieved Red Blood Cell Transfusion Independence (RBC-TI) \u2265 12 Weeks From Week 1 to Week 48",
+     "Percentage of Participants Who Achieved Red Blood Cell Transfusion Independence (RBC-TI) \u2265 8 Weeks From Week 1 Through Week 48",
+     "Percentage of Participants Who Achieved a Hematologic Improvement in Neutrophil Response (HI-N) Over Any Consecutive 56-day Period",
+     "Percentage of Participants Who Achieved a Hematologic Improvement in Platelet Response (HI-P) Over Any Consecutive 56-day Period",
+     "Percentage of Participants Who Achieved a Mean Hemoglobin (Hgb) Increase of at Least 1.0 g/dL Over Any Consecutive 56-Day Period in Absence of Red Blood Cells (RBC) Transfusions",
+     "Percentage of Participants Who Achieved a Modified Hematologic Erythroid Response (mHI-E) Over Any Consecutive 56-Day Period",
+     "Percentage of Participants Who Progressed to Acute Myeloid Leukemia (AML)",
+     "Pharmacokinetic (PK) Parameters: Bayesian Estimate of Apparent Clearance (CL/F)",
+     "Pharmacokinetic (PK) Parameters: Bayesian Estimate of Apparent Volume of Distribution of the Central Compartment (V1/F)",
+     "Pharmacokinetic (PK) Parameters: Bayesian Estimate of Elimination Half-life (t1/2)",
+     "Pharmacokinetic (PK) Parameters: Bayesian Estimate of Maximum Concentration for the Area Under the Curve at Steady State for Starting Dose (AUC^ss)",
+     "Pharmacokinetic (PK) Parameters: Bayesian Estimate of Maximum Concentration for the First Dose (Cmax)",
+     "Pharmacokinetic (PK) Parameters: Bayesian Estimate of Maximum Concentration for the Starting Dose (Cmax) at Steady State",
+     "Pharmacokinetic (PK) Parameters: Bayesian Estimate of Time to Reach Maximum Concentration (Tmax)",
+     "Time to Acute Myeloid Leukemia (AML) Progression",
+     "Time to Red Blood Cell Transfusion Independence (RBC-TI) - Week 1 Through Week 24",
+     "Time to Red Blood Cell Transfusion Independence (RBC-TI) - Week 1 Through Week 48"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2020-05-22",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Experimental Arm - Luspatercept (ACE-536)",
+      "description": "Starting dose of 1.0 mg/kg subcutaneous injection every 3 weeks"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Control Arm: Placebo",
+      "description": "Subcutaneous injection every 3 weeks"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_QlTvNA3aAw1nUedYWk0907qrOtO",
+    "nctId": null,
+    "registryId": "EUCTR2015-003224-31-GR",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-003224-31",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-003224-31",
+    "briefTitle": "A study to evaluate the benefit and safety of Luspatercept (ACE-536) in adults with Beta-Thalassemia who require regular red blood cell tranfusions.",
+    "officialTitle": "A Phase 3, Double-Blind, Randomized, Placebo-Controlled, Multicenter Study to Determine the Efficacy and Safety of Luspatercept (ACE-536) Versus Placebo in Adults Who Require Regular Red Blood Cell Transfusions Due to Beta-Thalassemia - The Believe Trial",
+    "briefSummary": "Main Objective: The primary objective of the study is: - To determine the proportion of subjects treated with luspatercept plus BSC versus placebo plus BSC who achieved erythroid response, defined as = 33% reduction from baseline in transfusion burden (units RBCs / time) with a reduction of at least 2 units, from Week 13 to Week 24.\n\nSecondary Objective: The key secondary objectives are: - To evaluate the proportion of subjects who achieve = 33% reduction from baseline in transfusion burden from Week 37 to Week 48 versus placebo - To evaluate the proportion of subjects who achieve = 50% reduction from baseline in transfusion burden from Week 13 to Week 24 versus placebo - To evaluate the proportion of subjects who achieve = 50% reduction from baseline in transfusion burden from Week 37 and Week 48 versus placebo - To evaluate the mean change from baseline in transfusion burden from Week 13 to Week 24 - To evaluate the mean change from baseline in liver iron concentration (LIC) versus placebo - To evaluate the mean change from baseline in mean daily dose of iron chelation therapy (ICT) used versus placebo - To evaluate the mean change from baseline in serum ferritin versus placebo - To evaluate the effect of luspatercept on osteoporosis/osteopenia, total hip and lumbar spine measured by bone mineral density versus placebo",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-05-26",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 336,
+    "enrollmentType": null,
+    "sponsorName": "Celgene Corporation",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene Corporation",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Adults who require regular Red Blood Cell (RBC) transfusions due to Beta-Thalassemia",
+     "Thalassemia",
+     "Blood and lymphatic diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Reblozyl",
+     "Luspatercept"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "TW",
+     "GR",
+     "TH",
+     "LB",
+     "TR",
+     "IL",
+     "GB",
+     "IT",
+     "FR",
+     "CA",
+     "MY",
+     "AU",
+     "BG",
+     "DE",
+     "TN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "ACE-536-B-THAL-001",
+     "2015-003224-31-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: Primary Endpoints: Week 24",
+     "Primary end point(s): Primary Endpoints: 1. Proportion of subjects with hematological improvement, defined as = 33% reduction from baseline in RBC transfusion burden with a reduction of at least 2 units from Week 13 to Week 24 compared to the 12-week interval prior to randomization for luspatercept plus BSC versus placebo plus BSC."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: 1. Week 48 2. Week 24 3. Week 48 4. Week 24",
+     "Secondary end point(s): 1. Proportion of subjects with hematological improvement, defined as = 33% reduction from baseline in RBC transfusion burden with a reduction of at least 2 units from Week 37 to Week 48 compared to the 12-week interval prior to randomization for luspatercept plus BSC versus placebo plus BSC. 2. Proportion of subjects with = 50% reduction from baseline in RBC transfusion burden with a reduction of at least 2 units from Week 13 to Week 24 compared to the 12-week interval prior to randomization for luspatercept plus BSC versus placebo plus BSC 3. Proportion of subjects = 50% reduction from baseline in RBC transfusion burden with a reduction of at least 2 units from Week 37 to Week 48 compared to the 12-week interval prior to randomization for luspatercept plus BSC versus placebo plus BSC 4. Mean change from baseline in transfusion burden (RBC units) from Week 13 to Week 24"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

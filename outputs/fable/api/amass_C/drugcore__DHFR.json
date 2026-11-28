@@ -1,0 +1,620 @@
+{
+ "core": "drugcore",
+ "query": "DHFR",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_R42mlFpR3ZpnervEdyj1I5fGSy4",
+    "chemblId": "CHEMBL7492",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL7492",
+    "name": "PIRITREXIM",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "Bw 301u",
+     "Bw-301u",
+     "Piritrexim",
+     "Piritrexima",
+     "Piritrexime",
+     "TCMDC-137235"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "VJXSSYDSOJBUAV-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1ccc(OC)c(Cc2cnc3nc(N)nc(N)c3c2C)c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Dihydrofolate reductase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000228716",
+        "symbol": "DHFR",
+        "name": "dihydrofolate reductase",
+        "synonyms": [
+         "DHFR1",
+         "DYR"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_WqkBMEiIMcJVl04nHxxweXMXqjN",
+    "chemblId": "CHEMBL3244648",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3244648",
+    "name": "METHOTREXATE SODIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for 11 indications.",
+    "synonyms": [
+     "ADX-2191 SODIUM",
+     "Disodium methotrexate",
+     "Methotrexate (as disodium)",
+     "Methotrexate disodium",
+     "Methotrexate disodium salt",
+     "Methotrexate sodium",
+     "Methotrexate sodium salt",
+     "Methotrexate, sodium salt"
+    ],
+    "tradeNames": [
+     "Abitrexate",
+     "Folex",
+     "Folex pfs",
+     "Methotrexate lpf",
+     "Methotrexate preservative free",
+     "Methotrexate sodium",
+     "Methotrexate sodium preservative free",
+     "Mexate",
+     "Mexate-aq",
+     "Mexate-aq preserved",
+     "Trexall",
+     "Xatmep"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "DASQOOZCTWOQPA-GXKRWWSZSA-L",
+    "canonicalSmiles": "CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-])cc1.[Na+].[Na+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Dihydrofolate reductase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000228716",
+        "symbol": "DHFR",
+        "name": "dihydrofolate reductase",
+        "synonyms": [
+         "DHFR1",
+         "DYR"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_a8cohjeBu3zXsXzXcgDfeKaGgDs",
+    "chemblId": "CHEMBL34259",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL34259",
+    "name": "METHOTREXATE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 60 approved and 228 investigational indications.",
+    "synonyms": [
+     "(r)-methotrexate",
+     "ADX-2191",
+     "Amethopterin",
+     "CL 14377",
+     "CL-14377",
+     "D-amethopterin",
+     "D-methotrexate",
+     "EMT-25299",
+     "Jylamvo",
+     "Methotrexate",
+     "Methotrexate, (r)-",
+     "Methotrexate, d-",
+     "Methotrexatum",
+     "Methylaminopterin",
+     "Metotrexato",
+     "NSC-740",
+     "R-9985",
+     "R-methotrexate",
+     "fbl-mtx",
+     "hd mtx",
+     "hd-mtx",
+     "hdmtx",
+     "high dose methotrexate",
+     "high-dose methotrexate",
+     "high-dose mtx",
+     "intrathecal methotrexate",
+     "it mtx",
+     "ldm",
+     "ldmtx",
+     "low dose methotrexate",
+     "low-dose methotrexate",
+     "metoject prefilled pen",
+     "mini methotrexate",
+     "mtx",
+     "mtx it",
+     "mtx-lde"
+    ],
+    "tradeNames": [
+     "Ebetrex",
+     "Emtexate high-pot",
+     "Emtexate pf",
+     "Jylamvo",
+     "Maxtrex",
+     "Metoject",
+     "Nordimet",
+     "Otrexup",
+     "Otrexup pfs",
+     "Rasuvo",
+     "Reditrex",
+     "Zlatal"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "FBOZXECLQNJBKD-ZDUSSCGKSA-N",
+    "canonicalSmiles": "CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Dihydrofolate reductase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000228716",
+        "symbol": "DHFR",
+        "name": "dihydrofolate reductase",
+        "synonyms": [
+         "DHFR1",
+         "DYR"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_5LlL83qfMR2DDAwo3GMrtSzcnPz",
+    "chemblId": "CHEMBL1201746",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201746",
+    "name": "PRALATREXATE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 5 approved and 19 investigational indications.",
+    "synonyms": [
+     "10-propargyl-10-deazaaminopterin",
+     "NSC-754230",
+     "PDX",
+     "Pralatrexate",
+     "Pralatrexato"
+    ],
+    "tradeNames": [
+     "Folotyn"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "OGSBUKJUDHAQEA-WMCAAGNKSA-N",
+    "canonicalSmiles": "C#CCC(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Dihydrofolate reductase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000228716",
+        "symbol": "DHFR",
+        "name": "dihydrofolate reductase",
+        "synonyms": [
+         "DHFR1",
+         "DYR"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_LzV8FpSQ2Cirjlzcxn1mSlTgreY",
+    "chemblId": "CHEMBL3989962",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989962",
+    "name": "PEMETREXED TROMETHAMINE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for adenocarcinoma and anaplastic lung carcinoma.",
+    "synonyms": [
+     "Pemetrexed ditrometamol",
+     "Pemetrexed ditromethamine",
+     "Pemetrexed ditromethamine dihydrate",
+     "Pemetrexed tromethamine",
+     "Pemetrexed tromethamine anhydrous"
+    ],
+    "tradeNames": [
+     "Pemetrexed pfizer (previously known as pemetrexed hospira uk limited)"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "DUORKVZYABUEHW-AHJYMZSGSA-N",
+    "canonicalSmiles": "NC(CO)(CO)CO.NC(CO)(CO)CO.Nc1nc(=O)c2c(CCc3ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc3)c[nH]c2[nH]1.O.O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Dihydrofolate reductase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000228716",
+        "symbol": "DHFR",
+        "name": "dihydrofolate reductase",
+        "synonyms": [
+         "DHFR1",
+         "DYR"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "GAR transformylase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000159131",
+        "symbol": "GART",
+        "name": "phosphoribosylglycinamide formyltransferase, phosphoribosylglycinamide synthetase, phosphoribosylaminoimidazole synthetase",
+        "synonyms": [
+         "GARS-AIRS-GART",
+         "PRGS",
+         "PGFT",
+         "GARS",
+         "AIRS",
+         "GARTF",
+         "PAIS"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Thymidylate synthase inhibitor",
+      "targetType": "single protein",
+      "targets": []
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_aFSIDPjkEj0Bnwf7n3VApvtz0st",
+    "chemblId": "CHEMBL6068329",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6068329",
+    "name": "PEMETREXED DIPOTASSIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Approval, with an approval for anaplastic lung carcinoma.",
+    "synonyms": [
+     "Pemetrexed dipotassium"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "YQABXEMTTPRASZ-GXKRWWSZSA-L",
+    "canonicalSmiles": "Nc1nc2[nH]cc(CCc3ccc(C(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-])cc3)c2c(=O)[nH]1.[K+].[K+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Dihydrofolate reductase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000228716",
+        "symbol": "DHFR",
+        "name": "dihydrofolate reductase",
+        "synonyms": [
+         "DHFR1",
+         "DYR"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "GAR transformylase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000159131",
+        "symbol": "GART",
+        "name": "phosphoribosylglycinamide formyltransferase, phosphoribosylglycinamide synthetase, phosphoribosylaminoimidazole synthetase",
+        "synonyms": [
+         "GARS-AIRS-GART",
+         "PRGS",
+         "PGFT",
+         "GARS",
+         "AIRS",
+         "GARTF",
+         "PAIS"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Thymidylate synthase inhibitor",
+      "targetType": "single protein",
+      "targets": []
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_9qjjn156CEqHsmJXndnmhvMG3Es",
+    "chemblId": "CHEMBL225072",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL225072",
+    "name": "PEMETREXED",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 9 approved and 92 investigational indications.",
+    "synonyms": [
+     "LY-231514",
+     "LY231514",
+     "NSC-698037",
+     "Pemetrexed",
+     "pem"
+    ],
+    "tradeNames": [
+     "Alimta",
+     "Pemfexy"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "WBXPDJSOTKVWSJ-ZDUSSCGKSA-N",
+    "canonicalSmiles": "Nc1nc2[nH]cc(CCc3ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc3)c2c(=O)[nH]1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Thymidylate synthase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000176890",
+        "symbol": "TYMS",
+        "name": "thymidylate synthetase",
+        "synonyms": [
+         "Tsase",
+         "TMS",
+         "HsT422",
+         "TS",
+         "TSase",
+         "OK/SW-cl.29",
+         "DKCD",
+         "HST422"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Dihydrofolate reductase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000228716",
+        "symbol": "DHFR",
+        "name": "dihydrofolate reductase",
+        "synonyms": [
+         "DHFR1",
+         "DYR"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "GAR transformylase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000159131",
+        "symbol": "GART",
+        "name": "phosphoribosylglycinamide formyltransferase, phosphoribosylglycinamide synthetase, phosphoribosylaminoimidazole synthetase",
+        "synonyms": [
+         "GARS-AIRS-GART",
+         "PRGS",
+         "PGFT",
+         "GARS",
+         "AIRS",
+         "GARTF",
+         "PAIS"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Thymidylate synthase inhibitor",
+      "targetType": "single protein",
+      "targets": []
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_YYK0sWoIizIQXT5SNTloDMVhopV",
+    "chemblId": "CHEMBL2360464",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2360464",
+    "name": "PEMETREXED DISODIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for non-small cell lung carcinoma and 37 investigational indications.",
+    "synonyms": [
+     "LY-231514 DISODIUM SALT",
+     "LY231514 DISODIUM SALT",
+     "Pemetrexed disodium",
+     "Pemetrexed disodium heptahydrate",
+     "Pemetrexed sodium hydrate",
+     "Pemetrexed sodium salt",
+     "pemetrexed disodium for injection"
+    ],
+    "tradeNames": [
+     "Alimta",
+     "Pemetrexed baxter",
+     "Pemetrexed lilly",
+     "Pemetrexed sandoz"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "NYDXNILOWQXUOF-GXKRWWSZSA-L",
+    "canonicalSmiles": "Nc1nc2[nH]cc(CCc3ccc(C(=O)N[C@@H](CCC(=O)[O-])C(=O)[O-])cc3)c2c(=O)[nH]1.[Na+].[Na+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Thymidylate synthase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000176890",
+        "symbol": "TYMS",
+        "name": "thymidylate synthetase",
+        "synonyms": [
+         "Tsase",
+         "TMS",
+         "HsT422",
+         "TS",
+         "TSase",
+         "OK/SW-cl.29",
+         "DKCD",
+         "HST422"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Dihydrofolate reductase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000228716",
+        "symbol": "DHFR",
+        "name": "dihydrofolate reductase",
+        "synonyms": [
+         "DHFR1",
+         "DYR"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "GAR transformylase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000159131",
+        "symbol": "GART",
+        "name": "phosphoribosylglycinamide formyltransferase, phosphoribosylglycinamide synthetase, phosphoribosylaminoimidazole synthetase",
+        "synonyms": [
+         "GARS-AIRS-GART",
+         "PRGS",
+         "PGFT",
+         "GARS",
+         "AIRS",
+         "GARTF",
+         "PAIS"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_NL2NKYazJwI61FwHHSDqN1QFHYX",
+    "chemblId": "CHEMBL5315053",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5315053",
+    "name": "PEMETREXED MONOHYDRATE",
+    "description": "Small molecule drug.",
+    "synonyms": [
+     "Armisarte",
+     "Pemetrexed diacid monohydrate",
+     "Pemetrexed monohydrate"
+    ],
+    "tradeNames": [
+     "Armisarte (previously pemetrexed actavis)",
+     "Pemetrexed fresenius kabi"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "NBNBOZLBWLNZHB-ZOWNYOTGSA-N",
+    "canonicalSmiles": "Nc1nc2[nH]cc(CCc3ccc(C(=O)N[C@@H](CCC(=O)O)C(=O)O)cc3)c2c(=O)[nH]1.O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Thymidylate synthase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000176890",
+        "symbol": "TYMS",
+        "name": "thymidylate synthetase",
+        "synonyms": [
+         "Tsase",
+         "TMS",
+         "HsT422",
+         "TS",
+         "TSase",
+         "OK/SW-cl.29",
+         "DKCD",
+         "HST422"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Dihydrofolate reductase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000228716",
+        "symbol": "DHFR",
+        "name": "dihydrofolate reductase",
+        "synonyms": [
+         "DHFR1",
+         "DYR"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "GAR transformylase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000159131",
+        "symbol": "GART",
+        "name": "phosphoribosylglycinamide formyltransferase, phosphoribosylglycinamide synthetase, phosphoribosylaminoimidazole synthetase",
+        "synonyms": [
+         "GARS-AIRS-GART",
+         "PRGS",
+         "PGFT",
+         "GARS",
+         "AIRS",
+         "GARTF",
+         "PAIS"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

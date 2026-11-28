@@ -1,0 +1,7 @@
+{
+ "core": "drugcore",
+ "query": "PRDM1",
+ "response": {
+  "data": []
+ }
+}

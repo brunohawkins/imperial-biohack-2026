@@ -1,0 +1,1045 @@
+{
+ "core": "trialcore",
+ "query": "mesalamine inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_BiwvWAQ07nmwRLGy1s6TYMIlcO8",
+    "nctId": "NCT01349504",
+    "registryId": "NCT01349504",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01349504",
+    "url": "https://clinicaltrials.gov/study/NCT01349504",
+    "briefTitle": "Adherence to Mesalamine Profile for Patients With Inflammatory Bowel Disease",
+    "officialTitle": "Adherence to Mesalamine Profile for Patients With Inflammatory Bowel Disease",
+    "briefSummary": "Hypothesis:\nMesalamine is commonly used to induce and maintain remission in patients with Inflammatory Bowel Disease (IBD). Behavioral and psycho-social barriers to mesalamine adherence exist in patients with IBD. These factors can be identified using qualitative testing in order to develop a validated instrument to measure the adherence profile of an individual patient, and design appropriate behavioral interventions to reduce non-adherence.\nObjectives:\nTo test a novel interview instrument that determines the medication adherence profile of patients with IBD prescribed mesalamine by correlating with objective measures of adherence",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-04-30",
+    "primaryCompletionDate": "2012-12-31",
+    "completionDate": "2012-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 106,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Beth Israel Deaconess Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Shire"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Beth Israel Deaconess Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WXbT8AJgnY2u164WeZ5366MBuBd",
+      "name": "Beth Israel Deaconess Medical Center",
+      "rorId": "04drvxt59",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Shire",
+      "organization": {
+       "amassId": "AMOC_Tr67UcNBzPPLtHGP1ulkGs2Ka52",
+       "name": "Takeda (United States)",
+       "rorId": "03bygaq51",
+       "root": {
+        "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+        "name": "Takeda (Japan)"
+       }
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "2011-P-000067/1",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Correlation between Adherence to Mesalamine Profile scores and medication adherence as measured by pharmacy refill data"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Pharmacy Refill Rates",
+     "Self-Reported Adherence (Moriskey Medication Adherence Scale (MMAS) 8 score >6)",
+     "Short Inflammatory Bowel Disease Questionnaire",
+     "Spot Urinary 5-ASA"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Mesalmine",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_A1QzK670yuBmDNgA2DFR4nGQuwb",
+    "nctId": null,
+    "registryId": "IRCT2012072910230N2",
+    "sourceRegistry": "irct",
+    "sourceUrl": "http://en.irct.ir/trial/10718",
+    "url": "http://en.irct.ir/trial/10718",
+    "briefTitle": "Mesalamine effects on mucosal immune biomarkers in irritable bowel syndrome with diarrhea-predominant symptoms",
+    "officialTitle": "Mesalamine effects on mucosal immune biomarkers in irritable bowel syndrome with diarrhea-predominant symptoms",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2/PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-03-21",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-11",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 58,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Digestive and Liver Disease Research Center, Shariati Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Rossen Darman company"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Digestive and Liver Disease Research Center, Shariati Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_4zgrb0vwgUssBvRAlt4c71egu3C",
+      "name": "Shariati Hospital",
+      "rorId": "01rb4vv49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Rossen Darman company",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Irritable bowel syndrome",
+     "Irritable bowel syndrome with diarrhoea"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Mesalamine 800 mg three times a day for 2 months",
+     "placebo 3 times daily",
+     "Colonoscopy and biopsy at baseline and end of treatment",
+     "Treatment - Drugs"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Mucosal biomarkers. (Timepoint: Before the study and at the end of study. Method of measurement: Sample Pathology.)",
+     "Symptoms (diarrhea - abdominal pain - bloating - urgency - the number of bowel movements per day). (Timepoint: Baseline, during and at the end of intervention. Method of measurement: Questionnaire.)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of mast cell. (Timepoint: Beginning and end of the intervention. Method of measurement: Sample pathology.)",
+     "IHC CD117. (Timepoint: Beginning and end of the intervention. Method of measurement: Sample pathology.)",
+     "Gastrointestinal side effects (diarrhea - bloating - constipation). (Timepoint: Initially, during and end of treatment. Method of measurement: Questionnaire.)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_GXyfRTqT592LGjPSrDdk7DuxBWQ",
+    "nctId": "NCT01999400",
+    "registryId": "NCT01999400",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01999400",
+    "url": "https://clinicaltrials.gov/study/NCT01999400",
+    "briefTitle": "Correlation of Mesalamine Pharmacokinetics With Local Availability",
+    "officialTitle": "Correlation of Mesalamine Pharmacokinetics With Local Availability",
+    "briefSummary": "This study is designed to provide data to the FDA correlating pharmacokinetics with local availability of medications within the gastrointestinal tract. This study will support the establishment of scientifically based standards for evaluating drugs which act locally within the gastrointestinal tract. Specific objectives of this study are to: (1) quantify how the plasma concentrations of mesalamine, an agent used to treat inflammatory bowel disease, are correlated with the concentrations in gastrointestinal fluids; and (2) improve the physiologically based models for drug absorption from the intestine. Information from this study in concert with in vitro dissolution data will be used to evaluate in vivo-in vitro correlation (IVIVC) for concentrations in plasma and intestinal lumen and dissolution of mesalamine products.",
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-04-30",
+    "primaryCompletionDate": "2015-09-30",
+    "completionDate": "2017-04-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 30,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Michigan",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Food and Drug Administration (FDA)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of Michigan",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_PHS65Xcpd72QHPIqmJMBnpTZrjn",
+      "name": "University of Michigan",
+      "rorId": "00jmfr291",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Food and Drug Administration (FDA)",
+      "organization": {
+       "amassId": "AMOC_Uwdc7OuT01WZUi7AwOYqte1fVJa",
+       "name": "United States Food and Drug Administration",
+       "rorId": "034xvzb47",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Local Drug Concentration in Gastrointestinal Tract"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Apriso 375 mg capsule x 3 with 240 mL water; single dose",
+     "Delzicol 100 mg mesalamine x 1 with 245 mL water; single dose",
+     "Lialda 1200 mg tablet x 1 with 240 mL water; single dose",
+     "Pentasa 500 mg capsule x 2 with 240 mL water; single dose"
+    ],
+    "interventionMeshTerms": [
+     "Mesalamine",
+     "Water"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "FDA-SOL-1120920",
+    "secondaryIds": [
+     "HHSF223201000082C",
+     "HHSF223201300460A"
+    ],
+    "primaryOutcomeMeasures": [
+     "The AUC of Mesalamine in Plasma",
+     "The AUC of Metabolite (N-acetyl-mesalamine) in Plasma"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The AUC of Mesalamine in Distal Jejunum",
+     "The AUC of Metabolite (N-acetyl-mesalamine) in Distal Jejunum"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "CROSSOVER",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2017-05-15",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 4: Apriso then Delzicol then Lialda then Pentasa",
+      "description": "1. Apriso 375 mg capsule x 3 with 240 mL water, single dose.\n2. Washout period of 10 days.\n3. Delzicol 100 mg mesalamine x 1 with 245 mL water, single dose.\n4. Washout period of 10 days.\n5. Lialda 1200 mg tablet x 1 with 240 mL water, single dose.\n6. Washout period of 10 days.\n7. Pentasa 500 mg capsule x 2 with 240 mL water, single dose."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 3: Apriso then Delzicol then Pentasa then Lialda",
+      "description": "1. Apriso 375 mg capsule x 3 with 240 mL water, single dose.\n2. Washout period of 10 days.\n3. Delzicol 100 mg mesalamine x 1 with 245 mL water, single dose.\n4. Washout period of 10 days.\n5. Pentasa 500 mg capsule x 2 with 240 mL water, single dose.\n6. Washout period of 10 days.\n7. Lialda 1200 mg tablet x 1 with 240 mL water, single dose."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 6: Lialda then Delzicol then Apriso then Pentasa",
+      "description": "1. Lialda 1200 mg tablet x 1 with 240 mL water, single dose.\n2. Washout period of 10 days.\n3. Delzicol 100 mg mesalamine x 1 with 245 mL water, single dose.\n4. Washout period of 10 days.\n5. Apriso 375 mg capsule x 3 with 240 mL water, single dose.\n6. Washout period of 10 days.\n7. Pentasa 500 mg capsule x 2 with 240 mL water, single dose."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 5: Lialda then Delzicol then Pentasa then Apriso",
+      "description": "1. Lialda 1200 mg tablet x 1 with 240 mL water, single dose.\n2. Washout period of 10 days.\n3. Delzicol 100 mg mesalamine x 1 with 245 mL water, single dose.\n4. Washout period of 10 days.\n5. Pentasa 500 mg capsule x 2 with 240 mL water, single dose.\n6. Washout period of 10 days.\n7. Apriso 375 mg capsule x 3 with 240 mL water, single dose."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 1: Pentasa then Delzicol then Apriso then Lialda",
+      "description": "1. Pentasa 500 mg capsule x 2 with 240 mL water, single dose.\n2. Washout period of 10 days.\n3. Delzicol 100 mg mesalamine x 1 with 245 mL water, single dose.\n4. Washout period of 10 days.\n5. Apriso 375 mg capsule x 3 with 240 mL water, single dose.\n6. Washout period of 10 days.\n7. Lialda 1200 mg tablet x 1 with 240 mL water, single dose."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 2: Pentasa then Delzicol then Lialda then Apriso",
+      "description": "1. Pentasa 500 mg capsule x 2 with 240 mL water, single dose.\n2. Washout period of 10 days.\n3. Delzicol 100 mg mesalamine x 1 with 245 mL water, single dose.\n4. Washout period of 10 days.\n5. Lialda 1200 mg tablet x 1 with 240 mL water, single dose.\n6. Washout period of 10 days.\n7. Apriso 375 mg capsule x 3 with 240 mL water, single dose."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_8JbgByuDQ4OW73Yi8zCZFOJEyNY",
+    "nctId": "NCT01412372",
+    "registryId": "NCT01412372",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01412372",
+    "url": "https://clinicaltrials.gov/study/NCT01412372",
+    "briefTitle": "The Effect of Long-Acting Mesalamine on Post-Infective Irritable Bowel Syndrome- A Pilot Study",
+    "officialTitle": "The Effect of Long-Acting Mesalamine on Post-Infective Irritable Bowel Syndrome- A Pilot Study",
+    "briefSummary": "The purpose of this study is to evaluate the effects of long acting mesalamine (Lialda) in patients with Post-Infective Irritable Bowel Syndrome (PI-IBS). The investigators will evaluate gastrointestinal symptoms, IBS specific quality of life (IBS-QOL), and plasma cytokines before and after treatment with Lialda.",
+    "acronym": "Mesalamine",
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-06-30",
+    "primaryCompletionDate": "2019-04-22",
+    "completionDate": "2019-04-22",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 61,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Utah",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Shire Human Genetic Therapies, Inc."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of Utah",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_KtmqIiwmA3w8RsqhEeQJ5cRPvr0",
+      "name": "University of Utah",
+      "rorId": "03r0ha626",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Shire Human Genetic Therapies, Inc.",
+      "organization": {
+       "amassId": "AMOC_Tr67UcNBzPPLtHGP1ulkGs2Ka52",
+       "name": "Takeda (United States)",
+       "rorId": "03bygaq51",
+       "root": {
+        "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+        "name": "Takeda (Japan)"
+       }
+      }
+     }
+    ],
+    "conditions": [
+     "Irritable Bowel Syndrome"
+    ],
+    "conditionMeshTerms": [
+     "Abdominal Pain",
+     "Diarrhea",
+     "Gastroenteritis",
+     "Hypersensitivity",
+     "Irritable Bowel Syndrome"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Mesalamine",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Mesalamine"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "abdominal pain",
+     "Diarrhea",
+     "Gastroenteritis",
+     "hypersensitivity",
+     "Irritable Bowel Syndrome",
+     "Mesalamine"
+    ],
+    "orgStudyId": "39402",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change in Average Overall Bowel Symptom Score (BSS) After an 8 Week Treatment Period"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in Average Abdominal Pain Score After an 8 Week Treatment Period",
+     "Change in Average Bloating Score After an 8 Week Treatment Period.",
+     "Change in Average Bowel Consistency Score After an 8 Week Treatment Period.",
+     "Change in Average Bowel Frequency After 8-Week Treatment Period",
+     "Change in Average Overall IBS Specific Quality of Life Score After an 8 Week Treatment Period."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2020-12-31",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Mesalamine",
+      "description": "This arm is for subjects randomized to the study drug, Mesalamine"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Placebo",
+      "description": "This arm will include those who are randomized to the placebo"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_HPnClhWTMxrmBBkeuC29Y5cWKZ",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000028089",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "briefTitle": "Prospective cohort study of medication for inflammatory bowel disease",
+    "officialTitle": "Prospective cohort study of medication for inflammatory bowel disease - Prospective cohort study of medication for inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 600,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The rate of clinical efficacy at 8 weeks after initiation of treatment"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_IbVUAoIFhjxIIJKpE9rpkROOBJA",
+    "nctId": "NCT01327300",
+    "registryId": "NCT01327300",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01327300",
+    "url": "https://clinicaltrials.gov/study/NCT01327300",
+    "briefTitle": "Efficacy of Mesalamine in Diarrhea-predominant Irritable Bowel Syndrome (dIBS)",
+    "officialTitle": "Randomized, Double-blind, Cross-over Study of the Efficacy of Mesalamine in Diarrhea-predominant Irritable Bowel Syndrome (dIBS)",
+    "briefSummary": "The purpose of this study is to find whether treating patients with diarrhea predominant Irritable Bowel Syndrome (IBS) with an anti-inflammatory drug called Mesalamine will help improve their symptoms of diarrhea, bloating and abdominal pain.",
+    "acronym": "IBS",
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-03-31",
+    "primaryCompletionDate": "2012-03-31",
+    "completionDate": "2012-03-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 7,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Florida",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Florida",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_EhlaNU6hcnlPOSbeEaQ9DfGLA2k",
+      "name": "University of Florida",
+      "rorId": "02y3ad647",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Irritable Bowel Syndrome"
+    ],
+    "conditionMeshTerms": [
+     "Irritable Bowel Syndrome"
+    ],
+    "interventionTypes": [
+     "OTHER",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "Mesalamine"
+    ],
+    "interventionMeshTerms": [
+     "Mesalamine"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "5-ASA drugs",
+     "Anti-inflammatory drugs",
+     "Apriso \u2122",
+     "Irritable Bowel Syndrome Treatment",
+     "Irritable Bowel Syndrome",
+     "Mesalamine"
+    ],
+    "orgStudyId": "106-2010",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Changes in GIS Scores Between Baseline and After a 12 Week Intervention With Mesalamine or Placebo"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Functional Bowel Disorder Severity Index (FBDSI)",
+     "Hospital Anxiety and Depression Scale (HADS)",
+     "IBS - Quality of Life (IBS-QOL)Score.",
+     "Intestinal Permeability Testing",
+     "Number of Participants Who Had Evidence of Increased Levels of Pathologic Indicators of Colonic Mucosal Inflammation at 12 Weeks Compared to Baseline."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "CROSSOVER",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2014-02-12",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Mesalamine",
+      "description": "This group received the drug Mesalamine for 12 weeks then a wash out for 3 weeks prior to crossing over to the placebo arm."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "This group will receive the Placebo for 12 weeks then a wash out for 3 weeks prior to crossing over to the drug arm."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_AXvrUQsBWCZl6zl0LtwEIo8D14A",
+    "nctId": null,
+    "registryId": "EUCTR2011-003418-18-SE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-003418-18",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-003418-18",
+    "briefTitle": "A Randomised, Double Blind, Placebo Controlled, Multi-centre, Parallel Group, Interventional Study of Mesalazine (Asacol\u00ae) Treatment in Irritable Bowel Syndrome and the Evaluation of Rectal Inflammation using the Diagnostic Tool 'Mucosal Patch Technique'",
+    "officialTitle": "A Randomised, Double Blind, Placebo Controlled, Multi-centre, Parallel Group, Interventional Study of Mesalazine (Asacol\u00ae) Treatment in IBS and the Evaluation of Rectal Inflammatory Status using the Mucosal Patch Technique - The MIBS Study",
+    "briefSummary": "Main Objective: To assess the effect of mesalazine (Asacol\u00ae) treatment compared to placebo on IBS symptoms.\n\nSecondary Objective: To assess mesalazine (Asacol\u00ae) treatment compared to placebo regarding: 1)Inflammatory mediators measured by the Mucosal Patch Technology 2)Effects on immune cells and cytokines in mucosal biopsies 3)Calprotectin levels in faeces 4)Individual IBS symptom parameters",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-01-09",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": null,
+    "sponsorName": "Sahlgrenska University Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sahlgrenska University Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_9UzIVq5nD6hOb6tYZc3DqtrwzrN",
+      "name": "Sahlgrenska University Hospital",
+      "rorId": "04vgqjj36",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Irritable Bowel Syndrome",
+     "Digestive System and Oral Physiological Phenomena"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Asacol",
+     "MESALAZINE"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "SE",
+     "NO"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "SMR2268/TheMIBSStudy",
+     "Mucosal Patch Technique",
+     "MIBS study"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary efficacy variable will be an assessment of mesalazine (Asacol\u00ae) treatment compared with placebo on IBS symptoms. The main measurement parameters of symptom alleviation will be a global symptom score showing satisfactory symptom relief =50% of the time adequate symptoms relief >50% of the time, as as recorded on a weekly basis in a separate questionnaire for the duration of the treatment period.",
+     "Timepoint(s) of evaluation of this end point: The primary efficacy variable will be measured through weekly assessments of satisfactory symptom relief as evaluated by the patient from the start of treatment (week 0) up until the end of treatment (week 8)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): Secondary efficacy variables will be assessments of mesalazine (Asacol\u00ae) treatment compared to placebo regarding: 1. IBS-symptom severity scale (IBS-SSS) 2. Inflammatory mediators measured by the Mucosal Patch Technology (MPT), e.g. neutrophil mediators, eosinophilic mediators, mast cell activity mediators and cytokines 3. Effect on immune cells and cytokines in mucosal biopsies 4. Levels of calprotectin in foeces 5. Individual symptom parameters in IBS-SSS and the IBS diary 6. Exploratory responder variables: a. satisfactory symptom relief =75% of the time b. reduction in IBS-SSS =50 at end of treatment compared to randomization",
+     "Timepoint(s) of evaluation of this end point: IBS-SSS will be evaluated on a biweekly basis for the entire duration of the treatment period (Week 0 to Week 8) with one final evaluation performed during the follow-up phase (Week 10). At each timepoint, the IBS-SSS as a whole and individual parametres will be compared against baseline. Inflammatory mediators, levels of calprotectin in foeces, effect on immune cells and cytokines in mucosal biopsies will be measured as change from baseline (Week 0) at the end of the treatment period (Week 8)."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_XCT8VQnqqD0qUPNGmLHFXbYeHBv",
+    "nctId": null,
+    "registryId": "NL-OMON44555",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "url": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "briefTitle": "Immunological profiles in Inflammatory Bowel Disease",
+    "officialTitle": "Immunological profiles in Inflammatory Bowel Disease - Immunological profiles in IBD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-11-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rijnstate Ziekenhuis",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rijnstate Ziekenhuis",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_T19klSXzr6tNiFvKo0qrkKRfHSB",
+      "name": "Rijnstate Hospital",
+      "rorId": "0561z8p38",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "IBD",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn's Disease",
+     "Gutmucosa",
+     "Immunology",
+     "Ulcerative Colitis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62103.091.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The description of the different mucosal T-cell and serological biomarker immunological profiles at baseline and follow up in newly diagnosed IBD patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The correlation between these different immunologic profiles and clinical indicators of disease activity, disease course and response to the received therapy. To assess clinical disease activity in case of Crohn*s disease (CD) the Harvey-Bradshaw severity Index and in case of Ulcerative Colitis (UC) the simple clinical activity index will be used. To assess endoscopic activity in case of CD the simple endoscopic score Crohn*s disease (SES-CD) and in case of UC the MAYO score will be used."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_OI7FTcEQdvhNqKnjlKnI0LZFJ1P",
+    "nctId": "NCT03241992",
+    "registryId": "NCT03241992",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03241992",
+    "url": "https://clinicaltrials.gov/study/NCT03241992",
+    "briefTitle": "MyChart in Patients With Inflammatory Bowel Disease.",
+    "officialTitle": "Utility of MyChart for Improving Quality of Life and Patient Satisfaction in Patients With Inflammatory Bowel Disease.",
+    "briefSummary": "This study will be the first to assess the use of an electronic health records patient portal for patients with Inflammatory Bowel Disease. Patients with Inflammatory Bowel Disease (IBD), have reduced quality of life, high rates of depression and anxiety, do not receive routine preventative health maintenance (such as vaccines) at the same rate as the general public, and have low adherence to medications. The investigators are seeking to understand whether an electronic health record patient portal (EPIC's MyChart), can be utilized to improve quality of life in this patient population.",
+    "acronym": "MyIBD",
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-11-15",
+    "primaryCompletionDate": "2019-01-20",
+    "completionDate": "2019-01-20",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 128,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Boston Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Boston Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_fVsacwQbh4iZdaBqWMnpoiFczT",
+      "name": "Boston Medical Center",
+      "rorId": "010b9wj87",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "BEHAVIORAL"
+    ],
+    "interventionNames": [
+     "MyChart Disease Specific"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Electronic Health Record",
+     "IBD",
+     "Inflammatory Bowel Disease",
+     "Patient Portal",
+     "Quality of Life"
+    ],
+    "orgStudyId": "H-35695",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Quality of life based on the SIBDQ"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Influenza vaccine uptake",
+     "Pneumococcal pneumonia (PCV13, PPSV23) vaccine uptake",
+     "Satisfaction with MyChart",
+     "Time to Referral for Behavioral Health"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MyChart Intervention",
+      "description": "Subjects in the control arm will be enrolled in MyChart during the consent process and receive MyChart Disease Specific targeted IBD information and reminders as well as mood questionnaires. At week 2 subjects will receive reminders to get vaccinated with another reminder sent at 3 months. At month 1, subjects will receive the Promis Adult Short Form questionnaires for depression and anxiety through MyChart. If a subject is identified as having mild, moderate or a severe mood disorder a message will be sent to their gastroenterologist with a recommendation to discuss the results with the patient and to consider a referral to mental health services. Subjects will also receive educational information about IBD every 6 weeks along with reminders to take their medications."
+     },
+     {
+      "type": "NO_INTERVENTION",
+      "title": "Usual Care",
+      "description": "Subjects in the control arm will be enrolled in MyChart during the consent process if they are not previously enrolled. Enrollment in MyChart will provide them with access to their medical record and the ability to send or receive messages with their gastroenterologist or any other providers they see at our institution. For patients with IBD it is standard practice to discuss medication adherence, vaccinations, and their mood at each appointment. Subjects will receive generic, non-IBD related messages through MyChart."
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

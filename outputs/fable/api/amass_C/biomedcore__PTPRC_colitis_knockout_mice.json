@@ -1,0 +1,268 @@
+{
+ "core": "biomedcore",
+ "query": "PTPRC colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_9qaqjwAIf3dIiuyrnuMQjX7N0oF",
+    "pmid": "15681780",
+    "pmcid": null,
+    "doi": "10.1196/annals.1309.041",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15681780/",
+    "title": "CD45 knockout mice, diet, and colitis: in the absence of CD45, colitis follows dietary changes",
+    "abstract": "Healthy CD45 KO mice show a Th2-type cytokine secretion profile in their small intestines. Dietary supplementation with human infant formula induced colitis and a shift toward a Th1-type profile, suggesting that diet can alter cytokine secretion.",
+    "authors": [
+     "MAR\u00cdA C. L\u00d3PEZA",
+     "Nick D. Holmes"
+    ],
+    "journal": "Annals of the New York Academy of Sciences",
+    "issn": "0077-8923",
+    "volumeIssue": "1029",
+    "language": "eng",
+    "publicationDate": "2004-12-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Diet",
+     "Gene Deletion",
+     "Immunity, Mucosal",
+     "Leukocyte Common Antigens",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes",
+     "Th1 Cells",
+     "Th2 Cells"
+    ],
+    "keywords": [],
+    "substances": [
+     "Leukocyte Common Antigens"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_2P5zCkGTrpbIyOI41sggA1Buv7O",
+    "pmid": "34039664",
+    "pmcid": "PMC8380896",
+    "doi": "10.1136/jclinpath-2020-206927",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34039664/",
+    "title": "Protein tyrosine phosphatase receptor type C (PTPRC or CD45)",
+    "abstract": "The leucocyte common antigen, protein tyrosine phosphatase receptor type C (PTPRC), also known as CD45, is a transmembrane glycoprotein, expressed on almost all haematopoietic cells except for mature erythrocytes, and is an essential regulator of T and B cell antigen receptor-mediated activation. Disruption of the equilibrium between protein tyrosine kinase and phosphatase activity (from CD45 and others) can result in immunodeficiency, autoimmunity, or malignancy. CD45 is normally present on the cell surface, therefore it works upstream of a large signalling network which differs between cell types, and thus the effects of CD45 on these cells are also different. However, it is becoming clear that CD45 plays an essential role in the innate immune system and this is likely to be a key area for future research. In this review of PTPRC (CD45), its structure and biological activities as well as abnormal expression of CD45 in leukaemia and lymphoma will be discussed.",
+    "authors": [
+     "Maryam Ahmed Al Barashdi",
+     "Ahlam Ali",
+     "Mary Frances McMullin",
+     "Ken Mills"
+    ],
+    "journal": "Journal of clinical pathology",
+    "issn": "0021-9746",
+    "volumeIssue": "74(9)",
+    "language": "eng",
+    "publicationDate": "2021-05-26",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 233,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Leukocyte Common Antigens"
+    ],
+    "keywords": [
+     "hematology",
+     "leukemia",
+     "myeloid",
+     "myeloproliferative disorders"
+    ],
+    "substances": [
+     "Leukocyte Common Antigens",
+     "PTPRC protein, human"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_8hG29uSNxKep7uEYoCt0794fZcN",
+    "pmid": "42334869",
+    "pmcid": "PMC13463622",
+    "doi": "10.1172/jci.insight.203438",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42334869/",
+    "title": "The protein tyrosine phosphatase CD45 promotes PMN transepithelial migration, antimicrobial function, and colonic mucosal repair",
+    "abstract": "Polymorphonuclear neutrophils (PMNs) serve as frontline defenders against injury and infection, eliminating pathogens and initiating mucosal tissue repair. However, excessive PMN transepithelial migration (TEpM) contributes to chronic mucosal inflammatory disorders, including inflammatory bowel disease. PMN proinflammatory and pro-repair functions are regulated by incompletely defined signaling cascades involving kinases and phosphatases. Here, we determined how the protein tyrosine phosphatase CD45/PTPRC regulates PMN trafficking and effector functions in the gut. Pharmacologic inhibition of CD45 significantly reduced PMN colonic TEpM in vitro and in vivo and decreased intestinal PMN trafficking was observed in transgenic mice with PMN-specific deletion of Cd45 (MRP8-Cre;Cd45fl/fl). Beyond limiting TEpM, CD45 depletion impaired key antimicrobial functions, including degranulation and phagocytosis, indicating broader effects on PMN effector activity. Importantly, recovery from dextran sodium sulfate-induced colitis and biopsy-induced colonic wounding was delayed in MRP8-Cre;Cd45fl/fl mice, linking altered PMN function to defective mucosal healing. Mechanistically, CD45 depletion reduced surface expression of the \u03b22 integrin CD11b/CD18 and inactivated the Src family kinase member Lyn. Together, these data highlight an important CD45/CD11b/Lyn signaling axis that regulates PMN trafficking and effector functions in the intestine and identify CD45 as a promising target for modulating PMN function to promote mucosal tissue repair.",
+    "authors": [
+     "Jael Miranda",
+     "Dylan J. Fink",
+     "Zachary S. Wilson",
+     "Roland Hilgarth",
+     "Asma Nusrat",
+     "Charles A. Parkos",
+     "Jennifer Brazil"
+    ],
+    "journal": "JCI insight",
+    "issn": "2379-3708",
+    "volumeIssue": "11(15)",
+    "language": "eng",
+    "publicationDate": "2026-06-23",
+    "lastUpdateDate": "2026-09-13",
+    "createDate": "2026-09-13",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Leukocyte Common Antigens",
+     "Neutrophils",
+     "Mice",
+     "Intestinal Mucosa",
+     "Colitis",
+     "Colon",
+     "Transendothelial and Transepithelial Migration",
+     "Mice, Transgenic",
+     "Wound Healing",
+     "Humans",
+     "src-Family Kinases",
+     "Signal Transduction",
+     "Dextran Sulfate",
+     "Mice, Knockout",
+     "Disease Models, Animal",
+     "Mice, Inbred C57BL"
+    ],
+    "keywords": [
+     "Immunology",
+     "Inflammation",
+     "Neutrophils"
+    ],
+    "substances": [
+     "Leukocyte Common Antigens",
+     "Ptprc protein, mouse",
+     "src-Family Kinases",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_PJhju06IVi3PEihElwVjOuN0oW4",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/ibd/izy019.028",
+    "url": "https://doi.org/10.1093/ibd/izy019.028",
+    "title": "P025 CYSTATHIONINE-GAMMA-LYASE REGULATES MACROPHAGE INTERLEUKIN-10 (IL-10) PRODUCTION IN COLITIS",
+    "abstract": "Cystathionine-\u03b2-synthase (CBS) & cystathionine-\u03b3-lyase (CSE), convert homocysteine into cysteine & produce H2S, an anti-inflammatory mediator. In rodent colitis models, CBS & CSE activity is elevated and inhibition or knockout of CSE worsens colitis & decreases levels of anti-inflammatory cytokine IL-10. IL-10 KO mice develop spontaneous colitis accompanied by homocysteinemia & decreased H2S production, which are reversed by IL-10 administration. However, the cellular source of CSE-dependent IL-10 production is unknown. We hypothesize that macrophage-derived CSE is critical for IL-10 production. Human colitis & normal colon specimens were collected. CSE knockout (CSE KO) mice and wild-type (WT) controls received either 7 days of colitis-inducer DSS (2% in drinking water) or vehicle. CSE & cell-type specific markers were evaluated in human/mouse colons by immunofluorescent microscopy & flow cytometry. Peritoneal macrophages from CSE KO & WT mice (N = 6) were isolated & treated with CSE inhibitor propargyl glycine (PAG), H2S donor NaHS or vehicle. IL-10 & \u03b2-actin expression levels were determined by qRT-PCR. Confocal microscopy of colitis & normal human colon tissue localized CSE to cells of the lamina propria expressing CD45, a marker of hematopoietic cells. Colonic tissue from mice receiving either DSS or vehicle also showed CSE staining in the lamina propria co-localized with macrophage marker F4/80. Flow cytometry showed co-expression of CSE with F4/80 but not Treg marker FOXP3. Comparison of macrophages from CSE KO to WT mice revealed a 6-fold reduction of IL-10 mRNA. Further, treatment of macrophages from WT mice with PAG inhibited IL-10 expression compared to controls. Addition of NaHS did not alter CSE KO macrophage expression of IL-10. We demonstrate that in macrophages CSE & IL-10 expression are linked in an H2S-independent manner. This suggests that CSE regulates inflammation through both H2S & IL-10.",
+    "authors": [
+     "Ketan K Thanki",
+     "Romain Vill\u00e9ger",
+     "Michael E. R. Nicholls",
+     "Manjit Maskey",
+     "Edward J. Higgins",
+     "Iryna V. Pinchuk",
+     "Celia Chao",
+     "Mark R. Hellmich"
+    ],
+    "journal": "Inflammatory Bowel Diseases",
+    "issn": "1078-0998",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2018-01-18",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Colitis",
+     "Lamina propria",
+     "Cystathionine beta synthase",
+     "Molecular biology",
+     "Flow cytometry",
+     "Cytokine",
+     "Macrophage",
+     "Chemistry",
+     "Knockout mouse",
+     "Inflammation",
+     "Immunology",
+     "Biology",
+     "Pathology",
+     "Medicine",
+     "Biochemistry",
+     "Cysteine",
+     "In vitro",
+     "Epithelium",
+     "Enzyme"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   }
+  ]
+ }
+}

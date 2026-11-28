@@ -1,0 +1,76 @@
+{
+ "core": "drugcore",
+ "query": "IL10RA",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_GPb4ZzDGDRNeJo0RclXySuop3lO",
+    "chemblId": "CHEMBL3989992",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989992",
+    "name": "PEGILODECAKIN",
+    "description": "Protein drug with a maximum clinical stage of Phase 3 (across all indications), with 10 investigational indications.",
+    "synonyms": [
+     "AM-0010",
+     "AM0010",
+     "LY-3500518",
+     "LY3500518",
+     "Pegilodecakin",
+     "Pegilodecakina",
+     "Pegilodecakine"
+    ],
+    "tradeNames": [],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "IL-10 receptor agonist",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000243646",
+        "symbol": "IL10RB",
+        "name": "interleukin 10 receptor subunit beta",
+        "synonyms": [
+         "CRF2-4",
+         "CDW210B",
+         "IL-10R2",
+         "CRFB4",
+         "D21S58",
+         "D21S66",
+         "IL-10 receptor subunit beta",
+         "IL-10R subunit beta",
+         "IL-10RB",
+         "IL-10R subunit 2",
+         "CDw210b",
+         "IBD25"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000110324",
+        "symbol": "IL10RA",
+        "name": "interleukin 10 receptor subunit alpha",
+        "synonyms": [
+         "HIL-10R",
+         "CDW210A",
+         "CD210a",
+         "CD210",
+         "IL10R",
+         "IL-10 receptor subunit alpha",
+         "IL-10R subunit alpha",
+         "IL-10RA",
+         "IL-10R subunit 1",
+         "IL-10R1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

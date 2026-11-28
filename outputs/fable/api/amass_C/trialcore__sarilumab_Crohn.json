@@ -1,0 +1,1163 @@
+{
+ "core": "trialcore",
+ "query": "sarilumab Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CnJaovQe0iMSRqNQN8LAGUzrw0L",
+    "nctId": null,
+    "registryId": "JPRN-jRCT1080225069",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "briefTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "officialTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2020-08-19",
+    "primaryCompletionDate": null,
+    "completionDate": "2022-04-25",
+    "lastUpdateDate": "2026-11-11",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 152,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Takeda Pharmaceutical Company Limited",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "PwC Consulting LCC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Takeda Pharmaceutical Company Limited",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+      "name": "Takeda (Japan)",
+      "rorId": "04hjbmv12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "PwC Consulting LCC",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : Biologics for the treatment of Crohn's disease INN of investigational material : - Therapeutic category code : 239 Other agents affecting digestive organs Dosage and Administration for Investigational material : - control material(s) Generic name etc : - INN of investigational material : - Therapeutic category code : --- Other Dosage and Administration for Investigational material : -"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-205164"
+    ],
+    "primaryOutcomeMeasures": [
+     "other Proportion of patients with a digital twin match in the virtual patients' library Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation other Proportion of correct predictions across biomarkers, clinical outcomes, endoscopic images and treatment sequences dimensions Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "efficacy Changes in CDAI, CDEIS and SES-CD scores from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation CDAI, CDEIS and SES-CD scores are used to assess Crohn's disease activity, with higher scores indicating more severe disease. efficacy Proportion of patients achieving endoscopic mucosal healing at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic mucosal healing is defined as absence of ulceration. efficacy Proportion of patients achieving endoscopic response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic response is defined a >= 50% improvement from the baseline in SES-CD. efficacy Proportion of patients achieving clinical response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical response is defined as a >= 100-point decrease in CDAI score from the initiation of biologics. efficacy Proportion of patients achieving clinical remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical remission is defined as CDAI score of = efficacy Proportion of patients achieving a corticosteroids free remission at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The corticosteroids free remission is defined as the clinical remission with corticosteroid-free, though corticosteroids were used at the initiation of biologics. safety Proportion of patients switching from a biologic treatment to another one Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Proportion of patients demonstrating a complication as bowel stricture, internal penetrating disease or non-perianal surgery, notably bowel resection or stricturoplasty after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Biomarkers as serum CRP, serum albumin and fecal calprotectin: changes in concentration from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation safety Number of Participants who have One or More Adverse Events Timeframe: Up to Week 104 after a biologic treatment initiation Adverse event (AE) is defined as any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have a causal relationship with this treatment. efficacy Proportion of patients achieving endoscopic remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic remission is defined as SES-CD score of <=4."
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2ia7Hcfr9TzxFQEGr2K3V7nErW2",
+    "nctId": "NCT01118728",
+    "registryId": "NCT01118728",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01118728",
+    "url": "https://clinicaltrials.gov/study/NCT01118728",
+    "briefTitle": "Extension Study for Long Term Evaluation of SAR153191 (REGN88) in Patients With Ankylosing Spondylitis",
+    "officialTitle": "A Multicenter Uncontrolled Extension Study Evaluating the Long Term Safety and Efficacy of SAR153191 in Patients With Ankylosing Spondylitis (AS)",
+    "briefSummary": "Primary Objective:\n* To assess the long term safety of Sarilumab (SAR153191/REGN88) in participants with ankylosing spondylitis (AS)\nSecondary Objective:\n* To assess the long term efficacy of Sarilumab (SAR153191/REGN88) in participants with AS",
+    "acronym": "SUSTAIN",
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-06-30",
+    "primaryCompletionDate": "2011-12-31",
+    "completionDate": "2011-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 223,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Regeneron Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Regeneron Pharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_GxDlsKt5MmlflxWkF7hkrEz7qUF",
+       "name": "Regeneron (United States)",
+       "rorId": "02f51rf24",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Ankylosing Spondylitis"
+    ],
+    "conditionMeshTerms": [
+     "Spondylitis, Ankylosing"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Sarilumab"
+    ],
+    "interventionMeshTerms": [
+     "sarilumab"
+    ],
+    "facilityCountries": [
+     "ES",
+     "US",
+     "HU",
+     "BE",
+     "NL",
+     "CA",
+     "AU",
+     "FR",
+     "CZ",
+     "AT",
+     "LT",
+     "PL"
+    ],
+    "keywords": [],
+    "orgStudyId": "LTS11298",
+    "secondaryIds": [
+     "2010-019263-11"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Experiencing Any Treatment-emergent Adverse Event (TEAE), Serious Adverse Event (SAE) and Treatment Discontinuation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants Who Achieved 20% Response in Ankylosing Spondylitis (AS) Working Group Criteria for Response (ASAS20)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2017-06-21",
+    "whyStopped": "Lack of benefit on efficacy",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab",
+      "description": "Sarilumab 150 mg subcutaneous (SC) injection every week (or every other week in case of safety issue) for 260 weeks, or until commercially available, or until discontinuation of the project, whichever came first."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_1YSTGt2aFSJxyULxBvA9xkS7ySq",
+    "nctId": null,
+    "registryId": "ChiCTR2500108355",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=284496",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=284496",
+    "briefTitle": "Post-marketing clinical studies of Anbait\u00ae (infliximab) for ulcerative colitis in adults and children over 6 years old, adult Crohn's disease and Crohn's disease in children over 6 years old, and adult fistulous Crohn's disease",
+    "officialTitle": "Post-marketing clinical studies of Anbait\u00ae (infliximab) for ulcerative colitis in adults and children over 6 years old, adult Crohn's disease and Crohn's disease in children over 6 years old, and adult fistulous Crohn's disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-08-31",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": null,
+    "sponsorName": "The Second Affiliated Hospital of Air Force Medical University of the People's Liberation Army of China",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The Second Affiliated Hospital of Air Force Medical University of the People's Liberation Army of China",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_H0IszzqyiWky7ydwPv69hhoaH5Z",
+      "name": "Air Force Medical University",
+      "rorId": "00ms48f15",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis in adults, Ulcerative colitis in children over 6 years old, Crohn's disease in adults, Fistulizing Crohn's disease in adults, Crohn's disease in children over 6 years old,"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Ulcerative colitis in adults:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Ulcerative colitis in children over 6 years old:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Crohn's disease in adults:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Fistulizing Crohn's disease in adults:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Crohn's disease in children over 6 years old:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical response rate",
+     "Clinical remission rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse events, AE"
+    ],
+    "minAgeYears": 6,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_SrnE0QJ5oxwUol1yYOzuYhApSaA",
+    "nctId": null,
+    "registryId": "NL-OMON25212",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/25212",
+    "url": "https://onderzoekmetmensen.nl/en/trial/25212",
+    "briefTitle": "The effect of Sarilumab on periodontitis and related biomarkers in rheumatoid arthritis study",
+    "officialTitle": "Effect of Sarilumab on periodontitis and related biomarkers in rheumatoid arthritis",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2020-06-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 20,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "sanofi-genzyme",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "sanofi-genzyme",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "rheumatoid arthritis, periodontitis (PD)"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "sarilumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL8579",
+     "CMO Arnhem-Nijmegen : 2019-6031"
+    ],
+    "primaryOutcomeMeasures": [
+     "overall safety periodontal safety improvement of periodontal condition"
+    ],
+    "secondaryOutcomeMeasures": [
+     "biomarkers of periodontitis and periodontitis associated autoimmunity"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_QcKgYNk6hhcx8TpkGaLzHCkVXaH",
+    "nctId": null,
+    "registryId": "DRKS00010935",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00010935",
+    "url": "http://drks.de/search/en/trial/DRKS00010935",
+    "briefTitle": "Early Predictive parameters of Immunosuppressivetherapy in Crohn's disease (EPIC)",
+    "officialTitle": "Early Predictive parameters of Immunosuppressivetherapy in Crohn's disease (EPIC)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2010-05-01",
+    "primaryCompletionDate": null,
+    "completionDate": "2015-06-30",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 300,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AbbVie Deutschland GmbH & Co. KG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AbbVie Deutschland GmbH & Co. KG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_B4uKUWDX8VstxtKZHC5ujSLdXIc",
+      "name": "AbbVie (Germany)",
+      "rorId": "03538jp08",
+      "root": {
+       "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+       "name": "AbbVie (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease [regional enteritis]"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Group 1: Patients with a new diagnosis of active Crohn's disease: documentation of demographic data, history of Crohn's disease, previous extraintestinal manifestations, treatment with Case Report Forms for 24 months"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Proportion of patients (in %) who need immunosuppressive therapy within 24 months from enrollment with at least one of the defined major predictive parameters: - age at onset - ileocolonic disease - joint manifestations - cutaneous manifestations - steroids at first flare - no response to steroids at any flare"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Proportion of patients (in %) who are hospitalized because of their Crohn\u2019s disease within 24 months from enrollment with at least one of the above stated major predictive parameters"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_RJq9rhTsHAxD9ZDERNskZFwM8Bo",
+    "nctId": "NCT01061723",
+    "registryId": "NCT01061723",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01061723",
+    "url": "https://clinicaltrials.gov/study/NCT01061723",
+    "briefTitle": "Dose Ranging Study to Evaluate the Efficacy and Safety of SAR153191 (REGN88) in Patients With Ankylosing Spondylitis",
+    "officialTitle": "A Randomized Double Blind-placebo Controlled Dose Ranging Study to Evaluate the Efficacy and Safety of SAR153191 in Participants With Ankylosing Spondylitis (AS)",
+    "briefSummary": "Primary objective:\n\\- to evaluate the efficacy of Sarilumab in participants with Ankylosing Spondylitis (AS) using the assessment in AS working group criteria (ASAS) 20% response criteria (ASAS20)\nSecondary objectives:\n* to demonstrate that Sarilumab was effective on:\n  * assessment of higher level of response \\[ASAS 40% response criteria (ASAS40)\\]\n * partial remission\n * disease activity\n * range of motion\n * Magnetic Resonance Imaging (MRI) of the spine\n* to assess the safety and tolerability of Sarilumab in participants with AS as well as the pharmacokinetic profile of Sarilumab in participants with AS",
+    "acronym": "ALIGN",
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-02-28",
+    "primaryCompletionDate": "2011-06-30",
+    "completionDate": "2011-06-30",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 301,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Regeneron Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Regeneron Pharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_GxDlsKt5MmlflxWkF7hkrEz7qUF",
+       "name": "Regeneron (United States)",
+       "rorId": "02f51rf24",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Ankylosing Spondylitis"
+    ],
+    "conditionMeshTerms": [
+     "Spondylitis, Ankylosing"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "Sarilumab"
+    ],
+    "interventionMeshTerms": [
+     "sarilumab"
+    ],
+    "facilityCountries": [
+     "ES",
+     "US",
+     "NL",
+     "TR",
+     "DE",
+     "FR",
+     "PL",
+     "CZ",
+     "BE",
+     "HU",
+     "AT",
+     "AU",
+     "LT",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "DRI11073",
+    "secondaryIds": [
+     "2009-016068-35"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Who Achieved 20% Response According to the Assessment in Ankylosing Spondylitis (AS) Working Group Criteria for Response (ASAS20) at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in ASAS Individual Components at Week 12",
+     "Change From Baseline in Ankylosing Spondylitis Disease Activity Score (ASDAS) at Week 12",
+     "Change From Baseline in BASDAI Score at Week 12",
+     "Change From Baseline in Chest Expansion at Week 12",
+     "Change From Baseline in Hs-CRP at Week 12",
+     "Change From Baseline in Magnetic Resonance Imaging (MRI) Score of the Spine Assessed by the Berlin Modification of the AS Spine MRI-active (ASspiMRI-a) Score at Week 12",
+     "Change From Baseline in Range of Motion Assessed by the Bath AS Metrology Index (BASMI) at Week 12",
+     "Change From Baseline in Swollen Joint Index at Week 12",
+     "Percentage of Participants Who Achieved 40% Response According to the Assessment in AS Working Group Criteria for Response (ASAS40) at Week 12",
+     "Percentage of Participants Who Achieved ASAS 5/6 Improvement Criteria at Week 12",
+     "Percentage of Participants Who Achieved Partial Remission According to the Assessment in AS Working Group Criteria for Response (ASAS) at Week 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2017-08-08",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo (for sarilumab) weekly (qw) for 12 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 100 mg qw",
+      "description": "Sarilumab 100 mg SC injection qw for 12 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 100 mg q2w",
+      "description": "Sarilumab 100 mg Subcutaneous (SC) injection alternating with placebo every other week (q2w) for 12 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 150 mg q2w",
+      "description": "Sarilumab 150 mg SC injection alternating with placebo q2w for 12 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 150 mg qw",
+      "description": "Sarilumab 150 mg SC injection qw for 12 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 200 mg q2w",
+      "description": "Sarilumab 200 mg SC injection alternating with placebo q2w for 12 weeks."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_7D0ryW8EJJQh1d2uY0FHO5Lf9z5",
+    "nctId": "NCT02121210",
+    "registryId": "NCT02121210",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02121210",
+    "url": "https://clinicaltrials.gov/study/NCT02121210",
+    "briefTitle": "To Evaluate the Immunogenicity and Safety of Sarilumab Administered as Monotherapy in Patients With Rheumatoid Arthritis (RA)",
+    "officialTitle": "An Open-label, Randomized, Parallel Group Study Assessing the Immunogenicity and Safety of Sarilumab Administered as Monotherapy in Patients With Active Rheumatoid Arthritis",
+    "briefSummary": "Primary Objective:\nTo evaluate the immunogenicity of sarilumab administered as monotherapy.\nSecondary Objectives:\n* To evaluate the other safety aspects of sarilumab administered as monotherapy.\n* To assess the exposure of sarilumab administered as monotherapy.",
+    "acronym": "SARIL-RA-ONE",
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2014-06-30",
+    "primaryCompletionDate": "2015-05-31",
+    "completionDate": "2015-05-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 132,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Regeneron Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Regeneron Pharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_GxDlsKt5MmlflxWkF7hkrEz7qUF",
+       "name": "Regeneron (United States)",
+       "rorId": "02f51rf24",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "sarilumab SAR153191 (REGN88)"
+    ],
+    "interventionMeshTerms": [
+     "sarilumab"
+    ],
+    "facilityCountries": [
+     "US",
+     "HU",
+     "RU",
+     "CZ",
+     "PL",
+     "CL",
+     "EE"
+    ],
+    "keywords": [],
+    "orgStudyId": "EFC13752",
+    "secondaryIds": [
+     "U1111-1143-4344",
+     "2013-002790-22"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Incidence of Antidrug Antibodies (ADA)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Serum Sarilumab Concentration"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2017-06-20",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 150 mg q2w",
+      "description": "Sarilumab 150 mg subcutaneous (SC) injection every two weeks (q2w) for 24 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 200 mg q2w",
+      "description": "Sarilumab 200 mg SC injection q2w for 24 weeks."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_NzO3VSVlB5eAg9ZdPpcdw6hjcqv",
+    "nctId": "NCT02057250",
+    "registryId": "NCT02057250",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02057250",
+    "url": "https://clinicaltrials.gov/study/NCT02057250",
+    "briefTitle": "To Evaluate Sarilumab - SAR153191 (REGN88) - Auto-injector Device In Patients With Rheumatoid Arthritis",
+    "officialTitle": "A Multicenter, Randomized, Open-Label, Parallel-Group Usability Study Of The Sarilumab Auto-Injector Device And A Prefilled Syringe In Patients With Moderate To Severe Active Rheumatoid Arthritis Who Are Candidates For Anti-IL6R Therapy",
+    "briefSummary": "Primary Objective:\nTo collect real-use data of the sarilumab auto-injector device (AID) used by rheumatoid arthritis (RA) participants.\nSecondary Objective:\nTo compare the pharmacokinetic (PK) exposure of sarilumab administered by AID versus prefilled syringes (PFS).",
+    "acronym": "SARIL-RA-EASY",
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2014-03-31",
+    "primaryCompletionDate": "2015-02-28",
+    "completionDate": "2016-03-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 217,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Regeneron Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Regeneron Pharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_GxDlsKt5MmlflxWkF7hkrEz7qUF",
+       "name": "Regeneron (United States)",
+       "rorId": "02f51rf24",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "RA"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG",
+     "DEVICE"
+    ],
+    "interventionNames": [
+     "Hydroxychloroquine",
+     "Leflunomide",
+     "Methotrexate",
+     "Sulfasalazine",
+     "Sarilumab",
+     "Auto-Injector Device (AID)",
+     "Pre-filled Syringe (PFS)"
+    ],
+    "interventionMeshTerms": [
+     "Hydroxychloroquine",
+     "Leflunomide",
+     "Methotrexate",
+     "sarilumab",
+     "Sulfasalazine"
+    ],
+    "facilityCountries": [
+     "US",
+     "ZA",
+     "PL",
+     "MX",
+     "RU",
+     "CL"
+    ],
+    "keywords": [],
+    "orgStudyId": "MSC12665",
+    "secondaryIds": [
+     "U1111-1130-9931",
+     "2012-004339-21"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Validated AID Associated Product Technical Failures (PTFs)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Area Under the Serum Concentration Versus Time Curve Calculated Using the Trapezoidal Method During a Dose Interval (AUC[0-tau]) for Sarilumab"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2017-06-20",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 150 mg by PFS",
+      "description": "Sarilumab 150 mg SC injection q2w administered by PFS with one or a combination of non-biologic DMARD (hydroxychloroquine, methotrexate, sulfasalazine and/or Leflunomide, except for simultaneous combination use of leflunomide and methotrexate) in AID assessment phase for 12 weeks. Participants who completed 12 weeks AID assessment phase entered in open-label extension phase and received sarilumab 150 mg SC injection q2w administered by PFS with one or a combination of non-biologic DMARD for 52 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 150 mg by AID",
+      "description": "Sarilumab 150 mg subcutaneous (SC) injection every 2 weeks (q2w) administered by AID with one or a combination of non-biologic disease-modifying anti-rheumatic drug (DMARD) (hydroxychloroquine, methotrexate, sulfasalazine and/or Leflunomide, except for simultaneous combination use of leflunomide and methotrexate) in AID assessment phase for 12 weeks. Participants who completed 12 weeks AID assessment phase entered in open-label extension phase and received sarilumab 150 mg SC injection q2w administered by PFS with one or a combination of non-biologic DMARD for 52 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 200 mg by AID",
+      "description": "Sarilumab 200 mg SC injection q2w administered by AID with one or a combination of non-biologic DMARD (hydroxychloroquine, methotrexate, sulfasalazine and/or Leflunomide, except for simultaneous combination use of leflunomide and methotrexate) in AID assessment phase for 12 weeks. Participants who completed 12 weeks AID assessment phase entered in open-label extension phase and received sarilumab 150 mg SC injection q2w administered by PFS with one or a combination of non-biologic DMARD for 52 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab 200 mg by PFS",
+      "description": "Sarilumab 200 mg SC injection q2w administered by PFS with one or a combination of non-biologic DMARD (hydroxychloroquine, methotrexate, sulfasalazine and/or Leflunomide, except for simultaneous combination use of leflunomide and methotrexate) in AID assessment phase for 12 weeks. Participants who completed 12 weeks AID assessment phase entered in open-label extension phase and received sarilumab 150 mg SC injection q2w administered by PFS with one or a combination of non-biologic DMARD for 52 weeks."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_IuQZcoM2fKKIqd8p2KDaiFVtkxl",
+    "nctId": "NCT01850680",
+    "registryId": "NCT01850680",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01850680",
+    "url": "https://clinicaltrials.gov/study/NCT01850680",
+    "briefTitle": "Single Ascending Dose Study of Safety and Tolerability of Sarilumab and Methotrexate in Japanese Patients With Rheumatoid Arthritis",
+    "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Single Ascending Dose Study of the Safety and Tolerability of Subcutaneously Administered Sarilumab in Japanese Patients With Rheumatoid Arthritis Receiving Concomitant Methotrexate",
+    "briefSummary": "Primary Objective:\nTo assess the safety and tolerability of a single dose of subcutaneously administered sarilumab in Japanese patients with rheumatoid arthritis (RA) who are receiving concomitant treatment with methotrexate.\nSecondary Objective:\nTo assess the pharmacokinetic profile of a single subcutaneous (SC) dose of sarilumab in Japanese RA patients.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-04-30",
+    "primaryCompletionDate": "2013-12-31",
+    "completionDate": "2013-12-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 61,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Regeneron Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Regeneron Pharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_GxDlsKt5MmlflxWkF7hkrEz7qUF",
+       "name": "Regeneron (United States)",
+       "rorId": "02f51rf24",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "methotrexate",
+     "placebo",
+     "sarilumab SAR153191 (REGN88)",
+     "folic acid"
+    ],
+    "interventionMeshTerms": [
+     "Folic Acid",
+     "Methotrexate",
+     "sarilumab"
+    ],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": "TDU13402",
+    "secondaryIds": [
+     "U1111-1134-0048"
+    ],
+    "primaryOutcomeMeasures": [
+     "Assessment of safety parameters (adverse events, laboratory data, vital signs, and ECG)",
+     "Assessment of the occurrence of anti-sarilumab antibodies",
+     "Assessment of the titer of anti-sarilumab antibodies"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Assessment of PK parameter - area under curve (AUC)",
+     "Assessment of PK parameter - maximum concentration (Cmax)",
+     "Assessment of PK parameter - time to maximum concentration (tmax)"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab (SAR153191, REGN88) Dose 1",
+      "description": "First dose of Sarilumab in a single SC injection. Methotrexate (stable dose) and folic acid are continued as background therapy"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab (SAR153191, REGN88) Dose 4",
+      "description": "Fourth dose of Sarilumab in a single SC injection. Methotrexate (stable dose) and folic acid are continued as background therapy"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo Dose 5",
+      "description": "Placebo to match Sarilumab (SAR153191, REGN88) in a single SC injection. Methotrexate (stable dose) and folic acid are continued as background therapy"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab (SAR153191, REGN88) Dose 2",
+      "description": "Second dose of Sarilumab in a single SC injection. Methotrexate (stable dose) and folic acid are continued as background therapy"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab (SAR153191, REGN88) Dose 3",
+      "description": "Third dose of Sarilumab in a single SC injection. Methotrexate (stable dose) and folic acid are continued as background therapy"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_TUO2HF5WDQrYxncp6yxBrqyhvd6",
+    "nctId": "NCT01146652",
+    "registryId": "NCT01146652",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01146652",
+    "url": "https://clinicaltrials.gov/study/NCT01146652",
+    "briefTitle": "Long Term Evaluation of Sarilumab in Rheumatoid Arthritis Patients (SARIL-RA-EXTEND)",
+    "officialTitle": "A Multi-center, Uncontrolled Extension Study Evaluating Efficacy and Safety of SAR153191 in Patients With Active Rheumatoid Arthritis (RA)",
+    "briefSummary": "Main Study:\nPrimary Objective:\nAssess the long term safety of sarilumab in participants with rheumatoid arthritis (RA).\nSecondary Objective:\nAssess the long term efficacy of sarilumab in participants with RA.\nSub-Study:\nThis phase 3, open label sub-study was aimed to assess the usability of PFS-S when used by participants with moderate or severe RA, or their professional or non-professional healthcare providers in an unsupervised real-world situation. To mimic the real-world practice, the sub-study was incorporated into the LTS11210 study without additional visits compared to the scheduled visits in the main study. The duration of this sub-study was 12 weeks.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-06-21",
+    "primaryCompletionDate": "2020-12-31",
+    "completionDate": "2020-12-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": null,
+    "hasResults": true,
+    "enrollment": 2023,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Regeneron Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Regeneron Pharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_GxDlsKt5MmlflxWkF7hkrEz7qUF",
+       "name": "Regeneron (United States)",
+       "rorId": "02f51rf24",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "SAR153191 (REGN88)"
+    ],
+    "interventionMeshTerms": [
+     "sarilumab"
+    ],
+    "facilityCountries": [
+     "ES",
+     "US",
+     "NL",
+     "KR",
+     "DE",
+     "TH",
+     "CO",
+     "PL",
+     "RO",
+     "HU",
+     "AR",
+     "AU",
+     "ZA",
+     "PH",
+     "MX",
+     "NZ",
+     "EC",
+     "BR",
+     "UA",
+     "GB",
+     "TR",
+     "IT",
+     "AT",
+     "GT",
+     "IL",
+     "FI",
+     "GR",
+     "MY",
+     "LT",
+     "RU",
+     "BE",
+     "CZ",
+     "PE",
+     "PT",
+     "BY",
+     "CA",
+     "CL",
+     "TW",
+     "EE",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": "LTS11210",
+    "secondaryIds": [
+     "2010-019262-86"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Treatment-Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+     "Sub-study: Number of Failed Drug Deliveries Associated With Pre-filled Syringe With Safety System",
+     "Sub-study: Number of Participants Reported Product Technical Complaints (PTC), Product Technical Failures (PTF) and/or Failed Drug Deliveries (FDD) With Pre-filled Syringe With Safety System",
+     "Sub-study: Number of Product Technical Complaints - Product Technical Failures With Pre-filled Syringe With Safety System",
+     "Sub-study: Number of Product Technical Complaints With Pre-filled Syringe With Safety System"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in DAS28-CRP Score at Weeks 0, 4, 8, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240, 264, 288, 312, 336, 360, 384, 408, 432, 456, 480, 504 and 516 of LTS11210",
+     "Change From Baseline in Functional Assessment of Chronic Illness Therapy Fatigue (FACIT-fatigue) Total Score at Week 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210-Participants From EFC11072, ACT11575 and EFC10832 Only",
+     "Change From Baseline in Health Assessment Questionnaire-Disability Index (HAQ-DI) Scores at Week 0, 4, 8, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210",
+     "Change From Baseline in Participant Global Assessment of Disease Activity Visual Analogue Scale Score at Week 0, 4, 8, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240, 264, 288, 312, 336, 360, 384, 408, 432, 456, 480, 504 and 516 of LTS11210",
+     "Change From Baseline in Participant's Assessment of Pain Visual Analogue Scale Score at Week 0, 4, 8, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240, and 264 of LTS11210",
+     "Change From Baseline in Physician's Global Assessments of Disease Activity Visual Analogue Scale (VAS) Score at Week 0, 4, 8, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240, and 264 of LTS11210",
+     "Change From Baseline in Short Form 36 (SF-36; Version 2) Mental Component Summary Score at Week 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210 - Participants From EFC11072, ACT11575 and EFC10832 Only",
+     "Change From Baseline in Short Form 36 (SF-36; Version 2) Physical Component Summary (PCS) Score at Week 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210 - Participants From EFC11072, ACT11575 and EFC10832 Only",
+     "Change From Baseline in Sleep Visual Analogue Scale Score at Week 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210 - Participants From EFC11072, and ACT11575 Only",
+     "Change From Baseline in Swollen Joint Count (SJC) at Week 0, 4, 8, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240, 264, 288, 312, 336, 360, 384, 408, 432, 456, 480, 504 and 516 of LTS11210",
+     "Change From Baseline in Tender Joint Count (TJC) at Week 0, 4, 8, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240, 264, 288, 312, 336, 360, 384, 408, 432, 456, 480, 504 and 516 of LTS11210",
+     "Change From Baseline in Van Der Heijde Modified Total Sharp Score (mTSS) at Week 0 and Week 48 of LTS11210: Campaign 1 X-ray Data - Participants From EFC11072 Part B",
+     "Change From Baseline in Van Der Heijde Modified Total Sharp Score (mTSS) at Week 48 and Week 96 of LTS11210: Campaign 2 X-ray Data - Participants From EFC11072 Part B",
+     "Change From Baseline in Van Der Heijde Modified Total Sharp Score (mTSS) at Week 96, Week 144 and Week 192 of LTS11210: Campaign 3 X-ray Data - Participants From EFC11072 Part B",
+     "Change From Baseline in WPS-RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210: Arthritis Interference With Household Work Productivity - Participants From EFC10832 Only",
+     "Change From Baseline in WPS-RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210: Arthritis Interference With Work Productivity - Participants From EFC10832 Only",
+     "Change From Baseline in WPS-RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210: Days With Family/Social/Leisure Activities Missed Due to Arthritis - Participants From EFC10832 Only",
+     "Change From Baseline in WPS-RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210: Days With Household Work Productivity Reduced by >=50% Due to Arthritis - Participants From EFC10832 Only",
+     "Change From Baseline in WPS-RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210: Days With Outside Help Hired Due to Arthritis- Participants From EFC10832 Only",
+     "Change From Baseline in WPS-RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210: Days With Work Productivity Reduced by >=50% Due to Arthritis - Participants From EFC10832 Only",
+     "Change From Baseline in WPS-RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210: House Work Days Missed Due to Arthritis - Participants From EFC10832 Only",
+     "Change From Baseline in Work Productivity Survey - Rheumatoid Arthritis (WPS-RA) at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210: Work Days Missed Due to Arthritis - Participants From EFC10832 Only",
+     "Change From Baseline in Work Productivity and Activity Impairment (WPAI): Percent Work Time Missed Due to RA at Week 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210 - Participants From EFC11072 and ACT11575 Only",
+     "Change From Baseline in Work Productivity and Activity Impairment: Percent Activity Impairment Due to RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210 - Participants From EFC11072, and ACT11575 Only",
+     "Change From Baseline in Work Productivity and Activity Impairment: Percent Impairment While Working Due to RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210 - Participants From EFC11072, and ACT11575 Only",
+     "Change From Baseline in Work Productivity and Activity Impairment: Percent Overall Work Impairment Due to RA at Weeks 0, 12, 24, 36, 48, 60, 72, 84, 96, 120, 144, 168, 192, 216, 240 and 264 of LTS11210 - Participants From EFC11072, and ACT11575 Only",
+     "Percentage of Participants Achieving American College of Rheumatology 20 (ACR20) Response",
+     "Percentage of Participants Achieving American College of Rheumatology 50 (ACR50) Response",
+     "Percentage of Participants Achieving American College of Rheumatology 70 (ACR70) Response",
+     "Percentage of Participants Achieving Good Response, Moderate Response or Non-response Using the European League Against Rheumatism (EULAR) Response Criteria",
+     "Percentage of Participants With Disease Activity Score for 28 Joints (DAS28) Remission",
+     "Percentage of Participants With no Radiographic Progression of the Van Der Heijde Modified Total Sharp Score at Week 0 and 48 of LTS11210: Campaign 1 X-ray Data - Participants From EFC11072 Part B",
+     "Percentage of Participants With no Radiographic Progression of the Van Der Heijde Modified Total Sharp Score at Week 48 and Week 96 of LTS11210: Campaign 2 X-ray Data - Participants From EFC11072 Part B",
+     "Percentage of Participants With no Radiographic Progression of the Van Der Heijde Modified Total Sharp Score at Week 96, 144 and 192 of LTS11210: Campaign 3 X-ray Data - Participants From EFC11072 Part B",
+     "Sub-study: Number of Participants Who Reported Adverse Events Related to Pre-filled Syringe With Safety System"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2022-01-24",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab + Disease Modifying Anti-Rheumatic Drugs (DMARD)",
+      "description": "Participants who completed any of initial studies:Part A or B of EFC11072, ACT11575, EFC10832 or SFY13370 were enrolled in LTS11210 and received sarilumab 150 milligrams (mg) subcutaneously (SC) once weekly (qw). Dose could be reduced to 150 mg every 2 weeks (q2w) due to neutropenia, thrombocytopenia or increase in liver enzymes (alanine aminotransferase \\[ALT\\]). After dose regimens selection for Phase 3 studies (150 mg q2w and 200 mg q2w), participants already receiving 150 mg qw were switched to sarilumab 200 mg q2w. Treatment duration per participant was at least 264 weeks from first study drug administration in LTS11210. Participants continued to be treated beyond 264 weeks until sarilumab was commercially available in their respective countries or until 2020, at the latest (maximum duration: 523 weeks). Participants who were already taking concomitant non-biologic DMARDs in initial study continued stable dose of one or combination of conventional synthetic DMARDs they were taking."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sarilumab monotherapy",
+      "description": "Participants who completed study EFC13752 were enrolled in LTS11210 and received sarilumab 200 mg q2w. Dose could be reduced to 150 mg q2w due to neutropenia, thrombocytopenia or increase in liver enzymes (ALT). Treatment duration per participant was at least 264 weeks from first study drug administration in LTS11210. Participants continued to be treated beyond 264 weeks until sarilumab was commercially available in their respective countries or until 2020, at the latest (maximum duration: 523 weeks)."
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

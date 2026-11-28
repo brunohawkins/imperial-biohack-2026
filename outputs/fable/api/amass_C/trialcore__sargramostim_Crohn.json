@@ -1,0 +1,1064 @@
+{
+ "core": "trialcore",
+ "query": "sargramostim Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_DMIKCZyDuUlgusxCwnAhBayVa7Y",
+    "nctId": "NCT00329537",
+    "registryId": "NCT00329537",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00329537",
+    "url": "https://clinicaltrials.gov/study/NCT00329537",
+    "briefTitle": "Study of Sargramostim in Moderately to Severely Active Crohn's Disease",
+    "officialTitle": "Open-Label Phase 1 Study to Assess the Tolerability, Pharmacokinetics and Safety of 2 and 6 \u00b5g/kg Sargramostim (SH L 04023) Administered Subcutaneously Once Daily for 4 Weeks, and Randomized, Double-Blind, Placebo-Controlled Phase 2 Study to Assess the Efficacy and Safety of 6 \u00b5g/kg Sargramostim (SH L 04023) Administered Subcutaneously Once Daily for 8 Weeks in Patients With Active Crohn's Disease (Sargramostim Phase 1/2 Study)",
+    "briefSummary": "The purpose of this study is to assess the tolerability, pharmacokinetics and safety of 2 and 6 micro g/kg/day sargramostim administered subcutaneously once daily for 4 weeks, and to assess the efficacy and safety of 6 micro g/kg/day sargramostim administered subcutaneously once daily for 8 weeks in comparison with placebo, in patients with moderately to severely active Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-06-30",
+    "primaryCompletionDate": "2007-05-31",
+    "completionDate": "2007-05-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 11,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genzyme, a Sanofi Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genzyme, a Sanofi Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "Sargramostim (Leukine)"
+    ],
+    "interventionMeshTerms": [
+     "sargramostim"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "CDAI",
+     "Crohn's Disease",
+     "Moderately to severely active Crohn's Disease",
+     "Sargramostim"
+    ],
+    "orgStudyId": "309240",
+    "secondaryIds": [
+     "91510"
+    ],
+    "primaryOutcomeMeasures": [
+     "CDAI [Crohn's Disease Active Index] improvements"
+    ],
+    "secondaryOutcomeMeasures": [
+     "PGI-C [Patient global impression of change])",
+     "PRO [Patient-reported outcome] variables (QOL [Quality of life]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 1",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Arm 2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_N9PcCggwBZC4Ver5pPU7mzWtDFb",
+    "nctId": "NCT00206713",
+    "registryId": "NCT00206713",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00206713",
+    "url": "https://clinicaltrials.gov/study/NCT00206713",
+    "briefTitle": "Efficacy Study of Sargramostim in the Retreatment of Patients Who Have Crohn's Disease Who Have Previously Responded to Treatment With Sargramostim",
+    "officialTitle": "Phase 3 Randomized, Double-Blind, Placebo-Controlled Multicenter Retreatment Study of Sargramostim (Leukine\u00ae) in Patients With Active Crohn's Disease and Prior Treatment Response to Sargramostim",
+    "briefSummary": "The purpose of this study is to evaluate whether treatment with Leukine in patients with Crohn's disease who have previously responded to Leukine can be helped again, once they have relapsed.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2004-07-31",
+    "primaryCompletionDate": "2006-10-31",
+    "completionDate": "2006-10-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 264,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genzyme, a Sanofi Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genzyme, a Sanofi Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Sargramostim (Leukine)",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "sargramostim"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Crohn Disease"
+    ],
+    "orgStudyId": "308180",
+    "secondaryIds": [
+     "91404",
+     "Novel 3"
+    ],
+    "primaryOutcomeMeasures": [
+     "Proportion of patients achieving clinical response or remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Proportion of patients achieving clinical response or remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 1",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Arm 2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_8uZAf4QEYC71TLJgiOcR4hZi5OM",
+    "nctId": "NCT00206700",
+    "registryId": "NCT00206700",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00206700",
+    "url": "https://clinicaltrials.gov/study/NCT00206700",
+    "briefTitle": "Open-label Trial of Leukine in Active Crohn's Disease",
+    "officialTitle": "Open-label Trial of Leukine\u00ae (Sargramostim), A Recombinant Human Granulocyte-Macrophage Colony Stimulating Factor (GM-CSF), in Active Crohn's Disease",
+    "briefSummary": "The purpose of this study is to establish a safety profile sargramostim administered in 8 week cycles to adult patients with active Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2003-02-28",
+    "primaryCompletionDate": "2006-12-31",
+    "completionDate": "2006-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 378,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genzyme, a Sanofi Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genzyme, a Sanofi Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Sargramostim (Leukine)"
+    ],
+    "interventionMeshTerms": [
+     "sargramostim"
+    ],
+    "facilityCountries": [
+     "AU",
+     "US",
+     "NZ",
+     "CH",
+     "GB",
+     "AR",
+     "BR",
+     "UA",
+     "CA",
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "NCT00185471",
+    "secondaryIds": [
+     "307340",
+     "91274",
+     "Novel 5"
+    ],
+    "primaryOutcomeMeasures": [
+     "To establish a safety profile for long-term, repeated cycles of sargramostim administered to subjects with Crohn's disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Crohn's disease activity",
+     "Duration of clinical remission and time to disease flare",
+     "Patient compliance"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 1",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_8jOA6xDHKpEqcMikYOpOgqbCPjy",
+    "nctId": "NCT00206661",
+    "registryId": "NCT00206661",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00206661",
+    "url": "https://clinicaltrials.gov/study/NCT00206661",
+    "briefTitle": "Safety and Efficacy Study in the Treatment of Pediatric Crohn's Disease",
+    "officialTitle": "Phase 1/2 Safety, Pharmacokinetic, and Pharmacodynamic Study of Sargramostim (Leukine\u00ae) in Pediatric Patients With Active Crohn's Disease, With One-year Surveillance and Retreatment Extension",
+    "briefSummary": "The purpose of this study is to observe pediatric Crohn's Disease response to sargramostim in patients with or without steroid therapy at two possible dosage levels.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2004-12-31",
+    "primaryCompletionDate": "2006-12-31",
+    "completionDate": "2006-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 22,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genzyme, a Sanofi Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genzyme, a Sanofi Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Sargramostim (Leukine)",
+     "Sargramostim (Leukine)"
+    ],
+    "interventionMeshTerms": [
+     "sargramostim"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Crohn Disease"
+    ],
+    "orgStudyId": "308001",
+    "secondaryIds": [
+     "91409",
+     "Novel 6"
+    ],
+    "primaryOutcomeMeasures": [
+     "Characterize the safety profile of sargramostim treatment with concomitant corticosteroid induction therapy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Characterize the pharmacokinetic, pharmacodynamics properties of sargramostim treatment with concomitant corticosteroid induction therapy",
+     "Evaluate the efficacy of sargramostim treatment with concomitant corticosteroids as measured by the Pediatric Crohn's Disease Activity Index (PCDAI), Physician's Global Assessment (PGA), and IMPACT-III Questionnaire"
+    ],
+    "minAgeYears": 6,
+    "maxAgeYears": 16,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 1",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ZEec9lrHTRFoRanv24qXPDAJa1j",
+    "nctId": "NCT00206674",
+    "registryId": "NCT00206674",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00206674",
+    "url": "https://clinicaltrials.gov/study/NCT00206674",
+    "briefTitle": "Efficacy (Induction of Response/Remission) and Safety Study in Patients With Moderate to Severe Crohn's Disease",
+    "officialTitle": "Phase 3 Randomized, Double-Blind, Placebo Controlled Induction Study of Sargramostim (Leukine\u00ae) in Patients With Active Crohn's Disease",
+    "briefSummary": "The purpose of this study is to evaluate if Leukine can induce clinical response or remission in patients with Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2004-09-30",
+    "primaryCompletionDate": "2006-06-30",
+    "completionDate": "2006-06-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 286,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genzyme, a Sanofi Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genzyme, a Sanofi Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Sargramostim (Leukine)",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "sargramostim"
+    ],
+    "facilityCountries": [
+     "AU",
+     "CH",
+     "GB",
+     "AR",
+     "NZ",
+     "BR",
+     "UA",
+     "CA",
+     "RU"
+    ],
+    "keywords": [
+     "Morbus Crohn",
+     "Phase III",
+     "Placebo Controlled",
+     "Sargramostim"
+    ],
+    "orgStudyId": "NCT00185497",
+    "secondaryIds": [
+     "308380",
+     "91405",
+     "Novel 4"
+    ],
+    "primaryOutcomeMeasures": [
+     "Induction of clinical response and/or remission as defined by decrease in CDAI score"
+    ],
+    "secondaryOutcomeMeasures": [
+     "QoL (different methods)",
+     "Safety Profile ( Adverse Event, Serious Adverse Event collection, laboratories especially AB test etc.)",
+     "Time and duration to response/remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 1",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Arm 2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_P95CJEY4tZwModG3xwC0VbGDQ1X",
+    "nctId": "NCT00295165",
+    "registryId": "NCT00295165",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00295165",
+    "url": "https://clinicaltrials.gov/study/NCT00295165",
+    "briefTitle": "Efficacy (Induction of Response/Remission) and Safety Study in Patients With Moderate to Severe Crohn's Disease",
+    "officialTitle": "Randomized, Double-Blind, Placebo-Controlled, Phase 3 Induction Study to Assess the Efficacy and Safety of 6\u00b5g Sargramostim (Leukine) Administered Subcutaneously Once Daily for 8 Weeks in Patients With Active Crohn's Disease",
+    "briefSummary": "The purpose of this study is to evaluate if Leukine can induce clinical response or remission in patients with Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-01-31",
+    "primaryCompletionDate": "2006-10-31",
+    "completionDate": "2006-10-31",
+    "lastUpdateDate": "2026-10-30",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 33,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genzyme, a Sanofi Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genzyme, a Sanofi Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "Sargramostim (Leukine)"
+    ],
+    "interventionMeshTerms": [
+     "sargramostim"
+    ],
+    "facilityCountries": [
+     "CA",
+     "AU",
+     "US",
+     "NZ",
+     "BR",
+     "RO",
+     "ZA",
+     "UA",
+     "IL",
+     "RU",
+     "BG"
+    ],
+    "keywords": [],
+    "orgStudyId": "NCT00295321",
+    "secondaryIds": [
+     "310187",
+     "91494",
+     "NOVEL8"
+    ],
+    "primaryOutcomeMeasures": [
+     "To induce clinical remission and/or clinical response following 8 weeks of treatment"
+    ],
+    "secondaryOutcomeMeasures": [
+     "To assess quality of life (QoL)",
+     "To assess the safety profile of sargramostim (including development of antibodies against sargramostim)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 1",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Arm 2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_UAf4UTLCTMsGfHddCBqpN5gKy55",
+    "nctId": "NCT00206596",
+    "registryId": "NCT00206596",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00206596",
+    "url": "https://clinicaltrials.gov/study/NCT00206596",
+    "briefTitle": "Study in Patients With Crohn's Disease Who Are Steroid Dependent, Despite Previous Unsuccessful Attempts to Reduce Steroids Due to Worsening of Crohn's Disease",
+    "officialTitle": "Randomized, Stratified, Double-Blind, Placebo-Controlled Phase 2 Study of Steroid-Sparing Properties of Sargramostim (Leukine) Therapy in Patients With Cortico-Dependent Crohn's Disease",
+    "briefSummary": "The purpose of this study is to evaluate the effectiveness of Leukine to decrease the need for steroid treatment for Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2003-07-31",
+    "primaryCompletionDate": "2005-10-31",
+    "completionDate": "2005-10-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 127,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genzyme, a Sanofi Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genzyme, a Sanofi Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "Sargramostim (Leukine)"
+    ],
+    "interventionMeshTerms": [
+     "sargramostim"
+    ],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "307501",
+    "secondaryIds": [
+     "91282",
+     "Novel 2"
+    ],
+    "primaryOutcomeMeasures": [
+     "Corticosteroid-free remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Quality of Life using Inflammatory Bowel Disease Questionaire, SF 36 and EuroQol-derived visual scale (VAS)",
+     "Steroid-free remission or response to treatment as defined by the protocol"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 1",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Arm 2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_OY5j8zTHAOnMP6N6QTj5gfnUyWo",
+    "nctId": "NCT05366283",
+    "registryId": "NCT05366283",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05366283",
+    "url": "https://clinicaltrials.gov/study/NCT05366283",
+    "briefTitle": "Study to Evaluate Pharmacokinetics, Pharmacodynamics, and Safety of Sargramostim Administered Subcutaneously, Intravenously, or by Inhalation",
+    "officialTitle": "Single Ascending Dose and Repeat Dose Study to Evaluate Pharmacokinetics, Pharmacodynamics, and Safety of Sargramostim Administered Subcutaneously, by Intravenous Infusion, or by Inhalation in Healthy Adult Subjects",
+    "briefSummary": "This single center, single ascending dose (SAD) and repeat dose study in healthy adults comprises 2 parts. Part 1 will consist of 6 SAD cohorts, in which different dose levels of sargramostim will be given by intravenous (IV) infusion, subcutaneous (SC) injection, or inhalation (IH) administration. Part 2 will consist of 1 repeat dose cohort in which sargramostim will begiven by SC administration.\nBlood samples for PK assessment will be collected before and over 24 hours after each study drug administration. Blood samples for PD assessment will be collected before and up to 14 days after drug administration in Part 1, as well as before the first and up to 14 days after the second drug administration in Part 2. Safety and tolerability will be assessed throughout the study. For Cohort 5 of Part 1 only, 3 subjects will provide a CSF sample for PK assessmen tonce after SC drug administration.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-04-13",
+    "primaryCompletionDate": "2022-05-27",
+    "completionDate": "2022-06-16",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 42,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Partner Therapeutics, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Partner Therapeutics, Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Drug Effects on Physiology",
+     "Drug Kinetics"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "sargramostim"
+    ],
+    "interventionMeshTerms": [
+     "Colony-Stimulating Factors",
+     "sargramostim"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "PTX-001-005",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "AUC from time 0 to 24 hours/infinity",
+     "AUC from time 0 to infinity",
+     "Area under the concentration-time curve (AUC) from time 0 to 24 hours",
+     "Clearance",
+     "Elimination half-life",
+     "Steady state volume of distribution (IV administration only)",
+     "maximum concentration",
+     "time to maximum"
+    ],
+    "secondaryOutcomeMeasures": [
+     "CD14/CD16/human leukocyte antigen-DR isotype (HLA-DR) absolute cell count",
+     "Number of subjects with adverse events in Part 1",
+     "Number of subjects with adverse events in Part 2",
+     "Ratio of T-regulatory cells to T-effector cells in the blood."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 3 (Part 1)",
+      "description": "Single dose of 125 mcg sargramostim SC"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 2 (Part 1)",
+      "description": "Single dose of 25 mcg sargramostim SC"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 6 (Part 1)",
+      "description": "Single dose of 250 mcg sargramostim IH"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 4 (Part 1)",
+      "description": "Single dose of 250 mcg sargramostim SC"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 1 (Part 1)",
+      "description": "Single dose of 250 microgram (mcg) sargramostim IV over 2 hours"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 5 (Part 1)",
+      "description": "Single dose of 500 mcg sargramostim SC"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 7 (Part 2)",
+      "description": "Two doses of 500 mg sargramostim SC, weekly"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

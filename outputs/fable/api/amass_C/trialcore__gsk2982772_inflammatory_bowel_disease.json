@@ -1,0 +1,1476 @@
+{
+ "core": "trialcore",
+ "query": "gsk2982772 inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_RBJnZmUSZpUxER13gRUEPbGFfoV",
+    "nctId": "NCT02302404",
+    "registryId": "NCT02302404",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02302404",
+    "url": "https://clinicaltrials.gov/study/NCT02302404",
+    "briefTitle": "A Safety and Tolerability Study of GSK2982772, in Single (in Both Fed and Fasted States) and Repeat Oral Doses in Healthy Male Subjects",
+    "officialTitle": "A Single-centre, Randomized, Double-blind (Sponsor Unblinded), Placebo-controlled Two-part Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of GSK2982772, in Single (in Both Fed and Fasted States) and Repeat Oral Doses in Healthy Male Subjects",
+    "briefSummary": "This study is the first administration of GSK2982772 in humans. The study will evaluate the safety, tolerability, pharmacokinetics (PK), and exploratory pharmacodynamics (PD) of single and repeat oral doses of up to 14 days with GSK2982772 in healthy male subjects.\nThis study is planned to include approximately 52 subjects and will consist of 2 parts: Part A - single ascending dose, randomized, placebo controlled, 4 way crossover. In addition to the crossover treatment periods, up to 8 subjects in cohort 2 will participate in an additional treatment period and receive GSK2982772 with a high-fat meal. Part B - repeat dose, randomized, placebo controlled, sequential-group. In both cohorts of Part A (Cohorts 1 and 2), subjects will be randomized equally (1:1:1:1) to one of 4 treatment sequences. Within each period, allocation of active to placebo treatment will be 3:1.\nIn all cohorts in Part B (Cohorts 3, 4 and 5) subjects will be randomized to GSK2982772 or placebo in a 3:1 ratio. If required, subjects in the additional cohorts in Part A (Cohort 6) and Part B (Cohort 7) will be randomized to GSK2982772 or placebo in a 1:1:1:1 and 3:1 ratio, respectively. The study duration, including screening and follow-up, is not expected to exceed 105 days for any subject in the study.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-01-06",
+    "primaryCompletionDate": "2016-03-05",
+    "completionDate": "2016-03-05",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 79,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Clinical Unit at Cambridge (Addenbrooks)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Clinical Unit at Cambridge (Addenbrooks)",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GSK2982772 solution",
+     "Placebo solution",
+     "GSK2982772 capsule",
+     "Placebo capsule"
+    ],
+    "interventionMeshTerms": [
+     "GSK2982772"
+    ],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [
+     "FTIH",
+     "GSK2982772",
+     "pharmacodynamics",
+     "pharmacokinetics",
+     "Repeat dose",
+     "safety",
+     "tolerability"
+    ],
+    "orgStudyId": "200975",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change in laboratory values after single (fed and fasted) and repeat doses of GSK2982772",
+     "Change in vital signs after single (fed and fasted) and repeat doses of GSK2982772",
+     "Electrocardiogram (ECG) assessment after single (fed and fasted) and repeat doses of GSK2982772",
+     "Safety and tolerability of GSK2982772 as assessed by clinical monitoring and reporting of adverse events (AE) and serious adverse events (SAE)",
+     "Summary of physical examinations after single (fed and fasted) and repeat doses of GSK2982772"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Composite of derived Pharmacokinetic (PK) parameters of GSK2982772 measured by AUC (0-t), AUC (0-infinity), Cmax, Tmax and t1/2,following single (fed and fasted) doses",
+     "Composite of derived blood PK parameters of GSK2982772 measured by AUC (0-t), AUC (0-infinity), AUC (0-tau), Cmax, Tmax and t1/2,following repeat doses",
+     "Estimation of accumulation ratio (Ro) of GSK2982772 following single and repeat doses",
+     "Ex-vivo GSK2982772 blood:plasma concentration ratio over a range of concentrations and % blood cell association.",
+     "Ratio of Plasma 4beta-hydroxycholesterol to cholesterol during pre-treatment and following repeat dosing of GSK2982772"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "MALE",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "CROSSOVER",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 1: GSK2982772 Single Ascending Dose (Part A) (0.1-10mg)",
+      "description": "Eight subjects will be randomized equally (1:1:1:1) to one of the 4 placebo-controlled dose sequences with 2 subjects in each sequence and each subject having four dose periods (3 active dose of GSK2982772 + 1 placebo dose). The subjects will fast overnight from Day -1 to Day 1 of the treatment period. Two of the 8 subjects will be randomized to the dosing on Day 1 as sentinel dosing. Assuming adequate safety in the judgment of the Principal Investigator (e.g., vital signs, ECGs, and adverse events) through approximately 24 hours; the remaining 6 subjects may be randomized to dosing on the following day. Subjects will receive single planned doses of GSK2982772 as 0.1, 0.5, 2.5, and 10mg. A sequential design will be used including approximately weekly dose escalations while allowing for a sufficient washout period. The proposed doses may be adjusted based on emerging safety and PK"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 2: GSK2982772 Single Ascending Dose (Part A) (40-240mg)",
+      "description": "Eight subjects will be randomized equally to one of the 4 placebo-controlled dose sequences with 2 subjects in each sequence and each subject having 4 dose periods (3 active dose of GSK2982772 +1 placebo dose). The subjects will fast overnight from Day -1 to Day 1 of the treatment period. Two of the 8 subjects will be randomized to the dosing on Day 1 as sentinel dosing. Assuming adequate safety in the judgment of the Principal Investigator (e.g., vital signs, ECGs, and adverse events) through 24 hours; the remaining 6 subjects may be randomized to dosing on the following day. Subjects will receive single planned doses of GSK2982772 as 40, 100, 180, and 240 mg. A sequential design with weekly dose escalations and sufficient washout period will be used. The proposed doses may be adjusted based on emerging safety and PK. After the completion of the fasted treatment periods, subjects will receive a high fat meal within 30 minutes of dosing with GSK2982772 during a final treatment period."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 6: GSK2982772 Single Ascending Dose (Part A)",
+      "description": "This additional cohort in Part A of the study will only be conducted to allow for evaluation of additional dose levels or repeated evaluation of a dose level already studied. Doses will be selected based on the safety, tolerability, and PK data from Part A and/or previous Part B cohorts. Eight subjects will be randomized equally (1:1:1:1) to one of the 4 placebo-controlled dose sequences with 2 subjects in each sequence and each subject having four dose periods (3 active dose of GSK2982772 + 1 placebo dose). The selection of appropriate daily doses will be performed upon consideration of available safety and tolerability and PK data from Part A and/or any preceding repeat dose cohorts in Part B."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 7: GSK2982772 Repeat Dose (Part B)",
+      "description": "This additional cohort in Part B of the study will only be conducted to allow for evaluation of additional dose levels or repeated evaluation of a dose level already studied Doses will be selected based on the safety, tolerability, and PK data from Part A and/or previous Part B cohorts. Twelve subjects will be randomized to repeat doses of GSK2982772 or placebo in a 3:1 ratio. The selection of appropriate daily doses will be performed upon consideration of available safety and tolerability and PK data from Part A and/or any preceding repeat dose cohorts in Part B."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 4: GSK2982772 Repeat Dose (Part B)",
+      "description": "Twelve subjects will be randomized to repeat doses of GSK2982772 or placebo in a 3:1 ratio. The subjects will fast overnight from Day -1 to Day 1 and overnight from Day 13 to Day 14. The selection of appropriate daily doses will be performed upon consideration of available safety and tolerability and PK data from Part A and/or any preceding repeat dose cohorts in Part B. Once-daily dosing is planned, but twice-daily dosing may be considered based upon the exposure observed in Part A or any preceding repeat dose cohorts in Part B"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 5: GSK2982772 Repeat Dose (Part B)",
+      "description": "Twelve subjects will be randomized to repeat doses of GSK2982772 or placebo in a 3:1 ratio. The subjects will fast overnight from Day -1 to Day 1 and overnight from Day 13 to Day 14. The selection of appropriate daily doses will be performed upon consideration of available safety and tolerability and PK data from Part A and/or any preceding repeat dose cohorts in Part B. Once-daily dosing is planned, but twice-daily dosing may be considered based upon the exposure observed in the Part A or any preceding repeat dose cohorts in Part B."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 3: GSK2982772 Repeat Dose (Part B)",
+      "description": "Twelve subjects will be randomized to repeat doses of GSK2982772 or placebo in a 3:1 ratio. The subjects will fast overnight from Day -1 to Day 1 and overnight from Day 13 to Day 14. The selection of appropriate daily doses will be performed upon consideration of available safety and tolerability and PK data from Part A. Once-daily dosing is planned, but twice-daily dosing may be considered based upon the exposure observed in the Part A data"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_V6Xk69smHWxM1bZ7fOSsmOQpyG5",
+    "nctId": "NCT02903966",
+    "registryId": "NCT02903966",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02903966",
+    "url": "https://clinicaltrials.gov/study/NCT02903966",
+    "briefTitle": "GSK2982772 Study in Subjects With Ulcerative Colitis",
+    "officialTitle": "A Multicentre, Randomised, Double-blind (Sponsor Unblinded), Placebo-controlled Study With Open Label Extension to Investigate the Safety and Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of GSK2982772 in Subjects With Active Ulcerative Colitis",
+    "briefSummary": "This study is the first experience with GSK2982772, a receptor-interacting protein-1 (RIP1) kinase inhibitor, in subjects with active ulcerative colitis (UC). The primary objective will be to investigate the safety and tolerability of repeat oral doses of GSK2982772 60 mg or placebo three times daily for 42 days (Part A) followed by open label with GSK298772 60 mg three times daily for 42 days (Part B). In addition to pharmacokinetics (PK), a number of experimental and clinical endpoints will be employed to obtain information on the pharmacodynamics (PD), and preliminary efficacy in subjects with active UC. Although no formal hypothesis will be tested, these endpoints will enable a broader understanding of the mechanism of action and potential for clinical efficacy of GSK2982772 in UC. Within 30 Days of screening visit, subjects will be randomized to receive either GSK2982772 60 mg or placebo orally three times daily for 42 Days (6 weeks) in a 2:1 ratio in Part A study. Subjects who complete the Part A study will move to open label Part B study to receive GSK2982772 60 mg three times daily for an additional 42 Days (6 weeks). After the open label (Part B) treatment period, subjects will enter the Follow-up period which lasts for 28 Days (+/- 3 Days) post the last administration of study medication. The total duration of participation in the study will be approximately 20 Weeks from screening to the last study visit.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-11-15",
+    "primaryCompletionDate": "2019-06-17",
+    "completionDate": "2019-06-17",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 36,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GSK2982772",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "GSK2982772"
+    ],
+    "facilityCountries": [
+     "NL",
+     "GB",
+     "US",
+     "RU",
+     "PL",
+     "SE",
+     "DE"
+    ],
+    "keywords": [
+     "GSK2982772",
+     "Pharmacodynamics",
+     "Pharmacokinetics",
+     "RIP1 kinase inhibitor",
+     "Safety",
+     "Tolerability",
+     "Ulcerative colitis"
+    ],
+    "orgStudyId": "202152",
+    "secondaryIds": [
+     "2016-001833-29"
+    ],
+    "primaryOutcomeMeasures": [
+     "Part A: Number of Participants With Common (>=5%) Non-serious Adverse Events (Non-SAEs) and Any Serious Adverse Events (SAEs)",
+     "Part A: Number of Participants With Worst Case Abnormal Blood Pressure Results by PCI Criteria",
+     "Part A: Number of Participants With Worst Case Abnormal Clinical Chemistry Parameters by Potential Clinical Importance (PCI) Criteria",
+     "Part A: Number of Participants With Worst Case Abnormal Heart Rate (HR) Results by PCI Criteria",
+     "Part A: Number of Participants With Worst Case Abnormal Hematology Parameters by PCI Criteria",
+     "Part A: Number of Participants With Worst Case Abnormal Urinalysis Results by Dipstick Method",
+     "Part A: Number of Participants With Worst-case Abnormal Electrocardiogram (ECG) Findings",
+     "Part B: Number of Participants With Common (>=5%) Non Serious AEs and SAEs",
+     "Part B: Number of Participants With Worst Case Abnormal Blood Pressure Results by PCI Criteria",
+     "Part B: Number of Participants With Worst Case Abnormal Clinical Chemistry Parameters by Potential Clinical Importance (PCI) Criteria",
+     "Part B: Number of Participants With Worst Case Abnormal HR Results by PCI Criteria",
+     "Part B: Number of Participants With Worst Case Abnormal Hematology Parameters by PCI Criteria",
+     "Part B: Number of Participants With Worst Case Abnormal Urinalysis Results by Dipstick Method",
+     "Part B: Number of Participants With Worst-case Abnormal ECG Findings"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Part A: Change From Baseline in Fecal Calprotectin (FCP)",
+     "Part A: Change From Baseline in Geboes Index Total Score",
+     "Part A: Change From Baseline in Mean C Reactive Protein (CRP)",
+     "Part A: Change From Baseline in Modified Riley Scale Score (MRS)",
+     "Part A: Change From Baseline in Partial Mayo Score",
+     "Part A: Change From Baseline in Ulcerative Colitis Endoscopic Index of Severity (UCEIS) Total Score",
+     "Part A: Number of Participants Who Achieved Mayo Clinical Remission",
+     "Part A: Number of Participants Who Achieved Mayo Clinical Response",
+     "Part A: Percentage of Participants Who Achieved an Absolute Mayo Endoscopy Subscore of 0 or 1 at Day 43",
+     "Part A: Post-dose Plasma Concentrations of GSK2982772",
+     "Part A: Pre-dose Plasma Concentration of GSK2982772",
+     "Part B: Change From Baseline in Geboes Index Total Score",
+     "Part B: Change From Baseline in MRS Score",
+     "Part B: Change From Baseline in Partial Mayo Score",
+     "Part B: Change From Baseline in Ulcerative Colitis Endoscopic Index of Severity (UCEIS) Total Score",
+     "Part B: Number of Participants Who Achieved Mayo Clinical Remission",
+     "Part B: Number of Participants Who Achieved Mayo Clinical Response",
+     "Part B: Percentage of Participants Who Achieved an Absolute Mayo Endoscopy Subscore of 0 or 1 at Day 85",
+     "Part B: Trough Concentrations of GSK2982772 on Day 85",
+     "Part B:Change From Baseline in FCP",
+     "Part B:Change From Baseline in Mean CRP"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2020-06-11",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GSK2982772 in Part B open label extension phase",
+      "description": "Subjects from GSK2982772 and placebo arm who complete Part A study will move to Part B open-label extension phase. All subjects will receive GSK2982772 60 mg three times daily (approximately 8 hours apart) for 42 days (6 weeks)."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GSK2982772 in Part A double-blind phase",
+      "description": "Subjects will receive GSK2982772 60 mg orally three times daily (approximately 8 hours apart) for 42 days (6 weeks)."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo in Part A double-blind phase",
+      "description": "Subjects will receive placebo orally three times daily (approximately 8 hours apart) for 42 days (6 weeks)."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_KkzMK3dhzEC0bRQC917IwuRdHLi",
+    "nctId": "NCT03590613",
+    "registryId": "NCT03590613",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03590613",
+    "url": "https://clinicaltrials.gov/study/NCT03590613",
+    "briefTitle": "Phase I Study of GSK2982772 in Japanese Healthy Male Participants",
+    "officialTitle": "A Single-centre, Randomized, Double-blind, Dose-ascending, Placebo-controlled Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of Oral TID Doses (One Day) of GSK2982772 in Japanese Healthy Male Subjects",
+    "briefSummary": "The study plans to enroll approximately 12 subjects. The main objective of the study is to assess the safety, tolerability and pharmacokinetics (PK) of the three times a day (TID), dosing of GSK2982772, in Japanese healthy male subjects. The study will comprise of four study periods each at least 7 days in duration with subjects in-house for 4 nights (through 72 hrs after the first dose). During each treatment period (TP), subjects will be admitted to the unit the day before dosing and will be discharged after completion of the 72 hours post-dose assessments. There will be a washout of atleast 7-days between the TP doses for each individual, post which there will be 7-days follow-up. The dose range proposed in this study is based on a low starting dose, which will be escalated to the highest dose that is intended for the Phase 2b dose range study. The decision to proceed to the next dose-level, of GSK2982772 within the study will be made by principal investigator and GSK Medical Monitor per each dosing periods. The study duration is approximately 22 weeks.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-07-19",
+    "primaryCompletionDate": "2018-09-21",
+    "completionDate": "2018-09-26",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 13,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Autoimmune Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Autoimmune Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GSK2982772",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "GSK2982772"
+    ],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [
+     "Crossover",
+     "Dose-ascending",
+     "GSK2982772",
+     "Healthy",
+     "Japnese",
+     "Sentinel-dosing"
+    ],
+    "orgStudyId": "205037",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change From Baseline in Body Temperature of TID Doses for One Day of GSK2982772",
+     "Change From Baseline in Clinical Chemistry Parameter: Amylase",
+     "Change From Baseline in Clinical Chemistry Parameter: C-reactive Protein (CRP) of TID Doses for One Day of GSK2982772",
+     "Change From Baseline in Clinical Chemistry Parameters",
+     "Change From Baseline in Clinical Chemistry Parameters: Albumin and Protein",
+     "Change From Baseline in Clinical Chemistry Parameters: Alkaline Phosphate (ALP), Alanine Aminotransferase (ALT), Aspartate Aminotransferase (AST), Creatinine Kinase (CK), Gamma Glutamyl Transferase (GGT) and Lactate Dehydrognase (LDH)",
+     "Change From Baseline in Clinical Chemistry Parameters: Direct Bilirubin, Bilirubin, Creatinine and Urate (Uric Acid)",
+     "Change From Baseline in ECG Findings of TID Doses for One Day of GSK2982772",
+     "Change From Baseline in Electrocardiogram (ECG) Finding: Mean Heart Rate",
+     "Change From Baseline in Hematology Parameter: Erythrocyte Mean Corpuscular Hemoglobin (MCH)",
+     "Change From Baseline in Hematology Parameter: Erythrocyte Mean Corpuscular Volume (MCV)",
+     "Change From Baseline in Hematology Parameter: Erythrocytes",
+     "Change From Baseline in Hematology Parameter: Hematocrit",
+     "Change From Baseline in Hematology Parameter: Hemoglobin",
+     "Change From Baseline in Hematology Parameter: Reticulocytes/Erythrocytes",
+     "Change From Baseline in Hematology Parameters of TID Doses for One Day of GSK2982772",
+     "Change From Baseline in Hematology Parameters: Platelets and Leukocytes of TID Doses for One Day of GSK2982772",
+     "Change From Baseline in Pulse Rate of TID Doses for One Day of GSK2982772",
+     "Change From Baseline in Systolic Blood Pressure (SBP) and Diastolic Blood Pressure (DBP)",
+     "Change From Baseline in Urine Potential of Hydrogen (pH)",
+     "Change From Baseline in Urine Specific Gravity",
+     "Number of Participants Reporting Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+     "Number of Participants With Abnormal Neurological Examinations of TID Doses for One Day of GSK2982772",
+     "Number of Participants With Abnormal Not Clinically Significant Cardiac Telemetry",
+     "Number of Participants With Abnormal Urinalysis Results by Dipstick Method"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Area Under the Plasma Drug Concentration Versus Time Curve Over 24 Hours (AUC[0-24]) and AUC Over Each Dose Interval of TID Doses for One Day of GSK2982772",
+     "Maximum Observed Plasma Concentration (Cmax) and Observed Trough Drug Plasma Concentrations Following Each TID Doses for One Day of GSK2982772",
+     "Terminal Half Life (t1/2) After the Third TID Dose for One Day of GSK2982772",
+     "Time to Maximum Observed Plasma Drug Concentration (Tmax) of Each TID Doses for One Day of GSK2982772"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": 64,
+    "sex": "MALE",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "CROSSOVER",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2019-09-17",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sequence 4: 60 TID then 120 TID then 240 TID then Placebo TID",
+      "description": "The eligible subjects in this arm will receive GSK2982772 60 mg TID in TP1, GSK2982772 120mg TID in TP2, GSK2982772 240 mg TID in TP3 and placebo TID in TP4. GSK2982772 or placebo will be administered at 0 hour (the first dosing), 7 hours (the second dosing) and 14 hours (the third dosing) on Day 1 in each TP. Subjects will fast overnight for 8 hours before first dose. Each TP will be followed by a washout period of at least 7 days, for each subject."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sequence 3: 60 TID then 120 TID then Placebo TID then 240 TID",
+      "description": "The eligible subjects in this arm will receive GSK2982772 60 mg TID in TP1, GSK2982772 120mg TID in TP2, placebo TID in TP3 and GSK2982772 240 mg TID in TP4. GSK2982772 or placebo will be administered at 0 hour (the first dosing), 7 hours (the second dosing) and 14 hours (the third dosing) on Day 1 in each TP. Subjects will fast overnight for 8 hours before first dose. Each TP will be followed by a washout period of at least 7 days, for each subject."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sequence 2: 60 TID then Placebo TID then 120 TID then 240 TID",
+      "description": "The eligible subjects in this arm will receive GSK2982772 60 mg TID in TP1, placebo TID in TP2, GSK2982772 120mg TID in TP3 and GSK2982772 240 mg TID in TP4. GSK2982772 or placebo will be administered at 0 hour (the first dosing), 7 hours (the second dosing) and 14 hours (the third dosing) on Day 1 in each TP. Subjects will fast overnight for 8 hours before first dose. Each TP will be followed by a washout period of at least 7 days, for each subject."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Sequence 1: Placebo TID then 60 TID then 120 TID then 240 TID",
+      "description": "The eligible subjects in this arm will receive placebo TID in TP1, GSK2982772 60 mg TID in TP2, GSK2982772 120mg TID in TP3 and GSK2982772 240 mg TID in TP4. GSK2982772 or placebo will be administered at 0 hour (the first dosing), 7 hours (the second dosing) and 14 hours (the third dosing) on Day 1 in each TP. Subjects will fast overnight for 8 hours before first dose. Each TP will be followed by a washout period of at least 7 days, for each subject."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_7cpQeyZv5B7JOOUjBuuteCiyIyz",
+    "nctId": "NCT03305419",
+    "registryId": "NCT03305419",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03305419",
+    "url": "https://clinicaltrials.gov/study/NCT03305419",
+    "briefTitle": "A Safety and Pharmacokinetic (PK) Study of GSK2982772 in Healthy Subjects",
+    "officialTitle": "A Single-centre, Randomized, Double-blind (Sponsor-unblinded), Placebo-controlled Study to Evaluate the Safety, Tolerability and Pharmacokinetics of GSK2982772 in Repeat Oral Doses in Healthy Subjects",
+    "briefSummary": "This study is designed to evaluate the safety, tolerability and PK of GSK2982772, in repeat oral doses in healthy subjects. This study is being conducted to support administration of higher dose levels of GSK2982772 than initially studied in the First Time in Human (FTiH) study. This study will also assess the impact of food during the repeat doses of GSK2982772. This will be a two part study; Part A and Part B. Part A (cohort 1) - single ascending dose, randomized, placebo-controlled, 3-way crossover. Part B (cohorts 2, 3, 4 and 5) - repeat dose, randomized, placebo-controlled, sequential-group. Subjects will be randomized in 3:1 ratio to receive GSK2982772 or placebo in crossover manner on Day 1 of each of the three periods in Part A. Subjects will be randomized in 3:1 ratio to receive GSK2982772 or placebo in sequential groups for 14 days in cohort 2 of Part B and in 9:5 ratio to receive GSK2982772 or placebo in sequential groups for 14 days in cohorts 3, 4 and 5 of Part B. Approximately 66 subjects will be included in this study. The study duration, including screening and follow-up, will not be expected to exceed 13 weeks for Part A and 8 weeks for Part B.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-10-11",
+    "primaryCompletionDate": "2018-10-15",
+    "completionDate": "2018-10-15",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 62,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Autoimmune Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Autoimmune Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GSK2982772 capsule",
+     "Placebo capsule"
+    ],
+    "interventionMeshTerms": [
+     "GSK2982772"
+    ],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [
+     "Crossover",
+     "GSK2982772",
+     "Healthy subjects",
+     "Pharmacokinetics",
+     "Safety",
+     "Sequential"
+    ],
+    "orgStudyId": "205184",
+    "secondaryIds": [
+     "2017-002662-45"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With AEs and SAEs: Part B",
+     "Number of Participants With Abnormal ECG Findings: Part B",
+     "Number of Participants With Abnormal Electrocardiogram (ECG) Findings: Part A",
+     "Number of Participants With Abnormal Vital Signs: Part A",
+     "Number of Participants With Abnormal Vital Signs: Part B",
+     "Number of Participants With Worst Case Clinical Chemistry Parameters by Potential Clinical Importance Criteria: Part A",
+     "Number of Participants With Worst Case Clinical Chemistry Parameters by Potential Clinical Importance Criteria: Part B",
+     "Number of Participants With Worst Case Hematology Parameters by Potential Clinical Importance Criteria: Part A",
+     "Number of Participants With Worst Case Hematology Parameters by Potential Clinical Importance Criteria: Part B",
+     "Number of Participants With Worst Case Urinalysis Results: Part A",
+     "Number of Participants With Worst Case Urinalysis Results: Part B",
+     "Number of Subjects With Adverse Events (AEs) and Serious AEs (SAEs): Part A"
+    ],
+    "secondaryOutcomeMeasures": [
+     "AUC (0-12) Following BID Dosing of GSK2982772 in Part A",
+     "AUC (0-7) Following TID Dosing of GSK2982772 : Part A",
+     "AUC (12-24) Following BID Dosing of GSK2982772 in Part A",
+     "AUC (14-24) Following TID Dosing of GSK2982772 : Part A",
+     "AUC (14-24) Following TID Dosing of GSK2982772 in Part B",
+     "AUC (7-14) Following TID Dosing of GSK2982772 : Part A",
+     "AUC (7-14) Following TID Dosing of GSK2982772 in Part B",
+     "AUC(0-24) Following BID Dosing of GSK2982772: Part A",
+     "AUC(0-7) Following TID Dosing of GSK2982772 in Part B",
+     "AUC([0-7] Following TID Dosing of GSK2982772 in Fed State of Part B",
+     "AUC[0-24] Following TID Dosing of GSK2982772: Part B",
+     "Area Under the Concentration-time Curve (AUC) From Time Zero to 24 Hours (AUC[0-24]) Following TID Dosing of GSK2982772: Part A",
+     "C0 Following TID Dosing of GSK2982772 in Part B",
+     "C12 Following BID Dosing of GSK2982772 in Part A",
+     "C14 Following TID Dosing of GSK2982772 in Part B",
+     "C24 Following BID Dosing of GSK2982772 in Part A",
+     "C24 Following TID Dosing of GSK2982772 in Part A",
+     "C24 Following TID Dosing of GSK2982772 in Part B",
+     "C7 Following TID Dosing of GSK2982772 in Part B",
+     "Cmax (0-12) Following BID Dosing of GSK2982772 in Part A",
+     "Cmax (0-7) Following TID Dosing of GSK2982772 in Fed State of Part B",
+     "Cmax (0-7) Following TID Dosing of GSK2982772 in Part B",
+     "Cmax (12-24) Following BID Dosing of GSK2982772 in Part A",
+     "Cmax (14-24) Following TID Dosing of GSK2982772 in Part A",
+     "Cmax (14-24) Following TID Dosing of GSK2982772 in Part B",
+     "Cmax (7-14) Following TID Dosing of GSK2982772 in Part A",
+     "Cmax (7-14) Following TID Dosing of GSK2982772 in Part B",
+     "Maximum Observed Plasma Drug Concentration Cmax (0-7) Following TID Dosing of GSK2982772 in Part A",
+     "Observed Trough Plasma Drug Concentration at 14 Hours (C14) Following TID Dosing of GSK2982772 in Part A",
+     "Observed Trough Plasma Drug Concentration at 7 Hour (C7),Following TID Dosing of GSK2982772 in Part A",
+     "Ratio of Plasma 4 Beta-hydroxycholesterol to Cholesterol: Part B",
+     "Time to Cmax (Tmax) (0-7) Following TID Dosing of GSK2982772 in Part A",
+     "Tmax (0-12) Following BID Dosing of GSK2982772 in Part A",
+     "Tmax (0-7) Following TID Dosing of GSK2982772 Part B",
+     "Tmax (0-7) Following TID Dosing of GSK2982772 in Fed State of Part B",
+     "Tmax (12-24) Following BID Dosing of GSK2982772 in Part A",
+     "Tmax (14-24) Following TID Dosing of GSK2982772 in Part A",
+     "Tmax (14-24) Following TID Dosing of GSK2982772 in Part B",
+     "Tmax (7-14) Following TID Dosing of GSK2982772 in Part A",
+     "Tmax (7-14) Following TID Dosing of GSK2982772 in Part B"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2019-11-01",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving treatment sequence ABC in cohort 1: Part A",
+      "description": "Eligible subjects will be randomized to receive treatment sequence ABC in Part A; A= GSK2982772 120 mg TID, B= GSK2982772 240 mg TID, and C= GSK2982772 360 mg BID. Subjects will receive oral capsule of GSK2982772 or placebo on Day 1 in each of the 3 treatment periods followed by a wash-out period of at least 7 days between dosing regimens."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving treatment sequence ABP in cohort 1: Part A",
+      "description": "Eligible subjects will be randomized to receive treatment sequence ABP in Part A; A= GSK2982772 120 mg TID, B= GSK2982772 240 mg TID, and P= Placebo. Subjects will receive oral capsule of GSK2982772 or placebo on Day 1 in each of the 3 treatment periods followed by a wash-out period of at least 7 days between dosing regimens."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving treatment sequence APC in cohort 1: Part A",
+      "description": "Eligible subjects will be randomized to receive treatment sequence APC in Part A; A= GSK2982772 120 mg TID, P= Placebo and C= GSK2982772 360 mg BID. Subjects will receive oral capsule of GSK2982772 or placebo on Day 1 in each of the 3 treatment periods followed by a wash-out period of at least 7 days between dosing regimens."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving treatment sequence PBC in cohort 1: Part A",
+      "description": "Eligible subjects will be randomized to receive treatment sequence PBC in Part A; P= Placebo, B= GSK2982772 240 mg TID and C= GSK2982772 360 mg BID. Subjects will receive oral capsule of GSK2982772 or placebo on Day 1 in each of the 3 treatment periods followed by a wash-out period of at least 7 days between dosing regimens."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving GSK2982772 120 mg TID in cohort 2 : Part B",
+      "description": "Eligible subjects will receive GSK2982772 oral capsule with a dose of 120 mg TID for 14 days in Part B."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving GSK2982772 120 mg TID in cohort 3 : Part B",
+      "description": "Eligible subjects will receive GSK2982772 oral capsule with a dose of 120 mg TID for 14 days in Part B."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving GSK2982772 240 mg TID in cohort 4: Part B",
+      "description": "Eligible subjects will receive GSK2982772 oral capsule with a dose of 240 mg TID for 14 days in Part B."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving GSK2982772 360 mg BID in cohort 5: Part B",
+      "description": "Eligible subjects will receive GSK2982772 oral capsule with a dose of 360 mg BID for 14 days in Part B."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Subjects receiving placebo in cohort 2 : Part B",
+      "description": "Subjects will receive placebo oral capsule for 14 days in Part B."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Subjects receiving placebo in cohort 3 : Part B",
+      "description": "Subjects will receive placebo oral capsule for 14 days in Part B."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Subjects receiving placebo in cohort 4 : Part B",
+      "description": "Subjects will receive placebo oral capsule for 14 days in Part B."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Subjects receiving placebo in cohort 5: Part B",
+      "description": "Subjects will receive placebo oral capsule for 14 days in Part B."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_CkUusIxhlsDgMUY7lpjgH70f318",
+    "nctId": "NCT04316585",
+    "registryId": "NCT04316585",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04316585",
+    "url": "https://clinicaltrials.gov/study/NCT04316585",
+    "briefTitle": "A Study to Evaluate the Benefit and Safety of GSK2982772 in Moderate to Severe Psoriasis Participants",
+    "officialTitle": "A Multicentre, Randomised, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of GSK2982772 in Participants With Moderate to Severe Plaque Psoriasis",
+    "briefSummary": "Plaque psoriasis is a chronic relapsing inflammatory skin disease that is characterized by keratinocyte hyper-proliferation and epidermal hyperplasia. Standard treatment for psoriasis generally requires long-term use of topical therapies, psoralen and ultraviolet A (PUVA), ultraviolet B (UVB) and/or systemic immunosuppressant therapies to achieve and maintain adequate disease control. This is a multicenter, randomized, double-blind study conducted in participants with moderate to severe plaque psoriasis. The study will evaluate the efficacy, safety, pharmacokinetic and pharmacodynamics profile of 960 milligram (mg) GSK2982772 administered as a once daily modified release (MR) formulation. Participants will be randomized in a 2:1 ratio to receive either 960 mg GSK2982772 or placebo for 12 weeks. The duration of the study, including Screening and follow-up, will be approximately 21 weeks for each participant.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-09-28",
+    "primaryCompletionDate": "2021-09-13",
+    "completionDate": "2021-10-12",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 29,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Psoriasis"
+    ],
+    "conditionMeshTerms": [
+     "Psoriasis"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "GSK2982772"
+    ],
+    "interventionMeshTerms": [
+     "GSK2982772"
+    ],
+    "facilityCountries": [
+     "CA",
+     "PL"
+    ],
+    "keywords": [
+     "GSK2982772",
+     "Modified Release",
+     "Plaque Psoriasis",
+     "Skin Biopsy"
+    ],
+    "orgStudyId": "208022",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Percentage (%) of Participants Who Achieved Greater Than or Equal (>=) to 75% Improvement From Baseline in Psoriasis Area Severity Index (PASI) Score at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Psoriasis Area Severity Index (PASI) Scores at Week 12",
+     "Change From Baseline in Psoriatic Body Surface Area (BSA) at Week 12",
+     "Number of Participants With AEs Leading to Permanent Discontinuation of Study Intervention",
+     "Number of Participants With Any Adverse Events (AEs)",
+     "Number of Participants With Common (Occurring at Least 5%) Non Serious AEs",
+     "Number of Participants With Drug Related AEs",
+     "Number of Participants With SAEs Including Any SAEs, SAEs Related to Study Intervention, and Fatal SAEs",
+     "Percentage of Participants Who Achieved >=100% Improvement From Baseline in Psoriasis Area Severity Index (PASI) Score at Week 12",
+     "Percentage of Participants Who Achieved >=50% Improvement From Baseline in Psoriasis Area Severity Index (PASI) Score at Week 12",
+     "Percentage of Participants Who Achieved >=90% Improvement From Baseline in Psoriasis Area Severity Index (PASI) Score at Week 12",
+     "Percentage of Participants Who Have a Static Investigator's Global Assessment (sIGA) Score of 0 or 1 at Week 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2024-03-18",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Participants receiving GSK2982772 960 mg",
+      "description": "Participants will receive GSK2982772 960 mg oral tablets once daily for 12 weeks."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Participants receiving placebo",
+      "description": "Participants will receive GSK2982772 matching placebo oral tablets once daily for 12 weeks."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Tr6ZOO90nVF2GQOHezrX26z1oAR",
+    "nctId": "NCT02776033",
+    "registryId": "NCT02776033",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02776033",
+    "url": "https://clinicaltrials.gov/study/NCT02776033",
+    "briefTitle": "Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of Repeat Doses of GSK2982772 in Subjects With Psoriasis",
+    "officialTitle": "A Multicentre, Randomised, Double-blind (Sponsor-unblinded), Placebo-controlled, Repeat Dose Study to Investigate the Safety and Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of GSK2982772 in Subjects With Active Plaque-type Psoriasis",
+    "briefSummary": "This is the first study with GSK2982772, a receptor-interacting protein-1 (RIP1) kinase inhibitor, in subjects with active plaque-type psoriasis (PsO). The primary objective will be to investigate the safety and tolerability of repeat oral doses of GSK2982772 60 milligram (mg) twice daily (BID) for 84 days in Cohort 1 and 60 mg thrice daily (TID) for 84 days in Cohort 2. In addition, a number of experimental and clinical endpoints will be employed to obtain information on the pharmacokinetics, pharmacodynamics, and efficacy in subjects with active PsO. There will be two Cohorts of subjects. In Cohort 1 after a screening period of up to 30 days, approximately 30 subjects will be randomized to receive either GSK2982772 60 mg BID or placebo for 84 days (12 Weeks), followed by a follow-up period (28 days). In Cohort 2 after a screening period of up to 30 days, approximately 24 subjects will be randomized to receive either GSK2982772 60 mg TID or placebo for 84 days (12 Weeks), followed by a follow-up period (28 days). The total duration of participation is approximately 20 Weeks from screening to the last study visit.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-08-30",
+    "primaryCompletionDate": "2018-01-04",
+    "completionDate": "2018-01-04",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 65,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Psoriasis"
+    ],
+    "conditionMeshTerms": [
+     "Psoriasis"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GSK2982772",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "GSK2982772"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [
+     "GSK2982772",
+     "psoriasis",
+     "RIP1 kinase inhibitor",
+     "safety",
+     "tolerability"
+    ],
+    "orgStudyId": "203167",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change From Baseline in Body Temperature",
+     "Change From Baseline in Heart Rate",
+     "Change From Baseline in Respiratory Rate",
+     "Change From Baseline in Systolic Blood Pressure (SBP) and Diastolic Blood Pressure (DBP)",
+     "Change From Baseline in Urine Potential of Hydrogen (pH)",
+     "Change From Baseline in Urine Specific Gravity",
+     "Number of Participants With Any Time Post-Baseline Results for Electrocardiogram Findings",
+     "Number of Participants With Serious Adverse Events (SAEs) and Non-SAEs",
+     "Number of Participants With Worst-case Post-Baseline Clinical Chemistry Results by Potential Clinical Importance (PCI) Criteria",
+     "Number of Participants With Worst-case Post-Baseline Hematology Results by PCI Criteria"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Actual PLSS Scores in the Index Psoriatic Lesion Following Administration of GSK2982772",
+     "Adjusted Mean Percentage Change in Histopathological Scoring of Psoriatic Lesional Biopsy Following Administration of GSK2982772",
+     "Adjusted Mean Percentage Change in Histopathological Scoring of Psoriatic Lesional Biopsy: Epidermis Thickness",
+     "Messenger Ribonucleic Acid (mRNA) Expression of Inflammatory Gene Transcripts in Psoriatic Lesional Biopsies Following Administration of GSK2982772",
+     "Number of Participants With Changes in Keratin 16 (K16) Histopathological Scoring in Psoriatic Lesional Biopsies",
+     "Percentage Change From Baseline Psoriatic Lesion Severity Sum (PLSS) Scores in the Index Lesion Following Administration of GSK2982772",
+     "Plasma Concentrations of GSK2982772 at Days 43 and 85",
+     "Post-dose Plasma Concentrations of GSK2982772 on Days 1 and 43"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2019-08-22",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GSK2982772 receivers in Cohort 1",
+      "description": "Randomized subjects will receive GSK2982772 BID (approximately 12 hours apart) via oral route for 84 days."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GSK2982772 receivers in Cohort 2",
+      "description": "Randomized subjects will receive GSK2982772 TID (approximately 8 hours apart) via oral route for 84 days"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo receivers in Cohort 1",
+      "description": "Randomized subjects will receive placebo BID via oral route for 84 days."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo receivers in Cohort 2",
+      "description": "Randomized subjects will receive placebo TID via oral route for 84 days."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_7WchDVABG0DvB0EAet2Y9WzM9B5",
+    "nctId": "NCT02858492",
+    "registryId": "NCT02858492",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02858492",
+    "url": "https://clinicaltrials.gov/study/NCT02858492",
+    "briefTitle": "Safety and Tolerability, Pharmacokinetics (PK), Pharmacodynamics (PD) and Efficacy of Repeat Doses of GSK2982772 in Subjects With Moderate to Severe Rheumatoid Arthritis (RA)",
+    "officialTitle": "A Multicenter, Randomized, Double-blind (Sponsor-unblinded), Placebo-controlled Study to Investigate the Safety and Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of GSK2982772 in Subjects With Moderate to Severe Rheumatoid Arthritis",
+    "briefSummary": "This study is the first study with GSK2982772, a receptor-interacting protein-1 (RIP1) kinase inhibitor, in subjects with moderate to severe RA who are currently being treated with disease modifying anti-rheumatic drugs (DMARDs). The primary objective of the study is to investigate the safety and tolerability of repeat oral doses of GSK2982772 in subjects with moderate to severe RA. In addition to the PK, a number of experimental and clinical endpoints will be employed to obtain information on the PD, and preliminary efficacy in subjects with active RA. Although no formal hypothesis will be tested, these endpoints will enable a broader understanding of the mechanism of action and potential for clinical efficacy of GSK2982772 in RA. After a screening period of up to 30 days, approximately 24 subjects will be randomized to receive either GSK2982772 or placebo for 84 days (12 weeks), followed by a follow-up period (28 days). The total duration of participation in the study will be approximately 20 weeks from screening to the last study visit.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-10-17",
+    "primaryCompletionDate": "2018-10-22",
+    "completionDate": "2018-10-22",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 52,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Arthritis, Rheumatoid"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GSK2982772 60 mg",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "GSK2982772"
+    ],
+    "facilityCountries": [
+     "ES",
+     "DE",
+     "PL",
+     "GB",
+     "IT",
+     "RU"
+    ],
+    "keywords": [
+     "autoimmune",
+     "efficacy",
+     "pharmacodynamics",
+     "pharmacokinetics",
+     "Rheumatoid Arthritis",
+     "safety"
+    ],
+    "orgStudyId": "203168",
+    "secondaryIds": [
+     "2016-000912-13"
+    ],
+    "primaryOutcomeMeasures": [
+     "Change From Baseline in Body Temperature at Indicated Time Points",
+     "Change From Baseline in ECG PR Interval, QRS Duration, QT Interval, QTcB and QTcF at Indicated Time Points",
+     "Change From Baseline in Electrocardiogram (ECG) Heart Rate at Indicated Time Points",
+     "Change From Baseline in Respiratory Rate at Indicated Time Points",
+     "Change From Baseline in Systolic Blood Pressure (SBP) and Diastolic Blood Pressure (DBP) at Indicated Time Points",
+     "Change From Baseline in Vital Sign-heart Rate at Indicated Time Points",
+     "Number of Participants With Non-serious Adverse Events (nSAEs) and Serious Adverse Events (SAEs) as a Measure of Safety and Tolerability",
+     "Number of Participants With Worst Case Any Increase in Urinalysis Results Post-Baseline Relative to Baseline by Dipstick Method",
+     "Number of Participants With Worst Case Any Increase in Urinalysis Results Post-Baseline Relative to Baseline by Microscopy Method",
+     "Number of Participants With Worst Case Clinical Chemistry Parameters of Potential Clinical Importance (PCI)",
+     "Number of Participants With Worst Case Hematology Parameters of PCI"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Bone Edema by Modified CARLOS",
+     "Change From Baseline in Bone Edema by OMERACT-RAMRIS Scoring System",
+     "Change From Baseline in Bone Edema by RAMRIQ Scoring System",
+     "Change From Baseline in Bone Erosion Total Score by Outcome Measures in Rheumatology, Rheumatoid Arthritis Magnetic Resonance Image Scoring System (OMERACT-RAMRIS) Scoring System",
+     "Change From Baseline in Bone Erosions by Modified Cartilage Loss Scoring System (CARLOS)",
+     "Change From Baseline in Bone Erosions by the Rheumatoid Arthritis MRI Quantitative (RAMRIQ) Scoring System",
+     "Change From Baseline in Disease Activity Score 28-C-Reactive Protein (DAS28-CRP) Scores",
+     "Change From Baseline in Exchange Rate (Ktrans)",
+     "Change From Baseline in Fractional Volume of Blood Plasma (Vp)",
+     "Change From Baseline in Initial Rate of Enhancement (IRE)",
+     "Change From Baseline in Interstitial Volume (Ve)",
+     "Change From Baseline in Joint Space Narrowing by Modified CARLOS",
+     "Change From Baseline in Joint Space Narrowing by OMERACT-RAMRIS Scoring System",
+     "Change From Baseline in Joint Space Narrowing by RAMRIQ Scoring System",
+     "Change From Baseline in Maximal Signal Intensity Enhancement (ME)",
+     "Change From Baseline in Synovitis by Modified CARLOS",
+     "Change From Baseline in Synovitis by OMERACT-RAMRIS Scoring System",
+     "Change From Baseline in Synovitis by RAMRIQ Scoring System",
+     "Number of Participants Achieving Categorical American College of rheumatology20/50/70 (ACR20/50/70) Response",
+     "Number of Participants Achieving Categorical DAS28-CRP Response Using European League Against Rheumatism [EULAR] Response",
+     "Percent Change From Baseline in C-Reactive Protein (CRP)",
+     "Percent Change From Baseline in Interleukin 6 (IL6)",
+     "Percent Change From Baseline in Matrix Metalloproteinase-1 (MMP-1), MMP-3, and MMP-13",
+     "Percent Change From Baseline in Migration Inhibitory Factor (MIF)",
+     "Percent Change From Baseline in Monocyte Chemo Attractant Protein-1 (MCP-1)",
+     "Percent Change From Baseline in Myeloid-related Protein 8/14 (MRP8/14)",
+     "Percent Change From Baseline in Tissue Inhibitor of Metalloproteinases-1 (TIMP-1)",
+     "Post-dose Plasma Concentrations of GSK2982772 on Days 1, 8, and 43 at 1, 2, 4 and 6 Hours",
+     "Pre-dose Plasma Concentrations of GSK2982772 on Days 8 and 43",
+     "Pre-dose Plasma Concentrations of Methotrexate on Days 1, 8 and 43",
+     "Trough Plasma Concentration of GSK2982772 on Day 85"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2019-11-01",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving GSK2982772 60 mg",
+      "description": "Enrolled subjects will receive GSK2982772 60 mg thrice daily (approximately 8 hours apart) for 84 days."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects receiving Placebo",
+      "description": "Enrolled subjects will receive placebo thrice daily (approximately 8 hours apart) for 84 days."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_OW1I02Tj5juLXVKUpMztR76Ut90",
+    "nctId": "NCT03649412",
+    "registryId": "NCT03649412",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03649412",
+    "url": "https://clinicaltrials.gov/study/NCT03649412",
+    "briefTitle": "A Study to Investigate the Pharmacokinetics (PK) of Modified Release (MR) Prototype Coated Tablet Formulations of GSK2982772",
+    "officialTitle": "A Two Part, Non-randomised, Open Label Study Designed to Assess the Pharmacokinetic Profile of Modified Release Prototype Coated Tablet Formulations of GSK2982772 Relative to an Immediate Release Reference Tablet Formulation at a Fixed Strength (Part A) and the Pharmacokinetic Profile of Alternative Tablet Strengths of the Selected Modified Release Prototype Coated Tablet Formulation (Part B, Optional) in Healthy Participants",
+    "briefSummary": "Previous clinical studies of immediate release (IR) formulations of GSK2982772 resulted in a high peak to trough ratio of GSK2982772. Additionally, the short half-life for GSK2982772 (approximately 2 to 3 hours) necessitates twice a daily (BID) or thrice daily (TID) dosing of an IR formulation. As a result, MR formulations using a polymer matrix approach with minitablets in capsule and MR tablet formulations were investigated. The emerging PK data of the MR formulations investigated to date have demonstrated that a once daily (QD) PK profile can be achieved in the fasted state but the polymer matrix formulation is susceptible to food effects when administered with a high fat breakfast. The purpose of this study is to evaluate MR prototype coated tablet formulations. This study will evaluate the PK of MR prototype coated tablet formulations of GSK2982772. The study is divided into two parts; Part A and Part B. The MR tablet coating used in Part A and the initial periods of Part B will have an aperture drilled into the enteric coating of either side of the tablet. This allows some drug release to commence in the stomach whilst providing controlled release throughout the gastrointestinal (GI) tract. In Part B only, a new investigational medicinal product (IMP) will be manufactured to allow comparison of the tablet coating either with apertures (i.e., drilled) or without apertures (i.e., full coat/non drilled). Part A will be a 6-period, 6-way fixed sequence design, up to 4 MR tablet prototype coated formulations will be evaluated in fasted state at 240 milligrams (mg). Periods 1, 2 and 3 will evaluate MR1, IR tablet and MR2 respectively. Periods 4, 5 and 6 will be flexible and the dosing regimen will be dependent on the outcome of Periods 1 to 3. In addition, the impact of food (high fat meal, standard breakfast or administration 30 or 60 minutes before a standard breakfast) on selected MR prototype coated tablet formulations may also be evaluated in Period 4, 5 or 6 of Part A. Each inpatient period for MR regimens (Periods 1, 3, 4 to 6) will consist of 4 days and 3 nights, and the inpatient period for the IR tablet (Period 2) will consist of 3 days and 2 nights. There will be a minimum washout of 7 days between doses, and a follow-up visit will occur at 7 to 9 days after the last study treatment. The Part B of the study will be a 7-period fixed sequence which will evaluate the selected MR prototype coated tablet formulation(s) at different tablet strengths or as multiple unit doses and with or without apertures in the tablet coatings. There will be an interim review after each period 1 to 5 of Part B to select the dose level, formulation and prandial status for each subsequent period. An interim data review after Part B Period 6 will determine if optional Period 7 is required and the dose level, dosing time (morning or evening), formulation and prandial status for that period. Each inpatient period will consist of a 4-day and 3-night with a minimum of 7 days washout between doses. A follow-up visit will occur at 7 to 9 days after the last study treatment. Approximately 33 subjects will be enrolled in the study. The total duration for Part A will be approximately 10-12 weeks and 10-14 weeks for Part B (including screening period of approximately 4 weeks).",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-09-26",
+    "primaryCompletionDate": "2019-05-07",
+    "completionDate": "2019-05-07",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 33,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Quotient Sciences"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Quotient Sciences",
+      "organization": {
+       "amassId": "AMOC_U5L2GoK4HhEOk0Mk1uygIX4Gwe9",
+       "name": "Quotient Sciences Limited (United Kingdom)",
+       "rorId": "03ncz2v38",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Autoimmune Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Autoimmune Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GSK2982772 Modified Release",
+     "GSK2982772 Immediate Release"
+    ],
+    "interventionMeshTerms": [
+     "GSK2982772"
+    ],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [
+     "Immediate release",
+     "Pharmacokinetic",
+     "Sequence",
+     "Tablet formulation"
+    ],
+    "orgStudyId": "209261",
+    "secondaryIds": [
+     "2018-002370-48"
+    ],
+    "primaryOutcomeMeasures": [
+     "Part A: AUC(0-24) of GSK2982772 240 mg for MR Coated Tablet Formulation After High-fat Breakfast",
+     "Part A: AUC(0-24) of GSK2982772 240 mg for MR Coated Tablet Formulation",
+     "Part A: AUC(0-inf) of GSK2982772 240 mg in MR Coated Tablet Formulation After High-fat Breakfast",
+     "Part A: AUC(0-inf) of GSK2982772 240 mg in MR Coated Tablet Formulation",
+     "Part A: AUC(0-t) of GSK2982772 240 mg for MR Coated Tablet Formulation After High-fat Breakfast",
+     "Part A: AUC(0-t) of GSK2982772 240 mg for MR Coated Tablet Formulation",
+     "Part A: Area Under the Curve From Time Zero to 24 Hours (AUC[0-24]) of GSK2982772 240 mg for IR Formulation",
+     "Part A: Area Under the Curve From Time Zero to Infinity (AUC[0-inf]) of GSK2982772 240 mg in IR Formulation",
+     "Part A: Area Under the Curve From Time Zero to the Last Measurable Concentration (AUC[0-t]) of GSK2982772 240 mg for IR Formulation",
+     "Part A: C24h of GSK2982772 240 mg for MR Coated Tablet Formulation After High-fat Breakfast",
+     "Part A: C24h of GSK2982772 240 mg for MR Coated Tablet Formulation",
+     "Part A: Cmax of GSK2982772 240 mg for MR Coated Tablet Formulation After High-fat Breakfast",
+     "Part A: Cmax of GSK2982772 240 mg for MR Coated Tablet Formulation",
+     "Part A: Concentration at 24 Hours Post-dose (C24h) of GSK2982772 240 mg for IR Formulation",
+     "Part A: FrelFE Based on AUC(0-t) of GSK2982772 for MR Coated Tablet Formulation",
+     "Part A: FrelFE Based on Cmax of GSK2982772 for MR Coated Tablet Formulation",
+     "Part A: Frelformulation Based on AUC (0-t) of GSK2982772 for MR Coated Tablet Formulation (240 mg)",
+     "Part A: Frelformulation Based on AUC(0-24) of GSK2982772 for MR Coated Tablet Formulation (240 mg)",
+     "Part A: Frelformulation Based on Cmax of GSK2982772 for MR Coated Tablet Formulation (240 mg)",
+     "Part A: Maximum Observed Concentration (Cmax) of GSK2982772 240 mg for IR Formulation",
+     "Part A: Relative Bioavailability (Frelformulation) Based on AUC (0-inf) of GSK2982772 240 mg",
+     "Part A: Relative Bioavailability in Fed Versus Fasted Conditions (FrelFE) Based on AUC(0-inf) of GSK2982772 for MR Coated Tablet Formulation",
+     "Part A: Terminal Half-life (t1/2) of GSK2982772 240 mg for IR Formulation",
+     "Part A: Time to Cmax (Tmax) of GSK2982772 240 mg for IR Formulation",
+     "Part A: Tmax of GSK2982772 240 mg for MR Coated Tablet Formulation After High-fat Breakfast",
+     "Part A: Tmax of GSK2982772 240 mg for MR Coated Tablet Formulation",
+     "Part A: t1/2 of GSK2982772 240 mg for MR Coated Tablet Formulation After High-fat Breakfast",
+     "Part A: t1/2 of GSK2982772 240 mg for MR Coated Tablet Formulation",
+     "Part B: AUC(0-inf) of GSK2982772 for MR Coated Tablet Formulation After a High Fat Breakfast",
+     "Part B: AUC(0-t) of GSK2982772 for MR Coated Tablet Formulation After a High Fat Breakfast",
+     "Part B: C24h of GSK2982772 for MR Coated Tablet Formulation After a High Fat Breakfast",
+     "Part B: Cmax of GSK2982772 for MR Coated Tablet Formulation After a High Fat Breakfast",
+     "Part B: Frel of GSK2982772 Based on AUC (0-24) for MR Coated Tablet Formulation in Fasted State",
+     "Part B: Frel of GSK2982772 Based on AUC (0-inf) for MR Coated Tablet Formulation in Fasted State",
+     "Part B: Frel of GSK2982772 Based on AUC (0-t) for MR Coated Tablet Formulation in Fasted State",
+     "Part B: Frel of GSK2982772 Based on Cmax for MR Coated Tablet Formulation in Fasted State",
+     "Part B: FrelFE of GSK2982772 Based on AUC (0-t) for MR Coated Tablet Formulation in Fed vs Fasted State",
+     "Part B: FrelFE of GSK2982772 Based on AUC(0-inf) for MR Coated Tablet Formulation in Fed vs Fasted State",
+     "Part B: FrelFE of GSK2982772 Based on Cmax for MR Coated Tablet Formulation in Fed vs Fasted State",
+     "Part B: Tmax of GSK2982772 for MR Coated Tablet Formulation After a High Fat Breakfast",
+     "Part B: t1/2 of GSK2982772 for MR Coated Tablet Formulation After a High Fat Breakfast"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Part A: Change From Baseline in Body Temperature in IR Formulation",
+     "Part A: Change From Baseline in Body Temperature in MR Formulation",
+     "Part A: Change From Baseline in Heart Rate in IR Formulation",
+     "Part A: Change From Baseline in Heart Rate in MR Formulation",
+     "Part A: Change From Baseline in Respiration Rate in IR Formulation",
+     "Part A: Change From Baseline in Respiration Rate in MR Formulation",
+     "Part A: Change From Baseline in SBP and DBP in MR Formulation",
+     "Part A: Change From Baseline in Systolic Blood Pressure (SBP) and Diastolic Blood Pressure (DBP) in IR Formulation",
+     "Part A: Number of Participants With Abnormal Electrocardiogram (ECG) Findings in IR Formulation",
+     "Part A: Number of Participants With Abnormal Electrocardiogram (ECG) Findings in MR Formulation",
+     "Part A: Number of Participants With Abnormal Urinalysis Dipstick Results",
+     "Part A: Number of Participants With Any Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+     "Part A: Number of Participants With Emergent Clinical Chemistry Results by Potential Clinical Importance (PCI) Criteria",
+     "Part A: Number of Participants With Emergent Hematology Results by Potential Clinical Importance Criteria"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2020-05-01",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects in Part A",
+      "description": "Subjects in Part A will receive GSK2982772 MR (Period 1, 3, 4, 5 and 6) and GSK2982772 IR (Period 2)."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects in Part B",
+      "description": "Subjects in Part B will receive GSK2982772 MR."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_BruIaI5AhNcBcG9sUWQUalsBO5T",
+    "nctId": "NCT03266172",
+    "registryId": "NCT03266172",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03266172",
+    "url": "https://clinicaltrials.gov/study/NCT03266172",
+    "briefTitle": "A Study to Compare the Pharmacokinetics (PK) of GSK2982772 Following Administration of Different Modified Release (MR) Formulations in Capsule and MR Tablet Formulations Relative to an Immediate Release (IR) Tablet Formulation and to Check the PK of MR Formulation in Capsule Following Repeat Doses",
+    "officialTitle": "A Three Part, Non-randomized, Open Label Study Designed to Assess the Pharmacokinetics of GSK2982772 Following Administration of Minitab Modified Release Formulations in a Capsule Relative to an Immediate Release Reference Tablet Formulation (Part A), the Pharmacokinetics of Escalating, Repeat Doses of a Selected Minitab Modified Release Prototype (Part B) , and the Pharmacokinetics of GSK2982772 Following Administration of Modified Release Tablet Formulations in the Fed and Fasted State (Part C) in Healthy Participants",
+    "briefSummary": "GSK2982772 is a first-in-class, highly selective, receptor-interacting protein-1 (RIP1) kinase inhibitor being developed for the treatment of inflammatory bowel disease, plaque psoriasis (PsO), rheumatoid arthritis (RA) and other disease conditions. PK data from the first time in human (FTIH) study for GSK2982772 showed that the half life of GSK2982772 was short (approximately 2 to 3 hours). A once daily (QD) formulation would be more convenient from a subject perspective and could offer the advantage of providing a flatter GSK2982772 concentration time profile. Following completion of Parts A and B, it was determined that the slowest minitab formulation provided a PK profile suitable for QD dosing but this formulation was susceptible to a food effect. This study will evaluate the pharmacokinetics of GSK2982772 following administration of different minitab MR formulations in a capsule relative to an IR reference tablet formulation, the pharmacokinetics of selected MR formulation in capsule following repeat doses for 3 days and to compare the pharmacokinetics of GSK2982772 following administration of MR tablet formulations in the fed and fasted state relative to an IR tablet formulation. The study is divided into three parts: Part A will be a non-randomized 6 periods, sequential, 6-way fixed sequence design in which up to 4 MR minitab formulations in a capsule will be evaluated. Periods 1, 2, and 3 will evaluate a slow MR release duration (nominally 24 hours), a fast MR release duration (nominally 10 hours), and IR tablet respectively. Periods 4, 5 and 6 will have flexible dose regimen and it will depend on the outcomes of Period 1 to 3. Subjects will be admitted to the clinic the previous day before dosing. Each in-patient period will consist of 3 days and 2 nights followed by a minimum washout period of 7 days between doses, for both Part A and C. In Part A and C, 16 healthy subjects will be enrolled such that at least 12 evaluable subjects complete the study. Part B will be an open-label, repeat dose study in which the selected MR minitab formulation in capsule will be evaluated. Each in-patient period will consist of 5 days and 4 nights. There will be a minimum of 7 days washout period between the last morning dose of one period and the first dose of the next period. In Part B, 10 healthy subjects will be enrolled such that at least 6 evaluable subjects complete the study. Part C of the study will be a non-randomised 6 period, sequential, fixed sequence crossover design in which MR tablet formulations will be evaluated. Periods 1 and 2 will evaluate single dose administration of a 240 milligram (mg) MR tablet and the 240 mg IR tablet (reference), respectively. Periods 3, 4, 5 and 6 will be flexible and the dosing regimen will be dependent on the outcome of Periods 1 and 2.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-09-27",
+    "primaryCompletionDate": "2018-11-21",
+    "completionDate": "2018-11-21",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 45,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Quotient Clinical"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Quotient Clinical",
+      "organization": {
+       "amassId": "AMOC_Mg8d2duXPfFevwX92XJQk2qvg1P",
+       "name": "Quotient Clinical (United Kingdom)",
+       "rorId": "03hjfdx24",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Autoimmune Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Autoimmune Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GSK2982772 Modified Release",
+     "GSK2982772 Immediate Release"
+    ],
+    "interventionMeshTerms": [
+     "GSK2982772"
+    ],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [
+     "GSK2982772",
+     "immediate release tablet",
+     "minitablet",
+     "Modified release"
+    ],
+    "orgStudyId": "205017",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "AUC (0-12) of GSK2982772 for IR Formulation in Part C: Fasted State",
+     "AUC (0-12) of GSK2982772 for MM Formulation in Part C: Fasted State",
+     "AUC(0-12) of GSK2982772 in MT Formulation: Part A",
+     "AUC(0-24) of GSK2982772 for IR Formulation in Part C: Fasted State",
+     "AUC(0-24) of GSK2982772 for MM Formulation in Part C: Fasted State",
+     "AUC(0-24) of GSK2982772 in MT Formulation: Part A",
+     "AUC(0-inf) of GSK2982772 for IR Formulation in Part C: Fasted State",
+     "AUC(0-inf) of GSK2982772 for MM Formulation in Part C: Fasted State",
+     "AUC(0-inf) of GSK2982772 in MT Formulation :Part A",
+     "AUC(0-t) of GSK2982772 for IR Formulation in Part C: Fasted State",
+     "AUC(0-t) of GSK2982772 for MM Formulation in Part C: Fasted State",
+     "AUC(0-t) of GSK2982772 in MT Formulation: Part A",
+     "Area Under the Curve From Time Zero to 12 Hours (AUC[0-12]) of GSK2982772 in IR Formulation: Part A",
+     "Area Under the Curve From Time Zero to 24 Hours (AUC[0-24]) of GSK2982772 in IR Formulation: Part A",
+     "Area Under the Curve From Time Zero to Infinity (AUC[0-inf]) of GSK2982772 in IR Formulation: Part A",
+     "Area Under the Curve From Time Zero to the Last Measurable Concentration (AUC[0-t]) of GSK2982772 in IR Formulation : Part A",
+     "C12 of GSK2982772 in Part C: Fasted State",
+     "C24 of GSK2982772 in Part C: Fasted State",
+     "Cmax of GSK2982772 for IR Formulation in Part C: Fasted State",
+     "Cmax of GSK2982772 for MM Formulation in Part C: Fasted State",
+     "Cmax of GSK2982772 in MT Formulation: Part A",
+     "Concentration at 12 Hours Post-dose (C12hour) of GSK2982772 in Part A",
+     "Concentration at 24 Hours Post-dose (C24hour) of GSK2982772 in Part A",
+     "Frelformulation Based on AUC (0-24) of GSK2982772 in Part A",
+     "Frelformulation Based on AUC (0-24) of GSK2982772 in Part C: Fasted State",
+     "Frelformulation Based on AUC (0-t) of GSK2982772 in Part C: Fasted State",
+     "Frelformulation Based on Cmax of GSK2982772 in Part A",
+     "Maximum Observed Concentration (Cmax) of GSK2982772 in IR Formulation: Part A",
+     "Ratio of Cmax to C12hour of GSK2982772 for IR Formulation in Part C: Fasted State",
+     "Ratio of Cmax to C12hour of GSK2982772 for MM Formulation in Part C: Fasted State",
+     "Ratio of Cmax to C12hour of GSK2982772 in IR Formulation: Part A",
+     "Ratio of Cmax to C12hour of GSK2982772 in MT Formulation: Part A",
+     "Ratio of Cmax to C24hour of GSK2982772 for IR Formulation in Part C: Fasted State",
+     "Ratio of Cmax to C24hour of GSK2982772 for MM Formulation in Part C: Fasted State",
+     "Ratio of Cmax to C24hour of GSK2982772 in IR Formulation: Part A",
+     "Ratio of Cmax to C24hour of GSK2982772 in MT Formulation: Part A",
+     "Relative Bioavailability (Frelformulation) Based on AUC (0-inf) of GSK2982772 in Part A",
+     "Time to Cmax (Tmax) of GSK2982772 in IR Formulation: Part A",
+     "Tmax of GSK2982772 in MT Formulation: Part A"
+    ],
+    "secondaryOutcomeMeasures": [
+     "AUC (0-24) of GSK2982772 After Meal in Part C",
+     "AUC(0-12) of GSK2982772 After Meal in Part C",
+     "AUC(0-24) of GSK2982772 in Part B",
+     "AUC(0-inf) of GSK2982772 After Meal in Part C",
+     "AUC(0-t) of GSK2982772 After Meal in Part C",
+     "C12 of GSK2982772 After Meal in Part C",
+     "Change From Baseline in Blood Pressure: Part A",
+     "Change From Baseline in Blood Pressure: Part B",
+     "Change From Baseline in Blood Pressure: Part C",
+     "Change From Baseline in Body Temperature: Part A",
+     "Change From Baseline in Body Temperature: Part B",
+     "Change From Baseline in Body Temperature: Part C",
+     "Change From Baseline in Heart Rate: Part A",
+     "Change From Baseline in Heart Rate: Part B",
+     "Change From Baseline in Heart Rate: Part C",
+     "Change From Baseline in Respiration Rate: Part A",
+     "Change From Baseline in Respiration Rate: Part B",
+     "Change From Baseline in Respiration Rate: Part C",
+     "Cmax of GSK2982772 After Meal in Part C",
+     "Cmax of GSK2982772 in Part B",
+     "Frelformulation Based on AUC (0-inf) of GSK2982772 After a High Fat Meal in Part A",
+     "Frelformulation Based on AUC (0-t) of GSK2982772 After Meal in Part C",
+     "Frelformulation Based on Cmax of GSK2982772 After Meal in Part C",
+     "Frelformulation Based on Cmax of GSK2982772 After a High Fat Meal in Part A",
+     "Number of Participants Abnormal ECG Findings: Part B",
+     "Number of Participants Abnormal ECG Findings: Part C",
+     "Number of Participants Abnormal Electrocardiogram (ECG) Findings: Part A",
+     "Number of Participants Abnormal Urinalysis Dipstick Results: Part A",
+     "Number of Participants Abnormal Urinalysis Dipstick Results: Part B",
+     "Number of Participants Abnormal Urinalysis Dipstick Results: Part C",
+     "Number of Participants With AE and SAE in Part B",
+     "Number of Participants With AE and SAE in Part C",
+     "Number of Participants With Adverse Events (AE) and Serious AEs (SAE) in Part A",
+     "Number of Participants With Emergent Clinical Chemistry Results by Potential Clinical Importance Criteria: Part A",
+     "Number of Participants With Emergent Clinical Chemistry Results by Potential Clinical Importance Criteria: Part B",
+     "Number of Participants With Emergent Clinical Chemistry Results by Potential Clinical Importance Criteria: Part C",
+     "Number of Participants With Emergent Hematology Results by Potential Clinical Importance Criteria: Part A",
+     "Number of Participants With Emergent Hematology Results by Potential Clinical Importance Criteria: Part B",
+     "Number of Participants With Emergent Hematology Results by Potential Clinical Importance Criteria: Part C",
+     "Tmax of GSK2982772 After Meal in Part C",
+     "Tmax of GSK2982772 in Part B"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2020-01-09",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects in Part A",
+      "description": "Subjects in Part A will receive GSK2982772 MR (Period 1, 2, 4, 5 and 6) and GSK2982772 IR (Period 3)"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects in Part B",
+      "description": "Subjects in Part B will receive GSK2982772 MR"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Subjects in Part C",
+      "description": "Subjects in Part C will receive GSK2982772 MR (Period 1, 3, 4, 5 and 6) and GSK2982772 IR (Period 2)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_1IVZd0Zmt7LlV2A4HvXa3XqH3Ea",
+    "nctId": null,
+    "registryId": "ACTRN12615000279527",
+    "sourceRegistry": "anzctr",
+    "sourceUrl": "https://anzctr.org.au/ACTRN12615000279527.aspx",
+    "url": "https://anzctr.org.au/ACTRN12615000279527.aspx",
+    "briefTitle": "Effect of sweetener type on acute glucose and triglyceride responses",
+    "officialTitle": "Effect of sweetener type on acute glucose and triglyceride responses in healthy adults as assessed by meal tolerance tests",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-03-30",
+    "primaryCompletionDate": null,
+    "completionDate": "2015-08-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of South Australia",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of South Australia",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_H9k37cQRhXav9DenPht3ttDUmnF",
+      "name": "Adelaide University",
+      "rorId": "028g18b61",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Obesity",
+     "Diet and Nutrition - Obesity"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "3 acute crossover interventions with 3 muffins per visit will be consumed at 8am over 15 minutes after a 12 hour fast. A cup of tea or coffee can be consumed with the snack as long as it is consumed in the same way for each test. Each muffin is 100g (raw weight) and each test meal contains 3 muffins. The three sweeteners used are Sugar (63g), Fructose (51g) and Splenda (6g). The test meal containing sucrose also includes 32g cream (35% fat) and the meal containing fructose includes 24g of cream in order to standardise the fat content. All three test meals contain 66g fat. Energy content of the Sugar meal is 4.7MJ",
+     "the Fructose meal is 4.6 MJ and the Splenda meal is 4.1MJ. Total carbohydrate is 119g for the Sugar meal, 109g for the Fructose meal and 80g for the Splenda meal. Each test will be repeated at weekly intervals and the usual diet will be continued between tests. An indwelling cannula will be inserted and remain for the 4 hours of the test. Blood samples will be taken at 0,30,60,90,120,150,180,210 and 240 minutes. Blood samples will be used to measure glucose, triglyceride, free fatty acids (measured on the Konelab) and the inflammatory markers IL1, IL6 and CRP (measured by ELISA)."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "None"
+    ],
+    "primaryOutcomeMeasures": [
+     "Blood samples will be used to measure glucose, triglyceride, and free fatty acids (measured on Konelab). These tests comprise the primary outcome.[Blood samples will be taken fasting and 30, 60, 90, 120, 150, 180,210 and 240 minutes after each test meal]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "inflammatory markers IL1, IL6 and CRP (measured by ELISA). Inflammatory markers comprise the secondary outcome.[Blood samples will be taken fasting and at 30,60, 90, 120, 150, 180, 210 and 240 minutes after each test meal]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

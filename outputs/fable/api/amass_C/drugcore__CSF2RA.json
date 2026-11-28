@@ -1,0 +1,149 @@
+{
+ "core": "drugcore",
+ "query": "CSF2RA",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_YXHsjucr0JSx1s4gFz3fTwxPW1j",
+    "chemblId": "CHEMBL1743039",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1743039",
+    "name": "MAVRILIMUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2 3 (across all indications), with 6 investigational indications.",
+    "synonyms": [
+     "CAM-3001",
+     "CAM3001",
+     "KPL-301",
+     "Mavrilimumab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2/PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Granulocyte-macrophage colony-stimulating factor receptor antagonist",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000198223",
+        "symbol": "CSF2RA",
+        "name": "colony stimulating factor 2 receptor subunit alpha",
+        "synonyms": [
+         "CD116",
+         "alphaGMR",
+         "CSF2R",
+         "GM-CSF-R-alpha",
+         "GMCSFR-alpha",
+         "GMR-alpha",
+         "CSF2RY",
+         "CDw116",
+         "CSF2RAX",
+         "CSF2RAY",
+         "CSF2RX",
+         "GMCSFR",
+         "GMR",
+         "SMDP4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000100368",
+        "symbol": "CSF2RB",
+        "name": "colony stimulating factor 2 receptor subunit beta",
+        "synonyms": [
+         "IL5RB",
+         "CD131",
+         "betaGMR",
+         "IL3RB",
+         "CDw131",
+         "SMDP5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_KjVyLwrgXSLC450DVEWOLUmUwTq",
+    "chemblId": "CHEMBL1201670",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201670",
+    "name": "SARGRAMOSTIM",
+    "description": "Protein drug with a maximum clinical stage of Approval (across all indications), with 11 approved and 132 investigational indications.",
+    "synonyms": [
+     "B1 61.012",
+     "B1-61012",
+     "Granulocyte-macrophage colony-stimulating factor sargramostim",
+     "RHU GM-CSF",
+     "RHU-GM-CSF",
+     "Sargramostim",
+     "Sargramostim rdna",
+     "allogeneic gm-csf-secreting breast cancer vaccine",
+     "gm-csf",
+     "granulocyte macrophage colony stimulating factor",
+     "granulocyte macrophage colony-stimulating factor",
+     "granulocyte-macrophage colony stimulating factor",
+     "granulocyte-macrophage colony-stimulating factor",
+     "recombinant granulocyte-macrophage colony-stimulating factor",
+     "recombinant human gm-csf",
+     "rhgm-csf",
+     "rhugm-csf"
+    ],
+    "tradeNames": [
+     "Leukine"
+    ],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Granulocyte-macrophage colony-stimulating factor receptor agonist",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000198223",
+        "symbol": "CSF2RA",
+        "name": "colony stimulating factor 2 receptor subunit alpha",
+        "synonyms": [
+         "CD116",
+         "alphaGMR",
+         "CSF2R",
+         "GM-CSF-R-alpha",
+         "GMCSFR-alpha",
+         "GMR-alpha",
+         "CSF2RY",
+         "CDw116",
+         "CSF2RAX",
+         "CSF2RAY",
+         "CSF2RX",
+         "GMCSFR",
+         "GMR",
+         "SMDP4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000100368",
+        "symbol": "CSF2RB",
+        "name": "colony stimulating factor 2 receptor subunit beta",
+        "synonyms": [
+         "IL5RB",
+         "CD131",
+         "betaGMR",
+         "IL3RB",
+         "CDw131",
+         "SMDP5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

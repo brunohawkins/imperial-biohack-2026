@@ -1,0 +1,53 @@
+{
+ "core": "drugcore",
+ "query": "SMAD7",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_XVqHuFMohsvz7zmXW4E47Rtz0lJ",
+    "chemblId": "CHEMBL3707383",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3707383",
+    "name": "MONGERSEN SODIUM",
+    "description": "Oligonucleotide drug with a maximum clinical stage of Phase 3 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "GED-0301",
+     "GED-0301 SODIUM",
+     "Mongersen sodium",
+     "mongersen"
+    ],
+    "tradeNames": [],
+    "drugType": "OLIGONUCLEOTIDE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTISENSE INHIBITOR",
+      "mechanismOfAction": "SMAD-7 mRNA antisense inhibitor",
+      "targetType": "nucleic-acid",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000101665",
+        "symbol": "SMAD7",
+        "name": "SMAD family member 7",
+        "synonyms": [
+         "MADH8",
+         "MADH7",
+         "SMAD 7",
+         "hSMAD7",
+         "MAD homolog 7",
+         "Mothers against DPP homolog 7",
+         "MAD homolog 8",
+         "Mothers against DPP homolog 8",
+         "CRCS3"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

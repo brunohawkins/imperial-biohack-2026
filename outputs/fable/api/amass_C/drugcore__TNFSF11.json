@@ -1,0 +1,91 @@
+{
+ "core": "drugcore",
+ "query": "TNFSF11",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_JNOOjCSONBiOsxcuH2kahR96EKz",
+    "chemblId": "CHEMBL1237023",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237023",
+    "name": "DENOSUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Approval (across all indications), with 20 approved and 37 investigational indications.",
+    "synonyms": [
+     "AMG 162",
+     "AMG-162",
+     "AMG162",
+     "CTP-41",
+     "CTP41",
+     "Ct-p41",
+     "Denosumab",
+     "Denosumab biosimilar (ct-p41)",
+     "Denosumab biosimilar (hlx-14)",
+     "Denosumab biosimilar (ql-1206)",
+     "Denosumab biosimilar tk-006",
+     "Denosumab-bbdz",
+     "HLX-14",
+     "Hlx14",
+     "Jubbonti",
+     "QL-1206",
+     "QL1206",
+     "Ql1206",
+     "TK-006",
+     "TK006",
+     "Wyost",
+     "dmab",
+     "enz215",
+     "eu-den",
+     "eu-prolia",
+     "ly06006",
+     "mb09",
+     "rnakl",
+     "sb16",
+     "us-den",
+     "us-licensed prolia",
+     "us-prolia",
+     "us-xgeva"
+    ],
+    "tradeNames": [
+     "Jubbonti",
+     "Prolia",
+     "Prolia, ranmark xgeva",
+     "Prolia, xgeva",
+     "Wyost",
+     "Xgeva"
+    ],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tumor necrosis factor ligand superfamily member 11 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000120659",
+        "symbol": "TNFSF11",
+        "name": "TNF superfamily member 11",
+        "synonyms": [
+         "TRANCE",
+         "RANKL",
+         "OPGL",
+         "ODF",
+         "CD254",
+         "mTNFSF11",
+         "sTNFSF11",
+         "OPTB2",
+         "TNLG6B",
+         "hRANKL2",
+         "sOdf"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

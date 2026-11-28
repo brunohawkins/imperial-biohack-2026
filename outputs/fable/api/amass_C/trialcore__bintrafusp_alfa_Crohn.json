@@ -1,0 +1,1059 @@
+{
+ "core": "trialcore",
+ "query": "bintrafusp alfa Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_VriBnZAxXEewvVG49WRy25AiK9s",
+    "nctId": null,
+    "registryId": "NL-OMON50165",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/50165",
+    "url": "https://onderzoekmetmensen.nl/en/trial/50165",
+    "briefTitle": "A Phase Ib Trial to Evaluate the Efficacy and Safety of Bintrafusp Alfa Monotherapy in Metastatic or Locally Advanced/Unresectable Urothelial Cancer with Disease Progression or Recurrence Following Treatment with a Platinum Agent",
+    "officialTitle": "A Phase Ib Trial to Evaluate the Efficacy and Safety of Bintrafusp Alfa Monotherapy in Metastatic or Locally Advanced/Unresectable Urothelial Cancer with Disease Progression or Recurrence Following Treatment with a Platinum Agent - GSK213152",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-07-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 6,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline Research & Development Ltd.",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline Research & Development Ltd.",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_4fIGUDgf56p4eYvCXoXHpoAMPTt",
+      "name": "GlaxoSmithKline Research & Development Limited (United Kingdom)",
+      "rorId": "05mayyh83",
+      "root": {
+       "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+       "name": "GlaxoSmithKline (United Kingdom)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Bladder cancer",
+     "urothelial cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Bintrafusp alfa will be administered intravenously (IV) at a dose of 1200 mg once every 2 weeks (Q2W) until confirmed disease progression, death, unacceptable toxicity, study withdrawal, or up to 24 months after a confirmed complete response (CR)."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2020-000416-29-NL",
+     "NL73512.056.20"
+    ],
+    "primaryOutcomeMeasures": [
+     "Confirmed Overall Response per RECIST 1.1 assessed by investigator."
+    ],
+    "secondaryOutcomeMeasures": [
+     "- Duration of response (DOR), progression free survival (PFS), according to RECIST 1.1, assessed by the investigator. - Confirmed Overall Response, DOR, PFS, per RECIST 1.1 as assessed by the IRC (independent review committee). - Overall survival. - Frequency and severity of AEs using NCI-CTCAE v5. - Observed bintrafusp alfa serum concentrations at the end (Ceoi) and right before infusions (Ctrough). - Number and percentage of participants that develop anti-drug antibodies against bintrafusp alfa."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Fpuqh4L2f1eLVB3It18E4A3xfEw",
+    "nctId": "NCT05061823",
+    "registryId": "NCT05061823",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05061823",
+    "url": "https://clinicaltrials.gov/study/NCT05061823",
+    "briefTitle": "Bintrafusp Alfa Program Rollover Study",
+    "officialTitle": "An Open-label, Multicenter Follow-up Study to Collect Long-term Data on Participants From Multiple Bintrafusp Alfa (M7824) Clinical Studies",
+    "briefSummary": "This study is designed to provide continuous access to treatment with bintrafusp alfa for eligible participants from ongoing bintrafusp alfa parent studies (NCT02517398, NCT02699515, NCT04246489, NCT03840915, NCT03631706, NCT04551950, NCT03833661 and NCT04066491) and to collect long-term safety and efficacy data.\nStudy Duration: All participants in this rollover study will be treated with bintrafusp alfa until meeting defined criteria in the protocol for discontinuation, until study intervention is commercially accessible and provisioned via marketed product, or until end of study.\nThe study also includes a 5 years survival follow-up after last dose of the study treatment.\nTreatment Duration: Treatment under the rollover protocol according to the interval and dosing schedule in the parent protocol until discontinuation.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-12-01",
+    "primaryCompletionDate": "2025-03-21",
+    "completionDate": "2025-03-21",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 22,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "EMD Serono Research & Development Institute, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Merck KGaA, Darmstadt, Germany"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "EMD Serono Research & Development Institute, Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Merck KGaA, Darmstadt, Germany",
+      "organization": {
+       "amassId": "AMOC_2Tf6PvVuO9coETXBm4lk1Ni9uin",
+       "name": "Merck KGaA, Darmstadt (Germany)",
+       "rorId": "04b2dty93",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Cancer",
+     "Lung Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Lung Neoplasms",
+     "Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Bintrafusp alfa"
+    ],
+    "interventionMeshTerms": [
+     "bintrafusp alfa protein, human"
+    ],
+    "facilityCountries": [
+     "TR",
+     "US",
+     "JP",
+     "DE",
+     "CN",
+     "KR",
+     "IT",
+     "BE",
+     "UA",
+     "ES",
+     "RU",
+     "TW"
+    ],
+    "keywords": [
+     "Bintrafusp alfa",
+     "Efficacy",
+     "Human transforming growth factor \u03b2 (TGF\u03b2) receptor II",
+     "Performance Status",
+     "Programmed death ligand 1",
+     "Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST1.1)",
+     "Safety",
+     "Solid Tumors",
+     "Survival Follow-up",
+     "Tumor response"
+    ],
+    "orgStudyId": "MS200647_0054",
+    "secondaryIds": [
+     "2021-000179-36"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Treatment Emergent Adverse Events (TEAEs) and Treatment Related AEs (TRAEs)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall Survival (OS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2026-02-02",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Bintrafusp alfa",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_DwnVOpzcNm1OViUUO7OjQfEIxd0",
+    "nctId": null,
+    "registryId": "EUCTR2018-003707-19-DE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2018-003707-19",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2018-003707-19",
+    "briefTitle": "Phase II Study of M7824 Monotherapy in Participants With Locally Advanced or Metastatic Biliary Tract Cancer Who Fail or are Intolerant to First-line Platinum Based Chemotherapy",
+    "officialTitle": "A Phase II, Multicenter, Open label Study to Investigate the Clinical Efficacy of M7824 Monotherapy in Participants With Locally Advanced or Metastatic Biliary Tract Cancer Who Fail or are Intolerant to First line Platinum Based Chemotherapy",
+    "briefSummary": "Main Objective: To evaluate clinical efficacy of M7824 based on ORR\n\nSecondary Objective: \u2022To evaluate clinical efficacy of M7824 based on duration of response (DOR) \u2022To evaluate clinical efficacy of M7824 based on durable response rate (DRR) \u2022To evaluate clinical safety of M7824 \u2022To evaluate clinical efficacy based on progression free survival (PFS) \u2022To evaluate ORR, DOR, DRR and PFS by Investigator read \u2022To evaluate clinical efficacy based on overall survival (OS) \u2022To characterize the pharmacokinetic (PK) profile of M7824 \u2022To characterize the immunogenicity of M7824 \u2022To evaluate clinical efficacy of M7824 based on ORR, DOR and DRR according to programmed death ligand 1 (PD-L1) expression and microsatellite instability (MSI) status retrospectively",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-08-06",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 141,
+    "enrollmentType": null,
+    "sponsorName": "Merck KGaA",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck KGaA",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_2Tf6PvVuO9coETXBm4lk1Ni9uin",
+      "name": "Merck KGaA, Darmstadt (Germany)",
+      "rorId": "04b2dty93",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Biliary Tract Cancer",
+     "Neoplasm biliary tract",
+     "Intrahepatic cholangiocarcinoma",
+     "Extrahepatic cholangiocarcinoma",
+     "Gallbladder cancer",
+     "Cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "M7824",
+     "bintrafusp alfa",
+     "MSB0011359C"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "US",
+     "TW",
+     "ES",
+     "DE",
+     "GB",
+     "IT",
+     "JP",
+     "CN",
+     "KR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "MS200647_0047",
+     "140345",
+     "2018-003707-19-FR"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Confirmed objective response (OR) according to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1) assessed by IRC",
+     "Timepoint(s) of evaluation of this end point: from first administration of study intervention to up to month 24"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): 1.DOR assessed from complete response (CR) or partial response (PR) until progression of disease (PD), death, or last tumor assessment assessed by an IRC 2.Durable response of at least 6 months according to RECIST 1.1 assessed by an IRC 3.Occurrence of treatment-emergent adverse events (TEAEs) and treatment related adverse events (AEs), including adverse events of special interest (AESIs) 4.PFS according to RECIST 1.1 assessed by an IRC 5.OR, DOR, DRR, and PFS according to RECIST 1.1 assessed by Investigator read 6.OS 7.The concentration observed immediately at the end of infusion (CEOI) of M7824 8.The concentration observed immediately before next dosing (corresponding to pre-dose or trough concentration [Ctrough] for multiple dosing) of M7824 9.Immunogenicity of M7824 as measured by antidrug antibody (ADA) assay 10.Confirmed OR according to RECIST 1.1 assessed by an IRC according to PD-L1 expression and MSI status 11.DOR and durable response of at least 6 months according to RECIST 1.1 assessed by IRC according to PD-L1 expression and MSI status",
+     "Timepoint(s) of evaluation of this end point: 1-2.from first documentation of objective response (CR or PR) to the date of first documentation of objective PD or death due to any cause 3.from first dose to 30 days after last treatment 4-5.from first documentation of objective response (CR or PR) to the date of first documentation of objective PD or death due to any cause 6.from first administration of study intervention to the date of death due to any cause 7-8.Q6W up to/including W25, then Q12W from first administration of study intervention to last dose of treatment 9.Q6W up to/including W25, then Q12W from screening through 12 weeks (\u00b1 2 weeks) after last treatment 10-11.from first administration of study intervention to to the date of first documentation of objective progression of disease (PD) or death due to any cause"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_BJV8DaQ70vXrBX1uJW9x1kkTXz8",
+    "nctId": "NCT04489940",
+    "registryId": "NCT04489940",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04489940",
+    "url": "https://clinicaltrials.gov/study/NCT04489940",
+    "briefTitle": "Bintrafusp Alfa in High Mobility Group AT-Hook 2 (HMGA2) Expressing Triple Negative Breast Cancer",
+    "officialTitle": "A Phase II, Multicenter, Open Label Study of Bintrafusp Alfa (M7824) Monotherapy in Participants With HMGA2-expressing Triple Negative Breast Cancer",
+    "briefSummary": "The main purpose of this study was to evaluate bintrafusp alfa monotherapy in participants with triple negative breast cancer (TNBC) who express high levels of HMGA2 as determined by a centralized reverse transcriptase-polymerase chain reaction (RT-PCR) test.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-10-12",
+    "primaryCompletionDate": "2022-01-27",
+    "completionDate": "2022-07-08",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 11,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "EMD Serono Research & Development Institute, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Merck Healthcare KGaA, Darmstadt, Germany, an affiliate of Merck KGaA, Darmstadt, Germany"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "EMD Serono Research & Development Institute, Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Merck Healthcare KGaA, Darmstadt, Germany, an affiliate of Merck KGaA, Darmstadt, Germany",
+      "organization": {
+       "amassId": "AMOC_KKkK4hGpovryKpwZbxdyj3zO2gJ",
+       "name": "Merck Healthcare KGaA, Darmstadt (Germany)",
+       "rorId": "04vpzfb52",
+       "root": {
+        "amassId": "AMOC_2Tf6PvVuO9coETXBm4lk1Ni9uin",
+        "name": "Merck KGaA, Darmstadt (Germany)"
+       }
+      }
+     }
+    ],
+    "conditions": [
+     "Triple Negative Breast Neoplasms"
+    ],
+    "conditionMeshTerms": [
+     "Breast Neoplasms",
+     "Triple Negative Breast Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Bintrafusp alfa"
+    ],
+    "interventionMeshTerms": [
+     "bintrafusp alfa protein, human"
+    ],
+    "facilityCountries": [
+     "US",
+     "RU",
+     "BE",
+     "ES",
+     "FR",
+     "IT"
+    ],
+    "keywords": [
+     "Bintrafusp alfa",
+     "Breast Cancer",
+     "M7824",
+     "MS200647",
+     "Programmed death-ligand 1",
+     "Transforming growth factor-\u03b2 (TGF-\u03b2)"
+    ],
+    "orgStudyId": "MS200647_0020",
+    "secondaryIds": [
+     "2019-004833-18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Objective Response Rate (ORR) According to Response Evaluation Criteria in Solid Tumors (RECIST Version 1.1) Assessed by an Independent Review Committee (IRC)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Durable Response Rate (DRR) According to Response Evaluation Criteria in Solid Tumors (RECIST Version 1.1) Assessed by Investigator",
+     "Durable Response Rate (DRR) of at Least 6 Months Assessed by an Independent Review Committee (IRC)",
+     "Duration of Response (DOR) According to RECIST Version 1.1",
+     "Duration of Response (DOR) According to Response Evaluation Criteria in Solid Tumors (RECIST Version 1.1) Assessed by the Investigator",
+     "Immediate Observed Serum Concentration at End of Infusion (Ceoi) of Bintrafusp Alfa",
+     "Number of Participants With Positive Anti-Drug Antibody (ADA) of Bintrafusp Alfa",
+     "Number of Participants With Treatment-Emergent Adverse Events (TEAEs), Treatment-Related AEs, and Adverse Events of Special Interest (AESIs)",
+     "Objective Response Rate (ORR) According to Response Evaluation Criteria in Solid Tumors (RECIST Version 1.1) Assessed by the Investigator",
+     "Overall Survival (OS)",
+     "Progression-Free Survival (PFS) According to RECIST Version 1.1 Assessed by the IRC",
+     "Progression-Free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors (RECIST Version 1.1) Assessed by Investigator",
+     "Serum Trough Concentration Levels (Ctrough) of Bintrafusp Alfa"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2023-04-10",
+    "whyStopped": "The study was prematurely discontinued by the sponsor due to probability of success which was too low to justify the continuation of recruitment.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Bintrafusp alfa",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_ADfuvp5cp1kMluZvY0Kbf9phHBn",
+    "nctId": "NCT04349280",
+    "registryId": "NCT04349280",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04349280",
+    "url": "https://clinicaltrials.gov/study/NCT04349280",
+    "briefTitle": "A Study to Evaluate the Efficacy and Safety of Bintrafusp Alfa (M7824) Monotherapy in Metastatic or Locally Advanced Urothelial Cancer",
+    "officialTitle": "A Phase Ib Trial to Evaluate the Efficacy and Safety of Bintrafusp Alfa Monotherapy in Metastatic or Locally Advanced/Unresectable Urothelial Cancer With Disease Progression or Recurrence Following Treatment With a Platinum Agent",
+    "briefSummary": "The purpose of this study is to evaluate bintrafusp alfa in participants with metastatic or locally advanced urothelial cancer. This trial provides the first evaluation of bintrafusp alfa in participants with urothelial cancer that has progressed following platinum therapy.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-10-15",
+    "primaryCompletionDate": "2022-08-15",
+    "completionDate": "2022-08-15",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 25,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Merck KGaA, Darmstadt, Germany"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Merck KGaA, Darmstadt, Germany",
+      "organization": {
+       "amassId": "AMOC_2Tf6PvVuO9coETXBm4lk1Ni9uin",
+       "name": "Merck KGaA, Darmstadt (Germany)",
+       "rorId": "04b2dty93",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Neoplasms"
+    ],
+    "conditionMeshTerms": [
+     "Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Bintrafusp alfa"
+    ],
+    "interventionMeshTerms": [
+     "bintrafusp alfa protein, human"
+    ],
+    "facilityCountries": [
+     "NL",
+     "ES",
+     "FR",
+     "US",
+     "CA"
+    ],
+    "keywords": [
+     "Bintrafusp Alfa",
+     "M7824",
+     "Platinum Agent",
+     "Response Evaluation Criteria in Solid Tumors",
+     "Urothelial Cancer"
+    ],
+    "orgStudyId": "213152",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Confirmed Overall Response Rate (ORR) Assessed by Investigator Per Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Participants With Treatment Emergent Adverse Events (AEs) and Treatment Emergent Serious Adverse Events (SAEs)",
+     "Number of Participants With Worst Grade Treatment Emergent AEs"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2024-04-18",
+    "whyStopped": "Primary investigator withdrew the participant due to an SAE",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Participants receiving bintrafusp alfa",
+      "description": "Participants will receive bintrafusp alfa."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_XPuBEMkGXphMu1Dp2K4r6uI6j49",
+    "nctId": "NCT04246489",
+    "registryId": "NCT04246489",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04246489",
+    "url": "https://clinicaltrials.gov/study/NCT04246489",
+    "briefTitle": "Bintrafusp Alfa Monotherapy in Platinum-Experienced Cervical Cancer",
+    "officialTitle": "A Phase II, Multicenter, Open Label Study of Bintrafusp Alfa (M7824) Monotherapy in Participants With Advanced, Unresectable Cervical Cancer With Disease Progression During or After Platinum-Containing Chemotherapy",
+    "briefSummary": "The main purpose of this study was to evaluate clinical efficacy and safety of bintrafusp alfa in participants with advanced, unresectable cervical cancer with disease progression during or after platinum-containing chemotherapy.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-03-30",
+    "primaryCompletionDate": "2022-04-05",
+    "completionDate": "2022-12-14",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 146,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "EMD Serono Research & Development Institute, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Merck KGaA, Darmstadt, Germany"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "EMD Serono Research & Development Institute, Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Merck KGaA, Darmstadt, Germany",
+      "organization": {
+       "amassId": "AMOC_2Tf6PvVuO9coETXBm4lk1Ni9uin",
+       "name": "Merck KGaA, Darmstadt (Germany)",
+       "rorId": "04b2dty93",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Uterine Cervical Neoplasms"
+    ],
+    "conditionMeshTerms": [
+     "Uterine Cervical Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Bintrafusp alfa"
+    ],
+    "interventionMeshTerms": [
+     "bintrafusp alfa protein, human"
+    ],
+    "facilityCountries": [
+     "ES",
+     "FR",
+     "BE",
+     "HU",
+     "JP",
+     "CN",
+     "US",
+     "KR",
+     "AR",
+     "AU",
+     "RU",
+     "BR"
+    ],
+    "keywords": [
+     "Bintrafusp alfa",
+     "Cervical Cancer",
+     "INTR@PID",
+     "M7824",
+     "programmed death-ligand 1",
+     "Transforming growth factor-\u03b2 (TGF-\u03b2)"
+    ],
+    "orgStudyId": "MS200647_0017",
+    "secondaryIds": [
+     "2019-003583-40"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Confirmed Objective Response According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) as Assessed by Independent Review Committee (IRC)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Durable Response According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) as Assessed by Independent Review Committee (IRC)",
+     "Duration of Response (DOR) According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) as Assessed by Independent Review Committee (IRC)",
+     "Number of Participants With Confirmed Objective Response According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) as Assessed by the Investigator",
+     "Number of Participants With Positive Antidrug Antibodies (ADA)",
+     "Number of Participants With Treatment-Emergent Adverse Events (TEAEs) and Treatment-Related TEAEs, Including Adverse Event of Special Interests (AESIs)",
+     "Overall Survival (OS) as Assessed According to Programmed Death Ligand 1 (PD-L1) Expression",
+     "Overall Survival (OS)",
+     "PFS According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) as Assessed by Independent Review Committee (IRC) According to Programmed Death Ligand 1 (PD-L1) Expression",
+     "Percentage of Participants With Confirmed Objective Response According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) as Assessed by Independent Review Committee (IRC) According to Programmed Death Ligand 1 (PD-L1) Expression",
+     "Progression-Free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors (RECIST Version 1.1) Assessed by Independent Review Committee (IRC)",
+     "Serum Concentration at End of Infusion (CEOI) of Bintrafusp Alfa",
+     "Serum Pre-Dose Concentrations (Ctrough) of Bintrafusp Alfa"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "FEMALE",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2023-05-09",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Bintrafusp alfa",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_49W1IQnEksZdWFyPcShrTIpFqwH",
+    "nctId": "NCT04066491",
+    "registryId": "NCT04066491",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04066491",
+    "url": "https://clinicaltrials.gov/study/NCT04066491",
+    "briefTitle": "Gemcitabine Plus Cisplatin With or Without Bintrafusp Alfa (M7824) in Participants With 1L BTC",
+    "officialTitle": "A Phase II/III, Multicenter, Randomized, Placebo-controlled Study of Gemcitabine Plus Cisplatin With or Without Bintrafusp Alfa (M7824) as First-line Treatment of Biliary Tract Cancer",
+    "briefSummary": "Study consisted of an open-label, safety run-in part and a randomized, double-blind, placebo-controlled Phase 2/3 part. In the Phase 2/3 part, the study was evaluated whether bintrafusp alfa in combination with the current standard of care (SoC) (gemcitabine plus cisplatin) improves overall survival (OS) in chemotherapy and immunotherapy-na\u00efve participants with locally advanced or metastatic Biliary Tract Cancer (BTC) compared to placebo, gemcitabine and cisplatin.",
+    "acronym": null,
+    "phase": "PHASE2/PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-09-20",
+    "primaryCompletionDate": "2021-05-20",
+    "completionDate": "2022-11-10",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 309,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "EMD Serono Research & Development Institute, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Merck KGaA, Darmstadt, Germany"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "EMD Serono Research & Development Institute, Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Merck KGaA, Darmstadt, Germany",
+      "organization": {
+       "amassId": "AMOC_2Tf6PvVuO9coETXBm4lk1Ni9uin",
+       "name": "Merck KGaA, Darmstadt (Germany)",
+       "rorId": "04b2dty93",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Biliary Tract Cancer",
+     "Cholangiocarcinoma",
+     "Gallbladder Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Biliary Tract Neoplasms",
+     "Camurati-Engelmann Syndrome",
+     "Cholangiocarcinoma",
+     "Gallbladder Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Cisplatin",
+     "Gemcitabine",
+     "M7824",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Cisplatin",
+     "Gemcitabine"
+    ],
+    "facilityCountries": [
+     "FR",
+     "US",
+     "ES",
+     "BR",
+     "CN",
+     "DE",
+     "AU",
+     "JP",
+     "AR",
+     "KR",
+     "PL",
+     "TW",
+     "CL",
+     "GB",
+     "IT"
+    ],
+    "keywords": [
+     "Ampullary cancer",
+     "Bintrafusp alfa",
+     "Cholangiocarcinoma",
+     "Gallbladder Cancer",
+     "M7824",
+     "Metastatic Biliary Tract Cancer",
+     "Programmed death-ligand 1",
+     "Transforming growth factor-beta"
+    ],
+    "orgStudyId": "MS200647_0055",
+    "secondaryIds": [
+     "2019-001992-35"
+    ],
+    "primaryOutcomeMeasures": [
+     "Double-blind Part: Overall Survival",
+     "Safety Run-in Part: Number of Participants Who Experienced Dose Limiting Toxicities (DLTs)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Double-blind Part: Durable Response of at Least 6 Months According to Response Evaluation Criteria In Solid Tumors (RECIST) Version 1.1 as Assessed by Investigator",
+     "Double-blind Part: Duration of Response (DOR) According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) as Assessed by Independent Review Committee (IRC)",
+     "Double-blind Part: Number of Participants With Treatment-Emergent Adverse Events (TEAEs), Serious TEAEs (SAEs), Treatment Related TEAEs and Adverse Events of Special Interest (AESIs) According to NCI-CTCAE Version 5.0",
+     "Double-blind Part: Percentage of Participants With Confirmed Objective Response According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) as Assessed by Independent Review Committee (IRC)",
+     "Double-blind Part: Progression-Free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors (RECIST Version 1.1) Assessed by Independent Review Committee (IRC)",
+     "Safety Run-in Part: Number of Participants With Grade Greater Than or Equal (>=) 3 Laboratory Abnormalities",
+     "Safety Run-in Part: Number of Participants With Treatment-Emergent Adverse Events (TEAEs), Serious TEAEs (SAEs) and Treatment Related TEAEs According to National Cancer Institute-Common Terminology Criteria for Adverse Events (NCI-CTCAE) Version 5.0"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2022-06-13",
+    "whyStopped": "Based on a review of data conducted by the Independent Data Monitoring Committee (IDMC), Sponsor decided to discontinue this study as the study was unlikely to achieve the primary objective of overall survival.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Double-blinded Part: M7824 + Gemcitabine + Cisplatin",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Safety Run-In Part: M7824 + Gemcitabine + Cisplatin",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Double-blinded Part: Placebo + Gemcitabine + Cisplatin",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_SNwCXSpRcswby40DXgfBidS5jQ7",
+    "nctId": null,
+    "registryId": "NL-OMON52872",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/52872",
+    "url": "https://onderzoekmetmensen.nl/en/trial/52872",
+    "briefTitle": "TGF-\u03b2 And PDL-1 inhibition with Bintrafusp alfa in Esophageal Squamous Cell carcinoma combined with chemoradiation TheRapY (TAPESTRY)",
+    "officialTitle": "TGF-\u03b2 And PDL-1 inhibition with Bintrafusp alfa in Esophageal Squamous Cell carcinoma combined with chemoradiation TheRapY (TAPESTRY) - TAPESTRY",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-12-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 67,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Medische oncologie",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Medische oncologie",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "esophageal squamous cell carcinoma",
+     "esophagus cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Bintrafusp alfa is added to the standard therapy on day 1, 22 and 43 of treatment"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CTIS2023-503312-32-00",
+     "EUCTR202000207936-NL",
+     "NL73750.018.20"
+    ],
+    "primaryOutcomeMeasures": [
+     "The primary endpoint is feasibility defined as percentage of patients that complets at least two of the three planned cylces of bintrafusp alfa. Patients that do not complete treatment with bintrafusp alfa for reasons other than toxicity will be replaced and not included in the analysis of the primary end point."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary endpoints are: - Incidence and severity of toxicity defined according to CTCAE v5 and Radiation Oncology Group (RTOG) criteria. - Safety of Bintrafusp alfa in combination with chemoradiotherapy - Percentage completion of chemotherapy and radiation treatment. - Percentage withdrawal rate from chemoradiation due to bintrafusp alfa related complications - Infield locoregional progression free survival. - Any progression free survival. - 1*year progression free survival. - Overall survival. - Quality of life, measured by EORTC QLQ C3070 and the EORTC OG2571, and dysphagia adapted from Mellow and Pinkas.72 Exploratory endpoints are: - Potential biomarker development based on assessment of tumour and duodenal biopsies, faeces and blood samples. - Other patient reported outcome measures (PROMs), including but not limited to anxiety and depression, worry of cancer progression and work productivity."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2GFqddADqa0HbCJv02bpHeVsFuZ",
+    "nctId": null,
+    "registryId": "EUCTR2020-002079-36-NL",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2020-002079-36",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2020-002079-36",
+    "briefTitle": "Feasability study for treatment with definitive chemoradiotherapy and bintrafusp alfa for patients with esophageal cancer (TAPESTRY)",
+    "officialTitle": "TGF-\u00df And PDL-1 inhibition with Bintrafusp alfa in Esophageal Squamous Cell carcinoma combined with chemoradiation TheRapY (TAPESTRY) - TAPESTRY",
+    "briefSummary": "Main Objective: The primary objective of the study is to assess the feasibility of bintrafusp alfa combined with definitive chemoradiation (carboplatin, paclitaxel and radiation) in terms of completion of treatment with bintrafusp alfa of patients with squamous cell carcinoma of the esophagus or gastroesophageal junction.\n\nSecondary Objective: 1.Incidence and severity of toxicity defined according to CTCAE v5 and Radiation Oncology Group (RTOG) criteria. 2. Safety of bintrafusp alfa in combination with definitive chemoradiotherapy 3.Percentage completion of chemotherapy and radiation treatment 4.Percentage withdrawal rate from chemoradiation due to bintrafusp alfa related complications 5.Infield locoregional progression free survival 6.Any progression free survival 7.Overall survival 8.Quality of life, with a special focus on dysphagia 9.To perform exploratory biomarker analyses from tumor tissue and blood-derived samples and correlate with safety and clinical outcome.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-10-20",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 52,
+    "enrollmentType": null,
+    "sponsorName": "Amsterdam University Medical Centers",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amsterdam University Medical Centers",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_90M3tt18dTlRihKRsrM33soMKGj",
+      "name": "Amsterdam UMC",
+      "rorId": "05grdyy37",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Esophageal squamous cell carcinoma",
+     "Cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "bintrafusp alfa",
+     "Paclitaxel",
+     "Carboplatin"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "73750"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary endpoint is feasibility defined as percentage of patients that complets at least two of the three planned cylces of bintrafusp alfa.",
+     "Timepoint(s) of evaluation of this end point: After last treatment cycle"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): 1.Incidence and severity of toxicity defined according to CTCAE v5 and Radiation Oncology Group (RTOG) criteria. 2. Safety of bintrafusp alfa in combination with definitive chemoradiotherapy 3.Percentage completion of chemotherapy and radiation treatment 4.Percentage withdrawal rate from chemoradiation due to bintrafusp alfa related complications 5.Infield locoregional progression free survival 6.Any progression free survival 7.Overall survival 8.Quality of life, with a special focus on dysphagia 9.Potential biomarker development based on assessment of tumour and duodenal biopsies, faeces and blood samples",
+     "Timepoint(s) of evaluation of this end point: During treatment and one week after treatment. Follow up data will be collected following standard follow up visits."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

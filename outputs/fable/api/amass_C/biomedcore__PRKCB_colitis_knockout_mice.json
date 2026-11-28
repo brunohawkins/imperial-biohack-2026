@@ -1,0 +1,316 @@
+{
+ "core": "biomedcore",
+ "query": "PRKCB colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_8WV8nhF1tBamz9idlJElxaHeK7Q",
+    "pmid": "32929374",
+    "pmcid": "PMC7482802",
+    "doi": "10.7150/thno.44250",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32929374/",
+    "title": "circ-PRKCB acts as a ceRNA to regulate p66Shc-mediated oxidative stress in intestinal ischemia/reperfusion",
+    "abstract": "Background: Oxidative stress has emerged as an essential factor in the pathogenesis of intestinal ischemia/reperfusion (I/R) injury. The adaptor protein p66Shc is a key regulator of reactive oxygen species (ROS) generation and a mediator of I/R damage in the intestine, but the upstream mechanisms that directly regulate p66Shc expression during intestinal I/R remain largely unknown. Recent studies have suggested that noncoding RNAs, such as circular RNAs (circRNAs), are important players in physiological and pathological processes based on their versatile regulatory roles in gene expression. The aim of this study was to elucidate the contribution of p66Shc to oxidative damage in intestinal I/R and to investigate the regulation of p66Shc by circRNA sponges. Methods: Intestinal I/R was induced in mice via superior mesenteric artery (SMA) occlusion. A miR-339-5p agomir or circ-protein kinase C beta (PRKCB) siRNA was injected intravenously before I/R challenge. In addition, Caco-2 cells were subjected to hypoxia/reoxygenation (H/R) in vitro to simulate an in vivo I/R model. Results:In vitro, p66Shc deficiency significantly reduced H/R-induced ROS overproduction by attenuating mitochondrial superoxide anion (O2-) levels, suppressing NADPH oxidase activity and enhancing antioxidant enzyme expression. Moreover, miR-339-5p was identified to directly regulate p66Shc expression in the intestine. Furthermore, we found that a circRNA transcribed from the PRKCB gene, named circ-PRKCB, acted as an endogenous miR-339-5p sponge to regulate p66Shc expression. circ-PRKCB silencing or miR-339-5p overexpression significantly downregulated p66Shc expression and attenuated oxidative stress levels and I/R injury in vivo and in vitro. Notably, the increased circ-PRKCB levels and decreased miR-339-5p levels associated with murine intestinal I/R were consistent with those in patients with intestinal infarction. Conclusions: Our findings reveal a crucial role for the circ-PRKCB/miR-339-5p/p66Shc signaling pathway in regulating oxidative stress in the I/R intestine. This pathway may be a potential therapeutic target for intestinal I/R injury.",
+    "authors": [
+     "Dongcheng Feng",
+     "Zhecheng Wang",
+     "Yan Zhao",
+     "Li Yang",
+     "Deshun Liu",
+     "Zhao Chen",
+     "Shili Ning",
+     "Yan Hu",
+     "Jihong Yao",
+     "Xiaofeng Tian"
+    ],
+    "journal": "Theranostics",
+    "issn": "1838-7640",
+    "volumeIssue": "10(23)",
+    "language": "eng",
+    "publicationDate": "2020-08-29",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 34,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Disease Models, Animal",
+     "Gene Knockdown Techniques",
+     "Humans",
+     "Intestinal Mucosa",
+     "Male",
+     "Mice",
+     "MicroRNAs",
+     "Mitochondria",
+     "Oxidative Stress",
+     "RNA, Circular",
+     "RNA, Small Interfering",
+     "Reactive Oxygen Species",
+     "Reperfusion Injury",
+     "Signal Transduction",
+     "Src Homology 2 Domain-Containing, Transforming Protein 1"
+    ],
+    "keywords": [
+     "circular RNA",
+     "intestinal ischemia/reperfusion",
+     "miR-339-5p",
+     "oxidative stress",
+     "p66Shc"
+    ],
+    "substances": [
+     "MIRN-339 microRNA, mouse",
+     "MicroRNAs",
+     "RNA, Circular",
+     "RNA, Small Interfering",
+     "Reactive Oxygen Species",
+     "Shc1 protein, mouse",
+     "Src Homology 2 Domain-Containing, Transforming Protein 1"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_7zo9sFsDw3uSZAzfJPvn1LlA5AB",
+    "pmid": "37889323",
+    "pmcid": null,
+    "doi": "10.1007/s00011-023-01806-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37889323/",
+    "title": "Identification of novel N7-methylguanine-related gene signatures associated with ulcerative colitis and the association with biological therapy",
+    "abstract": "OBJECTIVE: \nUlcerative colitis (UC) is an inflammatory disease characterized by recurrent episodes of chronic intestinal inflammation. It is closely associated with immune dysregulation in the intestines. However, the mechanisms underlying the role of immune-related N7-methylguanosine (m7G) internal modification in UC remain unclear.\nMETHODS: \nWe conducted a screening of differentially expressed genes (DEGs) associated with m7G and performed immune infiltration analysis. We then investigated the correlation between m7G-related DEGs and immune cells or pathways. To further explore the functional implications, we conducted functional enrichment analysis to identify gene modules that strongly correlated with hub gene expression. In addition, we constructed a miRNA regulatory network for the hub genes in UC. Furthermore, we examined the association between hub genes and disease remission in UC patients undergoing biologic therapy.\nRESULTS: \nWe obtained 13 m7G-related DEGs and conducted an in-depth analysis of immune infiltration. Among them, we identified five hub genes (NUDT7, NUDT12, POLR2H, QKI, and PRKCB) that showed diagnostic potential for UC. Through WGCNA and KEGG analysis, we found that gene modules strongly correlated with m7G hub gene expression were enriched in inflammation-related pathways. Furthermore, Kaplan-Meier survival analysis revealed a significant association between changes in hub gene expression levels and disease remission in UC patients undergoing biologic therapy.\nCONCLUSION: \nThe findings of this study demonstrate that five m7G-related DEGs, including the m7G-modified recognition protein QKI, play a key role in the occurrence and progression of UC intestinal inflammation, which is closely related to intestinal immunity. These results provide valuable insights into the mechanisms of m7G modification in UC development and offer new perspectives for exploring novel therapeutic targets for UC.",
+    "authors": [
+     "Lichao Yang",
+     "Lianwen Yuan"
+    ],
+    "journal": "Inflammation research : official journal of the European Histamine Research Society ... [et al.]",
+    "issn": "1023-3830",
+    "volumeIssue": "72(12)",
+    "language": "eng",
+    "publicationDate": "2023-10-27",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 8,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Colitis, Ulcerative",
+     "Biological Therapy",
+     "Inflammation",
+     "MicroRNAs",
+     "Guanine"
+    ],
+    "keywords": [
+     "Biologics",
+     "GEO dataset",
+     "Immune",
+     "Inflammatory bowel disease",
+     "Ulcerative colitis"
+    ],
+    "substances": [
+     "MicroRNAs",
+     "7-methylguanine",
+     "Guanine"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_PJRhLloLL7XNygZh6OLJaGVIBHY",
+    "pmid": "30889825",
+    "pmcid": "PMC6472018",
+    "doi": "10.3390/ijms20061354",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30889825/",
+    "title": "Decreased Protein Kinase C-\u03b2 Type II Associated with the Prominent Endotoxin Exhaustion in the Macrophage of FcGRIIb-/- Lupus Prone Mice is Revealed by Phosphoproteomic Analysis",
+    "abstract": "Dysfunction of FcGRIIb, the only inhibitory receptor of the FcGR family, is commonly found in the Asian population and is possibly responsible for the extreme endotoxin exhaustion in lupus. Here, the mechanisms of prominent endotoxin (LPS) tolerance in FcGRIIb-/- mice were explored on bone marrow-derived macrophages using phosphoproteomic analysis. As such, LPS tolerance decreased several phosphoproteins in the FcGRIIb-/- macrophage, including protein kinase C-\u03b2 type II (PRKCB), which was associated with phagocytosis function. Overexpression of PRKCB attenuated LPS tolerance in RAW264.7 cells, supporting the role of this gene in LPS tolerance. In parallel, LPS tolerance in macrophages and in mice was attenuated by phorbol 12-myristate 13-acetate (PMA) administration. This treatment induced several protein kinase C families, including PRKCB. However, PMA attenuated the severity of mice with cecal ligation and puncture on LPS tolerance preconditioning in FcGRIIb-/- but not in wild-type cells. The significant reduction of PRKCB in the FcGRIIb-/- macrophage over wild-type cell possibly induced the more severe LPS-exhaustion and increased the infection susceptibility in FcGRIIb-/- mice. PMA induced PRKCB, improved LPS-tolerance, and attenuated sepsis severity, predominantly in FcGRIIb-/- mice. PRKCB enhancement might be a promising strategy to improve macrophage functions in lupus patients with LPS-tolerance from chronic infection.",
+    "authors": [
+     "Thunnicha Ondee",
+     "Thiranut Jaroonwitchawan",
+     "Trairak Pisitkun",
+     "Joseph Gillen",
+     "Aleksandra Nita\u2010Lazar",
+     "Asada Leelahavanichkul",
+     "Poorichaya Somparn"
+    ],
+    "journal": "International journal of molecular sciences",
+    "issn": "1422-0067",
+    "volumeIssue": "20(6)",
+    "language": "eng",
+    "publicationDate": "2019-03-18",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Cytokines",
+     "Endotoxins",
+     "Lipopolysaccharides",
+     "Lupus Erythematosus, Systemic",
+     "Macrophages",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Phosphoproteins",
+     "Protein Kinase C beta",
+     "Proteomics",
+     "Receptors, IgG",
+     "Sepsis",
+     "Severity of Illness Index",
+     "Tetradecanoylphorbol Acetate"
+    ],
+    "keywords": [
+     "bacteremia",
+     "dextran sulfate solution induced colitis",
+     "dysbiosis",
+     "gut leakage",
+     "intestinal candida"
+    ],
+    "substances": [
+     "Cytokines",
+     "Endotoxins",
+     "Fcgr2b protein, mouse",
+     "Lipopolysaccharides",
+     "Phosphoproteins",
+     "Receptors, IgG",
+     "Protein Kinase C beta",
+     "Tetradecanoylphorbol Acetate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_ZERZ0VqzrRgxcvRTinkUAV4LoS0",
+    "pmid": "35484353",
+    "pmcid": "PMC9051123",
+    "doi": "10.1038/s41467-022-29998-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35484353/",
+    "title": "A systems genomics approach to uncover patient-specific pathogenic pathways and proteins in ulcerative colitis",
+    "abstract": "We describe a precision medicine workflow, the integrated single nucleotide polymorphism network platform (iSNP), designed to determine the mechanisms by which SNPs affect cellular regulatory networks, and how SNP co-occurrences contribute to disease pathogenesis in ulcerative colitis (UC). Using SNP profiles of 378 UC patients we map the regulatory effects of the SNPs to a human signalling network containing protein-protein, miRNA-mRNA and transcription factor binding interactions. With unsupervised clustering algorithms we group these patient-specific networks into four distinct clusters driven by PRKCB, HLA, SNAI1/CEBPB/PTPN1 and VEGFA/XPO5/POLH hubs. The pathway analysis identifies calcium homeostasis, wound healing and cell motility as key processes in UC pathogenesis. Using transcriptomic data from an independent patient cohort, with three complementary validation approaches focusing on the SNP-affected genes, the patient specific modules and affected functions, we confirm the regulatory impact of non-coding SNPs. iSNP identified regulatory effects for disease-associated non-coding SNPs, and by predicting the patient-specific pathogenic processes, we propose a systems-level way to stratify patients.",
+    "authors": [
+     "Johanne Brooks-Warburton",
+     "Dezs\u0151 M\u00f3dos",
+     "Padhmanand Sudhakar",
+     "Matthew Madgwick",
+     "John P. Thomas",
+     "Bal\u00e1zs Boh\u00e1r",
+     "D\u00e1vid Fazekas",
+     "Azedine Zoufir",
+     "Orsolya Kapuy",
+     "M\u00e1t\u00e9 Szalay-Bek\u0151",
+     "Bram Verstockt",
+     "Lindsay J. Hall",
+     "Alastair J.M. Watson",
+     "Mark Tremelling",
+     "Miles Parkes",
+     "S\u00e9verine Vermeire",
+     "Andreas Bender",
+     "Simon R. Carding",
+     "Tam\u00e1s Korcsm\u00e1ros"
+    ],
+    "journal": "Nature communications",
+    "issn": "2041-1723",
+    "volumeIssue": "13(1)",
+    "language": "eng",
+    "publicationDate": "2022-04-28",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 25,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Algorithms",
+     "Colitis, Ulcerative",
+     "Genomics",
+     "Humans",
+     "Karyopherins",
+     "MicroRNAs",
+     "Polymorphism, Single Nucleotide"
+    ],
+    "keywords": [],
+    "substances": [
+     "Karyopherins",
+     "MicroRNAs",
+     "XPO5 protein, human"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_7SVE22FUL6Be7PbYp3gueSrmK17",
+    "pmid": "23778835",
+    "pmcid": null,
+    "doi": "10.4161/auto.25239",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23778835/",
+    "title": "PRKCB/protein kinase C, beta and the mitochondrial axis as key regulators of autophagy",
+    "abstract": "Autophagy is the major intracellular system of degradation, and it plays an essential role in various biological events. Recent observations indicate that autophagy is modulated in response to the energy status of the mitochondrial compartment. However, the exact signaling mechanism that controls autophagy under these conditions remains unclear. In this study, we report that the activation of protein kinase C \u03b2 (PRKCB), a member of the classical PRKCs, negatively modulates the mitochondrial energy status and inhibits autophagy. Furthermore, cells treated with a pharmacological PRKCB inhibitor, and prkcb knockout MEFs showed an increase in autophagy both in vitro and in vivo, as well as an increased mitochondrial membrane potential (\u03a8m), suggesting a strong involvement of mitochondrial energy in the modulation of the autophagy machinery. Finally, we show that factors that increase the \u03a8m oppose the PRKCB-dependent inhibition of autophagy. Altogether, these data underscore the importance of PRKCB in the regulation of autophagy; moreover, the finding that a pharmacological modulation of the \u03a8m modifies autophagy levels may be useful in fighting pathologies (including various types of cancer and neurodegenerative disorders) that are characterized by reduced levels of autophagy. ",
+    "authors": [
+     "Simone Patergnani",
+     "Saverio Marchi",
+     "Alessandro Rimessi",
+     "Massimo Bonora",
+     "Carlotta Giorgi",
+     "Kamal D. Mehta",
+     "Paolo Pinton"
+    ],
+    "journal": "Autophagy",
+    "issn": "1554-8627",
+    "volumeIssue": "9(9)",
+    "language": "eng",
+    "publicationDate": "2013-06-11",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 98,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Autophagy",
+     "Embryo, Mammalian",
+     "Fibroblasts",
+     "HEK293 Cells",
+     "Homeostasis",
+     "Humans",
+     "Membrane Potential, Mitochondrial",
+     "Mice",
+     "Mice, Knockout",
+     "Mitochondria",
+     "Protein Isoforms",
+     "Protein Kinase C beta",
+     "Shc Signaling Adaptor Proteins",
+     "Src Homology 2 Domain-Containing, Transforming Protein 1"
+    ],
+    "keywords": [
+     "SHC1/p66",
+     "autophagy",
+     "calcium",
+     "mitochondria",
+     "mitochondrial membrane potential",
+     "protein kinase C \u03b2 (PRKCB)"
+    ],
+    "substances": [
+     "Protein Isoforms",
+     "Shc Signaling Adaptor Proteins",
+     "Shc1 protein, mouse",
+     "Src Homology 2 Domain-Containing, Transforming Protein 1",
+     "Protein Kinase C beta"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

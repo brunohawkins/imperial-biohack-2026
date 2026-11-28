@@ -1,0 +1,289 @@
+{
+ "core": "biomedcore",
+ "query": "ADAP1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_9Szntm67glcFvs7VIg7EAQfCTrF",
+    "pmid": "40326762",
+    "pmcid": "PMC12054340",
+    "doi": "10.1096/fj.202403078R",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40326762/",
+    "title": "Loss of ADAP1/CentA1 Protects Against Autoimmune Demyelination",
+    "abstract": "ArfGAP with dual PH domain-containing protein 1 (ADAP1), also known as Centaurin alpha-1 (CentA1), is an actin-binding protein highly expressed in the central nervous system (CNS) that was previously shown to regulate dendritic spine density and plasticity. In the context of disease, ADAP1/CentA1 has been linked to Alzheimer's disease (AD) pathogenesis, cancer progression, and human immunodeficiency virus (HIV) reactivation. Here, we document that ADAP1/CentA1 is also mechanistically involved in CNS autoimmunity. We show that ADAP1/CentA1 deficient mice exhibit partial resistance to developing experimental autoimmune encephalomyelitis (EAE), an in vivo disease model recapitulating several features of multiple sclerosis (MS) pathogenesis. MS is a chronic autoimmune disorder of the CNS characterized by focal immune cell infiltration, demyelination, and axonal injury. Its etiology is still elusive, but genetic and environmental factors contribute to disease risk. By combining detailed immunophenotyping and single-cell RNA sequencing (scRNA-seq), we demonstrate that ADAP1/CentA1 is necessary for mounting a sufficient autoimmune response for EAE initiation and progression. In particular, the current study highlights that ADAP1/CentA1 expression in the immune system mainly targets the functioning of regulatory T cells (Tregs), monocytes, and natural killer (NK) cells. In summary, our study defines a novel function for ADAP/CentA1 outside of the CNS and helps elucidate the early molecular events taking place in the peripheral immune system in response to encephalitogenic challenges.",
+    "authors": [
+     "Jonathan J. Carver",
+     "Wyatt Bunner",
+     "Rachael Riley Denbrock",
+     "Changhong Yin",
+     "Weihua Huang",
+     "Erzsebet M. Szatmari",
+     "Alessandro Didonna"
+    ],
+    "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+    "issn": "0892-6638",
+    "volumeIssue": "39(9)",
+    "language": "eng",
+    "publicationDate": "2025-05-15",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Encephalomyelitis, Autoimmune, Experimental",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Multiple Sclerosis",
+     "Mice, Knockout",
+     "Female",
+     "Microfilament Proteins",
+     "Autoimmunity"
+    ],
+    "keywords": [
+     "ADAP1/CentA1",
+     "autoimmunity",
+     "experimental autoimmune encephalomyelitis",
+     "multiple sclerosis"
+    ],
+    "substances": [
+     "Microfilament Proteins"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_LmjRCnPlA3E9fkIDTfMgajyMyC5",
+    "pmid": "41249052",
+    "pmcid": "PMC12658313",
+    "doi": "10.1523/ENEURO.0063-25.2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41249052/",
+    "title": "Lack of ADAP1/Centaurin-\u03b11 Ameliorates Cognitive Impairment and Neuropathological Hallmarks in a Mouse Model of Alzheimer's Disease",
+    "abstract": "ArfGAP, with dual PH domain-containing protein 1/Centaurin-\u03b11 (ADAP1/CentA1), is a brain-enriched and highly conserved Arf6 GTPase-activating and Ras-anchoring protein. CentA1 is involved in dendritic outgrowth and arborization, synaptogenesis, and axonal polarization by regulating the actin cytoskeleton dynamics. CentA1 upregulation and association with amyloid plaques in the human Alzheimer's disease (AD) brain suggest the role of this protein in AD progression. To understand the role of CentA1 in neurodegeneration, we crossbred CentA1 knock-out (KO) mice with the J20 mouse model of AD. We evaluated AD-associated behavioral and neuropathological hallmarks and gene expression profiles in J20 and J20 crossed with CentA1 KO (J20xKO) male mice to determine the impact of eliminating CentA1 expression on AD-related phenotypes. Spatial memory assessed by the Morris water maze test showed significant impairment in J20 mice, which was rescued in J20xKO mice. Moreover, neuropathological hallmarks of AD, such as amyloid plaque deposits and neuroinflammation, were significantly reduced in J20xKO mice. To identify potential mediators of AD phenotype rescue, we analyzed differentially expressed genes between genotypes. We found that changes in the gene profile by deletion of CentA1 from J20 (J20xKO vs J20) were anticorrelated with changes caused by APP overexpression (J20 vs wild type), consistent with rescue of J20 phenotypes by CentA1 KO. In summary, our data indicate that CentA1 is required for the progression of AD phenotypes in this model and that targeting CentA1 signaling might have therapeutic potential for AD prevention or treatment.",
+    "authors": [
+     "Erzsebet M. Szatmari",
+     "Corey Moran",
+     "Sarah J. Cohen",
+     "Denys Bashtovyy",
+     "Amanda Jacob",
+     "Wyatt Bunner",
+     "M. Lisa Phipps",
+     "Joan Cristino Lora",
+     "Robert W. Stackman",
+     "Ryohei Yasuda"
+    ],
+    "journal": "eNeuro",
+    "issn": "2373-2822",
+    "volumeIssue": "12(11)",
+    "language": "eng",
+    "publicationDate": "2025-11-25",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-08",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Alzheimer Disease",
+     "Disease Models, Animal",
+     "Mice",
+     "Cognitive Dysfunction",
+     "Mice, Knockout",
+     "Male",
+     "Plaque, Amyloid",
+     "GTPase-Activating Proteins",
+     "Spatial Memory",
+     "Brain",
+     "Adaptor Proteins, Signal Transducing"
+    ],
+    "keywords": [
+     "Alzheimer's disease",
+     "aging",
+     "dendritic spines",
+     "neuroinflammation",
+     "neuronal signaling",
+     "transcriptome"
+    ],
+    "substances": [
+     "GTPase-Activating Proteins",
+     "Adaptor Proteins, Signal Transducing"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_4f8JFKGGFO3AF6ihVof8PMJDxSx",
+    "pmid": "33139322",
+    "pmcid": "PMC7808333",
+    "doi": "10.1523/ENEURO.0111-20.2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33139322/",
+    "title": "ADAP1/Centaurin-\u03b11 Negatively Regulates Dendritic Spine Function and Memory Formation in the Hippocampus",
+    "abstract": "ADAP1/Centaurin-\u03b11 (CentA1) functions as an Arf6 GTPase-activating protein highly enriched in the brain. Previous studies demonstrated the involvement of CentA1 in brain function as a regulator of dendritic differentiation and a potential mediator of Alzheimer's disease (AD) pathogenesis. To better understand the neurobiological functions of CentA1 signaling in the brain, we developed Centa1 knock-out (KO) mice. The KO animals showed neither brain development nor synaptic ultrastructure deficits in the hippocampus. However, they exhibited significantly higher density and enhanced structural plasticity of dendritic spines in the CA1 region of the hippocampus compared with non-transgenic (NTG) littermates. Moreover, the deletion of Centa1 improved performance in the object-in-place (OIP) spatial memory task. These results suggest that CentA1 functions as a negative regulator of spine density and plasticity, and of hippocampus-dependent memory formation. Thus, CentA1 and its downstream signaling may serve as a potential therapeutic target to prevent memory decline associated with aging and brain disorders.",
+    "authors": [
+     "Erzsebet M. Szatmari",
+     "Corey Moran",
+     "Sarah J. Cohen",
+     "Amanda Jacob",
+     "Paula Parra-Bueno",
+     "Naomi Kamasawa",
+     "Debbie Guerrero\u2010Given",
+     "Michael T. Klein",
+     "Robert W. Stackman",
+     "Ryohei Yasuda"
+    ],
+    "journal": "eNeuro",
+    "issn": "2373-2822",
+    "volumeIssue": "8(1)",
+    "language": "eng",
+    "publicationDate": "2021-01-06",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 21,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adaptor Proteins, Signal Transducing",
+     "Alzheimer Disease",
+     "Animals",
+     "Dendritic Spines",
+     "GTPase-Activating Proteins",
+     "Hippocampus",
+     "Memory",
+     "Mice",
+     "Nerve Tissue Proteins"
+    ],
+    "keywords": [
+     "ADAP1/Centaurin-\u03b11",
+     "Arf6",
+     "dendritic spines",
+     "hippocampus",
+     "learning and memory"
+    ],
+    "substances": [
+     "Adaptor Proteins, Signal Transducing",
+     "GTPase-Activating Proteins",
+     "Nerve Tissue Proteins"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

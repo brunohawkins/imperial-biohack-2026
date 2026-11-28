@@ -1,0 +1,80 @@
+{
+ "core": "drugcore",
+ "query": "IL21",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_VqisAU6xwyLHcEezPOELfP00x5z",
+    "chemblId": "CHEMBL4297797",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297797",
+    "name": "NNC0114-0006",
+    "description": "Unknown drug with a maximum clinical stage of Phase 2 (across all indications), with 4 investigational indications.",
+    "synonyms": [
+     "NN-8828",
+     "NN-9828",
+     "Nnc0114-0006"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Interleukin-21 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000138684",
+        "symbol": "IL21",
+        "name": "interleukin 21",
+        "synonyms": [
+         "Za11",
+         "IL-21",
+         "CVID11"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_BGDMIWB7bzQ8gwt4wZ1rPAQkFJr",
+    "chemblId": "CHEMBL2107855",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107855",
+    "name": "DENENICOKIN",
+    "description": "Protein drug with a maximum clinical stage of Phase 2 (across all indications), with 8 investigational indications.",
+    "synonyms": [
+     "BMS-982470",
+     "Denenicokin",
+     "Denenicokina",
+     "Denenicokine",
+     "Human interleukin-21",
+     "IL-21",
+     "IL-21 RECOMBINANT",
+     "Il21, human",
+     "Interleukin-21",
+     "RECOMBINANT HUMAN INTERLEUKIN 21",
+     "RIL-21",
+     "RIL-21; RECOMBINANT HUMAN INTERLEUKIN 21",
+     "Recombinant human il-21",
+     "Recombinant human il-21 (e. coli)",
+     "interleukin 21",
+     "recombinant human interleukin-21",
+     "recombinant il-21"
+    ],
+    "tradeNames": [],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

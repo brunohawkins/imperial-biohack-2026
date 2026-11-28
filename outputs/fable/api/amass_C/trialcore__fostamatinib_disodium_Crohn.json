@@ -1,0 +1,1028 @@
+{
+ "core": "trialcore",
+ "query": "fostamatinib disodium Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_JBhxXyM1DoPFCPmEjJJCEUliw4G",
+    "nctId": "NCT00923481",
+    "registryId": "NCT00923481",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00923481",
+    "url": "https://clinicaltrials.gov/study/NCT00923481",
+    "briefTitle": "A Broad Multi-histology Phase II Study of the Multi-Kinase Inhibitor R935788 (Fostamatinib Disodium) in Advanced Colorectal, Non-small Cell Lung, Head and Neck Hepatocellular and Renal Cell Carcinomas, and Pheochromocytoma and Thyroid Tumors (Multi-H...",
+    "officialTitle": "A Broad Multi-Histology Phase II Study of the Multi-Kinase Inhibitor R935788 (Fostamatinib Disodium) in Advanced Colorectal, Non-Small Cell Lung, Head and Neck, Hepatocellular and Renal Cell Carcinomas and Pheochromocytoma and Thyroid Tumors",
+    "briefSummary": "Background:\n* The drug R935788 (fostamatanib disodium) is a kinase inhibitor (i.e., it interferes with cell communication and growth and may prevent tumor growth).\n* R935788 has shown promising activity in NCI-60 (a panel of 60 diverse human cancer cell lines) against colon cancer, non-small cell lung cancer, and renal cell carcinoma cell lines, as well as in two renal cell xenograft models.\n* This is an open-label, Phase II study of R935788. Phase I studies in patients with immune thrombocytopenic purpura, rheumatoid arthritis, and lymphoma have demonstrated safety with a continuous dosing schedule, and a maximum tolerated dose has been established.\nObjectives:\n* To test an experimental drug called R935788 (fostamatinib disodium) for its ability to stop cancer growth signals, thus slowing the growth of cancer cells in laboratory testing.\n* To determine the clinical response of R935788 administered orally twice a day on a continuous schedule in patients with colorectal carcinoma, pheochromocytoma, follicular or papillary thyroid cancer, non-small cell lung cancer, hepatocellular, carcinoma of the head and neck, and renal cell carcinoma.\n* To evaluate the effects, safety, and biochemical response of R935788 therapy.\nEligibility:\n* Patients with colorectal carcinoma, pheochromocytoma, follicular or papillary thyroid cancer, non-small cell lung cancer (excluding squamous cell histology), hepatocellular cancer, carcinoma of the head and neck, and renal cell carcinoma whose disease has progressed after any therapy or who have no acceptable standard treatment options.\n* Patients must have recovered from toxicities of prior therapies to at least eligibility levels.\n* Patients who have received radiation or chemotherapy within 4 weeks of study enrollment are not eligible.\n* Women who are pregnant or breastfeeding are not eligible.\nDesign:\n* Researchers will conduct the following tests and procedures during the study:\n  * Clinic visits with a physical exam, including vital signs and blood pressure, every other week during cycle 1, and once a month starting with cycle 2.\n * Blood will be drawn weekly during cycle 1, every other week during cycle 2, and once a month starting with cycle 3; urine tests will be conducted depending on results of blood tests.\n * Imaging tests, such as computed tomography (CT) scans (a series of x-rays) or ultrasound (an examination using sound waves), will be done every 8 weeks while the patient is receiving R935788.\n* R935788 will be administered orally twice a day for 28 days (one cycle). Imaging studies will be obtained every two cycles. Patients will fill in a diary to show when they took the medication and to note any side effects. The 28-day treatment cycle will be repeated as long as the patient is tolerating R935788 and the cancer is either stable or getting better.\n* Researchers will conduct the following additional tests to see how the study is affecting the patient:\n  * Other research blood samples will be collected before treatment, at cycle 1 week 3, at the beginning of cycle 2, and at 8 weeks.\n * Optional tumor biopsies will be requested before starting treatment, at cycle 1 day 28.\n * Patients with specific lesions or tumors may be asked for an optional tumor biopsy on day 8.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-04-30",
+    "primaryCompletionDate": "2009-04-30",
+    "completionDate": "2012-01-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 37,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "National Cancer Institute (NCI)",
+    "sponsorType": "NIH",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "National Cancer Institute (NCI)",
+     "type": "NIH",
+     "organization": {
+      "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+      "name": "National Cancer Institute",
+      "rorId": "040gcmg81",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Carcinoma, Non-Small-Cell Lung",
+     "Carcinoma, Renal Cell",
+     "Colorectal Neoplasms",
+     "Head and Neck Neoplasms",
+     "Pheochromocytoma"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Non-Small-Cell Lung",
+     "Carcinoma, Renal Cell",
+     "Colorectal Neoplasms",
+     "Head and Neck Neoplasms",
+     "Kidney Neoplasms",
+     "Liver Neoplasms",
+     "Neoplasms",
+     "Pheochromocytoma"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib disodium"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Advanced Cancer",
+     "Colorectal Cancer",
+     "Head and Neck Cancer",
+     "Kidney Cancer",
+     "Liver Cancer",
+     "Multi-Kinase Inhibitor",
+     "Neoplasms",
+     "Non-Small Cell Lung Cancer",
+     "Pheochromocytoma"
+    ],
+    "orgStudyId": "NCT00907647",
+    "secondaryIds": [
+     "090138",
+     "09-C-0138"
+    ],
+    "primaryOutcomeMeasures": [
+     "Response Rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Participants With Adverse Events"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2012-08-29",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Multi-kinase inhibitor Fostamatinib Disodium (R935788)",
+      "description": "200 mg BID was the administered dose for the initial part of the study and then a phase I dose escalation was added with 100 mg as the starting dose."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Dj8mZORP1mnYfc30zWwcBOpsf2s",
+    "nctId": "NCT00706342",
+    "registryId": "NCT00706342",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00706342",
+    "url": "https://clinicaltrials.gov/study/NCT00706342",
+    "briefTitle": "Pilot Study of Fostamatinib Disodium/R935788 for the Treatment of Adult Refractory Immune Thrombocytopenic Purpura (ITP)",
+    "officialTitle": "A Phase II, Open-Label, Efficacy and Safety, Ascending Dose, Pilot Study of be Fostamatinib Disodium/R935788 for the Treatment of Adult Refractory Immune Thrombocytopenic Purpura",
+    "briefSummary": "The purpose of this study is to determine whether Fostamatinib Disodium is safe and effective in the treatment of Adult Refractory Immune Thrombocytopenic Purpura (ITP).",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-01-31",
+    "primaryCompletionDate": "2010-04-30",
+    "completionDate": "2010-04-30",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 18,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rigel Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Purpura, Thrombocytopenic, Idiopathic"
+    ],
+    "conditionMeshTerms": [
+     "Purpura, Thrombocytopenic, Idiopathic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib Disodium / R935788"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Adult Refractory Immune Thrombocytopenic Purpura (ITP)"
+    ],
+    "orgStudyId": "D4300C00022",
+    "secondaryIds": [
+     "C-935788-007"
+    ],
+    "primaryOutcomeMeasures": [
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Month 12",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Month 24",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Week 12",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Week 2",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Week 24",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Week 6"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2014-08-13",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "1",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_JnayUriYDS8xBmlZY9UtWj4cMdy",
+    "nctId": "NCT03363334",
+    "registryId": "NCT03363334",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03363334",
+    "url": "https://clinicaltrials.gov/study/NCT03363334",
+    "briefTitle": "Expanded Access of Fostamatinib in Patients With Persistent or Chronic Relapsing/Refractory ITP",
+    "officialTitle": "Expanded Access (Compassionate Use) of Fostamatinib in Patients With Persistent or Chronic Relapsing/Refractory Immune Thrombocytopenic Purpura (ITP)",
+    "briefSummary": "C-935788-055 is an open-label, multi-center, expanded access (EAP) study.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "NO_LONGER_AVAILABLE",
+    "lastKnownStatus": null,
+    "studyType": "EXPANDED_ACCESS",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Rigel Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Immune Thrombocytopenic Purpura"
+    ],
+    "conditionMeshTerms": [
+     "Purpura, Thrombocytopenic, Idiopathic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib disodium 100 mg",
+     "Fostamatinib disodium 150 mg"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "Immune Thrombocytopenia",
+     "ITP"
+    ],
+    "orgStudyId": "C-935788-055",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_MPhxq3pu2l6an9TXHSnr0JT99Bl",
+    "nctId": "NCT03764618",
+    "registryId": "NCT03764618",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03764618",
+    "url": "https://clinicaltrials.gov/study/NCT03764618",
+    "briefTitle": "A Phase 3, Multi-Center, Randomized, Double-Blind, Placebo-Controlled, Study of Fostamatinib Disodium in the Treatment of wAIHA",
+    "officialTitle": "A Phase 3, Multi-Center, Randomized, Double-Blind, Placebo-Controlled, Study of Fostamatinib Disodium in the Treatment of Warm Antibody Autoimmune Hemolytic Anemia",
+    "briefSummary": "The primary objective of this study is to assess the efficacy of fostamatinib in subjects with warm antibody autoimmune hemolytic anemia (wAIHA).",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-04-24",
+    "primaryCompletionDate": "2022-04-11",
+    "completionDate": "2022-04-11",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 90,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rigel Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Warm Antibody Autoimmune Hemolytic Anemia"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib disodium",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "DK",
+     "NL",
+     "FR",
+     "BE",
+     "US",
+     "ES",
+     "RS",
+     "NO",
+     "IT",
+     "AU",
+     "CZ",
+     "RO",
+     "HU",
+     "GB",
+     "UA",
+     "DE",
+     "CA",
+     "AT",
+     "RU",
+     "BG",
+     "GE",
+     "BY"
+    ],
+    "keywords": [
+     "wAIHA",
+     "Warm Antibody Autoimmune Hemolytic Anemia",
+     "Warm Autoimmune Hemolytic Anemia"
+    ],
+    "orgStudyId": "C-935788-057",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Durable Hemoglobin Response"
+    ],
+    "secondaryOutcomeMeasures": [
+     "A Hemoglobin Response by Week 24",
+     "Change From Baseline in Hemoglobin Level of 2 g/dL or Greater",
+     "Change in Functional Assessment of Chronic Illness Therapy - Fatigue Scale (FACIT-F)",
+     "Change in Hemoglobin From Baseline to End of Treatment",
+     "Use of Rescue Antibody Autoimmune Hemolytic Anemia (AIHA) Regimens Use After Week 4"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 100,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2023-05-25",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fostamatinib",
+      "description": "Initial dose is 100 mg by mouth (PO) twice a day (bid). At week 4 dose will be increased to fostamatinib 150 mg PO bid if subjects have adequately tolerated the study drug in the opinion of the Investigator."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Initial dose is 100 mg by mouth (PO) twice a day (bid). At week 4 dose will be increased to placebo 150 mg PO bid if subjects have adequately tolerated the study drug in the opinion of the Investigator."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Jkx0dwtmEamh37YUhtIFd37jWwS",
+    "nctId": null,
+    "registryId": "EUCTR2019-001882-34-CZ",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2019-001882-34",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2019-001882-34",
+    "briefTitle": "A Phase 3 Open Label Extension Study of Fostamatinib Disodium in the Treatment of Warm Antibody Autoimmune Hemolytic Anemia",
+    "officialTitle": "A Phase 3 Open Label Extension Study of Fostamatinib Disodium in the Treatment of Warm Antibody Autoimmune Hemolytic Anemia",
+    "briefSummary": "Main Objective: The primary objective of this study is: \u2022 To evaluate the long-term safety of fostamatinib in subjects with warm antibody autoimmune hemolytic anemia (wAIHA)\n\nSecondary Objective: The secondary objectives of this study are: \u2022To compare the proportion of subjects with subjects with wAIHA who achieve a durable hemoglobin response between those who had been randomized to either fostamatinib or placebo in the parent study \u2022To estimate the durability of response in subjects receiving fostamatinib for wAIHA \u2022To assess steroid use in subjects with wAIHA treated with fostamatinib.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-01-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 90,
+    "enrollmentType": null,
+    "sponsorName": "Rigel Pharmaceuticals, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Warm antibody autoimmune hemolytic anemia (wAIHA)",
+     "Autoimmune hemolytic anemia",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib Disodium",
+     "Fostamatinib",
+     "R788, fostamatinib disodium hexahydrate (in USPI/FPI)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "RS",
+     "BY",
+     "CZ",
+     "ES",
+     "UA",
+     "AT",
+     "RU",
+     "GB",
+     "IT",
+     "FR",
+     "HU",
+     "CA",
+     "BE",
+     "DK",
+     "AU",
+     "GE",
+     "BG",
+     "NO",
+     "DE",
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "C-935788-058",
+     "2019-001882-34-ES"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Safety Endpoints: \u2022Changes Incidence, frequency, seriousness, and severity of adverse events that occurred during the current study \u2022Change from baseline in blood pressure over time \u2022Change from baseline in absolute neutrophil count (ANC) over time \u2022Change from baseline in liver function tests (i.e., alanine aminotransferase [ALT], aspartate aminotransferase [AST]), total bilirubin, direct and indirect bilirubin) and selected laboratory test results over time \u2022Categorical change from change from baseline in laboratory values per CTCAE v5.0 criteria for ANC, ALT, AST, total bilirubin \u2022Change from baseline to worst post-baseline value in the current study \u2022Change from baseline to post-baseline value in current study Efficacy Endpoints: \u2022Endpoints had been listed on Table 2 of Protocol. No distinction is made between primary and secondary efficacy endpoints. To facilitate defining the endpoints noted in Table 2, observation periods are defined in Table 5 and endpoint parameters in Table 6.",
+     "Timepoint(s) of evaluation of this end point: 24 week evaluation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): None",
+     "Timepoint(s) of evaluation of this end point: None"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_8ECD5nlIujDaRubnRl0q5RedzZB",
+    "nctId": "NCT04138927",
+    "registryId": "NCT04138927",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04138927",
+    "url": "https://clinicaltrials.gov/study/NCT04138927",
+    "briefTitle": "A Phase 3 Open Label Extension Study of Fostamatinib Disodium in the Treatment of Warm Antibody Autoimmune Hemolytic Anemia",
+    "officialTitle": "A Phase 3 Open Label Extension Study of Fostamatinib Disodium in the Treatment of Warm Antibody Autoimmune Hemolytic Anemia",
+    "briefSummary": "The primary objective of this study is:\n\u2022 To evaluate the long-term safety of fostamatinib in subjects with warm antibody autoimmune hemolytic anemia (wAIHA).",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-10-30",
+    "primaryCompletionDate": "2024-04-30",
+    "completionDate": "2024-04-30",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 90,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Rigel Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Warm Antibody Autoimmune Hemolytic Anemia"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib disodium"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "NL",
+     "US",
+     "ES",
+     "NO",
+     "AU",
+     "CZ",
+     "UA",
+     "DE",
+     "GB",
+     "IT",
+     "RU",
+     "RS",
+     "FR",
+     "BG",
+     "BE",
+     "GE",
+     "AT",
+     "BY"
+    ],
+    "keywords": [
+     "wAIHA",
+     "Warm Antibody Autoimmune Hemolytic Anemia",
+     "Warm Autoimmune Hemolytic Anemia"
+    ],
+    "orgStudyId": "C-935788-058",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Absolute Neutrophil Count (ANC)",
+     "Adverse Events",
+     "Blood Pressure"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Achievement of Durable Hemoglobin Response",
+     "Corticosteroid dose",
+     "Total Duration of Response"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 100,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fostamatinib",
+      "description": "Subjects who at any time during the C-935788-057 study achieved a hemoglobin response will continue at their dose and regimen from the Week 22 visit in the C-935788-057 study.\nAll other subjects who enter the extension study will initially receive fostamatinib 100 mg PO bid. Starting at Week 4, the initial fostamatinib dose of 100 mg PO bid will be increased to fostamatinib 150 mg PO bid if subjects have adequately tolerated the study drug, based on the Investigator's judgment."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_WVPJHE9P9kZpRSYO53lzWl18o31",
+    "nctId": "NCT00805467",
+    "registryId": "NCT00805467",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00805467",
+    "url": "https://clinicaltrials.gov/study/NCT00805467",
+    "briefTitle": "Open-Label, Multicenter Extension Study for Patients Completing Treatment Phase of a Rigel-Sponsored R935788 Studies",
+    "officialTitle": "An Open-Label, Multicenter Extension Study to Evaluate the Safety of R935788 in Patients With Rheumatoid Arthritis Who Have Completed the Treatment Phase of a Rigel-Sponsored R935788 Study",
+    "briefSummary": "The purpose of this new research study is to gain additional information about how safe and effective R935788 is over a longer period of time.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-08-31",
+    "primaryCompletionDate": "2013-08-31",
+    "completionDate": "2013-08-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 624,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AstraZeneca",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AstraZeneca",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib Disodium (R935788)"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "BE",
+     "US",
+     "CO",
+     "PL",
+     "FR",
+     "RO",
+     "MX",
+     "DE",
+     "PE",
+     "BG",
+     "IT"
+    ],
+    "keywords": [
+     "RA"
+    ],
+    "orgStudyId": "C-935788-012",
+    "secondaryIds": [
+     "D4300C00021"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Patients Who Had at Least 1 Treatment Emergent Adverse Event in Any Category"
+    ],
+    "secondaryOutcomeMeasures": [
+     "DAS28-CRP Score",
+     "HAQ-DI Score"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2014-06-25",
+    "whyStopped": "AZ decision to discontinue fostamatinib development in RA; rights to fostamatinib returned to Rigel Pharmaceuticals.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "3",
+      "description": "R935788 100 mg tablet, orally, once-a-day"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "2",
+      "description": "R935788 100 mg tablet, orally, twice-a-day"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "4",
+      "description": "R935788 150 mg tablet, orally, once-a-day"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "1",
+      "description": "R935788 50 mg tablet, orally, twice-a-day"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_SoSz1YVfpoaehfss8OzaU2tdf3i",
+    "nctId": null,
+    "registryId": "EUCTR2018-004774-97-DE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2018-004774-97",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2018-004774-97",
+    "briefTitle": "This is a Phase 3 multi-center, randomized, double-blind, placebo-controlled, parallel group study to investigate the efficacy of 24 weeks of treatment with fostamatinib (R935788) vs. placebo in achieving a durable hemoglobin response in subjects with wAIHA who have failed at least one prior treatment regimen.",
+    "officialTitle": "A Phase 3, Multi-Center, Randomized, Double-Blind, Placebo-Controlled, Study of Fostamatinib Disodium in the Treatment of Warm Antibody Autoimmune Hemolytic Anemia",
+    "briefSummary": "Main Objective: The primary objective of this study is to compare the proportion of warm antibody autoimmune hemolytic anemia (wAIHA) subjects who achieve a durable hemoglobin response between the fostamatinib and placebo groups.\n\nSecondary Objective: 1. To compare the proportion of subjects with hemoglobin response on at least one visit between the fostamatinib and placebo groups. 2. To compare the proportion of subjects who achieve a change from Baseline in hemoglobin level of = 2 g/dL between the fostamatinib and placebo groups. 3. To compare the change in hemoglobin value from Baseline to the End of Treatment between the fostamatinib and placebo groups. 4. To compare the proportion of subjects who use permitted rescue medications after Week 4 between the fostamatinib and placebo groups. 5. To compare the change from Baseline to the Week 24 in Functional Assessment of Chronic Illness Therapy - Fatigue scale (FACIT-F). \u2022 The safety objective is to assess the safety of fostamatinib in subjects with wAIHA. \u2022 Additional efficacy and pharmacoeconomic objectives will compare the fostamatinib and placebo groups for the endpoints noted in Section 4.5.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-10-10",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 90,
+    "enrollmentType": null,
+    "sponsorName": "Rigel Pharmaceuticals, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Warm antibody autoimmune hemolytic anemia (wAIHA)",
+     "Autoimmune hemolytic anemia",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib Disodium",
+     "Fostamatinib",
+     "R788, fostamatinib disodium hexahydrate (in USPI/FPI)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "BY",
+     "RS",
+     "US",
+     "CZ",
+     "ES",
+     "UA",
+     "AT",
+     "RU",
+     "GB",
+     "IT",
+     "FR",
+     "HU",
+     "CA",
+     "BE",
+     "RO",
+     "AU",
+     "DK",
+     "BG",
+     "GE",
+     "NL",
+     "NO",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "C-935788-057",
+     "2018-004774-97-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary efficacy endpoint is achievement of durable hemoglobin response (Yes/No) defined as achieving a hemoglobin level = 10 g/dL with an increase from Baseline in hemoglobin level of = 2 g/dL on 3 consecutive available visits during the 24-week treatment period, in which hemoglobin measurements eligible for this definition occurred outside a Rescue Treatment Visit Exclusion Period.",
+     "Timepoint(s) of evaluation of this end point: 24 week evaluation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): The secondary efficacy endpoints within the 24 weeks of treatment are: \u2022 Hemoglobin response on at least one visit (Yes/No) \u2022 Achievement of a change from Baseline in hemoglobin level of 2 g/dL or greater (Yes/No) \u2022 Use of permitted rescue medications after Week 4 (Yes/No) \u2022 Change in hemoglobin value from Baseline to End of Treatment (Week 14 to Week 24) \u2022 Change from Baseline to Week 24 in FACIT-F. Additional efficacy will be evaluated and detailed in the SAP. Safety Endpoints: The following safety endpoints will be evaluated: \u2022 Incidence and severity of treatment-emergent adverse events (TEAEs) \u2022 Incidence and severity of TEAEs of interest \u2022 Change from Baseline for select laboratory tests over time (e.g., hematology, chemistry) \u2022 Change from Baseline in blood pressure over time \u2022 Change from Baseline in absolute neutrophil count (ANC) over time \u2022 Change from Baseline in liver function tests (i.e., alanine aminotransferase [ALT], aspartate aminotransferase [AST]), total bilirubin, direct and indirect bilirubin) over time. Pharmacokinetic Endpoints: Plasma concentration of the active component of fostamatinib (R406) relative to the date and time of last dose of study drug, at Weeks 2, 4, 12 and 18 of the treatment period.",
+     "Timepoint(s) of evaluation of this end point: 24 week evaluation"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_NOJNXDuwtOYfHLULbcehHJgJ0QV",
+    "nctId": null,
+    "registryId": "EUCTR2011-005371-16-GB",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005371-16",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005371-16",
+    "briefTitle": "Study to learn if 200mg test drug (Fostamatinib) helps people with Large B-Cell Lymphoma, a type of blood cancer",
+    "officialTitle": "Phase II Trial to Evaluate the Efficacy of Fostamatinib in Patients with Relapsed or Refractory Diffuse Large B-Cell Lymphoma (DLBCL) - Not Applicable",
+    "briefSummary": "Main Objective: To evaluate the efficacy of fostamatinib (200 mg bid) in patients with relapsed or refractory DLBCL, by assessing overall response rate (ORR)\n\nSecondary Objective: * To evaluate ORR and durable response rate (DRR) of patients with two distinct molecular subtypes of relpased or refractory DLBCL; B-cell receptor activation positive (BCA+) and B-cell receptor activation negative (BCA-). Several BCA signatures may be considered and selected signature(s) will be evaluated in a further study * To further evaluate the efficacy of fostamatinib (200 mg bid) in patients with relapsed or refractory DLBCL, by assessing duration of response (DoR) & progression free survival * To further evaluate the safety and tolerability of fostamatinib (200 mg bid) in the treatment of patients with relapsed or refractory DLBCL * To characterise the pharmacokinetics (PK) of R940406 (R406), the active metabolite of fostamatinib",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-07-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "Rigel Pharmaceuticals, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Diffuse Large B-cell Lymphoma",
+     "Diffuse large B-cell lymphoma NOS",
+     "Cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "fostamatinib tablet",
+     "fostamatinib disodium"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "GB"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "D4302C00001"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Overall Response Rate",
+     "Timepoint(s) of evaluation of this end point: A response rate of CR, PR, SD or relapsed disease will be assigned at week 8, 20, and 44 and/or final study visit"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): 1) Durable Response Rate 2) Progression Free Survival 3) Duration of Response 4) Safety 5) PK - to characterize the pharmacokinetics of R940406 (R406), the active metabolite of fostamatini",
+     "Timepoint(s) of evaluation of this end point: 1) Week 8, 20, and 44 and/or final study visit 2) Week 8, 20, and 44 and/or final study visit 3) Week 8, 20, and 44 and/or final study visit 4) Safety will be assessed in terms of adverse events, other significant adverse events, laboratory data/vital signs collected at all visits (Week 0, 1,2,3,4,8,12,16,20,44) 5) Before dosing, and at 1, 2, 4 and 8 hours after dosing on days 1, 8, and 29 and at each clinic visit every 8 to 16 weeks. Pts who have dose reduced will have one post dose PK sample drawn 1 to 4 hours after receiving their first treatment at lower dose leve 6) Pretreatment Blood Samples"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_8w4DCXa64Jj2vLcKN4RrBzbcYmO",
+    "nctId": null,
+    "registryId": "EUCTR2008-000744-13-FR",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-000744-13",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-000744-13",
+    "briefTitle": "An Open-Label, Multicenter Extension Study to Evaluate the Safety of R935788 in Patients with Rheumatoid Arthritis Who Have Completed the Treatment Phase of a Rigel-Sponsored R935788 Study",
+    "officialTitle": "An Open-Label, Multicenter Extension Study to Evaluate the Safety of R935788 in Patients with Rheumatoid Arthritis Who Have Completed the Treatment Phase of a Rigel-Sponsored R935788 Study",
+    "briefSummary": "Main Objective: The primary objective of this study is to investigate the long term safety of R788 in patients with Rheumatoid Arthritis (RA) who completed the treatment phase of Study C 935788 006X (C 788 006X), C 935788 010 (C 788 010), or C 935788-011 (C 788 011).\n\nSecondary Objective: The secondary objective of this study is to investigate the long term efficacy of R788 in patients with RA who completed the treatment phase of Study C 788 006X, C 788 010, or C 788 011.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-02-10",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 800,
+    "enrollmentType": null,
+    "sponsorName": "Rigel Pharmaceuticals, Inc",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals, Inc",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "R935788",
+     "Fostamatinib Disodium",
+     "R788 Sodium, R788 Na, R788"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE",
+     "BG",
+     "FR",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "C-935788-012",
+     "2008-000744-13-DE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): This is an open-label study with no end point."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

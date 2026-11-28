@@ -1,0 +1,127 @@
+{
+ "core": "drugcore",
+ "query": "ADAM17",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_WcImmLMYRyWoRnthAmKOdu6Gxsm",
+    "chemblId": "CHEMBL206815",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL206815",
+    "name": "APRATASTAT",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "Apratastat",
+     "TMI-005",
+     "TMI-05"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "MAVDNGWEBZTACC-HNNXBMFYSA-N",
+    "canonicalSmiles": "CC1(C)SCCN(S(=O)(=O)c2ccc(OCC#CCO)cc2)[C@H]1C(=O)NO",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Matrix metalloproteinase 13 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000137745",
+        "symbol": "MMP13",
+        "name": "matrix metallopeptidase 13",
+        "synonyms": [
+         "CLG3",
+         "MMP-13",
+         "MANDP1",
+         "MDST"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "ADAM17 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000151694",
+        "symbol": "ADAM17",
+        "name": "ADAM metallopeptidase domain 17",
+        "synonyms": [
+         "cSVP",
+         "CD156B",
+         "TACE",
+         "ADAM 17",
+         "CD156b",
+         "CSVP",
+         "ADAM18",
+         "HYPT16",
+         "NISBD",
+         "NISBD1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_ZNrJPqIFXsHAEXPVWBwGhK0i953",
+    "chemblId": "CHEMBL1200761",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200761",
+    "name": "CHLOROTRIANISENE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 7 investigational indications.",
+    "synonyms": [
+     "Adam17",
+     "Chlorotrianisene",
+     "Clorotrianiseno",
+     "NSC-10108",
+     "Snake venom-like protease",
+     "Tnf-alpha convertase",
+     "Tnf-alpha-converting enzyme",
+     "chemoembolization",
+     "trans arterial chemoembolization",
+     "trans-arterial chemoembolization",
+     "transarterial chemoembolisation",
+     "transarterial chemoembolization",
+     "transcatheter arterial chemoembolization"
+    ],
+    "tradeNames": [
+     "Chlorotrianisene",
+     "Tace"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "BFPSDSIWYFKGBC-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1ccc(C(Cl)=C(c2ccc(OC)cc2)c2ccc(OC)cc2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Estrogen receptor beta modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000140009",
+        "symbol": "ESR2",
+        "name": "estrogen receptor 2",
+        "synonyms": [
+         "NR3A2",
+         "Erb",
+         "ER-beta",
+         "ESTRB",
+         "ER-BETA",
+         "ESR-BETA",
+         "ESRB",
+         "ODG8"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

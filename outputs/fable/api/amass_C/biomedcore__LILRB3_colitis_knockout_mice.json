@@ -1,0 +1,302 @@
+{
+ "core": "biomedcore",
+ "query": "LILRB3 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_HhQmvee2P2xkENxcwgAe1pO2EAn",
+    "pmid": "42962737",
+    "pmcid": null,
+    "doi": "10.1016/j.gene.2026.150471",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42962737/",
+    "title": "LILRB3 as an ulcerative colitis-associated molecular biomarker: integrated transcriptomic, single-cell, and experimental validation",
+    "abstract": "OBJECTIVE: \nUlcerative colitis (UC) is a chronic inflammatory bowel disease characterized by mucosal inflammation and immune dysregulation. Although macrophage-mediated inflammation is associated with UC progression, its molecular basis remains incompletely understood. This study integrated bioinformatic analyses and experimental validation to identify UC-associated molecular biomarkers and explore their roles in immune dysregulation.\nMETHODS: \nBulk transcriptomic datasets were integrated for differential expression analysis, weighted gene co-expression network analysis (WGCNA), and multi-algorithm machine learning. The machine-learning model was evaluated in independent validation cohorts, and a nomogram was subsequently constructed and evaluated in an additional colonic-tissue cohort. Immune infiltration, single-cell RNA sequencing, cell-cell communication, pseudotime analysis, and scTenifoldKnk-based virtual knockout were used to investigate hub genes. RT-qPCR, WB, and IHC validated the findings in a DSS-induced mouse model and clinical samples, while siRNA-mediated LILRB3 knockdown was performed in THP-1-derived macrophages.\nRESULTS: \nDifferential expression analysis and WGCNA identified 55 candidate genes. Through screening of 127 machine-learning algorithm combinations, DPP10, LILRB3, MTMR11, and SLC6A14 were identified as UC-associated molecular biomarkers. A separately constructed logistic regression nomogram showed an apparent AUC of 0.989. LILRB3 was predominantly expressed in myeloid cells, particularly M1 macrophages, and was associated with inflammatory immune cell infiltration. Cell-cell communication analysis revealed that LILRB3+ M1 macrophages exhibited active intercellular communication involving MHC-II-CD4 and other inflammation-related signaling pathways. Experimental validation showed increased PirB expression in the colonic tissues of DSS-induced colitis mice and elevated LILRB3 expression in human UC colonic tissues. Knockdown of LILRB3 in THP-1-derived macrophages significantly reduced TNF-\u03b1, IL-6, and IL-1\u03b2 mRNA expression.\nCONCLUSION: \nLILRB3 is a candidate UC-associated molecular biomarker in colonic tissue and may be associated with proinflammatory macrophage remodeling and myeloid immune dysregulation, warranting mechanistic investigation.",
+    "authors": [
+     "Bo Yang",
+     "Dongjie Sun",
+     "Zhu Liu",
+     "Lili Zhou"
+    ],
+    "journal": "Gene",
+    "issn": "0378-1119",
+    "volumeIssue": "1018",
+    "language": "eng",
+    "publicationDate": "2026-10-30",
+    "lastUpdateDate": "2026-11-17",
+    "createDate": "2026-11-01",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Colitis, Ulcerative",
+     "Humans",
+     "Animals",
+     "Mice",
+     "Biomarkers",
+     "Transcriptome",
+     "Macrophages",
+     "Receptors, Immunologic",
+     "Gene Expression Profiling",
+     "Machine Learning",
+     "Male",
+     "Gene Regulatory Networks"
+    ],
+    "keywords": [
+     "Immune dysregulation",
+     "Machine learning",
+     "Macrophages",
+     "Molecular biomarker",
+     "Single-cell RNA sequencing",
+     "Ulcerative colitis"
+    ],
+    "substances": [
+     "Biomarkers",
+     "Receptors, Immunologic"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_JtulbFvuvwF9EYbUttvpDIEHlqx",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1097/01.mib.0000456692.24223.64",
+    "url": "https://doi.org/10.1097/01.mib.0000456692.24223.64",
+    "title": "O-034 Novel Isoforms of Leukocyte Immunoglobulin Like Receptor B3 in Pediatric UC",
+    "abstract": "The inflammatory bowel diseases (IBD) Crohn\u2019s disease (CD) and ulcerative (UC) colitis are chronic relapsing gastrointestinal (GI) inflammatory diseases that are driven by an aberrant intestinal inflammatory response associated with exaggerated T-cell and macrophage (M\u00d8\u2019s) activation directed against luminal antigens. Recently a novel family of molecules known as inhibitory receptors that negatively-regulate the activating signal associated with inflammatory responses has been identified. To define the involvement of inhibitory receptors in IBD, we examined RNAseq datasets derived from rectal biopsy samples from pediatric patients with confirmed persisting diagnosis of CD, UC, or non-IBD control (Ctl) (Crohn's & Colitis Foundation of America (CCFA) sponsored RISK study) and determined the susceptibility of mice deficient in the murine homologue of Lilrb3, Paired Immunoglobulin receptor B (Pirb) in the NSAID (piroxicam)-induced Il10\u2212/\u2212-colitis model. We demonstrate differential expression of the human inhibitory receptor members \u201cLILRB\u201d LILRB2, LILRB3 and LILRB4 between CD, UC and non-IBD. Notably, LILRB1 and LILRB3 were significantly increased in UC and not CD compared with non-IBD. Importantly, LILRB3 positively correlated with S100A9 and IL1B expression (P < 0.001 r2 = 0.766 and P < 0.0001 r2 = 0.69, respectively) suggesting that levels positively correlate with disease severity and mucosal inflammation. This was somewhat counterintuitive; as the LILRB3 receptor constrains inflammation and we would predict that increased expression would negatively correlate with inflammation and injury. Examination of the RNAseq datasets for LILRB3 isoforms in non-IBD and UC groups identified 9 different LILRB3 isoforms present in rectal biopsy samples from both non-IBD and pediatric UC. Bioinformatic analyses revealed that the majority of these isoforms were expressed at low levels and were not differently expressed between groups. However, we identified 2 novel LILRB3 isoforms that were increased 1.6- and 2.4-fold in the pediatric UC group compared with non-IBD. Novel LILRB3 isoform 1 lacked exons 1-4 (LILRB3Ex1-4) encoding the 5\u2019-UTR, signal peptide and the C-terminal end proximal to C2-type immunoglobulin like domains. Isoform 2 lacked exons 1\u20137 (LILRB3Ex1-7) which encoded for the 5\u2019-UTR, signal peptide and complete extracellular domains but still possessed the transmembrane and intracellular regions. Structural analysis of LILRB3Ex1-7 isoform predicts that variant would be a dominant negative \u201cform\u201d of LILRB3 and hypothesized that this isoform (LILRB3Ex1-7) could counteract the full length \u201cFL\u201d LILRB3 inhibitory activity leading to unconstrained immune activation. Consistent with this concept, the ratio of FL LILRB3 and LILRB3Ex1-7 RNA transcripts in rectal biopsy samples from pediatric UC patients was 2.75-fold lower than that observed in non-IBD controls. This was specific to the LILRB3Ex1-7 isoform as the ratios of other isoforms of LILRB3 to FL LILRB3 were not significantly different between non-IBD and pediatric UC patients. Mice deficient in both Pirb and Il10 had increased susceptibility to piroxicam-induced colitis further corroborating a role for Lilrb3 in the negative regulation of colonic inflammation and the colitic phenotype. Lilrb3 negatively regulates innate colonic inflammation and development of IBD. We are currently defining the importance of Lilrb3 isoforms in the negative regulation of innate immune intestinal inflammation in IBD.",
+    "authors": [
+     "Hogan Simon",
+     "Yael Haberman",
+     "Lisa Waggoner",
+     "Artem Barski",
+     "Ariel Munitz",
+     "Denson Lee"
+    ],
+    "journal": "Inflammatory Bowel Diseases",
+    "issn": "1078-0998",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2014-11-18",
+    "lastUpdateDate": "2026-09-17",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Inflammatory bowel disease",
+     "Ulcerative colitis",
+     "Inflammation",
+     "Immunology",
+     "Medicine",
+     "CD64",
+     "Colitis",
+     "Receptor",
+     "Antibody",
+     "Internal medicine",
+     "Disease"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_8BHyShrN7SXlz7m6EERGgjufq2f",
+    "pmid": "16482634",
+    "pmcid": "PMC4066043",
+    "doi": "10.3748/wjg.v12.i2.302",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16482634/",
+    "title": "Involvement of lymphocytes in dextran sulfate sodium-induced experimental colitis",
+    "abstract": "AIM: \nTo investigate the roles of lymphocytes in the development of dextran sulfate sodium-induced colitis.\nMETHODS: \nUsing various doses of dextran sulfate sodium (DSS), we induced colitis in wild-type B6 control and Rag-1 knockout (H-2b haplotype) mice, and evaluated the colitis in terms of symptomatic and histologic parameters, such as weight loss, survival, severity of diarrhea, shortage of colon length and histological changes. Symptomatic parameters were checked daily and histological changes were scored.\nRESULTS: \nAlthough development of colitis in Rag-1 knockout mice treated with high dose (5%) of DSS was comparable to that in B6 control mice, colitis progression was much more tolerable in Rag-1 knockout mice compared to than in B6 mice treated with low dose (1.5%) DSS. Symptomatic parameters as well as histopathologic changes were improved in Rag-1 knockout mice.\nCONCLUSION: \nThese results indicate that the presence of lymphocytes contributes to colitis progression at low dose of DSS stimulation. Lymphocytes may play roles as an aggravating factor in DSS-induced colitis.",
+    "authors": [
+     "Tae Woon Kim",
+     "Jae Nam Seo",
+     "Young Ho Suh",
+     "Hyo Jin Park",
+     "Ju Hyun Kim",
+     "Ji Young Kim",
+     "Kwon Ik Oh"
+    ],
+    "journal": "World journal of gastroenterology",
+    "issn": "1007-9327",
+    "volumeIssue": "12(2)",
+    "language": "eng",
+    "publicationDate": "2006-01-14",
+    "lastUpdateDate": "2026-03-11",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 74,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Dextran Sulfate",
+     "Homeodomain Proteins",
+     "Lymphocytes",
+     "Male",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout"
+    ],
+    "keywords": [],
+    "substances": [
+     "Homeodomain Proteins",
+     "RAG-1 protein",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_OgLsQzmLqv0ayKHyHN47vr8coy6",
+    "pmid": "32870822",
+    "pmcid": "PMC7526549",
+    "doi": "10.1172/jci.insight.141593",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32870822/",
+    "title": "LILRB3 (ILT5) is a myeloid cell checkpoint that elicits profound immunomodulation",
+    "abstract": "Despite advances in identifying the key immunoregulatory roles of many of the human leukocyte immunoglobulin-like receptor (LILR) family members, the function of the inhibitory molecule LILRB3 (ILT5, CD85a, LIR3) remains unclear. Studies indicate a predominant myeloid expression; however, high homology within the LILR family and a relative paucity of reagents have hindered progress toward identifying the function of this receptor. To investigate its function and potential immunomodulatory capacity, a panel of LILRB3-specific monoclonal antibodies (mAbs) was generated. LILRB3-specific mAbs bound to discrete epitopes in Ig-like domain 2 or 4. LILRB3 ligation on primary human monocytes by an agonistic mAb resulted in phenotypic and functional changes, leading to potent inhibition of immune responses in vitro, including significant reduction in T cell proliferation. Importantly, agonizing LILRB3 in humanized mice induced tolerance and permitted efficient engraftment of allogeneic cells. Our findings reveal powerful immunosuppressive functions of LILRB3 and identify it as an important myeloid checkpoint receptor.",
+    "authors": [
+     "Muchaala Yeboah",
+     "Charys Papagregoriou",
+     "Des C. Jones",
+     "H.T. Claude Chan",
+     "Guangan Hu",
+     "Justine S. McPartlan",
+     "Torbj\u00f6rn Schi\u00f6tt",
+     "Ulrika Mattson",
+     "Christopher Ian Mockridge",
+     "Ulla\u2010Carin Tornberg",
+     "Bj\u00f6rn Hambe",
+     "Anne Ljungars",
+     "Mikael Mattsson",
+     "Ivo Tews",
+     "Martin J. Glennie",
+     "Stephen M. Thirdborough",
+     "John Trowsdale",
+     "Bj\u00f6rn Frend\u00e9us",
+     "Jianzhu Chen",
+     "Mark Steven Cragg",
+     "Ali Roghanian"
+    ],
+    "journal": "JCI insight",
+    "issn": "2379-3708",
+    "volumeIssue": "5(18)",
+    "language": "eng",
+    "publicationDate": "2020-09-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 72,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Antibodies, Monoclonal",
+     "Antigens, CD",
+     "Cell Line, Tumor",
+     "Cell Proliferation",
+     "Epitope Mapping",
+     "Epitopes",
+     "Gene Expression Profiling",
+     "Gene Expression Regulation",
+     "Heterografts",
+     "Humans",
+     "Immune Checkpoint Proteins",
+     "Immune Tolerance",
+     "Lymphoma",
+     "Mice",
+     "Monocytes",
+     "Peptide Library",
+     "Primary Cell Culture",
+     "Receptors, Immunologic",
+     "Survival Analysis",
+     "T-Lymphocytes",
+     "Transplantation, Homologous"
+    ],
+    "keywords": [
+     "Immunology",
+     "Immunotherapy",
+     "Macrophages",
+     "Monocytes"
+    ],
+    "substances": [
+     "Antibodies, Monoclonal",
+     "Antigens, CD",
+     "Epitopes",
+     "Immune Checkpoint Proteins",
+     "LILRB3 protein, human",
+     "Peptide Library",
+     "Receptors, Immunologic"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

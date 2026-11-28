@@ -1,0 +1,286 @@
+{
+ "core": "biomedcore",
+ "query": "RTEL1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_G0pIoZZroyNsH2t9ctSe7FRFsz1",
+    "pmid": "22238064",
+    "pmcid": "PMC3432790",
+    "doi": "10.1007/s11248-011-9586-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22238064/",
+    "title": "Generation of a mouse model for studying the role of upregulated RTEL1 activity in tumorigenesis",
+    "abstract": "Regulator of telomere length 1 (RTEL1) is a DNA helicase protein that has been demonstrated to be required for the maintenance of telomere length and genomic stability. It has also been found to be essential for DNA homologous recombination during DNA repairing. Human RTEL1 genomic locus (20q13.3) is frequently amplified in multiple types of human cancers, including hepatocellular carcinoma and gastrointestinal tract tumors, indicating that upregulated RTEL1 activity could be important for tumorigenesis. In this study, we have developed a conditional transgenic mouse model that overexpress mouse Rtel1 in a Cre-excision manner. By crossing with a ubiquitous Cre mouse line, we further demonstrated that these established Rtel1 conditional transgenic mice allow to efficiently and highly express a functional Rtel1 that is able to rescue the embryonic defects of Rtel1 null mouse allele. Furthermore, we demonstrated that more than 70% transgenic mice that widely overexpress Rtel1 developed liver tumors that recapitulate many malignant features of human hepatocellular carcinoma (HCC). Our work not only generated a valuable mouse model for determining the role of RTEL1 in the development of cancers, but also provided the first genetic evidence to support that amplification of RTEL1, as observed in several types of human cancers, is tumorigenic.",
+    "authors": [
+     "Xiaoli Wu",
+     "Sumit Sandhu",
+     "Zinnatun Nabi",
+     "Hao Ding"
+    ],
+    "journal": "Transgenic research",
+    "issn": "0962-8819",
+    "volumeIssue": "21(5)",
+    "language": "eng",
+    "publicationDate": "2012-01-12",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 32,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Alleles",
+     "Animals",
+     "Cell Transformation, Neoplastic",
+     "Chimera",
+     "Crosses, Genetic",
+     "DNA Helicases",
+     "Disease Models, Animal",
+     "Electroporation",
+     "Embryonic Stem Cells",
+     "Enzyme Activation",
+     "Female",
+     "Gene Expression Regulation, Enzymologic",
+     "Gene Expression Regulation, Neoplastic",
+     "Genetic Vectors",
+     "Hepatocytes",
+     "Immunohistochemistry",
+     "Liver Neoplasms",
+     "Male",
+     "Mice",
+     "Mice, Inbred ICR",
+     "Mice, Transgenic"
+    ],
+    "keywords": [],
+    "substances": [
+     "regulator of telomere length protein, mouse",
+     "DNA Helicases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_HE562DMYA95du7FMQk1wY36CxAW",
+    "pmid": "30196476",
+    "pmcid": null,
+    "doi": "10.1007/s11248-018-0093-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30196476/",
+    "title": "Generation of an Rtel1-CreERT2 knock-in mouse model for lineage tracing RTEL1+ stem cells during development",
+    "abstract": "Regulator of telomere length 1 (RTEL1) DNA helicase has been demonstrated to be essential for the maintenance of telomeres and genomic stability. This function of RTEL1 could be required for protecting stem cells from genomic mutations as suggested by its selective expression in stem cell-zones, as well as by RTEL1 mutations identified in Hoyeraal-Hreidarsson syndrome, a severe dyskeratosis congenita that targets primarily stem cell compartments. As a first step to establish a role of RTEL1 in stem cells, we generated an Rtel1CreERT2 mouse allele in which a tamoxifen-inducible Cre (CreERT2) cDNA was specifically knocked into the Rtel1 genomic locus and controlled by the endogenous Rtel1 regulatory elements. By crossing with a Cre-dependent LacZ reporter mouse strain (R26RLacZ), we further demonstrated that Cre activity in Rtel1CreERT2 mice could be specifically induced by tamoxifen, which allowed the fate of RTEL1+ cells to be traced at various stages of development. Using this tracing assay, we showed for the first time that RTEL1+ cells in the intestine and the testis can act as stem cells that have the capacity to self-renew and differentiate into progeny cells. Therefore, the Rtel1CreERT2 mice generated in this study will be a valuable transgenic tool to explore the function of RTEL1 in stem cells.",
+    "authors": [
+     "Nivedita Seshadri",
+     "Sumit Sandhu",
+     "Xiaoli Wu",
+     "Wenjun Liu",
+     "Hao Ding"
+    ],
+    "journal": "Transgenic research",
+    "issn": "0962-8819",
+    "volumeIssue": "27(6)",
+    "language": "eng",
+    "publicationDate": "2018-09-08",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 2,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Cell Lineage",
+     "Cells, Cultured",
+     "DNA Helicases",
+     "Gene Expression Regulation, Developmental",
+     "Gene Knock-In Techniques",
+     "Genes, Reporter",
+     "Germ Cells",
+     "Integrases",
+     "Male",
+     "Mice",
+     "Mice, Transgenic",
+     "Stem Cells"
+    ],
+    "keywords": [
+     "CreERT2",
+     "Intestinal stem cells",
+     "Lineage tracing",
+     "RTEL1",
+     "Spermatogonial stem cells"
+    ],
+    "substances": [
+     "Cre recombinase",
+     "Integrases",
+     "regulator of telomere length protein, mouse",
+     "DNA Helicases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_BJ1Jqk0jOYFI22xLTVb9hEM0VuI",
+    "pmid": "24115439",
+    "pmcid": null,
+    "doi": "10.1126/science.1241779",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24115439/",
+    "title": "RTEL1 is a replisome-associated helicase that promotes telomere and genome-wide replication",
+    "abstract": "Regulator of telomere length 1 (RTEL1) is an essential DNA helicase that disassembles telomere loops (T loops) and suppresses telomere fragility to maintain the integrity of chromosome ends. We established that RTEL1 also associates with the replisome through binding to proliferating cell nuclear antigen (PCNA). Mouse cells disrupted for the RTEL1-PCNA interaction (PIP mutant) exhibited accelerated senescence, replication fork instability, reduced replication fork extension rates, and increased origin usage. Although T-loop disassembly at telomeres was unaffected in the mutant cells, telomere replication was compromised, leading to fragile sites at telomeres. RTEL1-PIP mutant mice were viable, but loss of the RTEL1-PCNA interaction accelerated the onset of tumorigenesis in p53-deficient mice. We propose that RTEL1 plays a critical role in both telomere and genome-wide replication, which is crucial for genetic stability and tumor avoidance. ",
+    "authors": [
+     "Jean\u2010Baptiste Vannier",
+     "Sumit Sandhu",
+     "Mark I.R. Petalcorin",
+     "Xiaoli Wu",
+     "Zinnatun Nabi",
+     "Hao Ding",
+     "Simon J. Boulton"
+    ],
+    "journal": "Science (New York, N.Y.)",
+    "issn": "0036-8075",
+    "volumeIssue": "342(6155)",
+    "language": "eng",
+    "publicationDate": "2013-10-11",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 225,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Cell Line",
+     "Cell Transformation, Neoplastic",
+     "DNA Helicases",
+     "DNA Replication",
+     "Genome",
+     "Mice",
+     "Mice, Mutant Strains",
+     "Proliferating Cell Nuclear Antigen",
+     "Telomere",
+     "Tumor Suppressor Protein p53"
+    ],
+    "keywords": [],
+    "substances": [
+     "Proliferating Cell Nuclear Antigen",
+     "Tumor Suppressor Protein p53",
+     "regulator of telomere length protein, mouse",
+     "DNA Helicases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_9JblmbpsmecB0cn3M2TCwgcem1b",
+    "pmid": "37988793",
+    "pmcid": null,
+    "doi": "10.1016/j.prp.2023.154958",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37988793/",
+    "title": "RTEL1 is upregulated in colorectal cancer and promotes tumor progression",
+    "abstract": "As one of the most common cancers worldwide, the incidence of colorectal cancer (CRC) continues to increase. Metastasis is the leading cause of death for this malignant disease. Regulator of telomere elongation helicase 1 (RTEL1) is a key factor that maintains telomere stability and contributes to DNA repair. Recent advances have suggested that RTEL1 exerts other functions through various mechanisms. However, little is known about its role in human cancers, including CRC. In this study, we revealed that the copy number of RTEL1 was significantly higher in CRC tissues, especially in metastatic CRC tissues, than in paired normal tissues, which was associated with increased expression. Increased RTEL1 expression was significantly correlated with CRC progression and poor survival. Functionally, RTEL1 knockdown suppressed the proliferation and metastasis of CRC both in vitro and in vivo. In addition, multiple signalling pathways, including the mitotic cell cycle, DNA repair, and EMT, were potentially regulated by RTEL1. Notably, GPR17 appeared to be a candidate downstream target gene that partially mediated the tumor-promoting effects of RTEL1 in CRC. Altogether, our results indicate that RTEL1 plays a crucial role in CRC progression and appears to be a promising therapeutic target and prognosis for CRC.",
+    "authors": [
+     "Zhuochao Wu",
+     "Zhicheng Gong",
+     "Chaoqun Li",
+     "Zhaohui Huang"
+    ],
+    "journal": "Pathology, research and practice",
+    "issn": "0344-0338",
+    "volumeIssue": "252",
+    "language": "eng",
+    "publicationDate": "2023-11-18",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 10,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Colorectal Neoplasms",
+     "Prognosis",
+     "DNA Repair",
+     "Signal Transduction",
+     "Cell Line, Tumor",
+     "Cell Proliferation",
+     "Gene Expression Regulation, Neoplastic",
+     "Cell Movement",
+     "Receptors, G-Protein-Coupled",
+     "DNA Helicases"
+    ],
+    "keywords": [
+     "Colorectal cancer",
+     "Metastasis",
+     "Prognosis",
+     "RTEL1"
+    ],
+    "substances": [
+     "GPR17 protein, human",
+     "Receptors, G-Protein-Coupled",
+     "RTEL1 protein, human",
+     "DNA Helicases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_TwD4eZwhiFWQcAdpCbw2euWexwL",
+    "pmid": "38420994",
+    "pmcid": null,
+    "doi": "10.1080/15412555.2024.2316607",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38420994/",
+    "title": "Knockdown of RTEL1 Alleviates Chronic Obstructive Pulmonary Disease by Modulating M1, M2 Macrophage Polarization and Inflammation",
+    "abstract": "Chronic obstructive pulmonary disease (COPD) is a common chronic disease characterized by airflow obstruction, which seriously threatens people's health. The COPD mouse model was established with cigarette smoke induction. Hematoxylin-eosin staining and Masson staining were carried out to observe the pathological changes of lung tissues in COPD mice. RTEL1 was silenced in COPD mice, and immunohistochemistry was used to detect RTEL1, ki67 and Caspase-3 expression. The role of RTEL1 in inflammation were evaluated by ELISA, and the impacts of RTEL1 on M1 and M2 macrophage markers (iNOS and CD206) were evaluated by qPCR and western blotting. In COPD model, there was an increase in the number of inflammatory cells, with slightly disorganized cell arrangement, unclear hierarchy, condensed and solidified nuclei, while knockdown of RTEL1 improved the inflammatory infiltration. Moreover, knockdown of RTEL1 reduced ki67-positive cells and increased Caspase-3 positive cells in COPD group. The increased inflammatory factors (IL-1\u03b2, MMP-9, TNF-\u03b1, IL-4, IL-6, and IL-23) in COPD were suppressed by knockdown of RTEL1, while iNOS was raised and CD206 was inhibited. In conclusion, knockdown of RTEL1 promoted M1 and inhibited M2 macrophage polarization and inflammation to alleviate COPD.",
+    "authors": [
+     "Heping Xu",
+     "Huan Niu",
+     "Hong Wang",
+     "Jie Lin",
+     "Jinjian Yao"
+    ],
+    "journal": "COPD",
+    "issn": "1541-2563",
+    "volumeIssue": "21(1)",
+    "language": "eng",
+    "publicationDate": "2024-02-29",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 11,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Mice",
+     "Animals",
+     "Pulmonary Disease, Chronic Obstructive",
+     "Caspase 3",
+     "Ki-67 Antigen",
+     "Macrophages",
+     "Inflammation",
+     "DNA Helicases"
+    ],
+    "keywords": [
+     "COPD",
+     "RTEL1",
+     "inflammation",
+     "macrophage polarization"
+    ],
+    "substances": [
+     "Caspase 3",
+     "Ki-67 Antigen",
+     "RTEL1 protein, human",
+     "DNA Helicases"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

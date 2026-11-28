@@ -1,0 +1,290 @@
+{
+ "core": "biomedcore",
+ "query": "TPRG1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_Yhsfsa4BXjjLjK8Gtq2HVWauys4",
+    "pmid": "30474644",
+    "pmcid": "PMC6374045",
+    "doi": "10.3791/58668",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30474644/",
+    "title": "Effects of Taste Signaling Protein Abolishment on Gut Inflammation in an Inflammatory Bowel Disease Mouse Model",
+    "abstract": "Inflammatory bowel disease (IBD) is one of the immune-related gastrointestinal disorders, including ulcerative colitis and Crohn's disease, that affects the life quality of millions of people worldwide. IBD symptoms include abdominal pain, diarrhea, and rectal bleeding, which may result from the interactions among gut microbiota, food components, intestinal epithelial cells, and immune cells. It is of particular importance to assess how each key gene expressed in intestinal epithelial and immune cells affects inflammation in the colon. G protein-coupled taste receptors, including G protein subunit \u03b1-gustducin and other signaling proteins, have been found in the intestines. Here, we use \u03b1-gustducin as a representative and describe a dextran sulfate sodium (DSS)-induced IBD model to evaluate the effect of gustatory gene mutations on gut mucosal immunity and inflammation. This method combines gene knockout technology with the chemically induced IBD model, and thus can be applied to assess the outcome of gustatory gene nullification as well as other genes that may exuberate or dampen the DSS-induced immune response in the colon. Mutant mice are administered with DSS for a certain period during which their body weight, stool, and rectal bleeding are monitored and recorded. At different timepoints during administration, some mice are euthanized, then the sizes and weights of their spleens and colons are measured and gut tissues are collected and processed for histological and gene expression analyses. The data show that the \u03b1-gustducin knockout results in excessive weight loss, diarrhea, intestinal bleeding, tissue damage, and inflammation vs. wild-type mice. Since the severity of induced inflammation is affected by mouse strains, housing environment, and diet, optimization of DSS concentration and administration duration in a pilot experiment is particularly important. By adjusting these factors, this method can be applied to assess both anti- and pro-inflammatory effects.",
+    "authors": [
+     "Ya-Wen Du",
+     "Qun Liu",
+     "Xiaocui Luo",
+     "Dong-Xiao Zhao",
+     "Jianbo Xue",
+     "Pu Feng",
+     "Robert F. Margolskee",
+     "Hong Wang",
+     "Liquan Huang"
+    ],
+    "journal": "Journal of visualized experiments : JoVE",
+    "issn": "1940-087X",
+    "volumeIssue": "(141)",
+    "language": "eng",
+    "publicationDate": "2018-11-09",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Video-Audio Media"
+    ],
+    "isRetracted": false,
+    "citationCount": 14,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Disease Models, Animal",
+     "Gastrointestinal Microbiome",
+     "Inflammatory Bowel Diseases",
+     "Mice",
+     "Signal Transduction",
+     "Taste"
+    ],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_ObWbvp8rgkF7XfaCXBkE7SeL1Fm",
+    "pmid": "34998360",
+    "pmcid": "PMC8860313",
+    "doi": "10.17305/bjbms.2021.6763",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34998360/",
+    "title": "Tumor protein P63 Regulated 1 contributes to inflammation and cell proliferation of cystitis glandularis through regulating the NF-\u043aB/cyclooxygenase-2/prostaglandin E2 axis",
+    "abstract": "Cystitis glandularis is characterized by chronic inflammation and hyperproliferation of bladder mucosa, and contributes to progression of bladder adenocarcinoma. TPRG1 (Tumor Protein P63 Regulated 1) is related to cellular inflammatory response, and dysregulation of TPRG1 in tumor tissues is associated with tumor early recurrence. The effect of TPRG1 on cystitis glandularis was investigated in this study. Firstly, bladder specimen were isolated from patients with cystitis glandularis and E. coli-induced cystitis rat. Expression of TPRG1 was found to be up-regulated in the bladder specimen. Moreover, adeno-associated virus (AAV)-mediated silence of TPRG1 was delivered into rat, and data from hematoxylin and eosin (H and E) staining showed that injection with AAV-shTPRG1 ameliorated E. coli-induced histological changes in bladder tissues of rats, and suppressed the inflammatory response. Secondly, TPRG1 was also increased in primary cystitis glandularis cells. Knockdown of TPRG1 decreased cell proliferation of primary cystitis glandularis cells, and suppressed the migration. Thirdly, cyclooxygenase-2 (COX-2) was up-regulated in the bladder specimen isolated from patients with cystitis glandularis and E. coli-induced cystitis rat. Injection with AAV-shTPRG1 reduced protein expression of COX-2, p65 and prostaglandin E2 (PGE2) in the bladder specimen. Lastly, interference of COX-2 attenuated TPRG1 over-expression-induced increase of cell proliferation and migration in the primary cystitis glandularis cells. In conclusion, TPRG1 promoted inflammation and cell proliferation of cystitis glandularis through activation of NF-\u043aB/COX2/PGE2 axis.",
+    "authors": [
+     "Tao Hong",
+     "Songzhe Piao",
+     "Liangxue Sun",
+     "Yiran Tao",
+     "Mang Ke"
+    ],
+    "journal": "Bosnian journal of basic medical sciences",
+    "issn": "1512-8601",
+    "volumeIssue": "22(1)",
+    "language": "eng",
+    "publicationDate": "2022-02-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 6,
+    "journalQualityJufo": 0,
+    "meshTerms": [
+     "Animals",
+     "Cell Proliferation",
+     "Cyclooxygenase 2",
+     "Cystitis",
+     "Dinoprostone",
+     "Escherichia coli",
+     "Humans",
+     "Inflammation",
+     "NF-kappa B",
+     "Neoplasm Recurrence, Local",
+     "Proteins",
+     "Rats",
+     "Urinary Bladder Neoplasms"
+    ],
+    "keywords": [],
+    "substances": [
+     "NF-kappa B",
+     "Proteins",
+     "TPRG1 protein, human",
+     "Cyclooxygenase 2",
+     "Dinoprostone"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Rj54nRwFczLVoXha0FoiS4C1Dro",
+    "pmid": "28561062",
+    "pmcid": "PMC5460016",
+    "doi": "10.1038/ncomms15384",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28561062/",
+    "title": "Inhibition of gelatinase B/MMP-9 does not attenuate colitis in murine models of inflammatory bowel disease",
+    "abstract": "One third of patients with inflammatory bowel disease (IBD) inadequately respond to anti-TNF treatment and preclinical data suggest that matrix metalloproteinase-9 (MMP-9) is a novel therapeutic target. Here we show that IBD clinical and histopathological parameters found in wild type mice challenged with three different models of colitis, acute and chronic dextran sodium sulphate (DSS), and acute 2,4,6-trinitrobenzenesulfonic acid-induced colitis are not attenuated in MMP-9 knockout mice. We find similar colonic gene expression profiles in wild type and MMP-9 knockout mice in control and acute DSS conditions with the exception of eleven genes involved in antimicrobial response during colitis. Parameters of chronic colitis are similar in wild type and MMP-9 knockout mice. Pharmacological inhibition of MMP-9 with bio-active peptides does not improve DSS colitis. We suggest that MMP-9 upregulation is a consequence rather than a cause of intestinal inflammation and we question whether MMP-9 represents a disease target in IBD.",
+    "authors": [
+     "Magali de Bruyn",
+     "Christine Breynaert",
+     "Ingrid Arijs",
+     "Gert De Hertogh",
+     "Karel Geboes",
+     "Greet Thijs",
+     "Gianluca Matteoli",
+     "Jialiang Hu",
+     "Jo Van Damme",
+     "Bernd Arnold",
+     "Marc Ferrante",
+     "S\u00e9verine Vermeire",
+     "Gert Van Assche",
+     "Ghislain Opdenakker"
+    ],
+    "journal": "Nature communications",
+    "issn": "2041-1723",
+    "volumeIssue": "8",
+    "language": "eng",
+    "publicationDate": "2017-05-31",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 52,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Colon",
+     "Crohn Disease",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Female",
+     "Gastrointestinal Agents",
+     "Humans",
+     "Male",
+     "Matrix Metalloproteinase 9",
+     "Matrix Metalloproteinase Inhibitors",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Treatment Outcome",
+     "Trinitrobenzenesulfonic Acid",
+     "Tumor Necrosis Factor-alpha",
+     "Up-Regulation"
+    ],
+    "keywords": [],
+    "substances": [
+     "Gastrointestinal Agents",
+     "Matrix Metalloproteinase Inhibitors",
+     "Tumor Necrosis Factor-alpha",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate",
+     "Matrix Metalloproteinase 9",
+     "Mmp9 protein, mouse"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

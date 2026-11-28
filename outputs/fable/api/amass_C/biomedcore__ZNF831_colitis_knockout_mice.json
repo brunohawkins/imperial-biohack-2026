@@ -1,0 +1,316 @@
+{
+ "core": "biomedcore",
+ "query": "ZNF831 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_aRNmgtc9mywAajwU4hwUU19RQei",
+    "pmid": "42177558",
+    "pmcid": "PMC13390289",
+    "doi": "10.1186/s13058-026-02307-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42177558/",
+    "title": "ZNF831 suppresses triple-negative breast cancer progression through NLRP3-associated pyroptotic signaling and M1-like macrophage phenotypic remodeling",
+    "abstract": "BACKGROUND: \nTriple-negative breast cancer (TNBC) remains difficult to treat because of poor immunogenicity and an immunosuppressive tumor microenvironment (TME). Pyroptotic signaling can enhance antitumor immunity through inflammatory cytokine release, but upstream regulators linking this process to macrophage phenotypic remodeling in TNBC remain incompletely understood. We investigated whether zinc finger protein 831 (ZNF831) restrains TNBC progression in association with enhanced NLR family pyrin domain containing 3 (NLRP3)-related pyroptotic signaling and macrophage phenotypic remodeling.\nMETHODS: \nWe integrated The Cancer Genome Atlas (TCGA-BRCA), Gene Expression Omnibus bulk datasets (GSE103091, GSE176078), and breast cancer single-cell RNA-sequencing datasets from Tumor Immune Single-cell Hub 2 (BRCA_GSE114727_inDrop, BRCA_GSE148673, BRCA_GSE150660, and BRCA_GSE161529) to evaluate ZNF831 expression, prognosis, pathway enrichment, and macrophage-related immune features. ZNF831 was overexpressed or silenced in MDA-MB-231 and 4T1-luc cells to assess macrophage recruitment, macrophage phenotypic changes, NLRP3-associated pyroptotic signaling, and IL-1\u03b2/IL-18 release. Chromatin immunoprecipitation (ChIP)-qPCR, actinomycin D chase assays, and RNA immunoprecipitation (RIP)-qPCR were performed primarily in MDA-MB-231 cells to evaluate promoter association, mRNA stability, and transcript interaction. In vivo efficacy was assessed in 6-week-old female BALB/c mice bearing orthotopic 4T1-luc tumors treated intratumorally with MCC950 or PBS.\nRESULTS: \nAcross cohorts, higher ZNF831 expression was associated with favorable outcome, an M1-skewed macrophage signature, and enrichment of pyroptosis-related pathways. In vitro, ZNF831 overexpression enhanced macrophage recruitment, shifted macrophage phenotypes toward a more pro-inflammatory M1-like state while suppressing M2-like features, promoted NLRP3-associated pyroptotic signaling, and increased IL-1\u03b2 and IL-18 release, whereas ZNF831 knockdown produced opposite trends. Mechanistically, ZNF831 showed association with the NLRP3 promoter and selective enrichment of NLRP3 mRNA, consistent with multi-level regulation of NLRP3 expression. In vivo, pharmacologic inhibition with MCC950 attenuated the antitumor effects and macrophage-related changes associated with ZNF831 overexpression.\nCONCLUSIONS: \nThese findings support a role for the ZNF831-NLRP3 axis in shaping a more inflammatory TNBC microenvironment and suggest that ZNF831 may contribute to macrophage M1-like phenotypic remodeling through NLRP3-associated pyroptotic signaling.",
+    "authors": [
+     "Qingqing Liu",
+     "Jun Fan",
+     "Wantao Peng",
+     "Shuangwu Deng",
+     "Yupei Tan",
+     "Fei Guo",
+     "Jiangxue Zhong",
+     "Shimeng Zhou",
+     "Wenbin Liu",
+     "Yan Xu"
+    ],
+    "journal": "Breast cancer research : BCR",
+    "issn": "1465-5411",
+    "volumeIssue": "28(1)",
+    "language": "eng",
+    "publicationDate": "2026-05-23",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-11-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Triple Negative Breast Neoplasms",
+     "Humans",
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "Female",
+     "Animals",
+     "Signal Transduction",
+     "Mice",
+     "Macrophages",
+     "Tumor Microenvironment",
+     "Cell Line, Tumor",
+     "Gene Expression Regulation, Neoplastic",
+     "Disease Progression",
+     "Phenotype",
+     "Prognosis"
+    ],
+    "keywords": [
+     "Macrophage phenotypic remodeling",
+     "NLRP3 inflammasome",
+     "Pyroptotic signaling",
+     "Triple-negative breast cancer",
+     "Tumor microenvironment",
+     "ZNF831"
+    ],
+    "substances": [
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "NLRP3 protein, human"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_VUp4KPTDCt9JfJPkieDtSET6JUA",
+    "pmid": "40975192",
+    "pmcid": null,
+    "doi": "10.1016/j.freeradbiomed.2025.09.030",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40975192/",
+    "title": "ZNF831-YTHDF1-DNMT1/3a feedback loop regulates lung carcinogenesis and progression through WNT7B-FZD5-\u03b2-catenin signalling axis",
+    "abstract": "Zinc finger protein 831 (ZNF831) is a typical transcription factor involved in gene expression regulation. However, its role and mechanism in lung cancer (LC) remain largely unknown. DNA methylation, hydroxymethylation, and RNA m6A modification were measured by MeDIP, hMeDIP, and MeRIP. The survival and prognostic value were identified using Kaplan-Meier and Cox regression analysis. The function effects, target molecules and signalling pathway were determined in cell and animal model. We found that ZNF831 expression was downregulated through DNA methylation during lung carcinogenesis. ZNF831 could improve survival rate and was an independent protective factor for LC patients. ZNF831 overexpression inhibited LC cell growth, invasion and migration. Conversely, ZNF831 knockdown led to opposite phenotype in vitro and in vivo. Mechanistically, ZNF831 inhibited the expression of RNA-binding protein YTHDF1 through transcriptional regulation and protein interaction. Importantly, YTHDF1 also inversely inhibited ZNF831 expression by promoting DNA methyltransferase DNMT1 and DNMT3a to induce DNA hypermethylation. In addition, ZNF831 inhibited tumor growth and progression through YTHDF1 mediated translational regulation of WNT pathway key genes WNT7B and FZD5. These results demonstrated that the feedback loop of ZNF831-YTHDF1-DNMT1/3a regulates cell growth, migration and invasion via WNT7B-FZD5-\u03b2-catenin axis, further providing a new idea for targeting epigenetic regulators of LC.",
+    "authors": [
+     "Dong-jiao Chen",
+     "Hongqiang Chen",
+     "Yong Zeng",
+     "Yu Shi",
+     "Fei Guo",
+     "Jun Fan",
+     "Zhe Zhang",
+     "Shimeng Zhou",
+     "Na Wang",
+     "Shuaiqing Deng",
+     "Jinyi Liu",
+     "Jia Cao",
+     "Wenbin Liu"
+    ],
+    "journal": "Free radical biology & medicine",
+    "issn": "0891-5849",
+    "volumeIssue": "241",
+    "language": "eng",
+    "publicationDate": "2025-09-18",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 2,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Lung Neoplasms",
+     "Animals",
+     "DNA (Cytosine-5-)-Methyltransferase 1",
+     "beta Catenin",
+     "Mice",
+     "DNA Methyltransferase 3A",
+     "RNA-Binding Proteins",
+     "Gene Expression Regulation, Neoplastic",
+     "DNA Methylation",
+     "Frizzled Receptors",
+     "Wnt Proteins",
+     "DNA (Cytosine-5-)-Methyltransferases",
+     "Cell Line, Tumor",
+     "Cell Proliferation",
+     "Carcinogenesis",
+     "Wnt Signaling Pathway",
+     "Female",
+     "Disease Progression",
+     "Male",
+     "Cell Movement",
+     "Feedback, Physiological",
+     "Mice, Nude",
+     "Proto-Oncogene Proteins"
+    ],
+    "keywords": [
+     "DNA methylation",
+     "Lung cancer",
+     "WNT signalling pathway",
+     "YTHDF1",
+     "ZNF831",
+     "m6A methylation"
+    ],
+    "substances": [
+     "DNA (Cytosine-5-)-Methyltransferase 1",
+     "DNMT1 protein, human",
+     "beta Catenin",
+     "DNA Methyltransferase 3A",
+     "RNA-Binding Proteins",
+     "DNMT3A protein, human",
+     "YTHDF1 protein, human",
+     "Frizzled Receptors",
+     "Wnt Proteins",
+     "DNA (Cytosine-5-)-Methyltransferases",
+     "CTNNB1 protein, human",
+     "Proto-Oncogene Proteins"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_DsqE5DIN6lJHhybm7srnbSwO8Pt",
+    "pmid": "35806959",
+    "pmcid": "PMC9267230",
+    "doi": "10.3390/jcm11133674",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35806959/",
+    "title": "Involvement of DNA Damage Response via the Ccndbp1-Atm-Chk2 Pathway in Mice with Dextran-Sodium-Sulfate-Induced Colitis",
+    "abstract": "The dextran sodium sulfate (DSS)-induced colitis mouse model has been widely utilized for human colitis research. While its mechanism involves a response to double-strand deoxyribonucleic acid (DNA) damage, ataxia telangiectasia mutated (Atm)-checkpoint kinase 2 (Chk2) pathway activation related to such response remains unreported. Recently, we reported that cyclin D1-binding protein 1 (Ccndbp1) activates the pathway reflecting DNA damage in its knockout mice. Thus, this study aimed to examine the contribution of Ccndbp1 and the Atm-Chk2 pathway in DSS-induced colitis. We assessed the effect of DSS-induced colitis on colon length, disease activity index, and histological score and on the Atm-Chk2 pathway and the subsequent apoptosis in Ccndbp1-knockout mice. DSS-induced colitis showed distal colon-dominant Atm and Chk2 phosphorylation, increase in TdT-mediated dUTP-biotin nick end labeling and cleaved caspase 3-positive cells, and histological score increase, causing disease activity index elevation and colon length shortening. These changes were significantly ameliorated in Ccndbp1-knockout mice. In conclusion, Ccndbp1 contributed to Atm-Chk2 pathway activation in the DSS-induced colitis mouse model, causing inflammation and apoptosis of mucosal cells in the colon.",
+    "authors": [
+     "Ryoko Horigome",
+     "Kenya Kamimura",
+     "Yusuke Niwa",
+     "Kohei Ogawa",
+     "Ken\u2010ichi Mizuno",
+     "Koichi Fujisawa",
+     "Naoki Yamamoto",
+     "Taro Takami",
+     "Tomoyuki Sugano",
+     "Akira Sakamaki",
+     "Hiroteru Kamimura",
+     "Masaaki Takamura",
+     "Shuji Terai"
+    ],
+    "journal": "Journal of clinical medicine",
+    "issn": "2077-0383",
+    "volumeIssue": "11(13)",
+    "language": "eng",
+    "publicationDate": "2022-06-25",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 2,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "Atm",
+     "Ccndbp1",
+     "Chk2",
+     "DNA damage",
+     "DSS",
+     "colitis"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,875 @@
+{
+ "core": "drugcore",
+ "query": "ALOX5",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_AU0oNaAjVP38xxaLSIu8SaoQ50u",
+    "chemblId": "CHEMBL4297416",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297416",
+    "name": "PF-4191834",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "Pf-04191834",
+     "Pf-4191834"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "DVNQWYLVSNPCJZ-UHFFFAOYSA-N",
+    "canonicalSmiles": "Cn1nccc1-c1ccc(Sc2cccc(C3(C(N)=O)CCOCC3)c2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_UrkHnmxZtUKt53CPHyeb7jgkZfM",
+    "chemblId": "CHEMBL59356",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL59356",
+    "name": "ATRELEUTON",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "A-85761",
+     "A-85761.0",
+     "ABBOTT-85761",
+     "ABT-761",
+     "Atreleuton",
+     "VIA-2291"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "MMSNEKOTSJRTRI-LLVKDONJSA-N",
+    "canonicalSmiles": "C[C@H](C#Cc1ccc(Cc2ccc(F)cc2)s1)N(O)C(N)=O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_2xbIKotUEQwjqHRzemzj4jfJtfA",
+    "chemblId": "CHEMBL93",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL93",
+    "name": "ZILEUTON",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for asthma and 11 investigational indications.",
+    "synonyms": [
+     "A-64077",
+     "ABBOTT-64077",
+     "NSC-730712",
+     "NSC-759277",
+     "Zileuton"
+    ],
+    "tradeNames": [
+     "Zyflo",
+     "Zyflo cr"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "MWLSOWXNZPKENC-UHFFFAOYSA-N",
+    "canonicalSmiles": "CC(c1cc2ccccc2s1)N(O)C(N)=O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_YfFQv5sPfq2iv4eIeSQMxVReS3V",
+    "chemblId": "CHEMBL1562610",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1562610",
+    "name": "MECLOFENAMATE SODIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for 6 indications.",
+    "synonyms": [
+     "CL-583.NA SALT",
+     "Meclofenamate sodium",
+     "Meclofenamate sodium anhydrous",
+     "Meclofenamate sodium hydrate",
+     "Meclofenamic acid sodium",
+     "NSC-757088",
+     "Sodium meclofenamate",
+     "Sodium meclofenamate monohydrate"
+    ],
+    "tradeNames": [
+     "Meclodium",
+     "Meclofenamate sodium",
+     "Meclomen"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "QHJLLDJTVQAFAN-UHFFFAOYSA-M",
+    "canonicalSmiles": "Cc1ccc(Cl)c(Nc2ccccc2C(=O)[O-])c1Cl.O.[Na+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_X06PwtWQ7Lq2iTNDrLd9TqeURXP",
+    "chemblId": "CHEMBL509",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL509",
+    "name": "MECLOFENAMIC ACID",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 4 approved and 1 investigational indication.",
+    "synonyms": [
+     "Acide meclofenamique",
+     "Acido meclofenamico",
+     "CI-583",
+     "CL-583",
+     "INF 4668",
+     "INF-4668",
+     "Meclofenamate",
+     "Meclofenamic acid",
+     "NSC-95309"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "SBDNJUWAMKYJOX-UHFFFAOYSA-N",
+    "canonicalSmiles": "Cc1ccc(Cl)c(Nc2ccccc2C(=O)O)c1Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_U2F5WUGLM3Ey7nhHGWlKc13T04l",
+    "chemblId": "CHEMBL421",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL421",
+    "name": "SULFASALAZINE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 6 approved and 20 investigational indications.",
+    "synonyms": [
+     "Benzosulfa",
+     "NSC-203730",
+     "NSC-667219",
+     "SAS-500",
+     "Salazosulfapyridine",
+     "Salicylazosulfapyridine",
+     "Sulfasalazina",
+     "Sulfasalazine",
+     "Sulfasalazinum",
+     "Sulfasalazopyridine",
+     "Sulphasalazine",
+     "ssz"
+    ],
+    "tradeNames": [
+     "Azulfidine",
+     "Azulfidine en-tabs",
+     "Colizine",
+     "S.a.s.-500",
+     "Salazopyrin",
+     "Salazopyrin e.c.",
+     "Salazopyrin-en",
+     "Sulfasalazine",
+     "Ucine"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "NCEXYHBECQHGNR-QZQOTICOSA-N",
+    "canonicalSmiles": "O=C(O)c1cc(/N=N/c2ccc(S(=O)(=O)Nc3ccccn3)cc2)ccc1O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_1pYFt4BH7mTfrrd3GnmCnySoZK5",
+    "chemblId": "CHEMBL1201346",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201346",
+    "name": "BALSALAZIDE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval, with an approval for inflammatory bowel disease.",
+    "synonyms": [
+     "Balsalazida",
+     "Balsalazide"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "IPOKCKJONYRRHP-FMQUCBEESA-N",
+    "canonicalSmiles": "O=C(O)CCNC(=O)c1ccc(/N=N/c2ccc(O)c(C(=O)O)c2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Jo9ME91OrREurnaW8qWH9heFitf",
+    "chemblId": "CHEMBL704",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL704",
+    "name": "MESALAMINE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 6 approved and 22 investigational indications.",
+    "synonyms": [
+     "5-amino salicylic acid",
+     "5-aminosalicylate",
+     "5-aminosalicylates",
+     "5-aminosalicylic acid",
+     "5-asa",
+     "5asa",
+     "Benzoic acid, 5-amino-2-hydroxy-",
+     "Fisalamine",
+     "Iialda",
+     "MAX-002",
+     "Mesalamine",
+     "Mesalazina",
+     "Mesalazine",
+     "NSC-38877",
+     "emg",
+     "encapsulated mesalamine granules",
+     "mesalamine granules",
+     "mezavant",
+     "mg",
+     "mmx mesalamine",
+     "mmx mesalazine",
+     "multimatrix mesalamine",
+     "pentasa tablets",
+     "spd476",
+     "tp05"
+    ],
+    "tradeNames": [
+     "Apriso",
+     "Asacol",
+     "Asacol hd",
+     "Canasa",
+     "Coltec ec",
+     "Delzicol",
+     "Ipocol",
+     "Lialda",
+     "Mesalamine",
+     "Mesren mr",
+     "Mezavant xl",
+     "Octasa",
+     "Pentasa",
+     "Pentasa sr",
+     "Rowasa",
+     "Salofalk",
+     "Sfrowasa"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "KBOPZPXVLCULAV-UHFFFAOYSA-N",
+    "canonicalSmiles": "Nc1ccc(O)c(C(=O)O)c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_5ZiVdL1RJx7ywFy9Fb7PJB8UY7c",
+    "chemblId": "CHEMBL1201013",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201013",
+    "name": "OLSALAZINE SODIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Approval, with an approval for ulcerative colitis.",
+    "synonyms": [
+     "Ads",
+     "Azodisal sodium",
+     "CJ 91B",
+     "CJ-91B",
+     "Disodium azodisalicylate",
+     "Olsalazine disodium salt",
+     "Olsalazine sodium",
+     "Sodium azodisalicylate",
+     "Sodium olsalazine"
+    ],
+    "tradeNames": [
+     "Dipentum"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "ZJEFYLVGGFISGT-VRZXRVJBSA-L",
+    "canonicalSmiles": "O=C([O-])c1cc(/N=N/c2ccc(O)c(C(=O)[O-])c2)ccc1O.[Na+].[Na+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_vHc4dXr0epuJbrJltKrRTu1cuj",
+    "chemblId": "CHEMBL425",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL425",
+    "name": "OLSALAZINE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for ulcerative colitis and 1 investigational indication.",
+    "synonyms": [
+     "C. i. mordant yellow 5",
+     "Olsalazina",
+     "Olsalazine"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "QQBDLJCYGRGAKP-FOCLMDBBSA-N",
+    "canonicalSmiles": "O=C(O)c1cc(/N=N/c2ccc(O)c(C(=O)O)c2)ccc1O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Arachidonate 5-lipoxygenase inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000012779",
+        "symbol": "ALOX5",
+        "name": "arachidonate 5-lipoxygenase",
+        "synonyms": [
+         "5-LOX",
+         "5-LO",
+         "5-lipoxygenase",
+         "LOG5",
+         "5LPG"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

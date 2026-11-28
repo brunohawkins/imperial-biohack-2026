@@ -1,0 +1,421 @@
+{
+ "core": "drugcore",
+ "query": "ADO",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_F24AnQFDDABHi4OqLhdmwOFFBoY",
+    "chemblId": "CHEMBL447664",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL447664",
+    "name": "VIPADENANT",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "BIIB-014",
+     "BIIB014",
+     "Biib014",
+     "CEB-4520",
+     "V-2006",
+     "V2006",
+     "VER-11135",
+     "VER-A-00-11",
+     "VER-A-00049",
+     "VER-A00-11",
+     "VER-A00049",
+     "VER-ADO-49",
+     "Vipadenant"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "HQSBCDPYXDGTCL-UHFFFAOYSA-N",
+    "canonicalSmiles": "Cc1cc(Cn2nnc3c(-c4ccco4)nc(N)nc32)ccc1N",
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Adenosine A2a receptor antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000128271",
+        "symbol": "ADORA2A",
+        "name": "adenosine A2a receptor",
+        "synonyms": [
+         "RDC8",
+         "ADORA2",
+         "A2aR"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_CVnnjNux11J3jJV1YAWZhGdjtcK",
+    "chemblId": "CHEMBL1743082",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1743082",
+    "name": "TRASTUZUMAB EMTANSINE",
+    "description": "Antibody drug conjugate drug with a maximum clinical stage of Approval (across all indications), with 4 approved and 32 investigational indications.",
+    "synonyms": [
+     "Ado-trastuzumab emtansine",
+     "PRO-132365",
+     "RG-3502",
+     "T-dm1",
+     "TDM-1",
+     "TDM1",
+     "TRASTUZUMAB-MCC-DM1 T-DM1",
+     "Trastuzumab emtansina",
+     "Trastuzumab emtansine",
+     "trastuzumab-emtansine",
+     "trastuzumab-mcc-dm1"
+    ],
+    "tradeNames": [
+     "Kadcyla"
+    ],
+    "drugType": "ANTIBODY_DRUG_CONJUGATE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Receptor protein-tyrosine kinase erbB-2 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000141736",
+        "symbol": "ERBB2",
+        "name": "erb-b2 receptor tyrosine kinase 2",
+        "synonyms": [
+         "NEU",
+         "HER-2",
+         "CD340",
+         "HER2",
+         "c-ERB2",
+         "c-ERB-2",
+         "MLN-19",
+         "p185(erbB2)",
+         "NGL",
+         "MLN 19",
+         "MLN19",
+         "HER-2/neu",
+         "TKR1",
+         "VSCN2"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tubulin inhibitor",
+      "targetType": "protein complex group",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000188229",
+        "symbol": "TUBB4B",
+        "name": "tubulin beta 4B class IVb",
+        "synonyms": [
+         "Beta2",
+         "TUBB2C",
+         "LCAEOD",
+         "TUBB2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000101162",
+        "symbol": "TUBB1",
+        "name": "tubulin beta 1 class VI",
+        "synonyms": [
+         "dJ543J19.4",
+         "MACTHC1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000198033",
+        "symbol": "TUBA3C",
+        "name": "tubulin alpha 3c",
+        "synonyms": [
+         "bA408E5.3",
+         "TUBA2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000127824",
+        "symbol": "TUBA4A",
+        "name": "tubulin alpha 4a",
+        "synonyms": [
+         "FLJ30169",
+         "H2-ALPHA",
+         "TUBA1",
+         "ALS22",
+         "CMYO26",
+         "FTDALS9",
+         "OZEMA23",
+         "SPAX11"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000258947",
+        "symbol": "TUBB3",
+        "name": "tubulin beta 3 class III",
+        "synonyms": [
+         "beta-4",
+         "CFEOM3",
+         "CFEOM3A",
+         "FEOM3",
+         "TUBB4",
+         "CDCBM",
+         "CDCBM1",
+         "CFEOM3A1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000167552",
+        "symbol": "TUBA1A",
+        "name": "tubulin alpha 1a",
+        "synonyms": [
+         "TUBA3",
+         "B-ALPHA-1",
+         "FLJ25113",
+         "CDCBM16",
+         "LIS3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000104833",
+        "symbol": "TUBB4A",
+        "name": "tubulin beta 4A class IVa",
+        "synonyms": [
+         "beta-5",
+         "TUBB4",
+         "DYT4",
+         "TUBB5"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000261456",
+        "symbol": "TUBB8",
+        "name": "tubulin beta 8 class VIII",
+        "synonyms": [
+         "bA631M21.2",
+         "OOMD",
+         "OOMD2",
+         "OZEMA2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000196230",
+        "symbol": "TUBB",
+        "name": "tubulin beta class I",
+        "synonyms": [
+         "OK/SW-cl.56",
+         "MGC16435",
+         "M40",
+         "Tubb5",
+         "TUBB5",
+         "CDCBM6",
+         "CSCSC1",
+         "TUBB1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000123416",
+        "symbol": "TUBA1B",
+        "name": "tubulin alpha 1b",
+        "synonyms": [
+         "K-ALPHA-1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000167553",
+        "symbol": "TUBA1C",
+        "name": "tubulin alpha 1c",
+        "synonyms": [
+         "MGC14580",
+         "MGC10851",
+         "bcm948",
+         "TUBA6",
+         "OZEMA24"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000152086",
+        "symbol": "TUBA3E",
+        "name": "tubulin alpha 3e",
+        "synonyms": []
+       },
+       {
+        "ensemblId": "ENSG00000137267",
+        "symbol": "TUBB2A",
+        "name": "tubulin beta 2A class IIa",
+        "synonyms": [
+         "dJ40E16.7",
+         "TUBB",
+         "TUBB2",
+         "CDCBM5"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000137285",
+        "symbol": "TUBB2B",
+        "name": "tubulin beta 2B class IIb",
+        "synonyms": [
+         "MGC8685",
+         "DKFZp566F223",
+         "bA506K6.1",
+         "CDCBM7",
+         "PMGYSA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000176014",
+        "symbol": "TUBB6",
+        "name": "tubulin beta 6 class V",
+        "synonyms": [
+         "MGC4083",
+         "HsT1601",
+         "FPVEPD",
+         "TUBB-5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Fyv2t9FtdZPK6OpzBk8iggav6oQ",
+    "chemblId": "CHEMBL1201585",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201585",
+    "name": "TRASTUZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Approval (across all indications), with 8 approved and 86 investigational indications.",
+    "synonyms": [
+     "4D5V8",
+     "89zr-trastuzumab",
+     "ABP 980",
+     "ABP-980",
+     "ABP980",
+     "Abp-980 (trastuzumab biosimilar)",
+     "Bmab-200",
+     "Canhera",
+     "DMB-3111 (TRASTUZUMAB BIOSIMILAR)",
+     "Dmb-3111",
+     "EG-12014",
+     "EG12014",
+     "Eg-12014 (trastuzumab biosimilar)",
+     "Eg12014 trastuzumab biosimilar",
+     "HLX-02",
+     "Hercessi",
+     "Herzuma",
+     "Hlx 02",
+     "Hlx-02 trastuzumab biosimilar",
+     "Hlx02",
+     "Kanjinti",
+     "Ogivri",
+     "Ontruzant",
+     "Pf-05280014",
+     "R-597",
+     "RHUMABHER2",
+     "RO-0452317",
+     "RO0452317",
+     "Rhumab her2",
+     "SYD-977",
+     "SYD977",
+     "Sb-3 (trastuzumab biosimilar)",
+     "Trastuzumab",
+     "Trastuzumab (herceptin)",
+     "Trastuzumab anns",
+     "Trastuzumab beta",
+     "Trastuzumab biosimilar (abp-980)",
+     "Trastuzumab biosimilar (amgen)",
+     "Trastuzumab biosimilar (ct-p6)",
+     "Trastuzumab biosimilar (pfizer)",
+     "Trastuzumab biosimilar (sb-3)",
+     "Trastuzumab dkst",
+     "Trastuzumab dttb",
+     "Trastuzumab pkrb",
+     "Trastuzumab qyyp",
+     "Trastuzumab-anns",
+     "Trastuzumab-dkst",
+     "Trastuzumab-dttb",
+     "Trastuzumab-oysk",
+     "Trastuzumab-pfizer",
+     "Trastuzumab-pkrb",
+     "Trastuzumab-qyyp",
+     "Trastuzumab-strf",
+     "Trastuzumab-zzxf",
+     "Trazimera",
+     "Zercepac",
+     "ado-trastuzumab emtansine",
+     "aryotrust",
+     "herceptin sc",
+     "hp",
+     "nng-tmab",
+     "nsc-688097",
+     "proposed trastuzumab biosimilar",
+     "sb3",
+     "t-dm1",
+     "trastuzumab biosimilar",
+     "trastuzumab iv",
+     "trastuzumab-biosimilar",
+     "trastuzumab-eu",
+     "trastuzumab-mcc-dm1",
+     "trastuzumab-us",
+     "tx05",
+     "us-licensed herceptin"
+    ],
+    "tradeNames": [
+     "Herceptin",
+     "Herwenda",
+     "Herzuma",
+     "Kadcyla",
+     "Kanjinti",
+     "Ogivri",
+     "Ontruzant",
+     "Trastuzumab component of herceptin hylecta",
+     "Trastuzumab component of phesgo",
+     "Trazimera",
+     "Zercepac"
+    ],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Receptor protein-tyrosine kinase erbB-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000141736",
+        "symbol": "ERBB2",
+        "name": "erb-b2 receptor tyrosine kinase 2",
+        "synonyms": [
+         "NEU",
+         "HER-2",
+         "CD340",
+         "HER2",
+         "c-ERB2",
+         "c-ERB-2",
+         "MLN-19",
+         "p185(erbB2)",
+         "NGL",
+         "MLN 19",
+         "MLN19",
+         "HER-2/neu",
+         "TKR1",
+         "VSCN2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

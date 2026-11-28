@@ -1,0 +1,315 @@
+{
+ "core": "biomedcore",
+ "query": "IL1R2 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_N5QKJSPtclZLtUkqIFoxMvgeGiD",
+    "pmid": "29366788",
+    "pmcid": null,
+    "doi": "10.1016/j.bbrc.2018.01.116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29366788/",
+    "title": "IL-1R2 deficiency suppresses dextran sodium sulfate-induced colitis in mice via regulation of microbiota",
+    "abstract": "Ulcerative colitis (UC) is an inflammatory disease of the colon. IL1R2, which encodes IL-1 receptor type 2 (IL-1R2), was reported as a risk gene for UC. To elucidate the roles of IL-1R2 in the development of colitis, we examined the development of dextran sodium sulfate-induced colitis, a mouse model for UC using Il1r2-/- mice. We found the severity score of colitis was milder in Il1r2-/- mice compared with wild-type (WT) mice when they were housed separately, however the severity score was similar when they were housed in a cage. In the separate housing condition, relative contents of Actinobacteria and Bacilli in feces of Il1r2-/- mice were lower than that of WT mice. Furthermore, IL-1\u03b2 induced the expression of antimicrobial peptides (AMPs) from colon. Thus, we show that IL-1R2 is harmful for the development of colitis, because IL-1R2 promotes the growth of proinflammatory intestinal microbiota by suppressing IL-1\u03b2-induced AMP production.",
+    "authors": [
+     "Kaori Yoshida",
+     "Masanori A. Murayama",
+     "Kenji Shimizu",
+     "Ce Tang",
+     "Nanako Katagiri",
+     "Kenzo Matsuo",
+     "Fumio Fukai",
+     "Yoichiro Iwakura"
+    ],
+    "journal": "Biochemical and biophysical research communications",
+    "issn": "0006-291X",
+    "volumeIssue": "496(3)",
+    "language": "eng",
+    "publicationDate": "2018-02-02",
+    "lastUpdateDate": "2026-03-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 16,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Antimicrobial Cationic Peptides",
+     "Colitis",
+     "Dextran Sulfate",
+     "Female",
+     "Gastrointestinal Microbiome",
+     "Male",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Receptors, Interleukin-1"
+    ],
+    "keywords": [
+     "Colitis",
+     "IL-1R2",
+     "Microbiota"
+    ],
+    "substances": [
+     "Antimicrobial Cationic Peptides",
+     "Dextran Sulfate",
+     "Receptors, Interleukin-1",
+     "Il1rl2 protein, mouse"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Df2D2Jh3lYOPrRswg12ngwhSBGU",
+    "pmid": "40767963",
+    "pmcid": "PMC12328880",
+    "doi": "10.1007/s00262-025-04138-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40767963/",
+    "title": "IL-1R2 promotes tumorigenesis and modulates the tumor immune microenvironment in colorectal cancer",
+    "abstract": "Colorectal cancer (CRC) continues to be a major global health challenge due to its high incidence and mortality rates, emphasizing the critical need for innovative therapeutic strategies. IL-1R2, a member of the IL-1 receptor family, plays a pivotal role in both tumorigenesis and antitumor immunity. However, its precise role in tumor development and its impact on immune checkpoint inhibitors (ICIs) therapy in CRC remain poorly understood. We examined tumor progression in wild-type and IL-1R2-deficient mice using an AOM/DSS-induced colitis-associated colorectal cancer model treated with combined ICIs therapy. Our findings revealed that IL-1R2 deficient mice exhibited a significant reduction in tumor burden, accompanied by alterations in the carcinogenic program and enhanced immunogenicity of tumor cells. Furthermore, the deletion of IL-1R2 resulted in an increased proportion of exhausted CD8+ T cells, a population commonly enriched for tumor antigen-specific T cells, suggesting an augmentation of tumor-specific immune responses. Moreover, IL-1R2 deletion upregulated genes linked to antigen presentation in dendritic cells, indicating enhanced activation of the adaptive immune system. Collectively, these findings position IL-1R2 as a promising therapeutic target for improving the efficacy of treatment strategies in CRC.",
+    "authors": [
+     "Yanyan Lang",
+     "Hao Huang",
+     "Hongwei Jiang",
+     "Shaoxian Wu",
+     "Zhang Fang",
+     "Dachuan Zhang",
+     "Heya Qian",
+     "Yingting Liu",
+     "Maoling Yuan",
+     "Bin Xu",
+     "Lujun Chen",
+     "Xiao Zheng",
+     "Jingting Jiang"
+    ],
+    "journal": "Cancer immunology, immunotherapy : CII",
+    "issn": "0340-7004",
+    "volumeIssue": "74(9)",
+    "language": "eng",
+    "publicationDate": "2025-08-06",
+    "lastUpdateDate": "2026-11-11",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 2,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Tumor Microenvironment",
+     "Mice",
+     "Colorectal Neoplasms",
+     "Mice, Inbred C57BL",
+     "Receptors, Interleukin-1 Type II",
+     "Carcinogenesis",
+     "Mice, Knockout",
+     "Immune Checkpoint Inhibitors",
+     "Humans",
+     "CD8-Positive T-Lymphocytes"
+    ],
+    "keywords": [
+     "CTLA-4",
+     "Colorectal cancer",
+     "Immune checkpoint",
+     "Interleukin-1 receptor 2",
+     "PD-1"
+    ],
+    "substances": [
+     "Receptors, Interleukin-1 Type II",
+     "Immune Checkpoint Inhibitors"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Lt5l6Cd92G8w3w2aaIiwJT1ZIhy",
+    "pmid": "29963998",
+    "pmcid": null,
+    "doi": "10.1016/j.bcp.2018.06.029",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29963998/",
+    "title": "Therapeutic potential of dinitrobenzene sulfonic acid (DNBS)-induced colitis in mice by targeting IL-1\u03b2 and IL-18",
+    "abstract": "Interleukin (IL)-1 and IL-18 belong to the IL-1 family of ligands, and their receptors are members of the IL-1 receptor family. Both cytokines drive an extensive range of pro-inflammatory networks in many cell types using common signal transduction cascades. Anyway, differences in signaling pathways exist. With this aim in mind, we investigated by using transgenic mice the mechanisms through the simultaneous deficiency of both IL-1\u03b2 and IL-18 could be more protective compared to blocking the single cytokine IL-1\u03b2 or IL-18 during colitis. Colitis was provoked in mice by instillation of dinitrobenzene sulfonic acid (DNBS) in the colon. The results indicated that single knockout (KO) mice of IL-1\u03b2 or IL-18, and double KO mice of both IL-1\u03b2 and IL-18 were hyporesponsive to DNBS-induced colitis compared to wild type (WT) mice, in which double KO were less sensitive than single KO mice. Moreover, treatment with Anakinra (IL-1R antagonist) also ameliorated colitis, in views of macroscopic and histological alteration, infiltration of neutrophils or Th1 cells, oxidative and nitrosative stress. Anakinra more significantly reduced cyclooxygenase (COX-2) and nuclear factor (NF-\u03baB) levels as well as IKB-\u03b1 degradation compared to blocking IL-18. On the contrary, the absence of IL-18 reduced p-ERK and p-p38 mitogen-activated protein kinase (MAPKs) in a more significant way compared to blocking IL-1\u03b2. Thus, the double KO increased the protective effects against colon inflammation maybe because different converging inflammatory pathways are being inhibited. In conclusion, the blocking of both IL-1\u03b2 and IL-18 function may be advantageous in the treatment of IBD or inflammatory diseases.",
+    "authors": [
+     "Daniela Impellizzeri",
+     "Rosalba Siracusa",
+     "Marika Cordaro",
+     "Alessio Filippo Peritore",
+     "Enrico Gugliandolo",
+     "Giuseppe Mancuso",
+     "Angelina Midiri",
+     "Rosanna Di Paola",
+     "Salvatore Cuzzocrea"
+    ],
+    "journal": "Biochemical pharmacology",
+    "issn": "0006-2952",
+    "volumeIssue": "155",
+    "language": "eng",
+    "publicationDate": "2018-06-28",
+    "lastUpdateDate": "2026-03-11",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 53,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Dinitrofluorobenzene",
+     "Drug Delivery Systems",
+     "Interleukin 1 Receptor Antagonist Protein",
+     "Interleukin-18",
+     "Interleukin-1beta",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout"
+    ],
+    "keywords": [
+     "Colitis",
+     "Cytokines",
+     "Inflammation",
+     "Oxidative stress"
+    ],
+    "substances": [
+     "IL1B protein, mouse",
+     "Interleukin 1 Receptor Antagonist Protein",
+     "Interleukin-18",
+     "Interleukin-1beta",
+     "2,4-dinitrofluorobenzene sulfonic acid",
+     "Dinitrofluorobenzene"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Xffg5PlAvfWz9LBCIRCgo7CkLkF",
+    "pmid": "20951137",
+    "pmcid": "PMC3006653",
+    "doi": "10.1053/j.gastro.2010.09.047",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20951137/",
+    "title": "Colitis and intestinal inflammation in IL10-/- mice results from IL-13R\u03b12-mediated attenuation of IL-13 activity",
+    "abstract": "BACKGROUND & AIMS: \nThe cytokine interleukin (IL)-10 is required to maintain immune homeostasis in the gastrointestinal tract. IL-10 null mice spontaneously develop colitis or are more susceptible to induction of colitis by infections, drugs, and autoimmune reactions. IL-13 regulates inflammatory conditions; its activity might be compromised by the IL-13 decoy receptor (IL-13R\u03b12).\nMETHODS: \nWe examined the roles of IL-13 and IL-13R\u03b12 in intestinal inflammation in mice. To study the function of IL-13R\u03b12, il10(-/-) mice were crossed with il13r\u03b12(-/-) to generate il10(-/-)il13r\u03b12(-/-) double knockout (dKO) mice. Colitis was induced with the gastrointestinal toxin piroxicam or Trichuris muris infection.\nRESULTS: \nInduction of colitis by interferon (IFN)-\u03b3 or IL-17 in IL-10 null mice requires IL-13R\u03b12. Following exposure of il10(-/-) mice to piroxicam or infection with T muris, production of IL-13R\u03b12 increased, resulting in decreased IL-13 bioactivity and increased inflammation in response to IFN-\u03b3 or IL-17A. In contrast to il10(-/-) mice, dKO mice were resistant to piroxicam-induced colitis; they also developed less severe colitis during chronic infection with T muris infection. In both models, resistance to IFN-\u03b3 and IL-17-mediated intestinal inflammation was associated with increased IL-13 activity. Susceptibility to colitis was restored when the dKO mice were injected with monoclonal antibodies against IL-13, confirming its protective role.\nCONCLUSIONS: \nColitis and intestinal inflammation in IL10(-/-) mice results from IL-13R\u03b12-mediated attenuation of IL-13 activity. In the absence of IL-13R\u03b12, IL-13 suppresses proinflammatory Th1 and Th17 responses. Reagents that block the IL-13 decoy receptor IL-13R\u03b12 might be developed for inflammatory bowel disease associated with increased levels of IFN-\u03b3 and IL-17.",
+    "authors": [
+     "Mark S. Wilson",
+     "Thirumalai R. Ramalingam",
+     "Aymeric Rivollier",
+     "Kevin Shenderov",
+     "Margaret Mentink\u2010Kane",
+     "Satish K. Madala",
+     "Allen W. Cheever",
+     "David Artis",
+     "Brian L. Kelsall",
+     "Thomas A. Wynn"
+    ],
+    "journal": "Gastroenterology",
+    "issn": "0016-5085",
+    "volumeIssue": "140(1)",
+    "language": "eng",
+    "publicationDate": "2010-10-14",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, N.I.H., Intramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 104,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Female",
+     "Gastroenteritis",
+     "Interferon-gamma",
+     "Interleukin-10",
+     "Interleukin-13",
+     "Interleukin-13 Receptor alpha2 Subunit",
+     "Interleukin-17",
+     "Mice",
+     "Mice, Inbred BALB C",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Piroxicam",
+     "Trichuriasis"
+    ],
+    "keywords": [],
+    "substances": [
+     "Interleukin-13",
+     "Interleukin-13 Receptor alpha2 Subunit",
+     "Interleukin-17",
+     "Interleukin-10",
+     "Piroxicam",
+     "Interferon-gamma"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_NbjUv0h5lL45luBMAeQnuBT0wkA",
+    "pmid": "23285227",
+    "pmcid": "PMC3532169",
+    "doi": "10.1371/journal.pone.0052924",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23285227/",
+    "title": "Opposite role of tumor necrosis factor receptors in dextran sulfate sodium-induced colitis in mice",
+    "abstract": "Tumor necrosis factor-\u03b1 (TNF-\u03b1) is a key factor for the pathogenesis of inflammatory bowel diseases (IBD), whose function is known to be mediated by TNF receptor 1 (TNFR1) or 2. However, the precise role of the two receptors in IBD remains poorly understood. Herein, acute colitis was induced by dextran sulfate sodium (DSS) instillation in TNFR1 or 2-/- mice. TNFR1 ablation led to exacerbation of signs of colitis, including more weight loss, increased mortality, colon shortening and oedema, severe intestinal damage, and higher levels of myeloperoxidase compared to wild-type counterparts. While, TNFR2 deficiency had opposite effects. This discrepancy was reflected by alteration of proinflammatory cytokine and chemokine production in the colons. Importantly, TNFR1 ablation rendered enhanced apoptosis of colonic epithelial cells and TNFR2 deficiency conferred pro-apoptotic effects of lamina propria (LP)-immune cells, as shown by the decreased ratio of Bcl-2/Bax and enhanced nuclear factor (NF)-\u03baB activity.",
+    "authors": [
+     "Ke Wang",
+     "Gencheng Han",
+     "Yan Dou",
+     "Yi Wang",
+     "Guijun Liu",
+     "Renxi Wang",
+     "Xiao He",
+     "Xinying Li",
+     "Chunmei Hou",
+     "Beifen Shen",
+     "Renfeng Guo",
+     "Yan Li",
+     "Yanchun Shi",
+     "Guojiang Chen"
+    ],
+    "journal": "PloS one",
+    "issn": "1932-6203",
+    "volumeIssue": "7(12)",
+    "language": "eng",
+    "publicationDate": "2012-12-28",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 36,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Apoptosis",
+     "Cells, Cultured",
+     "Dextran Sulfate",
+     "Inflammatory Bowel Diseases",
+     "Intestinal Mucosa",
+     "Mice",
+     "Mice, Inbred BALB C",
+     "Mice, Knockout",
+     "Receptors, Tumor Necrosis Factor, Type I",
+     "Receptors, Tumor Necrosis Factor, Type II",
+     "Survival Analysis",
+     "Tumor Necrosis Factor-alpha",
+     "Weight Loss"
+    ],
+    "keywords": [],
+    "substances": [
+     "Receptors, Tumor Necrosis Factor, Type I",
+     "Receptors, Tumor Necrosis Factor, Type II",
+     "Tumor Necrosis Factor-alpha",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

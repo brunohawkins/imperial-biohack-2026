@@ -1,0 +1,285 @@
+{
+ "core": "biomedcore",
+ "query": "SYNGR1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_Xa8Yy6vXGwtsdINifx1rXlDTTd8",
+    "pmid": "9760194",
+    "pmcid": null,
+    "doi": "10.1007/s004390050795",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9760194/",
+    "title": "Characterization of the human synaptogyrin gene family",
+    "abstract": "Genomic sequencing was combined with searches of databases for identification of active genes on human chromosome 22. A cosmid from 22q13, located in the telomeric vicinity of the PDGFB (platelet-derived growth factor B-chain) gene, was fully sequenced. Using an expressed sequence tag-based approach we characterized human (SYNGR1) and mouse (Syngr1) orthologs of the previously cloned rat synaptogyrin gene (RATSYNGR1). The human SYNGR1 gene reveals three (SYNGR1a, SYNGR1b, SYNGR1c) alternative transcript forms of 4.5, 1.3 and 0.9 kb, respectively. The transcription of SYNGR1 starts from two different promoters, and leads to predicted proteins with different N- and C-terminal ends. The most abundant SYNGR1 a transcript, the 4.5-kb form, which corresponds to RATSYNGR1, is highly expressed in neurons of the central nervous system and at much lower levels in other tissues, as determined by in situ hybridization histochemistry. The levels of SYNGR1b and SYNGR1c transcripts are low and limited to heart, skeletal muscle, ovary and fetal liver. We also characterized two additional members of this novel synaptogyrin gene family in human (SYNGR2 and SYNGR3), and one in mouse (Syngr2). The human SYNGR2 gene transcript of 1.6 kb is expressed at high levels in all tissues, except brain. The 2.2-kb SYNGR3 transcript was detected in brain and placenta only. The human SYNGR2 and SYNGR3 genes were mapped by fluorescence in situ hybridization to 17qtel and 16ptel, respectively. The human SYNGR2 gene has a processed pseudogene localized in 15q11. All predicted synaptogyrin proteins contain four strongly conserved transmembrane domains, which is consistent with the M-shaped topology. The C-terminal polypeptide ends are variable in length, display a low degree of sequence similarity between family members, and are therefore likely to convey the functional specificity of each protein.",
+    "authors": [
+     "Darek Kedra",
+     "Huaqin Pan",
+     "Eyal Seroussi",
+     "Ingegerd Fransson",
+     "C\u00e9cile Guilbaud",
+     "John Collins",
+     "Ian Dunham",
+     "Elisabeth Blennow",
+     "Bruce A. Roe",
+     "Fredrik Piehl",
+     "Jan P. Dumanski"
+    ],
+    "journal": "Human genetics",
+    "issn": "0340-6717",
+    "volumeIssue": "103(2)",
+    "language": "eng",
+    "publicationDate": "1998-08-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 61,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Amino Acid Sequence",
+     "Animals",
+     "Base Sequence",
+     "Chromosome Mapping",
+     "DNA, Complementary",
+     "Female",
+     "Humans",
+     "Membrane Proteins",
+     "Mice",
+     "Molecular Sequence Data",
+     "Multigene Family",
+     "Nerve Tissue Proteins",
+     "Pseudogenes",
+     "Rats",
+     "Sequence Homology, Amino Acid",
+     "Synaptogyrins"
+    ],
+    "keywords": [],
+    "substances": [
+     "DNA, Complementary",
+     "Membrane Proteins",
+     "Nerve Tissue Proteins",
+     "Synaptogyrins"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_NmsSDqVkqh536kRwBpgJCFhECnA",
+    "pmid": "21744424",
+    "pmcid": "PMC3116114",
+    "doi": "10.1002/ibd.21553",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21744424/",
+    "title": "Impact of disrupting adenosine A3 receptors (A3\u2212/\u2212 AR) on colonic motility or progression of colitis in the mouse",
+    "abstract": "BACKGROUND: \nPharmacological studies suggest that adenosine A3AR influences motility and colitis. Functional A3\u2212/\u2212AR knockout mice were used to prove whether A3AR activation is involved in modulating either motility or colitis.\nMETHODS: \nA3AR was probed by polymerase chain reaction (PCR) genotyping, Western blot, and immunochemistry. Motility was assessed in vivo by artificial bead-expulsion, stool-frequency, and FITC-dextran transit. Colitis was induced with dextran sodium sulfate (DSS) in A3\u2212/\u2212AR or wildtype (WT) age- and sex-matched controls. Progression of colitis was evaluated by histopathology, changes in myeloperoxidase (MPO), colon length, CD4(+) -cells, weight-loss, diarrhea, and the guaiac test.\nRESULTS: \nGoat anti-hu-A3 antiserum identified a 66 kDa immunogenic band in colon. A3AR-immunoreactivity is expressed in SYN(+) -nerve varicosities, s-100(+) -glia, and crypt cells, but not 5-HT(+) (EC), CD4(+) (T), tryptase(+) (MC), or muscle cells. A3AR immunoreactivity in myenteric ganglia of distal colon >> proximal colon by a ratio of 2:1. Intestinal transit and bead expulsion were accelerated in A3\u2212/\u2212AR mice compared to WT; stool retention was lower by 40%-60% and stool frequency by 67%. DSS downregulated A3AR in epithelia. DSS histopathology scores indicated less mucosal damage in AA3\u2212/\u2212AR mice than WT. A3\u2212/\u2212AR phenotype protected against DSS-induced weight loss, neutrophil (MPO), or CD4(+) -T cell infiltration, colon shortening, change in splenic weight, diarrhea, or occult-fecal blood.\nCONCLUSIONS: \nFunctional disruption of A3AR in A3\u2212/\u2212AR mice alters intestinal motility. We postulate that ongoing release of adenosine and activation of presynaptic-inhibitory A3AR can slow down transit and inhibit the defecation reflex. A3AR may be involved in gliotransmission. In separate studies, A3\u2212/\u2212AR protects against DSS colitis, consistent with a novel hypothesis that A3AR activation contributes to development of colitis.",
+    "authors": [
+     "Tianhua Ren",
+     "Iveta Grants",
+     "Mazin Alhaj",
+     "Matt McKiernan",
+     "Marlene A. Jacobson",
+     "Hamdy H. Hassanain",
+     "Wendy L. Frankel",
+     "Jacqueline E. Wunderlich",
+     "Fievos L. Christofi"
+    ],
+    "journal": "Inflammatory bowel diseases",
+    "issn": "1078-0998",
+    "volumeIssue": "17(8)",
+    "language": "eng",
+    "publicationDate": "2010-12-03",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 43,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "CD4 Lymphocyte Count",
+     "Colitis",
+     "Colon",
+     "Defecation",
+     "Dextran Sulfate",
+     "Diarrhea",
+     "Female",
+     "Gastrointestinal Transit",
+     "Genotype",
+     "Mice",
+     "Mice, Knockout",
+     "Myenteric Plexus",
+     "Occult Blood",
+     "Organ Size",
+     "Peroxidase",
+     "Receptor, Adenosine A3",
+     "Spleen",
+     "Time Factors",
+     "Weight Loss"
+    ],
+    "keywords": [],
+    "substances": [
+     "Receptor, Adenosine A3",
+     "Dextran Sulfate",
+     "Peroxidase"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Yhsfsa4BXjjLjK8Gtq2HVWauys4",
+    "pmid": "30474644",
+    "pmcid": "PMC6374045",
+    "doi": "10.3791/58668",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30474644/",
+    "title": "Effects of Taste Signaling Protein Abolishment on Gut Inflammation in an Inflammatory Bowel Disease Mouse Model",
+    "abstract": "Inflammatory bowel disease (IBD) is one of the immune-related gastrointestinal disorders, including ulcerative colitis and Crohn's disease, that affects the life quality of millions of people worldwide. IBD symptoms include abdominal pain, diarrhea, and rectal bleeding, which may result from the interactions among gut microbiota, food components, intestinal epithelial cells, and immune cells. It is of particular importance to assess how each key gene expressed in intestinal epithelial and immune cells affects inflammation in the colon. G protein-coupled taste receptors, including G protein subunit \u03b1-gustducin and other signaling proteins, have been found in the intestines. Here, we use \u03b1-gustducin as a representative and describe a dextran sulfate sodium (DSS)-induced IBD model to evaluate the effect of gustatory gene mutations on gut mucosal immunity and inflammation. This method combines gene knockout technology with the chemically induced IBD model, and thus can be applied to assess the outcome of gustatory gene nullification as well as other genes that may exuberate or dampen the DSS-induced immune response in the colon. Mutant mice are administered with DSS for a certain period during which their body weight, stool, and rectal bleeding are monitored and recorded. At different timepoints during administration, some mice are euthanized, then the sizes and weights of their spleens and colons are measured and gut tissues are collected and processed for histological and gene expression analyses. The data show that the \u03b1-gustducin knockout results in excessive weight loss, diarrhea, intestinal bleeding, tissue damage, and inflammation vs. wild-type mice. Since the severity of induced inflammation is affected by mouse strains, housing environment, and diet, optimization of DSS concentration and administration duration in a pilot experiment is particularly important. By adjusting these factors, this method can be applied to assess both anti- and pro-inflammatory effects.",
+    "authors": [
+     "Ya-Wen Du",
+     "Qun Liu",
+     "Xiaocui Luo",
+     "Dong-Xiao Zhao",
+     "Jianbo Xue",
+     "Pu Feng",
+     "Robert F. Margolskee",
+     "Hong Wang",
+     "Liquan Huang"
+    ],
+    "journal": "Journal of visualized experiments : JoVE",
+    "issn": "1940-087X",
+    "volumeIssue": "(141)",
+    "language": "eng",
+    "publicationDate": "2018-11-09",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Video-Audio Media"
+    ],
+    "isRetracted": false,
+    "citationCount": 14,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Disease Models, Animal",
+     "Gastrointestinal Microbiome",
+     "Inflammatory Bowel Diseases",
+     "Mice",
+     "Signal Transduction",
+     "Taste"
+    ],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_ZTbrLKeniBJO6Cv1t7oOCP21DQv",
+    "pmid": "17049558",
+    "pmcid": null,
+    "doi": "10.1016/j.jpsychires.2006.08.010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17049558/",
+    "title": "Identification of rare mutations of synaptogyrin 1 gene in patients with schizophrenia",
+    "abstract": "Synaptogyrin 1 gene (SYNGR1) is considered as a positional candidate gene for schizophrenia because of its location at chromosome 22q13, a region linked to schizophrenia, and its reduced expression in postmortem brain of patients with schizophrenia. Additionally, genetic studies also reported association of SYNGR1 is with schizophrenia and bipolar disorder in southern India. Prompted by these findings, we were interested to know if SYNGR1 is also associated with schizophrenia in our population. Therefore, we systematically searched for SYNGR1 mutations in a cohort of Han Chinese patients from Taiwan. Four single nucleotide polymorphisms (SNPs) were identified, including three at the putative core promoter region (g.-673A>C, g.-377G>A and g.-318G>T) that are in strong linkage disequilibrium and one in intron 2 (IVS2-64C>G). Computer program predicts that g.-637A>C and g.318G>T may change transcription binding sites of AP-1 and TGT3, respectively. We further carried out SNP- and haplotype-based case-control association studies of these tress SNPs with schizophrenia. However, no association was detected between these SNPs and schizophrenia in our sample. Nevertheless, we identified several rare mutations in exon 6 of SYNGR1 gene in our patient cohort (n=497), including a 3-bp (AAC) in-frame insertion between codon 202 and 203 (P202_T203insN) in two patients, an A-to-G missense mutation (c.665A>G) at codon 222 (D222G) in one patient, a synonymous mutation (c.669C>T) at codon 223 (T223T) in one patient, and a C-to-T at 3' UTR of SYNGR1 (c.772C>T) in one patient. These are mutations were not found in 507 control subjects, suggesting further functional assays are warranted to verify their relevance to the pathogenesis of schizophrenia.",
+    "authors": [
+     "Min-Chih Cheng",
+     "Chia\u2010Hsiang Chen"
+    ],
+    "journal": "Journal of psychiatric research",
+    "issn": "0022-3956",
+    "volumeIssue": "41(12)",
+    "language": "eng",
+    "publicationDate": "2006-10-17",
+    "lastUpdateDate": "2026-03-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 11,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adult",
+     "Asian People",
+     "Case-Control Studies",
+     "Female",
+     "Genetic Predisposition to Disease",
+     "Humans",
+     "Male",
+     "Membrane Proteins",
+     "Middle Aged",
+     "Mutation",
+     "Nerve Tissue Proteins",
+     "Schizophrenia",
+     "Synaptogyrins"
+    ],
+    "keywords": [],
+    "substances": [
+     "Membrane Proteins",
+     "Nerve Tissue Proteins",
+     "SYNGR1 protein, human",
+     "Synaptogyrins"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

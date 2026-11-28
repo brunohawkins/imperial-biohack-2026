@@ -1,0 +1,1 @@
+{"url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=GB004&limit=25", "post": null, "status": 200, "body": {"molecules": [], "page_meta": {"limit": 25, "next": null, "offset": 0, "previous": null, "total_count": 0}}}

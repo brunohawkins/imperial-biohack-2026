@@ -1,0 +1,869 @@
+{
+ "core": "trialcore",
+ "query": "huhmfg1 Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_7k3kzIDMznDbw1nbUhDS8XvkjZv",
+    "nctId": null,
+    "registryId": "NL-OMON53768",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/53768",
+    "url": "https://onderzoekmetmensen.nl/en/trial/53768",
+    "briefTitle": "A Phase 3, Randomized, Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Efficacy and Safety of Guselkumab in Participants with Fistulizing, Perianal Crohn*s Disease",
+    "officialTitle": "A Phase 3, Randomized, Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Efficacy and Safety of Guselkumab in Participants with Fistulizing, Perianal Crohn*s Disease - FUZION",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-11-27",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 11,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Janssen-Cilag",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Janssen-Cilag",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_KmuMOIpznfHdKDqsVfezBzq5CiC",
+      "name": "Cilag (Switzerland)",
+      "rorId": "02fe4h741",
+      "root": {
+       "amassId": "AMOC_CXnywkpFJ7bT9xOqjLbxDI4IRg1",
+       "name": "Johnson & Johnson (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn",
+     "inflammatory bowel disease (IBD)"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "INTERVENTION GROUPS AND DURATION Participants enrolled in the study will be randomized (2:2:1) to one of 3 treatment groups: Group 1: A total of 112 participants will receive guselkumab 200 mg IV at Weeks 0, 4 and 8. At Week 12, participants will switch to guselkumab 200 mg SC q4w through to Week 48. Group 2: A total of 112 participants will receive guselkumab 200 mg IV at Weeks 0, 4 and 8. At Week 16, participants will switch to guselkumab 100 mg SC q8w through to Week 48. Group 3: A total of 56 participants will receive placebo IV at Weeks 0, 4 and 8. At Week 12, participants will switch to placebo SC q4w through to Week 20. At Week 24, the participants* fistula status will be clinically assessed, and participants receiving placebo will continue treatment in the study based on their clinically assessed fistula response status: * Placebo responders: Continue placebo SC q4w from Week 24 through to Week 48. * Placebo non-responders: Receive guselkumab 400 mg SC q4w from Week 24 through Week 32. At Week 36, participants will switch to guselkumab 200 mg SC q4w through to Week 48. Placebo non-responders will be analyzed as failures. In addition, placebo administrations (IV and SC) will be given, as appropriate, to maintain the blind throughout the duration of the study. Clinically assessed fistula response is defined as a closure of at least 50% of all external openings that were draining at baseline. Participants in all treatment groups will be clinically assessed for their fistula response status at Week 24. No dose modifications are planned/permitted for participants in any of the study groups before assessment of the primary endpoint at Week 24. At Week 24, non-responders in"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CTIS2023-504740-33-00",
+     "EUCTR2021-000491-10-NL",
+     "NL80774.028.22"
+    ],
+    "primaryOutcomeMeasures": [
+     "The primary endpoint of this study is the proportion of participants who achieve combined fistula remission at Week 2."
+    ],
+    "secondaryOutcomeMeasures": [
+     "-proportion of participants who achieve combined fistula remission at week 48 -proportion of participants who achieve clinically assessed fistula remission at week 24 -proportion of participants who achieve radiological fistula remission based on radiological findings assessed by MRI at week 24 -proportion of participants who achieve clinically assessed fistula response at week 24 -proportion of participants who achieve clinically assessed fistula response at week 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PHOTeSbnYGIGf43Vn4aq6O0ocra",
+    "nctId": null,
+    "registryId": "NL-OMON48615",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/48615",
+    "url": "https://onderzoekmetmensen.nl/en/trial/48615",
+    "briefTitle": "Validation of biomarkers for Crohn*s disease using peripheral blood cells of patients",
+    "officialTitle": "Validation of biomarkers for Crohn*s disease using peripheral blood cells of patients - Validation of biomarkers for Crohn*s disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-10-28",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Vrije Universiteit Medisch Centrum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Vrije Universiteit Medisch Centrum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_VpNtJn6uRJxsTozwPotRlAKXnfb",
+      "name": "Amsterdam UMC Location Vrije Universiteit Amsterdam",
+      "rorId": "00q6h8f30",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "crohn's disease",
+     "Inflammatory bowel disease",
+     "ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL65801.029.18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Definition of final staining panel which can allow for early inflammation dectection as well as distinguish between various forms of IBD , using peripheral blood samples."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1. Whether with this peripheral blood test a flare can be predicted 2. Whether this peripheral blood test can distinguish CD from UC patients. 3. To see how the medication of IBD patients can affect immune cell activation markers within peripheral blood."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HBRmWj7men8Dlz3unbAkois9sM5",
+    "nctId": "NCT01102855",
+    "registryId": "NCT01102855",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01102855",
+    "url": "https://clinicaltrials.gov/study/NCT01102855",
+    "briefTitle": "Endomicroscopy and Crohn\u00b4s Disease",
+    "officialTitle": "Confocal Laser Endomicroscopy in Patients With Crohn\u00b4s Disease",
+    "briefSummary": "Purpose:\nThe main objective of this study is to determine endomicroscopic features of Crohn\u00b4s disease.\nBackground:\nCrohn\u00b4s disease is an inflammatory disease of the intestines that may affect any part of the gastrointestinal tract from anus to mouth, causing a wide variety of symptoms. Diagnosis is based on several histologic features including transmural pattern of inflammation, crypt abscesses and granulomas. Confocal laser endomicroscopy (CLE) is rapidly emerging as a valuable tool for gastrointestinal endoscopic imaging, enabling the endoscopist to obtain an optical biopsy of the gastrointestinal mucosa during the endoscopic procedure.\nScope:\nIn patients with Crohn\u00b4s disease.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2009-10-31",
+    "primaryCompletionDate": "2011-08-31",
+    "completionDate": "2011-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Erlangen-N\u00fcrnberg Medical School",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Erlangen-N\u00fcrnberg Medical School",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_7VDouupGiB2rCEPhElbarNsn6xQ",
+      "name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "rorId": "00f7hpc57",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u00b4s Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "HN-0002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine endomicroscopic features of Crohn\u00b4s disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Comparison of CLE findings with conventional histology."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 85,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_BwZpTryJONfzTLPdlxYU26dfzWN",
+    "nctId": null,
+    "registryId": "NL-OMON53395",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/53395",
+    "url": "https://onderzoekmetmensen.nl/en/trial/53395",
+    "briefTitle": "Prospective rAndomized controlled tRial of Crohn*s diseAse exclusion Diet vs corticosteroIds in patientS with activE Crohn*s disease",
+    "officialTitle": "Prospective rAndomized controlled tRial of Crohn*s diseAse exclusion Diet vs corticosteroIds in patientS with activE Crohn*s disease - PARADISE",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-04-09",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 25,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assistance Publique \u2013 H\u00f4pitaux de Paris (AP-HP)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assistance Publique \u2013 H\u00f4pitaux de Paris (AP-HP)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_8YPoufps73aNwJxLqVC6zynFpaI",
+      "name": "Assistance Publique \u2013 H\u00f4pitaux de Paris",
+      "rorId": "00pg5jh14",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Groep 1 ontvangt het Crohns Disease Exclusie Dieet plus drinkvoeding Groep 2 ontvangt corticosteroiden en kan daarna voor het Crohns Disease Exclusie Dieet kiezen."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "FR",
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2021-A01995-36",
+     "NL82030.018.22",
+     "NL-007159"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary endpoint: endoscopic response at week 16, without corticosteroids or further therapeutic intervention, assessed by a centralized, anonymous and blinded, double lecture panel of panenteric PillCam Crohn*s Capsule (PCC). Endoscopic response is defined by a decrease of at least 50% in the Lewis score for patients with small bowel CD, decrease of SES-CD of at least 50% in patients with colonic CD and both of these in patients with small bowel and colonic CD, compared to baseline"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Compare between the 2 arms of the trial: - (Steroid-free) clinical remission (HBI least 3 points in HBI) - (Steroid-free) clinical remission (CDAI least 70 points in CDAI) - Need for further therapeutic intervention (i.e., steroids, immunosuppressants, new biologic or surgery) - Decrease of fecal calprotectin of at least 50%, off steroids. - Fecal calprotectin of less than 250 \u00b5g/g, less than 100 \u00b5g/g and less than 50 \u00b5g/g - CRP serum level - Median HBI, calprotectin and CRP - Endoscopic remission as defined as Lewis score SES-CD=0-2 in the colon, without further therapeutic intervention (surgery, biologics or dietary intervention) - Endoscopic response and remission graded by Eliakim scores - Segmental endoscopic response and remission - Body weight, arterial pressure and fasting serum glucose - Gut microbiota composition (PCR 16s, PCR 18S for fungi and protists, metabolomics and shotgun metagenomics) at baseline, week 6 and week 16 - Complianceto corticosteroid treatment: Medication Adherence Report Scale - Compliance to CDED: - o Dietary habits questionnaires - o 72-H food diaries - Safety will be assessed by the adverse events, either severe or not, and the SUSARQuality of life will be assessed by short IBDQ - Work productivity and activity will be assessed by the WPAI questionnaire"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_5AnoBb7AfIJcy2pv83H055YLkOf",
+    "nctId": null,
+    "registryId": "EUCTR2016-003179-23-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2016-003179-23",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2016-003179-23",
+    "briefTitle": "This trial will test the drug filgotinib for the treatment of small bowel Crohn\u00bfs disease.",
+    "officialTitle": "A Phase 2, Double-Blind, Randomized, Placebo-Controlled Study Evaluating the Efficacy and Safety of Filgotinib in the Treatment of Small Bowel Crohn\u00bfs Disease (SBCD) - na",
+    "briefSummary": "Main Objective: The primary objective of this study is to evaluate the efficacy of filgotinib, when compared to placebo, in establishing clinical remission, defined as CDAI < 150, at Week 24\n\nSecondary Objective: The secondary objectives of this study are: -To evaluate the impact of filgotinib, when compared to placebo, on change in segmental MaRIA score for all assessed small bowel segments at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing segment level MaRIA remission at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing segment level MaRIA response at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing subject level small bowel MaRIA remission at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing subject level small bowel MaRIA response at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing clinical remission, defined as CDAI -To evaluate the impact of filgotinib, when compared to placebo, on change in CDAI scores -To evaluate the safety and tolerability of filgotinib",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-11-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "GILEAD SCIENCES INCORPORATED",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GILEAD SCIENCES INCORPORATED",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_UOsXhPXd4p6mzCV6FpbLi4WxnDQ",
+      "name": "Gilead Sciences (United States)",
+      "rorId": "056546b03",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Small Bowel Crohn\u00bfs Disease",
+     "Crohn's disease",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Filgotinib"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "CZ",
+     "ES",
+     "UA",
+     "AT",
+     "IL",
+     "IT",
+     "GB",
+     "FR",
+     "HU",
+     "CA",
+     "BE",
+     "PL",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "GS-US-419-4015",
+     "2016-003179-23-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary endpoint is the proportion of subjects achieving clinical remission by CDAI < 150 at Week 24.",
+     "Timepoint(s) of evaluation of this end point: Week 24."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: Settimana 24",
+     "Secondary end point(s): The secondary efficacy endpoints are: - Change from baseline in terminal ileum segmental MaRIA score at Week 24 - Change from baseline in distal ileum segmental MaRIA score at Week 24 - Change from baseline in jejunum segmental MaRIA score at Week 24 - Proportion of subjects achieving MaRIA remission in terminal ileum segment at Week 24 - Proportion of subjects achieving MaRIA remission in distal ileum segment at Week 24 - Proportion of subjects achieving MaRIA remission in jejunum segment at Week 24 - Proportion of subjects achieving MaRIA response in terminal ileum segment at Week 24 - Proportion of subjects achieving MaRIA response in distal ileum segment at Week 24 - Proportion of subjects achieving MaRIA response in jejunum segment at Week 24 - Proportion of subjects achieving subject level small bowel MaRIA remission at Week 24 - Proportion of subjects achieving subject level small bowel MaRIA response at Week 24 - Proportion of subjects achieving early clinical remission by CDAI at Week 10 - Change from baseline in CDAI scores at Week 10 - Change from baseline in CDAI scores at Week 24"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_FQX7IT3D3jwo4sDg0sPeOKac69v",
+    "nctId": null,
+    "registryId": "EUCTR2010-020137-10-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020137-10",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020137-10",
+    "briefTitle": "An Open-Label, Multicenter, Efficacy and Safety Study to Evaluate Two Treatment Algorithms in Subjects with Moderate to Severe Crohn`s Disease. - CALM",
+    "officialTitle": "An Open-Label, Multicenter, Efficacy and Safety Study to Evaluate Two Treatment Algorithms in Subjects with Moderate to Severe Crohn`s Disease. - CALM",
+    "briefSummary": "Main Objective: To demonstrate that tight control of disease activity using stringent criteria based on CDAI, hs-CRP, fecal Calprotectin, and corticosteroid use improves the rate of mucosal healing at Week 56, as compared to management using less stringent criteria based on CDAI and corticosteroid use.\n\nSecondary Objective: To assess the pharmacokinetics (PK) of adalimumab following subcutaneous administration.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-11-07",
+    "primaryCompletionDate": null,
+    "completionDate": "2017-01-05",
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 240,
+    "enrollmentType": null,
+    "sponsorName": "Abbott GmBH & Co. KG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Abbott GmBH & Co. KG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Ljxfm4K2pWuXXC2CVqQCsXAdgdb",
+      "name": "Abbott (United States)",
+      "rorId": "0052svj16",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn`s disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "HUMIRA*SC 2SIR+F 40MG 0,8ML+2T",
+     "Adalimumab",
+     "Azathioprin-ratiopharm 25 mg",
+     "Azathioprine",
+     "Azathioprine - ratiopharm 50 mg",
+     "Decortin 5 mg",
+     "Prednisone",
+     "Decortin 20 mg"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "HU",
+     "CZ",
+     "BE",
+     "ES",
+     "LT",
+     "AT",
+     "NL",
+     "DE",
+     "GB",
+     "IT",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "M11-271",
+     "2010-020137-10-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary efficacy variable is the proportion of subjects with mucosal healing (CDEIS < 4) and no deep ulcerations on ileocolonoscopy (absence of all deep ulcerations in all segments explored in CDEIS) at Week 56."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_KasM0Iav6GvyBnNdFzFcNtx1Hkl",
+    "nctId": null,
+    "registryId": "NL-OMON31150",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/31150",
+    "url": "https://onderzoekmetmensen.nl/en/trial/31150",
+    "briefTitle": "Bone Marrow Derived Mesenchymal Stem Cells for the Treatment of Refractory Crohn*s Disease",
+    "officialTitle": "Bone Marrow Derived Mesenchymal Stem Cells for the Treatment of Refractory Crohn*s Disease - MSC and CD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-01-28",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Leids Universitair Medisch Centrum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Leids Universitair Medisch Centrum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NKASvLgQosWvZRkIVGbjEtaTmW2",
+      "name": "Leiden University Medical Center",
+      "rorId": "05xvt9f17",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "morbus Crohn"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "MSC infusion: two doses of 2.0 x 106 MSCs per kilogram body weight, intravenously, 7 days apart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2007-001655-18-NL",
+     "NL18873.000.07"
+    ],
+    "primaryOutcomeMeasures": [
+     "1 Safety: rate of (serious) adverse events in the study population 2 Feasibility: determination of the number of expanded MSCs in relation to the amount of bone marrow collected, number of passages required and time to reach study target doses."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 Induction of clinical response (reduction of CDAI > 70) or clinical remission (CDAI below 150) at six weeks. 2 Mucosal healing at six weeks. 3 Biological response (CRP reduction) at six weeks."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_YCWx4dALyqn4aPnUwIpF23lIWB",
+    "nctId": null,
+    "registryId": "EUCTR2012-004098-26-ES",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2012-004098-26",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2012-004098-26",
+    "briefTitle": "Evaluation of efficacy and safety of MEDI2070 in patients with active, moderate-to-severe Crohn\u00b4s disease.",
+    "officialTitle": "A Phase 2a Study to Evaluate the Efficacy and Safety of MEDI2070 in Subjects with Moderate to Severe Crohn\u00b4s Disease Who Have Failed or Are Intolerant to Anti-tumor Necrosis Factor-alpha Therapy",
+    "briefSummary": "Main Objective: To evaluate the efficacy of MEDI2070 versus placebo to induce a clinical effect (defined as at least a 100-point reduction in Crohn\u00b4s Disease Activity Index [CDAI] from baseline) or remission at Week 8 in subjects with moderate to severe Crohn\u00b4s disease.\n\nSecondary Objective: To evaluate the efficacy of MEDI2070 versus placebo in achieving CDAI remission (defined as CDAI To evaluate the effect of MEDI2070 versus placebo in achieving at least a CDAI 100-point reduction from baseline at Week 8 To evaluate the effect of MEDI2070 versus placebo in achieving at least a CDAI 70-point reduction from baseline at Week 8 To evaluate the effect of MEDI2070 versus placebo in achieving CDAI remission or at least a CDAI 100-point reduction from baseline at Week 12 To evaluate the effect of MEDI2070 versus placebo on the change from baseline in CDAI at Week 8 To evaluate the safety and tolerability of MEDI2070 To evaluate the pharmacokinetics (PK) and immunogenicity (IM) of MEDI2070",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-01-28",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": null,
+    "sponsorName": "AstraZeneca AB",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AstraZeneca AB",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u00b4s Disease",
+     "Crohn's disease",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "MEDI2070",
+     "Anti-IL-23 monoclonal antibody"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "US",
+     "HU",
+     "CZ",
+     "CA",
+     "PL",
+     "ES",
+     "DE",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CD-IA-MEDI2070-1147/D5170C00001",
+     "2012-004098-26-DE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary endpoint of the study is CDAI response at Week 8, defined by either a CDAI score of < 150 or a CDAI reduction from baseline of at least 100 points",
+     "Timepoint(s) of evaluation of this end point: Week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): 1- CDAI remission at Week 8, as defined by a CDAI score of 2- A reduction of at least 100 points from baseline in CDAI at Week 8 3- A reduction of at least 70 points from baseline in CDAI at Week 8 4- CDAI response (either remission defined by CDAI 5- Change from baseline CDAI at Week 8 6- Pharmacokinetic (PK) evaluation of Multiple Doses of MEDI2070 7- Immunogenicity (IM) evaluation of Multiple Doses of MEDI2070",
+     "Timepoint(s) of evaluation of this end point: secondary endpoint 1, 2, 3 and 5 - Week 8 secondary endpoint 4 - week 12 secondary endpoint 6 - Week 0(Visit 3), Week 4 (Visit 5), Week 8 (Visit 6) predose",
+     "Week 0(Visit 3), Week 4 (Visit 5) postdose secondary endpoint 7 - Week 0(Visit 3), Week 8 (Visit 6) postdose"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Qf8I8z7SFdfHTNMqliu72uhJd3g",
+    "nctId": "NCT05940558",
+    "registryId": "NCT05940558",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05940558",
+    "url": "https://clinicaltrials.gov/study/NCT05940558",
+    "briefTitle": "Safety and Efficacy of MBF-118 in Patients with Crohn Disease",
+    "officialTitle": "A Phase IIa, Open Label, Single-centre Study to Assess the Initial Antifibrotic Efficacy, Safety, Tolerability, Pharmacokinetic and Pharmacodynamic Profile of MBF-118 in Crohn's Disease Patients with Stenosis",
+    "briefSummary": "This is a Phase IIa (proof of concept), single center clinical trial to evaluate the safety and efficacy of daily MBF-118 oral treatment during 28 days in Crohn's disease patients on top of standard of care.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-04-12",
+    "primaryCompletionDate": "2024-09-10",
+    "completionDate": "2024-09-10",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Medibiofarma S.L.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Medibiofarma S.L.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "MBF-118 oral capsules"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES"
+    ],
+    "keywords": [],
+    "orgStudyId": "MBF-118CT-02",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Adverse events"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MBF-118 100mg oral multiple dose",
+      "description": "Drug: MBF-118 100mg oral capsules. Single daily dose. One hard gelatin capsules during 28 days.\nSubjects who have previously completed 28 days treatment with 100 mg MBF-118 and did not show any serious adverse effects will have the option to participate to a 90-day treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MBF-118 200mg oral multiple dose",
+      "description": "Drug: MBF-118 100mg oral capsules. Single daily dose. Two hard gelatin capsules during 28 days"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_UPMUGEPA32J9cMHMpKeEoc2iU45",
+    "nctId": null,
+    "registryId": "EUCTR2006-002078-23-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2006-002078-23",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2006-002078-23",
+    "briefTitle": "A Multi-Center, Open-Label Study of the Fully Human Anti-TNF Monoclonal Antibody Adalimumab for the Induction and Maintenance of Clinical Remission in Subjects with Moderate to Severe Crohn s Disease - CARE",
+    "officialTitle": "A Multi-Center, Open-Label Study of the Fully Human Anti-TNF Monoclonal Antibody Adalimumab for the Induction and Maintenance of Clinical Remission in Subjects with Moderate to Severe Crohn s Disease - CARE",
+    "briefSummary": "Main Objective: Further evaluation and deineation of safety and efficacy profile of Adalimumab in subjects with moderate to savere Crohn Disease\n\nSecondary Objective: Not applicable",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-12-21",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1000,
+    "enrollmentType": null,
+    "sponsorName": "Abbott GmbH Co. KG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Abbott GmbH Co. KG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Ljxfm4K2pWuXXC2CVqQCsXAdgdb",
+      "name": "Abbott (United States)",
+      "rorId": "0052svj16",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn s disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "HUMIRA*SC 2SIR+F 40MG 0,8ML+2T",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PT",
+     "DE",
+     "NL",
+     "FR",
+     "IE",
+     "IT",
+     "AT",
+     "SE",
+     "FI",
+     "GB",
+     "CZ",
+     "DK",
+     "GR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "M06-829",
+     "2006-002078-23-NL"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Long term safety and efficacy of Adalimumab in subjects with moderate to savere Crohn Disease"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

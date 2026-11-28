@@ -1,0 +1,917 @@
+{
+ "core": "trialcore",
+ "query": "jte-151 Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_Uwi3IHqrb11EGNxNoKkuzK6a1YD",
+    "nctId": "NCT00269386",
+    "registryId": "NCT00269386",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00269386",
+    "url": "https://clinicaltrials.gov/study/NCT00269386",
+    "briefTitle": "Clarithromycin in Active Crohn's Disease",
+    "officialTitle": "Randomised Controlled Trial of Clarithromycin in Active Crohn's Disease",
+    "briefSummary": "Clarithromycin may be an effective therapy in Crohn's disease. It is a broad spectrum antibiotic. Crohn's disease, the investigators think, is in some way related to bacteria, which reside in the bowel.\nPrevious studies of different types of antibiotic in Crohn's disease have shown encouraging results. Clarithromycin alters the bacteria in the bowel and gets into cells in the bowel which may contain bacteria. There is some evidence that clarithromycin can stimulate the immune system and improve the function of cells involved in killing bacteria in the bowel.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2000-04-30",
+    "primaryCompletionDate": "2006-12-31",
+    "completionDate": "2007-05-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 44,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Royal Liverpool University Hospital",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [
+     "Abbott"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Royal Liverpool University Hospital",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_XIhgZ0tE2qyMk8ZhrS9CRLhZTvl",
+      "name": "Royal Liverpool University Hospital",
+      "rorId": "01ycr6b80",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Abbott",
+      "organization": {
+       "amassId": "AMOC_Ljxfm4K2pWuXXC2CVqQCsXAdgdb",
+       "name": "Abbott (United States)",
+       "rorId": "0052svj16",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Clarithromycin",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Clarithromycin"
+    ],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [
+     "Clarithromycin",
+     "Crohn's"
+    ],
+    "orgStudyId": "RLBUHT R&D 1558",
+    "secondaryIds": [
+     "ACA-GBNI-98-090 (Abbott ref)",
+     "DDX MRHA ref MF8000/9193"
+    ],
+    "primaryOutcomeMeasures": [
+     "Remission defined as a CDAI<150 and response defined as a fall in CDAI by more than 70 points from pretreatment level."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Fall in Van Hees activity index",
+     "Improvement in Inflammatory Bowel Disease specific Quality of Life Index",
+     "Reduction of serum CRP.",
+     "Withdrawal: Rise in CDAI>50 points from baseline"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "1 (i)",
+      "description": "Clarithromycin S/R 1g od From April 2004, clarithromycin S/R (Klaricid XL) ceased to be available and subsequent patients will receive either standard clarithromycin 500mg bd or placebo tables of identical size, colour and taste"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "2 (ii)",
+      "description": "placebo tablets of identical size, colour and taste"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_K50phY2xaZ1lpUVR97Lc1zNlWhn",
+    "nctId": "NCT00257699",
+    "registryId": "NCT00257699",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00257699",
+    "url": "https://clinicaltrials.gov/study/NCT00257699",
+    "briefTitle": "Study of Antibiotics in the Treatment of Colonic Crohn's Disease",
+    "officialTitle": "Metronidazole and Ciprofloxacin in the Treatment of Colonic Crohn's Disease: The MACINTOCC Trial.",
+    "briefSummary": "Crohn's disease (CD) is a form of inflammatory bowel disease that can affect any part of the digestive system. Symptoms of this chronic illness include abdominal pain, bloating, nausea, vomiting, and diarrhea. CD also causes bowel wall ulcers, strictures (narrowings of a hollow structure due to scar tissue and swelling), and fistulae (abnormal passages from the intestines to another organ or to the skin).\nCD is thought to arise from a combination of inherited (genetic) factors and some undefined environmental factor(s). One environmental factor that has been shown to be intimately involved with the development of CD is the presence of bacteria that normally inhabit the intestines. As a result, some physicians have tried to alter the normal bacterial population as a means of controlling the inflammation (swelling) in the intestines of individuals with CD. Among such strategies is the use of a combination of metronidazole and ciprofloxacin. These broad-spectrum antibiotics control CD symptoms by acting on the intestinal bacteria that can contribute to chronic inflammation. More investigation is needed to firmly establish the usefulness of this therapy because previous clinical trials have given mixed results, although they have suggested that antibiotics can be particularly useful in cases of Crohn's colitis (CD that primarily affects the large intestine). Because these earlier studies have lacked a large enough patient population with colonic involvement, a trial focusing on this CD subgroup with a sufficient number of subjects will help to clarify the value of combining metronidazole and ciprofloxacin.\nThe proposed study will test the hypothesis that combination antibiotic therapy is effective in the treatment of CD involving the colon. The study will compare the use of combination therapy consisting of metronidazole and ciprofloxacin with placebo (dummy tablets) and will examine the results of treatment at the end of 8 weeks of treatment.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-05-31",
+    "primaryCompletionDate": "2008-07-31",
+    "completionDate": "2008-07-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 12,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Mount Sinai Hospital, Canada",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Crohn's and Colitis Foundation"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Mount Sinai Hospital, Canada",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_TN8MfjkyUx0LSudzTH1vJIaHRCY",
+      "name": "Mount Sinai Hospital",
+      "rorId": "05deks119",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Crohn's and Colitis Foundation",
+      "organization": {
+       "amassId": "AMOC_D96y4E0gd3BJJcxJlb3FCtXNPq9",
+       "name": "Crohn's and Colitis Foundation",
+       "rorId": "05f2xbq60",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "metronidazole",
+     "ciprofloxacin",
+     "Metronidazole placebo",
+     "ciprofloxacin placebo"
+    ],
+    "interventionMeshTerms": [
+     "Ciprofloxacin",
+     "Metronidazole"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [
+     "Antibiotic",
+     "Ciprofloxacin",
+     "Crohn's Disease",
+     "Metronidazole",
+     "Randomized"
+    ],
+    "orgStudyId": "MSH REB 04-0257-A",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Complete response to therapy defined as a reduction of the CDAI score to below 150 points with a reduction of at least 70 points from baseline."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Partial response (improvement) will be analyzed as a secondary outcome measure and will be defined as a reduction of the CDAI score by 70 points or more but with a final value of 150 points or greater."
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Inadequate recruitment to meet completion date",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "II",
+      "description": "Ciprofloxacin 500 mg bid po Metronidazole - total daily dose dependent on body weight"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "I",
+      "description": "Ciprofloxacin placebo and Metronidazole placebo"
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_T6pNTAHnpR7mg889XwD54RAAWCE",
+    "nctId": "NCT02501291",
+    "registryId": "NCT02501291",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02501291",
+    "url": "https://clinicaltrials.gov/study/NCT02501291",
+    "briefTitle": "Thalidomide in Treating Crohn's Disease",
+    "officialTitle": "Thalidomide in Inducing and Maintaining Remission of Crohn's Disease",
+    "briefSummary": "Crohn's disease (CD) is a chronic gastrointestinal inflammatory disease characterized by relapse and progression. The incidence and prevalence of IBD are increasing in different regions around the world, indicating its emergence as a global disease. Though modern medical therapies including immunomodulators and biologic agents have revolutionized treatment of CD, the occurrence of steroids-dependence and resistance or intolerance to medical therapy is quite common. The limitation of present therapeutic management and the high expense of biologic agents leads to the treatment of CD become refractoriness. The occurrence rate of steroids-dependence and resistance or intolerance to thiopurine therapy is quite high during the course of CD. Approximately 38% of cases required surgery within 10 years. Therefore, the management of such refractory CD remains a great therapeutic challenge for clinicians.\nThalidomide is an oral agent that has immunomodulatory, antiangiogenic and TNF(tumor necrosis factor)-a- suppressing effects. The potential role for thalidomide in the treatment of refractory paediatric and adult CD has been investigated in more and more small open-label studies and retrospective case series. Recently, a randomized controlled trial showed thalidomide improved clinical remission at 8 weeks of treatment and longer-term maintenance of remission in pediatric refractory CD. Gerich et al reported in a retrospective study that thalidomide improved long-term outcomes among 37 refractory CD adults followed up for a median of 58 months. However, the dose of thalidomide used in these studies ranged from 50mg/d to 150mg/d, and the occurrence rate of side effects reported variously but all quite high. The side effects related to the dose of thalidomide were the major concerns of using it in CD. Moreover, the effect of thalidomide on endoscopic response including mucosal healing which is a more objective and important outcome in CD was rarely reported. Therefore the aim of this study is to investigate the efficacy on clinical and endoscopic response and the adverse effects of using low-dose thalidomide in active adult CD patients.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-01-31",
+    "primaryCompletionDate": "2015-04-30",
+    "completionDate": "2015-04-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 47,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "First Affiliated Hospital, Sun Yat-Sen University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "First Affiliated Hospital, Sun Yat-Sen University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_HbHjf7CpHPr0VmBfu2uApNj9AVK",
+      "name": "The First Affiliated Hospital, Sun Yat-sen University",
+      "rorId": "037p24858",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Thalidomide"
+    ],
+    "interventionMeshTerms": [
+     "Thalidomide"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "IBD201501",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "clinical response and endoscopic efficacy"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Thalidomide",
+      "description": "Thalidomide was administered at a daily dose of 50 mg to the patients. Dosage adjustment of thalidomide from 25mg daily to 100mg daily was tailored individually according to patients' tolerance to thalidomide. To minimize the sedative effect of thalidomide, the investigators recommended patients take a single dose of the study drug in the evening before bedtime."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_76iQvfinCMNlJXtrocGZ0oWx9F3",
+    "nctId": "NCT01261286",
+    "registryId": "NCT01261286",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01261286",
+    "url": "https://clinicaltrials.gov/study/NCT01261286",
+    "briefTitle": "Drug-Disease Interaction in Crohn's Disease",
+    "officialTitle": "Pharmacodynamics and Pharmacokinetics of Verapamil in Crohn's Disease Patients",
+    "briefSummary": "Objective: To determine the effect of C-reactive protein (CRP) status, and infliximab treatment on the pharmacodynamics and pharmacokinetics of verapamil, a model drug for L-type calcium channel blocking, in Crohn's disease (CD) patients compared to healthy patients.\nHypotheses:CD patients will have elevated plasma verapamil concentrations, but diminished dromotropic response to verapamil; the concentration of circulating norepinephrine, used as a surrogate marker of sympathetic nervous activity, will be similar between the healthy patients and the CD patients; the sympathetic nervous system of the heart will be similar to healthy patients; Crohn's disease patients with normal CRP will have higher drug response compared to high CRP (\\>3 mg/l) patients; and that infliximab-treated patients will have higher verapamil response than those with similar symptom profiles who are not infliximab treated.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "University of Alberta",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Alberta",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NnF131A8KhPjlWHJVRiwpWcWN1Z",
+      "name": "University of Alberta",
+      "rorId": "0160cpw27",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammation"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "verapamil"
+    ],
+    "interventionMeshTerms": [
+     "Verapamil"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [
+     "calcium channels",
+     "inflammation",
+     "PK-PD relationship",
+     "receptor downregulation",
+     "reduced response"
+    ],
+    "orgStudyId": "VER-2010",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Mp67ide5OVMlCd8Ekj4tdyqpsui",
+    "nctId": "NCT00343642",
+    "registryId": "NCT00343642",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00343642",
+    "url": "https://clinicaltrials.gov/study/NCT00343642",
+    "briefTitle": "Dietary Treatment of Crohn's Disease",
+    "officialTitle": "Dietary Treatment of Crohn's Disease",
+    "briefSummary": "Our objective is to determine whether a specific dietary intervention or a fructooligosaccharide (FOS) supplement has anti-oxidant or prebiotic effects and whether it is beneficial in the treatment of Crohn's Disease (CD.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-09-30",
+    "primaryCompletionDate": "2012-10-31",
+    "completionDate": "2012-10-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 73,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rush University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Center for Complementary and Integrative Health (NCCIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Rush University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_VpC54p9MLolcoTZhhGWYAle3KoD",
+      "name": "Rush University Medical Center",
+      "rorId": "01j7c0b24",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Center for Complementary and Integrative Health (NCCIH)",
+      "organization": {
+       "amassId": "AMOC_VVSuNDDApzXr1JEd32DG2RbclWl",
+       "name": "National Center for Complementary and Integrative Health",
+       "rorId": "00190t495",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "DIETARY_SUPPLEMENT"
+    ],
+    "interventionNames": [
+     "Active fructo-oligosaccharide",
+     "Placebo fructo-oligosaccharide",
+     "Diet"
+    ],
+    "interventionMeshTerms": [
+     "Diet",
+     "Time"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Bacterial flora",
+     "Crohn's disease",
+     "Diet",
+     "Fructooligosaccharide",
+     "Inulin",
+     "Oxidative stress",
+     "Treatment"
+    ],
+    "orgStudyId": "R21AT001628-01A2",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Flare Up of Crohn's Disease Through Month 12",
+     "Quality of Life in Patients Taking Dietary Treatments",
+     "Safety of Dietary Treatments"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Changes in Ileocolonic Flora"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2021-06-09",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo Fructo-oligosaccharide",
+      "description": "Subjects received a placebo fructo-oligosaccharide supplement and a diet following the 2005 Dietary Guidelines for Americans."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Dietary Therapy",
+      "description": "Subjects received a placebo fructo-oligosaccharide supplement and a restrictive anti-inflammatory diet developed by the research team."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Active Fructo-oligosaccharide",
+      "description": "Subjects received an active fructo-oligosaccharide supplement and a diet following the 2005 Dietary Guidelines for Americans.\nThe fructo-oligosaccharide supplement was administered orally in a powder form two teaspoons daily."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_LdUkkoCsm1zev5v4bUj63oA4auG",
+    "nctId": null,
+    "registryId": "ChiCTR2600118114",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=308294",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=308294",
+    "briefTitle": "Research on the Mechanism of Crohn's Disease",
+    "officialTitle": "Research on the Mechanism of Crohn's Disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2026-02-09",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-10-24",
+    "hasResults": false,
+    "enrollment": 760,
+    "enrollmentType": null,
+    "sponsorName": "The First Affiliated Hospital of Ningbo University, Zhejiang Province",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The First Affiliated Hospital of Ningbo University, Zhejiang Province",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_TrFtLmZ8k3WotxHuAaa6t4r1SKN",
+      "name": "Ningbo University Affiliated Hospital",
+      "rorId": "045rymn14",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "TNF-a"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PyR3W77QvUMGTvwGMmbVRaXcdXA",
+    "nctId": null,
+    "registryId": "ITMCTR2024000743",
+    "sourceRegistry": "itmctr",
+    "sourceUrl": "http://itmctr.ccebtcm.org.cn/en-US/Home/ProjectView?pid=86decf9e-814d-4364-9b21-03a54d6219e6",
+    "url": "http://itmctr.ccebtcm.org.cn/en-US/Home/ProjectView?pid=86decf9e-814d-4364-9b21-03a54d6219e6",
+    "briefTitle": "Clinical Research on Traditional Chinese Medicine Syndromes of Crohn's Disease",
+    "officialTitle": "Clinical Research on Traditional Chinese Medicine Syndromes of Crohn's Disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2024-12-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 430,
+    "enrollmentType": null,
+    "sponsorName": "Longhua Hospital affiliated to Shanghai University of Traditional Chinese Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Longhua Hospital affiliated to Shanghai University of Traditional Chinese Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5ZV24tstMIEb7rjKojBkZoLOMPz",
+      "name": "Longhua Hospital Shanghai University of Traditional Chinese Medicine",
+      "rorId": "016yezh07",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Filling out the \"Traditional Chinese Medicine Symptom Scale for Crohn's Disease\""
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Pulse diagnosis",
+     "Tongue Manifestation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Colonoscope",
+     "Capsule Endoscopy",
+     "c-reactive protein",
+     "fecal calprotectin",
+     "Coagulation Function",
+     "Intestinal Mucosal Biopsy",
+     "blood routine",
+     "erythrocyte sedimentation rate",
+     "Small bowel endoscopy"
+    ],
+    "minAgeYears": 14,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_VDT2XA7uqCXVpAgg98bC1XQvWQ4",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2031210042",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2031210042",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2031210042",
+    "briefTitle": "Dose finding study of JTE-051",
+    "officialTitle": "Phase II study of JTE-051 -Dose finding study in patients with interstitial cystitis-",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-06-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 150,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Mitsui Hironori",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Mitsui Hironori",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Interstitial Cystitis/Bladder Pain Syndrome"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "JTE-051 or placebo will be administered orally once daily"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change from baseline in NRS average bladder pain score"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 20,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_A5y7Qmbv4wGmI4SDa1xJM338PFz",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000045241",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000051682",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000051682",
+    "briefTitle": "Analysis of mucosal concentrations of biologics in Crohn's disease",
+    "officialTitle": "Analysis of mucosal concentrations of biologics in Crohn's disease - Analysis of mucosal concentrations of biologics in Crohn's disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2024-03-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 200,
+    "enrollmentType": null,
+    "sponsorName": "Tokyo Medical and Dental University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tokyo Medical and Dental University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Xx7YmX82QAacx4fhzuumolSfvXe",
+      "name": "Institute of Science Tokyo",
+      "rorId": "05dqf9946",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Relationship between mucosal healing and mucosal concentrations"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_RYStGuVwqkK5Nr89vaIVeC0ZR1K",
+    "nctId": null,
+    "registryId": "EUCTR2008-001293-32-FR",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-001293-32",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-001293-32",
+    "briefTitle": "Etude de l'\u00e9chographie de contraste avec SonoVue chez les malades op\u00e9r\u00e9s d'une maladie de Crohn il\u00e9ale: CROHN - SONOVUE - CROHN SONOVUE",
+    "officialTitle": "Etude de l'\u00e9chographie de contraste avec SonoVue chez les malades op\u00e9r\u00e9s d'une maladie de Crohn il\u00e9ale: CROHN - SONOVUE - CROHN SONOVUE",
+    "briefSummary": "Main Objective: D\u00e9terminer chez des patients atteints de maladie de Crohn il\u00e9ale la validit\u00e9 de l\u2019\u00e9chographie de contraste avec Sonovue\u00d2 comparativement \u00e0 l\u2019\u00e9tude anatomopathologique de la pi\u00e8ce de r\u00e9section intestinale (gold standard) pour distinguer les l\u00e9sions anatomopathologiques inflammatoires et fibreuses de l\u2019intestin gr\u00eale.\n\nSecondary Objective: Comparer la validit\u00e9 de l\u2019\u00e9chographie de contraste et du scanner abdominal pour le diagnostic de l\u00e9sions inflammatoires et fibreuses de MC de l\u2019intestin gr\u00eale comparativement \u00e0 l\u2019\u00e9tude anatomopathologique des pi\u00e8ces de r\u00e9section intestinale. Evaluer la validit\u00e9 de l\u2019\u00e9chographie de contraste comparativement \u00e0 l\u2019endoscopie pour le diagnostic de r\u00e9cidive endoscopique postop\u00e9ratoire de MC il\u00e9ale",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-07-04",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Centre Hospitalier Universitaire de Besan\u00e7on",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Centre Hospitalier Universitaire de Besan\u00e7on",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_DBmnVv0NlSVGkT87v3Ijdy8Lhhx",
+      "name": "Centre Hospitalier Universitaire de Besan\u00e7on",
+      "rorId": "0084te143",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "maladie de Crohn"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "SONOVUE"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "P/2008/72"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Inflammation Fibrose"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

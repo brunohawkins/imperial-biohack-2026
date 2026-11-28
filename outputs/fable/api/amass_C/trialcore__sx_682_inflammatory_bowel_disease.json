@@ -1,0 +1,1487 @@
+{
+ "core": "trialcore",
+ "query": "sx-682 inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_JET4Ill8wDOTK2TBIkEZg2jUQqG",
+    "nctId": "NCT07814352",
+    "registryId": "NCT07814352",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07814352",
+    "url": "https://clinicaltrials.gov/study/NCT07814352",
+    "briefTitle": "A Study of SX-682 in Combination With Proton Craniospinal Irradiation (pCSI) in People With Leptomeningeal Disease",
+    "officialTitle": "A Phase Ib Trial of SX-682 (CXCR1/2 Inhibitor) Combined With Proton Craniospinal Irradiation for Patients With Leptomeningeal Disease",
+    "briefSummary": "The researchers are doing this study to find out whether SX-682 in combination with proton craniospinal irradiation (pCSI) is a safe treatment approach for people with melanoma or non-small cell lung cancer (NSCLC) with leptomeningeal disease (LMD). The researchers will also look at whether the treatment combination is effective against participants' cancer.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-09-04",
+    "primaryCompletionDate": "2029-09-30",
+    "completionDate": "2029-09-30",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-09-13",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Memorial Sloan Kettering Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Comprehensive Cancer Network",
+     "Syntrix Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Memorial Sloan Kettering Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_XZq7tgP0eGaOTLm4CJcD7H9BDf1",
+      "name": "Memorial Sloan Kettering Cancer Center",
+      "rorId": "02yrq0923",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Comprehensive Cancer Network",
+      "organization": {
+       "amassId": "AMOC_P8OSmOrORt65GlQPDDEvSGSM0LM",
+       "name": "National Comprehensive Cancer Network",
+       "rorId": "0465x5x63",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Syntrix Pharmaceuticals",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Leptomeningeal Disease (LMD)"
+    ],
+    "conditionMeshTerms": [
+     "Meningeal Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "RADIATION"
+    ],
+    "interventionNames": [
+     "SX-682",
+     "Proton Craniospinal Irradiation (pCSI)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Proton Craniospinal Irradiation",
+     "SX-682"
+    ],
+    "orgStudyId": "26-263",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Incidence, severity, and type of adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall survival (OS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "SX-682 (CXCR1/2 inhibitor) Combined with Proton Craniospinal Irradiation",
+      "description": "Patients will receive SX-682 200 mg by mouth twice a day up to cycle 3. The total prescribed dose will be 30Gy (RBE) in 3Gy (RBE) daily fractions."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_GRzpAdgUpZIjxmP9KjPdPv50W0M",
+    "nctId": "NCT05604560",
+    "registryId": "NCT05604560",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05604560",
+    "url": "https://clinicaltrials.gov/study/NCT05604560",
+    "briefTitle": "A Neoadjuvant Study of Tislelizumab and SX-682 for Resectable Pancreas Cancer",
+    "officialTitle": "A Neoadjuvant Study of Tislelizumab and SX-682 for Resectable Pancreas Cancer",
+    "briefSummary": "The purpose of this study is to evaluate the safety and clinical activity of tislelizumab (an anti-PD-1 antibody) in combination with SX-682 (a CXCR1/2 inhibitor) in subjects with newly diagnosed and surgically resectable pancreatic adenocarcinoma.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-11-08",
+    "primaryCompletionDate": "2027-12-31",
+    "completionDate": "2028-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 25,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Lei Zheng",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "BeiGene",
+     "Syntrix Biosystems, Inc."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Lei Zheng",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "BeiGene",
+      "organization": {
+       "amassId": "AMOC_ACmohkPevLMJevZX5RmEAzGsbff",
+       "name": "BeiGene (China)",
+       "rorId": "012v2c923",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Syntrix Biosystems, Inc.",
+      "organization": {
+       "amassId": "AMOC_CWL3eP4BZOOjmITC16lNCO2PwNi",
+       "name": "Syntrix Biosystems (United States)",
+       "rorId": "04mge0977",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Pancreatic Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Adenocarcinoma",
+     "Pancreatic Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "SX-682",
+     "Tislelizumab"
+    ],
+    "interventionMeshTerms": [
+     "tislelizumab"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Adenocarcinoma",
+     "Anti-PD-1",
+     "Antibody",
+     "CXCR1/2 (chemokine receptor)",
+     "CXCR1/2 inhibitor",
+     "Immunotherapy",
+     "Pancreatic cancer",
+     "PD-L1",
+     "Resectable pancreas cancer",
+     "Small molecule",
+     "SX-682",
+     "Tislelizumab"
+    ],
+    "orgStudyId": "CTMS 24-0125",
+    "secondaryIds": [
+     "STUDY00001055"
+    ],
+    "primaryOutcomeMeasures": [
+     "Change in Immune response rate as assessed by density of intratumoral granzyme B+ CD137+ T cells",
+     "Pathologic Response Rate as assessed by number of patients with a grade 0-2 pathologic response"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Disease Free Survival (DFS)",
+     "Number of participants experiencing grade 3 or above drug-related toxicities",
+     "Overall Survival (OS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm A - Tislelizumab and SX-682",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Ip35GoNBPdOax9iQnwVEF9lC2ye",
+    "nctId": "NCT03161431",
+    "registryId": "NCT03161431",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03161431",
+    "url": "https://clinicaltrials.gov/study/NCT03161431",
+    "briefTitle": "SX-682 Treatment in Subjects With Metastatic Melanoma Concurrently Treated With Pembrolizumab",
+    "officialTitle": "A Phase 1, Open-Label, Dose-Escalation With Expansion Study of SX-682 in Subjects With Metastatic Melanoma Concurrently Treated With Pembrolizumab",
+    "briefSummary": "Cancers attract myeloid-derived suppressor cells (MDSCs) that prevent our own immune responses from destroying the cancer. This study will be the first study to begin to determine if the newly discovered drug SX-682 can block cancers from attracting MDSCs. This first study will enroll participants with melanoma, as melanoma cancer has been shown to be able to attract MDSCs. The study will begin to determine if SX-682 is a safe and effective treatment of melanoma. It is thought that SX-682 will block MDSCs from going to the cancer, and thus will allow a patient's own immune system to attack the cancer.\nThe first participants enrolled in the study will receive for 21 days SX-682 as monotherapy. After 21 days participants will receive pembrolizumab therapy (an approved immunotherapy for melanoma) in combination with SX-682 for up to approximately 2 years.\nOnce the safe dose level of SX-682 in combination with pembrolizumab is determined, the remaining participants will be enrolled at the highest safe dose level of SX-682, in combination with pembrolizumab. These participants will receive the combination therapy and be evaluated in the study for approximately 2 years.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-06-12",
+    "primaryCompletionDate": "2026-07-31",
+    "completionDate": "2027-06-30",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 77,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Syntrix Biosystems, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "National Cancer Institute (NCI)",
+     "Dana-Farber Cancer Institute",
+     "M.D. Anderson Cancer Center",
+     "Massachusetts General Hospital",
+     "Mayo Clinic",
+     "University of Miami",
+     "University of Rochester"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Syntrix Biosystems, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CWL3eP4BZOOjmITC16lNCO2PwNi",
+      "name": "Syntrix Biosystems (United States)",
+      "rorId": "04mge0977",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Dana-Farber Cancer Institute",
+      "organization": {
+       "amassId": "AMOC_6Sl8JCIJ80gcwOncT9zXL71oK8C",
+       "name": "Dana-Farber Cancer Institute",
+       "rorId": "02jzgtq86",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "M.D. Anderson Cancer Center",
+      "organization": {
+       "amassId": "AMOC_O8DtJuYmdw1DUqMXcNdDSsMhGtN",
+       "name": "The University of Texas MD Anderson Cancer Center",
+       "rorId": "04twxam07",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Massachusetts General Hospital",
+      "organization": {
+       "amassId": "AMOC_Or0OLvp1J2aJGQxezsaQEgpFnww",
+       "name": "Massachusetts General Hospital",
+       "rorId": "002pd6e78",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Mayo Clinic",
+      "organization": {
+       "amassId": "AMOC_EtVEpVmoT8ALL4JPe9GVPkdTcdm",
+       "name": "Mayo Clinic",
+       "rorId": "02qp3tb03",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "University of Miami",
+      "organization": {
+       "amassId": "AMOC_YRD030W91bmPqy0nklf672zCa2q",
+       "name": "University of Miami",
+       "rorId": "02dgjyy92",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "University of Rochester",
+      "organization": {
+       "amassId": "AMOC_Wi9YzuSBT3TvjrLjOFjtVn4SW0n",
+       "name": "University of Rochester",
+       "rorId": "022kthw22",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Melanoma Stage III",
+     "Melanoma Stage IV"
+    ],
+    "conditionMeshTerms": [
+     "Melanoma"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Pembrolizumab",
+     "SX-682"
+    ],
+    "interventionMeshTerms": [
+     "pembrolizumab"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Chemokine receptor blockade",
+     "Immunotherapy",
+     "Myeloid-derived suppressor cells"
+    ],
+    "orgStudyId": "Syntrix-SX682-Melanoma-101",
+    "secondaryIds": [
+     "R44CA217591"
+    ],
+    "primaryOutcomeMeasures": [
+     "Overall survival",
+     "Progression free survival",
+     "SX-682 Maximum Tolerated Dose (MTD) during Monotherapy Stage",
+     "SX-682 Maximum Tolerated Dose during Combination Therapy Stage",
+     "The observed tumor response duration",
+     "The observed tumor response rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse events during Monotherapy Stage",
+     "Adverse events during combination Therapy Stage",
+     "SX-682 dose limiting toxicities (DLTs) during combination therapy stage",
+     "SX-682 dose limiting toxicities (DLTs) during monotherapy",
+     "SX-682 single dose pharmacokinetic parameters during SX-682 monotherapy and SX-682 and pembrolizumab combination therapy",
+     "SX-682 steady-state pharmacokinetic parameters during SX-682 monotherapy and SX-682 and pembrolizumab combination therapy"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Monotherapy: SX-682 dose escalation",
+      "description": "Escalating oral doses of SX-682 (study drug) of 25, 50, 100, 200 and 400 mg twice-daily (i.e., 50, 100, 200, 400 and 800 mg total each day."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Combination therapy: SX-682 dose escalation with pembrolizumab",
+      "description": "SX-682 will be administrated at the same dose the participant was administered in monotherapy and will be administered in a 6 week cycle that includes 2 i.v. infusions of pembrolizumab on days 1 and 22 of each cycle, for a total of up to 17 cycles. Once the highest safe dose of SX-682 in combination therapy with pembrolizumab is determined, participants will be enrolled in an expansion phase at that SX-682 dose with pembrolizumab combination therapy."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_HowjNT0B67ms3fUjTcBzsLNtXpG",
+    "nctId": "NCT06228053",
+    "registryId": "NCT06228053",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06228053",
+    "url": "https://clinicaltrials.gov/study/NCT06228053",
+    "briefTitle": "Study of SX-682 Plus Enzalutamide in Men With ARPI-Resistant Metastatic Castration Resistant Prostate Cancer",
+    "officialTitle": "A Phase 2, Single-Arm Study of the CXCR1/2 Inhibitor SX-682 Plus Enzalutamide in Men With ARPI-Resistant Metastatic Castration Resistant Prostate Cancer, the SYNERGY-201 Trial",
+    "briefSummary": "The goal of this clinical trial is to study the combination of SX-682 plus enzalutamide in men with metastatic castration resistant prostate cancer (mCRPC) who have failed prior therapy with androgen receptor pathway inhibitors.",
+    "acronym": "SYNERGY-201",
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-11-18",
+    "primaryCompletionDate": "2027-06-30",
+    "completionDate": "2028-06-30",
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 53,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Syntrix Biosystems, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Syntrix Biosystems, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CWL3eP4BZOOjmITC16lNCO2PwNi",
+      "name": "Syntrix Biosystems (United States)",
+      "rorId": "04mge0977",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Metastatic Castration-resistant Prostate Cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Enzalutamide",
+     "SX-682"
+    ],
+    "interventionMeshTerms": [
+     "enzalutamide"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "SX682-CRPC-201",
+    "secondaryIds": [
+     "R44CA278187"
+    ],
+    "primaryOutcomeMeasures": [
+     "Clinical Benefit"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse Events",
+     "Overall survival",
+     "Progression-free survival"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "MALE",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "SX-682 + enzalutamide",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_97bLyRS4Uhw08vvprmXsgdyss24",
+    "nctId": "NCT04245397",
+    "registryId": "NCT04245397",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04245397",
+    "url": "https://clinicaltrials.gov/study/NCT04245397",
+    "briefTitle": "Study of SX-682 Alone and in Combination With Oral or Intravenous Decitabine in Subjects With Myelodysplastic Syndrome",
+    "officialTitle": "A Phase 1, Open-Label, Dose-Escalation With Expansion Study of SX-682 Alone and in Combination With Oral or Intravenous Decitabine in Subjects With Myelodysplastic Syndrome",
+    "briefSummary": "This study will determine the safety profile, maximum tolerated dose (MTD), dose-limiting toxicities (DLT), and recommended Phase 2 dose (RP2D) of SX-682 in the treatment of patients with Myelodysplastic Syndromes (MDS).",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-06-30",
+    "primaryCompletionDate": "2028-03-31",
+    "completionDate": "2029-03-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 151,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Syntrix Biosystems, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "National Cancer Institute (NCI)",
+     "National Heart, Lung, and Blood Institute (NHLBI)",
+     "AdventHealth",
+     "Emory University",
+     "H. Lee Moffitt Cancer Center and Research Institute",
+     "Mayo Clinic",
+     "Montefiore Medical Center",
+     "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+     "University of Miami"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Syntrix Biosystems, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CWL3eP4BZOOjmITC16lNCO2PwNi",
+      "name": "Syntrix Biosystems (United States)",
+      "rorId": "04mge0977",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "organization": {
+       "amassId": "AMOC_HqvFDoeLXmsfrnjQOeUb37ZrgBA",
+       "name": "National Heart, Lung, and Blood Institute",
+       "rorId": "012pb6c26",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "AdventHealth",
+      "organization": {
+       "amassId": "AMOC_89nd3s4TAgKEcNt9fGU0GjpeyER",
+       "name": "AdventHealth",
+       "rorId": "00gqase94",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Emory University",
+      "organization": {
+       "amassId": "AMOC_7JgTdlCKLg1pEnbZC0CeMHtDh1D",
+       "name": "Emory University",
+       "rorId": "03czfpz43",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "H. Lee Moffitt Cancer Center and Research Institute",
+      "organization": {
+       "amassId": "AMOC_BAzu5uiTEkBhzKNwPQdvCPRcdHS",
+       "name": "Moffitt Cancer Center",
+       "rorId": "01xf75524",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Mayo Clinic",
+      "organization": {
+       "amassId": "AMOC_EtVEpVmoT8ALL4JPe9GVPkdTcdm",
+       "name": "Mayo Clinic",
+       "rorId": "02qp3tb03",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Montefiore Medical Center",
+      "organization": {
+       "amassId": "AMOC_Oug887SAoug454uQvW6bJUzgkex",
+       "name": "Montefiore Medical Center",
+       "rorId": "044ntvm43",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+      "organization": {
+       "amassId": "AMOC_BhW1mUBwnW91EPSLuP1jMbIhZ7e",
+       "name": "Sidney Kimmel Comprehensive Cancer Center",
+       "rorId": "05m5b8x20",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "University of Miami",
+      "organization": {
+       "amassId": "AMOC_YRD030W91bmPqy0nklf672zCa2q",
+       "name": "University of Miami",
+       "rorId": "02dgjyy92",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Myelodysplastic Syndromes"
+    ],
+    "conditionMeshTerms": [
+     "Myelodysplastic Syndromes"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Decitabine",
+     "SX-682"
+    ],
+    "interventionMeshTerms": [
+     "Decitabine"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Chemokine receptor blockade",
+     "Immunotherapy",
+     "Myeloid-derived supressor cells"
+    ],
+    "orgStudyId": "SX682-MDS-102",
+    "secondaryIds": [
+     "R44CA291622",
+     "R44HL142389"
+    ],
+    "primaryOutcomeMeasures": [
+     "SX-682 Dose Limiting Toxicities (DLT)",
+     "SX-682 Maximum Tolerated Dose (MTD)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse Events",
+     "Participants Experiencing a Treatment Response",
+     "SX-682 Delayed Dose Limiting Toxicities",
+     "SX-682 Single Dose Maximum Plasma Concentration (Cmax)",
+     "SX-682 Steady-State Maximum Plasma Concentration (Css max)",
+     "SX-682 Steady-State Minimum Plasma Concentration (Css min)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose Escalation of SX-682",
+      "description": "Escalating oral doses of SX-682 (study drug) of 25, 50, 100, 200 and 400 mg twice-daily (i.e., 50, 100, 200, 400 and 800 mg total each day."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Expansion of SX-682 with decitabine (higher risk patients, failed on hypomethylating agents)",
+      "description": "Expansion of oral doses of SX-682 (study drug) at 100 mg twice daily with decitabine in higher risk patients who failed on hypomethylating agents."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Expansion of SX-682 with decitabine (higher risk patients, naive to hypomethylating agents)",
+      "description": "Expansion of oral doses of SX-682 (study drug) at 100 mg twice daily with decitabine in higher risk patients who have never received hypomethylating agents."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Expansion of SX-682 with decitabine (lower risk patients, failed on hypomethylating agents)",
+      "description": "Expansion of oral doses of SX-682 (study drug) at 100 mg twice daily with decitabine in lower risk patients who failed on hypomethylating agents."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Expansion of SX-682 with decitabine (lower risk patients, naive to hypomethylating agents)",
+      "description": "Expansion of oral doses of SX-682 (study drug) at 100 mg twice daily with decitabine in lower risk patients who have never received hypomethylating agents."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Expansion of SX-682 alone (higher risk patients, failed on hypomethylating agents)",
+      "description": "Expansion of oral doses of SX-682 (study drug) at 200 mg twice daily (recommended phase 2 dose) in higher risk patients who failed on hypomethylating agents."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Expansion of SX-682 alone (lower risk patients, failed on hypomethylating agents)",
+      "description": "Expansion of oral doses of SX-682 (study drug) at 200 mg twice daily (recommended phase 2 dose) in lower risk patients who failed on hypomethylating agents."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Expansion of SX-682 alone (lower risk patients, naive to hypomethylating agents)",
+      "description": "Expansion of oral doses of SX-682 (study drug) at 200 mg twice daily (recommended phase 2 dose) in lower risk patients who have never received hypomethylating agents."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_ZyQ4yITViD4GZ7nhq9Nfq6ovaqF",
+    "nctId": "NCT07667400",
+    "registryId": "NCT07667400",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07667400",
+    "url": "https://clinicaltrials.gov/study/NCT07667400",
+    "briefTitle": "Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
+    "officialTitle": "Phase I/II Trial of Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
+    "briefSummary": "Background:\nHead and neck cancers (HNCs) account for about 5% of all cancers worldwide. They grow in the mouth, throat, nasal cavity, or salivary glands. Prostate cancer is the most common cancer in men in the United States. Survival rates for these cancers are lower than 50% if they spread to other parts of the body or return after treatment. Better treatments are needed.\nObjective:\nTo test a new drug (SX-682), combined with an approved drug (docetaxel, or DTX), in people with HNCs or prostate cancer.\nEligibility\nPeople aged 18 years and older with an HNC or prostate cancer that has returned after treatment or has spread.\nDesign:\nParticipants will be screened. They will have blood tests, imaging scans, and a test of their heart function. A tissue sample (biopsy) of the tumor may be taken.\nParticipants will take the study drugs in 3-week cycles. SX-682 is a tablet taken by mouth twice a day from Days 1 to 11 of each cycle. Participants will get a supply of the drug to take home. DTX is given on Day 8 of each cycle through a tube attached to a needle inserted into a vein in the arm. Participants will come to the clinic on Days 1 and 8 of every cycle. They will take both drugs for up to 6 cycles.\nParticipants will have follow-up visits 1 week and 1 month after they finish taking the drugs. Follow-ups will continue every 3 months for 2 years. Then they will have phone or email check-ins twice a year until 5 years have passed.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-11-29",
+    "primaryCompletionDate": "2036-10-01",
+    "completionDate": "2037-10-01",
+    "lastUpdateDate": "2026-11-26",
+    "createDate": null,
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "National Cancer Institute (NCI)",
+    "sponsorType": "NIH",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "National Cancer Institute (NCI)",
+     "type": "NIH",
+     "organization": {
+      "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+      "name": "National Cancer Institute",
+      "rorId": "040gcmg81",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Adenoid Cystic Carcinoma",
+     "Carcinoma of Larynx",
+     "Head and Neck Cancer",
+     "Head and Neck Squamous Cell Carcinoma",
+     "Hypopharyngeal Cancer",
+     "Metastatic Castration Resistant Prostate Cancer",
+     "Nasopharyngeal Carcinoma",
+     "Oral Squamous Cell Carcinoma",
+     "Oropharyngeal Squamous Cell Carcinoma",
+     "Paranasal Sinus Neoplasms",
+     "Prostate Cancer",
+     "Salivary Gland Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma",
+     "Carcinoma, Adenoid Cystic",
+     "Head and Neck Neoplasms",
+     "Hypopharyngeal Neoplasms",
+     "Laryngeal Neoplasms",
+     "Nasopharyngeal Carcinoma",
+     "Paranasal Sinus Neoplasms",
+     "Prostatic Neoplasms",
+     "Salivary Gland Neoplasms",
+     "Squamous Cell Carcinoma of Head and Neck"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "DTX",
+     "SX-682"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Carcinoma",
+     "Chemotherapy",
+     "Head and Neck",
+     "Infusion",
+     "molecule inhibitor",
+     "Prostate",
+     "Solid Tumors"
+    ],
+    "orgStudyId": "10002319",
+    "secondaryIds": [
+     "002319-C"
+    ],
+    "primaryOutcomeMeasures": [
+     "Phase I: To determine the RP2D of SX-682 in combination with DTX in participants with HNSCC, SGC, or mCRPC",
+     "Phase II: To determine the efficacy of the combination of SX-682 and DTX in participants with HNSCC or SGC using ORR per RECIST v 1.1 or with mCRPC using RECIST v1.1 and Prostate Cancer Working Group 3"
+    ],
+    "secondaryOutcomeMeasures": [
+     "To assess overall survival (OS)",
+     "To assess progression free survival (PFS)",
+     "To assess safety of SX-682 in combination with DTX"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 120,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 1",
+      "description": "Escalating doses of SX-682 + DTX"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Arm 2",
+      "description": "SX-682 at RP2D + DTX"
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Bu9AFG6AOSIb5nREex1ubHVLHDW",
+    "nctId": "NCT07002320",
+    "registryId": "NCT07002320",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07002320",
+    "url": "https://clinicaltrials.gov/study/NCT07002320",
+    "briefTitle": "Investigating SX-682 in Combination With Apalutamide in Metastatic Castration-resistant Prostate Cancer",
+    "officialTitle": "ASpiRE: A Proof-of-mechanism and Proof-of-concept Clinical Trial Evaluating the Safety, Tolerability, Biological and Anti-tumour Activity of Apalutamide With Dual CXCR1 and CXCR2 Blockade by SX-682 for Men Suffering From Metastatic Castration-resistant Prostate Cancer (mCRPC)",
+    "briefSummary": "ASpiRE will investigate the effect of the drug SX-682 in combination with Apalutamide in men suffering from metastatic castration-resistant prostate cancer (mCRPC).",
+    "acronym": "ASpiRE",
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-04-28",
+    "primaryCompletionDate": "2029-10-31",
+    "completionDate": "2029-10-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 78,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Institute of Cancer Research, United Kingdom",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Janssen Pharmaceutica N.V., Belgium",
+     "Syntrix Biosystems, Inc.",
+     "Belfast Health and Social Care Trust",
+     "Cambridge University Hospitals NHS Foundation Trust",
+     "Oncology Institute of Southern Switzerland",
+     "Prostate Cancer UK",
+     "Royal Marsden NHS Foundation Trust",
+     "Institute of Oncology Research (IOR)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Institute of Cancer Research, United Kingdom",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N5CTZmoUo8Y1RmH6v7cmHJ69ZMS",
+      "name": "Institute of Cancer Research",
+      "rorId": "043jzw605",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Janssen Pharmaceutica N.V., Belgium",
+      "organization": {
+       "amassId": "AMOC_OjKjtIo4d7NCBfrsOcAZmglgA8m",
+       "name": "Janssen (Belgium)",
+       "rorId": "04yzcpd71",
+       "root": {
+        "amassId": "AMOC_CXnywkpFJ7bT9xOqjLbxDI4IRg1",
+        "name": "Johnson & Johnson (United States)"
+       }
+      }
+     },
+     {
+      "nameRaw": "Syntrix Biosystems, Inc.",
+      "organization": {
+       "amassId": "AMOC_CWL3eP4BZOOjmITC16lNCO2PwNi",
+       "name": "Syntrix Biosystems (United States)",
+       "rorId": "04mge0977",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Belfast Health and Social Care Trust",
+      "organization": {
+       "amassId": "AMOC_41sGpIdAnC1c1QyNuimaK4psVj7",
+       "name": "Belfast Health and Social Care Trust",
+       "rorId": "02tdmfk69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Cambridge University Hospitals NHS Foundation Trust",
+      "organization": {
+       "amassId": "AMOC_QecPipZFkv7Ip1iB97rst7jmorb",
+       "name": "Cambridge University Hospitals NHS Foundation Trust",
+       "rorId": "04v54gj93",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Oncology Institute of Southern Switzerland",
+      "organization": {
+       "amassId": "AMOC_OkDgK7BBynDdbvk94nx3PI3gvFR",
+       "name": "Istituto Oncologico della Svizzera Italiana",
+       "rorId": "04tty5b50",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Prostate Cancer UK",
+      "organization": {
+       "amassId": "AMOC_4DFAy7hd4EEIOYgK9859kgVjT1C",
+       "name": "Prostate Cancer UK",
+       "rorId": "04dkv6329",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Royal Marsden NHS Foundation Trust",
+      "organization": {
+       "amassId": "AMOC_8HZ5J4CFqN5B1FuSkV7r9wvekYE",
+       "name": "Royal Marsden NHS Foundation Trust",
+       "rorId": "0008wzh48",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Institute of Oncology Research (IOR)",
+      "organization": {
+       "amassId": "AMOC_HIkOlvX3aqmD3FoPMzAIiwes5aN",
+       "name": "Institute of Oncology Research",
+       "rorId": "01dpyn972",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Metastatic Castrate-Resistant Prostate Cancer (mCRPC)"
+    ],
+    "conditionMeshTerms": [
+     "Prostatic Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Apalutamide",
+     "SX-682"
+    ],
+    "interventionMeshTerms": [
+     "apalutamide"
+    ],
+    "facilityCountries": [
+     "GB",
+     "CH"
+    ],
+    "keywords": [
+     "Prostate cancer"
+    ],
+    "orgStudyId": "CCR6041",
+    "secondaryIds": [
+     "1008729"
+    ],
+    "primaryOutcomeMeasures": [
+     "Anti-tumour activity of SX-682 when administered with Apalutamide",
+     "Biologically active and tolerable dose range"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Changes in circulating tumour DNA (ctDNA) tumour fractions (TF).",
+     "Impact of treatment toxicity using Functional Assessment of Chronic Illness Therapy (FACIT)-GP5 Questionnaire",
+     "Impact on quality of life using Brief Pain Inventory (BPI) Questionnaire",
+     "Number of patients with Prostate Specific Antigen (PSA) decline greater than 50%",
+     "Overall survival",
+     "Progression free survival",
+     "Relative changes in circulating neutrophils",
+     "Relative changes in intra-tumour myeloid derived suppressor cells (MDSCs)",
+     "Safety and tolerability profile as assessed by Common Terminology Criteria for Adverse Events (CTCAE) v5.0",
+     "Soft tissue objective response (CR or PR) by RECIST v1.1",
+     "Steady state pharmacokinetic parameters (CSSmin and CSSMax)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "MALE",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Phase I: Dose Escalation",
+      "description": "Phase I will identify a biologically active and tolerable (safe) dose range of SX-682 in combination with Apalutamide in patients with metastatic castrate-resistant prostate cancer (mCRPC)."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Phase II: Dose Expansion",
+      "description": "Phase I will investigate the anti-tumour activity of tolerable doses of SX-682 in combination with Apalutamide in patients with metastatic castrate-resistant prostate cancer (mCRPC). Patients will be treated at dose levels deemed to be tolerable and biologically active, based on safety and efficacy data from Dose Escalation."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_a4ENJGZJPih8LcgxOpyCbwsBPtt",
+    "nctId": "NCT04599140",
+    "registryId": "NCT04599140",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04599140",
+    "url": "https://clinicaltrials.gov/study/NCT04599140",
+    "briefTitle": "SX-682 and Nivolumab for the Treatment of RAS-Mutated, MSS Unresectable or Metastatic Colorectal Cancer, the STOPTRAFFIC-1 Trial",
+    "officialTitle": "Phase Ib/II Trial of SX-682 in Combination With Nivolumab for Refractory RAS Mutated (RAS) Microsatellite Stable (MSS) Metastatic Colorectal Cancer (mCRC) (STOPTRAFFIC-1)",
+    "briefSummary": "This phase Ib/II trial studies the side effects and best dose of SX-682 that can be given alone and in combination with nivolumab in treating patients with RAS-Mutated, microsatellite stable (MSS) colorectal cancer that has spread to other places in the body (metastatic) or cannot be removed by surgery (unresectable). SX-682 may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. Immunotherapy with monoclonal antibodies, such as nivolumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving SX-682 alone and together with nivolumab may kill more tumor cells.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-10-14",
+    "primaryCompletionDate": "2026-07-31",
+    "completionDate": "2026-07-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 51,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "M.D. Anderson Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Bristol-Myers Squibb",
+     "Syntrix Biosystems, Inc."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "M.D. Anderson Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_O8DtJuYmdw1DUqMXcNdDSsMhGtN",
+      "name": "The University of Texas MD Anderson Cancer Center",
+      "rorId": "04twxam07",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Bristol-Myers Squibb",
+      "organization": {
+       "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+       "name": "Bristol-Myers Squibb (United States)",
+       "rorId": "00gtmwv55",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Syntrix Biosystems, Inc.",
+      "organization": {
+       "amassId": "AMOC_CWL3eP4BZOOjmITC16lNCO2PwNi",
+       "name": "Syntrix Biosystems (United States)",
+       "rorId": "04mge0977",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Metastatic Colon Adenocarcinoma",
+     "Metastatic Colorectal Carcinoma",
+     "Metastatic Rectal Adenocarcinoma",
+     "Stage III Colon Cancer AJCC v8",
+     "Stage III Rectal Cancer AJCC v8",
+     "Stage IIIA Colon Cancer AJCC v8",
+     "Stage IIIA Rectal Cancer AJCC v8",
+     "Stage IIIB Colon Cancer AJCC v8",
+     "Stage IIIB Rectal Cancer AJCC v8",
+     "Stage IIIC Colon Cancer AJCC v8",
+     "Stage IIIC Rectal Cancer AJCC v8",
+     "Stage IV Colon Cancer AJCC v8",
+     "Stage IV Rectal Cancer AJCC v8",
+     "Stage IVA Colon Cancer AJCC v8",
+     "Stage IVA Rectal Cancer AJCC v8",
+     "Stage IVB Colon Cancer AJCC v8",
+     "Stage IVB Rectal Cancer AJCC v8",
+     "Stage IVC Colon Cancer AJCC v8",
+     "Stage IVC Rectal Cancer AJCC v8",
+     "Unresectable Colon Adenocarcinoma",
+     "Unresectable Rectal Adenocarcinoma"
+    ],
+    "conditionMeshTerms": [
+     "Colonic Neoplasms",
+     "Colorectal Neoplasms",
+     "Rectal Neoplasms"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Nivolumab",
+     "CXCR1/2 Inhibitor SX-682"
+    ],
+    "interventionMeshTerms": [
+     "Nivolumab"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "2019-1151",
+    "secondaryIds": [
+     "NCI-2020-07989"
+    ],
+    "primaryOutcomeMeasures": [
+     "Incidence of adverse events (AEs)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall response rate (ORR)",
+     "Overall survival (OS)",
+     "Progression-free survival (PFS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (SX-682, nivolumab)",
+      "description": "MONOTHERAPY STAGE: Patients receive SX-682 orally PO BID on days 1-21 in the absence of disease progression or unacceptable toxicity.\nCOMBINATION STAGE: Patients receive SX-682 PO BID on days 1-56 and nivolumab IV over 30 minutes on days 1 and 29. Treatment repeat every 56 days weeks for up to 12 cycles in the absence of disease progression or unacceptable toxicity."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_3HvmdrG7WJ6YgIt7rFdkRTHr8wG",
+    "nctId": "NCT04477343",
+    "registryId": "NCT04477343",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04477343",
+    "url": "https://clinicaltrials.gov/study/NCT04477343",
+    "briefTitle": "A Study to Evaluate the Safety and Tolerability of SX-682 in Combination With Nivolumab as a Maintenance Therapy in Patients With Metastatic Pancreatic Ductal Adenocarcinoma",
+    "officialTitle": "An Open-label Phase 1 Study to Evaluate the Safety and Tolerability of SX-682 in Combination With Nivolumab as a Maintenance Therapy in Patients With Metastatic Pancreatic Ductal Adenocarcinoma",
+    "briefSummary": "The main purpose of this research study is to determine the maximum tolerable dose (MTD) of SX-682 in combination with nivolumab in patients with metastatic pancreatic ductal adenocarcinoma who have completed at least 16 weeks of first line chemotherapy treatment without evidence of disease progression.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-11-23",
+    "primaryCompletionDate": "2026-05-06",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 20,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Rochester",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Bristol-Myers Squibb",
+     "Syntrix Biosystems, Inc."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of Rochester",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Wi9YzuSBT3TvjrLjOFjtVn4SW0n",
+      "name": "University of Rochester",
+      "rorId": "022kthw22",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Bristol-Myers Squibb",
+      "organization": {
+       "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+       "name": "Bristol-Myers Squibb (United States)",
+       "rorId": "00gtmwv55",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Syntrix Biosystems, Inc.",
+      "organization": {
+       "amassId": "AMOC_CWL3eP4BZOOjmITC16lNCO2PwNi",
+       "name": "Syntrix Biosystems (United States)",
+       "rorId": "04mge0977",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Pancreatic Cancer",
+     "Pancreatic Ductal Adenocarcinoma"
+    ],
+    "conditionMeshTerms": [
+     "Pancreatic Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "SX-682",
+     "Nivolumab Injectable Product"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Pancreatic Cancer",
+     "Pancreatic Ductal Adenocarcinoma"
+    ],
+    "orgStudyId": "UGIP20027",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Maximum tolerable dose [Safety and Tolerability]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall Survival",
+     "Progression Free Survival"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Experimental: SX-682 and Nivolumab",
+      "description": "SX-682 Dose: 25, 50, 100, 200, 400mg BID taken as an oral pill\nNivolumab Dose: 240mg, every 2 weeks via intravenous infusion"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_CWgDU5yCnNdFETDuNRFxSrWVHbq",
+    "nctId": "NCT07322341",
+    "registryId": "NCT07322341",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07322341",
+    "url": "https://clinicaltrials.gov/study/NCT07322341",
+    "briefTitle": "SX-682 and Atezolizumab for the Treatment of Advanced or Metastatic, Recurrent Non-small Cell Lung Cancer",
+    "officialTitle": "A Phase 2 Trial of SX-682 and Atezolizumab in Patients With Advanced NSCLC Who Progressed on Prior Chemotherapy and Immune Checkpoint Inhibitor (ICI) Therapy",
+    "briefSummary": "This phase II trial tests how well SX-682 and atezolizumab works for the treatment of non-small cell lung cancer (NSCLC) that may have spread from where it first started to nearby tissue, lymph nodes, or distant parts of the body (advanced) or that has spread from where it first started (primary site) to other places in the body (metastatic), and has come back after a period of improvement (recurrent). SX-682 blocks proteins that may be able to stimulate the immune system to kill and eliminate tumor cells. Immunotherapy with monoclonal antibodies, such as atezolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving SX-682 and atezolizumab may be effective for the treatment of advanced or metastatic, recurrent NSCLC.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-10-06",
+    "primaryCompletionDate": "2030-11-01",
+    "completionDate": "2031-11-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": null,
+    "hasResults": false,
+    "enrollment": 32,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Washington",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Genentech, Inc.",
+     "Syntrix Biosystems, Inc.",
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of Washington",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8CSHFEdbaLRNfPFo2N7Ghnpasw1",
+      "name": "University of Washington",
+      "rorId": "00cvxb145",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Genentech, Inc.",
+      "organization": {
+       "amassId": "AMOC_Mx5VQUe536RNexH3ZU2UCaY6OWc",
+       "name": "Genentech",
+       "rorId": "04gndp242",
+       "root": {
+        "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+        "name": "F. Hoffmann-La Roche AG"
+       }
+      }
+     },
+     {
+      "nameRaw": "Syntrix Biosystems, Inc.",
+      "organization": {
+       "amassId": "AMOC_CWL3eP4BZOOjmITC16lNCO2PwNi",
+       "name": "Syntrix Biosystems (United States)",
+       "rorId": "04mge0977",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Advanced Lung Non-Small Cell Carcinoma",
+     "Metastatic Lung Non-Small Cell Carcinoma",
+     "Recurrent Lung Non-Small Cell Carcinoma",
+     "Stage III Lung Cancer AJCC v8",
+     "Stage IV Lung Cancer AJCC v8"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Non-Small-Cell Lung",
+     "Lung Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "BIOLOGICAL",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "CXCR1/2 Inhibitor SX-682",
+     "Atezolizumab",
+     "Computed Tomography",
+     "Magnetic Resonance Imaging",
+     "Biospecimen Collection",
+     "Biopsy Procedure"
+    ],
+    "interventionMeshTerms": [
+     "atezolizumab",
+     "Biopsy",
+     "Magnetic Resonance Spectroscopy",
+     "Specimen Handling"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "RG1125839",
+    "secondaryIds": [
+     "P50CA228944-07A1",
+     "FHIRB0021120",
+     "NCI-2025-09043"
+    ],
+    "primaryOutcomeMeasures": [
+     "Objective response rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Disease control rate",
+     "Duration of response",
+     "Incidence of adverse events",
+     "Overall survival",
+     "Progression free survival",
+     "Response by Response Evaluation Criteria in Solid Tumors version 1.1",
+     "Response rate in the subset of participants with circulating IL-8 levels greater than or equal to 23 pg/ml"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (SX-682 and atezolizumab)",
+      "description": "Patients receive SX-682 PO BID on days -7 - 21 of cycle 1 and on days 1-21 of each cycle thereafter and atezolizumab SC on day 1 of each cycle. Cycles repeat every 21 days for up to 5 years in the absence of disease progression or unacceptable toxicity. Patients undergo brain MRI during screening and CT scan or MRI, blood sample collection and tumor biopsy on trial and may undergo at screening."
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

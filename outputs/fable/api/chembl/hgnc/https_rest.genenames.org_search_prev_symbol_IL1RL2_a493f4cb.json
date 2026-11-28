@@ -1,0 +1,1 @@
+{"url": "https://rest.genenames.org/search/prev_symbol:IL1RL2", "post": null, "status": 200, "body": {"responseHeader": {"status": 0, "QTime": 1}, "response": {"numFound": 1, "start": 0, "maxScore": 4.48231, "numFoundExact": true, "docs": [{"symbol": "IL36R", "hgnc_id": "HGNC:5999", "score": 4.48231}]}}}

@@ -1,0 +1,59 @@
+{
+ "core": "drugcore",
+ "query": "TNFRSF1A",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_WnoT1Cd9wYxGWujMjp0ch3O28Ny",
+    "chemblId": "CHEMBL2109590",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109590",
+    "name": "GSK-1995057",
+    "description": "Unknown drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+    "synonyms": [
+     "GSK-1995057",
+     "Gsk-1995057"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE1",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tumor necrosis factor receptor R1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000067182",
+        "symbol": "TNFRSF1A",
+        "name": "TNF receptor superfamily member 1A",
+        "synonyms": [
+         "TNF-R",
+         "TNFAR",
+         "TNFR60",
+         "TNF-R-I",
+         "CD120a",
+         "TNF-R55",
+         "TNFR1",
+         "TNF-R1",
+         "TNF-RI",
+         "TNFR-I",
+         "TBPI",
+         "FPF",
+         "TBP1",
+         "TNFR55",
+         "p55",
+         "p55-R",
+         "p60"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

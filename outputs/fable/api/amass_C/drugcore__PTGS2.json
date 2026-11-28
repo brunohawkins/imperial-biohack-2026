@@ -1,0 +1,486 @@
+{
+ "core": "drugcore",
+ "query": "PTGS2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_DkKQzhResMsZnf2A9MCGXg02UYN",
+    "chemblId": "CHEMBL364804",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL364804",
+    "name": "GW-406381",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 6 investigational indications.",
+    "synonyms": [
+     "Gw 406381",
+     "Gw-406381",
+     "Gw406381"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "NXMZBNYLCVTRGB-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCOc1ccc(-c2nn3ncccc3c2-c2ccc(S(C)(=O)=O)cc2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_OXBTFlLYK2voX02SHQY3WpnWye2",
+    "chemblId": "CHEMBL1316",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1316",
+    "name": "CARPROFEN",
+    "description": "Small molecule drug with a maximum clinical stage of Approval, with an approval for pain.",
+    "synonyms": [
+     "Carprofen",
+     "Carprofen for veterinary use",
+     "Carprofene",
+     "Carprofeno",
+     "NSC-297935",
+     "RO 20-5720/000",
+     "RO-20-5720/000",
+     "Ro-20-5720-000"
+    ],
+    "tradeNames": [
+     "Rimadyl"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "PUXBGTOOZJQSKH-UHFFFAOYSA-N",
+    "canonicalSmiles": "CC(C(=O)O)c1ccc2c(c1)[nH]c1ccc(Cl)cc12",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_RYrqvaNyFuNhZ0rdFLKr2tPMKH8",
+    "chemblId": "CHEMBL1835207",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1835207",
+    "name": "APRICOXIB",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 8 investigational indications.",
+    "synonyms": [
+     "Apricoxib",
+     "CS-706",
+     "R-109339",
+     "TG-01",
+     "TG01"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "JTMITOKKUMVWRT-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCOc1ccc(-c2cc(C)cn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_FNxmhgxJReY7T8ekwGq7RoEUrwE",
+    "chemblId": "CHEMBL404108",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL404108",
+    "name": "LUMIRACOXIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 6 approved and 3 investigational indications.",
+    "synonyms": [
+     "COX-189",
+     "Lumiracoxib",
+     "cox189"
+    ],
+    "tradeNames": [
+     "Prexige"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "KHPKQFYUPIUARC-UHFFFAOYSA-N",
+    "canonicalSmiles": "Cc1ccc(Nc2c(F)cccc2Cl)c(CC(=O)O)c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_FVmARJrEsr7xmofiueug1nvqyaa",
+    "chemblId": "CHEMBL435381",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL435381",
+    "name": "CIMICOXIB",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "Cimalgex",
+     "Cimicoxib",
+     "Cimicoxib (ema epar: veterinary)",
+     "UR-8880"
+    ],
+    "tradeNames": [
+     "Cimalgex"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "KYXDNECMRLFQMZ-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1ccc(-c2c(Cl)ncn2-c2ccc(S(N)(=O)=O)cc2)cc1F",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_InQwneJFFMCUNJeNMcmZWpXkyik",
+    "chemblId": "CHEMBL93645",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL93645",
+    "name": "ACECLOFENAC",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 8 approved and 3 investigational indications.",
+    "synonyms": [
+     "Aceclofenac",
+     "Aceclofenac betadex",
+     "Aceclofenaco"
+    ],
+    "tradeNames": [
+     "Gerbin",
+     "Preservex"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "MNIPYSSQXLZQLJ-UHFFFAOYSA-N",
+    "canonicalSmiles": "O=C(O)COC(=O)Cc1ccccc1Nc1c(Cl)cccc1Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Fr3oVZ2dHUIlKvsrNYbiv561XO1",
+    "chemblId": "CHEMBL1206690",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1206690",
+    "name": "PARECOXIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 6 approved and 9 investigational indications.",
+    "synonyms": [
+     "Parecoxib",
+     "Rayzon",
+     "SC-69124",
+     "Xapit"
+    ],
+    "tradeNames": [
+     "Rayzon",
+     "Xapit"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "TZRHLKRLEZJVIJ-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCC(=O)NS(=O)(=O)c1ccc(-c2c(-c3ccccc3)noc2C)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_9HG6D7pJUqSZlvFbQLoHBPYxccM",
+    "chemblId": "CHEMBL118",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL118",
+    "name": "CELECOXIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 45 approved and 158 investigational indications.",
+    "synonyms": [
+     "Celecoxib",
+     "DFN-15",
+     "DFN15",
+     "NSC-719627",
+     "NSC-758624",
+     "SC-58635",
+     "ce",
+     "celebrex capsule",
+     "celecoxib 200mg (celebrex 200, pfizer, usa)",
+     "f14",
+     "primec",
+     "ym177"
+    ],
+    "tradeNames": [
+     "Celebra",
+     "Celebrex",
+     "Celecoxib",
+     "Celecoxib component of consensi",
+     "Celecoxib component of seglentis",
+     "Elyxyb",
+     "Onsenal"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+    "canonicalSmiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_3nhwg5sXfSU2al6DGk7TFx6jBtA",
+    "chemblId": "CHEMBL122",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL122",
+    "name": "ROFECOXIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 6 approved and 14 investigational indications.",
+    "synonyms": [
+     "M01AH02",
+     "MK-0966",
+     "MK-966",
+     "MK0966",
+     "NSC-720256",
+     "NSC-758705",
+     "Rofecoxib",
+     "TRM-201",
+     "TRM201"
+    ],
+    "tradeNames": [
+     "Vioxx"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "RZJQGNCSTQAWON-UHFFFAOYSA-N",
+    "canonicalSmiles": "CS(=O)(=O)c1ccc(C2=C(c3ccccc3)C(=O)OC2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_JaOPxr3DdgTib0gssDDo1nvbti8",
+    "chemblId": "CHEMBL296913",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL296913",
+    "name": "PARECOXIB SODIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "Parecoxib sodium",
+     "Parecoxib sodium salt",
+     "SC-69124A"
+    ],
+    "tradeNames": [
+     "Dynastat"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "HQPVVKXJNZEAFW-UHFFFAOYSA-M",
+    "canonicalSmiles": "CCC(=O)[N-]S(=O)(=O)c1ccc(-c2c(-c3ccccc3)noc2C)cc1.[Na+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

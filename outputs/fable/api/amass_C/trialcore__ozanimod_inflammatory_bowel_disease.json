@@ -1,0 +1,1236 @@
+{
+ "core": "trialcore",
+ "query": "ozanimod inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_GqahQcYs6xj59c8RGRQa7Y3CwwJ",
+    "nctId": null,
+    "registryId": "NL-OMON54627",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/54627",
+    "url": "https://onderzoekmetmensen.nl/en/trial/54627",
+    "briefTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of Oral Ozanimod as Maintenance Therapy for Moderately to Severely Active Crohn*s Disease",
+    "officialTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of Oral Ozanimod as Maintenance Therapy for Moderately to Severely Active Crohn*s Disease - Study of Ozanimod as Maintenance Therapy in patients with Crohn*s Disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-01-25",
+    "primaryCompletionDate": null,
+    "completionDate": "2023-05-25",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 11,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene International II S\u00e0rl",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene International II S\u00e0rl",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "bowel disease",
+     "immune-mediated inflammatory disease of the gastrointestinal tract"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "The possible treatments are as follows: * ozanimod: taken by mouth as a single 0.92 mg capsule (equivalent to ozanimod hydrochloride [HCl] 1 mg) once daily x 52 weeks, or * placebo: taken by mouth as a single capsule once daily x 52 weeks"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2017-004294-14-NL",
+     "NL64997.028.18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary Endpoints: - Proportion of subjects with a CDAI score of - Proportion of subjects with a SES-CD decrease from baseline of >= 50% at Week 52"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Major Secondary Endpoints: - Proportion of subjects with CDAI reduction from baseline of >= 100 points or CDAI score of - Proportion of subjects with average daily abdominal pain score average daily stool frequency frequency no worse than baseline at Week 52 - Proportion of subjects with a CDAI score corticosteroid free in the prior 12 weeks - Proportion of subjects with a CDAI score of a CDAI score - Proportion of subjects with a CDAI score of = 80% of visits between Week 8 and Week 52, inclusive, in subjects with a CDAI score - Proportion of subjects with absence of ulcers >= 0.5 cm with no segment with any ulcerated surface >= 10% at Week 52 - Histologic improvement based on differences between ozanimod and placebo in histologic disease activity scores (ie, Global Histologic Disease Activity Score [GHAS] changes (Geboes, 2000)) at Week 52 - Proportion of subjects with average daily abdominal pain score average daily stool frequency score pain and stool frequency no worse than baseline and an SES-CD decrease from baseline of >= 50% at Week 52 Additional Secondary Endpoints: - Proportion of subjects with CDAI score of 150 and SES-CD decrease from baseline of >= 50% at Week 52 - Proportion of subjects with average daily abdominal pain score stool frequency score worse than baseline and an SES-CD =2 points at Week 52 - Proportion of subjects with CDAI reduction from baseline of >= 100 points or CDAI score = 50% at Week 52 - Proportion of subjects with CDAI score decrease from baseline of >= 50% at Week 52 - Proportion of subjects with CDAI reduction from baseline of >= 70 points at Week 52 - Proportion of subjects with mucosal healing (SES-CD = 2 points) and histologic improvement by GHAS or Robarts Histologic Index (RHI) at Week 52 - Time to relapse (an increase in the CDAI score from Maintenance Day 1 of >= 100 points and a CDAI score > 220, SES-CD score >= 6 [or >= 4 if isolated ileal disease]), and exclusion of other causes of an increase in disease activity unrelated to underlying CD (eg, infections, change in medication) - Proportion of subjects with a Crohn's Disease Endoscopic Index of Severity (CDEIS) decrease from baseline of >= 50% at Week 52"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_FK8GGZPJnhPUrmBoRCBruMSYGLO",
+    "nctId": "NCT03467958",
+    "registryId": "NCT03467958",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03467958",
+    "url": "https://clinicaltrials.gov/study/NCT03467958",
+    "briefTitle": "An Extension Study of Oral Ozanimod for Moderately to Severely Active Crohn's Disease",
+    "officialTitle": "A Phase 3, Multicenter, Open-Label Extension Study of Oral Ozanimod for Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "This is an extension study to evaluate safety and efficacy of ozanimod in participants with moderately to severely active Crohn's Disease.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-08-24",
+    "primaryCompletionDate": "2024-10-31",
+    "completionDate": "2024-10-31",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 854,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Ozanimod"
+    ],
+    "interventionMeshTerms": [
+     "ozanimod"
+    ],
+    "facilityCountries": [
+     "AU",
+     "IL",
+     "ES",
+     "FR",
+     "NL",
+     "TR",
+     "KR",
+     "CO",
+     "US",
+     "GR",
+     "HU",
+     "BA",
+     "RU",
+     "GE",
+     "CN",
+     "RS",
+     "DE",
+     "CH",
+     "PL",
+     "GB",
+     "BG",
+     "IT",
+     "CA",
+     "BE",
+     "SK",
+     "CZ",
+     "RO",
+     "AR",
+     "SN",
+     "SI",
+     "UA",
+     "MX",
+     "MD",
+     "IN",
+     "PT",
+     "CL",
+     "DK",
+     "SA",
+     "IE",
+     "ZA",
+     "BY",
+     "FI",
+     "HK",
+     "AT",
+     "TW",
+     "LT",
+     "HR",
+     "LV",
+     "SE"
+    ],
+    "keywords": [
+     "Crohn Disease",
+     "Crohn's Disease",
+     "Moderately active",
+     "Oral",
+     "Ozanimod",
+     "RPC01",
+     "RPC01-3204",
+     "Severely active"
+    ],
+    "orgStudyId": "RPC01-3204",
+    "secondaryIds": [
+     "2017-004295-55",
+     "U1111-1203-8203"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Treatment Emergent Adverse Events (TEAEs)",
+     "Percentage of Participants With Clinical Remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants With Abdominal Pain (AP) and Stool Frequency (SF) Clinical Remission",
+     "Percentage of Participants With Clinical Response"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2025-09-17",
+    "whyStopped": "Business objectives have changed",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Administration of oral Ozanimod",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_38nf7OmPe3q3JlyOephZlqhQzGp",
+    "nctId": "NCT03464097",
+    "registryId": "NCT03464097",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03464097",
+    "url": "https://clinicaltrials.gov/study/NCT03464097",
+    "briefTitle": "A Placebo-Controlled Study of Oral Ozanimod as Maintenance Therapy for Moderately to Severely Active Crohn's Disease",
+    "officialTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of Oral Ozanimod as Maintenance Therapy for Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "This is a study to demonstrate the effect of oral ozanimod as maintenance therapy in participants with moderately to severely active Crohn's Disease.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-06-27",
+    "primaryCompletionDate": "2024-10-03",
+    "completionDate": "2024-10-03",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 550,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Ozanimod",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "ozanimod"
+    ],
+    "facilityCountries": [
+     "AU",
+     "IL",
+     "ES",
+     "FR",
+     "NL",
+     "TR",
+     "KR",
+     "CO",
+     "US",
+     "GR",
+     "HU",
+     "BA",
+     "RU",
+     "GE",
+     "CN",
+     "RS",
+     "DE",
+     "CH",
+     "PL",
+     "GB",
+     "BG",
+     "IT",
+     "CA",
+     "BE",
+     "SK",
+     "CZ",
+     "RO",
+     "AR",
+     "SN",
+     "SI",
+     "UA",
+     "MX",
+     "MD",
+     "IN",
+     "PT",
+     "CL",
+     "DK",
+     "SA",
+     "IE",
+     "ZA",
+     "BY",
+     "FI",
+     "HK",
+     "AT",
+     "TW",
+     "LT",
+     "HR",
+     "LV",
+     "SE"
+    ],
+    "keywords": [
+     "Crohn Disease",
+     "Crohn's Disease",
+     "Moderately active",
+     "Oral",
+     "Ozanimod",
+     "RPC01",
+     "RPC01-3203",
+     "Severely active"
+    ],
+    "orgStudyId": "RPC01-3203",
+    "secondaryIds": [
+     "2023-510426-33",
+     "U1111-1203-8002"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Who Achieve Crohn's Disease Activity Index (CDAI) Score < 150 at Week 52 as Observed",
+     "Percentage of Participants With a Simple Endoscopic Score for Crohn's Disease (SES-CD) Score Decrease From Baseline \u2265 50% Based on Observed Cases and Robarts Observed Scores"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants With Average Daily AP Score \u2264 1 Point, and Average Daily Stool Frequency Score \u2264 3 Points With AP and SF no Worse Than Baseline and SES-CD \u2264 4 Points and SES-CD Decrease \u22652 Points With no SES-CD Subscore >1 Point at Week 52",
+     "Percentage of Participants With Average Daily Abdominal Pain Score \u2264 1 Point and Average Daily Stool Frequency Score \u22643 Points With Abdominal Pain and Stool Frequency no Worse Than Baseline and SES-CD Decrease From Baseline \u2265 50% at Week 52",
+     "Percentage of Participants With Average Daily Abdominal Pain Score \u22641point and Average Daily Stool Frequency \u2264 3 Points With Abdominal Pain and Stool Frequency no Worse Than Baseline at Week 52",
+     "Percentage of Participants With CDAI Reduction From Baseline \u2265 100 Points or CDAI Score <150 and SES-CD Decrease From Baseline \u2265 50% at Week 52",
+     "Percentage of Participants With CDAI Reduction From Baseline \u2265 100 Points or CDAI Score <150 at Week 52 as Observed",
+     "Percentage of Participants With CDAI Reduction From Baseline \u2265 70 Points at Week 52 Based on Observed Cases",
+     "Percentage of Participants With CDAI Score < 150 and SES-CD Decrease From Baseline \u226550% at Week 52 Based on Observed Cases and Robarts Observed Scores",
+     "Percentage of Participants With CDAI Score < 150 at Week 52 and at \u2265 80% of Visits Between Week 8 and Week 52, Inclusive, in Participants With CDAI Score < 150 at Maintenance Day 1",
+     "Percentage of Participants With CDAI Score < 150 at Week 52 in Participants With CDAI Score <150 at Maintenance Day 1",
+     "Percentage of Participants With Mucosal Healing (SES-CD \u2264 4 Points and SES-CD Decrease \u22652 Points With no SES-CD Subscore > 1 Point) and Histologic Improvement Based on Robarts Histologic Index (RHI) at Week 52",
+     "Percentage of Participants With Simple Endoscopic Score for Crohn's Disease (SES-CD) \u2264 4 Points and SES-CD Decrease From Baseline \u2265 2points With no SES-CD Subscore > 1 Point at Week 52 Based on Observed Cases",
+     "Percentage of Participants With With CDAI Score < 150 at Week 52, While Remaining Corticosteroid Free in the 12 Weeks Prior to Week 52 Among All Participants at Maintenance Day 1",
+     "Percentage of Participants With With CDAI Score < 150 at Week 52, While Remaining Corticosteroid Free in the 12 Weeks Prior to Week 52 Among Subjects Using Corticosteroids at Maintenance Day 1",
+     "Percentage of Participants With a Crohn's Disease Endoscopic Index of Severity (CDEIS) Decrease From Baseline \u2265 50% at Week 52",
+     "Time to Relapse (an Increase in CDAI Score From Maintenance Day 1 \u2265100 Points and CDAI Score >220, SES-CD \u2265 6 [or \u22654 if Isolated Ileal Disease]), and Exclusion of Other Causes of an Increase in Disease Activity Unrelated to Underlying CD"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2025-10-09",
+    "whyStopped": "The study has terminated due to non-safety reasons; Business Objectives have changed.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ozanimod",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_5fgmZodkeOtjlULHZkMEY8zckkX",
+    "nctId": null,
+    "registryId": "EUCTR2021-002308-11-ES",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2021-002308-11",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2021-002308-11",
+    "briefTitle": "A phase 2/3, multicenter, randomized, double-blind study to evaluate the efficacy, safety, pharmacokinetics and pharmacodynamics of oral ozanimod (RPC1063) in pediatric subjects with moderately to severely active ulcerative colitis with an inadequate response to conventional therapy.",
+    "officialTitle": "A phase 2/3, multicenter, randomized, double-blind study to evaluate the efficacy, safety, pharmacokinetics and pharmacodynamics of oral ozanimod (RPC1063) in pediatric subjects with moderately to severely active ulcerative colitis with an inadequate response to conventional therapy.",
+    "briefSummary": "Main Objective: To evaluate the efficacy of ozanimod in pediatric subjects with moderately to severely active UC (3-component Mayo Score: clinical remission, Week 52)\n\nSecondary Objective: To evaluate the efficacy of ozanimod in pediatric subjects with moderately to severely active UC (3-component Mayo Score: clinical remission, Week 10)",
+    "acronym": null,
+    "phase": "PHASE2/PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-07-21",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": null,
+    "sponsorName": "Celgene International II S\u00e0rl",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene International II S\u00e0rl",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderately to Severely Active Ulcerative Colitis",
+     "Ulcerative colitis",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Ozanimod HCL",
+     "RPC1063"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "US",
+     "CA",
+     "BE",
+     "PL",
+     "ES",
+     "RU",
+     "IL",
+     "DE",
+     "NL",
+     "GB",
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "IM047-001"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Proportion of subjects who achieve clinical remission, defined as all the following: \u2022Mayo Endoscopy Subscore (MES) = 1 \u2022Rectal Bleeding Subscore (RBS) = 0 \u2022Stool Frequency Subscore (SFS) = 1, with a decrease of = 1 point from Baseline SFS",
+     "Timepoint(s) of evaluation of this end point: Week 52"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: 1/Week 10 and week 52 2/Week 10 3/Week 10 and week 52 4/Week 10 and week 52 5/Week 52 6/throughout the study 7/Week 18 and throughout the study 8/Week 10 and week 52",
+     "Secondary end point(s): 1/Proportion of subjects who achieve clinical response defined as all the following: \u2022Decrease from Baseline in the 3-component Mayo score of at least 2 points and at least 35% \u2022Decrease in RBS of at least 1 point OR absolute RBS = 1 2/Proportion of subjects who achieve clinical remission defined as all the following: \u2022MES = 1 \u2022RBS = 0 \u2022SFS = 1, with a decrease of =1 point from Baseline SFS 3/Proportion of subjects who achieve symptomatic improvement of UC, defined as all the following: \u2022RBS = 0 \u2022SFS = 1 \u2022Decrease in SFS of = 1 from Baseline 4/Proportion of subjects who achieve endoscopic improvement, defined as MES = 1 5/Proportion of subjects who achieve corticosteroid-free remission at Week 52, defined as all the following: \u2022Did not receive steroids for = 12 weeks prior to Week 52 \u2022Achieved clinical remission defined by the 3-component Mayo score 6/Secondary \u2013 Safety and Tolerability Number and proportion of subjects experiencing AEs, SAEs, AEs leading to discontinuation from treatment, and AEs of interest (AEIs) 7/Secondary - Pharmacokinetics Steady state systemic exposure of ozanimod and CC112273 8/Secondary \u2013 Pharmacodynamics Absolute and percent change from baseline in ALC"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_O6IU6I09y7sXS0Cjoy6ziMIB0R",
+    "nctId": "NCT05470985",
+    "registryId": "NCT05470985",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05470985",
+    "url": "https://clinicaltrials.gov/study/NCT05470985",
+    "briefTitle": "A Study to Evaluate the Efficacy, Safety, and Drug Levels of Oral Ozanimod in Pediatric Participants With Moderately to Severely Active Crohn's Disease With an Inadequate Response to Conventional Therapy",
+    "officialTitle": "A Phase 2/3, Multicenter, Randomized, Double-blind Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of Oral Ozanimod (RPC1063) in Pediatric Participants With Moderately to Severely Active Crohn's Disease With an Inadequate Response to Conventional Therapy",
+    "briefSummary": "The purpose of this study is to evaluate the efficacy, safety, drug levels, and drug effects of ozanimod in pediatric participants with moderately to severely active Crohn's Disease.",
+    "acronym": null,
+    "phase": "PHASE2/PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-08-22",
+    "primaryCompletionDate": "2024-09-13",
+    "completionDate": "2024-09-13",
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 5,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Bristol-Myers Squibb",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Ozanimod"
+    ],
+    "interventionMeshTerms": [
+     "ozanimod"
+    ],
+    "facilityCountries": [
+     "US",
+     "ES",
+     "FR",
+     "BE",
+     "DE",
+     "CA",
+     "AU",
+     "PL",
+     "HU"
+    ],
+    "keywords": [],
+    "orgStudyId": "IM047-023",
+    "secondaryIds": [
+     "2021-005019-30"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Achieving Simple Endoscopic Score for Crohn's Disease (SES-CD) \u2264 2 or SES-CD \u2264 4 Points With no SES-CD Subscore > 1 Point at Week 64",
+     "Percentage of Participants Who Achieve Pediatric Crohn's Disease Activity Index (PCDAI) Score < 10 at Week 64"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Absolute Lymphocyte Count at Week 12 Based on Data as Observed",
+     "Absolute Lymphocyte Count at Week 64",
+     "Change From Baseline in Abdominal Pain (AP) Score at Week 64",
+     "Change From Baseline in Stool Frequency (SF) Score at Week 64",
+     "Number of Participants With Adverse Events",
+     "Percentage of Adolescents Who Achieve Crohn's Disease Activity Index (CDAI) Reduction From Baseline of \u2265 100 Points or CDAI Score < 150 at Week 12 Based on Data as Observed",
+     "Percentage of Adolescents Who Achieve Crohn's Disease Activity Index (CDAI) Reduction From Baseline of \u2265 100 Points or CDAI Score < 150 at Week 64",
+     "Percentage of Adolescents Who Achieve Crohn's Disease Activity Index (CDAI) Score < 150 at Week 12 Based on Data as Observed",
+     "Percentage of Adolescents Who Achieve Crohn's Disease Activity Index (CDAI) Score < 150 at Week 64",
+     "Percentage of Adolescents Who Achieve a Pediatric Crohn's Disease Activity Index (PCDAI) Score < 10 at Week 64 While Remaining Corticosteroid Free in the Prior 12 Weeks",
+     "Percentage of Adolescents Who Achieve an Average Daily Abdominal Pain Score \u2264 1 Point and an Average Daily Stool Frequency \u2264 3 Points With Abdominal Pain and Stool Frequency no Worse Than Baseline at Week 12 Based on Data as Observed",
+     "Percentage of Adolescents Who Achieve an Average Daily Abdominal Pain Score \u2264 1 Point and an Average Daily Stool Frequency \u2264 3 Points With Abdominal Pain and Stool Frequency no Worse Than Baseline at Week 64",
+     "Percentage of Participants Achieving Simple Endoscopic Score for Crohn's Disease (SES-CD) \u2264 2 or SES-CD \u2264 4 Points With no SES-CD Subscore > 1 Point at Week 12 Based on Data as Observed",
+     "Percentage of Participants Who Achieve Pediatric Crohn's Disease Activity Index (PCDAI) < 10 at Week 12 Based on Data as Observed",
+     "Percentage of Participants Who Achieve Reduction in Pediatric Crohn's Disease Activity Index (PCDAI) Score \u2265 12.5 and a Total PCDAI Score of < 30 Points at Week 12 Based on Data as Observed",
+     "Percentage of Participants Who Achieve Reduction in Pediatric Crohn's Disease Activity Index (PCDAI) Score \u2265 12.5 and a Total PCDAI Score of < 30 Points at Week 64",
+     "Percentage of Participants Who Achieve Simple Endoscopic Score for Crohn's Disease (SES-CD) Decrease From Baseline of \u2265 50% (ER-50) at Week 12 Based on Data as Observed",
+     "Percentage of Participants Who Achieve Simple Endoscopic Score for Crohn's Disease (SES-CD) Decrease From Baseline of \u2265 50% (ER-50) at Week 64",
+     "Percentage of Participants Who Achieve a Crohn's Disease Activity Index (CDAI) Score < 150 at Week 64 While Remaining Corticosteroid Free in the Prior 12 Weeks",
+     "Percentage of Participants Who Achieve a Pediatric Crohn's Disease Activity Index (PCDAI) Score < 10 at Week 64 While Remaining Corticosteroid Free in the Prior 12 Weeks",
+     "Steady State Systemic Exposures of Ozanimod at Week 20 and Throughout the Study"
+    ],
+    "minAgeYears": 2,
+    "maxAgeYears": 17,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2025-04-22",
+    "whyStopped": "Study was terminated due to business reasons.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ozanimod Dose Level 1",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ozanimod Dose Level 2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Ksg9uM4doKpTfd9IHkVQeAOlPCA",
+    "nctId": "NCT03440372",
+    "registryId": "NCT03440372",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03440372",
+    "url": "https://clinicaltrials.gov/study/NCT03440372",
+    "briefTitle": "Induction Study #1 of Oral Ozanimod as Induction Therapy for Moderately to Severely Active Crohn's Disease",
+    "officialTitle": "Induction Study #1 - A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of Oral Ozanimod as Induction Therapy for Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "This is a study to explore the effect of oral ozanimod as an induction treatment for participants with moderately to severely active Crohn's Disease.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-02-27",
+    "primaryCompletionDate": "2024-10-01",
+    "completionDate": "2024-10-01",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 625,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Ozanimod",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "ozanimod"
+    ],
+    "facilityCountries": [
+     "AU",
+     "ES",
+     "FR",
+     "TR",
+     "KR",
+     "US",
+     "BA",
+     "IL",
+     "RS",
+     "DE",
+     "CH",
+     "PL",
+     "GB",
+     "BG",
+     "IT",
+     "BE",
+     "CA",
+     "CZ",
+     "RO",
+     "AR",
+     "UA",
+     "MX",
+     "MD",
+     "RU",
+     "IN",
+     "CL",
+     "DK",
+     "SA",
+     "IE",
+     "BY",
+     "HR",
+     "TW",
+     "LV",
+     "GE",
+     "FI"
+    ],
+    "keywords": [
+     "Crohn Disease",
+     "Crohn's Disease",
+     "Moderately active",
+     "Oral",
+     "Ozanimod",
+     "RPC01",
+     "RPC01-3201",
+     "Severely active"
+    ],
+    "orgStudyId": "RPC01-3201",
+    "secondaryIds": [
+     "2017-004292-31",
+     "U1111-1203-7225"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percent of Participants With a Crohn's Disease Activity Index (CDAI) Score < 150 at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Histologic Improvement Based on Differences Between Ozanimod and Placebo in Histologic Disease Activity Scores (ie, Global Histologic Activity Score (GHAS) Changes) at Week 12",
+     "Percent of Participants With Absence of Ulcers \u2265 0.5 cm With No Segment With Any Ulcerated Surface \u2265 10% at Week 12",
+     "Percent of Participants With Average Daily Abdominal Pain Score \u2264 1 Point, and Average Daily Stool Frequency Score \u2264 3 Points With Abdominal Pain and Stool Frequency no Worse Than Baseline at Week 12",
+     "Percent of Participants With Crohn's Disease Activity Index (CDAI) Reduction From Baseline of \u2265 100 Points or CDAI Score < 150 and Simple Endoscopic Score for Crohn's Disease (SES-CD) Decrease From Baseline of \u2265 50% at Week 12",
+     "Percent of Participants With Crohn's Disease Activity Index (CDAI) Reduction From Baseline of \u2265 100 Points or CDAI Score < 150 at Week 12",
+     "Percent of Participants With Crohn's Disease Activity Index (CDAI) Reduction From Baseline of \u2265 70 Points at Week 12",
+     "Percent of Participants With Crohn's Disease Activity Index (CDAI) Score < 150 at Week 12 and Simple Endoscopic Score for Crohn's Disease (SES-CD) Decrease From Baseline of \u2265 50% at Week 12",
+     "Percent of Participants With a Crohn's Disease Endoscopic Index of Severity (CDEIS) Decrease From Baseline of \u2265 50% at Week 12",
+     "Percent of Participants With a Simple Endoscopic Score for Crohn's Disease (SES-CD) Score Decrease From Baseline of \u2265 50% at Week 12",
+     "Percent of Participants With an Average Daily Abdominal Pain Score \u2264 1 Point, and Average Daily Stool Frequency Score \u2264 3 Points With Abdominal Pain and Stool Frequency Score no Worse Than Baseline and an SES-CD Decrease From Baseline of \u2265 50% at Week 12",
+     "Percent of Participants With an Average Daily Abdominal Pain Score \u2264 1 Point, and Average Daily Stool Frequency Score \u2264 3 Points With Abdominal Pain and Stool Frequency no Worse Than Baseline and an SES-CD \u2264 4 Points and Decrease \u2265 2 Points at Week 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2025-11-04",
+    "whyStopped": "Business objectives have changed.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Administration of oral Ozanimod",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Administration of Placebo",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Ev21ygq6j0s4IEODCLHnPnSlF1u",
+    "nctId": "NCT03440385",
+    "registryId": "NCT03440385",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03440385",
+    "url": "https://clinicaltrials.gov/study/NCT03440385",
+    "briefTitle": "Induction Study #2 of Oral Ozanimod as Induction Therapy for Moderately to Severely Active Crohn's Disease",
+    "officialTitle": "Induction Study #2 - A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of Oral Ozanimod as Induction Therapy for Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "This is a study to explore the effect of oral ozanimod as an induction treatment for participants with moderately to severely active Crohn's Disease.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-03-07",
+    "primaryCompletionDate": "2023-11-21",
+    "completionDate": "2023-11-21",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 606,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Ozanimod",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "ozanimod"
+    ],
+    "facilityCountries": [
+     "IL",
+     "NL",
+     "TR",
+     "CO",
+     "GR",
+     "US",
+     "HU",
+     "FR",
+     "ES",
+     "RU",
+     "GE",
+     "AU",
+     "CN",
+     "RS",
+     "DE",
+     "CA",
+     "SK",
+     "KR",
+     "SN",
+     "SI",
+     "UA",
+     "PT",
+     "PL",
+     "ZA",
+     "FI",
+     "HK",
+     "AT",
+     "TW",
+     "LT",
+     "BG",
+     "SE"
+    ],
+    "keywords": [
+     "Crohn Disease",
+     "Crohn's Disease",
+     "Moderately active",
+     "Oral",
+     "Ozanimod",
+     "RPC01",
+     "RPC01-3202",
+     "Severely active"
+    ],
+    "orgStudyId": "RPC01-3202",
+    "secondaryIds": [
+     "2017-004293-33",
+     "U1111-1203-7949"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Crohn's Disease Activity Index (CDAI) Score < 150"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants With Abdominal Pain (AP) and Stool Frequency (SF) Clinical Remission and an Endoscopic (50%) Response",
+     "Percentage of Participants With Abdominal Pain and Stool Frequency Clinical Remission and a Simple Endoscopic Score for Crohn's Disease (SES-CD) Score <= 4 Points and Decrease >= 2 Points",
+     "Percentage of Participants With Abdominal Pain and Stool Frequency Clinical Remission",
+     "Percentage of Participants With Absence of Ulcers \u2265 0.5 cm With no Segment With Any Ulcerated Surface \u226510%",
+     "Percentage of Participants With CDAI Reduction From Baseline of >=70 Points",
+     "Percentage of Participants With Crohn's Disease Activity Index (CDAI) Score < 150 and Simple Endoscopic Score for Crohn's Disease (SES-CD) Score Decrease From Baseline of \u2265 50%",
+     "Percentage of Participants With Crohn's Disease Activity Index (CDAI) Score Reduction From Baseline of \u2265 100 Points or CDAI Score < 150 and SES-CD Decrease From Baseline of \u2265 50%",
+     "Percentage of Participants With Global Histologic Activity Score (GHAS) Remission",
+     "Percentage of Participants With Reduction From Baseline in the Crohn's Disease Activity Index (CDAI) Score of >= 100 Points or a Total CDAI Score < 150",
+     "Percentage of Participants With Robarts Histologic Index (RHI) Mucosal Healing at Week 12",
+     "Percentage of Participants With a Crohn's Disease Endoscopic Index of Severity (CDEIS) Decrease From Baseline of \u2265 50%",
+     "Percentage of Participants With a Simple Endoscopic Score for Crohn's Disease (SES-CD) Score Decrease From Baseline of \u2265 50%"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2024-12-05",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Administration of oral Ozanimod",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Administration of Placebo",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_H2iSqWLwu7jpriyH0LIjZXtNKRh",
+    "nctId": "NCT05076175",
+    "registryId": "NCT05076175",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05076175",
+    "url": "https://clinicaltrials.gov/study/NCT05076175",
+    "briefTitle": "A Study Investigating Oral Ozanimod (RPC1063) in Pediatric Participants With Moderate to Severe Active Ulcerative Colitis",
+    "officialTitle": "A Phase 2/3, Multicenter, Randomized, Double-Blind Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of Oral Ozanimod (RPC1063) in Pediatric Subjects With Moderately to Severely Active Ulcerative Colitis With an Inadequate Response to Conventional Therapy",
+    "briefSummary": "The purpose of this study is to evaluate the effectiveness and safety of ozanimod (RPC1063) in achieving and maintaining clinical remission. Ozanimod will be administered orally to pediatric participants with moderate to severe active ulcerative colitis (UC) who have had an inadequate response to conventional therapy.",
+    "acronym": null,
+    "phase": "PHASE2/PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-05-30",
+    "primaryCompletionDate": "2032-07-12",
+    "completionDate": "2032-07-12",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Bristol-Myers Squibb",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Ozanimod"
+    ],
+    "interventionMeshTerms": [
+     "ozanimod"
+    ],
+    "facilityCountries": [
+     "US",
+     "ES",
+     "GB",
+     "FR",
+     "BE",
+     "JP",
+     "AU",
+     "DE",
+     "PL",
+     "IL",
+     "CA",
+     "RU",
+     "PR"
+    ],
+    "keywords": [
+     "Ozanimod",
+     "Pediatric",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "IM047-001",
+    "secondaryIds": [
+     "2023-509248-86"
+    ],
+    "primaryOutcomeMeasures": [
+     "Proportion of participants who achieve clinical remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Absolute change from baseline in Absolute Lymphocyte Count (ALC)",
+     "Incidence of AEs leading to discontinuation from treatment",
+     "Incidence of AEs of special interest (AESIs)",
+     "Incidence of Adverse Events (AEs)",
+     "Incidence of Serious Adverse Events",
+     "Percent change from baseline in ALC",
+     "Proportion of participants who achieve clinical remission",
+     "Proportion of participants who achieve clinical response",
+     "Proportion of participants who achieve clinical response",
+     "Proportion of participants who achieve corticosteroid free remission",
+     "Proportion of participants who achieve endoscopic improvement",
+     "Proportion of participants who achieve symptomatic remission",
+     "Steady state systemic exposure of ozanimod and CC112273",
+     "Time to achievement of symptomatic remission"
+    ],
+    "minAgeYears": 2,
+    "maxAgeYears": 17,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ozanimod High Dose",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ozanimod Low Dose",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_2UYqmnFxnAznMQHKR9q1F91hrjt",
+    "nctId": null,
+    "registryId": "NL-OMON46657",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "url": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "briefTitle": "Inflammatory Bowel Disease Tracker",
+    "officialTitle": "Inflammatory Bowel Disease Tracker - IBD Tracker",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-06-19",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_RVmFfHd1TUgCVoAkWlrg62I7tlK",
+      "name": "Massachusetts Institute of Technology",
+      "rorId": "042nb2s44",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease - Crohn's disease or ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62559.042.18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Changes in the gut microbiome, metabolome (in stool, in blood, and in urine), and physiological biomarkers in correlation with patients* health or disease state over the 12-month study period. At the end of the 12-month study period, in all patients, we will have profiled numerous biomarkers, as well as tracked their general well-being and disease activity using the clinical disease activity scores (the Simple Clinical Colitis Activity Index for ulcerative colitis, or the Harvey Bradshaw Index for Crohn*s Disease)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

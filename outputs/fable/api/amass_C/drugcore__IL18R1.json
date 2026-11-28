@@ -1,0 +1,84 @@
+{
+ "core": "drugcore",
+ "query": "IL18R1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_Ct3snw9sSWZZCGUx9vKHBG6hxw8",
+    "chemblId": "CHEMBL2108034",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108034",
+    "name": "IBOCTADEKIN",
+    "description": "Protein drug with a maximum clinical stage of Approval (across all indications), with 9 investigational indications.",
+    "synonyms": [
+     "Iboctadekin",
+     "Iboctadekina",
+     "Iboctadekine",
+     "Ifn-gamma-inducing factor",
+     "Il-1 gamma",
+     "Il-18",
+     "Interferon gamma-inducing factor",
+     "Interleukin-1 gamma",
+     "Interleukin-18",
+     "SB-485232",
+     "recombinant human interleukin-18",
+     "rhil-18"
+    ],
+    "tradeNames": [],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "IL18 Receptor agonist",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115607",
+        "symbol": "IL18RAP",
+        "name": "interleukin 18 receptor accessory protein",
+        "synonyms": [
+         "AcPL",
+         "CD218b",
+         "IL-18 receptor accessory protein",
+         "IL-18RAcP",
+         "IL-1RAcPL",
+         "IL-1R-7",
+         "IL-1R7",
+         "IL-18R-beta",
+         "IL-18Rbeta",
+         "IL1R7",
+         "ACPL",
+         "CDw218b",
+         "IL18RB"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000115604",
+        "symbol": "IL18R1",
+        "name": "interleukin 18 receptor 1",
+        "synonyms": [
+         "IL-18R",
+         "IL1RRP",
+         "IL-1Rrp",
+         "CD218a",
+         "IL-18R-1",
+         "IL-18R1",
+         "IL1R-rp",
+         "IL-18R-alpha",
+         "IL-18Ralpha",
+         "CDw218a",
+         "IL18RA",
+         "IL18Ralpha2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

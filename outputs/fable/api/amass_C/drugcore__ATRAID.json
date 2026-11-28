@@ -1,0 +1,7 @@
+{
+ "core": "drugcore",
+ "query": "ATRAID",
+ "response": {
+  "data": []
+ }
+}
