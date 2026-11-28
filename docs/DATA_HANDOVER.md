@@ -234,6 +234,47 @@ Independent replication worth noting: **inflammatory fibroblasts are 2 cells in
 healthy tissue here, 20 in Smillie.** Two cohorts, same conclusion — the IAF is
 created by disease, not expanded from a resting pool.
 
+### IBD TaMMA 2021 — bulk UC biopsies, many cohorts
+
+`tamma_2021/tamma_gut_bulk.h5ad` · 85 MB · **1,113 samples × 55,477 genes**
+sha256 `9296aade634c01b3c029ce2ca03eb6d9235daeaccda89f7b16c2c6eb260b8e97`
+
+Massimino et al., *Nat Comput Sci* 2021;1:511-515, doi:10.1038/s43588-021-00114-y.
+Rebuild with `python src/data_build/tamma_uc.py` (fetches 1.6 GB, about 4 minutes).
+
+**This is bulk RNA-seq, not single-cell.** Rows are biopsies. It has no cell
+types, so it cannot say anything about fibroblasts or macrophages specifically.
+What it adds is numbers: 652 UC and 461 control gut biopsies from 16 studies,
+against 18 UC donors in Smillie.
+
+- `group` `UC` / `Control`; `tissue` `Colon` / `Rectum` / `Ileum`; `study` is the GEO series
+- `.var` index is gene symbols from an old annotation (`KIAA1462`, `RP11-…`).
+  Join on `.var['ensembl_id']`, which is present for 55,259 genes
+- Companion files: `tamma_gut_samples.tsv`, `tamma_uc_vs_control_meta.tsv`
+- Score channel: `outputs/scores/uc_bulk_de.parquet`, 26,961 genes, signed
+  (positive = higher in UC colon/rectum)
+
+**Four things that will silently break your analysis**
+
+1. **`.X` is not raw counts.** It is STAR counts after ComBat (batch = study,
+   covariate = tissue), scaled per sample, with a floor near 1 and no zeros.
+   ComBat was run on raw counts, so in UC-heavy studies many control values went
+   negative and were clipped to the floor. Order within a study is preserved;
+   fold changes are not. Use rank-based tests.
+2. **Compare within a study only.** ComBat was run without disease as a
+   covariate and three studies have UC but no controls. Only four colon/rectum
+   strata have both arms: GSE109142 and GSE117993 (rectum), GSE165512 and
+   GSE83687 (colon). `in_within_study_contrast` marks the 582 samples used.
+3. **The same biopsies appear in several GEO series.** 109 ileal controls from
+   the RISK cohort are duplicates across GSE57945, GSE62207, GSE93624 and
+   GSE101794. Filter on `keep_dedup`.
+4. **85 samples in the contrast strata are integer-valued and on a different
+   scale** from their batch-mates, 74 of them in UC arms. They are flagged
+   `integer_valued` and excluded from the contrast.
+
+Ileum is kept but UC does not involve the ileum, so the ileal contrast is
+reported as separate `ileum_*` columns and stays out of the score.
+
 ### How to use these — and how not to
 
 **Do:**

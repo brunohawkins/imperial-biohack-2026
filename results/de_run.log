@@ -1,0 +1,29 @@
+done Fibroblasts | CD_inflamed_vs_Healthy | full | case=48 ctrl=104 | sig(padj<.05)=941 | 115s
+done Fibroblasts | CD_inflamed_vs_Healthy | Discovery | case=22 ctrl=50 | sig(padj<.05)=180 | 156s
+done Fibroblasts | CD_inflamed_vs_Healthy | Replication | case=26 ctrl=54 | sig(padj<.05)=259 | 192s
+done Fibroblasts | CD_uninflamed_vs_Healthy | full | case=35 ctrl=104 | sig(padj<.05)=1 | 231s
+done Macrophages CD163-hi | CD_inflamed_vs_Healthy | full | case=57 ctrl=148 | sig(padj<.05)=3128 | 264s
+done Macrophages CD163-hi | CD_inflamed_vs_Healthy | Discovery | case=25 ctrl=72 | sig(padj<.05)=1260 | 286s
+done Macrophages CD163-hi | CD_inflamed_vs_Healthy | Replication | case=32 ctrl=76 | sig(padj<.05)=1325 | 310s
+done Macrophages CD163-hi | CD_uninflamed_vs_Healthy | full | case=41 ctrl=148 | sig(padj<.05)=224 | 348s
+done Macrophages CD163-lo | CD_inflamed_vs_Healthy | full | case=60 ctrl=177 | sig(padj<.05)=651 | 363s
+done Macrophages CD163-lo | CD_inflamed_vs_Healthy | Discovery | case=25 ctrl=90 | sig(padj<.05)=183 | 376s
+done Macrophages CD163-lo | CD_inflamed_vs_Healthy | Replication | case=35 ctrl=87 | sig(padj<.05)=178 | 390s
+done Macrophages CD163-lo | CD_uninflamed_vs_Healthy | full | case=45 ctrl=177 | sig(padj<.05)=1 | 403s
+done Monocytes S100A8/9+ | CD_inflamed_vs_Healthy | full | case=43 ctrl=9 | sig(padj<.05)=30 | 414s
+done Monocytes S100A8/9+ | CD_inflamed_vs_Healthy | Discovery | case=20 ctrl=3 | sig(padj<.05)=4 | 423s
+done Monocytes S100A8/9+ | CD_inflamed_vs_Healthy | Replication | case=23 ctrl=6 | sig(padj<.05)=75 | 435s
+done Monocytes S100A8/9+ | CD_uninflamed_vs_Healthy | full | case=13 ctrl=9 | sig(padj<.05)=0 | 443s
+done Macrophages CCL3/4+ CXCL9/10+ | CD_inflamed_vs_Healthy | full | case=26 ctrl=6 | sig(padj<.05)=86 | 464s
+SKIP Macrophages CCL3/4+ CXCL9/10+ | CD_inflamed_vs_Healthy | Discovery | case=12 ctrl=2
+done Macrophages CCL3/4+ CXCL9/10+ | CD_inflamed_vs_Healthy | Replication | case=14 ctrl=4 | sig(padj<.05)=44 | 481s
+done Macrophages CCL3/4+ CXCL9/10+ | CD_uninflamed_vs_Healthy | full | case=5 ctrl=6 | sig(padj<.05)=1 | 492s
+done Macrophages ITGA4+ | CD_inflamed_vs_Healthy | full | case=60 ctrl=93 | sig(padj<.05)=1412 | 524s
+done Macrophages ITGA4+ | CD_inflamed_vs_Healthy | Discovery | case=26 ctrl=43 | sig(padj<.05)=247 | 548s
+done Macrophages ITGA4+ | CD_inflamed_vs_Healthy | Replication | case=34 ctrl=50 | sig(padj<.05)=325 | 577s
+done Macrophages ITGA4+ | CD_uninflamed_vs_Healthy | full | case=42 ctrl=93 | sig(padj<.05)=19 | 600s
+done Monocytes SOD2+ | CD_inflamed_vs_Healthy | full | case=19 ctrl=4 | sig(padj<.05)=9 | 606s
+SKIP Monocytes SOD2+ | CD_inflamed_vs_Healthy | Discovery | case=6 ctrl=2
+SKIP Monocytes SOD2+ | CD_inflamed_vs_Healthy | Replication | case=13 ctrl=2
+done Monocytes SOD2+ | CD_uninflamed_vs_Healthy | full | case=5 ctrl=4 | sig(padj<.05)=0 | 609s
+ALL DONE (232915, 12)

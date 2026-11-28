@@ -4,12 +4,16 @@
 # Single-cell
 scanpy
 anndata
+h5py
+scipy
+pydeseq2     # donor pseudobulk DE (tested 0.5.4)
 
 # Data
 numpy
 pandas
 pyarrow      # scoring channels are written as parquet
 requests
+openpyxl     # reads the supplementary xlsx tables
 tqdm
 
 # Plots / notebooks

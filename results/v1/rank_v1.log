@@ -1,0 +1,24 @@
+Amass trial targets: 87 genes
+ambient-flagged genes: 957
+
+== benchmark (gold-set hits; sizes: {'PINNACLE136': 136, 'OT_tier12': 47, 'curated34': 34, 'krzak45': 45, 'coloc_pph4_08': 363} )
+              PINNACLE136@25  PINNACLE136@100  OT_tier12@25  OT_tier12@100  curated34@25  curated34@100  krzak45@25  krzak45@100  coloc_pph4_08@25  coloc_pph4_08@100  PINNACLE_neg@100  n_axes
+ranking                                                                                                                                                                                        
+DE_baseline                2                3             1              2             1              2           1            1                 0                  2                15       5
+v1_data_only               0                3             0              2             0              2           0            1                 0                  1                16       4
+composite_v0               6               15             5             15             4             11           9           18                 3                 17                 3      12
+teammate_v0               19               37            19             35            14             19           7           14                10                 66                 0      11
+v1                        21               34            24             32            19             28           4           17                 3                 11                 4      13
+
+tier counts in top 100: {1: 26, 2: 59, 3: 15}
+axis counts: {'other': 49, 'IL23_Th17': 6, 'integrin': 5, 'chemokine': 5, 'treg_tcell': 5, 'gp130_IL6_OSM': 5, 'IL1': 5, 'JAK_STAT': 4, 'innate': 4, 'TNF': 3, 'S1P': 3, 'fibrosis': 3, 'eicosanoid': 2, 'epigenetic': 1}
+
+== v1 top 100
+tier 1: ITGA4, JAK2, IL12B, TYK2, TNFSF15, JAK3, IL23R, PDE4B, TNF, ITGB1, PDE4D, IL23A, ITGB7, ALOX5, PPARG, NR3C1, S1PR4, S1PR1, SMAD7, JAK1, PPAT, S1PR5, IL12A, MADCAM1, NCBP1, CCR9
+tier 2a: IL2RA, CD40, OSMR, CSF2RB, IL7R, CXCR2, PRKCB, ICAM1, CD80, CXCR1, CXCL1, STAT3, PELI1, IL10RA, CXCL8, IL6ST, RIPK2, MAP3K8, IL6R, IL36R, IL1B, FFAR2, VDR, PDE4A, MMP9, RIPK1, CXCL10, PTAFR, OSM, IL6, EGLN1, TNFRSF4, TREM1, IL1A, CSF2RA, TNFSF8, IL4R, SELPLG, CD86, NLRP3
+tier 2b: IL10, PTPN22, NOD2, FCGR2A, NFKBIA, IFIH1, FOSL2, SMAD3, TAGAP, TNFAIP3, PDGFB, GPR65, GALC, FOS, IL18RAP, PRDM1, PLAU, RUNX3, GPR35
+tier 3: INHBA, HBEGF, EREG, CCL3, C5AR1, CR1, CXCR4, PIK3CD, FPR1, EPHB1, IL2RG, TGFA, CCL4, NAMPT, DYSF
+
+activate-not-inhibit in list: IL2RA, IL10RA, IL10, NOD2, TNFAIP3
+
+key gene ranks: {'NOD2': 69, 'ATG16L1': None, 'CARD9': None, 'IRGM': None, 'OSM': 55, 'OSMR': 29, 'TREM1': 59, 'IL1B': 47, 'STAT1': None, 'CXCL9': None, 'SPP1': None, 'IL1RL2': None, 'TNFRSF25': None, 'IL6': 56, 'NLRP3': 66, 'GPR84': None, 'CXCL10': 53, 'FFAR2': 48, 'IL22': None, 'TGFBR1': None, 'IL13': None, 'IMPDH2': None, 'PTGS2': None}
