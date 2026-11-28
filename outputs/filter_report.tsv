@@ -1,0 +1,11 @@
+rule	what_it_removes	n_dropped	examples
+mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target	13	MT-ATP6, MT-ATP8, MT-CO1, MT-CO2, MT-CO3
+ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance	98	MRPL1, MRPL12, MRPL14, MRPL20, MRPL23
+abundant_lncrna	ubiquitous lncRNAs (MALAT1, NEAT1, XIST)	3	MALAT1, NEAT1, XIST
+heat_shock	heat-shock genes (HSP): tissue-dissociation stress response	15	HSP90AA1, HSP90AB1, HSP90B1, HSPA13, HSPA1A
+histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance	19	H1F0, H1FX, H2AFJ, H2AFV, H2AFX
+ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target	31	IGHA1, IGHA2, IGHG1, IGHG2, IGHG3
+ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)	49	AC002066.1, AC016831.7, ENSG00000188897, ENSG00000225421, ENSG00000227598
+duplicate_twin	'-1' duplicate of a symbol that is already present	0	
+TOTAL DROPPED	of 6497 genes	228	
+KEPT		6269	

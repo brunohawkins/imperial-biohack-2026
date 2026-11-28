@@ -35,7 +35,15 @@ def test_runs_end_to_end_offline(smoke):
 def test_never_writes_into_the_real_scores_directory(smoke):
     assert smoke["real_scores_untouched"]
     assert paths.SMOKE_DIR != paths.OUTPUT_DIR and paths.SCORES_DIR not in paths.SMOKE_DIR.parents
-    assert run_all.main.__defaults__[0] == paths.SMOKE_DIR
+    assert run_all.default_out_dir() == paths.SMOKE_DIR
+
+
+def test_real_outputs_directory_is_used_only_when_no_fixture_is_involved(monkeypatch, tmp_path):
+    real = {name: tmp_path / f"{name}.h5ad" for name in paths.ATLAS_PATHS}
+    monkeypatch.setattr(run_all, "ATLAS_PATHS", real)
+    assert run_all.default_out_dir() == paths.OUTPUT_DIR
+    monkeypatch.setattr(run_all, "ATLAS_PATHS", {**real, "smillie": paths.ATLAS_PATHS["smillie"]})
+    assert run_all.default_out_dir() == paths.SMOKE_DIR  # one synthetic atlas is enough to keep it out of outputs/
 
 
 def test_writes_at_least_three_contract_channels(smoke):

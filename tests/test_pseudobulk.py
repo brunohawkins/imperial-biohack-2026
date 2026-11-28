@@ -92,3 +92,14 @@ def test_library_size_normalisation_is_a_separate_step():
     np.testing.assert_allclose(normalise(counts), np.log2(cpm + 1))
     with pytest.raises(ValueError, match="zero total counts"):
         normalise(pd.DataFrame({"a": [0], "b": [0]}, index=["empty"]))
+
+
+def test_totals_beyond_float32_precision_are_summed_exactly():
+    # the real atlases store counts as float32; a pseudobulk total above 2**24 is not representable there
+    big = np.full((3, 2), 9_000_001, dtype=np.float32)
+    adata = ad.AnnData(X=sp.csr_matrix(big), obs=pd.DataFrame({"donor": ["d1"] * 3}, index=["c1", "c2", "c3"]))
+    assert float(big.sum(dtype=np.float32)) != 54_000_006  # float32 arithmetic gets this wrong ...
+    counts, samples = pseudobulk(adata, ("donor",), min_cells=1)
+    assert counts.to_numpy().tolist() == [[27_000_003, 27_000_003]] and samples["n_cells"].tolist() == [
+        3
+    ]  # ... int64 does not

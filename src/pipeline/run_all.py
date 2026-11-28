@@ -28,7 +28,7 @@ from pipeline.fuse import fuse
 from pipeline.genefilter import FilterReport, filter_genes, filter_report
 from pipeline.geneids import harmonise, to_ensembl, to_symbol
 from pipeline.mechanisms import coverage, coverage_summary, coverage_table
-from pipeline.paths import ATLAS_PATHS, FIXTURE_DIR, SMOKE_DIR
+from pipeline.paths import ATLAS_PATHS, FIXTURE_DIR, OUTPUT_DIR, SMOKE_DIR
 from pipeline.provenance import explain, load_evidence, provenance, write_provenance
 from pipeline.pseudobulk import DEFAULT_GROUP_KEYS, Pseudobulk, pseudobulk
 from pipeline.replication import Contrast, check_replication, differential_expression
@@ -74,14 +74,21 @@ def ranked_candidates(channels: dict[str, pd.DataFrame]) -> tuple[pd.DataFrame, 
     return kept.assign(rank=np.arange(1, len(kept) + 1)).reset_index(drop=True), report
 
 
-def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int = 100, n_boot: int = 1000) -> int:
+def default_out_dir() -> Path:
+    """Return ``outputs/`` only when every atlas path is a real file; fixture-derived runs go to ``outputs/smoke/``."""
+    return SMOKE_DIR if any(path.parent == FIXTURE_DIR for path in ATLAS_PATHS.values()) else OUTPUT_DIR
+
+
+def main(out_dir: Path | None = None, fixture_dir: Path = FIXTURE_DIR, n_null: int = 100, n_boot: int = 1000) -> int:
     """Run the whole scaffold end to end; returns 0 on success."""
-    out_dir, scores_dir = Path(out_dir), Path(out_dir) / "scores"
+    out_dir = default_out_dir() if out_dir is None else Path(out_dir)
+    scores_dir = out_dir / "scores"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     log.info("== 1. fixtures")
-    built = build_fixtures(fixture_dir)
+    built = build_fixtures(fixture_dir) if any(path.parent == FIXTURE_DIR for path in ATLAS_PATHS.values()) else {}
     paths = {name: (built[name] if path.parent == FIXTURE_DIR else path) for name, path in ATLAS_PATHS.items()}
+    log.info("atlases: %s -> writing to %s", {name: str(path) for name, path in paths.items()}, out_dir)
     atlases = harmonise({name: ad.read_h5ad(path) for name, path in paths.items()})
     expect(len(atlases.intersections) == 3, "harmonise: expected three pairwise intersections")
 

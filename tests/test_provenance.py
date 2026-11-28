@@ -2,7 +2,16 @@ import pandas as pd
 import pytest
 
 from pipeline import evidence as ev
-from pipeline.provenance import NEEDS_ACTIVATION, direction_of, explain, load_evidence, provenance, write_provenance
+from pipeline.provenance import (
+    NEEDS_ACTIVATION,
+    describe_candidate,
+    direction_of,
+    explain,
+    load_evidence,
+    main,
+    provenance,
+    write_provenance,
+)
 
 LOSS_OF_FUNCTION = ["IL10", "IL10RA", "IL10RB", "NOD2", "XIAP", "TNFAIP3"]
 GENES = ["TNFSF15", "ITGA4", "JAK2", "OSMR", *LOSS_OF_FUNCTION, "OR4F5"]
@@ -145,3 +154,42 @@ def test_explain_reads_the_scores_directory_by_default(gene_evidence, tmp_path, 
     monkeypatch.setattr("pipeline.provenance.ev.load_dge", lambda **kwargs: dge)  # skip re-reading the workbook
     text = explain("NOD2", scores_dir=tmp_path)
     assert text.startswith("NOD2 (ENSG00000167207)") and "genetics" in text and "ACTIVATE" in text
+
+
+def test_one_command_describes_any_candidate_list(tmp_path, dge, monkeypatch, capsys):
+    monkeypatch.setattr("pipeline.evidence.load_dge", lambda **kwargs: dge)  # the workbook is already in memory
+    scores = tmp_path / "scores"
+    assert ev.main(["--out-dir", str(scores)]) == 0
+    assert sorted(p.stem for p in scores.glob("*.parquet")) == [
+        "clinical_precedence",
+        "genetics",
+        "pinnacle",
+        "replicability",
+    ]
+    candidate = tmp_path / "candidate.csv"
+    pd.DataFrame({"rank": range(1, 13), "gene_symbol": [*GENES, "NOTAGENE"]}).to_csv(candidate, index=False)
+    out = tmp_path / "out"
+    assert main([str(candidate), "--scores-dir", str(scores), "--out-dir", str(out)]) == 0
+    printed = capsys.readouterr().out
+    assert "mechanisms 7/24 (core 7/17) from 10 of 11 genes" in printed and "genes scored by any channel" in printed
+    assert "need ACTIVATION, not inhibition: ['IL10', 'IL10RA', 'IL10RB', 'NOD2', 'XIAP', 'TNFAIP3']" in printed
+    assert "worked example:\nTNFSF15 (ENSG00000181634)" in printed and "TOTAL DROPPED" in printed
+    assert {p.name for p in out.iterdir()} == {
+        "provenance.tsv",
+        "mechanism_coverage.tsv",
+        "filter_report.tsv",
+        "filter_dropped.tsv",
+    }
+    table = pd.read_csv(out / "provenance.tsv", sep="\t")
+    assert table["gene_symbol"].tolist() == GENES and table["rank"].tolist() == list(
+        range(1, 12)
+    )  # NOTAGENE is reported, not kept
+    dropped = pd.read_csv(out / "filter_dropped.tsv", sep="\t")
+    assert set(dropped["rule"]) >= {"ribosomal", "mitochondrial"} and dropped["rule"].notna().all()
+
+
+def test_describe_candidate_rejects_a_csv_without_rank(tmp_path):
+    bad = tmp_path / "bad.csv"
+    pd.DataFrame({"gene": GENES}).to_csv(bad, index=False)
+    with pytest.raises(AssertionError, match="need 'rank' and one of 'gene'/'gene_symbol'"):
+        describe_candidate(bad, tmp_path, tmp_path)

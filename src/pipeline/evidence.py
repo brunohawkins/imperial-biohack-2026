@@ -1,5 +1,7 @@
 """Loaders for the published evidence tables in ``data/reference/``.
 
+    python -m pipeline.evidence            # write the five evidence channels to outputs/scores/
+
 One function per source. Each returns a tidy frame keyed by ``ensembl_id`` and,
 unless ``out_dir=None``, writes a gene-level channel parquet. Every structural
 assumption about a table is asserted with the file and field in the message.
@@ -8,6 +10,9 @@ The channel scores are simple placeholders; the real ranking logic is yours.
 
 from __future__ import annotations
 
+import argparse
+import logging
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -277,3 +282,30 @@ def load_pinnacle(
     tidy = _with_ensembl(tidy, f"{pos_source} + {neg_source}")
     _emit(tidy.assign(score=tidy["label"].astype(float)), "pinnacle", f"{pos_source} + {neg_source}", out_dir)
     return tidy
+
+
+def write_all(out_dir: Path = SCORES_DIR) -> dict[str, pd.DataFrame]:
+    """Run every loader, writing its channel parquet into ``out_dir``; return the tidy frames."""
+    dge = load_dge(out_dir=out_dir)
+    return {
+        "dge": dge,
+        "replicability": load_replicability(dge=dge, out_dir=out_dir),
+        "genetics": load_genetics(out_dir=out_dir),
+        "clinical_precedence": load_clinical_precedence(out_dir=out_dir),
+        "pinnacle": load_pinnacle(out_dir=out_dir),
+    }
+
+
+def main(argv: list[str] | None = None) -> int:
+    """CLI: write the evidence channels."""
+    parser = argparse.ArgumentParser(description="Write the evidence channel parquets.")
+    parser.add_argument("--out-dir", type=Path, default=SCORES_DIR, help="scores directory (default: outputs/scores)")
+    args = parser.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(levelname)-7s %(message)s")
+    frames = write_all(args.out_dir)
+    print(f"wrote {len(frames)} channels to {args.out_dir}: {sorted(frames)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

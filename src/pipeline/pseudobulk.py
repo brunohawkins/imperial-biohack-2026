@@ -63,7 +63,9 @@ def pseudobulk(adata: ad.AnnData, group_keys: Sequence[str], min_cells: int = 10
     indicator = sp.csr_matrix(
         (np.ones(adata.n_obs), (codes, np.arange(adata.n_obs))), shape=(len(uniques), adata.n_obs)
     )
-    summed = np.asarray((indicator @ sp.csr_matrix(adata.X, dtype=np.float64)).todense())[keep]
+    # float64 throughout: the atlases store counts as float32, which cannot hold totals above 2**24 exactly
+    matrix = sp.csr_matrix(adata.X, dtype=np.float64)
+    summed = np.asarray((indicator @ matrix).todense())[keep]
     counts = pd.DataFrame(
         np.rint(summed).astype(np.int64), index=pd.Index(uniques[keep], name="sample_id"), columns=adata.var_names
     )
@@ -74,8 +76,11 @@ def pseudobulk(adata: ad.AnnData, group_keys: Sequence[str], min_cells: int = 10
         .loc[counts.index]
     )
     samples["n_cells"] = n_cells[keep]
-    if int(counts.to_numpy().sum()) != int(np.asarray(adata.X[np.isin(codes, np.flatnonzero(keep))].sum())):
-        raise AssertionError("pseudobulk: summed counts do not match the counts of the cells kept")
+    expected = int(round(matrix[np.isin(codes, np.flatnonzero(keep))].sum()))
+    if int(counts.to_numpy().sum()) != expected:
+        raise AssertionError(
+            f"pseudobulk: summed counts {int(counts.to_numpy().sum())} != {expected} counts in the cells kept"
+        )
     return Pseudobulk(counts=counts, samples=samples)
 
 

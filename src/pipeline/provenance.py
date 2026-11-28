@@ -1,5 +1,10 @@
 """Per-gene provenance: one defensible line for every gene in the final list.
 
+    python -m pipeline.provenance outputs/submission.csv     # any candidate top-100
+
+writes ``provenance.tsv``, ``mechanism_coverage.tsv`` and the gene-filter report
+next to it and prints the mechanism coverage and a worked example.
+
 ``provenance()`` builds the table behind ``outputs/provenance.tsv`` and
 ``explain(gene)`` writes a paragraph for a single gene across every channel
 (the worked example for the write-up). Both read only committed tables and the
@@ -8,6 +13,9 @@ channel parquets, so they run offline and without the atlas.
 
 from __future__ import annotations
 
+import argparse
+import logging
+import sys
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -17,10 +25,11 @@ import pandas as pd
 
 from pipeline import evidence as ev
 from pipeline.channels import read_channels
+from pipeline.genefilter import filter_genes, filter_report
 from pipeline.geneids import to_ensembl, to_symbol
-from pipeline.mechanisms import load_mechanisms, mechanisms_of
+from pipeline.mechanisms import coverage, coverage_summary, coverage_table, mechanisms_of
 from pipeline.paths import OUTPUT_DIR, REFERENCE_DIR, SCORES_DIR, require_file
-from pipeline.report import expect, log
+from pipeline.report import expect, log, log_loss
 
 PROVENANCE_PATH = OUTPUT_DIR / "provenance.tsv"
 ANNOTATION_PATH = REFERENCE_DIR / "opentargets_target_annotation.csv"
@@ -276,13 +285,73 @@ def explain(gene: str, evidence: Evidence | None = None, *, scores_dir: Path = S
     )
 
 
-__all__ = [
-    "NEEDS_ACTIVATION",
-    "Evidence",
-    "direction_of",
-    "explain",
-    "load_evidence",
-    "load_mechanisms",
-    "provenance",
-    "write_provenance",
-]
+def describe_candidate(
+    submission: Path, scores_dir: Path = SCORES_DIR, out_dir: Path = OUTPUT_DIR
+) -> dict[str, object]:
+    """Everything the write-up needs for one candidate list, written into ``out_dir``.
+
+    ``submission`` is a CSV with ``rank`` and ``gene`` (or ``gene_symbol``).
+    Writes ``provenance.tsv``, ``mechanism_coverage.tsv``, ``filter_report.tsv``
+    and ``filter_dropped.tsv`` (the filter applied to every gene scored by any
+    channel in ``scores_dir``). Returns the tables and the coverage result.
+    """
+    table = pd.read_csv(require_file(Path(submission), "candidate CSV"), dtype=str)
+    gene_columns = [c for c in ("gene", "gene_symbol") if c in table.columns]
+    expect(
+        "rank" in table.columns and len(gene_columns) == 1,
+        f"{submission}: need 'rank' and one of 'gene'/'gene_symbol', found {list(table.columns)}",
+    )
+    genes = table[gene_columns[0]].astype(str).str.strip()
+    ids, _ = to_ensembl(genes, min_rate=0.0)
+    ranking = pd.DataFrame({"ensembl_id": ids, "rank": pd.to_numeric(table["rank"], errors="raise")})
+    resolved = ranking.dropna(subset=["ensembl_id"]).drop_duplicates("ensembl_id")
+    log_loss(
+        f"{Path(submission).name}: genes that resolve to a distinct Ensembl ID",
+        len(ranking),
+        len(resolved),
+        genes[ranking["ensembl_id"].isna()],
+        "genes",
+    )
+
+    evidence = load_evidence(Path(scores_dir))
+    out_dir = Path(out_dir)
+    result: dict[str, object] = {"provenance": provenance(resolved, evidence, top_n=len(resolved))}
+    write_provenance(result["provenance"], out_dir / "provenance.tsv")  # type: ignore[arg-type]
+    result["coverage"] = coverage(resolved.sort_values("rank")["ensembl_id"], top_n=len(resolved))
+    coverage_table(result["coverage"]).to_csv(out_dir / "mechanism_coverage.tsv", sep="\t", index=False)  # type: ignore[arg-type]
+    scored = pd.concat(evidence.channels.values()).drop_duplicates("ensembl_id")[["ensembl_id", "gene_symbol"]]
+    _, filtered = filter_genes(scored)
+    result["n_scored"] = filtered.n_in
+    result["filter_report"] = filter_report(filtered)
+    result["filter_report"].to_csv(out_dir / "filter_report.tsv", sep="\t", index=False)  # type: ignore[union-attr]
+    filtered.dropped.to_csv(out_dir / "filter_dropped.tsv", sep="\t", index=False)
+    result["worked_example"] = explain(resolved.sort_values("rank")["ensembl_id"].iloc[0], evidence)
+    return result
+
+
+def main(argv: list[str] | None = None) -> int:
+    """CLI: provenance, mechanism coverage and filter report for a candidate CSV."""
+    parser = argparse.ArgumentParser(
+        description="Provenance, mechanism coverage and gene-filter report for a candidate list."
+    )
+    parser.add_argument("submission", type=Path, help="CSV with rank and gene (or gene_symbol)")
+    parser.add_argument(
+        "--scores-dir", type=Path, default=SCORES_DIR, help="channel parquets (default: outputs/scores)"
+    )
+    parser.add_argument("--out-dir", type=Path, default=OUTPUT_DIR, help="where to write the tables (default: outputs)")
+    args = parser.parse_args(argv)
+    logging.basicConfig(level=logging.WARNING, format="%(levelname)-7s %(message)s")
+    result = describe_candidate(args.submission, args.scores_dir, args.out_dir)
+    table: pd.DataFrame = result["provenance"]  # type: ignore[assignment]
+    print(f"{args.submission}: {len(table)} genes")
+    print(coverage_summary(result["coverage"]))  # type: ignore[arg-type]
+    print(f"need ACTIVATION, not inhibition: {table.loc[table['direction'] == 'activate', 'gene_symbol'].tolist()}")
+    print(f"\ngene filter over the {result['n_scored']} genes scored by any channel:")
+    print(result["filter_report"].to_string(index=False))  # type: ignore[union-attr]
+    print(f"\nworked example:\n{result['worked_example']}")
+    print(f"\nwrote provenance.tsv, mechanism_coverage.tsv, filter_report.tsv, filter_dropped.tsv to {args.out_dir}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
