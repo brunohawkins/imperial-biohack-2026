@@ -350,3 +350,133 @@ No shared modules, so the two can run at once without conflicts.
 > ### Out of scope
 >
 > Anything in `src/pipeline/`. The atlases. GPU work. The ranking itself.
+
+---
+
+# TICKET 3 — foundation model harness
+
+Branch `model-harness`, directory `src/models/`. Independent of tickets 1 and 2.
+
+**Devin cannot run these models** (no GPU, no Helical credentials). It builds the
+harness so that whoever has the GPU can run every model with one command.
+
+## THE PROMPT
+
+> **Task: build a harness for running and comparing single-cell foundation models.**
+>
+> Repo: `github.com/brunohawkins/imperial-biohack-2026`. Branch off `main` as
+> `model-harness`. Python 3.12, `uv`. Everything in `src/models/`.
+> **Do not touch `src/pipeline/` or `src/evidence/`** — other agents own those.
+>
+> ### Context
+>
+> We rank drug targets for inflammatory bowel disease from a single-cell atlas of
+> Crohn's terminal ileum. We want to try several foundation models and compare
+> them honestly. You will not run them — you are building the frame so someone
+> with a GPU can.
+>
+> **The core problem you are solving: every model wants its input in a different
+> shape, and feeding the wrong shape produces plausible garbage rather than an
+> error.** Getting the adapters right is the whole job.
+>
+> ### Per-model input requirements — verified, honour exactly
+>
+> | Model | Counts | Gene IDs | Hard requirements |
+> |---|---|---|---|
+> | **Geneformer** | **raw, no normalisation** | **Ensembl** in `.var['ensembl_id']` | also needs `n_counts` in `.obs`. Never pre-select HVGs — the tokenizer normalises against its own corpus median. `emb_mode="cls"` for V2, `"cell"` for V1; mixing them silently yields garbage |
+> | **scGPT** | raw accepted | **gene symbols** | must pass `data_is_raw=True`. Symbol matching loses genes — log how many. Helical's `scGPTConfig` defaults to `device="cpu"` and to the continual-pretrained checkpoint, not whole-human |
+> | **UCE** | raw | **gene symbols, not Ensembl** | `--species` required. **Do not subset to HVGs** — it samples genes with probability proportional to expression, so subsetting breaks the design. Helical's `UCEConfig` defaults to the **4-layer** model; 4-layer and 33-layer embeddings are **not compatible** |
+> | **TranscriptFormer** | raw | `ensembl_id` in `.var` | counts clipped at 30. Needs Python 3.11 and torch ≤2.5.1 — isolate it in its own environment |
+> | **Tahoe-x1** | raw | — | Tx1-70M runs on a modest GPU; Tx1-3B needs Ampere+ |
+> | **Cell2Sentence** | **normalised, not raw** | gene symbols | the odd one out. Autoregressive text generation, ~4k tokens per cell — infeasible over 300k cells. Cap the cell count hard |
+>
+> ### Tasks
+>
+> **1. Input adapters — `src/models/adapters.py`**
+>
+> `prepare_for(model_name, adata) -> AnnData` returning a copy shaped for that
+> model, plus a report of what it changed and what it lost.
+>
+> Each adapter **must assert its own preconditions and fail loudly**: raw counts
+> where raw is required, the right ID space, required `.obs`/`.var` fields
+> present. Write one test per model asserting that the wrong input raises.
+>
+> A `validate_input(model_name, adata) -> list[Problem]` that checks without
+> mutating, so we can dry-run before spending GPU time or credits.
+>
+> **2. Uniform runner — `src/models/runner.py`**
+>
+> ```python
+> run_model(name, adata, *, backend="local"|"helical", out_dir, dry_run=False)
+>     -> EmbeddingResult
+> ```
+> Writes embeddings to `outputs/embeddings/<model>.npy` with a sidecar JSON
+> recording model version, backend, cell count, input hash, runtime and settings.
+> `dry_run=True` validates and prints a cost/time estimate without executing.
+>
+> Backends behind one interface: `local` (the open-source package) and `helical`
+> (hosted; stub the call out with a clear `NotImplementedError` naming the MCP
+> tool to use — we wire that up ourselves).
+>
+> **3. Baselines — `src/models/baselines.py`, and these are not optional**
+>
+> Published benchmarks repeatedly find simple methods matching or beating
+> foundation models on single-cell tasks. Without baselines we cannot claim the
+> model contributed anything.
+>
+> Implement with the identical interface to `run_model`: **HVG + PCA** (2,000
+> HVGs, 50 PCs), **scVI**, and **a random-projection control**. These run on CPU
+> in minutes and are the yardstick.
+>
+> **4. Embedding evaluation — `src/models/evaluate.py`**
+>
+> Given an embedding and `.obs`, report:
+> - **Disease separation:** can a logistic regression predict `condition` from
+>   the embedding? **Split by donor, never by cell.** Report macro F1, not
+>   accuracy — our classes are imbalanced
+> - **Donor leakage:** can it predict `individual_id`? **High donor
+>   predictability is a failure, not a success** — it means the embedding encodes
+>   batch. Report both numbers side by side
+> - **Batch leakage:** same against `bead_lot`, `chip_lot`, `gem_lot`
+> - **Cell-type structure:** silhouette and ARI against `label`
+> - **Seed variance:** run ≥3 seeds, report spread. A single run is not a result
+>
+> **5. Comparison report — `src/models/compare.py`**
+>
+> `compare(results: list[EmbeddingResult]) -> DataFrame + HTML`, one row per
+> model and baseline, columns as above, **baselines included in the same table**
+> rather than relegated to a footnote. Flag any model that fails to beat HVG+PCA.
+>
+> **6. Goal-state scoring scaffold — `src/models/goalstate.py`**
+>
+> Independent of any model: given an embedding matrix and `.obs`, compute
+> per-cell-type state centroids and the shift metric
+> `cos(perturbed, goal) - cos(original, goal)`. Plus an **expression-matched null
+> sampler**: given a candidate gene, draw N random genes matched on mean
+> expression and detection rate.
+>
+> The null sampler is the most important function in this ticket. Published work
+> shows the perturbation shift correlates with how highly expressed a gene is, so
+> a ranking without an expression-matched null is substantially an expression
+> ranking. Test it: the matched sample's expression distribution must be
+> statistically indistinguishable from the candidates'.
+>
+> **7. Config — `src/models/configs.yaml`**
+>
+> One block per model: package, version, ID space, counts requirement, device
+> hints, memory estimate, known gotchas as free text. This doubles as our
+> documentation; be thorough.
+>
+> ### Definition of done
+>
+> - `pytest` passes; all model-execution tests mocked
+> - `python -m models.runner --dry-run --model geneformer --input <fixture>`
+>   validates and prints an estimate without a GPU
+> - Baselines run for real on a synthetic fixture in CI
+> - README table of each model's requirements and failure modes
+> - PR lists every assumption
+>
+> ### Out of scope
+>
+> Running the models, GPU code paths you cannot test, the Helical MCP calls
+> themselves, and the ranking.
