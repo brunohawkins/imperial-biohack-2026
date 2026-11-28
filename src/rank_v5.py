@@ -68,8 +68,8 @@ top = pd.DataFrame({
     "direction": ["ACTIVATE" if g in ev.NEEDS_ACTIVATION else "inhibit" for g in order],
     "mechanism": ["; ".join(sorted(g2m.get(g, set()))) for g in order],
     "ot_crohn_rank": [cd_rank.get(g) for g in order]})
-top[["rank", "gene_symbol"]].rename(columns={"gene_symbol": "gene"}).to_csv(O / "submission_v5.csv", index=False)
-top.to_csv(O / "submission_v5_annotated.csv", index=False)
+top[["rank", "gene_symbol"]].rename(columns={"gene_symbol": "gene"}).to_csv(O / "submission_v5_amass.csv", index=False)
+top.to_csv(O / "submission_v5_amass_annotated.csv", index=False)
 
 
 def est(genes):
