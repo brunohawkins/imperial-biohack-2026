@@ -1,0 +1,50 @@
+                               mean_prop_H  mean_prop_U  mean_prop_I  log2fc_I_vs_H   p_mwu  expansion_w
+label                                                                                                   
+Fibroblasts                         0.1654       0.1579       0.0972        -0.7611  0.0000       0.0000
+Macrophages CD163-lo                0.4092       0.3402       0.2852        -0.5193  0.0004       0.0000
+Macrophages CD163-hi                0.2426       0.2190       0.1299        -0.8964  0.0000       0.0000
+Macrophages ITGA4+                  0.1488       0.1993       0.2359         0.6611  0.0000       0.2204
+Macrophages CCL3/4+ CXCL9/10+       0.0064       0.0077       0.0280         1.9723  0.0000       0.6574
+Monocytes S100A8/9+                 0.0243       0.0665       0.1994         2.9850  0.0000       0.9950
+Monocytes SOD2+                     0.0033       0.0094       0.0245         2.5600  0.0000       0.8533
+L-R pairs scored: 45512 | top:
+       ligand receptor                         sender                       receiver         I_I  I_H  delta_log2
+24295    SPP1    ITGA4  Macrophages CCL3/4+ CXCL9/10+                         T cell  386.989990  0.0        5.31
+12536   VEGFA     NRP1                Monocytes SOD2+           Macrophages CD163-hi  472.570007  0.0        5.59
+33628   VEGFA    ITGB1                Monocytes SOD2+                    Fibroblasts  414.250000  0.0        5.41
+10833    SPP1     CD44  Macrophages CCL3/4+ CXCL9/10+             Macrophages ITGA4+  381.920013  0.0        5.29
+10834    SPP1     CD44  Macrophages CCL3/4+ CXCL9/10+  Macrophages CCL3/4+ CXCL9/10+  905.049988  0.0        6.52
+10835    SPP1     CD44  Macrophages CCL3/4+ CXCL9/10+            Monocytes S100A8/9+  668.940002  0.0        6.09
+10836    SPP1     CD44  Macrophages CCL3/4+ CXCL9/10+                Monocytes SOD2+  922.080017  0.0        6.54
+10837    SPP1     CD44  Macrophages CCL3/4+ CXCL9/10+                         T cell  389.390015  0.0        5.32
+32255     B2M    CD247           Macrophages CD163-lo                Monocytes SOD2+  416.209991  0.0        5.41
+28865   VEGFA    ITGA9                Monocytes SOD2+           Macrophages CD163-hi  425.549988  0.0        5.44
+32283     B2M    CD247            Monocytes S100A8/9+                Monocytes SOD2+  350.679993  0.0        5.17
+32290     B2M    CD247                Monocytes SOD2+                Monocytes SOD2+  393.299988  0.0        5.33
+24327    SPP1    ITGB1  Macrophages CCL3/4+ CXCL9/10+                    Fibroblasts  519.450012  0.0        5.73
+28729    SPP1    ITGA9  Macrophages CCL3/4+ CXCL9/10+           Macrophages CD163-hi  533.619995  0.0        5.76
+27878    SPP1    ITGAV  Macrophages CCL3/4+ CXCL9/10+           Macrophages CD163-hi  344.609985  0.0        5.15
+37473  LGALS3    MERTK                Monocytes SOD2+           Macrophages CD163-hi  362.700012  0.0        5.22
+24292    SPP1    ITGA4  Macrophages CCL3/4+ CXCL9/10+             Macrophages ITGA4+  504.829987  0.0        5.69
+24291    SPP1    ITGA4  Macrophages CCL3/4+ CXCL9/10+           Macrophages CD163-hi  400.160004  0.0        5.36
+32276     B2M    CD247  Macrophages CCL3/4+ CXCL9/10+                Monocytes SOD2+  310.750000  0.0        5.00
+10830    SPP1     CD44  Macrophages CCL3/4+ CXCL9/10+                    Fibroblasts  310.519989  0.0        5.00
+27876    SPP1    ITGAV  Macrophages CCL3/4+ CXCL9/10+                    Fibroblasts  303.440002  0.0        4.97
+32297     B2M    CD247                         T cell                Monocytes SOD2+  301.920013  0.0        4.96
+32262     B2M    CD247           Macrophages CD163-hi                Monocytes SOD2+  298.450012  0.0        4.95
+24328    SPP1    ITGB1  Macrophages CCL3/4+ CXCL9/10+           Macrophages CD163-lo  294.179993  0.0        4.93
+24296    SPP1    ITGA4  Macrophages CCL3/4+ CXCL9/10+                         B cell  287.649994  0.0        4.90
+                   symbol   s_state               state_best_label      s_lr                                                                  lr_best_pair
+gene_id                                                                                                                                                   
+ENSG00000215788  TNFRSF25  0.000000                                 0.336286                                   TNFSF15->TNFRSF25 (Monocytes SOD2+->T cell)
+ENSG00000125538      IL1B  0.624426                Monocytes SOD2+  0.623337                      IL1RN->IL1B (Macrophages CCL3/4+ CXCL9/10+->Fibroblasts)
+ENSG00000115232     ITGA4  0.114060             Macrophages ITGA4+  1.000000                           SPP1->ITGA4 (Macrophages CCL3/4+ CXCL9/10+->T cell)
+ENSG00000115415     STAT1  0.075797            Monocytes S100A8/9+  0.000000                                                                              
+ENSG00000138755     CXCL9  0.450471  Macrophages CCL3/4+ CXCL9/10+  0.177632                                CXCL9->CCR3 (Fibroblasts->Monocytes S100A8/9+)
+ENSG00000145623      OSMR  0.000000                                 0.429324                                      OSM->OSMR (Monocytes SOD2+->Fibroblasts)
+ENSG00000232810       TNF  0.369111  Macrophages CCL3/4+ CXCL9/10+  0.187603  TNF->TNFRSF1B (Macrophages CCL3/4+ CXCL9/10+->Macrophages CCL3/4+ CXCL9/10+)
+ENSG00000124731     TREM1  0.487357                Monocytes SOD2+  0.000000                                                                              
+ENSG00000096968      JAK2  0.199870  Macrophages CCL3/4+ CXCL9/10+  0.000000                                                                              
+ENSG00000181634   TNFSF15  0.000000                                 0.336286                                   TNFSF15->TNFRSF25 (Monocytes SOD2+->T cell)
+ENSG00000110944     IL23A  0.000000                                 0.250278                        IL23A->IL12RB2 (Macrophages CCL3/4+ CXCL9/10+->T cell)
+ENSG00000099985       OSM  0.589565                Monocytes SOD2+  0.429324                                OSM->IL6ST_OSMR (Monocytes SOD2+->Fibroblasts)

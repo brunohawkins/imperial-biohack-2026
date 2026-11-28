@@ -1,0 +1,6 @@
+ranking,PINNACLE136@25,PINNACLE136@100,OT_tier12@25,OT_tier12@100,curated34@25,curated34@100,krzak45@25,krzak45@100,coloc_pph4_08@25,coloc_pph4_08@100,PINNACLE_neg@100,n_axes
+DE_baseline,2,3,1,2,1,2,1,1,0,2,15,5
+v1_data_only,0,3,0,2,0,2,0,1,0,1,16,4
+composite_v0,6,15,5,15,4,11,9,18,3,17,3,12
+teammate_v0,19,37,19,35,14,19,7,14,10,66,0,11
+v1,21,34,24,32,19,28,4,17,3,11,4,13
