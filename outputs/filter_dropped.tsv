@@ -1,0 +1,229 @@
+gene_symbol	ensembl_id	rule	why
+RPS20	ENSG00000008988	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSPA5	ENSG00000044574	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPL18	ENSG00000063177	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL31	ENSG00000071082	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MRPS34	ENSG00000074071	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSP90AA1	ENSG00000080824	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPS5	ENSG00000083845	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL6	ENSG00000089009	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPLP0	ENSG00000089157	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MRPS33	ENSG00000090263	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSP90AB1	ENSG00000096384	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPL3	ENSG00000100316	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MRPS31	ENSG00000102738	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS16	ENSG00000105193	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS19	ENSG00000105372	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL18A	ENSG00000105640	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+H2AFV	ENSG00000105968	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+HSPB1	ENSG00000106211	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPL28	ENSG00000108107	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL19	ENSG00000108298	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MRPL27	ENSG00000108826	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL34	ENSG00000109475	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSPA8	ENSG00000109971	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPS13	ENSG00000110700	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MRPL51	ENSG00000111639	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS12	ENSG00000112306	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSPA9	ENSG00000113013	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+H2AFY	ENSG00000113648	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+RPL24	ENSG00000114391	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS15	ENSG00000115268	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSPE1	ENSG00000115541	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPL22	ENSG00000116251	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS25	ENSG00000118181	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSPH1	ENSG00000120694	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPL21	ENSG00000122026	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL5	ENSG00000122406	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HIST1H1D	ENSG00000124575	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+HIST1H1A	ENSG00000124610	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+RPS10	ENSG00000124614	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL23	ENSG00000125691	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS4Y1	ENSG00000129824	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL36	ENSG00000130255	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL27	ENSG00000131469	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MRPL35	ENSG00000132313	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+H3F3B	ENSG00000132475	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+MRPS36	ENSG00000134056	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS15A	ENSG00000134419	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MRPL47	ENSG00000136522	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL35	ENSG00000136942	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS6	ENSG00000137154	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPLP1	ENSG00000137818	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS24	ENSG00000138326	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS2	ENSG00000140988	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS11	ENSG00000142534	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL13A	ENSG00000142541	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL11	ENSG00000142676	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS8	ENSG00000142937	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS27A	ENSG00000143947	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSPD1	ENSG00000144381	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPL32	ENSG00000144713	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS3A	ENSG00000145425	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL37	ENSG00000145592	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL10	ENSG00000147403	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL7	ENSG00000147604	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL7A	ENSG00000148303	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS3	ENSG00000149273	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL30	ENSG00000156482	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HIST1H2BD	ENSG00000158373	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+RPL8	ENSG00000161016	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL26	ENSG00000161970	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL29	ENSG00000162244	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+H3F3A	ENSG00000163041	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+RPL22L1	ENSG00000163584	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL9	ENSG00000163682	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+H2AFZ	ENSG00000164032	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+RPS14	ENSG00000164587	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL36AL	ENSG00000165502	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL27A	ENSG00000166441	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSP90B1	ENSG00000166598	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPL13	ENSG00000167526	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPSA	ENSG00000168028	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HIST1H1E	ENSG00000168298	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+HSPBAP1	ENSG00000169087	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+MRPL1	ENSG00000169288	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSPA4	ENSG00000170606	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+RPS9	ENSG00000170889	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS21	ENSG00000171858	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS7	ENSG00000171863	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MRPL52	ENSG00000172590	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL38	ENSG00000172809	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HSPA6	ENSG00000173110	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+MRPL57	ENSG00000173141	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL4	ENSG00000174444	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL15	ENSG00000174748	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPLP2	ENSG00000177600	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS27	ENSG00000177954	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HIST1H2AC	ENSG00000180573	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+MRPL14	ENSG00000180992	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS17	ENSG00000182774	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL35A	ENSG00000182899	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HIST2H2AC	ENSG00000184260	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+HIST1H1B	ENSG00000184357	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+H1FX	ENSG00000184897	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+RPS27L	ENSG00000185088	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS23	ENSG00000186468	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HIST1H1C	ENSG00000187837	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+H2AFX	ENSG00000188486	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+RPL14	ENSG00000188846	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+H1F0	ENSG00000189060	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+HIST1H4C	ENSG00000197061	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+RPS26	ENSG00000197728	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL37A	ENSG00000197756	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL12	ENSG00000197958	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPS4X	ENSG00000198034	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL23A	ENSG00000198242	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MT-ND6	ENSG00000198695	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+MT-CO2	ENSG00000198712	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+MT-CYB	ENSG00000198727	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+RPL10A	ENSG00000198755	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MT-ND2	ENSG00000198763	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+MT-ND5	ENSG00000198786	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+MT-CO1	ENSG00000198804	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+MT-ND3	ENSG00000198840	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+MT-ND4	ENSG00000198886	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+MT-ND1	ENSG00000198888	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+MT-ATP6	ENSG00000198899	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+RPL39	ENSG00000198918	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MT-CO3	ENSG00000198938	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+HSPA1A	ENSG00000204389	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+IGKC	ENSG00000211592	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGKV4-1	ENSG00000211598	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLV10-54	ENSG00000211642	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLV1-51	ENSG00000211644	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLV1-44	ENSG00000211651	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLV1-40	ENSG00000211653	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLV2-23	ENSG00000211660	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLV2-14	ENSG00000211666	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLV2-11	ENSG00000211668	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLV3-1	ENSG00000211673	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLC2	ENSG00000211677	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLC3	ENSG00000211679	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLC7	ENSG00000211685	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHA2	ENSG00000211890	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHG4	ENSG00000211892	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHG2	ENSG00000211893	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHA1	ENSG00000211895	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHG1	ENSG00000211896	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHG3	ENSG00000211897	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHM	ENSG00000211899	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHV3-7	ENSG00000211938	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHV3-15	ENSG00000211943	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGHV3-23	ENSG00000211949	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+MT-ND4L	ENSG00000212907	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+RPS29	ENSG00000213741	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+IGHV3-74	ENSG00000224650	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+MT-ATP8	ENSG00000228253	mitochondrial	mitochondrial genome (MT-): cell-stress artefact, not a target
+RPL41	ENSG00000229117	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+XIST	ENSG00000229807	abundant_lncrna	ubiquitous lncRNAs (MALAT1, NEAT1, XIST)
+RPS18	ENSG00000231500	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+AC016831.7	ENSG00000233559	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+RPS28	ENSG00000233927	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+AC002066.1	ENSG00000237813	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+IGKV3-20	ENSG00000239951	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+RPL36A	ENSG00000241343	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+IGKV3-11	ENSG00000241351	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+MRPL20	ENSG00000242485	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+IGKV1-5	ENSG00000243466	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+MRPS6	ENSG00000243927	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+NEAT1	ENSG00000245532	abundant_lncrna	ubiquitous lncRNAs (MALAT1, NEAT1, XIST)
+H2AFJ	ENSG00000246705	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+MALAT1	ENSG00000251562	abundant_lncrna	ubiquitous lncRNAs (MALAT1, NEAT1, XIST)
+IGHGP	ENSG00000253755	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+IGLL5	ENSG00000254709	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+MRPL12	ENSG00000262814	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+RPL17	ENSG00000265681	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+MRPS21	ENSG00000266472	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+HIST1H4D	ENSG00000277157	histone	histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance
+IGLV2-8	ENSG00000278196	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target
+ENSG00000188897	ENSG00000188897	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+MRPL23	ENSG00000214026	ribosomal	ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance
+ENSG00000225421	ENSG00000225421	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000227598	ENSG00000227598	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000228037	ENSG00000228037	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000230534	ENSG00000230534	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000234261	ENSG00000234261	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000235880	ENSG00000235880	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000236935	ENSG00000236935	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000237422	ENSG00000237422	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000246465	ENSG00000246465	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000249141	ENSG00000249141	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000249236	ENSG00000249236	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000249417	ENSG00000249417	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000249743	ENSG00000249743	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000251076	ENSG00000251076	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000251417	ENSG00000251417	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000253508	ENSG00000253508	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000253608	ENSG00000253608	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000255389	ENSG00000255389	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000256433	ENSG00000256433	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000257086	ENSG00000257086	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000260084	ENSG00000260084	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000260798	ENSG00000260798	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000261346	ENSG00000261346	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000261766	ENSG00000261766	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000261832	ENSG00000261832	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000262151	ENSG00000262151	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000263893	ENSG00000263893	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000266202	ENSG00000266202	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000267318	ENSG00000267318	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000267764	ENSG00000267764	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000268810	ENSG00000268810	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000269667	ENSG00000269667	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000270210	ENSG00000270210	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000272140	ENSG00000272140	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000272305	ENSG00000272305	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000272449	ENSG00000272449	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000273088	ENSG00000273088	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000274653	ENSG00000274653	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000275807	ENSG00000275807	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000278192	ENSG00000278192	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000279159	ENSG00000279159	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000281883	ENSG00000281883	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000283286	ENSG00000283286	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000283782	ENSG00000283782	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000284686	ENSG00000284686	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+ENSG00000284716	ENSG00000284716	ensembl_only	loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)
+HSPA13	ENSG00000155304	heat_shock	heat-shock genes (HSP): tissue-dissociation stress response
+IGLC1	ENSG00000211675	ig_tcr_segment	immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target

@@ -1,0 +1,7 @@
+# Published marker sets scored by pipeline.signatures.
+# Gene symbols; they are resolved to Ensembl IDs at run time, so a dataset that
+# carries a gene under an older symbol (Smillie: SEPP1 for SELENOP) still matches.
+inflammatory_fibroblast: [PDPN, FAP, THY1, IL11, IL13RA2, IL24, CXCL5, CXCL6, MMP1, MMP3, OSMR, IL1R1, TWIST1]
+niche_fibroblast: [F3, SOX6, GREM1, RSPO3, WNT2B, PDGFRA]
+inflammatory_monocyte: [S100A8, S100A9, FCN1, CD14, IL1B]
+resident_macrophage: [CD163, MAF, CSF1R, SELENOP, C1QA, C1QB, C1QC]

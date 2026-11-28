@@ -33,3 +33,10 @@ data/*
 .DS_Store
 .vscode/
 .idea/
+
+# Pipeline outputs and generated fixtures
+outputs/smoke/
+tests/fixtures/
+.coverage
+.pytest_cache/
+.ruff_cache/
