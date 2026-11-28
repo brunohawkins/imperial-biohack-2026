@@ -162,7 +162,107 @@ Ten minutes, no download. Try it before reaching for another dataset.
 
 ## 8. Ulcerative colitis data
 
-*(To be completed — retrieval in progress.)*
+We added UC because the hidden target list is IBD-wide while our main atlas is
+Crohn's-only. Two datasets, both in `data/atlas/`, both **gitignored** — copy them
+between machines directly.
+
+### Smillie 2019 — the UC colon atlas
+
+`smillie_2019_colon_UC_atlas_365k.h5ad` · 864 MB · **365,492 cells × 21,784 genes**
+sha256 `e19be5820c0dc801a9400602b602ebe4faf3e029faa836572e7e8efc7db5ffff`
+
+*Cell* 2019;178:714-730, doi:10.1016/j.cell.2019.06.029.
+
+- **Raw integer counts** in `.X`, verified
+- **30 donors: 18 UC + 12 healthy.** 133 samples, 51 author-defined cell subsets
+- **`Health` is 3-level — use this, not `disease`:** `Inflamed` 125,119 ·
+  `Non-inflamed` 130,263 · `Healthy` 110,110
+
+**That third column is the point.** UC patients gave *paired* inflamed and
+non-inflamed biopsies, so the design mirrors our own `CD_inflamed` /
+`CD_uninflamed` / `Healthy` split. Within-patient contrast, genetics held constant.
+
+**It contains the fibroblast population our atlas cannot resolve:**
+
+| Subset | Healthy | Inflamed | Non-inflamed |
+|---|---|---|---|
+| **Inflammatory Fibroblasts (IAF)** | **20** | **1,319** | 929 |
+| WNT2B+ Fos-lo 1 | 1,871 | 1,393 | 3,086 |
+| WNT5B+ 2 | 1,170 | 870 | 1,460 |
+| Myofibroblasts | 339 | 746 | 903 |
+| RSPO3+ | 159 | 59 | 144 |
+| **Inflammatory Monocytes** | **123** | **906** | 623 |
+| Macrophages | 3,585 | 7,162 | 5,945 |
+
+A 66-fold disease-restricted population. That is the cell our own data has
+collapsed into one undifferentiated fibroblast label.
+
+**The circuit reproduces quantitatively.** `OSMR` is expressed in 25.3% of IAFs —
+the highest of any stromal cluster — and **≤0.3% across all 23 immune clusters**.
+`OSM` is myeloid-restricted. Marker separation is clean: IL11 26.3% in IAF vs
+≤1.2% elsewhere, IL13RA2 20.6% vs ≤2.7%, FAP 33.9% vs ≤4.1%.
+
+**Start here:** `smillie_2019_fibroblasts_raw_counts.h5ad` is only **86 MB** and
+holds the entire fibroblast story. Load that before the full atlas.
+
+### Garrido-Trigo 2023 — CD and UC in the same assay
+
+`garrido_trigo_2023/garrido_trigo_2023_ibd_colon.fine_annotated.h5ad` · 183 MB
+46,700 cells × 32,354 genes · *Nat Commun* 2023;14:4506
+
+6 healthy / 6 Crohn's / 6 UC, colon, raw counts, **Ensembl IDs** (unlike Smillie).
+Small, but it is the only dataset here with CD and UC processed identically.
+
+The CELLxGENE release ships only 5 coarse cell types. The paper's real taxonomy —
+91 labels including M0/M1/M2/IDA macrophages and S1/S2/S3 fibroblasts — was
+recovered from GEO `GSE214695` and merged in as `annotation_fine`. Use the
+`.fine_annotated.h5ad` file, not the plain one.
+
+Independent replication worth noting: **inflammatory fibroblasts are 2 cells in
+healthy tissue here, 20 in Smillie.** Two cohorts, same conclusion — the IAF is
+created by disease, not expanded from a resting pool.
+
+### How to use these — and how not to
+
+**Do:**
+1. **Fibroblast reference.** Train a CellTypist model on Smillie's fibroblast
+   compartment, project onto our 7,738 fibroblasts. This is the main reason we
+   fetched it.
+2. **UC validation.** Once the ranking exists, check whether top targets are also
+   differentially expressed in Smillie's UC contrast. One slide, real result.
+3. **Sanity check the circuit.** Correlate IAF fraction against inflammatory
+   monocyte fraction per donor. Smillie reported ρ≈0.52; reproducing it in two
+   cohorts is a defensible figure.
+
+**Don't integrate the atlases.** Different tissue (colon vs ileum), different
+chemistry, different annotation. Batch correction across them will eat a day and
+earn nothing. Reference and validation only.
+
+### Three gotchas
+
+1. **Smillie's gene axis is symbols, ours is Ensembl.** Map before any join.
+   Smillie has 21,784 genes against our 33,538 — expect losses, and count them.
+2. **Use `Health`, not `disease`.** The 2-level `disease` column collapses the
+   paired non-inflamed biopsies into "ulcerative colitis" and throws away the
+   within-patient control.
+3. **`smillie_2019_cellxgene_subset/` is useless** — it is the CELLxGENE release,
+   which despite being the obvious route contains **zero UC cells**: 34,772
+   healthy epithelial cells only, 2 fibroblasts. Kept only to document the dead
+   end. Delete it if you need the disk.
+
+### Provenance, because this one was assembled
+
+No complete `.h5ad` of this study exists anywhere. The Broad portal needs a Google
+sign-in; there is no GEO accession; and the Human Cell Atlas mirror is **corrupt** —
+its immune and epithelial matrices are truncated at 4.6% and 52.6%, confirmed
+against HCA's own recorded checksums.
+
+So the file was rebuilt from UCSC Cell Browser's dense matrices, then validated
+two ways: per-compartment non-zero counts match the headers in Broad's own files
+exactly, and the fibroblast compartment rebuilt from the one intact HCA matrix is
+bit-identical to the UCSC build. Cell count matches the published 365,492.
+
+Rebuild scripts are kept in `src/data_build/`.
 
 ---
 
