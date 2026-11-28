@@ -43,6 +43,12 @@ NEEDS_ACTIVATION = {             # loss of function causes IBD -> agonism needed
     "IL10", "IL10RA", "IL10RB", "NOD2", "XIAP", "TNFAIP3", "NCF4", "NCF2",
     "NCF1", "CYBB", "CYBA", "FOXP3", "LRBA", "CTLA4", "IL2RA", "ADAM17",
     "TTC7A", "EPCAM", "ATG16L1", "IRGM", "CARD9", "PTPN2", "SLC11A1",
+    # Nuclear receptors reduced in inflamed IBD mucosa, where the therapeutic
+    # direction is agonism. PPARG was caught by our own UC validation: it falls
+    # in Smillie's inflamed UC myeloid/stroma (log2FC -0.99, q=0.042), and
+    # mesalazine, a first-line UC drug, is thought to act partly as a PPARG
+    # agonist. NR1H4 (FXR) and VDR behave the same way.
+    "PPARG", "PPARA", "NR1H4", "VDR",
 }
 
 

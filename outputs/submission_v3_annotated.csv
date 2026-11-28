@@ -1,7 +1,7 @@
 rank,gene_symbol,ensembl_id,source,axis,direction,mechanism,lr_best_pair,state_best_label,evidence_score
 1,ITGA4,ENSG00000115232,evidence,leukocyte_trafficking,inhibit,Integrin trafficking,SPP1->ITGA4 (Macrophages CCL3/4+ CXCL9/10+->T cell),Macrophages ITGA4+,18.505
 2,JAK2,ENSG00000096968,evidence,cytokine_signalling,inhibit,IL-23 / Th17 axis; JAK / STAT signalling,,Macrophages CCL3/4+ CXCL9/10+,18.344
-3,PPARG,ENSG00000132170,evidence,metabolic_oxidative,inhibit,Eicosanoid / prostaglandin,SULT1A1->PPARG (Macrophages CD163-lo->T cell),Macrophages CCL3/4+ CXCL9/10+,15.772
+3,PPARG,ENSG00000132170,evidence,metabolic_oxidative,ACTIVATE,Eicosanoid / prostaglandin,SULT1A1->PPARG (Macrophages CD163-lo->T cell),Macrophages CCL3/4+ CXCL9/10+,15.772
 4,ALOX5,ENSG00000012779,evidence,,inhibit,Eicosanoid / prostaglandin,PTGS2->ALOX5 (Macrophages CCL3/4+ CXCL9/10+->Monocytes S100A8/9+),Monocytes S100A8/9+,15.514
 5,JAK3,ENSG00000105639,evidence,cytokine_signalling,inhibit,JAK / STAT signalling,,Monocytes S100A8/9+,15.43
 6,NR3C1,ENSG00000113580,evidence,,inhibit,Glucocorticoid signalling,,Macrophages CCL3/4+ CXCL9/10+,15.406
@@ -65,7 +65,7 @@ rank,gene_symbol,ensembl_id,source,axis,direction,mechanism,lr_best_pair,state_b
 64,SMAD7,ENSG00000101665,axis_coverage,fibrosis_stroma,inhibit,Fibrosis / stromal remodelling,,Macrophages CCL3/4+ CXCL9/10+,11.963
 65,PLAU,ENSG00000122861,axis_coverage,fibrosis_stroma,inhibit,,PLAU->PLAUR (Monocytes SOD2+->Macrophages CCL3/4+ CXCL9/10+),Monocytes SOD2+,11.458
 66,GPR35,ENSG00000178623,axis_coverage,metabolic_oxidative,inhibit,,,Macrophages CCL3/4+ CXCL9/10+,11.63
-67,VDR,ENSG00000111424,axis_coverage,metabolic_oxidative,inhibit,,,Macrophages CCL3/4+ CXCL9/10+,11.33
+67,VDR,ENSG00000111424,axis_coverage,metabolic_oxidative,ACTIVATE,,,Macrophages CCL3/4+ CXCL9/10+,11.33
 68,PRDM1,ENSG00000057657,mechanism_coverage,tcell_tolerance,inhibit,B cell / plasma cell; Epigenetic state maintenance,,Monocytes SOD2+,12.049
 69,CR1,ENSG00000203710,mechanism_coverage,innate_sensing_autophagy,inhibit,Complement,C1QA->CR1 (Macrophages CCL3/4+ CXCL9/10+->Monocytes SOD2+),Monocytes S100A8/9+,0.973
 70,DNMT3A,ENSG00000119772,mechanism_coverage,,inhibit,Epigenetic state maintenance,,Monocytes S100A8/9+,9.384
