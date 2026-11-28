@@ -14,7 +14,7 @@ import numpy as np
 R = pathlib.Path(__file__).resolve().parent.parent
 REF = R / "data/reference"
 OUT = R / "outputs"
-(OUT / "scores").mkdir(parents=True, exist_ok=True)
+(OUT / "v0_scores").mkdir(parents=True, exist_ok=True)
 
 FOCUS_SUPPL = [  # supplementary-table names, R >= 0.5 only
     "Macrophages ITGA4+", "Macrophages CD163++", "Macrophages CD163+",
@@ -59,7 +59,9 @@ for ax, s in AXES.items():
 
 
 def excluded(sym: str) -> bool:
-    return bool(EXCLUDE.match(sym)) or sym in EXCLUDE_EXACT or sym.endswith("-1")
+    # bare Ensembl IDs are unnamed loci from the genetics table: not submittable
+    return (bool(EXCLUDE.match(sym)) or sym in EXCLUDE_EXACT or sym.endswith("-1")
+            or sym.startswith("ENSG"))
 
 
 def norm(s: pd.Series) -> pd.Series:
@@ -122,7 +124,7 @@ def main() -> None:
     M = pd.DataFrame(index=allg)
     for k, s in ch.items():
         M[k] = norm(s).reindex(allg)
-        (OUT / "scores").joinpath(f"{k}.parquet").write_bytes(
+        (OUT / "v0_scores").joinpath(f"{k}.parquet").write_bytes(
             s.rename("score").rename_axis("gene_symbol").reset_index()
              .to_parquet(index=False))
     present = M.notna()

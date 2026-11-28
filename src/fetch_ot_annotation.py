@@ -4,7 +4,7 @@
 Public GraphQL endpoint, no auth. Batches 100 Ensembl IDs per call, caches
 every response to disk so reruns are free and the pipeline works offline.
 
-    python src/fetch_opentargets.py
+    python src/fetch_ot_annotation.py
 """
 from __future__ import annotations
 import json, hashlib, pathlib, time, sys
