@@ -1,0 +1,35 @@
+symbol,max_stage_ibd,drugs,source
+TNF,approved,infliximab; adalimumab; certolizumab; golimumab; balinatunfib (ph2),ChEMBL/Amass TrialCore
+ITGA4,approved,vedolizumab (a4b7); natalizumab,Amass TrialCore
+ITGB7,approved,vedolizumab (a4b7); etrolizumab (ph3),Amass TrialCore
+IL12B,approved,ustekinumab (p40),Amass TrialCore
+IL23A,approved,risankizumab; mirikizumab; guselkumab,Amass TrialCore
+JAK1,approved,upadacitinib; filgotinib; tofacitinib; ivarmacitinib (ph2),Amass TrialCore
+JAK3,approved,tofacitinib; ritlecitinib (ph2),Amass TrialCore
+JAK2,approved,tofacitinib; izencitinib (ph2),curated
+S1PR1,approved,ozanimod; etrasimod,Amass DrugCore
+S1PR5,approved,ozanimod; etrasimod,Amass DrugCore
+S1PR4,approved,etrasimod,curated
+NR3C1,approved,budesonide; prednisolone; ABBV-154 payload,curated
+PPARG,approved,mesalamine (proposed MoA),curated
+TNFSF15,phase3,tulisokibart; duvakitug; afimkibart (anti-TL1A),Amass TrialCore
+TYK2,phase2,zasocitinib (TAK-279); deucravacitinib (BMS-986165); brepocitinib,Amass TrialCore
+IL1RL2,phase2,spesolimab (IL-36R),Amass TrialCore
+IL1A,phase2,lutikizumab (IL-1a/b),Amass TrialCore
+IL1B,phase2,lutikizumab (IL-1a/b),Amass TrialCore
+MADCAM1,phase3,ontamalimab,Amass TrialCore
+TNFRSF25,phase2,SL-325 (DR3 antagonist),Amass TrialCore
+OSM,phase2,GSK2330811 (anti-OSM; target unverified in Amass),curated
+IL22,phase2,UTTR1147A (IL-22 Fc agonist; agonist not inhibitor),Amass TrialCore
+TGFBR1,phase2,AGMB-129 (gut-restricted ALK5 inhibitor; fibrostenosis),Amass TrialCore
+LANCL2,phase2,omilancor (BT-11),Amass TrialCore
+TNFSF4,phase2,brivekimig (TNF/OX40L bispecific),Amass TrialCore
+IL23R,phase3,icotrokinra (oral IL-23R peptide),curated
+IL6ST,phase2,olamkicept (sgp130Fc),curated
+IL6,phase2,anti-IL-6 (PF-04236921),curated
+SMAD7,phase3,mongersen (antisense; failed),curated
+CCR9,phase3,vercirnon (failed),curated
+TREM1,phase1,CEL383,Amass BiomedCore (ECCO 2023)
+RIPK1,phase2,GSK2982772 (UC),curated
+PDE4B,phase2,apremilast (UC),curated
+IL7R,phase2,lusvertikimab (UC),curated

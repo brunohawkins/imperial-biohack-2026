@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 .venv/
+.venv*/
 venv/
 *.egg-info/
 .ipynb_checkpoints/
@@ -33,3 +34,10 @@ data/*
 .DS_Store
 .vscode/
 .idea/
+
+# IBDverse v0 pipeline (wip/v0-pipeline)
+!data/README.md
+!data/priors/
+!data/priors/**
+docs/reference/*.pdf
+results/de/
