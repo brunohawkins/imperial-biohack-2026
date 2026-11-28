@@ -1,0 +1,160 @@
+{
+ "core": "genecore",
+ "query": "SETBP1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_KODD7DbZ91jlpQeMRBjMriFWQNe",
+    "ensemblGeneId": "ENSG00000152217",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15573",
+    "symbol": "SETBP1",
+    "name": "SET binding protein 1",
+    "synonyms": [
+     "SEB",
+     "KIAA0437",
+     "MRD29"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a protein which contains a several motifs including a ski homology region and a SET-binding region in addition to three nuclear localization signals. The encoded protein has been shown to bind the SET nuclear oncogene which is involved in DNA replication. Mutations in this gene are associated with Schinzel-Giedion midface retraction syndrome. Multiple transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Aug 2011]",
+    "location": "18q12.3",
+    "chromosome": "18",
+    "strand": "+",
+    "entrezGeneId": "26040",
+    "hgncId": "HGNC:15573",
+    "uniprotIds": [
+     "Q9Y6X0"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000649279.2",
+     "NM_015559.3"
+    ],
+    "omimId": [
+     "611060"
+    ],
+    "orphanet": "231397",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 818,
+      "expected": 788.45,
+      "oe": 1.0375,
+      "oeLower": 0.9798,
+      "oeUpper": 1.0992,
+      "constraintZ": -0.6279
+     },
+     "missense": {
+      "observed": 1858,
+      "expected": 2033.8,
+      "oe": 0.9136,
+      "oeLower": 0.8795,
+      "oeUpper": 0.9492,
+      "constraintZ": 1.6624
+     },
+     "lossOfFunction": {
+      "observed": 9,
+      "expected": 101.01,
+      "oe": 0.0891,
+      "oeLower": 0.0537,
+      "oeUpper": 0.1555,
+      "loeuf": 0.1555,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 208
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 3,
+     "meanGeneEffect": 0.0067,
+     "medianGeneEffect": 0.0112,
+     "minGeneEffect": -0.6843,
+     "topDependencies": [
+      {
+       "cellLineName": "KMS-26",
+       "depmapId": "ACH-000588",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6843,
+       "expression": 4.013
+      },
+      {
+       "cellLineName": "KMS-34",
+       "depmapId": "ACH-000541",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5488,
+       "expression": 3.2586
+      },
+      {
+       "cellLineName": "MM1-S",
+       "depmapId": "ACH-000763",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5137,
+       "expression": 3.3606
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_DmNMXDesx8kib47WgnxnYb7ppsI",
+    "ensemblGeneId": "ENSG00000267414",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:54819",
+    "symbol": "SETBP1-DT",
+    "name": "SETBP1 divergent transcript",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "18q12.3",
+    "chromosome": "18",
+    "strand": "-",
+    "entrezGeneId": "101927943",
+    "hgncId": "HGNC:54819",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1990",
+      "name": "Divergent transcripts"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

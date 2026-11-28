@@ -1,0 +1,997 @@
+{
+ "core": "trialcore",
+ "query": "anti-IL-17 Crohn's disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_aASasSVgMd2JyspMtqclUiVBkHt",
+    "nctId": null,
+    "registryId": "EUCTR2008-008359-40-DE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-008359-40",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-008359-40",
+    "briefTitle": "A multicenter, randomised, double-blind, placebo-controlled, parallel-group proof-of-concept study to assess the efficacy, safety and tolerability of two single i.v. infusions of AIN457 10 mg/kg (anti IL-17 monoclonal antibody) in patients with moderate to severe active Crohn's disease - A2202",
+    "officialTitle": "A multicenter, randomised, double-blind, placebo-controlled, parallel-group proof-of-concept study to assess the efficacy, safety and tolerability of two single i.v. infusions of AIN457 10 mg/kg (anti IL-17 monoclonal antibody) in patients with moderate to severe active Crohn's disease - A2202",
+    "briefSummary": "Main Objective: Efficacy of AIN457 at 6 weeks on mean CDAI\n\nSecondary Objective: % of subjects achieving remission and/or response, as defined by CDAI decrease of at least 70 points from baseline Effect of AIN457 on mean CDAI at 2 and 4 weeks Area under CDAI score curve from week 4 to week 10 Maintenance of remission and/or response during f/u period and at the end of study PK of AIN457 Safety and tolerability of AIN457",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-09-08",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 72,
+    "enrollmentType": null,
+    "sponsorName": "Novartis Pharma Services AG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis Pharma Services AG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderate to severe Crohn's disease (CDAI >/= 220 and </= 450)",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "AIN457",
+     "rhumAb to Il-17A (IgG1-k-class)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE",
+     "PL",
+     "AT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CAIN457A2202",
+     "not available",
+     "2008-008359-40-AT"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): A Bayesian approach will be adopted to assess the efficacy as measured by the change from baseline in the CDAI 6 weeks after infusion 1, that is, at visit 8 (primary endpoint and analysis)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Q3KgKf5tlFiVyrqNhdMCuYFHWTm",
+    "nctId": "NCT00936585",
+    "registryId": "NCT00936585",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00936585",
+    "url": "https://clinicaltrials.gov/study/NCT00936585",
+    "briefTitle": "NIH Substudy of AIN457 (Anti-IL-17 Monoclonal Antibody) for Treatment of Moderate to Severe Crohn's Disease",
+    "officialTitle": "NIH SUBSTUDY:Randomized, Double-blind, Placebo-controlled, Parallel-group Proof-of-concept Study to Assess the Efficacy, Safety and Tolerability of Two Single Infusions of AIN457 in Patients With Moderate to Severe Active Crohn's Disease",
+    "briefSummary": "The objective of this NIH-specific substudy is immunologic monitoring of cytokine and immune cell responses in subjects undergoing treatment with AIN457 (human monoclonal anti-human interleukin-17A) for moderate to severe Crohn's disease. Recent data suggests that interleukin-17 (IL-17) is an important mediator of inflammation in certain animal models of Crohn's disease, and treatment aimed at blocking the IL-23-IL-17 axis can ameliorate the inflammatory changes. In addition, elevated expression of IL-l7 has been found in the gut tissue of patients with active Crohn's disease. This substudy will measure changes in cytokine production, relevant RNA expression, and immune cell populations (in the periphery and lamina propria) for correlation with clinical outcomes in order to explore the mechanisms of therapeutic response.",
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-07-31",
+    "primaryCompletionDate": "2011-02-28",
+    "completionDate": "2011-02-28",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 2,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "National Institutes of Health Clinical Center (CC)",
+    "sponsorType": "NIH",
+    "collaborators": [
+     "Novartis",
+     "National Institute of Allergy and Infectious Diseases (NIAID)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "National Institutes of Health Clinical Center (CC)",
+     "type": "NIH",
+     "organization": {
+      "amassId": "AMOC_OhxDj1NHiXfq1PRNHyWecwlu6BJ",
+      "name": "National Institutes of Health Clinical Center",
+      "rorId": "04vfsmv21",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Novartis",
+      "organization": {
+       "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+       "name": "Novartis (Switzerland)",
+       "rorId": "02f9zrr09",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Colitis",
+     "Crohn's Disease",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Immunologic Monitoring"
+    ],
+    "interventionMeshTerms": [
+     "Monitoring, Immunologic"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Anti IL-17 Monoclonal Antibody",
+     "Crohn Disease",
+     "Crohn's Disease",
+     "Inflammatory Bowel Disease",
+     "Infusion",
+     "Placebo"
+    ],
+    "orgStudyId": "090175",
+    "secondaryIds": [
+     "09-I-0175"
+    ],
+    "primaryOutcomeMeasures": [
+     "Immunologic Data"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "DIAGNOSTIC",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2016-01-11",
+    "whyStopped": "Study halted by the sponsor",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "OTHER",
+      "title": "Immunologic Monitoring",
+      "description": "Blood draws and colonoscopy performed on patients enrolled in both intervention arms of the main study"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_8qOECb04OZfyELKQHgWkPJICDWQ",
+    "nctId": "NCT00584740",
+    "registryId": "NCT00584740",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00584740",
+    "url": "https://clinicaltrials.gov/study/NCT00584740",
+    "briefTitle": "Efficacy, Safety and Tolerability of AIN457 in Moderate to Severe Active Crohn's Disease",
+    "officialTitle": "A Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel-group Proof-of-concept Study to Assess the Efficacy, Safety and Tolerability of Two Single iv Infusions of AIN457 10 mg/kg (Anti IL-17 Monoclonal Antibody) in Patients With Moderate to Severe Active Crohn's Disease",
+    "briefSummary": "This study will assess the safety and efficacy of AIN457 in patients with moderate to severe active Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-08-31",
+    "primaryCompletionDate": "2010-08-31",
+    "completionDate": "2010-08-31",
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 59,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novartis Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Lymphoma, Follicular",
+     "Motor Activity"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "AIN457",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "secukinumab"
+    ],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [
+     "Crohn's disease, moderate, severe, active, AIN457"
+    ],
+    "orgStudyId": "CAIN457A2202",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Mean Change From Baseline in Crohns Disease Activity Index (CDAI) Score"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Area Under CDAI Curve",
+     "Mean Change From Baseline in CDAI Score",
+     "Percentage of Participants Achieving Remission and/or Response",
+     "Percentage of Participants Achieving Remission",
+     "Percentage of Participants Achieving Response",
+     "Percentage of Participants Maintaining Remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2015-03-31",
+    "whyStopped": "The study was terminated prematurely after futility criterion was met at planned interim analysis of 41 patients.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "AIN457",
+      "description": "AIN457 10 mg/kg was given as an intravenous infusion at day 1 and day 22."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Matching placebo to AIN457 was given as an infusion at day 1 and day 22."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_BG5xoUoX252WuCKh8L3uDG4a49U",
+    "nctId": "NCT01009281",
+    "registryId": "NCT01009281",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01009281",
+    "url": "https://clinicaltrials.gov/study/NCT01009281",
+    "briefTitle": "An Open Label Safety and Tolerability Study of AIN457 in Patients With Moderate to Severe Crohn's Disease",
+    "officialTitle": "A 52 Week Open Label Extension Study to Evaluate the Safety and Tolerability of AIN457 (Anti IL-17 Monoclonal Antibody) in Patients With Moderate to Severe Crohn's Disease",
+    "briefSummary": "This study will assess the safety and tolerability of AIN457 in patients with moderate to severe Crohn's disease who already participated and completed the core trial CAIN457A2202.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-10-30",
+    "primaryCompletionDate": "2010-08-19",
+    "completionDate": "2010-08-19",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 7,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novartis Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Diarrhea",
+     "Digestive System Diseases",
+     "Gastrointestinal Diseases",
+     "Inflammatory Bowel Diseases",
+     "Intestinal Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "AIN457"
+    ],
+    "interventionMeshTerms": [
+     "secukinumab"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "anti IL-17",
+     "Antibody",
+     "auto immune",
+     "Bowel disease",
+     "Crohn's Disease (Chron's, CD)",
+     "Crohn's Disease",
+     "Crohns",
+     "diarrhea",
+     "digestive disorders",
+     "digestive system diseases",
+     "gastrointestinal diseases",
+     "IL 17",
+     "Inflammatory Bowel Disease (IBD)",
+     "monoclonal antibody"
+    ],
+    "orgStudyId": "CAIN457A2202E1",
+    "secondaryIds": [
+     "EudraCT number: 2009-011621-14"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Adverse Events"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in C-Reactive Protein Levels",
+     "Change From Baseline in Concentration of Interleukin 17 (IL-17)",
+     "Change From Baseline in Levels of Fecal Calprotectin and Lactoferrin",
+     "Maximum (Peak) Observed Steady-State Drug Concentration in the Plasma, Blood, Serum, or Other Body Fluids During Multiple Dosing [Amount x Volume-1] (Cmax,ss)",
+     "Minimum Observed Steady-State Drug Concentration in the Plasma, Blood, Serum, or Other Body Fluids at the End of the Dosing Intervals During Multiple Dosing [Amount x Volume-1] (Cmin,ss)",
+     "Number of Participants With Anti-AIN457 Antibodies"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2021-07-12",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "AIN457",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_OJSfib5mJYBIyReyoYoiJGJis1H",
+    "nctId": "NCT01150890",
+    "registryId": "NCT01150890",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01150890",
+    "url": "https://clinicaltrials.gov/study/NCT01150890",
+    "briefTitle": "Brodalumab (AMG 827) in Adults With Moderate to Severe Crohn's Disease",
+    "officialTitle": "A Randomized, Double-blind, Placebo-controlled Study to Evaluate the Safety, Tolerability, and Efficacy of AMG 827 in Subjects With Moderate to Severe Crohn's Disease",
+    "briefSummary": "The study will examine the safety and effectiveness of brodalumab for the treatment of moderate to severe Crohn's disease. Participants will randomly assigned to receive either brodalumab or placebo (a lookalike liquid that doesn't have any drug in it) and neither the doctor nor the patient will know what treatment is being given.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-11-09",
+    "primaryCompletionDate": "2011-10-15",
+    "completionDate": "2011-10-15",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 130,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Amgen",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Brodalumab",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "brodalumab"
+    ],
+    "facilityCountries": [
+     "NL",
+     "ES",
+     "US",
+     "BE",
+     "AU",
+     "PL",
+     "CA",
+     "FR"
+    ],
+    "keywords": [
+     "Colonic Chron's Disease",
+     "Ileal Crohn's Disease",
+     "Ileo-colonic Crohn's Disease"
+    ],
+    "orgStudyId": "20090072",
+    "secondaryIds": [
+     "2010-019544-39"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Who Achieved Clinical Remission at Week 6"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Area Under the Serum Concentration Versus Time Curve From Time Zero to 28 Days (AUC0-28) for Brodalumab",
+     "Area Under the Serum Concentration Versus Time Curve, From Time Zero to the Last Measurable Concentration (AUClast) for Brodalumab",
+     "Change From Baseline in CDAI at Week 6",
+     "Maximum Observed Concentration (Cmax) of Brodalumab",
+     "Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+     "Percentage of Participants Who Achieved a CDAI Response at Week 6",
+     "Time to Maximum Observed Concentration (Tmax) of Brodalumab"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2022-01-03",
+    "whyStopped": "The study was terminated early based on an imbalance in worsening Crohn's disease in active treatment groups",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Brodalumab 210 mg",
+      "description": "Participants received 210 mg brodalumab intravenously at baseline and week 4."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Brodalumab 350 mg",
+      "description": "Participants received 350 mg brodalumab intravenously at baseline and week 4."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Brodalumab 700 mg",
+      "description": "Participants received 700 mg brodalumab intravenously at baseline and week 4."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants received placebo intravenously at baseline and week 4."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HdDnhAfjc2NZFkv09hMZgg3KL8T",
+    "nctId": "NCT01199302",
+    "registryId": "NCT01199302",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01199302",
+    "url": "https://clinicaltrials.gov/study/NCT01199302",
+    "briefTitle": "Long-term Safety Study of Brodalumab in Adults With Crohn's Disease",
+    "officialTitle": "A Long-term Assessment of Safety and Efficacy of AMG 827 Treatment in Subjects With Crohn's Disease",
+    "briefSummary": "The purpose of this study is to evaluate the safety and efficacy of long-term treatment with brodalumab in adults with Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-02-02",
+    "primaryCompletionDate": "2011-10-18",
+    "completionDate": "2011-10-18",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 67,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Amgen",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammation",
+     "Inflammatory Bowel Diseases",
+     "Irritable Bowel Syndrome"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Brodalumab"
+    ],
+    "interventionMeshTerms": [
+     "brodalumab"
+    ],
+    "facilityCountries": [
+     "NL",
+     "ES",
+     "US",
+     "BE",
+     "AU",
+     "PL",
+     "CA",
+     "FR"
+    ],
+    "keywords": [
+     "Amgen",
+     "bowel",
+     "colon",
+     "Crohn's",
+     "gastrointestinal",
+     "IBD",
+     "IBS",
+     "Inflammation",
+     "Inflammatory Bowel Disease",
+     "Irritable Bowel Syndrome"
+    ],
+    "orgStudyId": "20100008",
+    "secondaryIds": [
+     "2010-020881-53"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+     "Percentage of Participants Who Achieved Clinical Remission",
+     "Percentage of Participants Who Achieved a CDAI Response"
+    ],
+    "secondaryOutcomeMeasures": [
+     "CDAI Score Over Time",
+     "Change From Baseline in C-reactive Protein (CRP) Levels Over Time",
+     "Change From Baseline in CDAI Score Over Time",
+     "Number of Participants Who Developed Anti-brodalumab Binding Antibodies"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2021-12-28",
+    "whyStopped": "The study was terminated early based on an imbalance in worsening Crohn's disease in active treatment groups.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Brodalumab 350 mg",
+      "description": "Participants received brodalumab 350 mg intravenously (IV) on day 1, week 4 and every 4 weeks thereafter for up to 132 weeks."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_GigWxspv5CG8tcTUqJ5Z3PDllSS",
+    "nctId": "NCT05583604",
+    "registryId": "NCT05583604",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05583604",
+    "url": "https://clinicaltrials.gov/study/NCT05583604",
+    "briefTitle": "Managed Access Programs for AIN457, Secukinumab",
+    "officialTitle": "Managed Access Programs for AIN457, Secukinumab",
+    "briefSummary": "The purpose of this registration is to list Managed Access Programs (MAPs) related to AIN457, secukinumab",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "AVAILABLE",
+    "lastKnownStatus": null,
+    "studyType": "EXPANDED_ACCESS",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Novartis Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Hidradenitis Suppurativa (HS)"
+    ],
+    "conditionMeshTerms": [
+     "Hidradenitis Suppurativa"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "secukinumab"
+    ],
+    "interventionMeshTerms": [
+     "secukinumab"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "AIN457",
+     "Cosentyx",
+     "Hidradenitis suppurativa (HS)",
+     "Manage Access Program",
+     "MAP",
+     "secukinumab"
+    ],
+    "orgStudyId": "CAIN457M2002M",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 12,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ThUgxj9cUGTAbMAorKeObZpKUpB",
+    "nctId": null,
+    "registryId": "CTIS2023-505711-20-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505711-20-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505711-20-00",
+    "briefTitle": "Treatment of non-type 2 CRSwNP with anti-IL-17 antibody (secukinumab)",
+    "officialTitle": "Treatment of non-type 2 CRSwNP with anti-IL-17 antibody (secukinumab) - 1",
+    "briefSummary": "Main Objective: To evaluate the effect of secukinumab 150mg in reducing SNOT-22 and NPS scores for patients with CRSwNP) in treating non-type 2 CRSwNP\n\nSecondary Objective: \u2022To evaluate the effect of secukinumab 150mg in reducing IL-17 associated inflammatory molecular markers in the nasal mucosa and peripheral blood",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-08-13",
+    "primaryCompletionDate": null,
+    "completionDate": "2024-01-23",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 4,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Tartu University Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tartu University Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_YgNt7SK4LL3rYVPKbWwTjGu2MHy",
+      "name": "Tartu University Hospital",
+      "rorId": "01dm91j21",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Chronic rhinosinusitis with nasal polyps",
+     "Otorhinolaryngologic Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cosentyx 150 mg solution for injection in pre-filled syringe"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "EE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): mean change of NPS and SNOT-22 scores from baseline to week 16"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):mean change from baseline to week 16 in IL-17 associated inflammatory markers"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_1nhHErogrBnLYzIxl3XahoMr14p",
+    "nctId": null,
+    "registryId": "ChiCTR2400094794",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=255408",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=255408",
+    "briefTitle": "Evaluate the effectiveness and safety of Vunakizumab and Secukinumab in moderate to severe plaque psoriasis: a prospective multi-center randomized controlled clinical trial",
+    "officialTitle": "Evaluate the effectiveness and safety of Vunakizumab and Secukinumab in moderate to severe plaque psoriasis: a prospective multi-center randomized controlled clinical trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-01-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 296,
+    "enrollmentType": null,
+    "sponsorName": "The Second Affiliated Hospital of Xi'an Jiaotong University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The Second Affiliated Hospital of Xi'an Jiaotong University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Ai5vUafedw4rZAYvqjIE4qDZ4aT",
+      "name": "Second Affiliated Hospital of Xi'an Jiaotong University",
+      "rorId": "03aq7kf18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "plaque psoriasis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Vunakizumab treatment",
+     "Secukinumab treatment"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Median time of PASI75"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Median time of PASI50/90/100",
+     "Response rates of PASI 50, PASI 75, PASI 90, and PASI 100 at Week 12",
+     "Response rates of sPGA 0/1 and sPGA 0 at Week 12",
+     "Response rate achieving DLQI 0 or 1 at Week 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ImbdDeNUzed1oztkxhXFfJemVkI",
+    "nctId": null,
+    "registryId": "NL-OMON42674",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/42674",
+    "url": "https://onderzoekmetmensen.nl/en/trial/42674",
+    "briefTitle": "A Phase III, randomized, double-blind, placebo controlled multi-center study of subcutaneous secukinumab (150 mg and 300 mg) in prefilled syringe to demonstrate efficacy (including inhibition of structural damage), safety, and tolerability up to 2 years in subjects with active psoriatic arthritis (FUTURE 5)",
+    "officialTitle": "A Phase III, randomized, double-blind, placebo controlled multi-center study of subcutaneous secukinumab (150 mg and 300 mg) in prefilled syringe to demonstrate efficacy (including inhibition of structural damage), safety, and tolerability up to 2 years in subjects with active psoriatic arthritis (FUTURE 5) - CAIN457F2342 (FUTURE 5)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-12-10",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 20,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novartis",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Psoriatric Artritis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Treatment with secukinumab (150 or 300 mg) or placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2015-000050-38-NL",
+     "NL53133.101.15"
+    ],
+    "primaryOutcomeMeasures": [
+     "Proportion of subjects achieving ACR20 week 24."
+    ],
+    "secondaryOutcomeMeasures": [
+     "- mTTS structural damage week 24 - PASI75 week 24 - PASI90 week 24 - DAS28-CRP week 24 - SF-36-PCS week 24 - HAQ-01 week 24 - ACR50 week 24 - Presence of dactylitis - Presence of enthesitis - Safety and tolerability"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

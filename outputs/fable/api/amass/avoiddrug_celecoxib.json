@@ -1,0 +1,68 @@
+{
+ "core": "drugcore",
+ "query": "celecoxib",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_9HG6D7pJUqSZlvFbQLoHBPYxccM",
+    "chemblId": "CHEMBL118",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL118",
+    "name": "CELECOXIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 45 approved and 158 investigational indications.",
+    "synonyms": [
+     "Celecoxib",
+     "DFN-15",
+     "DFN15",
+     "NSC-719627",
+     "NSC-758624",
+     "SC-58635",
+     "ce",
+     "celebrex capsule",
+     "celecoxib 200mg (celebrex 200, pfizer, usa)",
+     "f14",
+     "primec",
+     "ym177"
+    ],
+    "tradeNames": [
+     "Celebra",
+     "Celebrex",
+     "Celecoxib",
+     "Celecoxib component of consensi",
+     "Celecoxib component of seglentis",
+     "Elyxyb",
+     "Onsenal"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+    "canonicalSmiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

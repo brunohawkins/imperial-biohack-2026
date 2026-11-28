@@ -1,0 +1,265 @@
+{
+ "core": "biomedcore",
+ "query": "brodalumab Crohn's disease trial terminated",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_aM3pHtTtPOAaTHPAgrmEy9wu9fw",
+    "pmid": "27481309",
+    "pmcid": null,
+    "doi": "10.1038/ajg.2016.298",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27481309/",
+    "title": "A Randomized, Double-Blind, Placebo-Controlled Phase 2 Study of Brodalumab in Patients With Moderate-to-Severe Crohn's Disease",
+    "abstract": "OBJECTIVES: \nTo assess the safety and efficacy of brodalumab, a human anti-interleukin-17 receptor monoclonal antibody, in patients with moderate-to-severe Crohn's disease (CD).\nMETHODS: \nPhase 2, randomized, double-blind, placebo-controlled, dose-ranging study in patients with moderate-to-severe CD and evidence of active inflammation. Patients were randomized 1:1:1:1 to receive brodalumab (210, 350, or 700 mg at baseline and week 4) or placebo. The primary end point was proportion of patients achieving Crohn's disease activity index (CDAI) remission (\u2264150) at week 6. Secondary end points included proportion of patients with CDAI response (reduction from baseline of \u2265100) at week 6 and change from baseline in CDAI at week 6.\nRESULTS: \nThe study was terminated early based on an imbalance in worsening CD in active treatment groups. At the time of termination, 130 patients had been randomized. At week 6, remission rates were 3% (210 mg), 15% (350 mg), 9% (700 mg), and 3% (placebo) and CDAI response occurred in 16% (210 mg), 27% (350 mg), 15% (700 mg), and 13% (placebo) of patients. Mean change in CDAI at week 6 was -8.7 (95.3) (210 mg), -35.4 (105.6) (350 mg), -0.6 (105.9) (700 mg), and -28.2 (86.0) (placebo). Besides worsening of CD, overall incidences of adverse events were similar across treatment groups.\nCONCLUSIONS: \nTreatment with brodalumab resulted in a disproportionate number of cases of worsening CD in patients with active CD and no evidence of meaningful efficacy. These analyses did not suggest additional safety risks of brodalumab beyond worsening of CD symptoms in patients with active CD.",
+    "authors": [
+     "Stephan R. Targan",
+     "Brian G. Feagan",
+     "S\u00e9verine Vermeire",
+     "Remo Panaccione",
+     "Gil Melmed",
+     "Carol J. Landers",
+     "Dalin Li",
+     "Chris B. Russell",
+     "Richard Newmark",
+     "Nan Zhang",
+     "Yun Chon",
+     "Yi\u2010Hsiang Hsu",
+     "Shao\u2010Lee Lin",
+     "Paul Klekotka"
+    ],
+    "journal": "The American journal of gastroenterology",
+    "issn": "0002-9270",
+    "volumeIssue": "111(11)",
+    "language": "eng",
+    "publicationDate": "2016-08-02",
+    "lastUpdateDate": "2026-03-09",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Clinical Trial, Phase II",
+     "Journal Article",
+     "Randomized Controlled Trial"
+    ],
+    "isRetracted": false,
+    "citationCount": 357,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adult",
+     "Antibodies, Monoclonal",
+     "Antibodies, Monoclonal, Humanized",
+     "Crohn Disease",
+     "Double-Blind Method",
+     "Early Termination of Clinical Trials",
+     "Female",
+     "Humans",
+     "Male",
+     "Middle Aged",
+     "Receptors, Interleukin-17",
+     "Remission Induction",
+     "Severity of Illness Index",
+     "Treatment Outcome",
+     "Young Adult"
+    ],
+    "keywords": [],
+    "substances": [
+     "Antibodies, Monoclonal",
+     "Antibodies, Monoclonal, Humanized",
+     "IL17RA protein, human",
+     "Receptors, Interleukin-17",
+     "brodalumab"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_VKr2bVc1RxjDkWBxighA0lbyaiy",
+    "pmid": "32195732",
+    "pmcid": null,
+    "doi": "10.14309/ajg.0000000000000564",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32195732/",
+    "title": "Mongersen and SMAD-7 Inhibition, Not a Lucky 7 for Patients With IBD: When Trial Design Is as Important as Disease Therapy",
+    "abstract": "The phase II mongersen (GED-0301) trial produced unparalleled success rates in Crohn's disease and generated much hope for a crippling disease. Unfortunately, the subsequent phase III trial was terminated early because of a lack of efficacy. We discuss the differences in trial design that may have contributed to these disparate findings and how these findings may serve as a lesson in subsequent therapeutic trials in Crohn's disease.",
+    "authors": [
+     "Meenakshi Bewtra",
+     "Gary R. Lichtenstein"
+    ],
+    "journal": "The American journal of gastroenterology",
+    "issn": "0002-9270",
+    "volumeIssue": "115(5)",
+    "language": "eng",
+    "publicationDate": "2020-05-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 15,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Crohn Disease",
+     "Humans",
+     "Oligonucleotides",
+     "Remission Induction"
+    ],
+    "keywords": [],
+    "substances": [
+     "Oligonucleotides",
+     "GED0301"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_1VtCWWAwKiFULvpERosNUGHZGJq",
+    "pmid": "25861835",
+    "pmcid": null,
+    "doi": "10.1517/13543784.2015.1035432",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25861835/",
+    "title": "Inflammatory bowel disease therapies discontinued between 2009 and 2014",
+    "abstract": "INTRODUCTION: \nNew therapeutic approaches are currently under development, which consider the fundamental mechanisms involved in the pathogenesis of inflammatory bowel disease (IBD). The disease is associated with inflamed intestinal and colonic mucosa in response to the dysregulated immune system.\nAREAS COVERED: \nThe aim of this article is to review drugs that have been designed for the treatment of IBD and discontinued between 2009 and 2014. Herein, nine molecules with different mechanisms of action are under review. Brodalumab, daclizumab, elubrixin and vatelizumab were withdrawn from the Phase II trial due to the lack of efficacy. Abatacept was not significantly superior to the placebo in the rate of remission and its Phase III trials were stopped. CNDO-210 and Catridecacog were discontinued due to safety concerns and lack of efficacy, respectively. Finally, NU-206 and alkaline phosphatase also ceased in development during Phase I and II tests.\nEXPERT OPINION: \nThe development in our knowledge and understanding of the pathophysiology of IBD and the identification of key objectives for the future play significant roles in IBD therapeutic development. Furthermore, well-planned clinical trials with concise measures of efficacy and safety are required to better decide whether to extend or terminate the development process. Some anti-inflammatory cytokines such as IL-2, IL-12, IL-17, IL-18, IL-23 and INF-\u03b3 could garner more attention in the future.",
+    "authors": [
+     "Shilan Mozaffari",
+     "Shekoufeh Nikfar",
+     "Mohammad Abdollah\u0131"
+    ],
+    "journal": "Expert opinion on investigational drugs",
+    "issn": "1354-3784",
+    "volumeIssue": "24(7)",
+    "language": "eng",
+    "publicationDate": "2015-04-10",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 20,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Anti-Inflammatory Agents",
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Humans"
+    ],
+    "keywords": [
+     "Crohn\u2019s disease",
+     "discontinued treatment",
+     "inflammatory bowel disease",
+     "ulcerative colitis"
+    ],
+    "substances": [
+     "Anti-Inflammatory Agents"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_3fN12rzLpPU014MPG7IrkMxuDW4",
+    "pmid": "18465663",
+    "pmcid": null,
+    "doi": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18465663/",
+    "title": "XToll, a recombinant chaperonin 10 as an anti-inflammatory immunomodulator",
+    "abstract": "CBio Ltd, under license from the University of Queensland, is developing a recombinant form of chaperonin 10, known as XToll, for the potential anti-inflammatory treatment of rheumatoid arthritis, psoriasis and multiple sclerosis. All three indications have been evaluated in phase IIa clinical trials. By May 2005, a phase IIa trial for Crohn's disease had been terminated due to slow recruitment. The company has not disclosed plans for future development for this indication.",
+    "authors": [
+     "Willem van Eden"
+    ],
+    "journal": "Current opinion in investigational drugs (London, England : 2000)",
+    "issn": "1472-4472",
+    "volumeIssue": "9(5)",
+    "language": "eng",
+    "publicationDate": "2008-05-01",
+    "lastUpdateDate": "2026-03-03",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Anti-Inflammatory Agents",
+     "Arthritis, Rheumatoid",
+     "Autoimmune Diseases",
+     "Chaperonin 10",
+     "Clinical Trials as Topic",
+     "Drug Evaluation, Preclinical",
+     "Humans",
+     "Immunologic Factors",
+     "Multiple Sclerosis",
+     "Psoriasis",
+     "Recombinant Proteins",
+     "Structure-Activity Relationship"
+    ],
+    "keywords": [],
+    "substances": [
+     "Anti-Inflammatory Agents",
+     "Chaperonin 10",
+     "Immunologic Factors",
+     "Recombinant Proteins"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_8va4q7wBA3p3DMvpaEarELRYfIm",
+    "pmid": "26547109",
+    "pmcid": null,
+    "doi": "10.1016/j.jdermsci.2015.10.009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26547109/",
+    "title": "Brodalumab, a human anti-interleukin-17-receptor antibody in the treatment of Japanese patients with moderate-to-severe plaque psoriasis: Efficacy and safety results from a phase II randomized controlled study",
+    "abstract": "BACKGROUND: \nBrodalumab (KHK4827 or AMG 827) is a human monoclonal antibody that binds to the human interleukin (IL)-17 receptor A and blocks the biological activities of IL-17A, IL-17F, IL-17A/F, and IL-17E also known as IL-25. A 12-week phase 2 trial in the USA, Europe, and other countries showed the good efficacy of brodalumab in treating patients with moderate to severe plaque psoriasis. However, with the exception of a phase 1 study, a clinical trial of brodalumab in psoriasis has not been undertaken in Japan.\nOBJECTIVE: \nTo evaluate the efficacy and safety of brodalumab in Japanese patients with moderate-to-severe plaque psoriasis, including psoriatic arthritis, in a multicenter, randomized, double-blind, placebo-controlled, parallel-group comparative phase 2 study, and to assess the pharmacokinetics of brodalumab.\nMETHODS: \nJapanese patients with moderate-to-severe plaque psoriasis, including psoriatic arthritis, were randomized to receive 70mg, 140mg, or 210mg of brodalumab, or placebo, injected subcutaneously at baseline and weeks 1, 2, 4, 6, 8, and 10. The primary efficacy endpoint was the percentage improvement in the Psoriasis Area and Severity Index (PASI) score from baseline to week 12. Secondary efficacy endpoints included the percentage of patients with \u226575% reduction of PASI scores (PASI 75), \u226590% (PASI 90), and 100% (PASI 100) and the percentage of patients with a static physician's global assessment (sPGA) of 0 (clear) or 1 (almost clear) at week 12. Safety was evaluated by assessing the adverse events (AE) and the patients' hematologic and laboratory values.\nRESULTS: \nAt week 12, the mean percentage improvements in the PASI scores were 37.7%, 82.2%, 96.8%, and 9.4% in the 70mg, 140mg, 210mg, and placebo groups, respectively, (p<0.001 for all comparisons with placebo). The percentage of patients with PASI 75, PASI 90, and PASI 100 at week 12 were 7.9%, 2.6%, and 0%, respectively, in the placebo group, 25.6%, 15.4%, and 2.6%, respectively, in the 70mg brodalumab group, 78.4%, 64.9%, and 35.1%, respectively, in the 140mg brodalumab group, and 94.6%, 91.9%, and 59.5%, respectively, in the 210mg brodalumab group. Concerning psoriatic arthritis, at week 12, the numbers (%) of patients fulfilling the American College of Rheumatology response criteria for a 20% improvement were 0 (0%) in the placebo group, and 1 (20%), 2 (40%), and 4 (100%) in the 70mg, 140mg, and 210mg brodalumab groups, respectively. The percentages of patients with Dermatology Life Quality Index scores of 0 or 1 at week 12 were greater in the 140mg (54.1%) and the 210mg (56.8%) brodalumab groups than in the placebo group (8.8%). The most common AE in the brodalumab groups were nasopharyngitis (12.4% vs. 7.9% for placebo), diarrhea (5.3% vs. 0%), upper respiratory tract inflammation (3.5% vs. 0%), and folliculitis (3.5% vs. 0%).\nCONCLUSION: \nThe rapid, robust efficacy of brodalumab and its favorable safety profile shown in the current study confirm previous studies conducted in Caucasian people, further warranting the use of brodalumab as a new treatment option for plaque psoriasis.",
+    "authors": [
+     "Hidemi Nakagawa",
+     "Hiroaki Niiro",
+     "Kenji Ootaki",
+     "Japanese brodalumab study group"
+    ],
+    "journal": "Journal of dermatological science",
+    "issn": "0923-1811",
+    "volumeIssue": "81(1)",
+    "language": "eng",
+    "publicationDate": "2015-10-24",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Clinical Trial, Phase II",
+     "Journal Article",
+     "Multicenter Study",
+     "Randomized Controlled Trial",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 142,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adult",
+     "Aged",
+     "Antibodies, Monoclonal",
+     "Antibodies, Monoclonal, Humanized",
+     "Arthritis, Psoriatic",
+     "Asian People",
+     "Double-Blind Method",
+     "Female",
+     "Humans",
+     "Japan",
+     "Male",
+     "Middle Aged",
+     "Psoriasis",
+     "Receptors, Interleukin-17",
+     "Severity of Illness Index",
+     "Treatment Outcome",
+     "Young Adult"
+    ],
+    "keywords": [],
+    "substances": [
+     "Antibodies, Monoclonal",
+     "Antibodies, Monoclonal, Humanized",
+     "Receptors, Interleukin-17",
+     "brodalumab"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

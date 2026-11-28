@@ -1,0 +1,181 @@
+{
+ "core": "genecore",
+ "query": "BCL2L11",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_sN1YTQIZfYgbC7rlBNqo9IQWfU",
+    "ensemblGeneId": "ENSG00000153094",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:994",
+    "symbol": "BCL2L11",
+    "name": "BCL2 like 11",
+    "synonyms": [
+     "BOD",
+     "BimL",
+     "BimEL",
+     "BimS",
+     "BIM",
+     "Bcl2-L-11",
+     "BAM"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene belongs to the BCL-2 protein family. BCL-2 family members form hetero- or homodimers and act as anti- or pro-apoptotic regulators that are involved in a wide variety of cellular activities. The protein encoded by this gene contains a Bcl-2 homology domain 3 (BH3). It has been shown to interact with other members of the BCL-2 protein family and to act as an apoptotic activator. The expression of this gene can be induced by nerve growth factor (NGF), as well as by the forkhead transcription factor FKHR-L1, which suggests a role of this gene in neuronal and lymphocyte apoptosis. Transgenic studies of the mouse counterpart suggested that this gene functions as an essential initiator of apoptosis in thymocyte-negative selection. Several alternatively spliced transcript variants of this gene have been identified. [provided by RefSeq, Jun 2013]",
+    "location": "2q13",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "10018",
+    "hgncId": "HGNC:994",
+    "uniprotIds": [
+     "O43521"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1277",
+      "name": "BCL2 homology region 3 (BH3) only"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000393256.8",
+     "NM_138621.5"
+    ],
+    "omimId": [
+     "603827"
+    ],
+    "orphanet": "469980",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of transcription factor activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HepaRG"
+      ],
+      "sources": [
+       {
+        "name": "LTEA_HepaRG_BCL2L11_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "LTEA_HepaRG_BCL2L11_up",
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "osteonecrosis when treated with corticosteroids",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000153094",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "corticosteroids induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "osteonecrosis",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000153094",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "corticosteroids induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Ion channel",
+      "Other ion channel",
+      "Miscellaneous ion channel",
+      "Bcl-2 family"
+     ],
+     "leafChemblClassId": 767
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 108,
+      "expected": 92.761,
+      "oe": 1.1643,
+      "oeLower": 0.9963,
+      "oeUpper": 1.3661,
+      "constraintZ": -0.9441
+     },
+     "missense": {
+      "observed": 292,
+      "expected": 260.86,
+      "oe": 1.1194,
+      "oeLower": 1.0175,
+      "oeUpper": 1.2333,
+      "constraintZ": -0.8224
+     },
+     "lossOfFunction": {
+      "observed": 15,
+      "expected": 20.641,
+      "oe": 0.7267,
+      "oeLower": 0.4862,
+      "oeUpper": 1.119,
+      "loeuf": 1.119,
+      "pli": 0.0001,
+      "loeufDecile": 6,
+      "loeufRank": 12616
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.0072,
+     "medianGeneEffect": 0.0049,
+     "minGeneEffect": -0.5047,
+     "topDependencies": [
+      {
+       "cellLineName": "UM-UC-16",
+       "depmapId": "ACH-001409",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.5047,
+       "expression": 3.057
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1037 @@
+{
+ "core": "trialcore",
+ "query": "brodalumab Crohn's disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_OJSfib5mJYBIyReyoYoiJGJis1H",
+    "nctId": "NCT01150890",
+    "registryId": "NCT01150890",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01150890",
+    "url": "https://clinicaltrials.gov/study/NCT01150890",
+    "briefTitle": "Brodalumab (AMG 827) in Adults With Moderate to Severe Crohn's Disease",
+    "officialTitle": "A Randomized, Double-blind, Placebo-controlled Study to Evaluate the Safety, Tolerability, and Efficacy of AMG 827 in Subjects With Moderate to Severe Crohn's Disease",
+    "briefSummary": "The study will examine the safety and effectiveness of brodalumab for the treatment of moderate to severe Crohn's disease. Participants will randomly assigned to receive either brodalumab or placebo (a lookalike liquid that doesn't have any drug in it) and neither the doctor nor the patient will know what treatment is being given.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-11-09",
+    "primaryCompletionDate": "2011-10-15",
+    "completionDate": "2011-10-15",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 130,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Amgen",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Brodalumab",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "brodalumab"
+    ],
+    "facilityCountries": [
+     "NL",
+     "ES",
+     "US",
+     "BE",
+     "AU",
+     "PL",
+     "CA",
+     "FR"
+    ],
+    "keywords": [
+     "Colonic Chron's Disease",
+     "Ileal Crohn's Disease",
+     "Ileo-colonic Crohn's Disease"
+    ],
+    "orgStudyId": "20090072",
+    "secondaryIds": [
+     "2010-019544-39"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Who Achieved Clinical Remission at Week 6"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Area Under the Serum Concentration Versus Time Curve From Time Zero to 28 Days (AUC0-28) for Brodalumab",
+     "Area Under the Serum Concentration Versus Time Curve, From Time Zero to the Last Measurable Concentration (AUClast) for Brodalumab",
+     "Change From Baseline in CDAI at Week 6",
+     "Maximum Observed Concentration (Cmax) of Brodalumab",
+     "Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+     "Percentage of Participants Who Achieved a CDAI Response at Week 6",
+     "Time to Maximum Observed Concentration (Tmax) of Brodalumab"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2022-01-03",
+    "whyStopped": "The study was terminated early based on an imbalance in worsening Crohn's disease in active treatment groups",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Brodalumab 210 mg",
+      "description": "Participants received 210 mg brodalumab intravenously at baseline and week 4."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Brodalumab 350 mg",
+      "description": "Participants received 350 mg brodalumab intravenously at baseline and week 4."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Brodalumab 700 mg",
+      "description": "Participants received 700 mg brodalumab intravenously at baseline and week 4."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants received placebo intravenously at baseline and week 4."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HdDnhAfjc2NZFkv09hMZgg3KL8T",
+    "nctId": "NCT01199302",
+    "registryId": "NCT01199302",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01199302",
+    "url": "https://clinicaltrials.gov/study/NCT01199302",
+    "briefTitle": "Long-term Safety Study of Brodalumab in Adults With Crohn's Disease",
+    "officialTitle": "A Long-term Assessment of Safety and Efficacy of AMG 827 Treatment in Subjects With Crohn's Disease",
+    "briefSummary": "The purpose of this study is to evaluate the safety and efficacy of long-term treatment with brodalumab in adults with Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-02-02",
+    "primaryCompletionDate": "2011-10-18",
+    "completionDate": "2011-10-18",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 67,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Amgen",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammation",
+     "Inflammatory Bowel Diseases",
+     "Irritable Bowel Syndrome"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Brodalumab"
+    ],
+    "interventionMeshTerms": [
+     "brodalumab"
+    ],
+    "facilityCountries": [
+     "NL",
+     "ES",
+     "US",
+     "BE",
+     "AU",
+     "PL",
+     "CA",
+     "FR"
+    ],
+    "keywords": [
+     "Amgen",
+     "bowel",
+     "colon",
+     "Crohn's",
+     "gastrointestinal",
+     "IBD",
+     "IBS",
+     "Inflammation",
+     "Inflammatory Bowel Disease",
+     "Irritable Bowel Syndrome"
+    ],
+    "orgStudyId": "20100008",
+    "secondaryIds": [
+     "2010-020881-53"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Treatment-emergent Adverse Events (TEAEs)",
+     "Percentage of Participants Who Achieved Clinical Remission",
+     "Percentage of Participants Who Achieved a CDAI Response"
+    ],
+    "secondaryOutcomeMeasures": [
+     "CDAI Score Over Time",
+     "Change From Baseline in C-reactive Protein (CRP) Levels Over Time",
+     "Change From Baseline in CDAI Score Over Time",
+     "Number of Participants Who Developed Anti-brodalumab Binding Antibodies"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2021-12-28",
+    "whyStopped": "The study was terminated early based on an imbalance in worsening Crohn's disease in active treatment groups.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Brodalumab 350 mg",
+      "description": "Participants received brodalumab 350 mg intravenously (IV) on day 1, week 4 and every 4 weeks thereafter for up to 132 weeks."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_6TZAgqSv0nOKF9RPUz98Z8oFDes",
+    "nctId": "NCT01290042",
+    "registryId": "NCT01290042",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01290042",
+    "url": "https://clinicaltrials.gov/study/NCT01290042",
+    "briefTitle": "Study to Evaluate Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of AMG 181.",
+    "officialTitle": "A Phase 1, Randomized, Double-Blind, Placebo-controlled, Ascending Multiple Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of AMG 181 in Healthy Subjects, in Subjects With Active Ulcerative Colitis, and in Subjects With Active Crohn's Disease.",
+    "briefSummary": "To assess the safety and tolerability of multiple subcutaneous doses of AMG 181 in healthy subjects, in subjects with active ulcerative colitis, and in subjects with active Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-02-28",
+    "primaryCompletionDate": "2014-04-30",
+    "completionDate": "2014-05-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 43,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Amgen",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "AMG 181",
+     "Placebo for AMG 181"
+    ],
+    "interventionMeshTerms": [
+     "abrilumab"
+    ],
+    "facilityCountries": [
+     "AU",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "20101261",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To assess the number of adverse events per subject, after multiple subcutaneous doses of AMG 181 in in healthy subjects, in subjects with active ulcerative colitis, and in subjects with active Crohn's disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "To assess receptor saturation percentages relative to baseline after multiple doses of AMG 181.",
+     "To evaluate changes in peripheral blood T lymphocyte subsets counts relative to baseline after multiple doses of AMG 181.",
+     "To measure the area under the plasma concentration curve versus time of drug AMG 181."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Active arm",
+      "description": "Four escalating dose levels of AMG 181 administered as multiple doses of AMG 181 in healthy subjects, in subjects with active ulcerative colitis, and in subjects with active Crohn's disease."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Placebo arm",
+      "description": "Four escalating dose levels of AMG 181 administered as multiple doses of AMG 181 in healthy subjects, in subjects with active ulcerative colitis, and in subjects with active Crohn's disease."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_CnJaovQe0iMSRqNQN8LAGUzrw0L",
+    "nctId": null,
+    "registryId": "JPRN-jRCT1080225069",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "briefTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "officialTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2020-08-19",
+    "primaryCompletionDate": null,
+    "completionDate": "2022-04-25",
+    "lastUpdateDate": "2026-11-11",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 152,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Takeda Pharmaceutical Company Limited",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "PwC Consulting LCC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Takeda Pharmaceutical Company Limited",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+      "name": "Takeda (Japan)",
+      "rorId": "04hjbmv12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "PwC Consulting LCC",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : Biologics for the treatment of Crohn's disease INN of investigational material : - Therapeutic category code : 239 Other agents affecting digestive organs Dosage and Administration for Investigational material : - control material(s) Generic name etc : - INN of investigational material : - Therapeutic category code : --- Other Dosage and Administration for Investigational material : -"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-205164"
+    ],
+    "primaryOutcomeMeasures": [
+     "other Proportion of patients with a digital twin match in the virtual patients' library Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation other Proportion of correct predictions across biomarkers, clinical outcomes, endoscopic images and treatment sequences dimensions Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "efficacy Changes in CDAI, CDEIS and SES-CD scores from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation CDAI, CDEIS and SES-CD scores are used to assess Crohn's disease activity, with higher scores indicating more severe disease. efficacy Proportion of patients achieving endoscopic mucosal healing at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic mucosal healing is defined as absence of ulceration. efficacy Proportion of patients achieving endoscopic response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic response is defined a >= 50% improvement from the baseline in SES-CD. efficacy Proportion of patients achieving clinical response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical response is defined as a >= 100-point decrease in CDAI score from the initiation of biologics. efficacy Proportion of patients achieving clinical remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical remission is defined as CDAI score of = efficacy Proportion of patients achieving a corticosteroids free remission at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The corticosteroids free remission is defined as the clinical remission with corticosteroid-free, though corticosteroids were used at the initiation of biologics. safety Proportion of patients switching from a biologic treatment to another one Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Proportion of patients demonstrating a complication as bowel stricture, internal penetrating disease or non-perianal surgery, notably bowel resection or stricturoplasty after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Biomarkers as serum CRP, serum albumin and fecal calprotectin: changes in concentration from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation safety Number of Participants who have One or More Adverse Events Timeframe: Up to Week 104 after a biologic treatment initiation Adverse event (AE) is defined as any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have a causal relationship with this treatment. efficacy Proportion of patients achieving endoscopic remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic remission is defined as SES-CD score of <=4."
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_V9jpJ3SAfnA0uIodzm1IeRLDVg0",
+    "nctId": null,
+    "registryId": "ChiCTR2000039699",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=63083",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=63083",
+    "briefTitle": "A Phase 4 Clinical Study to Evaluate the Efficacy and Safety of Induction and Maintenance Therapy of Brodalumab (KHK4827) in Subjects with Moderate to Severe Plaque Psoriasis",
+    "officialTitle": "A Phase 4 Clinical Study to Evaluate the Efficacy and Safety of Induction and Maintenance Therapy of Brodalumab (KHK4827) in Subjects with Moderate to Severe Plaque Psoriasis",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-12-03",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 400,
+    "enrollmentType": null,
+    "sponsorName": "Peking University People's Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Peking University People's Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_QVX0h8YPiSl837d7GXJbcpY07W4",
+      "name": "Peking University People's Hospital",
+      "rorId": "035adwg89",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "The treatment of moderate to severe Plaque psoriasis in adult patients who are candidates for systemic therapy or phototherapy"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Brodalumab Injection (KHK4827) 210 mg Q2W",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To evaluate the proportion of subjects achieving 75% improvement from baseline in Psoriasis Area and Severity Index (PASI",
+     "PASI 75) at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "To evaluate the proportion of subjects achieving 100% improvement from baseline in PASI (PASI 100) at Week 12",
+     "To evaluate static physician's global assessment (sPGA) of \"clear or almost clear (0 or 1)\" at Week 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_SsTKsqbDbANalMMKRkVMApygZpi",
+    "nctId": "NCT04614298",
+    "registryId": "NCT04614298",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04614298",
+    "url": "https://clinicaltrials.gov/study/NCT04614298",
+    "briefTitle": "A Phase 4 Study of Brodalumab (KHK4827) in Subjects With Moderate to Severe Plaque Psoriasis",
+    "officialTitle": "A Phase 4 Clinical Study to Evaluate the Efficacy and Safety of Induction and Maintenance Therapy of Brodalumab (KHK4827) in Subjects With Moderate to Severe Plaque Psoriasis",
+    "briefSummary": "The objective of this study is assessing the efficacy and safety of brodalumab in Chinese subjects with moderate to severe plaque psoriasis.",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-01-31",
+    "primaryCompletionDate": "2022-02-28",
+    "completionDate": "2022-11-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Kyowa Kirin Co., Ltd.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Kyowa Kirin China Pharmaceutical Co., Ltd."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Kyowa Kirin Co., Ltd.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_5Et2bO21OJdJO0wlJnrX78yHn8M",
+      "name": "Kyowa Kirin (Japan)",
+      "rorId": "000wej815",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Kyowa Kirin China Pharmaceutical Co., Ltd.",
+      "organization": {
+       "amassId": "AMOC_5Et2bO21OJdJO0wlJnrX78yHn8M",
+       "name": "Kyowa Kirin (Japan)",
+       "rorId": "000wej815",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Moderate to Severe Plaque Psoriasis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "KHK4827-Active",
+     "KHK4827-Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "4827-CN001",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To evaluate the proportion of subjects achieving 75% improvement from baseline in Psoriasis Area and Severity Index (PASI; PASI 75) at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "To evaluate static physician's global assessment (sPGA) of clear or almost clear (0 or 1) at Week 12",
+     "To evaluate the proportion of subjects achieving 100% improvement from baseline in PASI (PASI 100) at Week 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Due to the reconsideration of KHK4827's business in China, it. was decided to withdraw this clinical trial prior to enrollment of first participant.",
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "KHK4827 210 mg SC (Subcutaneous)",
+      "description": "Single SC administration"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo SC",
+      "description": "Single SC administration"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_9gvewBbyswpZNp58zTEwFVGF5nu",
+    "nctId": "NCT03240809",
+    "registryId": "NCT03240809",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03240809",
+    "url": "https://clinicaltrials.gov/study/NCT03240809",
+    "briefTitle": "An Open-label, Single-dose Study to Evaluate Safety, Tolerability, and Pharmacokinetics of Brodalumab in Pediatric Subjects",
+    "officialTitle": "An Open-label, Single-dose Study to Evaluate Safety, Tolerability, and Pharmacokinetics of Brodalumab in Pediatric Subjects (6 to < 18 Years Old) With Severe Plaque Psoriasis",
+    "briefSummary": "An Open-label, Single-dose Study to Evaluate Safety, Tolerability, and Pharmacokinetics of Brodalumab in Pediatric Subjects",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-01-24",
+    "primaryCompletionDate": "2028-12-31",
+    "completionDate": "2029-06-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Bausch Health Americas, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bausch Health Americas, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_5P9koc61Veodsxq8j57rpNFyvpO",
+      "name": "Bausch Health (United States)",
+      "rorId": "00zdkew04",
+      "root": {
+       "amassId": "AMOC_XjmTIzFTMOpuQvFHEDLAmYsD9uY",
+       "name": "Bausch Health (Canada)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Psoriasis"
+    ],
+    "conditionMeshTerms": [
+     "Psoriasis"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Brodalumab",
+     "Brodalumab"
+    ],
+    "interventionMeshTerms": [
+     "brodalumab"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "V01-BROA-401",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "maximum observed concentration (Cmax)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 6,
+    "maxAgeYears": 18,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 1",
+      "description": "(ages 12 to \\<18 years): 140 mg SC dose of brodalumab"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 2",
+      "description": "(ages 6 to \\<12 years): 70 mg SC dose of brodalumab"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_N3WdX06f1PWzGufJkw0Mfz0mxn5",
+    "nctId": "NCT01696396",
+    "registryId": "NCT01696396",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01696396",
+    "url": "https://clinicaltrials.gov/study/NCT01696396",
+    "briefTitle": "Abrilumab (AMG 181) in Adults With Moderate to Severe Crohn's Disease",
+    "officialTitle": "A Randomized, Double-blind, Placebo-controlled Study to Evaluate the Safety, Tolerability, and Efficacy of AMG 181 in Subjects With Moderate to Severe Crohn's Disease",
+    "briefSummary": "The primary objective of this study is to evaluate the efficacy of abrilumab as measured by the proportion of participants achieving Crohn's Disease Activity Index (CDAI) remission (CDAI \\< 150) after treatment for 8 weeks.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-12-04",
+    "primaryCompletionDate": "2014-12-26",
+    "completionDate": "2018-04-10",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 254,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Amgen",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Abrilumab",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "abrilumab"
+    ],
+    "facilityCountries": [
+     "DK",
+     "FR",
+     "NL",
+     "US",
+     "HU",
+     "CH",
+     "GB",
+     "BE",
+     "CA",
+     "DE",
+     "CZ",
+     "AT"
+    ],
+    "keywords": [
+     "IBD, Crohn's Disease"
+    ],
+    "orgStudyId": "20110232",
+    "secondaryIds": [
+     "2012-000529-31"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Remission at Week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in CDAI Score at Week 12",
+     "Change From Baseline in CDAI Score at Week 8",
+     "Percentage of Participants With Remission at Week 12",
+     "Percentage of Participants With Response at Week 12",
+     "Percentage of Participants With Response at Week 8",
+     "Percentage of Participants With Sustained Remission at Both Week 12 and Week 24",
+     "Percentage of Participants With Sustained Remission at Both Week 8 and Week 24"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2019-06-27",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Abrilumab 21 mg Q4W/Abrilumab 210 mg Q3M",
+      "description": "Participants received 21 mg abrilumab by subcutaneous injection on day 1, week 2, week 4, and every 4 weeks (Q4W) thereafter until week 24.\nDuring the open-label period, participants received abrilumab 210 mg once every 3 months (Q3M) for 108 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Abrilumab 70 mg Q4W/Abrilumab 210 mg Q3M",
+      "description": "Participants received 70 mg abrilumab by subcutaneous injection on day 1, week 2, week 4, and every 4 weeks thereafter until week 24.\nDuring the open-label period, participants received abrilumab 210 mg once every 3 months (Q3M) for 108 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Abrilumab 210 mg/Abrilumab 210 mg Q3M",
+      "description": "Participants received a single dose of 210 mg abrilumab by subcutaneous injection on day 1, followed by placebo at week 2, week 4, and every 4 weeks thereafter until week 24.\nDuring the open-label period, participants received abrilumab 210 mg once every 3 months (Q3M)for 108 weeks."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo Q4W/Abrilumab 210 mg Q3M",
+      "description": "Participants received placebo by subcutaneous injection on day 1, week 2, week 4, and every 4 weeks thereafter until week 24.\nDuring the open-label period, participants received abrilumab 210 mg once every 3 months (Q3M) for 108 weeks."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_G7cqg6gmyan5CscQ2K33YeNclUC",
+    "nctId": "NCT04979520",
+    "registryId": "NCT04979520",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04979520",
+    "url": "https://clinicaltrials.gov/study/NCT04979520",
+    "briefTitle": "Molecular Characteristics of Brodalumab in Hidradenitis Suppurativa",
+    "officialTitle": "A Small Pilot Study to Develop Biomarkers of Weekly Brodalumab Administration in Hidradenitis Suppurativa Patients",
+    "briefSummary": "Hidradenitis suppurativa is a disease involving skin folds, causing swelling of the skin and surrounding tissues, pain, and foul-smelling discharges. Effective treatment options are lacking. Recently, clinical trials conducted in our lab found Brodalumab was an effective drug for this disease. Weekly dosing achieved superior therapeutic outcomes compared to a dosing given once in every other week. Brodalumab was safe in both regimens, but blood and tissue studies to better understand this response are still needed. By performing this small pilot study and collecting blood and tissue samples from participants treated with Brodalumab once weekly we would like to better characterize the molecular response to this treatment, identify blood and tissue markers reflecting disease severity, and better understand disease mechanisms.",
+    "acronym": null,
+    "phase": "EARLY_PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-08-05",
+    "primaryCompletionDate": "2022-07-25",
+    "completionDate": "2022-07-25",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 4,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rockefeller University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rockefeller University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_6tdq8ISafeTcXwWjC9zufTlwprl",
+      "name": "Rockefeller University",
+      "rorId": "0420db125",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Acne Inversa",
+     "Hidradenitis Suppurativa"
+    ],
+    "conditionMeshTerms": [
+     "Hidradenitis Suppurativa"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Brodalumab"
+    ],
+    "interventionMeshTerms": [
+     "brodalumab"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Acne Inversa",
+     "Brodalumab",
+     "Hidradenitis Suppurativa"
+    ],
+    "orgStudyId": "YYU1014",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Interleukin-17 receptor A (IL-17RA) saturation during brodalumab administration at week 12 vs baseline"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in levels of IL-17A, IL-17C, IL-17, CXCL1, and CXCL8",
+     "Correlate IL-17R saturation (measured by the frequencies of immune cells positive to IL-17RA by flow cytometry) with clinical measures, such as pain or the Hidradenitis Suppurativa Severity Score System (IHS4)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Brodalumab treated moderate-to-severe HS patients",
+      "description": "Weekly Brodalumab treatment 210mg/1.5ml, given subcutaneously for 12 weeks."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_QjY6Dv4ixK21t3yHdphtg3GigEM",
+    "nctId": "NCT01258205",
+    "registryId": "NCT01258205",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01258205",
+    "url": "https://clinicaltrials.gov/study/NCT01258205",
+    "briefTitle": "Multiple Ascending Doses of AMG 139 in Healthy and Crohn's Disease Subjects",
+    "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Ascending Multiple-Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of AMG 139 in Healthy Subjects and Subjects With Mild to Severe Crohn's Disease, and Pharmacodynamics of AMG 139 in Healthy Subjects and Subjects With Mild to Severe Crohn's Disease",
+    "briefSummary": "The purpose of this study is to assess the safety and tolerability of AMG 139 following multiple intravenous (IV) or subcutaneous (SC) dose administration in healthy subjects and in subjects with mild to severe Crohn's disease (CD).",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-02-28",
+    "primaryCompletionDate": "2015-02-18",
+    "completionDate": "2015-02-18",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 48,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AstraZeneca",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AstraZeneca",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "AMG 139"
+    ],
+    "interventionMeshTerms": [
+     "AMG 139"
+    ],
+    "facilityCountries": [
+     "AU",
+     "US"
+    ],
+    "keywords": [
+     "AMG 139",
+     "Amgen",
+     "Crohn's Disease"
+    ],
+    "orgStudyId": "20090519",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Safety & tolerability: treatment-emergent AEs including clinically significant changes in physical examinations, safety lab tests, ECG, vital signs, or immunogenicity to AMG 139"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Characterization of the pharmacokinetic (PK) parameters (AUCtau, Cmax, tmax) for AMG 139 after multiple IV and SC dose administrations in healthy subjects and subjects with mild to severe CD"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part B",
+      "description": "One dose level of AMG 139 administered as a multiple doses IV in subjects with mild-severe Crohn's disease."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part A",
+      "description": "Three dose levels of AMG 139 administered as a multiple doses IV or SC in healthy subjects."
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "core": "drugcore",
+ "query": "PPP5C",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_Px7q6Z2YjwyidcV9E1SCLvMmR4a",
+    "chemblId": "CHEMBL4297300",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297300",
+    "name": "LB-100",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 16 investigational indications.",
+    "synonyms": [
+     "LB 100",
+     "Lb-100"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "JUQMLSGOTNKJKI-IZUQBHJASA-N",
+    "canonicalSmiles": "CN1CCN(C(=O)C2C(C(=O)O)[C@H]3CC[C@@H]2O3)CC1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Serine/threonine protein phosphatase 2A, catalytic subunit, alpha isoform inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000113575",
+        "symbol": "PPP2CA",
+        "name": "protein phosphatase 2 catalytic subunit alpha",
+        "synonyms": [
+         "PP2Calpha",
+         "PP2AC",
+         "PP2A-alpha",
+         "RP-C",
+         "HJS3",
+         "NEDLBA",
+         "PP2Ac",
+         "PP2CA"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Serine/threonine protein phosphatase 2A, catalytic subunit, beta isoform inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000104695",
+        "symbol": "PPP2CB",
+        "name": "protein phosphatase 2 catalytic subunit beta",
+        "synonyms": [
+         "PP2Abeta",
+         "PP2A-beta",
+         "PP2CB"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Serine/threonine-protein phosphatase 5 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000011485",
+        "symbol": "PPP5C",
+        "name": "protein phosphatase 5 catalytic subunit",
+        "synonyms": [
+         "PP5",
+         "PPP5",
+         "PP-T",
+         "PPT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

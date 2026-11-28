@@ -1,0 +1,350 @@
+{
+ "core": "genecore",
+ "query": "ADCY3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_KD8yf0bYeOha99sMSYCpMbklfju",
+    "ensemblGeneId": "ENSG00000138031",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:234",
+    "symbol": "ADCY3",
+    "name": "adenylate cyclase 3",
+    "synonyms": [
+     "AC3",
+     "AC-III",
+     "KIAA0511",
+     "BMIQ19"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes adenylyl cyclase 3 which is a membrane-associated enzyme and catalyzes the formation of the secondary messenger cyclic adenosine monophosphate (cAMP). This protein appears to be widely expressed in various human tissues and may be involved in a number of physiological and pathophysiological metabolic processes. Two transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Feb 2016]",
+    "location": "2p23.3",
+    "chromosome": "2",
+    "strand": "-",
+    "entrezGeneId": "109",
+    "hgncId": "HGNC:234",
+    "uniprotIds": [
+     "O60266"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "53",
+      "name": "Adenylate cyclases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000679454.1",
+     "NM_004036.5"
+    ],
+    "omimId": [
+     "600291"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:234",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Lyase"
+     ],
+     "leafChemblClassId": 648
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 672,
+      "expected": 621.36,
+      "oe": 1.0815,
+      "oeLower": 1.0154,
+      "oeUpper": 1.1527,
+      "constraintZ": -1.2122
+     },
+     "missense": {
+      "observed": 1238,
+      "expected": 1541.6,
+      "oe": 0.8031,
+      "oeLower": 0.7665,
+      "oeUpper": 0.8416,
+      "constraintZ": 3.2978
+     },
+     "lossOfFunction": {
+      "observed": 70,
+      "expected": 119.42,
+      "oe": 0.5862,
+      "oeLower": 0.4834,
+      "oeUpper": 0.7152,
+      "loeuf": 0.7152,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6079
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 44,
+     "meanGeneEffect": -0.173,
+     "medianGeneEffect": -0.1674,
+     "minGeneEffect": -0.9171,
+     "topDependencies": [
+      {
+       "cellLineName": "KML-1",
+       "depmapId": "ACH-001539",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9171,
+       "expression": 3.2167
+      },
+      {
+       "cellLineName": "MSTO-211H",
+       "depmapId": "ACH-000335",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -0.9136,
+       "expression": 5.7158
+      },
+      {
+       "cellLineName": "KE-97",
+       "depmapId": "ACH-000167",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.8393,
+       "expression": 5.0455
+      },
+      {
+       "cellLineName": "Farage",
+       "depmapId": "ACH-001498",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.7911,
+       "expression": 6.9903
+      },
+      {
+       "cellLineName": "NZOV9",
+       "depmapId": "ACH-001991",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.77,
+       "expression": 3.3465
+      },
+      {
+       "cellLineName": "SNU-2535",
+       "depmapId": "ACH-002531",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.7622,
+       "expression": 4.7562
+      },
+      {
+       "cellLineName": "C32",
+       "depmapId": "ACH-000580",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.7613,
+       "expression": 5.2505
+      },
+      {
+       "cellLineName": "EBC-1",
+       "depmapId": "ACH-000563",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.7076,
+       "expression": 6.3336
+      },
+      {
+       "cellLineName": "C10",
+       "depmapId": "ACH-001454",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.7043,
+       "expression": 4.2937
+      },
+      {
+       "cellLineName": "TC-32",
+       "depmapId": "ACH-001205",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.6979,
+       "expression": 4.2218
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_AuR599W8oCuVUCzUuNYfsdSivPd",
+    "ensemblGeneId": "ENSG00000155897",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:239",
+    "symbol": "ADCY8",
+    "name": "adenylate cyclase 8",
+    "synonyms": [
+     "HBAC1",
+     "AC8",
+     "ADCY3"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Adenylate cyclase is a membrane bound enzyme that catalyses the formation of cyclic AMP from ATP. The enzymatic activity is under the control of several hormones, and different polypeptides participate in the transduction of the signal from the receptor to the catalytic moiety. Stimulatory or inhibitory receptors (Rs and Ri) interact with G proteins (Gs and Gi) that exhibit GTPase activity and they modulate the activity of the catalytic subunit of the adenylyl cyclase [provided by RefSeq, Jul 2008]",
+    "location": "8q24.22",
+    "chromosome": "8",
+    "strand": "-",
+    "entrezGeneId": "114",
+    "hgncId": "HGNC:239",
+    "uniprotIds": [
+     "P40145"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "53",
+      "name": "Adenylate cyclases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000286355.10",
+     "NM_001115.3"
+    ],
+    "omimId": [
+     "103070"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:239",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Lyase"
+     ],
+     "leafChemblClassId": 648
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 665,
+      "expected": 651.03,
+      "oe": 1.0215,
+      "oeLower": 0.9587,
+      "oeUpper": 1.0891,
+      "constraintZ": -0.3267
+     },
+     "missense": {
+      "observed": 1383,
+      "expected": 1598.8,
+      "oe": 0.865,
+      "oeLower": 0.8277,
+      "oeUpper": 0.9043,
+      "constraintZ": 2.302
+     },
+     "lossOfFunction": {
+      "observed": 51,
+      "expected": 119.7,
+      "oe": 0.4261,
+      "oeLower": 0.3403,
+      "oeUpper": 0.538,
+      "loeuf": 0.538,
+      "pli": 0.0294,
+      "loeufDecile": 2,
+      "loeufRank": 3783
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1227,
+     "dependentCellLines": 4,
+     "meanGeneEffect": -0.0217,
+     "medianGeneEffect": -0.0164,
+     "minGeneEffect": -0.8065,
+     "topDependencies": [
+      {
+       "cellLineName": "MG-63",
+       "depmapId": "ACH-000359",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.8065,
+       "expression": 0.2271
+      },
+      {
+       "cellLineName": "OVMIU",
+       "depmapId": "ACH-002183",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5318,
+       "expression": null
+      },
+      {
+       "cellLineName": "IGROV1",
+       "depmapId": "ACH-000966",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5278,
+       "expression": 0
+      },
+      {
+       "cellLineName": "TALL-1",
+       "depmapId": "ACH-000197",
+       "tissue": "lymphoid tissue",
+       "disease": "T-Lymphoblastic Leukemia/Lymphoma",
+       "geneEffect": -0.5154,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

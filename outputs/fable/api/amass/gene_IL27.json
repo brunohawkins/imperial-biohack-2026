@@ -1,0 +1,479 @@
+{
+ "core": "genecore",
+ "query": "IL27",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_XQWhiaYOmu7YqC3trNTptOH8ZNL",
+    "ensemblGeneId": "ENSG00000197272",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19157",
+    "symbol": "IL27",
+    "name": "interleukin 27",
+    "synonyms": [
+     "IL-27",
+     "p28",
+     "IL27p28",
+     "IL-27A",
+     "IL27A",
+     "MGC71873",
+     "IL30",
+     "IL-27 subunit alpha",
+     "IL-27-A",
+     "IL27-A"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is one of the subunits of a heterodimeric cytokine complex. This protein is related to interleukin 12A (IL12A). It interacts with Epstein-Barr virus induced gene 3 (EBI3), a protein similar to interleukin 12B (IL12B), and forms a complex that has been shown to drive rapid expansion of naive but not memory CD4(+) T cells. The complex is also found to synergize strongly with interleukin 12 to trigger interferon gamma (IFNG) production of naive CD4(+) T cells. The biological effects of this cytokine are mediated by the class I cytokine receptor (WSX1/TCRR). [provided by RefSeq, Jul 2008]",
+    "location": "16p12.1-p11.2",
+    "chromosome": "16",
+    "strand": "-",
+    "entrezGeneId": "246778",
+    "hgncId": "HGNC:19157",
+    "uniprotIds": [
+     "Q8NEV9"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3905",
+      "name": "Interleukin 12 type subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000356897.1",
+     "NM_145659.3"
+    ],
+    "omimId": [
+     "608273"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:19157",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 134,
+      "expected": 140.63,
+      "oe": 0.9529,
+      "oeLower": 0.8282,
+      "oeUpper": 1.0998,
+      "constraintZ": 0.3335
+     },
+     "missense": {
+      "observed": 299,
+      "expected": 310.39,
+      "oe": 0.9633,
+      "oeLower": 0.8766,
+      "oeUpper": 1.0601,
+      "constraintZ": 0.2756
+     },
+     "lossOfFunction": {
+      "observed": 11,
+      "expected": 27.047,
+      "oe": 0.4067,
+      "oeLower": 0.256,
+      "oeUpper": 0.6732,
+      "loeuf": 0.6732,
+      "pli": 0.3413,
+      "loeufDecile": 3,
+      "loeufRank": 5558
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1217,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0298,
+     "medianGeneEffect": -0.024,
+     "minGeneEffect": -0.6735,
+     "topDependencies": [
+      {
+       "cellLineName": "KYSE-520",
+       "depmapId": "ACH-000637",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.6735,
+       "expression": 0
+      },
+      {
+       "cellLineName": "HCE-4",
+       "depmapId": "ACH-002243",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.5994,
+       "expression": null
+      },
+      {
+       "cellLineName": "LS123",
+       "depmapId": "ACH-000501",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5666,
+       "expression": 0.2434
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_S0xmXIrl87cFoip82tCiyRTVXRA",
+    "ensemblGeneId": "ENSG00000172458",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5984",
+    "symbol": "IL17D",
+    "name": "interleukin 17D",
+    "synonyms": [
+     "IL-27",
+     "IL-17D",
+     "IL27",
+     "FLJ30846",
+     "UNQ3096/PRO21175"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytokine that shares the sequence similarity with IL17. The treatment of endothelial cells with this cytokine has been shown to stimulate the production of other cytokines including IL6, IL8 and CSF2/ GM-CSF. The increased expression of IL8 induced by this cytokine was found to be NF-kappa B-dependent. [provided by RefSeq, Jul 2008]",
+    "location": "13q12.11",
+    "chromosome": "13",
+    "strand": "+",
+    "entrezGeneId": "53342",
+    "hgncId": "HGNC:5984",
+    "uniprotIds": [
+     "Q8TAD2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3644",
+      "name": "Interleukin 17 family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000682841.1",
+     "NM_001385224.1"
+    ],
+    "omimId": [
+     "607587"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM",
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 172,
+      "expected": 141.69,
+      "oe": 1.2139,
+      "oeLower": 1.0724,
+      "oeUpper": 1.3775,
+      "constraintZ": -1.5191
+     },
+     "missense": {
+      "observed": 354,
+      "expected": 292.74,
+      "oe": 1.2093,
+      "oeLower": 1.1088,
+      "oeUpper": 1.3205,
+      "constraintZ": -1.5271
+     },
+     "lossOfFunction": {
+      "observed": 10,
+      "expected": 5.7094,
+      "oe": 1.7515,
+      "oeLower": 1.0805,
+      "oeUpper": 2.971,
+      "loeuf": 2.971,
+      "pli": 0,
+      "loeufDecile": 9,
+      "loeufRank": 18015
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 32,
+     "meanGeneEffect": -0.1547,
+     "medianGeneEffect": -0.1499,
+     "minGeneEffect": -0.8956,
+     "topDependencies": [
+      {
+       "cellLineName": "UACC-62_DAB_TRAM_R",
+       "depmapId": "ACH-002004",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.8956,
+       "expression": 4.2646
+      },
+      {
+       "cellLineName": "U-178",
+       "depmapId": "ACH-000208",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.7535,
+       "expression": 1.2517
+      },
+      {
+       "cellLineName": "MON",
+       "depmapId": "ACH-001128",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -0.7115,
+       "expression": 4.5758
+      },
+      {
+       "cellLineName": "OS052",
+       "depmapId": "ACH-002471",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.6677,
+       "expression": 3.1701
+      },
+      {
+       "cellLineName": "TM-87",
+       "depmapId": "ACH-000172",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -0.6665,
+       "expression": 3.6607
+      },
+      {
+       "cellLineName": "Set-2",
+       "depmapId": "ACH-000195",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.6464,
+       "expression": 0.2094
+      },
+      {
+       "cellLineName": "OAW42",
+       "depmapId": "ACH-000704",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.6455,
+       "expression": 1.2656
+      },
+      {
+       "cellLineName": "22Rv1",
+       "depmapId": "ACH-000956",
+       "tissue": "prostate gland",
+       "disease": "Prostate Adenocarcinoma",
+       "geneEffect": -0.6205,
+       "expression": 2.623
+      },
+      {
+       "cellLineName": "NB13",
+       "depmapId": "ACH-002280",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.6196,
+       "expression": null
+      },
+      {
+       "cellLineName": "DL-221",
+       "depmapId": "ACH-002708",
+       "tissue": "external soft tissue zone",
+       "disease": "Liposarcoma",
+       "geneEffect": -0.6108,
+       "expression": 2.4546
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_CSz3KULrGc1Fi61vL8vnFhIi8Co",
+    "ensemblGeneId": "ENSG00000074842",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16948",
+    "symbol": "MYDGF",
+    "name": "myeloid derived growth factor",
+    "synonyms": [
+     "R33729_1",
+     "IL25",
+     "SF20",
+     "IL-25",
+     "IL-27",
+     "IL27",
+     "IL27w",
+     "C19orf10",
+     "EUROIMAGE1875335"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene was previously thought to support proliferation of lymphoid cells and was considered an interleukin. However, this activity has not been reproducible and the function of this protein is currently unknown. [provided by RefSeq, Jul 2008]",
+    "location": "19p13.3",
+    "chromosome": "19",
+    "strand": "-",
+    "entrezGeneId": "56005",
+    "hgncId": "HGNC:16948",
+    "uniprotIds": [
+     "Q969H8"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000262947.8",
+     "NM_019107.4"
+    ],
+    "omimId": [
+     "606746"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "UniProt SigP or TMHMM",
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 105,
+      "expected": 102.46,
+      "oe": 1.0248,
+      "oeLower": 0.875,
+      "oeUpper": 1.2052,
+      "constraintZ": -0.1499
+     },
+     "missense": {
+      "observed": 245,
+      "expected": 234.75,
+      "oe": 1.0437,
+      "oeLower": 0.9405,
+      "oeUpper": 1.1602,
+      "constraintZ": -0.2853
+     },
+     "lossOfFunction": {
+      "observed": 29,
+      "expected": 24.187,
+      "oe": 1.199,
+      "oeLower": 0.8928,
+      "oeUpper": 1.6348,
+      "loeuf": 1.6348,
+      "pli": 0,
+      "loeufDecile": 9,
+      "loeufRank": 16886
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 5,
+     "meanGeneEffect": -0.0575,
+     "medianGeneEffect": -0.0593,
+     "minGeneEffect": -0.5685,
+     "topDependencies": [
+      {
+       "cellLineName": "NB69",
+       "depmapId": "ACH-002083",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.5685,
+       "expression": null
+      },
+      {
+       "cellLineName": "KARPAS 1718",
+       "depmapId": "ACH-001533",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5389,
+       "expression": 5.3697
+      },
+      {
+       "cellLineName": "HEC-151",
+       "depmapId": "ACH-000972",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.5303,
+       "expression": 7.4287
+      },
+      {
+       "cellLineName": "RH-41",
+       "depmapId": "ACH-000100",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdomyosarcoma",
+       "geneEffect": -0.5261,
+       "expression": 6.2239
+      },
+      {
+       "cellLineName": "NCI-H1836",
+       "depmapId": "ACH-000559",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.5099,
+       "expression": 6.8272
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "core": "genecore",
+ "query": "BANK1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_1rYlbI2rKpYUR4CG0sa61t2gqyb",
+    "ensemblGeneId": "ENSG00000153064",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18233",
+    "symbol": "BANK1",
+    "name": "B cell scaffold protein with ankyrin repeats 1",
+    "synonyms": [
+     "BANK",
+     "FLJ20706"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a B-cell-specific scaffold protein that functions in B-cell receptor-induced calcium mobilization from intracellular stores. This protein can also promote Lyn-mediated tyrosine phosphorylation of inositol 1,4,5-trisphosphate receptors. Polymorphisms in this gene are associated with susceptibility to systemic lupus erythematosus. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Oct 2009]",
+    "location": "4q24",
+    "chromosome": "4",
+    "strand": "+",
+    "entrezGeneId": "55024",
+    "hgncId": "HGNC:18233",
+    "uniprotIds": [
+     "Q8NDB2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "403",
+      "name": "Ankyrin repeat domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000322953.9",
+     "NM_017935.5"
+    ],
+    "omimId": [
+     "610292"
+    ],
+    "orphanet": "353589",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 334,
+      "expected": 308.36,
+      "oe": 1.0832,
+      "oeLower": 0.9906,
+      "oeUpper": 1.1858,
+      "constraintZ": -0.8713
+     },
+     "missense": {
+      "observed": 987,
+      "expected": 932.18,
+      "oe": 1.0588,
+      "oeLower": 1.005,
+      "oeUpper": 1.1159,
+      "constraintZ": -0.7657
+     },
+     "lossOfFunction": {
+      "observed": 95,
+      "expected": 94.54,
+      "oe": 1.0049,
+      "oeLower": 0.8512,
+      "oeUpper": 1.1917,
+      "loeuf": 1.1917,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 13624
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1255,
+     "dependentCellLines": 10,
+     "meanGeneEffect": -0.0511,
+     "medianGeneEffect": -0.0506,
+     "minGeneEffect": -0.6634,
+     "topDependencies": [
+      {
+       "cellLineName": "PACADD-188",
+       "depmapId": "ACH-001382",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.6634,
+       "expression": 1.4558
+      },
+      {
+       "cellLineName": "KP-N-RT-BM-1",
+       "depmapId": "ACH-000345",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.6314,
+       "expression": 0.2094
+      },
+      {
+       "cellLineName": "DB",
+       "depmapId": "ACH-000334",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6016,
+       "expression": 0.0104
+      },
+      {
+       "cellLineName": "CAL-12T",
+       "depmapId": "ACH-000826",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5832,
+       "expression": 1.3698
+      },
+      {
+       "cellLineName": "OS457",
+       "depmapId": "ACH-002688",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.561,
+       "expression": 0.3291
+      },
+      {
+       "cellLineName": "D-423MG",
+       "depmapId": "ACH-002228",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.5479,
+       "expression": null
+      },
+      {
+       "cellLineName": "U-2904",
+       "depmapId": "ACH-001677",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5262,
+       "expression": 2.4823
+      },
+      {
+       "cellLineName": "CCLF_PEDS_0019_T",
+       "depmapId": "ACH-002433",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.5237,
+       "expression": 0.3498
+      },
+      {
+       "cellLineName": "RERF-GC-1B",
+       "depmapId": "ACH-000144",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5123,
+       "expression": 1.6822
+      },
+      {
+       "cellLineName": "CHLA-136",
+       "depmapId": "ACH-001465",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.5014,
+       "expression": 0.1636
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_3xJ72ZOFdzS3biY8qdJBZKLpTOq",
+    "ensemblGeneId": "ENSG00000251309",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58860",
+    "symbol": "BANK1-AS1",
+    "name": "BANK1 antisense RNA 1",
+    "synonyms": [],
+    "geneType": null,
+    "summary": null,
+    "location": "4q24",
+    "chromosome": "4",
+    "strand": "-",
+    "entrezGeneId": null,
+    "hgncId": "HGNC:58860",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

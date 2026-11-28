@@ -1,0 +1,231 @@
+{
+ "core": "genecore",
+ "query": "RUNX3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_JhYOqCdrFqk7xKlwg6aQzjWaXx1",
+    "ensemblGeneId": "ENSG00000020633",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10473",
+    "symbol": "RUNX3",
+    "name": "RUNX family transcription factor 3",
+    "synonyms": [
+     "AML2",
+     "PEBP2A3",
+     "CBFA3",
+     "CBF-alpha-3",
+     "PEA2-alpha C",
+     "PEBP2-alpha C",
+     "PEBP2aC"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the runt domain-containing family of transcription factors. A heterodimer of this protein and a beta subunit forms a complex that binds to the core DNA sequence 5'-PYGPYGGT-3' found in a number of enhancers and promoters, and can either activate or suppress transcription. It also interacts with other transcription factors. It functions as a tumor suppressor, and the gene is frequently deleted or transcriptionally silenced in cancer. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Mar 2016]",
+    "location": "1p36.11",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "864",
+    "hgncId": "HGNC:10473",
+    "uniprotIds": [
+     "Q13761"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     },
+     {
+      "id": "1880",
+      "name": "Runt-related transcription factors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000308873.11",
+     "NM_004350.3"
+    ],
+    "omimId": [
+     "600210"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 270,
+      "expected": 269.17,
+      "oe": 1.0031,
+      "oeLower": 0.9083,
+      "oeUpper": 1.1094,
+      "constraintZ": -0.03
+     },
+     "missense": {
+      "observed": 469,
+      "expected": 629.45,
+      "oe": 0.7451,
+      "oeLower": 0.6909,
+      "oeUpper": 0.8042,
+      "constraintZ": 2.7276
+     },
+     "lossOfFunction": {
+      "observed": 10,
+      "expected": 27.747,
+      "oe": 0.3604,
+      "oeLower": 0.2223,
+      "oeUpper": 0.6113,
+      "loeuf": 0.6113,
+      "pli": 0.7151,
+      "loeufDecile": 2,
+      "loeufRank": 4764
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1253,
+     "dependentCellLines": 26,
+     "meanGeneEffect": -0.0769,
+     "medianGeneEffect": -0.0704,
+     "minGeneEffect": -1.1635,
+     "topDependencies": [
+      {
+       "cellLineName": "MEC-1",
+       "depmapId": "ACH-000405",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.1635,
+       "expression": 5.7208
+      },
+      {
+       "cellLineName": "MJ",
+       "depmapId": "ACH-000077",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -1.132,
+       "expression": 6.7387
+      },
+      {
+       "cellLineName": "HNT-34",
+       "depmapId": "ACH-000299",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.1113,
+       "expression": 5.3359
+      },
+      {
+       "cellLineName": "Hs 936.T",
+       "depmapId": "ACH-000801",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.9147,
+       "expression": 5.806
+      },
+      {
+       "cellLineName": "H3118",
+       "depmapId": "ACH-002239",
+       "tissue": "craniocervical region",
+       "disease": "Salivary Carcinoma",
+       "geneEffect": -0.9044,
+       "expression": null
+      },
+      {
+       "cellLineName": "Mel270",
+       "depmapId": "ACH-002014",
+       "tissue": "eye",
+       "disease": "Ocular Melanoma",
+       "geneEffect": -0.8785,
+       "expression": 3.3565
+      },
+      {
+       "cellLineName": "MM426",
+       "depmapId": "ACH-001570",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.8234,
+       "expression": 4.8946
+      },
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.7564,
+       "expression": 6.2353
+      },
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.7564,
+       "expression": 5.7518
+      },
+      {
+       "cellLineName": "HuNS1",
+       "depmapId": "ACH-000829",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6948,
+       "expression": 5.5098
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_E5mM4xuF0yk59ZpVeIbgzfCrUjT",
+    "ensemblGeneId": "ENSG00000229162",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40513",
+    "symbol": "RUNX3-AS1",
+    "name": "RUNX3 antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "1p36.11",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "105376878",
+    "hgncId": "HGNC:40513",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

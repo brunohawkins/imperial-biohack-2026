@@ -1,0 +1,170 @@
+{
+ "core": "genecore",
+ "query": "SLC7A10",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_ZCWpWvKgjPlucxB2senwV7R2y9w",
+    "ensemblGeneId": "ENSG00000130876",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11058",
+    "symbol": "SLC7A10",
+    "name": "solute carrier family 7 member 10",
+    "synonyms": [
+     "asc-1",
+     "Asc-1",
+     "ASC1",
+     "HASC-1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "SLC7A10, in association with 4F2HC (SLC3A2; MIM 158070), mediates high-affinity transport of D-serine and several other neutral amino acids (Nakauchi et al., 2000 [PubMed 10863037]).[supplied by OMIM, Mar 2008]",
+    "location": "19q13.11",
+    "chromosome": "19",
+    "strand": "-",
+    "entrezGeneId": "56301",
+    "hgncId": "HGNC:11058",
+    "uniprotIds": [
+     "Q9NS82"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2160",
+      "name": "Solute carrier family 7"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000253188.8",
+     "NM_019849.3"
+    ],
+    "omimId": [
+     "607959"
+    ],
+    "orphanet": "471102",
+    "iuphar": "HGNC:11058",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 318,
+      "expected": 314.91,
+      "oe": 1.0098,
+      "oeLower": 0.9215,
+      "oeUpper": 1.108,
+      "constraintZ": -0.1038
+     },
+     "missense": {
+      "observed": 581,
+      "expected": 698.47,
+      "oe": 0.8318,
+      "oeLower": 0.7773,
+      "oeUpper": 0.8909,
+      "constraintZ": 1.8957
+     },
+     "lossOfFunction": {
+      "observed": 30,
+      "expected": 52.67,
+      "oe": 0.5696,
+      "oeLower": 0.4261,
+      "oeUpper": 0.7726,
+      "loeuf": 0.7726,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6900
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1234,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0745,
+     "medianGeneEffect": -0.0721,
+     "minGeneEffect": -0.5233,
+     "topDependencies": [
+      {
+       "cellLineName": "HCC-95",
+       "depmapId": "ACH-000454",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5233,
+       "expression": 0.0167
+      },
+      {
+       "cellLineName": "NB6",
+       "depmapId": "ACH-002284",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.523,
+       "expression": null
+      },
+      {
+       "cellLineName": "NIH:OVCAR-3",
+       "depmapId": "ACH-000001",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5073,
+       "expression": 1.2682
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_BhEc50duVf4BawW7qf4yX1Q9tLX",
+    "ensemblGeneId": "ENSG00000267714",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58322",
+    "symbol": "SLC7A10-AS1",
+    "name": "SLC7A10 antisense RNA 1",
+    "synonyms": [],
+    "geneType": null,
+    "summary": null,
+    "location": "19q13.11",
+    "chromosome": "19",
+    "strand": "+",
+    "entrezGeneId": null,
+    "hgncId": "HGNC:58322",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,928 @@
+{
+ "core": "trialcore",
+ "query": "abatacept ulcerative colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_60Q4N2VtSdlheLPuZ4u70rF3iWU",
+    "nctId": "NCT00410410",
+    "registryId": "NCT00410410",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00410410",
+    "url": "https://clinicaltrials.gov/study/NCT00410410",
+    "briefTitle": "A Study of Abatacept in Patients With Active Ulcerative Colitis",
+    "officialTitle": "A Phase 3, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate the Clinical Efficacy and Safety of Induction and Maintenance Therapy With Abatacept in Subjects With Active Ulcerative Colitis (UC) Who Have Had an Inadequate Clinical Response and/or Intolerance to Medical Therapy",
+    "briefSummary": "The purpose of this clinical research study is to learn if abatacept can improve signs and symptoms of active ulcerative colitis in patients who have not had an adequate response to other therapies. The safety of this treatment will also be studied",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-12-31",
+    "primaryCompletionDate": "2009-06-30",
+    "completionDate": "2009-11-30",
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 591,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Bristol-Myers Squibb",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "abatacept (ABA)",
+     "placebo",
+     "abatacept"
+    ],
+    "interventionMeshTerms": [
+     "Abatacept"
+    ],
+    "facilityCountries": [
+     "NL",
+     "FR",
+     "US",
+     "IN",
+     "AU",
+     "ZA",
+     "CH",
+     "CZ",
+     "BE",
+     "BR",
+     "MX",
+     "IE",
+     "PL",
+     "DE",
+     "CA",
+     "GB",
+     "IT",
+     "PR",
+     "KR"
+    ],
+    "keywords": [],
+    "orgStudyId": "IM101-108",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Induction Period (IP); Number of Participants With Clinical Response (Per Mayo Score) at Week 12: IP Cohort 1 (IP1C)",
+     "Maintenance Period (MP); Number of Participants With Clinical Response (Per Mayo Score) at Month 12",
+     "OL; Number of Participants With AEs of Special Interest",
+     "OL; Number of Participants With Chemistry and Urinalysis Laboratory Abnormalities",
+     "OL; Number of Participants With Liver and Kidney Function and Electrolyte Laboratory Abnormalities",
+     "OL; Number of Participants With Marked Hematology Laboratory Abnormalities",
+     "OL; Number of Participants With Physical Examination Findings",
+     "Open-Label Extension Period (OL); Number of Participants With Adverse Events (AEs), Related AEs, Deaths, Serious AEs (SAEs), Related SAEs, and AEs Leading to Discontinuation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "IP; Baseline Inflammatory Bowel Disease Questionnaire (IBDQ) Score: IP1C",
+     "IP; Baseline Mayo Score: IP1C",
+     "IP; Mean Change From Baseline To Week 12 in Inflammatory Bowel Disease Questionnaire (IBDQ): IP1C",
+     "IP; Number of Participants Who Are Anti-TNF-Inadequate Responders/Anti-TNF Intolerant With Clinical Response At Week 12 Analyzed by Cochran-Armitage Trend Test for Dose-Response Relationship: IP1C",
+     "IP; Number of Participants With AEs Of Special Interest: IP1C + IP2C",
+     "IP; Number of Participants With Abatacept-Induced Antibodies: IP1C + IP2C",
+     "IP; Number of Participants With Adverse Events (AEs), Related AEs, Deaths, Serious AEs (SAEs), Related SAEs, and AEs Leading to Discontinuation: IP1C + IP2C",
+     "IP; Number of Participants With Clinical Response (Per Mayo Score) at Week 12 Analyzed by Cochran-Armitage Trend Test for Dose-Response Relationship: IP1C",
+     "IP; Number of Participants With Clinical Response At Week 12 Among Participants With Anti-TNF (Infliximab) Failure/Intolerance: IP1C",
+     "IP; Number of Participants With Marked Chemistry and Urinalysis Laboratory Abnormalities: IP1C",
+     "IP; Number of Participants With Marked Chemistry and Urinalysis Laboratory Abnormalities: IP2C",
+     "IP; Number of Participants With Marked Hematology Laboratory Abnormalities: IP1C",
+     "IP; Number of Participants With Marked Hematology, Liver and Kidney Function, and Electrolyte Laboratory Abnormalities: IP2C",
+     "IP; Number of Participants With Marked Liver and Kidney Function and Electrolyte Laboratory Abnormalities: IP1C",
+     "IP; Number of Participants With Mayo Physician Global Assessment (PGA) Subscores Indicating Mild Disease (\u22641 Point) at Week 12: IP1C",
+     "IP; Number of Participants With Mayo Rectal Bleeding Subscores Indicating Mild Disease (\u22641 Point) at Week 12: IP1C",
+     "IP; Number of Participants With Mayo Stool Frequency Subscores Indicating Mild Disease (\u22641 Point) at Week 12: IP1C",
+     "IP; Number of Participants With Physical Examination Findings: IP1C + IP2C",
+     "IP; Number of Participants in Clinical Remission (Per Mayo Score) at Week 12: IP1C",
+     "IP; Number of Participants in Clinical Remission at Week 12 Among Participants With Anti-TNF (Infliximab) Failure/Intolerance: IP1C",
+     "IP; Number of Participants in Mucosal Healing (Per Mayo Score) at Week 12: IP1C",
+     "IP; Number of Participants in Mucosal Healing at Week 12 Among Participants With Anti-TNF (Infliximab) Failure/Intolerance: IP1C",
+     "MP; Mean Change From Baseline to Month 12 in IBDQ",
+     "MP; Mean Change From Baseline to Month 12 in Short Form-36 (SF-36)",
+     "MP; Number of Participants With AEs of Special Interest",
+     "MP; Number of Participants With Abatacept-Induced Antibodies",
+     "MP; Number of Participants With Adverse Events (AEs), Related AEs, Deaths, Serious AEs (SAEs), Related SAEs, and AEs Leading to Discontinuation",
+     "MP; Number of Participants With Baseline Oral Corticosteroid Use Who Have Discontinued Corticosteroids and Achieved Clinical Remission by Month 12",
+     "MP; Number of Participants With Baseline Oral Corticosteroid Use Who Have Discontinued Corticosteroids for 90 Consecutive Days and Achieved Clinical Remission by Month 12",
+     "MP; Number of Participants With Clinical Mucosal Healing at Month 12 Among Participants With Inadequate Response/Intolerance to Prior Anti-TNF Therapy (Infliximab)",
+     "MP; Number of Participants With Clinical Remission at Month 12 Among Participants With Inadequate Response/Intolerance to Prior Anti-TNF Therapy (Infliximab)",
+     "MP; Number of Participants With Clinical Response at Month 12 Among Participants With Inadequate Response/Intolerance to Prior Anti-TNF Therapy (Infliximab)",
+     "MP; Number of Participants With Marked Chemistry and Urinalysis Laboratory Abnormalities",
+     "MP; Number of Participants With Marked Hematology Laboratory Abnormalities",
+     "MP; Number of Participants With Mayo Endoscopic Subscores Indicating Mucosal Healing (\u22641 Point) at Month 12",
+     "MP; Number of Participants With Mayo PGA Subscores Indicating Mild Disease (\u22641 Point) at Month 12",
+     "MP; Number of Participants With Mayo Rectal Bleeding Subscores Indicating Mild Disease (\u22641 Point) at Month 12",
+     "MP; Number of Participants With Mayo Stool Frequency Subscores Indicating Mild Disease (\u22641 Point) at Month 12",
+     "MP; Number of Participants With Physical Examination Findings",
+     "MP; Number of Participants in Clinical Remission at Both Month 6 and Month 12",
+     "MP; Number of Participants in Clinical Remission at Month 12",
+     "OL; Number of Participants Using Corticosteroids During OL",
+     "OL; Number of Participants With Abatacept-Induced Antibodies",
+     "OL; Number of Participants With Clinical Remission Over Time",
+     "OL; Number of Participants With Clinical Response Over Time",
+     "OL; Number of Participants With Clinical Response or Clinical Remission Upon Retreatment With Abatacept Among Those Who Received Abatacept in the IP or MP Period",
+     "OL; Number of Participants With Mayo Endoscopic Subscores Indicating Mucosal Healing (\u22641 Point) During OL"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2010-12-02",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "1 arm for induction period\n1 arm for maintenance period"
+     },
+     {
+      "type": "OTHER",
+      "title": "abatacept",
+      "description": "1 arm for open-label extension phase (ABA \\~10 mg/kg)"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Abatacept (ABA)",
+      "description": "Induction Period; 3 arms for Cohort 1: ABA 30/\\~10 mg/kg (ABA administered at 30 mg/kg followed by ABA at \\~10 mg/kg), ABA \\~10 mg/kg, ABA 3 mg/kg\nInduction Period; 2 arms for Cohort 2: ABA 30/\\~10 mg/kg and Second Cohort ABA \\~10 mg/kg\n1 arm for maintenance period (ABA \\~10 mg/kg)"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_D9KjHe6GmQ1fTZZiZT4y8FDunDm",
+    "nctId": null,
+    "registryId": "EUCTR2006-003604-19-CZ",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2006-003604-19",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2006-003604-19",
+    "briefTitle": "A Phase III, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate theClinical Efficacy and Safety of Induction and Maintenance Therapy with Abatacept inSubjects with Active Ulcerative Colitis (UC) who have had an Inadequate ClinicalResponse and/or Intolerance to Medical Therapy.Revised Protocol 03 incorporating Amendments 02 (v1.0, Date 06-Dec-2006), 03 (v1.0, Date 05-Mar-2007), 08 (v1.0, Date 22-Dec-2008) and Administrative Letters 01, 02 & 03.",
+    "officialTitle": "A Phase III, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate theClinical Efficacy and Safety of Induction and Maintenance Therapy with Abatacept inSubjects with Active Ulcerative Colitis (UC) who have had an Inadequate ClinicalResponse and/or Intolerance to Medical Therapy.Revised Protocol 03 incorporating Amendments 02 (v1.0, Date 06-Dec-2006), 03 (v1.0, Date 05-Mar-2007), 08 (v1.0, Date 22-Dec-2008) and Administrative Letters 01, 02 & 03.",
+    "briefSummary": "Main Objective: *Induction Period (IP): Compare the proportion of subjects in clinical response (defined as a reduction from baseline in Mayo score of >= 3 points and >= 30%, with an accompanying decrease from baseline in rectal bleeding subscore of >= 1 point or an absolute rectal bleeding subscore of + *Maintenance Period (MP): Compare the proportion of subjects who have a clinical response (defined as a reduction from baseline in Mayo score of >= 3 points and >= 30%, with an accompanying decrease from baseline in rectal bleeding subscore of >= 1 point or an absolute rectal bleeding subscore of = Open-Label Extension Phase (OL): Assess the long-term clinical safety and tolerability of abatacept treatment during the Open-Label Extension Phase.\n\nSecondary Objective: IP: -Compare proportion of subjects between abatacept & placebo treatment regimens \u2022in clinical remission at Week 12 \u2022with mucosal healing at Week 12 -Evaluate dose-response relationship by comparing proportions of subjects in clinical response at Week 12 induced by placebo & abatacept in increasing doses -Assess in abatacept vs placebo treated subjects improvements in QoL as measured by IBDQ score at Week 12 MP: -Compare proportion of subjects between abatacept & placebo treatment regimens: \u2022in clinical remission at Month 12 / at both Month 6 & 12 \u2022with mucosal healing at Month 12 \u2022using oral corticosteroids at baseline who discontinued corticosteroids & are in remission at Month 12 -Assess in abatacept vs placebo treated subjects improvements in QoL as measured by IBDQ score & SF-36 at Month 12 IP + MP: -Assess immunogenicity, tolerability & safety of abatacept in subjects with UC See Protocol Sections 2.1.2, 2.2.2, 2.3.2 for additional secondary objectives",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-08-15",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 978,
+    "enrollmentType": null,
+    "sponsorName": "Bristol-Myers Squibb International Corporation",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb International Corporation",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "ULCERATIVE COLITIS,NOS",
+     "Ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Orencia",
+     "Abatacept"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "GB",
+     "DE",
+     "CZ",
+     "BE",
+     "FR",
+     "IE",
+     "IT",
+     "PL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "IM101108",
+     "2006-003604-19-DE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): * The Induction Period\u2019s primary efficacy assessment will test for differences in the proportion of subjects in the Induction Period abatacept 30/~10 mg/kg treatment regimen versus placebo and abatacept ~10 mg/kg treatment regimen versus placebo in clinical response on Day IP-85. The Induction Period\u2019s two primary comparisons will be tested using the Cochran-Mantel-Haenszel (CMH) Chi-square test at the 5% level of significance with stratification according to the Induction Period stratification factor of having had an inadequate response and/or intolerance to anti-TNF therapy. * The primary efficacy assessment of the Maintenance Period will test for treatment differences in the proportion of subjects in clinical response at Day MP-365. The CMH Chi-square test will be used to compare the two treatment groups at the 5% level of significance, with stratification according to the Maintenance Period stratification factors: 1) concomitant use of oral corticosteroids",
+     "2) clinical remission status at Day IP-85",
+     "3) having had an inadequate response and/or intolerance to anti-TNF therapy. * Safety Assessments Significant physical examination findings, and clinical and laboratory test results will be listed. Summary statistics will be tabulated. Frequency distributions and individual listings of all adverse events will be generated. Changes from baseline in clinical laboratory test results will be listed. * PK Assesments Summary statistics will be tabulated for PK parameters by dose groups. Geometric means and coefficients of variation will be presented for Cmax, Cmin and AUC (TAU). Medians and ranges (minimum and maximum) will be presented for Tmax."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JumxDuP8Jh54fvtuRtzeiuRUU7Z",
+    "nctId": null,
+    "registryId": "ACTRN12607000003471",
+    "sourceRegistry": "anzctr",
+    "sourceUrl": "https://anzctr.org.au/ACTRN12607000003471.aspx",
+    "url": "https://anzctr.org.au/ACTRN12607000003471.aspx",
+    "briefTitle": "A Phase 3 Study of Abatacept in Patients With Active Ulcerative Colitis",
+    "officialTitle": "A Phase 3, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate the Clinical Efficacy and Safety of Induction and Maintenance Therapy with Abatacept in Subjects with Active Ulcerative Colitis (UC) who have had an Inadequate Clinical Response and/or Intolerance to Medical Therapy",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-02-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 586,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Bristol-Myers Squibb",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis",
+     "Oral and Gastrointestinal - Other diseases of the mouth, teeth, oesophagus, digestive system including liver and colon"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Drug: Intravenous Abatacept 10mg/kg once a fortnight for the first month and then once a month from then on. Some subjects will recieve 30mg/kg for the first two doses. Participants will be randsomised to be dosed with either Abatacept or placebo for the first 12 weeks. All participants who respond to treatment as per the protocol definition will then be randomised again to either placebo or abatacept for 12 months of treatment. All non responders will be offered open label abtacept for 1 year. All subjects who disease is not controlled will be considered for either discontinuation or open label treatment if not already being dosed with this."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Bristol Myers Squibb (BMS): IM101-108"
+    ],
+    "primaryOutcomeMeasures": [
+     "Clinical response after 12 weeks of Induction therapy and a subsequent 12 months of maintenance therapy as defined by reduction in Mayo score[A full Mayo or partial Mayo score will be calculated at each visit.]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Remission",
+     "Mucosal Healing at time point and with scoring system noted in Mayo score.[A full Mayo or partial Mayo score will be calculated at each visit.]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_5SW1eZEHOFMAoFOgwSfQpAceDTV",
+    "nctId": null,
+    "registryId": "CTRI/2022/08/044613",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=69948",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=69948",
+    "briefTitle": "To study the effect of Tofacitinib along with corticosteroids in patients with acute severe ulcerative colitis.",
+    "officialTitle": "A Prospective PlaceboControlled Randomized ClinicalStudy Of Tofacitinib As AnAdjunct to corticosteroids inAcute Severe Ulcerative Colitis",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "SUSPENDED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-08-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "Dr Ajit Sood",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Dr Ajit Sood",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis, unspecified"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Patients with acute severe ulcerative colitis",
+     "Intravenous hydrocortisone (300 mg per day in three divided doses) plus Tofacitinib (10 mg thrice daily) for 7 days",
+     "Intravenous hydrocortisone (300 mg per day in three divided doses) plus Placebo (thrice daily) for 7 days"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NIL"
+    ],
+    "primaryOutcomeMeasures": [
+     "The effectiveness of tofacitinib as adjunctive therapy to intravenous hydrocortisone in patients with ASUC will be evaluated. This will see the response of tofacitinib in achieving remission in patients with ASUC (Timepoint: 7 days Drug or placebo therapy 14th day Follow up 8 weeks Follow up)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The effectiveness of Tofacitinib in patients with ASUC. (Timepoint: After 8 weeks Follow up)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Keo2LqWX56t0drcbCp3rMYvI3n2",
+    "nctId": null,
+    "registryId": "RBR-3q8j43",
+    "sourceRegistry": "rebec",
+    "sourceUrl": "https://ensaiosclinicos.gov.br/rg/RBR-3q8j43",
+    "url": "https://ensaiosclinicos.gov.br/rg/RBR-3q8j43",
+    "briefTitle": "A study to evaluate both the efficacy and safety profile of CP 690,550 in patients with moderately to severely active ulcerative colitis",
+    "officialTitle": "A multicentre, randomized, double-blind, placebo controlled, parallel group study of oral CP 690,550 as an induction therapy in subjects with moderate to severe ulcerative colitis",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-10-21",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hospital de Cl\u00ednicas de Porto Alegre (Centro Coordenador)",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Laborat\u00f3rios Pfizer Ltda."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Hospital de Cl\u00ednicas de Porto Alegre (Centro Coordenador)",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_TznjIKNa68uHUHcxxcqWHkGMAoD",
+      "name": "Hospital de Cl\u00ednicas de Porto Alegre",
+      "rorId": "010we4y38",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Laborat\u00f3rios Pfizer Ltda.",
+      "organization": {
+       "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+       "name": "Pfizer (United States)",
+       "rorId": "01xdqrp08",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Group A: about 436 people (men or women) with ulcerative colitis will undergo a screening period to verify whether they meet the elegibility criteria (if they are able to participate in the study), then they should take 10mg twice a day of tofacitinib (CP 690,550) for 9 weeks (treatment period) followed by 4 weeks of safety follow up or migration to the maintenance study or the open label study. Group B: about 109 people (men or women) with ulcerative colitis will undergo a screening period to verify whether they meet the elegibility criteria (if they are able to participate in the study), then they should take 10mg twice a day of placebo for 9 weeks (treatment period) followed by 4 weeks of safety follow up or migration to the maintenance study or the open label study."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU",
+     "AT",
+     "BE",
+     "BR",
+     "CA",
+     "CO",
+     "HR",
+     "CZ",
+     "DK",
+     "EE",
+     "FR",
+     "DE",
+     "HU",
+     "IN",
+     "IL",
+     "IT",
+     "LV",
+     "NL",
+     "NZ",
+     "PL",
+     "KR",
+     "RO",
+     "RU",
+     "RS",
+     "SK",
+     "ZA",
+     "ES",
+     "TW",
+     "UA",
+     "GB",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Expected outcome(1): The proportion of subjects in remission (improvement of ulcertative colitis) at Week 8. Remission (improvement of ulcerative colitis) is defined by a total Mayo score of 2 points or lower, with no individual subscore exceeding 1 point and a rectal bleeding subscore of 0."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Expected Outcome(1): The proportion of subjects achieving mucosal healing at Week 8. Mucosal healing is defined by Mayo endoscopic subscore of 0 or 1.",
+     "Expected Outcome(2): The proportion of subjects achieving clinical response at Week 8. Clinical response is defined by a decrease from baseline in Mayo score of at least 3 points and at least 30 percent, with an accompanying decrease in the subscore for rectal bleeding of at least 1 point or absolute subscore for rectal bleeding of 0 or 1.",
+     "Expected Outcome(3): The proportion of subjects in endoscopic remission (improvement) at Week 8. Endoscopic remission is defined by Mayo endoscopic subscore of 0.",
+     "Expected Outcome(4): The proportion of subjects in clinical remission (improvement) at Week 8. Clinical remission is defined by a total Mayo score of 2 points or lower, with no individual subscore exceeding 1 point.",
+     "Expected Outcome(5): The proportion of subjects in symptomatic remission (improvement) at Week 8. Symptomatic remission is defined by a total Mayo score of 2 points or lower, with no individual subscore exceeding 1 point, and both rectal bleeding and stool frequency subscore of 0.",
+     "Expected Outcome(6): The proportion of subjects achieving deep remission (improvement) at Week 8. Deep remission is defined by a total Mayo score of 2 points or lower, with no individual subscore exceeding 1 point and a zero on both endoscopic and rectal bleeding subscores.",
+     "Expected Outcome(7): Partial Mayo scores and change from baseline over time. Partial Mayo scores will be measured by the own Mayo score.",
+     "Expected Outcome(8): Change from baseline at Week 8 in total Mayo score. This change will be measured by the own Mayo score."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_I8K5nPKWsXt8PPdnE3WIGmnTaY9",
+    "nctId": null,
+    "registryId": "ChiCTR2300076210",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=207196",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=207196",
+    "briefTitle": "A randomized controlled, multicenter clinical trial of healing (ulcerated enema II) for mild to moderate ulcerative colitis (active phase)",
+    "officialTitle": "A randomized controlled, multicenter clinical trial of healing (ulcerated enema II) for mild to moderate ulcerative colitis (active phase)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-10-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 160,
+    "enrollmentType": null,
+    "sponsorName": "Nanjing Hospital of Traditional Chinese Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Nanjing Hospital of Traditional Chinese Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_JLHhObK0Y3OZFGg7MIqpc9wie2X",
+      "name": "Nanjing Traditional Chinese Medicine Hospital",
+      "rorId": "016k98t76",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Mild to moderate ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "In addition to the control group, a recessed enema was added once a night for 2 weeks",
+     "Control group:According to the \"2018 Consensus Opinion on the Diagnosis and Treatment of Inflammatory Bowel Disease\" for the treatment of mild to moderate ulcerative colitis, all subjects were given oral mesalamine 3g or divided doses"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical response rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical remission",
+     "Mucosal healing rate",
+     "Mitigation maintenance situation",
+     "Efficacy of TCM symptoms"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_GfTxJe53pAYpZPAwIhj3LTM78ki",
+    "nctId": null,
+    "registryId": "DRKS00014249",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00014249",
+    "url": "http://drks.de/search/en/trial/DRKS00014249",
+    "briefTitle": "Monitoring of Vedolizumab Infusion Therapy response with fecal calprotectin, ultrasound and trough serum level in Ulcerative colitis. A multicentric, prospective non-interventional Study",
+    "officialTitle": "Monitoring of Vedolizumab Infusion Therapy response with fecal calprotectin, ultrasound and trough serum level in Ulcerative colitis. A multicentric, prospective non-interventional Study - MOVE-IT",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2018-08-31",
+    "primaryCompletionDate": null,
+    "completionDate": "2024-03-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Internistische Gemeinschaftspraxis",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Internistische Gemeinschaftspraxis",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Group 1: Patients with diagnosis ulcerative colitis. For the examination weeks 0, 6, 14 and 22 abdominal ultrasound is measured as well as stool and blood markers and medicament levels."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The goal is to predict the clinical response to vedolizumab therapy at week 14 by at least two improved markers (drug levels, abdominal ultrasound and / or calprotectin) at week 6."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Measuring of fecal calprotectin, abdominal ultrasound, and drug level at week 6 to predict the likelihood of clinical response to the integrin antibody vedolizumab therapie at week 22. In addition, it is being investigated whether other stool markers (lactoferrin, S100A12 or PMN elastase) can be used as predictors of clinical response to vedolizumab therapy."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_IrupTcH60fEy5fAiigS8hgoeESW",
+    "nctId": null,
+    "registryId": "ChiCTR2200065388",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=183490",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=183490",
+    "briefTitle": "\"Equalling\": Development and application of a comprehensive evaluation model for ulcerative colitis based on peripheral blood cell counts",
+    "officialTitle": "\"Equalling\": Development and application of a comprehensive evaluation model for ulcerative colitis based on peripheral blood cell counts",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": null,
+    "startDate": "2022-11-03",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1000,
+    "enrollmentType": null,
+    "sponsorName": "the Second Affiliated Hospital of Harbin Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "the Second Affiliated Hospital of Harbin Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_fFHW2chRfC63il3qmgbiccE1pt",
+      "name": "Second Affiliated Hospital of Harbin Medical University",
+      "rorId": "03s8txj32",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "1. Extent: Montreal classification",
+     "2. Severity: Mayo score, Truelove & Witts score, Mayo endoscopic score and Degree of Ulcerative colitis Burden of Luminal INflammation (DUBLIN) score.",
+     "Index test:Complete blood count: WBC, NEUT%, LYMPH%, MONO%, EO%, BASO%, NEUT, LYMPH, MONO, EO, BASO, HGB, RBC, HCT, MCV, MCH, MCHC, RDW-CV, RDW-SD, PLT, MPV, PDW, PCT, P-LCR."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "complete blood count",
+     "Colonoscopy"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_jVnNtAnvrC1z2eX1cW0lR8mdQj",
+    "nctId": null,
+    "registryId": "CTRI/2026/02/103854",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=141764",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=141764",
+    "briefTitle": "A trial to study the effect of Yoga in Ulcerative colitis patients.",
+    "officialTitle": "To study the effectiveness of standard medical therapy with yoga compared to standard medical therapy for the treatment of mild to moderate ulcerative colitis. A randomized control study - Nil",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-02-25",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-10-24",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": null,
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": null,
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis, unspecified"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Yoga + Standard therapy",
+     "Patients will receive the standard of care of ulcerative colitis in comperator arm. Steroids/5-ASA/Tofacitinib"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Nil"
+    ],
+    "primaryOutcomeMeasures": [
+     "The proportion of subjects in remission at the end of week 12. (Timepoint: The proportion of subjects in remission at the end of week 12.)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The proportion of subjects achieving mucosal healing at Week 12. Clinical response at 12weeks. change in inflammatory biomarkers. (Timepoint: At 12weeks)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PKHYhXY5rSfapzy7QEoCKsEWF00",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000051334",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000058563",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000058563",
+    "briefTitle": "Ehime Ulcerative Colitis Study",
+    "officialTitle": "Ehime Ulcerative Colitis Study - Ehime UC Study",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2035-05-25",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1000,
+    "enrollmentType": null,
+    "sponsorName": "Ehime University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Ehime University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_IsB2yC1KWKV5wwplPPzDY3dopRA",
+      "name": "Ehime University",
+      "rorId": "017hkng22",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Mucosal healing, clinical remission, sleep disorders, depression, sexual dysfunction, constipations, functional dyspepsia, use of biologics, and use of steroid"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 15,
+    "maxAgeYears": 90,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

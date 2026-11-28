@@ -1,0 +1,59 @@
+{
+ "core": "drugcore",
+ "query": "RSPO3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_4JLUPPuoLQ7mlKHiuKxErKRsojf",
+    "chemblId": "CHEMBL3990031",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3990031",
+    "name": "ROSMANTUZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+    "synonyms": [
+     "OMP-131R10",
+     "OMP131R10",
+     "Rosmantuzumab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE1",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "RSPO3-LGR4 inhibitor",
+      "targetType": "protein-protein interaction",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000146374",
+        "symbol": "RSPO3",
+        "name": "R-spondin 3",
+        "synonyms": [
+         "FLJ14440",
+         "THSD2",
+         "hPWTSR",
+         "hRspo3",
+         "PWTSR",
+         "CRISTIN1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000205213",
+        "symbol": "LGR4",
+        "name": "leucine rich repeat containing G protein-coupled receptor 4",
+        "synonyms": [
+         "GPR48",
+         "BNMD17",
+         "DPSL"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}
