@@ -29,15 +29,54 @@ REF, OUT = R / "data/reference", R / "outputs"
 ISAAC = R / "data/teammates/isaac_v1"
 
 
+PERTURB_WEIGHT = 2.0   # bonus only, see below
+
+
+def perturbation_bonus(U: pd.Index) -> pd.Series | None:
+    """Consensus in-silico perturbation score, as an ADD-ONLY bonus.
+
+    Two asymmetries make this channel different from the evidence channels:
+
+    * Absence means "not testable" (shortlist-filtered, pan-essential, or not
+      expressed in the four focus cell types), NOT "no effect". Zero-filling it
+      would push ~160 genes down, including approved targets like IL23A, IL12B
+      and MADCAM1.
+    * A gene that WAS tested and failed to beat its expression-matched null is
+      also not penalised. Published benchmarks put this method's sensitivity very
+      low - in-silico deletion met its success criterion in 0 of 81 tests in one
+      study, and the median rank of the true gene was 6 in another. A method that
+      weak is evidence for a target when it fires and silent when it does not.
+
+    So: beat your null and gain; otherwise nothing changes.
+    """
+    f = OUT / "scores/perturbation_consensus.parquet"
+    if not f.exists():
+        return None
+    d = pd.read_parquet(f)
+    hits = d[d.score > 0].set_index("ensembl_id")["score"]
+    if hits.empty:
+        return None
+    bonus = hits.rank(pct=True).reindex(U)
+    print(f"perturbation: {len(hits)} consensus hits, add-only bonus "
+          f"(weight {PERTURB_WEIGHT:g}); {U.difference(hits.index).size:,} genes unaffected")
+    return bonus.fillna(0.0)
+
+
 def evidence_order(ot_weight: float) -> pd.DataFrame:
     ch, sym = ev.load_channels()
     U = pd.Index(sorted(set().union(*[set(s.index) for s in ch.values()])))
     P = pd.DataFrame({k: s.reindex(U).rank(pct=True) for k, s in ch.items()})
     n = P.notna().sum(axis=1)
+    # Evidence channels: absence IS information ("no evidence found"), so 0 is
+    # the right fill. The perturbation channel is handled separately above.
     P = P.fillna(0.0)
     W = dict(ev.WEIGHTS)
     W["ot_association"] = ot_weight
     P["score"] = sum(P[k] * w for k, w in W.items())
+    pb = perturbation_bonus(U)
+    if pb is not None:
+        P["perturbation_bonus"] = pb
+        P["score"] = P["score"] + pb * PERTURB_WEIGHT
     P["n_channels"] = n
     P["gene_symbol"] = [sym.get(e, e) for e in U]
     P = P[~P.gene_symbol.astype(str).map(is_excluded)
