@@ -1,0 +1,160 @@
+gene_symbol,drug,max_phase,indication,latest_start_year,n_trials,example_nct,status_note,source
+CCR9,vercirnon (GSK1605786),3,CD,2011,,,FAILED: Ph3 SHIELD-1 missed primary endpoint,knowledge
+CCR9,AZD7798,2,CD,2024,2,NCT06681324,CCR9-depleting antibody,amass_trialcore
+CD19,ICG318 (BCMA-CD19 CAR-T),1.5,both,2026,1,NCT07544160,cell therapy,amass_trialcore
+CD40,ravagalimab (ABBV-323),2,UC,2019,1,NCT03695185,,amass_trialcore
+CD80,abatacept,3,both,2008,,,FAILED: Ph3 UC and CD no efficacy,knowledge
+CD86,abatacept,3,both,2008,,,FAILED: Ph3 UC and CD no efficacy,knowledge
+CX3CL1,E6011,2,CD,2019,1,NCT03733314,anti-fractalkine,amass_trialcore
+CXCL1,eltrekibart (LY3041658),2,UC,2024,1,NCT06598943,neutralises ELR+ CXC chemokines (CXCL1/2/3/5/6/7/8),amass_trialcore
+CXCL10,eldelumab,2,both,2012,,,FAILED: UC/CD Ph2 missed primary endpoints,knowledge
+CXCL8,eltrekibart (LY3041658),2,UC,2024,1,NCT06598943,neutralises ELR+ CXC chemokines (CXCL1/2/3/5/6/7/8),amass_trialcore
+CYSLTR1,montelukast,3,UC,2022,1,IRCT20121212011738N3,academic repurposing,amass_trialcore
+DHODH,vidofludimus (IMU-838),2,CD,2019,1,NL-OMON48184,,amass_trialcore
+EGLN1,ISM5411,2,UC,2025,1,NCT07265570,gut-restricted PHD inhibitor,amass_trialcore
+EGLN1,GB004,2,UC,2020,1,NCT04556383,FAILED: HIF-1a stabiliser (PHD inhibitor); UC Ph2 terminated for lack of treatment benefit; NCT04556383 terminated: Study terminated due to lack of treatment benefit.,amass_trialcore
+EGLN2,ISM5411,2,UC,2025,1,NCT07265570,gut-restricted PHD inhibitor,amass_trialcore
+FFAR2,GLPG0974,2,UC,2013,,,FAILED: UC Ph2 no efficacy,knowledge
+GIPR,tirzepatide,3,CD,2025,2,NCT06937099,metabolic adjunct (with mirikizumab in obese CD),amass_trialcore
+GLP1R,tirzepatide,3,CD,2025,2,NCT06937099,metabolic adjunct (with mirikizumab in obese CD),amass_trialcore
+GPR84,GLPG1205,2,UC,2016,,,FAILED: UC Ph2 no efficacy,knowledge
+HMGCR,rosuvastatin,2.5,both,2024,2,NCT04883840,"academic repurposing; NCT04883840 terminated: Due to the university's termination of its contract with the online questionnaire platform, we decided to disc",amass_trialcore
+HMGCR,atorvastatin,2,UC,2023,3,NCT05561062,academic repurposing,amass_trialcore
+HRH1,desloratadine,2,UC,2026,1,NCT07333716,academic repurposing,amass_trialcore
+HRH1,rupatadine,2,UC,2025,1,NCT07064707,academic repurposing,amass_trialcore
+IFNG,fontolizumab,2,CD,2005,,,FAILED: CD Ph2 no efficacy,knowledge
+IL10RA,AMT-101 (oral IL-10 fusion),2,UC,2021,3,NCT04583358,FAILED: UC Ph2 missed primary endpoint (knowledge),amass_trialcore
+IL10RA,PF-06687234 (F8-IL10),1,both,2020,1,NCT03414788,IL-10 agonist fusion; withdrawn (recruitment); NCT03414788 withdrawn: The study was withdrawn due to not being able to recruit subjects.,amass_trialcore
+IL12B,ustekinumab,4,both,2025,12,NCT04496063,NCT04978493 terminated: Company decision; NCT04655807 withdrawn: Sponsor Decision.,amass_trialcore
+IL13,tralokinumab,2,UC,2012,,,FAILED: UC Ph2 missed primary endpoint,knowledge
+IL13,anrukinzumab,2,UC,2011,,,FAILED: UC Ph2 no efficacy,knowledge
+IL17A,secukinumab,2,CD,2009,,,WORSENED: CD Ph2 increased disease activity/adverse events vs placebo; IL-17A blockade contraindicated-like signal,knowledge
+IL17RA,brodalumab,2,CD,2010,,,WORSENED: CD Ph2 terminated early for disease worsening,knowledge
+IL17RB,SM17,1,both,2025,1,NCT07466940,anti-IL-17RB (IL-25 receptor),amass_trialcore
+IL1A,lutikizumab,2,both,2024,2,NCT06548542,,amass_trialcore
+IL1B,lutikizumab,2,both,2024,2,NCT06548542,,amass_trialcore
+IL1RL2,spesolimab,2.5,both,2021,4,NCT05013385,NCT05013385 terminated: Sponsor decision; NCT04362254 terminated: BI's decision to terminate the development of spesolimab in fistulising and fibrostenotic Crohn's disease.,amass_trialcore
+IL22RA1,efmarodocokin alfa (UTTR1147A IL-22Fc),2,both,2019,1,NCT03650413,"FAILED: IL-22 agonist; low efficacy in UC, development terminated; NCT03650413 terminated: This study was terminated early by the Sponsor based on the interim analysis of Study GA39925 (NCT03558152) th",amass_trialcore
+IL23A,risankizumab,4,both,2026,14,NCT07499232,,amass_trialcore
+IL23A,guselkumab,4,both,2027,16,NCT07577856,NCT05784129 terminated: Janssen made an internal business decision to discontinue the PROGRESS study. This decision is not related to ,amass_trialcore
+IL23A,mirikizumab,4,both,2026,12,NCT06937099,"NCT04469062 withdrawn: The trial was terminated secondary to a business decision, the original scientific question rendered moot by t",amass_trialcore
+IL23A,JNJ-78934804 (guselkumab+golimumab co-formulation),3,both,2026,5,NCT07577856,,amass_trialcore
+IL23A,brazikumab,3,both,2019,,,Ph2b/3 INTREPID/EXPEDITION discontinued (sponsor strategic decision),knowledge
+IL23A,SPY003,2,UC,2025,1,NCT07012395,half-life-extended anti-IL-23p19; combination platform,amass_trialcore
+IL23A,picankibart (IBI112),2,UC,2022,1,NCT05377580,,amass_trialcore
+IL23R,icotrokinra (JNJ-77242113),3,both,2025,4,NCT07196748,oral IL-23R antagonist peptide,amass_trialcore
+IL23R,JNJ-67864238 (PTG-200),2,CD,2019,1,NCT04102111,"oral IL-23R peptide; first-generation; NCT04102111 terminated: IAC completed review of futility analysis data \& determined that futility criteria were met. As a result, Jan",amass_trialcore
+IL2RA,efavaleukin alfa,2,UC,2023,2,NCT05672199,FAILED: Treg IL-2 mutein; UC Ph2 met futility rule; NCT04987307 terminated: The study was terminated due to meeting a prespecified futility rule and not related to any safety concerns.,amass_trialcore
+IL2RA,rezpegaldesleukin (LY3471851),2,UC,2021,1,NCT04677179,Treg IL-2; UC Ph2 terminated (enrollment futility); NCT04677179 terminated: Study terminated due to enrollment futility.,amass_trialcore
+IL4R,dupilumab,2,UC,2023,1,NCT05731128,,amass_trialcore
+IL6,olamkicept (sgp130Fc),2,UC,2018,,,IL-6 trans-signalling blocker (binds IL-6/sIL-6R); UC Ph2 positive on clinical response,knowledge
+IL6,PF-04236921,2,CD,2012,,,CD Ph2 signal but GI perforation/abscess safety concerns,knowledge
+IL7R,lusvertikimab (OSE-127),2,UC,2020,1,NCT04882007,,amass_trialcore
+ITGA4,vedolizumab,4,both,2025,14,NCT06405087,"NCT06570772 terminated: The study has been terminated based on Sponsor decision. This decision is not related to any safety concerns a; NCT04469062 withdrawn: The trial was terminated secondary to a business decision, the original scientific question rendered moot by t",amass_trialcore
+ITGA4,natalizumab,4,CD,2004,,,approved CD (US) but limited by PML risk,knowledge
+ITGA4,MORF-057,2,both,2024,3,NCT06226883,oral small-molecule alpha4beta7,amass_trialcore
+ITGA4,PN-943 (oral a4b7 peptide),2,UC,2020,2,NCT04504383,gut-restricted oral peptide,amass_trialcore
+ITGA4,emvistegrast (GS-1427),2,UC,2024,1,NCT06290934,oral alpha4beta7,amass_trialcore
+ITGA4,SPY001,2,UC,2025,1,NCT07012395,half-life-extended a4b7 mAb; combination platform,amass_trialcore
+ITGB7,vedolizumab,4,both,2025,14,NCT06405087,"NCT06570772 terminated: The study has been terminated based on Sponsor decision. This decision is not related to any safety concerns a; NCT04469062 withdrawn: The trial was terminated secondary to a business decision, the original scientific question rendered moot by t",amass_trialcore
+ITGB7,etrolizumab,3,both,2018,,,FAILED/MIXED: Ph3 UC (HIBISCUS/LAUREL/HICKORY) mostly missed vs comparator; development stopped,knowledge
+ITGB7,MORF-057,2,both,2024,3,NCT06226883,oral small-molecule alpha4beta7,amass_trialcore
+ITGB7,PN-943 (oral a4b7 peptide),2,UC,2020,2,NCT04504383,gut-restricted oral peptide,amass_trialcore
+ITGB7,emvistegrast (GS-1427),2,UC,2024,1,NCT06290934,oral alpha4beta7,amass_trialcore
+ITGB7,SPY001,2,UC,2025,1,NCT07012395,half-life-extended a4b7 mAb; combination platform,amass_trialcore
+JAK1,upadacitinib,4,both,2025,13,NCT07149467,,amass_trialcore
+JAK1,tofacitinib,4,UC,2024,4,NCT04925973,approved UC; failed Ph2b in CD (knowledge),amass_trialcore
+JAK1,filgotinib,4,both,2025,2,CTIS2024-511458-32-00,"approved UC (EU/JP); Ph3 DIVERSITY in CD missed co-primary endpoints, CD dropped (knowledge)",amass_trialcore
+JAK1,ivarmacitinib (SHR0302),3,both,2021,4,NCT05181137,,amass_trialcore
+JAK1,izencitinib (TD-1473),2.5,both,2020,5,NCT03920254,FAILED: gut-selective pan-JAK; UC Ph2b/3 and CD Ph2 stopped for lack of efficacy; NCT03920254 terminated: Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157.; NCT03758443 terminated: Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157.,amass_trialcore
+JAK1,brepocitinib (PF-06700841),2,CD,2018,1,NCT03395184,,amass_trialcore
+JAK1,itacitinib,2,UC,2020,1,EUCTR2018-004491-35-RO,,amass_trialcore
+JAK1,TLL018,2,UC,2022,1,NCT05121402,NCT05121402 withdrawn: Decisions made by senior management of the company,amass_trialcore
+JAK2,izencitinib (TD-1473),2.5,both,2020,5,NCT03920254,FAILED: gut-selective pan-JAK; UC Ph2b/3 and CD Ph2 stopped for lack of efficacy; NCT03920254 terminated: Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157.; NCT03758443 terminated: Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157.,amass_trialcore
+JAK3,tofacitinib,4,UC,2024,4,NCT04925973,approved UC; failed Ph2b in CD (knowledge),amass_trialcore
+JAK3,izencitinib (TD-1473),2.5,both,2020,5,NCT03920254,FAILED: gut-selective pan-JAK; UC Ph2b/3 and CD Ph2 stopped for lack of efficacy; NCT03920254 terminated: Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157.; NCT03758443 terminated: Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157.,amass_trialcore
+JAK3,ritlecitinib (PF-06651600),2,CD,2018,1,NCT03395184,,amass_trialcore
+JAK3,OST-122,1.5,UC,2020,2,NCT04353791,gut-restricted JAK3/ARK5 inhibitor (knowledge),amass_trialcore
+JAK3,ZL-82,1,both,2023,1,NCT06055023,irreversible JAK3 per trial summary,amass_trialcore
+KLRK1,tesnatilimab (JNJ-64304500),2,CD,2021,1,NCT04655807,anti-NKG2D; CD Ph2 withdrawn (sponsor); NCT04655807 withdrawn: Sponsor Decision.,amass_trialcore
+KLRK1,NNC0142-0002 (anti-NKG2D Novo),2,CD,2013,,,CD Ph2 primary endpoint not met at wk4 (later licensed as JNJ-64304500),knowledge
+LAG3,GSK2831781,2,UC,2019,1,NCT03893565,FAILED: depleting anti-LAG3; UC Ph2 stopped on clinical data; NCT03893565 terminated: The trial was stopped based on the assessment of clinical data.,amass_trialcore
+LANCL2,omilancor (BT-11),2,both,2021,3,NCT05057273,NCT05057273 withdrawn: Decision by Landos Biopharma (not related to safety or efficacy); NCT03870334 terminated: Decision of Landos Biopharma (not related to safety or efficacy),amass_trialcore
+LTA4H,LYS006,2,UC,2020,1,NCT04074590,NCT04074590 terminated: Sponsor decision due to strategic considerations,amass_trialcore
+MADCAM1,ontamalimab (SHP647),3,both,2019,3,NCT03627091,Ph3 programme discontinued by sponsor (business) despite Ph2 signal; NCT03627091 terminated: Sponsor decision to discontinue the SHP647 (ontamalimab) clinical trial development program for inflammatory b,amass_trialcore
+MAP3K8,tilpisertib / tilpisertib fosmecarbil (GS-4875/GS-5290),2,UC,2024,3,NCT06029972,TPL2 inhibitor; NCT04130919 terminated: Sponsor terminated the study since a new molecular entity was able to achieve greater target coverage,amass_trialcore
+MC1R,PL8177,2,UC,2022,1,NCT05466890,oral melanocortin-1 receptor agonist,amass_trialcore
+NCBP1,obefazimod (ABX464),3,both,2024,13,NCT05507216,"binds CBP80/20 cap-binding complex, upregulates miR-124 (target assignment uncertain)",amass_trialcore
+NLRP3,usnoflast (ZYIL1),2,UC,2024,2,NCT06398808,,amass_trialcore
+NLRX1,NX-13,2,UC,2023,2,NCT05785715,NCT05785715 terminated: Sponsor Decision\_Not Safety Related,amass_trialcore
+NR1H4,LY4395089,2,both,2026,2,NCT07483099,FXR agonist per trial summary (combined with mirikizumab),amass_trialcore
+NR3C1,ABBV-154,2,CD,2022,1,NCT05068284,anti-TNF glucocorticoid-receptor-modulator ADC; NCT05068284 terminated: Strategic considerations,amass_trialcore
+OPRM1,low-dose naltrexone,2,CD,2021,1,NL-OMON52463,academic,amass_trialcore
+OSM,GSK2330811,2,CD,2021,1,NCT04151225,CD Ph2 withdrawn: narrow therapeutic window; NCT04151225 withdrawn: Internal sponsor decision to terminate project in Crohn's disease due to potential narrow therapeutic window. ,amass_trialcore
+OSMR,vixarelimab,2,UC,2024,1,NCT06137183,"FAILED: UC Ph2 stopped for futility; NCT06137183 terminated: Based on a futility analysis, which suggested that the Moonglow study was unlikely to meet its primary endpoin",amass_trialcore
+PDCD1,rosnilimab,2,UC,2023,1,NCT06127043,PD-1 agonist/depleter,amass_trialcore
+PDE4B,mufemilast (Hemay005),3,UC,2026,2,NCT07650942,,amass_trialcore
+PDE4B,PALI-2108,2,both,2026,2,NCT07845487,colon-targeted PDE4 prodrug; also fibrostenotic CD Ph1,amass_trialcore
+PDE4B,orismilast,2,UC,2024,1,CTIS2022-502763-37-02,,amass_trialcore
+PDE4B,apremilast,2,UC,2015,,,UC Ph2 missed primary endpoint (some signal),knowledge
+PDE4D,mufemilast (Hemay005),3,UC,2026,2,NCT07650942,,amass_trialcore
+PDE4D,PALI-2108,2,both,2026,2,NCT07845487,colon-targeted PDE4 prodrug; also fibrostenotic CD Ph1,amass_trialcore
+PDE4D,orismilast,2,UC,2024,1,CTIS2022-502763-37-02,,amass_trialcore
+PDE4D,apremilast,2,UC,2015,,,UC Ph2 missed primary endpoint (some signal),knowledge
+PELI1,BBT-401,2,UC,2021,2,NCT04596293,Pellino-1 inhibitor; NCT03800420 terminated: to carry out the rest of the study with new CRO and modified protocol as a multi-regional study.,amass_trialcore
+PTAFR,rupatadine,2,UC,2025,1,NCT07064707,academic repurposing,amass_trialcore
+REN,SPH3127,2,UC,2023,2,NCT05770609,renin inhibitor; NCT05019742 terminated: Shanghai Pharma Biotherapeutics USA Inc. experienced difficulty in recruiting clinical research sites and in e,amass_trialcore
+RIPK1,ABBV-668,2,UC,2023,1,NCT05570006,,amass_trialcore
+RIPK1,eclitasertib (SAR443122),2,UC,2023,2,NCT05588843,,amass_trialcore
+RIPK2,BI 706321,2,CD,2021,1,NCT04978493,UNSURE target: believed RIPK2 inhibitor; CD Ph2 with ustekinumab terminated (company decision); NCT04978493 terminated: Company decision,amass_trialcore
+RIPK2,OD-07656,2,UC,2025,1,NCT06850727,UNSURE target: believed RIPK2 inhibitor,amass_trialcore
+ROCK1,RXC008,2,CD,2026,1,NCT07832435,GI-restricted ROCK inhibitor for fibrostenotic CD,amass_trialcore
+ROCK2,RXC008,2,CD,2026,1,NCT07832435,GI-restricted ROCK inhibitor for fibrostenotic CD,amass_trialcore
+S1PR1,ozanimod,4,both,2023,4,NCT05644665,"approved UC; Ph3 YELLOWSTONE in CD failed induction, CD programme stopped (knowledge); NCT05644665 terminated: Business objectives have changed",amass_trialcore
+S1PR1,etrasimod,4,both,2022,9,NCT04706793,approved UC; CD Ph2/3 CULTIVATE ongoing/uncertain,amass_trialcore
+S1PR1,ponesimod,3,UC,2026,1,NCT07686081,,amass_trialcore
+S1PR1,amiselimod (MT-1303),2,UC,2021,2,NCT04857112,,amass_trialcore
+S1PR1,tamuzimod (VTX002),2,UC,2023,2,NCT05156125,NCT05156125 terminated: The Induction and Long-Term Extension Periods were completed and analyzed as planned. The Sponsor decided to t,amass_trialcore
+S1PR1,icanbelimod (CBP-307),2,UC,2019,1,NCT04700449,,amass_trialcore
+S1PR1,LC51-0255,2,UC,2020,1,NCT04096573,NCT04096573 withdrawn: company decision,amass_trialcore
+S1PR4,etrasimod,4,both,2022,9,NCT04706793,approved UC; CD Ph2/3 CULTIVATE ongoing/uncertain,amass_trialcore
+S1PR5,ozanimod,4,both,2023,4,NCT05644665,"approved UC; Ph3 YELLOWSTONE in CD failed induction, CD programme stopped (knowledge); NCT05644665 terminated: Business objectives have changed",amass_trialcore
+S1PR5,etrasimod,4,both,2022,9,NCT04706793,approved UC; CD Ph2/3 CULTIVATE ongoing/uncertain,amass_trialcore
+SCN5A,ranolazine,2,CD,2022,1,NCT04456517,academic; terminated low accrual; NCT04456517 terminated: Low accrual and subject engagement,amass_trialcore
+SELPLG,ALTB-268,2,UC,2023,1,NCT06109441,PSGL-1 agonist antibody (T-cell checkpoint),amass_trialcore
+SLC5A2,dapagliflozin,2.5,UC,2023,1,NCT05986136,academic repurposing,amass_trialcore
+SLC5A2,empagliflozin,2,both,2021,2,NCT05058417,academic repurposing; NCT05058417 withdrawn: Institutional and funding constrains,amass_trialcore
+SMAD7,mongersen (GED-0301),3,CD,2016,,,FAILED: Ph3 REVOLVE stopped for futility,knowledge
+STAT3,nifuroxazide,2.5,UC,2023,1,NCT05988528,academic; STAT3 inhibition claimed (uncertain),amass_trialcore
+TEC,ritlecitinib (PF-06651600),2,CD,2018,1,NCT03395184,,amass_trialcore
+TGFBR1,ontunisertib (AGMB-129),2,CD,2026,3,NCT07683325,GI-restricted ALK5 inhibitor for fibrostenotic CD,amass_trialcore
+TLR9,cobitolimod,3,UC,2021,,,FAILED: Ph3 CONCLUDE stopped after futility analysis,knowledge
+TNF,adalimumab,4,both,2024,6,NCT06257875,NCT04655807 withdrawn: Sponsor Decision.,amass_trialcore
+TNF,infliximab,4,both,2026,7,NCT06059989,,amass_trialcore
+TNF,golimumab,4,both,2022,2,NCT05242484,,amass_trialcore
+TNF,certolizumab pegol,4,CD,2008,,,approved CD (US),knowledge
+TNF,JNJ-78934804 (guselkumab+golimumab co-formulation),3,both,2026,5,NCT07577856,,amass_trialcore
+TNF,brivekimig (SAR443765),2,CD,2025,1,NCT06958536,bispecific nanobody TNF x OX40L,amass_trialcore
+TNF,balinatunfib (SAR441566),2,both,2026,5,NCT07222189,oral small-molecule TNF (TNFR1-signalling) inhibitor; NCT07222189 terminated: Business decision; NCT06637631 terminated: Business decision.,amass_trialcore
+TNF,ABBV-154,2,CD,2022,1,NCT05068284,anti-TNF glucocorticoid-receptor-modulator ADC; NCT05068284 terminated: Strategic considerations,amass_trialcore
+TNFRSF17,ICG318 (BCMA-CD19 CAR-T),1.5,both,2026,1,NCT07544160,cell therapy,amass_trialcore
+TNFRSF25,SL-325,2,CD,2026,1,NCT07753850,anti-DR3 antagonist antibody,amass_trialcore
+TNFRSF4,rocatinlimab (KHK4083),2,UC,2016,,,"anti-OX40; UC Ph2 limited efficacy, IBD not pursued",knowledge
+TNFSF15,tulisokibart (MK-7240/PRA023),3,both,2024,5,NCT06651281,,amass_trialcore
+TNFSF15,afimkibart (RVT-3101/PF-06480605/RO7790121),3,both,2026,12,NCT07298421,"NCT05471492 withdrawn: Trial not started; change in Sponsor, a new trial to be registered by the new Sponsor",amass_trialcore
+TNFSF15,duvakitug (TEV-48574/SAR447189),3,both,2026,6,NCT07184944,,amass_trialcore
+TNFSF15,SPY002,2,UC,2025,1,NCT07012395,half-life-extended anti-TL1A; combination platform,amass_trialcore
+TNFSF15,BCD-261 (anti-TL1A Biocad),2,CD,2025,1,NCT07078994,,amass_trialcore
+TNFSF15,XmAb942,1.5,UC,2024,1,NCT06619990,"anti-TL1A, extended half-life",amass_trialcore
+TNFSF15,ABS-101,1,both,2025,1,ACTRN12625000212459,anti-TL1A,amass_trialcore
+TNFSF4,brivekimig (SAR443765),2,CD,2025,1,NCT06958536,bispecific nanobody TNF x OX40L,amass_trialcore
+TNFSF8,MK-8690,2,UC,2026,1,NCT07463183,UNSURE target: believed anti-CD30L (ex-Prometheus PRA052),amass_trialcore
+TYK2,izencitinib (TD-1473),2.5,both,2020,5,NCT03920254,FAILED: gut-selective pan-JAK; UC Ph2b/3 and CD Ph2 stopped for lack of efficacy; NCT03920254 terminated: Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157.; NCT03758443 terminated: Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157.,amass_trialcore
+TYK2,deucravacitinib,2,both,2022,6,NCT04877990,FAILED: LATTICE-UC and LATTICE-CD missed primary endpoints (knowledge); NCT03599622 terminated: Trial terminated because of lack of efficacy in the short term acute phase,amass_trialcore
+TYK2,zasocitinib (TAK-279),2,both,2026,4,NCT07403968,,amass_trialcore
+TYK2,VTX958,2,CD,2023,2,NCT05688852,"CD Ph2 did not show adequate efficacy, programme stopped (knowledge); NCT05688852 terminated: Sponsor Decision",amass_trialcore
+TYK2,ropsacitinib (PF-06826647),2,UC,2020,1,NCT04209556,NCT04209556 withdrawn: The study was withdrawn following a strategic portfolio re-prioritization.,amass_trialcore
+TYK2,brepocitinib (PF-06700841),2,CD,2018,1,NCT03395184,,amass_trialcore
+TYK2,TLL018,2,UC,2022,1,NCT05121402,NCT05121402 withdrawn: Decisions made by senior management of the company,amass_trialcore
+VDR,vitamin D / calcitriol,3,both,2022,3,NCT04991324,supplementation trials,amass_trialcore
+multiple,mesalamine (5-ASA),4,UC,2026,10,NCT05316220,standard of care; PPARG agonism proposed; NCT05316220 withdrawn: strategic considerations,amass_trialcore
