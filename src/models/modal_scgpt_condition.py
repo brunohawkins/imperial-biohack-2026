@@ -29,13 +29,14 @@ CLASSES = ["Healthy", "CD_inflamed"]
 image = (
     modal.Image.debian_slim(python_version="3.12")
     .pip_install("helical==3.1.9")
+    .env({"CACHE_DIR_HELICAL_PREFIX": "/vol"})  # a volume cannot mount over a non-empty /root/.cache
     .add_local_dir(R / "data/helical", "/data", ignore=["*.npy"])
 )
 app = modal.App("ibd-scgpt-condition", image=image)
 cache = modal.Volume.from_name("helical-model-cache", create_if_missing=True)
 
 
-@app.function(gpu="L40S", timeout=3 * 3600, volumes={"/root/.cache": cache})
+@app.function(gpu="L40S", timeout=3 * 3600, volumes={"/vol": cache})
 def run(smoke: bool = False) -> bytes:
     import numpy as np
     import pandas as pd

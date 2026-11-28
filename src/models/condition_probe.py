@@ -119,7 +119,7 @@ def main() -> None:
         embs[name] = (Et, Ev)
     extra = []
     for path in args.modal:
-        z = np.load(path, allow_pickle=False)
+        z = np.load(path, allow_pickle=True)  # obs names are saved as object arrays
         assert (z["val_obs_names"] == va.obs_names).all() and (z["train_obs_names"] == tr.obs_names).all()
         m = str(z["model"]) if "model" in z else "geneformer"
         for key in sorted(k[4:-6] for k in z.files if k.startswith("emb_") and k.endswith("_train")):

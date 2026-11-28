@@ -17,7 +17,9 @@ Inputs come from src/data_build/helical_finetune_subset.py (Discovery = train,
 Replication = validation). Writes outputs/modal/geneformer_condition.npz with
 validation logits, fine-tuned embeddings, and zero-shot embeddings (no training
 on this data) from the base model and from the CZI CELLxGENE variant, which was
-multi-task tuned on cell type, tissue and disease across CELLxGENE.
+multi-task tuned on cell type, tissue and disease across CELLxGENE. The fine-tuned
+weights are saved to the `helical-model-cache` volume at CKPT, where
+src/models/modal_geneformer_deletion.py picks them up.
 """
 from __future__ import annotations
 import io
@@ -30,6 +32,7 @@ ZERO_SHOT = {"base": MODEL, "czi": "gf-12L-40M-i2048-CZI-CellxGene"}  # embedded
 N_LAYERS = 12
 TRAINABLE = 2
 CLASSES = ["Healthy", "CD_inflamed"]
+CKPT = "/cache/finetuned/geneformer_condition{}.pt"  # on the volume; "_smoke" suffix for smoke runs
 
 image = (
     modal.Image.debian_slim(python_version="3.12")
@@ -41,7 +44,7 @@ app = modal.App("ibd-geneformer-condition", image=image)
 cache = modal.Volume.from_name("helical-model-cache", create_if_missing=True)
 
 
-@app.function(gpu="A10G", timeout=3 * 3600, volumes={"/cache": cache})
+@app.function(gpu="H100", timeout=3 * 3600, volumes={"/cache": cache})
 def run(smoke: bool = False) -> bytes:
     import numpy as np
     import torch
@@ -75,6 +78,10 @@ def run(smoke: bool = False) -> bytes:
 
     ft.train(train_dataset=dtr, label="condition", epochs=1, freeze_layers=N_LAYERS - TRAINABLE,
              optimizer_params={"lr": 1e-4, "weight_decay": 0.01}, validation_dataset=dva)
+    ckpt = pathlib.Path(CKPT.format("_smoke" if smoke else ""))
+    ckpt.parent.mkdir(parents=True, exist_ok=True)
+    torch.save(ft.state_dict(), ckpt)
+    cache.commit()
     logits = ft.get_outputs(dva)
     emb_ft_tr, emb_ft_va = ft.get_embeddings(dtr), ft.get_embeddings(dva)
 
