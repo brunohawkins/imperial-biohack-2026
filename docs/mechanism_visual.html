@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How Crohn's inflammation sustains itself</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm 18mm; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: "Charter", Georgia, serif;
+    font-size: 10.8pt; line-height: 1.55; color: #1a1a1a;
+    max-width: 180mm; margin: 0 auto;
+  }
+  h1 { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 20pt;
+       letter-spacing: -0.02em; margin: 0 0 .2em; }
+  .sub { color: #555; font-size: 11pt; margin: 0 0 1.6em; font-style: italic; }
+  h2 { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 14pt;
+       margin: 0 0 .5em; page-break-after: avoid; }
+  section { page-break-inside: avoid; margin-bottom: 2.2em;
+            padding-bottom: 1.4em; border-bottom: .5px solid #ddd; }
+  section:last-of-type { border-bottom: none; }
+  figure { margin: .6em 0 1em; }
+  svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+  figcaption { font-size: 9.4pt; color: #555; text-align: center;
+               margin-top: .5em; font-style: italic; }
+  p { margin: 0 0 .65em; }
+  .lead { font-size: 11.4pt; }
+  .callout { background: #f6f5f2; border-left: 3px solid #c2410c;
+             padding: .7em .9em; margin: .9em 0; font-size: 10.2pt; }
+  .callout strong { color: #9a3412; }
+  code { font-family: "SF Mono", Menlo, monospace; font-size: .88em;
+         background: #f0efec; padding: 1px 4px; border-radius: 2px; }
+  .k { font-size: 9.6pt; color: #555; margin-top: .4em; }
+</style>
+</head>
+<body>
+
+<h1>How Crohn's inflammation sustains itself</h1>
+<p class="sub">Four pictures and what they mean. No biology background assumed.</p>
+
+<section>
+<h2>1. The loop</h2>
+
+<p class="lead">This is the whole disease in one picture. Immune cells arrive from
+the blood and shout at the structural cells of the gut wall. Those structural
+cells change character — and then shout back, pulling in more immune cells.</p>
+
+<figure>
+<svg viewBox="0 0 840 450" role="img"
+     aria-label="Monocytes enter the gut wall from a blood vessel, signal to a resting fibroblast with OSM, IL-1 beta, TNF and IL-17A, which converts it into an inflammatory fibroblast; that fibroblast releases CCL2 and CCL7 which recruit more monocytes from the blood, closing the loop, and also releases chemokines that recruit neutrophils and IL-11 that drives fibrosis.">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor"/>
+    </marker>
+    <marker id="arL" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+
+  <!-- blood vessel -->
+  <rect x="64" y="22" width="700" height="40" rx="20"
+        fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <text x="414" y="48" text-anchor="middle" font-size="15"
+        font-family="Helvetica, Arial" fill="currentColor">BLOOD VESSEL</text>
+
+  <!-- entry arrow -->
+  <line x1="176" y1="62" x2="176" y2="112" stroke="currentColor"
+        stroke-width="1.6" marker-end="url(#ar)"/>
+  <text x="188" y="84" font-size="13" font-family="Helvetica, Arial"
+        fill="currentColor">monocytes enter</text>
+  <text x="188" y="100" font-size="12" font-family="Helvetica, Arial"
+        fill="#666">via CCR2</text>
+
+  <!-- gut wall band, broken around the entry labels -->
+  <line x1="24" y1="96" x2="168" y2="96" stroke="currentColor"
+        stroke-width=".7" stroke-dasharray="5 5"/>
+  <line x1="330" y1="96" x2="816" y2="96" stroke="currentColor"
+        stroke-width=".7" stroke-dasharray="5 5"/>
+  <text x="816" y="88" text-anchor="end" font-size="11"
+        font-family="Helvetica, Arial" fill="#777">gut wall below</text>
+
+  <!-- myeloid box -->
+  <rect x="96" y="112" width="214" height="96" rx="6"
+        fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <text x="203" y="136" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="currentColor">IMMUNE CELLS</text>
+  <text x="203" y="156" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#555">S100A8/9+ monocytes</text>
+  <text x="203" y="173" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#555">SOD2+ monocytes</text>
+  <text x="203" y="190" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#555">CXCL9/10+ macrophages</text>
+
+  <!-- signal arrow -->
+  <line x1="310" y1="160" x2="446" y2="160" stroke="#c2410c"
+        stroke-width="2" marker-end="url(#arL)"/>
+  <text x="378" y="146" text-anchor="middle" font-size="13"
+        font-family="Helvetica, Arial" fill="#c2410c"
+        font-weight="bold">OSM · IL-1β · TNF</text>
+  <text x="378" y="180" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#777">+ IL-17A from T cells</text>
+
+  <!-- resting fibroblast -->
+  <rect x="452" y="112" width="206" height="96" rx="6"
+        fill="none" stroke="currentColor" stroke-width="1.6"/>
+  <text x="555" y="150" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="currentColor">RESTING FIBROBLAST</text>
+  <text x="555" y="172" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#555">quiet scaffolding</text>
+
+  <!-- convert arrow -->
+  <line x1="555" y1="208" x2="555" y2="256" stroke="#c2410c"
+        stroke-width="2" marker-end="url(#arL)"/>
+  <text x="567" y="236" font-size="12" font-family="Helvetica, Arial"
+        fill="#c2410c">converts</text>
+
+  <!-- inflammatory fibroblast -->
+  <rect x="434" y="256" width="242" height="92" rx="6"
+        fill="#fdf5f0" stroke="#c2410c" stroke-width="2"/>
+  <text x="555" y="288" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#9a3412">INFLAMMATORY FIBROBLAST</text>
+  <text x="555" y="312" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#9a3412">PDPN · FAP · IL11 · IL13RA2</text>
+  <text x="555" y="332" text-anchor="middle" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#a4603f">no longer scaffolding</text>
+
+  <!-- return loop -->
+  <polyline points="434,302 26,302 26,42 60,42" fill="none" stroke="#c2410c"
+            stroke-width="2" marker-end="url(#arL)"/>
+  <text x="40" y="196" font-size="13" font-family="Helvetica, Arial"
+        fill="#c2410c" font-weight="bold"
+        transform="rotate(-90 40 196)" text-anchor="middle">CCL2 · CCL7 — recruits more monocytes</text>
+
+  <!-- outputs -->
+  <line x1="676" y1="282" x2="736" y2="282" stroke="currentColor"
+        stroke-width="1.4" marker-end="url(#ar)"/>
+  <text x="742" y="286" font-size="12" font-family="Helvetica, Arial"
+        fill="currentColor">neutrophils</text>
+  <line x1="676" y1="322" x2="736" y2="322" stroke="currentColor"
+        stroke-width="1.4" marker-end="url(#ar)"/>
+  <text x="742" y="326" font-size="12" font-family="Helvetica, Arial"
+        fill="currentColor">scarring</text>
+
+  <!-- loop caption -->
+  <text x="414" y="404" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold" fill="#c2410c">
+    THE LOOP CLOSES — nothing external is needed to keep it running
+  </text>
+  <text x="414" y="428" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#666">
+    immune cells convert fibroblasts · converted fibroblasts recruit immune cells
+  </text>
+</svg>
+<figcaption>Figure 1 — The self-sustaining inflammatory circuit in Crohn's ileum.</figcaption>
+</figure>
+
+<p><strong>In plain terms.</strong> Fibroblasts are normally boring: they are the
+scaffolding that holds tissue together. When immune cells shout at them for long
+enough, they stop being scaffolding and start producing inflammatory signals of
+their own. One of those signals is a recruitment call that drags more immune
+cells out of the bloodstream.</p>
+
+<p>That is why the disease does not settle down on its own. There is no ongoing
+infection to clear. The tissue is shouting at itself.</p>
+
+<div class="callout">
+<strong>Why this matters for your list.</strong> Every arrow in that picture is a
+potential drug target, and the arrows span both of the cell types the organisers
+told you to focus on. Organising your hundred around this circuit is a reasoning
+story, not just a sorted list.
+</div>
+</section>
+
+<section>
+<h2>2. The protective cells never finish growing up</h2>
+
+<p class="lead">Not all macrophages are bad. There is a mature, calm population
+that keeps the gut peaceful — and in Crohn's, new arrivals never reach it.</p>
+
+<figure>
+<svg viewBox="0 0 820 300" role="img"
+     aria-label="In healthy gut, a monocyte matures through an immature macrophage stage into CD163-lo and then CD163-hi resident macrophages which are tolerant and protective. In Crohn's disease the maturation is blocked at the immature stage and cells accumulate as inflammatory macrophages instead.">
+  <defs>
+    <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor"/>
+    </marker>
+    <marker id="ar2r" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+
+  <!-- healthy row -->
+  <text x="16" y="48" font-size="13" font-family="Helvetica, Arial"
+        font-weight="bold" fill="#0f766e">HEALTHY GUT</text>
+
+  <rect x="16" y="62" width="128" height="52" rx="5" fill="none"
+        stroke="currentColor" stroke-width="1.5"/>
+  <text x="80" y="86" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" fill="currentColor">monocyte</text>
+  <text x="80" y="103" text-anchor="middle" font-size="11"
+        font-family="Helvetica, Arial" fill="#777">from blood</text>
+
+  <line x1="144" y1="88" x2="186" y2="88" stroke="currentColor"
+        stroke-width="1.5" marker-end="url(#ar2)"/>
+
+  <rect x="186" y="62" width="128" height="52" rx="5" fill="none"
+        stroke="currentColor" stroke-width="1.5"/>
+  <text x="250" y="93" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" fill="currentColor">immature</text>
+
+  <line x1="314" y1="88" x2="356" y2="88" stroke="currentColor"
+        stroke-width="1.5" marker-end="url(#ar2)"/>
+
+  <rect x="356" y="62" width="128" height="52" rx="5" fill="none"
+        stroke="currentColor" stroke-width="1.5"/>
+  <text x="420" y="93" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" fill="currentColor">CD163-lo</text>
+
+  <line x1="484" y1="88" x2="526" y2="88" stroke="currentColor"
+        stroke-width="1.5" marker-end="url(#ar2)"/>
+
+  <rect x="526" y="56" width="166" height="64" rx="5" fill="#f0f7f6"
+        stroke="#0f766e" stroke-width="2"/>
+  <text x="609" y="80" text-anchor="middle" font-size="13"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#0f766e">CD163-hi</text>
+  <text x="609" y="99" text-anchor="middle" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#0f766e">calm · tolerant</text>
+  <text x="609" y="114" text-anchor="middle" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#0f766e">makes IL-10</text>
+
+  <text x="704" y="94" font-size="12" font-family="Helvetica, Arial"
+        fill="#0f766e">PROTECTIVE</text>
+
+  <!-- divider -->
+  <line x1="16" y1="152" x2="804" y2="152" stroke="currentColor"
+        stroke-width=".6" stroke-dasharray="4 4"/>
+
+  <!-- disease row -->
+  <text x="16" y="186" font-size="13" font-family="Helvetica, Arial"
+        font-weight="bold" fill="#c2410c">IN CROHN'S</text>
+
+  <rect x="16" y="200" width="128" height="52" rx="5" fill="none"
+        stroke="currentColor" stroke-width="1.5"/>
+  <text x="80" y="231" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" fill="currentColor">monocyte</text>
+
+  <line x1="144" y1="226" x2="186" y2="226" stroke="currentColor"
+        stroke-width="1.5" marker-end="url(#ar2)"/>
+
+  <rect x="186" y="200" width="128" height="52" rx="5" fill="none"
+        stroke="currentColor" stroke-width="1.5"/>
+  <text x="250" y="231" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" fill="currentColor">immature</text>
+
+  <!-- blocked -->
+  <line x1="314" y1="226" x2="368" y2="226" stroke="#c2410c"
+        stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="332" y1="208" x2="358" y2="244" stroke="#c2410c" stroke-width="3"/>
+  <line x1="358" y1="208" x2="332" y2="244" stroke="#c2410c" stroke-width="3"/>
+  <text x="345" y="268" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#c2410c">BLOCKED</text>
+
+  <!-- accumulate -->
+  <text x="414" y="226" font-size="13" font-family="Helvetica, Arial"
+        fill="#c2410c">cells pile up here instead,</text>
+  <text x="414" y="245" font-size="13" font-family="Helvetica, Arial"
+        fill="#c2410c">as inflammatory macrophages</text>
+</svg>
+<figcaption>Figure 2 — Crohn's is partly a failure to mature, not only an excess of inflammation.</figcaption>
+</figure>
+
+<p><strong>In plain terms.</strong> Immune cells arriving in a healthy gut go
+through a settling-down process and end up as quiet caretakers. In Crohn's that
+process stalls halfway, so the gut fills with half-finished, angry cells instead
+of finished, calm ones.</p>
+
+<div class="callout">
+<strong>The trap this creates.</strong> <code>CSF1R</code> is an attractive drug
+target — easy to hit, approved drugs already exist. But it marks the calm,
+protective population. Blocking it would remove the cells that are keeping things
+under control. Genetics backs this up: the protective cells carry Crohn's risk
+signal, meaning they matter causally. <strong>Rank CSF1R low and say why — that
+reasoning is worth more than the slot.</strong>
+</div>
+</section>
+
+<section>
+<h2>3. Three stages, three different drugs</h2>
+
+<p class="lead">The most important practical fact in the whole disease: once a
+fibroblast has flipped, removing the signals that flipped it does nothing.</p>
+
+<figure>
+<svg viewBox="0 0 820 310" role="img"
+     aria-label="Three stages. Induction requires four cytokines together repeatedly and is stopped by blocking any one of them. Amplification is the self-recruiting loop and is stopped by breaking either arm. Maintenance is an epigenetic lock where cytokine blockade does nothing and only epigenetic drugs work.">
+  <defs>
+    <marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- timeline -->
+  <line x1="20" y1="40" x2="800" y2="40" stroke="currentColor"
+        stroke-width="1.4" marker-end="url(#ar3)"/>
+  <text x="20" y="28" font-size="11.5" font-family="Helvetica, Arial"
+        fill="#777">early disease</text>
+  <text x="800" y="28" text-anchor="end" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#777">established disease</text>
+
+  <!-- stage 1 -->
+  <rect x="20" y="62" width="246" height="208" rx="6" fill="none"
+        stroke="currentColor" stroke-width="1.5"/>
+  <text x="143" y="90" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="currentColor">1 · INDUCTION</text>
+  <text x="143" y="116" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#555">four signals together,</text>
+  <text x="143" y="133" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#555">delivered repeatedly</text>
+  <line x1="52" y1="150" x2="234" y2="150" stroke="currentColor"
+        stroke-width=".6"/>
+  <text x="143" y="174" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#0f766e">blocking any one works</text>
+  <text x="143" y="204" text-anchor="middle" font-size="13"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="currentColor">IL1B · IL1R1 · TNF</text>
+  <text x="143" y="224" text-anchor="middle" font-size="13"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="currentColor">OSM · IL17A · TL1A</text>
+  <text x="143" y="252" text-anchor="middle" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#777">most of your 100 sit here</text>
+
+  <!-- stage 2 -->
+  <rect x="287" y="62" width="246" height="208" rx="6" fill="none"
+        stroke="currentColor" stroke-width="1.5"/>
+  <text x="410" y="90" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="currentColor">2 · AMPLIFICATION</text>
+  <text x="410" y="116" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#555">the loop spins and</text>
+  <text x="410" y="133" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#555">recruits more cells</text>
+  <line x1="319" y1="150" x2="501" y2="150" stroke="currentColor"
+        stroke-width=".6"/>
+  <text x="410" y="174" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#0f766e">break either arm</text>
+  <text x="410" y="204" text-anchor="middle" font-size="13"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="currentColor">CCR2 · CCL2</text>
+  <text x="410" y="224" text-anchor="middle" font-size="13"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="currentColor">OSMR · TREM1</text>
+
+  <!-- stage 3 -->
+  <rect x="554" y="62" width="246" height="208" rx="6" fill="#fdf5f0"
+        stroke="#c2410c" stroke-width="2"/>
+  <text x="677" y="90" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#9a3412">3 · MAINTENANCE</text>
+  <text x="677" y="116" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#9a3412">the cell's DNA packaging</text>
+  <text x="677" y="133" text-anchor="middle" font-size="12"
+        font-family="Helvetica, Arial" fill="#9a3412">has been rewritten</text>
+  <line x1="586" y1="150" x2="768" y2="150" stroke="#c2410c"
+        stroke-width=".6"/>
+  <text x="677" y="174" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#9a3412">cytokine blockade</text>
+  <text x="677" y="191" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#9a3412">DOES NOTHING</text>
+  <text x="677" y="221" text-anchor="middle" font-size="13"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#9a3412">HDAC inhibitors</text>
+  <text x="677" y="241" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" fill="#9a3412">TWIST1 · GLI3 · PRDM1</text>
+  <text x="677" y="262" text-anchor="middle" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#a4603f">a rarer, distinct claim</text>
+</svg>
+<figcaption>Figure 3 — The inflammatory state persists for over eight weeks with every signal removed.</figcaption>
+</figure>
+
+<p><strong>In plain terms.</strong> Think of it like a light switch that rusts in
+the "on" position. At first you need to keep pressing it. After enough presses
+it jams, and letting go of the switch changes nothing — you need a different
+tool entirely.</p>
+
+<p>This is why current drugs plateau. They all work on stage 1 or 2. Nobody has
+a drug for stage 3.</p>
+
+<div class="callout">
+<strong>Use this in the write-up.</strong> If one of your hundred is a
+stage-3 target — an epigenetic regulator rather than a signal — point it out.
+It is a different kind of claim from the rest of the list and almost no team
+will make the distinction.
+</div>
+</section>
+
+<section>
+<h2>4. Which way do you push the gene?</h2>
+
+<p class="lead">Knowing a gene is linked to IBD tells you nothing about whether a
+drug should block it or boost it. Getting this backwards is the most visible
+mistake you can make.</p>
+
+<figure>
+<svg viewBox="0 0 820 300" role="img"
+     aria-label="Two categories. Genes where losing function causes disease, such as IL10, IL10RA, IL10RB, NOD2, XIAP and TNFAIP3, need a drug that activates them and are mostly undrugged. Genes where a protective loss of function variant exists, such as IL23R and TYK2, can be safely inhibited and these produced real approved drugs.">
+  <defs>
+    <marker id="ar4" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- left: loss causes disease -->
+  <rect x="16" y="20" width="380" height="258" rx="6" fill="#fdf5f0"
+        stroke="#c2410c" stroke-width="2"/>
+  <text x="206" y="50" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#9a3412">LOSING THE GENE CAUSES DISEASE</text>
+
+  <text x="206" y="82" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" fill="#9a3412">people born without it get severe IBD</text>
+
+  <line x1="206" y1="98" x2="206" y2="128" stroke="#c2410c"
+        stroke-width="1.8" marker-end="url(#ar4)"/>
+
+  <text x="206" y="152" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#9a3412">so the drug must BOOST it</text>
+  <text x="206" y="174" text-anchor="middle" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#a4603f">which is hard — most are undrugged</text>
+
+  <line x1="56" y1="192" x2="356" y2="192" stroke="#c2410c" stroke-width=".7"/>
+
+  <text x="206" y="218" text-anchor="middle" font-size="13.5"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#9a3412">IL10 · IL10RA · IL10RB</text>
+  <text x="206" y="240" text-anchor="middle" font-size="13.5"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#9a3412">NOD2 · XIAP · TNFAIP3</text>
+  <text x="206" y="264" text-anchor="middle" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#a4603f">4 of Open Targets' top 5 IBD genes</text>
+
+  <!-- right: protective loss -->
+  <rect x="424" y="20" width="380" height="258" rx="6" fill="#f0f7f6"
+        stroke="#0f766e" stroke-width="2"/>
+  <text x="614" y="50" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#0f766e">A WEAK VERSION PROTECTS YOU</text>
+
+  <text x="614" y="82" text-anchor="middle" font-size="12.5"
+        font-family="Helvetica, Arial" fill="#0f766e">people born with less of it don't get IBD</text>
+
+  <line x1="614" y1="98" x2="614" y2="128" stroke="#0f766e"
+        stroke-width="1.8" marker-end="url(#ar4)"/>
+
+  <text x="614" y="152" text-anchor="middle" font-size="14"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#0f766e">so a BLOCKER is safe and works</text>
+  <text x="614" y="174" text-anchor="middle" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#15807a">nature already ran the trial</text>
+
+  <line x1="464" y1="192" x2="764" y2="192" stroke="#0f766e" stroke-width=".7"/>
+
+  <text x="614" y="218" text-anchor="middle" font-size="13.5"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#0f766e">IL23R → anti-IL-23 drugs</text>
+  <text x="614" y="240" text-anchor="middle" font-size="13.5"
+        font-family="Helvetica, Arial" font-weight="bold"
+        fill="#0f766e">TYK2 → TYK2 inhibitors</text>
+  <text x="614" y="264" text-anchor="middle" font-size="11.5"
+        font-family="Helvetica, Arial" fill="#15807a">both are approved medicines today</text>
+</svg>
+<figcaption>Figure 4 — Same evidence strength, opposite therapeutic direction.</figcaption>
+</figure>
+
+<p><strong>In plain terms.</strong> Some genes are brakes and some are
+accelerators. If a brake is broken you get disease — and the fix is to repair the
+brake, not break it further. If someone is born with a weak accelerator and
+stays healthy, that is nature telling you a drug blocking that accelerator will
+be safe.</p>
+
+<p>The second column is where real IBD drugs came from. People carrying a
+weakened <code>IL23R</code> gene are protected from IBD, and that observation
+directly licensed the anti-IL-23 antibodies now on the market.</p>
+
+<div class="callout">
+<strong>And the warning.</strong> The IL-17 pathway had supportive genetics, so
+anti-IL-17 antibodies were trialled in Crohn's. <strong>They made patients
+worse.</strong> Pathway-level genetic signal is not a direction of effect. Put
+<code>IL17A</code> in your list if you like — but if your method ranks it highly
+as a <em>good</em> target, that is a visible error.
+</div>
+</section>
+
+<section style="border:none">
+<h2>If you remember four things</h2>
+<p><strong>1.</strong> The inflammation feeds itself. Immune cells convert
+fibroblasts; converted fibroblasts recruit immune cells. No external trigger
+required.</p>
+<p><strong>2.</strong> Some macrophages are protective, and the disease is partly
+their failure to mature. Do not propose killing them.</p>
+<p><strong>3.</strong> Once a fibroblast has flipped, signal-blocking drugs stop
+working. That is the ceiling every current IBD drug hits.</p>
+<p><strong>4.</strong> Half the famous IBD genes need boosting, not blocking.
+Check direction before you rank.</p>
+</section>
+
+</body>
+</html>
