@@ -1,175 +1,248 @@
 # Devin spec — pipeline scaffold
 
-Paste the block below into Devin. Grant it access to
+Paste the block under **THE PROMPT** into Devin. Grant it access to
 `github.com/brunohawkins/imperial-biohack-2026` (private) first.
 
-**Scope note:** this ticket deliberately excludes anything needing the 2 GB atlas
-or a GPU. Devin builds the deterministic, testable half; we keep the model work.
+**Scope:** the deterministic half — nothing needing a GPU, a foundation model, or
+the 4.8 GB of atlases. Devin builds against synthetic fixtures it generates.
 
 ---
 
 ## THE PROMPT
 
-> **Task: build a working scaffold for a drug-target ranking pipeline.**
+> **Task: build a working scaffold for a multi-dataset drug-target ranking pipeline.**
 >
-> Repo: `github.com/brunohawkins/imperial-biohack-2026`, branch off `main` as
-> `scaffold`. Python 3.12. Use `uv` for dependency management. Open a PR when done.
+> Repo: `github.com/brunohawkins/imperial-biohack-2026`. Branch off `main` as
+> `scaffold`. Python 3.12, `uv` for dependencies. Open a PR when done.
 >
 > ### Context
 >
-> We are a hackathon team ranking the top 100 drug targets for inflammatory bowel
-> disease. We have a single-cell RNA-seq atlas of Crohn's disease terminal ileum
-> and a set of published evidence tables. We need a scaffold that loads the
-> evidence, filters genes, merges scoring channels, benchmarks a ranked list, and
-> validates the submission CSV.
+> We are ranking the top 100 drug targets for inflammatory bowel disease. We have
+> three single-cell atlases and a set of published evidence tables. We need a
+> scaffold that harmonises the datasets, scores signatures, merges evidence
+> channels, benchmarks a ranked list, and validates the submission CSV.
 >
-> **You do not have the atlas.** `data/atlas/IBDverse_TI_atlas_300k_cells.h5ad` is
-> 2 GB and gitignored. Anything that would need it must work against a small
-> synthetic fixture you generate yourself (see task 2). Do not attempt to download
-> the real atlas.
+> **You do not have the atlases.** `data/atlas/` is 4.8 GB and gitignored.
+> Everything that would touch them must work against synthetic fixtures you
+> generate (task 2). Do not attempt to download them.
 >
-> ### What already exists in `data/reference/` (all committed, read them)
+> ### The three datasets you are writing code for
 >
-> | File | Contents |
-> |---|---|
-> | `krzak_natgenet2026_table4_DGE.xlsx` | Differential expression, 8 sheets. Use sheet `no_CD_inflamed-disease`. Columns: `cohort, manual_annotation, category, gene_symbol, log2fc, qvalue_bh_allcelltypes, test_statistic, mean_counts, n_cells, significant` |
-> | `krzak_natgenet2026_tables_1-2-5-6.xlsx` | Sheet `TableS5`: columns `R, manual_annotation, category`. Per-cell-type reproducibility |
-> | `alegbe_nature2026_table2_419_effector_genes.tsv` | IBD GWAS colocalisation. Columns `loci_ID, gwas_trait, gwas_lead, symbol, interaction, max_PPH4, monogenic_ibd_genes, OTG_ibd_coloc_genes` |
-> | `alegbe_nature2026_table3_celltype_variance.tsv` | Columns `loci_ID, symbol, tissue, label_new, category_new, variance_explained, median_expression` |
-> | `krzak_45_ibd_effector_genes.csv` | 45 curated IBD genes |
-> | `opentargets_ibd_clinical_precedence.csv` | Columns `tier, gene_symbol, clinical_precedence_score, note` |
-> | `pinnacle_ibd_positives_136_raw.tsv` | 136 phase-2+ IBD targets |
-> | `pinnacle_ibd_negatives_1377.tsv` | 1,377 druggable non-IBD proteins |
-> | `label_map_h5ad_to_suppl.csv` | Columns `h5ad_label, suppl_label, replicability_R, note` |
+> Their structures differ in ways that will break naive code. Honour each exactly.
+>
+> **A. IBDverse** — `IBDverse_TI_atlas_300k_cells.h5ad` · our primary
+> - 300,000 cells × 33,538 genes, **terminal ileum, Crohn's only**
+> - `.var` index = **gene symbols** including 24 duplicated with a `-1` suffix
+>   (`RGS5`, `RGS5-1`); `.var['gene_ids']` = **Ensembl**
+> - `.obs`: `individual_id` (343 donors), `condition`
+>   (`Healthy`/`CD_uninflamed`/`CD_inflamed`), `label` (57 types), `category`,
+>   `cohort` (`Discovery`/`Replication`), `sex`, `age_binned_10`,
+>   plus batch columns `bead_lot`, `chip_lot`, `gem_lot`, `enzyme_lot_BLP`
+> - `.X` raw integer counts
+>
+> **B. Smillie 2019** — `smillie_2019_colon_UC_atlas_365k.h5ad` · UC reference
+> - 365,492 cells × 21,784 genes, **colon, ulcerative colitis**
+> - `.var` index = **gene symbols, with NO Ensembl column anywhere**
+> - `.obs`: `Cluster` (51 subsets), `Subject` (30: 18 UC + 12 healthy), `Health`
+>   (`Inflamed` / `Non-inflamed` / `Healthy`), `Sample` (133), `Location`,
+>   `lineage`, `compartment`, `disease`, `nGene`, `nUMI`
+> - `.X` raw integer counts
+> - **Use `Health`, not `disease`.** Patients gave paired inflamed/non-inflamed
+>   biopsies; the 2-level `disease` column discards that control
+> - Key subsets: `Inflammatory Fibroblasts` (20 healthy / 1,319 inflamed),
+>   `Inflammatory Monocytes`, `Macrophages`, `Myofibroblasts`, `WNT2B+ Fos-lo 1`,
+>   `WNT5B+ 1`, `RSPO3+`
+>
+> **C. Garrido-Trigo 2023** — `garrido_trigo_2023/..._fine_annotated.h5ad`
+> - 46,700 cells × 32,354 genes, colon, **6 healthy / 6 Crohn's / 6 UC**
+> - `.var` index = **Ensembl IDs**
+> - `.obs`: `cell_type` (5 coarse), `annotation_fine` (91 labels incl.
+>   `IDA macrophage`, `M1 ACOD1`, `M2`, `Inflammatory fibroblasts`, `S1`, `S2a`),
+>   `disease`, `treatment`
+> - `.X` raw integer counts
 >
 > ### Non-negotiable conventions
 >
-> 1. **Ensembl gene IDs are the join key everywhere.** Gene symbols are ambiguous:
->    24 symbols in our atlas are duplicated with a `-1` suffix (e.g. `RGS5`,
->    `RGS5-1`). Carry `gene_symbol` alongside for humans, but never join on it.
+> 1. **Ensembl IDs are the canonical key.** Smillie has none — mapping symbols to
+>    Ensembl is a first-class task (task 3), not an afterthought.
 > 2. **Every scoring channel writes `outputs/scores/<channel>.parquet`** with
->    exactly these columns: `ensembl_id` (str), `gene_symbol` (str), `score`
->    (float64, higher is better). Nothing else. This contract is how five people
->    work in parallel — do not change it.
-> 3. **Cell-type labels differ between the atlas and the supplementary tables** —
->    nine of them. `CD163-lo` in the atlas is `CD163+` in the tables, and so on.
->    Any code joining the two **must** go through `label_map_h5ad_to_suppl.csv`.
->    A naive merge silently drops our two largest macrophage populations; add a
->    test that fails if a join loses rows.
+>    exactly `ensembl_id` (str), `gene_symbol` (str), `score` (float64, higher is
+>    better). Nothing else. Five people depend on this contract.
+> 3. **Cell labels differ between the IBDverse atlas and its own supplementary
+>    tables** — nine of them (`CD163-lo` → `CD163+`, etc). Route every such join
+>    through `data/reference/label_map_h5ad_to_suppl.csv`, and **add a test that
+>    fails if a join silently loses rows.** A naive merge drops our two largest
+>    macrophage populations.
+> 4. **Never integrate the three atlases into one matrix.** They are different
+>    tissues, chemistries and annotations. They are used as reference and
+>    validation only. If you find yourself writing batch correction, stop.
+>
+> ### Evidence tables already in `data/reference/` (committed, read them)
+>
+> | File | Notes |
+> |---|---|
+> | `krzak_natgenet2026_table4_DGE.xlsx` | 8 sheets; use `no_CD_inflamed-disease`. Cols: `cohort, manual_annotation, category, gene_symbol, log2fc, qvalue_bh_allcelltypes, test_statistic, mean_counts, n_cells, significant` |
+> | `krzak_natgenet2026_tables_1-2-5-6.xlsx` | Sheet `TableS5`: `R, manual_annotation, category` |
+> | `alegbe_nature2026_table2_419_effector_genes.tsv` | **One row per locus**; `symbol` and `max_PPH4` are comma-separated parallel lists |
+> | `alegbe_nature2026_table3_celltype_variance.tsv` | Same parallel-list shape |
+> | `krzak_45_ibd_effector_genes.csv` | 45 curated genes |
+> | `opentargets_ibd_clinical_precedence.csv` | `tier, gene_symbol, clinical_precedence_score, note` |
+> | `pinnacle_ibd_positives_136_raw.tsv` | **Use this, not the 114 version** |
+> | `pinnacle_ibd_negatives_1377.tsv` | Druggable, non-IBD-associated |
+> | `label_map_h5ad_to_suppl.csv` | The nine-label mapping |
+>
+> ---
 >
 > ### Tasks
 >
-> **1. Project structure and dependencies**
+> **1. Project structure**
 >
-> Create `src/pipeline/` as an installable package with `pyproject.toml`
-> (Python 3.12, `uv`). Dependencies: pandas, pyarrow, numpy, scanpy, anndata,
-> openpyxl, pytest. Add a `Makefile` with `make test`, `make lint`, `make all`.
+> `src/pipeline/` as an installable package, `pyproject.toml` (Python 3.12, uv).
+> Deps: pandas, pyarrow, numpy, scipy, scanpy, anndata, openpyxl, pytest.
+> `Makefile` with `make test`, `make lint`, `make all`.
 >
-> **2. Synthetic atlas fixture — `src/pipeline/fixtures.py`**
+> **2. Synthetic fixtures — `src/pipeline/fixtures.py`**
 >
-> A function `make_fake_atlas(n_cells=2000, seed=0) -> AnnData` producing a file
-> structurally identical to the real one so downstream code is testable:
-> - raw integer counts in `.X` (sparse CSR, Poisson-ish, ~3,500 counts/cell median)
-> - `.var` with `gene_ids` (fake but well-formed `ENSG...`), `feature_types`; index
->   is gene symbols including a few deliberate `-1` duplicates
-> - `.obs` with `individual_id` (~40 donors), `condition`
->   (`Healthy`/`CD_uninflamed`/`CD_inflamed`), `label` (use the real 57 label names
->   from `label_map_h5ad_to_suppl.csv` plus the focus types listed below),
->   `category`, `cohort` (`Discovery`/`Replication`), `sex`, `age_binned_10`
+> Three functions, each producing an AnnData structurally identical to the real
+> dataset described above, written to `tests/fixtures/`:
 >
-> Focus cell types to include by name: `Fibroblasts`, `Macrophages CD163-lo`,
-> `Macrophages CD163-hi`, `Macrophages ITGA4+`, `Macrophages CCL3/4+ CXCL9/10+`,
-> `Monocytes S100A8/9+`, `Monocytes SOD2+`.
+> - `make_fake_ibdverse(n_cells=2000, seed=0)` — symbols as index *including
+>   `-1` duplicates*, `gene_ids` column, all the `.obs` columns, the seven focus
+>   labels by exact name
+> - `make_fake_smillie(n_cells=2000, seed=1)` — **symbols only, no Ensembl**,
+>   `Health` 3-level, `Cluster` using the real subset names above
+> - `make_fake_garrido(n_cells=1000, seed=2)` — **Ensembl index**,
+>   `annotation_fine`, `disease` 3-level
 >
-> Write it to disk under `tests/fixtures/` so tests are fast and deterministic.
+> Raw integer counts (sparse CSR, ~3,500 median per cell). Overlap the gene sets
+> only partially between fixtures — the mapping code must be exercised by genes
+> that exist in one dataset and not another.
 >
-> **3. Gene filter — `src/pipeline/genefilter.py`**
+> **3. Gene identifier harmonisation — `src/pipeline/geneids.py`**
 >
-> `filter_genes(df, *, drop_categories=True, protein_coding_only=True) -> df`
-> plus a pure predicate `is_excluded(symbol) -> bool`.
+> This is the task most likely to silently corrupt results. Treat it seriously.
 >
-> Exclude: mitochondrial (`MT-`), ribosomal (`RPL`, `RPS`, `MRPL`, `MRPS`),
-> `MALAT1`, `NEAT1`, `XIST`, heat-shock (`HSP`), histones (`H1-`, `H2A`, `H2B`,
-> `H3-`, `H4-`), immunoglobulin and TCR segments (`IGH`, `IGK`, `IGL`, `TRBV`,
-> `TRAV`, `TRGV`, `TRDV`), Ensembl-only `AC`/`AL`/`AP`-prefixed loci, and any
-> symbol ending in `-1` that has a base-symbol twin in the same frame.
+> - Build and **commit** a static symbol↔Ensembl mapping table. Generate it from
+>   a versioned offline source (e.g. a pinned HGNC or Ensembl release file you
+>   download once during development and commit). **No network calls at runtime.**
+> - `to_ensembl(symbols) -> (ensembl_ids, report)` handling: current symbols,
+>   withdrawn/alias symbols, one-to-many ambiguity, and our `-1` suffixed
+>   duplicates.
+> - Report must give: mapped count, unmapped list, ambiguous list.
+>   **Fail loudly below 90% mapping.**
+> - `harmonise(adatas: dict[str, AnnData]) -> dict[str, AnnData]` putting every
+>   dataset on Ensembl IDs, and returning the intersection size for each pair.
+> - Test: round-tripping Smillie's symbol space must not silently drop genes that
+>   are present under an alias.
 >
-> Return a report: how many genes dropped per category. Unit-test every rule.
+> **4. Gene filter — `src/pipeline/genefilter.py`**
 >
-> **4. Evidence loaders — `src/pipeline/evidence.py`**
+> `is_excluded(symbol) -> bool` plus `filter_genes(df, ...) -> (df, report)`.
 >
-> One function per source, each returning a tidy DataFrame, each emitting a
-> channel parquet:
-> - `load_dge(path, sheet="no_CD_inflamed-disease", cell_types=None)`
-> - `load_replicability(path) -> {suppl_label: R}`
-> - `load_genetics(path)` — **important:** the 419-gene file is one row per
->   *locus*, with `symbol` and `max_PPH4` as comma-separated parallel lists.
->   Explode and zip them. Assert the result has 419 unique symbols
-> - `load_clinical_precedence(path)`
-> - `load_pinnacle(pos_path, neg_path) -> (positives, negatives)`
+> Exclude: `MT-`, ribosomal (`RPL`, `RPS`, `MRPL`, `MRPS`), `MALAT1`, `NEAT1`,
+> `XIST`, heat-shock (`HSP`), histones (`H1-`, `H2A`, `H2B`, `H3-`, `H4-`),
+> immunoglobulin and TCR segments (`IGH`, `IGK`, `IGL`, `TRBV`, `TRAV`, `TRGV`,
+> `TRDV`), Ensembl-only `AC`/`AL`/`AP` loci, and any `-1` symbol whose base twin
+> is present. Report counts per category. Unit-test every rule.
 >
-> Map all gene symbols to Ensembl IDs. Use `pyensembl` or a static mapping file you
-> generate and commit — do not call a network API at runtime. Report the mapping
-> rate; fail loudly if under 90%.
+> **5. Signature scoring — `src/pipeline/signatures.py`**
 >
-> **5. Pseudobulk — `src/pipeline/pseudobulk.py`**
+> Our ileal atlas has one undifferentiated fibroblast label. Rather than
+> clustering, we score cells against published marker sets.
 >
-> `pseudobulk(adata, group_keys=("individual_id","label","condition"), min_cells=10)`
-> summing raw counts per group, returning a counts matrix plus a sample table.
-> Drop groups under `min_cells`. Library-size normalise as a separate, optional
-> step. Test against the synthetic fixture: assert column sums are preserved and
-> that donor count, not cell count, drives the output shape.
+> `score_signature(adata, genes, *, method="mean_zscore", control_size=50)`
+> returning a per-cell score, with a background-matched control set (scanpy's
+> `score_genes` approach is acceptable; implement the control matching explicitly
+> and test it).
 >
-> **6. Score fusion — `src/pipeline/fuse.py`**
+> Ship these as a committed YAML, `data/reference/signatures.yaml`:
+> - `inflammatory_fibroblast`: PDPN, FAP, THY1, IL11, IL13RA2, IL24, CXCL5,
+>   CXCL6, MMP1, MMP3, OSMR, IL1R1, TWIST1
+> - `niche_fibroblast`: F3, SOX6, GREM1, RSPO3, WNT2B, PDGFRA
+> - `inflammatory_monocyte`: S100A8, S100A9, FCN1, CD14, IL1B
+> - `resident_macrophage`: CD163, MAF, CSF1R, SELENOP, C1QA, C1QB, C1QC
 >
-> `fuse(channels: list[Path], weights: dict[str,float], method="weighted_rank")`.
-> Support `weighted_rank` (rank-normalise each channel, then weighted sum) and
-> `borda`. Handle genes missing from some channels explicitly — do not silently
-> treat absent as zero; make the policy a parameter.
+> **Validation test, and this one matters:** score the Smillie fixture's
+> `Inflammatory Fibroblasts` cluster against all other fibroblast clusters. The
+> inflammatory signature must separate them. If it doesn't, the scoring is wrong.
 >
-> **7. Benchmark harness — `src/pipeline/benchmark.py`**
+> **6. Pseudobulk — `src/pipeline/pseudobulk.py`**
 >
-> `evaluate(ranking, gold, nulls=...)` returning `recall@100`, `precision@25`,
-> `hits@20`, `AUPRC`, and bootstrap 95% CIs.
+> `pseudobulk(adata, group_keys, min_cells=10)` summing raw counts per group,
+> returning counts plus a sample table. Default keys differ per dataset:
+> IBDverse `("individual_id","label","condition")`,
+> Smillie `("Subject","Cluster","Health")`,
+> Garrido `("donor","annotation_fine","disease")`.
+> Library-size normalisation as a separate optional step. Test that output shape
+> is driven by donor count, not cell count.
 >
-> Gold standards: PINNACLE (use the **136** file, not 114) and Open Targets
-> clinical precedence tiers 1–2.
+> **7. Evidence loaders — `src/pipeline/evidence.py`**
 >
-> Three null models, all required:
+> One function per source, each returning a tidy frame and emitting a channel
+> parquet: `load_dge`, `load_replicability`, `load_genetics` (**explode the
+> comma-separated parallel lists and assert 419 unique symbols**),
+> `load_clinical_precedence`, `load_pinnacle`. All output Ensembl-keyed via task 3.
+>
+> **8. Cross-dataset replication — `src/pipeline/replication.py`**
+>
+> `check_replication(ranking, reference_pseudobulk, contrast)` — given our ranked
+> genes and a second dataset's pseudobulk, report for each gene whether it is
+> differentially expressed in the same direction in the reference, and summarise
+> what fraction of the top 100 replicates.
+>
+> Intended use: does a target found in Crohn's ileum also move in UC colon.
+> Must handle genes absent from the reference's gene space explicitly — report
+> them as `not_testable`, never as `not_replicated`.
+>
+> **9. Score fusion — `src/pipeline/fuse.py`**
+>
+> `fuse(channels, weights, method="weighted_rank")` supporting `weighted_rank`
+> and `borda`. Missing-gene policy is an explicit parameter, never a silent zero.
+>
+> **10. Benchmark harness — `src/pipeline/benchmark.py`**
+>
+> `evaluate(ranking, gold, nulls=...)` → `recall@100`, `precision@25`, `hits@20`,
+> `AUPRC`, with bootstrap 95% CIs.
+>
+> Gold standards: PINNACLE 136, and Open Targets precedence tiers 1–2.
+>
+> Three nulls, all required:
 > - uniformly random genes
-> - **expression-matched** random genes — match on mean expression and detection
->   rate, binned. This is the important one
-> - label-shuffled — re-run the ranking with condition labels permuted
+> - **expression-matched** random genes, binned on mean expression and detection
+>   rate — this is the one that matters
+> - label-shuffled (re-rank with condition labels permuted)
 >
-> **Hard-code `TNFSF15` as a positive** in every gold standard. It is absent from
-> clinical-precedence databases despite two phase-3 IBD trials; without this, our
-> strongest candidate scores as a false positive. Add a test asserting it is present.
+> **Hard-code `TNFSF15` as a positive in every gold standard.** It is absent from
+> clinical-precedence databases despite two phase-3 IBD trials. Add a test
+> asserting its presence; without it our strongest candidate grades as a false
+> positive.
 >
-> **8. Submission validator — `src/pipeline/validate.py`**
+> **11. Submission validator — `src/pipeline/validate.py`**
 >
-> CLI: `python -m pipeline.validate submission.csv`. Checks: exactly 100 rows;
-> `rank` is 1–100 with no gaps or duplicates; no duplicate genes; every gene
-> resolves to a current Ensembl ID; no excluded-category genes; warn if any single
-> pathway exceeds 10 genes (take pathway membership from a committed lookup).
-> Exit non-zero on failure. Print a readable report.
+> CLI `python -m pipeline.validate submission.csv`. Checks: exactly 100 rows;
+> `rank` 1–100 with no gaps or duplicates; no duplicate genes; every gene resolves
+> to a current Ensembl ID; no excluded-category genes; warn if any pathway exceeds
+> 10 genes (pathway lookup committed alongside). Non-zero exit on failure.
 >
-> **9. End-to-end smoke test**
+> **12. End-to-end smoke test**
 >
-> `make all` should: build the fixture, run every loader, produce at least three
-> channel parquets, fuse them, benchmark the fused ranking against both gold
-> standards with all three nulls, emit a top-100 CSV, and validate it — with no
-> network access and no real atlas. This must pass in CI.
+> `make all` builds all three fixtures, harmonises their gene spaces, runs every
+> loader, scores signatures, produces ≥3 channel parquets, fuses them, benchmarks
+> against both gold standards with all three nulls, runs the cross-dataset
+> replication check, emits a top-100 CSV and validates it — **offline, no real
+> atlas, passing in CI**.
 >
 > ### Definition of done
 >
 > - `make test` passes, ≥80% coverage on `src/pipeline/`
-> - `make all` runs end-to-end offline on the synthetic fixture
-> - Every public function has a type-annotated signature and a docstring
-> - A `README.md` in `src/pipeline/` showing how to swap the fixture for the real
->   atlas (one path change)
-> - PR description lists every assumption you made and every place you guessed
+> - `make all` runs end-to-end offline
+> - Every public function type-annotated with a docstring
+> - `src/pipeline/README.md` showing how to swap each fixture for the real file
+>   (one path change per dataset)
+> - PR description lists every assumption and every place you guessed
 >
-> ### Explicitly out of scope
+> ### Out of scope
 >
-> Foundation models, Geneformer, GPU code, in-silico perturbation, any network
-> calls at runtime, and the actual target ranking. Build the frame; we fill it.
+> Foundation models, Geneformer, GPU code, in-silico perturbation, batch
+> correction or atlas integration, runtime network calls, and the actual ranking.
+> Build the frame; we fill it.
