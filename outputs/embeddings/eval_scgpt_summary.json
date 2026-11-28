@@ -1,0 +1,8 @@
+{
+  "model": "scgpt",
+  "dim": 512,
+  "median_macro_f1_inflamed_vs_healthy": 0.668,
+  "same_donor_knn_rate": 0.063,
+  "chance_same_donor_rate": 0.025,
+  "donor_leakage_ratio": 2.5
+}
