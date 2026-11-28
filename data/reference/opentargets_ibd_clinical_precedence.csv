@@ -1,0 +1,68 @@
+tier,gene_symbol,clinical_precedence_score,note
+1,NR3C1,0.998,corticosteroid receptor
+1,TNF,0.997,infliximab/adalimumab
+1,PTGS2,0.994,
+1,PTGS1,0.994,
+1,ALOX5,0.994,
+1,PPARG,0.994,
+1,IL23A,0.994,risankizumab
+1,IL12B,0.994,ustekinumab
+1,ITGB7,0.992,vedolizumab
+1,ITGA4,0.992,vedolizumab/natalizumab
+1,IL12A,0.987,
+1,PPAT,0.969,
+1,TYK2,0.967,
+1,JAK3,0.967,
+1,JAK1,0.967,tofacitinib/upadacitinib
+1,JAK2,0.967,
+1,S1PR1,0.960,ozanimod/etrasimod
+1,S1PR5,0.955,
+1,ITGB1,0.920,
+1,S1PR4,0.908,
+2,IMPDH1,0.735,
+2,IMPDH2,0.735,
+2,MADCAM1,0.660,
+2,DHFR,0.617,methotrexate
+2,NCBP1,0.614,
+2,PDE4A,0.612,
+2,PDE4B,0.612,
+2,PDE4D,0.612,
+2,SMAD7,0.604,mongersen - failed phase 3
+2,FKBP1A,0.602,
+2,CSF2RB,0.598,
+2,RBX1,0.596,
+2,ICAM1,0.561,
+2,GLP1R,0.545,
+2,CD80,0.532,
+2,CD86,0.532,
+2,MMP9,0.525,
+2,TLR9,0.505,
+2,IL13,0.482,
+2,CCR9,0.477,
+2,XDH,0.444,
+2,SLC5A2,0.395,
+2,IL36R,0.364,official symbol IL1RL2
+2,ATP4A,0.337,
+2,NR1H4,0.334,
+2,PPARA,0.334,
+3,IL2RA,0.183,early phase - weak positive
+3,IL6,0.181,early phase - weak positive
+3,CXCR2,0.178,early phase - weak positive
+3,CXCL10,0.176,eldelumab
+3,CXCR1,0.173,early phase - weak positive
+3,MMP1,0.166,early phase - weak positive
+3,BTK,0.159,early phase - weak positive
+3,TNFRSF4,0.159,early phase - weak positive
+3,IL1B,0.152,early phase - weak positive
+3,PDCD1,0.150,early phase - weak positive
+3,IL17A,0.137,failed in CD
+3,IFNG,0.122,early phase - weak positive
+3,IL21,0.122,early phase - weak positive
+3,PRKCB,0.122,early IBD trials per Alegbe 2026
+3,OSMR,0.106,early phase - weak positive
+3,HDAC3,0.103,early phase - weak positive
+3,TNFSF14,0.087,early phase - weak positive
+3,IL17RA,0.076,early phase - weak positive
+3,IL6R,0.006,early phase - weak positive
+3,CTLA4,0.006,early phase - weak positive
+1,TNFSF15,NA,"BLIND SPOT: invisible to Open Targets clinical datatype and DGIdb, Tbio in Pharos, but THREE phase 3 IBD programmes. Hard-coded as a positive control."

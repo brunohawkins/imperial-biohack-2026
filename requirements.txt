@@ -1,4 +1,26 @@
+# Python 3.12 (helical does not support 3.13+; torch/scanpy wheels lag too)
+# Set up with:  uv venv --python 3.12 .venv && uv pip install -r requirements.txt
+
+# Single-cell
+scanpy
+anndata
+
+# Data
 numpy
 pandas
+pyarrow      # scoring channels are written as parquet
+requests
+tqdm
+
+# Plots / notebooks
 matplotlib
-jupyter
+seaborn
+jupyterlab
+ipykernel
+
+# Compute
+modal
+
+# Added on the day:
+#   helical          -- needs Python 3.12, install from the track instructions
+#   torch            -- install the CUDA build on the GPU host, not locally

@@ -15,6 +15,9 @@ venv/
 data/*
 !data/.gitkeep
 !data/sample*
+# Reference tables are small, published, and shared with the team.
+!data/reference/
+!data/reference/**
 *.h5
 *.h5ad
 *.pt

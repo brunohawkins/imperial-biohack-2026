@@ -1,0 +1,10 @@
+h5ad_label,suppl_label,replicability_R,note
+Macrophages CD163-lo,Macrophages CD163+,0.701,"-lo/-hi in h5ad = +/++ in supplementary tables"
+Macrophages CD163-hi,Macrophages CD163++,0.832,"-lo/-hi in h5ad = +/++ in supplementary tables"
+Enterocytes bottom villus IFI27-lo,Enterocytes bottom villus IFI27+,0.724,
+Enterocytes bottom villus IFI27-hi,Enterocytes bottom villus IFI27++,0.587,
+Enterocytes mid villus IFI27-lo,Enterocytes mid villus IFI27+,0.564,
+Enterocytes mid villus IFI27-hi,Enterocytes mid villus IFI27++,0.571,
+Enterocytes progenitor crypt OLFM4-lo,Enterocytes progenitor crypt OLFM4+,0.813,
+Enterocytes progenitor crypt OLFM4-hi,Enterocytes progenitor crypt OLFM4++,0.901,
+T cells CD4- CD8-lo,T cells CD4- CD8- MBNL1+,0.459,"full rename, not just a convention change"

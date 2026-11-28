@@ -1,0 +1,46 @@
+rank_in_figure,gene_symbol,notes
+1,FUT2,epithelial-specific
+2,RNF186,epithelial-specific
+3,MST1,epithelial-specific
+4,HNF4A,epithelial-specific
+5,PDLIM5,epithelial-specific
+6,NR5A2,epithelial-specific
+7,ETS2,
+8,SMAD3,
+9,SHARPIN,
+10,ATG16L1,
+11,SDF2L1,plasma B cell high
+12,TMEM258,plasma B cell high
+13,SLC39A8,
+14,PPIF,
+15,PLCG2,
+16,ATG4C,
+17,TYK2,
+18,IFIH1,
+19,RELA,
+20,STAT3,
+21,JAK2,
+22,ITGAV,
+23,OSMR,"the ONLY mesenchymal-specific gene in the panel: high in fibroblasts, endothelium and pericytes"
+24,DOK2,myeloid high
+25,IL10RA,myeloid high
+26,ITGA4,myeloid high
+27,IL2RA,T cell high
+28,ADCY7,myeloid high
+29,IL10,T cell high
+30,TAGAP,T cell high
+31,TNFAIP3,
+32,IL23R,T cell / ILC high
+33,IL18RAP,T cell high
+34,PTPN22,
+35,SP140,
+36,CARMIL2,T cell high
+37,CCR7,T and B cell high
+38,BACH2,T and B cell high
+39,LRRK2,myeloid high
+40,NCF4,myeloid high
+41,CARD9,myeloid high
+42,SLAMF8,myeloid high
+43,HGFAC,endothelial high
+44,PTAFR,myeloid high
+45,NOD2,"myeloid high; specificity 0.8 in monocytes and immature macrophages, 0.2 in resident CD163+ macrophages"
