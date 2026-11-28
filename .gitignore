@@ -40,3 +40,5 @@ tests/fixtures/
 .coverage
 .pytest_cache/
 .ruff_cache/
+!data/teammates/
+!data/teammates/**

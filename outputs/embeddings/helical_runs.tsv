@@ -1,0 +1,5 @@
+model	dag_run_id	dataset_id	max_credits
+gf-12L-38M-i4096	mcp-2026-11-28T17-53-20-121Z-vvy1s4	0bdedb80-d502-4878-926b-d381686adbd3	0.4569
+scgpt	mcp-2026-11-28T17-53-20-901Z-oj4ahc	0bdedb80-d502-4878-926b-d381686adbd3	0.5395
+nicheformer	mcp-2026-11-28T17-53-21-700Z-z8sad1	0bdedb80-d502-4878-926b-d381686adbd3	0.4744
+tf_sapiens	mcp-2026-11-28T17-53-22-554Z-aztbe6	0bdedb80-d502-4878-926b-d381686adbd3	4.2426
