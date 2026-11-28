@@ -480,3 +480,126 @@ harness so that whoever has the GPU can run every model with one command.
 >
 > Running the models, GPU code paths you cannot test, the Helical MCP calls
 > themselves, and the ranking.
+
+---
+
+# TICKET 4 — in-silico perturbation pipeline (critical path)
+
+Branch `perturb`, directory `src/perturb/`. Builds on what is already in `main`.
+
+## THE PROMPT
+
+> **Task: build the in-silico perturbation pipeline that turns foundation-model
+> embeddings into a per-gene target score.**
+>
+> Repo `github.com/brunohawkins/imperial-biohack-2026`, branch off `main` as
+> `perturb`. Python 3.12. Use `uv sync --inexact` (a plain `uv sync` strips
+> jupyterlab, matplotlib and modal from our environment). Everything new goes in
+> `src/perturb/`. Do not modify `src/pipeline/` beyond importing from it.
+>
+> ### What already exists — read these first
+>
+> - `src/pipeline/` — your PR #1, merged. Reuse its gene filter, ID mapping,
+>   channel writer and benchmark harness.
+> - `src/fm_run/build_fm_input.py` — builds `data/atlas/fm_input_focus.h5ad`:
+>   17,433 focus cells, raw counts, `.var['ensembl_id']`, `.var['gene_symbol']`,
+>   `.obs['n_counts']`, `condition`, `label`, `individual_id`. **Gitignored — you
+>   will not have it. Generate a structurally identical fixture.**
+> - `src/fm_run/modal_embed.py` — runs Helical models on a Modal GPU and writes
+>   `emb_<model>.npy` plus `emb_<model>_obs.csv` (row-aligned to the input).
+> - `src/fm_run/evaluate_embeddings.py` — current baseline result: HVG+PCA
+>   separates inflamed from healthy at median macro-F1 **0.734** (donor-split CV).
+> - `data/reference/` — evidence, gold standards, `ibd_mechanisms.tsv`,
+>   `opentargets_target_annotation.csv` (tractability, essentiality, safety).
+>
+> ### The method — follow Helical's published recipe exactly
+>
+> A perturbation is an edit to the **expression matrix**, not to an embedding.
+> The model must see the perturbed counts; editing embeddings measures nothing.
+>
+> **1. Candidate shortlist — `src/perturb/shortlist.py`**
+>
+> Do **not** perturb the genome. Published work using foundation models for
+> target ranking re-ranks a short evidence-backed list; genome-wide scans drown in
+> expression bias.
+>
+> Build the union of: genetics (419 colocalising genes), clinical precedence,
+> PINNACLE 136 positives, the 45 curated genes, and genes significant in the
+> atlas authors' DE for our focus cell types (`krzak_natgenet2026_table4_DGE.xlsx`,
+> **sheet `no_CD_uninflamed-disease`** — that is inflamed vs healthy; the
+> similarly-named `no_CD_inflamed-disease` is the wrong contrast). Then filter:
+> - expressed: detected in ≥5% of control cells of at least one focus cell type
+> - not excluded by `pipeline.genefilter`
+> - not pan-essential (`opentargets_target_annotation.csv`, `is_essential`)
+>
+> Target **150–400 genes**. Make the cap a parameter. Write
+> `outputs/perturb/shortlist.tsv` with the reason each gene is included.
+>
+> **2. Combined perturbation file — `src/perturb/build_file.py`**
+>
+> One `.h5ad` so each model needs exactly one embedding job (per-gene jobs each
+> pay a fixed fee). Add `.obs['perturbation']`:
+>
+> | Block | Cells | `perturbation` |
+> |---|---|---|
+> | Reference | healthy cells per focus type, unedited | `reference` |
+> | Control | inflamed cells per focus type, unedited | `control` |
+> | One per candidate | a copy of the control cells with that gene **set to 0** | gene symbol |
+> | Null | a copy of the control cells with a **random expression-matched gene** set to 0 | `null_<n>` |
+>
+> - **Knockout = set to 0.** Do not scale counts down: Geneformer reads gene
+>   *rank*, so a partial knockdown can produce an identical input.
+> - **Nulls are mandatory and matched.** Draw ≥5 per expression bin, matched on
+>   mean expression and detection rate in the control cells. Without them a raw
+>   shift is substantially an expression ranking — published work found no gene
+>   survives correction against expression-matched nulls when they are omitted.
+> - Copied cells get unique `obs_names`: `<cell>__<perturbation>`.
+> - Change only count values and add the column; keep `.var` and every existing
+>   `.obs` column untouched.
+>
+> **File size is the constraint.** Total cells = reference + control ×
+> (1 + n_genes + n_nulls). Parameterise control cells per type (default 40) and
+> which focus types to include (default the four with replicability R ≥ 0.5 and
+> enough healthy cells: `Fibroblasts`, `Macrophages CD163-lo`,
+> `Macrophages CD163-hi`, `Macrophages ITGA4+`). **Print the projected cell count
+> before writing, and refuse above a `--max-cells` limit (default 150,000).**
+>
+> **3. Scorer — `src/perturb/score.py`**
+>
+> Input: the embedding `.npy` + its row-aligned obs CSV for the combined file.
+> Within each cell type, in the model's own embedding space:
+> - `H` = centroid of `reference` cells of that type
+> - per control cell *i* and condition *g*:
+>   `shift = (d(control_i, H) − d(g_i, H)) / d(control_i, H)`, cosine distance.
+>   Positive = moved toward healthy
+> - gene score = mean shift; **report it as a margin over the null distribution**
+>   (z-score and empirical p against the matched nulls), never as raw shift
+> - **identity check**: a perturbed cell must still be nearest its own cell-type
+>   centroid. A gene that "heals" cells by making them stop looking like their cell
+>   type is a red flag — flag it, do not reward it
+> - combine across cell types by taking the max z with the cell type recorded
+>
+> Output `outputs/scores/perturbation_<model>.parquet` in the channel contract
+> (`ensembl_id`, `gene_symbol`, `score`) plus `outputs/perturb/<model>_detail.tsv`
+> with per-cell-type shifts, null z, p, identity-check result.
+>
+> **4. Multi-model agreement — `src/perturb/agree.py`**
+>
+> Given several `perturbation_<model>.parquet`, emit `perturbation_consensus.parquet`.
+> **A gene counts as a hit only if it beats its null in at least two models.**
+> That is Helical's own criterion; implement it as the default.
+>
+> **5. Sanity checks the PR must show passing on the fixture**
+> - a planted gene whose knockout moves the fixture's control cells toward
+>   reference must rank first
+> - a planted highly-expressed but irrelevant gene must **not** rank highly once
+>   the matched null is applied
+> - the identity check must catch a planted gene that collapses cell identity
+>
+> ### Definition of done
+> `pytest` green; `python -m perturb.build_file --dry-run` prints the projected
+> size; README with the exact command sequence: shortlist → build → upload →
+> embed (`src/fm_run/modal_embed.py` or Helical hosted) → score → agree.
+>
+> ### Out of scope
+> Running the models, GPU code, the Helical MCP calls, and the final ranking.

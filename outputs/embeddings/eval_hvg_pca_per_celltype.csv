@@ -1,0 +1,8 @@
+label,macro_f1,n_cells,n_donors,note,model
+Fibroblasts,0.735,2000,285,,hvg_pca
+Macrophages CCL3/4+ CXCL9/10+,0.764,1333,87,,hvg_pca
+Macrophages CD163-hi,0.747,2000,291,,hvg_pca
+Macrophages CD163-lo,0.678,2000,294,,hvg_pca
+Macrophages ITGA4+,0.716,2000,289,,hvg_pca
+Monocytes S100A8/9+,0.708,1561,176,,hvg_pca
+Monocytes SOD2+,0.734,1162,53,,hvg_pca
