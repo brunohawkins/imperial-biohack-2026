@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+*.pem
+
+# Data and model files (commit only small samples)
+data/*
+!data/.gitkeep
+!data/sample*
+*.h5
+*.h5ad
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.parquet
+*.fastq
+*.fastq.gz
+*.bam
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
