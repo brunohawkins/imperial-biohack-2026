@@ -1,0 +1,8 @@
+label,macro_f1,n_cells,n_donors,note,model
+Fibroblasts,0.692,2000,285,,tf_sapiens
+Macrophages CCL3/4+ CXCL9/10+,0.809,1333,87,,tf_sapiens
+Macrophages CD163-hi,0.71,2000,291,,tf_sapiens
+Macrophages CD163-lo,0.69,2000,294,,tf_sapiens
+Macrophages ITGA4+,0.701,2000,289,,tf_sapiens
+Monocytes S100A8/9+,0.708,1561,176,,tf_sapiens
+Monocytes SOD2+,0.751,1162,53,,tf_sapiens

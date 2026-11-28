@@ -1,0 +1,8 @@
+{
+  "model": "tf_sapiens",
+  "dim": 2048,
+  "median_macro_f1_inflamed_vs_healthy": 0.708,
+  "same_donor_knn_rate": 0.074,
+  "chance_same_donor_rate": 0.025,
+  "donor_leakage_ratio": 3.0
+}

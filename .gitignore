@@ -42,3 +42,6 @@ tests/fixtures/
 .ruff_cache/
 !data/teammates/
 !data/teammates/**
+
+# Embedding matrices: large and reproducible from Helical run ids
+outputs/**/*.npy
