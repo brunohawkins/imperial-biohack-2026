@@ -125,11 +125,32 @@ def main() -> None:
             rows.append({"mechanism": mech, "gene_symbol": g, "evidence": "curated"})
     cur = pd.DataFrame(rows).drop_duplicates(["mechanism", "gene_symbol"])
 
-    # attach ensembl ids
-    m = pd.read_csv(REF / "hgnc_gene_map.tsv", sep="\t")
-    m = m[m.locus_group.eq("protein-coding gene") & m.ensembl_gene_id.notna()]
+    # attach ensembl ids. Resolve renamed genes through HGNC previous/alias
+    # symbols and rewrite them to the current approved symbol - otherwise
+    # renamed targets silently vanish (IL1RL2 is now IL36R, a tier-2 target).
+    # Immunoglobulin segments like IGHG1 are not protein-coding loci in HGNC,
+    # so they are taken from the full map rather than dropped.
+    full = pd.read_csv(REF / "hgnc_gene_map.tsv", sep="\t")
+    full = full[full.ensembl_gene_id.notna()]
+    m = full[full.locus_group.eq("protein-coding gene")]
     s2e = dict(zip(m.symbol, m.ensembl_gene_id))
+    e2s = dict(zip(full.ensembl_gene_id, full.symbol))
+    for col in ("prev_symbol", "alias_symbol"):
+        for e, alts in zip(m.ensembl_gene_id, m[col].fillna("")):
+            for a in str(alts).split("|"):
+                if a and a not in s2e:
+                    s2e[a] = e
+    for s, e in zip(full.symbol, full.ensembl_gene_id):
+        s2e.setdefault(s, e)
+
     cur["ensembl_id"] = cur.gene_symbol.map(s2e)
+    renamed = {s: e2s[e] for s, e in zip(cur.gene_symbol, cur.ensembl_id)
+               if isinstance(e, str) and e2s.get(e) and e2s[e] != s}
+    cur["gene_symbol"] = cur.gene_symbol.replace(renamed)
+    if renamed:
+        print(f"  resolved {len(renamed)} renamed symbols: "
+              + ", ".join(f"{a}->{b}" for a, b in sorted(renamed.items())))
+    cur = cur.drop_duplicates(["mechanism", "gene_symbol"])
     missing = cur[cur.ensembl_id.isna()].gene_symbol.tolist()
     cur = cur.dropna(subset=["ensembl_id"])
 

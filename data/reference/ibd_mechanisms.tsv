@@ -61,6 +61,8 @@ IL-1 / inflammasome	IL18	ENSG00000150782	curated
 IL-1 / inflammasome	IL18R1	ENSG00000115604	curated
 IL-1 / inflammasome	IL18RAP	ENSG00000115607	curated
 IL-1 / inflammasome	IL36G	ENSG00000136688	curated
+IL-1 / inflammasome	IL36R	ENSG00000115598	curated
+IL-1 / inflammasome	IL33R	ENSG00000115602	curated
 IL-1 / inflammasome	IL33	ENSG00000137033	curated
 IL-1 / inflammasome	NLRP3	ENSG00000162711	curated
 IL-1 / inflammasome	NLRC4	ENSG00000091106	curated
@@ -162,6 +164,7 @@ Innate sensing / autophagy	PTAFR	ENSG00000169403	curated
 Innate sensing / autophagy	SLAMF8	ENSG00000158714	curated
 Innate sensing / autophagy	PLCG2	ENSG00000197943	curated
 Innate sensing / autophagy	IFIH1	ENSG00000115267	curated
+Innate sensing / autophagy	RIGI	ENSG00000107201	curated
 Innate sensing / autophagy	STING1	ENSG00000184584	curated
 Innate sensing / autophagy	FCGR2A	ENSG00000143226	curated
 Innate sensing / autophagy	FCGR2B	ENSG00000072694	curated
@@ -450,6 +453,7 @@ B cell / plasma cell	BLNK	ENSG00000095585	curated
 B cell / plasma cell	BTK	ENSG00000010671	curated
 B cell / plasma cell	FCRL2	ENSG00000132704	curated
 B cell / plasma cell	AICDA	ENSG00000111732	curated
+B cell / plasma cell	IGHG1	ENSG00000211896	curated
 B cell / plasma cell	JCHAIN	ENSG00000132465	curated
 B cell / plasma cell	PIGR	ENSG00000162896	curated
 T-cell costimulation	CD80	ENSG00000121594	curated

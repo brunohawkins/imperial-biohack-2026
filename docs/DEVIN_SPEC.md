@@ -81,7 +81,7 @@ the 4.8 GB of atlases. Devin builds against synthetic fixtures it generates.
 >
 > | File | Notes |
 > |---|---|
-> | `krzak_natgenet2026_table4_DGE.xlsx` | 8 sheets; use `no_CD_inflamed-disease`. Cols: `cohort, manual_annotation, category, gene_symbol, log2fc, qvalue_bh_allcelltypes, test_statistic, mean_counts, n_cells, significant` |
+> | `krzak_natgenet2026_table4_DGE.xlsx` | 8 sheets; use `no_CD_uninflamed-disease`. Cols: `cohort, manual_annotation, category, gene_symbol, log2fc, qvalue_bh_allcelltypes, test_statistic, mean_counts, n_cells, significant` |
 > | `krzak_natgenet2026_tables_1-2-5-6.xlsx` | Sheet `TableS5`: `R, manual_annotation, category` |
 > | `alegbe_nature2026_table2_419_effector_genes.tsv` | **One row per locus**; `symbol` and `max_PPH4` are comma-separated parallel lists |
 > | `alegbe_nature2026_table3_celltype_variance.tsv` | Same parallel-list shape |

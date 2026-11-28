@@ -288,7 +288,7 @@ Four files in `data/reference/` are direct inputs to a ranking. You do not need 
 | `krzak_45_ibd_effector_genes.csv` | The 45 hand-curated high-confidence IBD effector genes | Positive-control set for your proxy benchmark |
 | `label_map_h5ad_to_suppl.csv` | Joins your h5ad labels to the supplementary tables | Nine labels differ; a naive merge drops both big macrophage clusters |
 
-**Two gotchas.** The 419-gene table is one row *per locus*, with `symbol` and `max_PPH4` as comma-separated parallel lists — explode and zip them, don't read row-wise. And the DGE workbook has eight sheets; the one you want for the main contrast is `no_CD_inflamed-disease`.
+**Two gotchas.** The 419-gene table is one row *per locus*, with `symbol` and `max_PPH4` as comma-separated parallel lists — explode and zip them, don't read row-wise. And the DGE workbook has eight sheets; the one you want for the main contrast is `no_CD_uninflamed-disease`.
 
 ## 3.2 The companion genetics paper
 

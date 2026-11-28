@@ -106,7 +106,7 @@ def main() -> None:
 
     # --- the atlas authors' own DE, focus cell types only --------------------
     dge = pd.read_excel(REF / "krzak_natgenet2026_table4_DGE.xlsx",
-                        sheet_name="no_CD_inflamed-disease")
+                        sheet_name="no_CD_uninflamed-disease")
     d = dge[dge["manual_annotation"].isin(FOCUS_SUPPL)].copy()
     d = d[d["significant"].astype(str).str.lower().isin(["true", "1", "yes"])]
     d["eff"] = d["log2fc"].abs() * -np.log10(

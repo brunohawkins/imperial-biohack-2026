@@ -77,10 +77,22 @@ All in `data/reference/`, all in git.
 
 | File | Contents | What you do with it |
 |---|---|---|
-| `krzak_natgenet2026_table4_DGE.xlsx` | The original authors' full differential expression. 8 sheets; you want `no_CD_inflamed-disease`. 57,972 rows with log2FC, BH q-values, cell type, cohort | **This is your DE baseline.** Already replication-split. Don't recompute it from scratch |
+| `krzak_natgenet2026_table4_DGE.xlsx` | The original authors' full differential expression. 8 sheets; you want `no_CD_uninflamed-disease`. 57,972 rows with log2FC, BH q-values, cell type, cohort | **This is your DE baseline.** Already replication-split. Don't recompute it from scratch |
 | `krzak_natgenet2026_tables_1-2-5-6.xlsx` | Sheet `TableS5` = the replicability table above | A filter, applied before ranking |
 | `alegbe_nature2026_table2_419_effector_genes.tsv` | 419 genes from 180 IBD GWAS loci that colocalise, with posterior probabilities | **Genetics layer.** ⚠️ One row per *locus* — `symbol` and `max_PPH4` are comma-separated parallel lists. Explode and zip, don't read row-wise |
 | `alegbe_nature2026_table3_celltype_variance.tsv` | Cell type + variance explained, for 338 of those genes | Genetics *per cell type* |
+
+> ⚠️ **Correction — if you read an earlier version of this document, it named the
+> wrong DGE sheet.** The `no_` prefix means *excluding*:
+>
+> | Sheet | Actually compares | Rows |
+> |---|---|---|
+> | `no_CD_uninflamed-disease` | **CD inflamed vs healthy** — use this | 57,972 |
+> | `no_CD_inflamed-disease` | CD uninflamed vs healthy | 9,377 |
+>
+> The 9,377-row sheet contains **no IL1B, S100A8, OSM or OSMR** — the core of the
+> circuit. Anything built on it will miss the IL-1 and monocyte-recruitment
+> mechanisms entirely. Caught by Devin's mechanism-coverage check.
 | `krzak_45_ibd_effector_genes.csv` | 45 hand-curated high-confidence IBD genes | Positive controls. ⚠️ Transcribed from a figure — spot-check it |
 | `opentargets_ibd_clinical_precedence.csv` | Approved + trial-stage IBD targets, tiered by confidence | Gold standard A |
 | `pinnacle_ibd_positives_136_raw.tsv` | 136 targets that completed phase 2+ | Gold standard B — **use the 136, not the 114** |
