@@ -35,6 +35,20 @@ Score, out of 100:
 - **Rationale 25.** Sub-parts seen on the board: data use 5, model use 5, ranking logic 4,
   expression filter 4, worked example 4, plus about 3 more.
 
+### 1a. Official scoring text (from the organisers' brief; this is authoritative)
+- **Hit recovery (50):** overlap between your top 100 and our hidden list of IBD targets, drawing on genetic,
+  clinical and experimental evidence (35), plus ranking quality (15): "top targets placed high score best,
+  and **do you filter for the right targets?**"
+- **Functional score (25):** "how well does your list cover the biology behind IBD?" The brief does not name
+  the 7 mechanisms; the 7 comes from the leaderboard (every score is 25 × n/7).
+- **Biological rationale (25):** "does your reasoning make sense for your approach? Judged on **data use,
+  model use, ranking logic, avoiding certain genes, and one example target**". That is five parts, likely
+  5 points each. What Bruno's leaderboard notes call "expr filter" is this "avoiding certain genes" part.
+- **Format:** CSV with a rank and a gene (symbol **or** Ensembl ID) per row; a rationale of about half a page.
+- **Models:** the Helical MCP gives single-cell transcriptomics foundation models (Helical and Nebius credits).
+  Model use is judged explicitly, so the rationale must say which Helical models we ran, how they were
+  tested, and what they did or did not add.
+
 ## 2. What the leaderboard has taught us (read `outputs/leaderboard/ANALYSIS_2026-11-28_2045.md`)
 - **We are Nodal:** v3, 48 hits, RQ 10.27 (2nd best), 5/7 mechanisms, 44.93 before rationale. Isaac reports
   we are 2nd overall after rationale marks. Leader before rationale: Base Coders, 51.22 (56 hits, 6/7).
@@ -52,6 +66,24 @@ Score, out of 100:
   - Coverage counts the list's genes, not only hits: the DE baseline has 2 hits and 3/7.
   - v3 covered all 7 of Bruno's coarse axes (≥4 genes each) and still got 5/7, so the judges' 7 are
     something else.
+
+- **v4 rescued the wrong proxy's genes.** Its rescue pass used the Open Targets **IBD** ranking, but the
+  calibrated proxy is the **Crohn's** ranking. 34 of v4's genes are outside the OT-Crohn top 100. Several
+  are far outside:
+  - IL10RA Crohn #1827, EGFR #2566, TET2 #5919, ADAM17 #2833, RIPK1 #2244, CARD8 #2406, CR1 #2622,
+    XDH #2374, IL10RB #530.
+  Meanwhile 34 OT-Crohn top-100 genes are missing from v4:
+  - TAGAP #35, RUNX3 #36, IL27 #42, SP140 #44, IMPDH1 #51, CCL2 #52, IL12RB2 #53, TNFSF8 #55, KSR1 #57,
+    BANK1 #60, BCL2L11 #61, KLF3 #64, CCDC122 #66, SNX20 #67, RSPO3 #68, ELMO1 #69, PPP5C #71, SLC7A10 #72,
+    PUS10 #73, GCKR #74, SETBP1 #75, BIRC3 #77, CELA3B #78, SBNO2 #79, ELF1 #83, C1orf141 #84, IRF1 #85,
+    TNRC18 #86, TNFSF4 #87, CYLD #90, PTPRC #92, SPRED2 #93, TSPAN14 #94, ADCY3 #98.
+
+  Swapping v4's farthest-out genes for these is T2's biggest lever. Caveats:
+  - The proxy is calibrated on one real list, so don't swap all 34 blindly. Prefer swaps where the outgoing
+    gene ranks beyond about #300 for Crohn's **and** for IBD.
+  - "Filter for the right targets" is scored. Weigh non-target-like GWAS genes (CCDC122, C1orf141, GCKR,
+    tractability 0) against plausible targets (IMPDH1, CCL2, IL12RB2, IL27, BIRC3, TNFSF4, PTPRC, RSPO3).
+  - Don't drop a gene that carries a mechanism v3 covers (T1).
 
 ## 3. What exists (all on `main`)
 | Area | Files | Notes |
@@ -116,7 +148,8 @@ every gene defensible.
 
 ### T4. Rationale draft, about 1 h
 Write `outputs/fable/RATIONALE_DRAFT.md`, half a page. Every number must be templated from a file (keep the
-script that fills it in). Cover the scored sub-parts:
+script that fills it in). Use **exactly the five judged headings**: Data use · Model use · Ranking logic ·
+Genes we avoided · Example target. Content for each:
 - **Data use:** donor-pseudobulk DE with replication, disease-state markers, L-R crosstalk, ambient guard;
   UC cross-disease replication (Smillie + TaMMA).
 - **Model use:** 4 foundation models benchmarked against HVG+PCA, none beat it; the knockout screen failed a
