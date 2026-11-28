@@ -7,10 +7,12 @@ import pytest
 
 from pipeline.genefilter import is_excluded
 from pipeline.geneids import load_gene_map
+from pipeline.mechanisms import load_mechanisms
+from pipeline.paths import REFERENCE_DIR
 from pipeline.validate import main, validate_submission
 
-# eleven members of the HGNC group "Chemokine ligands" (CCL11 is not one: HGNC files it under "Eotaxins")
-CHEMOKINES = ["CCL2", "CCL3", "CCL4", "CCL5", "CCL7", "CCL8", "CCL13", "CCL17", "CCL19", "CCL20", "CCL22"]
+MECHANISM = "Monocyte / chemokine recruitment"
+CHEMOKINES = load_mechanisms().query("mechanism == @MECHANISM")["gene_symbol"].tolist()[:11]
 
 
 @pytest.fixture(scope="module")
@@ -122,32 +124,33 @@ def test_a_minus_one_twin_of_a_listed_gene_is_rejected(tmp_path, good_genes):
     assert "gene 'RGS5-1' is in excluded category 'duplicate_twin'" in result.errors
 
 
-def test_more_than_ten_genes_in_one_pathway_warns_without_failing(tmp_path, good_genes, capsys):
+def test_more_than_ten_genes_in_one_mechanism_warns_without_failing(tmp_path, good_genes, capsys):
     keep = [g for g in good_genes if g not in CHEMOKINES][: 100 - len(CHEMOKINES)]
     path = write(tmp_path, [*CHEMOKINES, *keep])
     result = validate_submission(path)
     assert result.ok and len(result.warnings) == 1
-    assert result.warnings[0].startswith("pathway 'Chemokine ligands' has 11 genes (> 10): ['CCL13', 'CCL17'")
-    assert (
-        validate_submission(write(tmp_path, [*CHEMOKINES[:10], *good_genes[:90]], name="ten.csv")).warnings == []
-    )  # ten is allowed
+    assert result.warnings[0].startswith(f"mechanism {MECHANISM!r} has 11 genes (> 10): [")
+    ten = write(tmp_path, [*CHEMOKINES[:10], *[g for g in good_genes if g not in CHEMOKINES][:90]], name="ten.csv")
+    assert validate_submission(ten).warnings == []  # ten is allowed
     assert validate_submission(path, max_per_pathway=11).warnings == []
-    assert main([str(path)]) == 0 and "WARNING pathway 'Chemokine ligands'" in capsys.readouterr().out
+    assert main([str(path)]) == 0 and f"WARNING mechanism {MECHANISM!r}" in capsys.readouterr().out
 
 
 def test_pathway_lookup_can_be_swapped_and_is_checked(tmp_path, good_genes):
     path = write(tmp_path, good_genes)
     axes = tmp_path / "axes.tsv"
     ids = [load_gene_map().current[g] for g in good_genes[:12]]
-    pd.DataFrame({"ensembl_id": ids, "gene_symbol": good_genes[:12], "pathway_name": "axis_under_test"}).to_csv(
+    pd.DataFrame({"ensembl_id": ids, "gene_symbol": good_genes[:12], "axis": "axis_under_test"}).to_csv(
         axes, sep="\t", index=False
     )
-    assert (
-        validate_submission(path, pathway_lookup=axes).warnings[0].startswith("pathway 'axis_under_test' has 12 genes")
-    )
-    pd.DataFrame({"ensembl_id": ids, "pathway": "x"}).to_csv(axes, sep="\t", index=False)
-    with pytest.raises(ValueError, match=r"missing column\(s\) \['gene_symbol', 'pathway_name'\]"):
+    swapped = validate_submission(path, pathway_lookup=axes, pathway_column="axis")
+    assert swapped.ok and swapped.warnings[0].startswith("axis 'axis_under_test' has 12 genes (> 10)")
+    with pytest.raises(ValueError, match=r"missing column\(s\) \['mechanism'\]"):
         validate_submission(path, pathway_lookup=axes)
+    reactome = validate_submission(
+        path, pathway_lookup=REFERENCE_DIR / "opentargets_pathways.csv", pathway_column="pathway"
+    )
+    assert reactome.ok  # a comma-separated lookup with another grouping column works too
 
 
 def test_command_line_exit_codes(tmp_path, good_genes, capsys):

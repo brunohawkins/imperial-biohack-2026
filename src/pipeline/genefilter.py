@@ -52,21 +52,40 @@ def is_excluded(symbol: str, universe: Collection[str] | None = None) -> bool:
     return exclusion_category(symbol, universe) is not None
 
 
+RULE_DESCRIPTIONS = {
+    "mitochondrial": "mitochondrial genome (MT-): cell-stress artefact, not a target",
+    "ribosomal": "ribosomal proteins (RPL, RPS, MRPL, MRPS): housekeeping abundance",
+    "abundant_lncrna": "ubiquitous lncRNAs (MALAT1, NEAT1, XIST)",
+    "heat_shock": "heat-shock genes (HSP): tissue-dissociation stress response",
+    "histone": "histones (H1-, H2A, H2B, H3-, H4-, HIST): proliferation abundance",
+    "ig_tcr_segment": "immunoglobulin and T-cell-receptor segments (IGH, IGK, IGL, TR*V): clonotype, not target",
+    "ensembl_only": "loci with no gene symbol (AC/AL/AP clone names, bare Ensembl IDs)",
+    "duplicate_twin": "'-1' duplicate of a symbol that is already present",
+}
+
+
 @dataclass
 class FilterReport:
-    """Row counts and removed symbols per category from :func:`filter_genes`."""
+    """What :func:`filter_genes` removed and why.
+
+    ``dropped`` has one row per removed gene with the ``rule`` that removed it;
+    ``counts`` and ``removed`` give the same per rule. :func:`filter_report`
+    turns this into the short table for the write-up.
+    """
 
     n_in: int
     n_out: int
     counts: dict[str, int] = field(default_factory=dict)
     removed: dict[str, list[str]] = field(default_factory=dict)
+    dropped: pd.DataFrame = field(default_factory=pd.DataFrame)
 
 
 def filter_genes(frame: pd.DataFrame, symbol_col: str = "gene_symbol") -> tuple[pd.DataFrame, FilterReport]:
     """Drop rows whose symbol is in an excluded category.
 
-    Returns the kept rows and a :class:`FilterReport` with counts per category.
-    The ``-1`` twin rule uses the symbols of ``frame`` itself as the universe.
+    Returns the kept rows and a :class:`FilterReport` naming, for every dropped
+    gene, the rule that dropped it. The ``-1`` twin rule uses the symbols of
+    ``frame`` itself as the universe.
     """
     if symbol_col not in frame.columns:
         raise KeyError(f"filter_genes: no column {symbol_col!r} (has {list(frame.columns)})")
@@ -75,11 +94,29 @@ def filter_genes(frame: pd.DataFrame, symbol_col: str = "gene_symbol") -> tuple[
     symbols = frame[symbol_col].astype(str)
     universe = set(symbols)
     category = symbols.map(lambda s: exclusion_category(s, universe))
-    keep = category.isna()
+    keep = category.isna().to_numpy()
     report = FilterReport(n_in=len(frame), n_out=int(keep.sum()))
     for name in CATEGORIES:
         hit = symbols[category == name]
         report.counts[name] = len(hit)
         report.removed[name] = sorted(set(hit))
+    identifying = [c for c in ("rank", symbol_col, "ensembl_id") if c in frame.columns]
+    report.dropped = frame.loc[~keep, identifying].assign(rule=category[~keep].to_numpy()).reset_index(drop=True)
+    report.dropped["why"] = report.dropped["rule"].map(RULE_DESCRIPTIONS)
     log_loss(f"filter_genes {report.counts}", report.n_in, report.n_out, symbols[~keep])
-    return frame[keep.to_numpy()].copy(), report
+    return frame[keep].copy(), report
+
+
+def filter_report(report: FilterReport, n_examples: int = 5) -> pd.DataFrame:
+    """Summarise a :class:`FilterReport` as a short table: one row per rule, then totals.
+
+    Columns: ``rule``, ``what_it_removes``, ``n_dropped``, ``examples``. Rules
+    that removed nothing are listed too, so the table shows every rule applied.
+    """
+    rows = [
+        (name, RULE_DESCRIPTIONS[name], report.counts[name], ", ".join(report.removed[name][:n_examples]))
+        for name in CATEGORIES
+    ]
+    rows.append(("TOTAL DROPPED", f"of {report.n_in} genes", report.n_in - report.n_out, ""))
+    rows.append(("KEPT", "", report.n_out, ""))
+    return pd.DataFrame(rows, columns=["rule", "what_it_removes", "n_dropped", "examples"])

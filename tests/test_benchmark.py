@@ -11,6 +11,7 @@ from pipeline.benchmark import (
     gold_standard,
     load_gold_standards,
 )
+from pipeline.mechanisms import load_mechanisms
 
 TNFSF15 = "ENSG00000181634"
 GENES = [f"ENSG{i:011d}" for i in range(1, 1001)]
@@ -59,6 +60,7 @@ def test_metrics_on_a_ranking_worked_by_hand():
         "precision@25": pytest.approx(3 / 25),
         "hits@20": 3.0,
         "auprc": pytest.approx((1 + 1 + 1 + 4 / 151) / 5),
+        "mechanisms@100": 0.0,  # made-up genes sit in no mechanism
     }
     assert set(result["kind"]) == {"observed"} and (result["gold"] == "demo").all()
     assert list(result.columns) == ["gold", "metric", "kind", "value", "ci_low", "ci_high", "p_value", "n_draws"]
@@ -77,8 +79,12 @@ def test_bootstrap_interval_brackets_the_observed_value():
     rng = np.random.default_rng(0)
     gold = gold_standard("demo", list(rng.choice(GENES[:300], 40, replace=False)))
     result = evaluate(GENES, gold, nulls=(), n_boot=500).set_index("metric")
-    assert (result["ci_low"] <= result["value"]).all() and (result["value"] <= result["ci_high"]).all()
-    assert (result["ci_low"] < result["ci_high"]).all() and (result["n_draws"] == 500).all()
+    gold_metrics = result.drop(index="mechanisms@100")  # mechanism coverage carries no bootstrap interval
+    assert (gold_metrics["ci_low"] <= gold_metrics["value"]).all() and (
+        gold_metrics["value"] <= gold_metrics["ci_high"]
+    ).all()
+    assert (gold_metrics["ci_low"] < gold_metrics["ci_high"]).all() and (result["n_draws"] == 500).all()
+    assert result.loc["mechanisms@100", ["ci_low", "ci_high"]].isna().all()
     again = evaluate(GENES, gold, nulls=(), n_boot=500).set_index("metric")
     pd.testing.assert_frame_equal(result, again)  # seeded: same numbers every run
 
@@ -86,7 +92,8 @@ def test_bootstrap_interval_brackets_the_observed_value():
 def test_random_null_separates_a_good_ranking_from_a_shuffled_one():
     gold = gold_standard("demo", GENES[:40])
     good = evaluate(GENES, gold, nulls=("random",), n_null=200, n_boot=50)
-    assert max(values(good, "random", "p_value").values()) < 0.01
+    p_values = values(good, "random", "p_value")
+    assert max(p for metric, p in p_values.items() if metric != "mechanisms@100") < 0.01
     assert values(good)["auprc"] > 10 * values(good, "random")["auprc"]
     shuffled = list(np.random.default_rng(3).permutation(GENES))
     bad = evaluate(shuffled, gold, nulls=("random",), n_null=200, n_boot=50)
@@ -151,7 +158,7 @@ def test_all_three_nulls_are_reported_for_every_metric():
     result = evaluate(
         GENES, gold, expression=expression, rerank=lambda rng: list(rng.permutation(GENES)), n_null=20, n_boot=20
     )
-    assert set(result["kind"]) == {"observed", *benchmark.NULLS} and len(result) == 16
+    assert set(result["kind"]) == {"observed", *benchmark.NULLS} and len(result) == 20
     assert set(result["metric"]) == set(benchmark.METRICS)
     assert result.loc[result["kind"] == "observed", "p_value"].isna().all()
     assert result.loc[result["kind"] != "observed", "p_value"].between(0, 1).all()
@@ -197,3 +204,22 @@ def test_expression_stats_from_an_atlas(atlases):
     assert stats.loc[gene, "mean_expression"] == pytest.approx(column.mean()) and stats.loc[
         gene, "detection_rate"
     ] == pytest.approx((column > 0).mean())
+
+
+def test_mechanism_coverage_is_reported_beside_recall_and_against_the_same_nulls():
+    table = load_mechanisms()
+    spread = list(table.drop_duplicates("mechanism")["ensembl_id"])  # one gene from each of the 24 mechanisms
+    narrow = list(table.loc[table["mechanism"] == "JAK / STAT signalling", "ensembl_id"])
+    filler = [g for g in GENES if g not in set(table["ensembl_id"])]
+    gold = gold_standard("demo", spread[:10])
+    wide_first = evaluate([*spread, *filler[:600]], gold, nulls=("random",), n_null=100, n_boot=50)
+    narrow_first = evaluate([*narrow, *filler[:600]], gold, nulls=("random",), n_null=100, n_boot=50)
+    assert benchmark.METRICS == ("recall@100", "precision@25", "hits@20", "auprc", "mechanisms@100")
+    assert values(wide_first)["mechanisms@100"] == 24
+    assert 1 <= values(narrow_first)["mechanisms@100"] < 8  # 22 JAK/STAT genes touch only a few mechanisms
+    assert (
+        values(wide_first, "random")["mechanisms@100"] < 8
+        and values(wide_first, "random", "p_value")["mechanisms@100"] < 0.02
+    )
+    observed = wide_first[(wide_first["kind"] == "observed") & (wide_first["metric"] == "mechanisms@100")].iloc[0]
+    assert np.isnan(observed["ci_low"]) and np.isnan(observed["ci_high"])  # a resample can only lose mechanisms

@@ -4,7 +4,14 @@ import pandas as pd
 import pytest
 
 from pipeline import fixtures
-from pipeline.genefilter import CATEGORIES, exclusion_category, filter_genes, is_excluded
+from pipeline.genefilter import (
+    CATEGORIES,
+    RULE_DESCRIPTIONS,
+    exclusion_category,
+    filter_genes,
+    filter_report,
+    is_excluded,
+)
 
 EXCLUDED = {
     "mitochondrial": ["MT-CO1", "MT-ND4L", "MT-ATP6"],
@@ -110,3 +117,51 @@ def test_filter_genes_rejects_bad_input():
         filter_genes(pd.DataFrame({"gene_symbol": ["TNF", None]}))
     kept, report = filter_genes(pd.DataFrame({"gene": ["TNF", "MT-CO1"]}), symbol_col="gene")
     assert kept["gene"].tolist() == ["TNF"] and report.n_out == 1
+
+
+def test_every_dropped_gene_names_the_rule_that_dropped_it():
+    symbols = ["TNF", "MT-CO1", "RPL13", "RPS6", "HSPA1A", "IGKC", "AC004556.1", "RGS5", "RGS5-1", "JAK2"]
+    frame = pd.DataFrame(
+        {"rank": range(1, 11), "gene_symbol": symbols, "ensembl_id": [f"ENSG{i:011d}" for i in range(10)], "score": 1.0}
+    )
+    _, report = filter_genes(frame)
+    dropped = report.dropped
+    assert list(dropped.columns) == ["rank", "gene_symbol", "ensembl_id", "rule", "why"]
+    assert dropped["gene_symbol"].tolist() == ["MT-CO1", "RPL13", "RPS6", "HSPA1A", "IGKC", "AC004556.1", "RGS5-1"]
+    assert dropped["rule"].tolist() == [
+        "mitochondrial",
+        "ribosomal",
+        "ribosomal",
+        "heat_shock",
+        "ig_tcr_segment",
+        "ensembl_only",
+        "duplicate_twin",
+    ]
+    assert dropped["rank"].tolist() == [2, 3, 4, 5, 6, 7, 9] and dropped["why"].notna().all()
+    assert len(dropped) == report.n_in - report.n_out == 7
+    assert dropped["rule"].value_counts().to_dict() == {k: v for k, v in report.counts.items() if v}
+
+
+def test_filter_report_is_a_short_table_a_judge_can_read():
+    symbols = ["TNF", "MT-CO1", "MT-ND1", "RPL13", "MALAT1", "RGS5", "RGS5-1"]
+    _, report = filter_genes(pd.DataFrame({"gene_symbol": symbols}))
+    table = filter_report(report)
+    assert list(table.columns) == ["rule", "what_it_removes", "n_dropped", "examples"]
+    assert table["rule"].tolist() == [
+        *CATEGORIES,
+        "TOTAL DROPPED",
+        "KEPT",
+    ]  # every rule is listed, even those that removed nothing
+    counts = table.set_index("rule")["n_dropped"]
+    assert (
+        counts["mitochondrial"] == 2
+        and counts["heat_shock"] == 0
+        and counts["TOTAL DROPPED"] == 5
+        and counts["KEPT"] == 2
+    )
+    assert counts[list(CATEGORIES)].sum() == counts["TOTAL DROPPED"]
+    row = table.set_index("rule").loc["mitochondrial"]
+    assert row["examples"] == "MT-CO1, MT-ND1" and row["what_it_removes"] == RULE_DESCRIPTIONS["mitochondrial"]
+    assert set(RULE_DESCRIPTIONS) == set(CATEGORIES)
+    assert filter_report(report, n_examples=1).set_index("rule").loc["mitochondrial", "examples"] == "MT-CO1"
+    assert "ribosomal proteins" in table.to_string()

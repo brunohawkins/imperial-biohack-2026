@@ -1,9 +1,10 @@
 """End-to-end smoke run on synthetic fixtures (``make all``): offline, no real atlas.
 
 Fixtures -> harmonise -> evidence loaders -> signature scores -> pseudobulk ->
-channels -> fusion -> gene filter -> top-100 CSV -> validation -> benchmark with
-three nulls -> cross-dataset replication. Everything lands in ``outputs/smoke/``
-(channels in ``outputs/smoke/scores/``), never in ``outputs/scores/``.
+channels -> fusion -> gene filter (with its report) -> top-100 CSV -> validation
+-> mechanism coverage -> per-gene provenance -> benchmark with three nulls ->
+cross-dataset replication. Everything lands in ``outputs/smoke/`` (channels in
+``outputs/smoke/scores/``), never in ``outputs/scores/``.
 
 The numbers it prints come from planted fixture signal and mean nothing; the
 point is that every stage runs and hands the next one what it expects.
@@ -24,9 +25,11 @@ from pipeline.benchmark import NULLS, evaluate, expression_stats, load_gold_stan
 from pipeline.channels import read_channels, write_channel
 from pipeline.fixtures import build_fixtures
 from pipeline.fuse import fuse
-from pipeline.genefilter import filter_genes
+from pipeline.genefilter import FilterReport, filter_genes, filter_report
 from pipeline.geneids import harmonise, to_ensembl, to_symbol
+from pipeline.mechanisms import coverage, coverage_summary, coverage_table
 from pipeline.paths import ATLAS_PATHS, FIXTURE_DIR, SMOKE_DIR
+from pipeline.provenance import explain, load_evidence, provenance, write_provenance
 from pipeline.pseudobulk import DEFAULT_GROUP_KEYS, Pseudobulk, pseudobulk
 from pipeline.replication import Contrast, check_replication, differential_expression
 from pipeline.report import expect, log, log_loss
@@ -64,11 +67,11 @@ def atlas_de_channel(
     return channel, np.sign(tested["log2fc"]).rename("direction")
 
 
-def ranked_candidates(channels: dict[str, pd.DataFrame]) -> pd.DataFrame:
+def ranked_candidates(channels: dict[str, pd.DataFrame]) -> tuple[pd.DataFrame, FilterReport]:
     """Fuse the non-gold channels and drop excluded-category genes; re-number ``rank``."""
     fused = fuse({name: channels[name] for name in FUSION_WEIGHTS}, FUSION_WEIGHTS, missing=MISSING_POLICY)
-    kept, _ = filter_genes(fused)
-    return kept.assign(rank=np.arange(1, len(kept) + 1)).reset_index(drop=True)
+    kept, report = filter_genes(fused)
+    return kept.assign(rank=np.arange(1, len(kept) + 1)).reset_index(drop=True), report
 
 
 def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int = 100, n_boot: int = 1000) -> int:
@@ -110,7 +113,10 @@ def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int
     channels = read_channels(scores_dir)
     expect(len(channels) >= 3, f"expected at least 3 channel parquets in {scores_dir}, found {sorted(channels)}")
     log.info("fusing %s; not fusing gold-derived %s", sorted(FUSION_WEIGHTS), list(GOLD_DERIVED_CHANNELS))
-    ranking = ranked_candidates(channels)
+    ranking, filtered = ranked_candidates(channels)
+    filter_report(filtered).to_csv(out_dir / "filter_report.tsv", sep="\t", index=False)
+    filtered.dropped.to_csv(out_dir / "filter_dropped.tsv", sep="\t", index=False)
+    log.info("gene filter, rule by rule:\n%s", filter_report(filtered).to_string(index=False))
     ranking["direction"] = direction.reindex(ranking["ensembl_id"]).to_numpy()
     approved = pd.Series(to_symbol(ranking["ensembl_id"]), index=ranking.index, dtype="str")
     submittable = ranking[approved.notna()].assign(gene=approved.dropna())
@@ -135,7 +141,15 @@ def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int
             log.error("validate: %s", error)
         return 1
 
-    log.info("== 7. benchmark against both gold standards, three nulls")
+    log.info("== 7. mechanism coverage and per-gene provenance of the submission")
+    covered = coverage(submission["ensembl_id"])
+    coverage_table(covered).to_csv(out_dir / "mechanism_coverage.tsv", sep="\t", index=False)
+    log.info("submission %s", coverage_summary(covered))
+    gene_evidence = load_evidence(scores_dir, dge=dge)
+    write_provenance(provenance(submission, gene_evidence), out_dir / "provenance.tsv")
+    log.info("worked example: %s", explain(submission["gene"].iloc[0], gene_evidence))
+
+    log.info("== 8. benchmark against both gold standards, three nulls")
     expression = expression_stats(atlases["ibdverse"])
     static = {name: frame for name, frame in channels.items() if name != "atlas_de"}
     primary = bulks["ibdverse"]
@@ -146,7 +160,7 @@ def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int
         permuted = pd.Series(rng.permutation(donor_condition.to_numpy()), index=donor_condition.index)
         samples = primary.samples.assign(condition=primary.samples["individual_id"].map(permuted).to_numpy())
         null_channel, _ = atlas_de_channel(Pseudobulk(primary.counts, samples), symbols)
-        return ranked_candidates({**static, "atlas_de": null_channel})
+        return ranked_candidates({**static, "atlas_de": null_channel})[0]
 
     golds = load_gold_standards()
     quiet = logging.getLogger("pipeline")
@@ -180,7 +194,7 @@ def main(out_dir: Path = SMOKE_DIR, fixture_dir: Path = FIXTURE_DIR, n_null: int
     )
     log.info("benchmark (fixture signal, not biology):\n%s", benchmark.round(3).to_string(index=False))
 
-    log.info("== 8. cross-dataset replication (ileal CD ranking vs UC colon reference)")
+    log.info("== 9. cross-dataset replication (ileal CD ranking vs UC colon reference)")
     replication = check_replication(submittable, bulks["smillie"], REFERENCE_CONTRAST)
     replication.table.to_csv(out_dir / "replication.csv", index=False)
     log.info("replication summary: %s", replication.summary)

@@ -15,9 +15,9 @@ import pandas as pd
 
 from pipeline.genefilter import exclusion_category
 from pipeline.geneids import is_ensembl_id, load_gene_map, strip_version, to_ensembl
-from pipeline.paths import REFERENCE_DIR, require_file
+from pipeline.mechanisms import MECHANISMS_PATH
+from pipeline.paths import require_file
 
-PATHWAY_LOOKUP_PATH = REFERENCE_DIR / "pathway_lookup.tsv"
 GENE_COLUMNS = ("gene", "gene_symbol")
 N_ROWS = 100
 MAX_PER_PATHWAY = 10
@@ -36,7 +36,11 @@ class Validation(NamedTuple):
 
 
 def validate_submission(
-    path: Path, *, pathway_lookup: Path = PATHWAY_LOOKUP_PATH, max_per_pathway: int = MAX_PER_PATHWAY
+    path: Path,
+    *,
+    pathway_lookup: Path = MECHANISMS_PATH,
+    pathway_column: str = "mechanism",
+    max_per_pathway: int = MAX_PER_PATHWAY,
 ) -> Validation:
     """Check a submission CSV with ``rank`` and ``gene`` (or ``gene_symbol``), optionally ``ensembl_id``.
 
@@ -46,7 +50,10 @@ def validate_submission(
     or an ID HGNC does not list); a gene in an excluded category; an
     ``ensembl_id`` column that disagrees with ``gene``.
     Warnings: a gene given under a non-current symbol; more than
-    ``max_per_pathway`` genes in one pathway of the committed lookup.
+    ``max_per_pathway`` genes in one group of the lookup. The lookup defaults
+    to the IBD mechanism table (``pathway_column='mechanism'``); any table with
+    ``ensembl_id``, ``gene_symbol`` and a grouping column works, e.g.
+    ``opentargets_pathways.csv`` with ``pathway_column='pathway'``.
     """
     errors: list[str] = []
     warnings: list[str] = []
@@ -101,15 +108,20 @@ def validate_submission(
         if category:
             errors.append(f"gene {gene!r} is in excluded category {category!r}")
 
-    lookup = pd.read_csv(require_file(pathway_lookup, "pathway lookup"), sep="\t", dtype=str)
-    absent = [c for c in ("ensembl_id", "gene_symbol", "pathway_name") if c not in lookup.columns]
+    lookup = pd.read_csv(
+        require_file(pathway_lookup, "pathway lookup"),
+        sep="," if Path(pathway_lookup).suffix == ".csv" else "\t",
+        dtype=str,
+    )
+    absent = [c for c in ("ensembl_id", "gene_symbol", pathway_column) if c not in lookup.columns]
     if absent:
         raise ValueError(f"{pathway_lookup}: missing column(s) {absent}; found {list(lookup.columns)}")
     members = lookup[lookup["ensembl_id"].isin(set(resolved_ids.dropna()))]
-    for pathway, group in members.groupby("pathway_name"):
+    for pathway, group in members.groupby(pathway_column):
         if group["ensembl_id"].nunique() > max_per_pathway:
+            genes_in = sorted(group["gene_symbol"].unique())
             warnings.append(
-                f"pathway {pathway!r} has {group['ensembl_id'].nunique()} genes (> {max_per_pathway}): {sorted(group['gene_symbol'].unique())}"
+                f"{pathway_column} {pathway!r} has {group['ensembl_id'].nunique()} genes (> {max_per_pathway}): {genes_in}"
             )
     return Validation(errors, warnings)
 

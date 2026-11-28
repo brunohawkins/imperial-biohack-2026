@@ -6,6 +6,7 @@ import pytest
 from pipeline import paths, run_all
 from pipeline.benchmark import NULLS
 from pipeline.channels import read_channels
+from pipeline.mechanisms import coverage
 from pipeline.replication import STATUSES
 from pipeline.validate import Validation, validate_submission
 
@@ -62,12 +63,60 @@ def test_benchmarks_both_gold_standards_against_all_three_nulls(smoke):
     assert set(result["gold"]) == {"pinnacle_136", "opentargets_tier1_2"}
     for _, block in result.groupby(["gold", "metric"]):
         assert set(block["kind"]) == {"observed", *NULLS}
-    assert len(result) == 2 * 4 * 4
-    observed = result[result["kind"] == "observed"]
+    assert len(result) == 2 * 5 * 4 and "mechanisms@100" in set(result["metric"])
+    observed = result[(result["kind"] == "observed") & (result["metric"] != "mechanisms@100")]
     assert (observed["ci_low"] <= observed["value"]).all() and (observed["value"] <= observed["ci_high"]).all()
     # the fixtures plant gold-standard genes as disease-responsive, so the ranking must beat random genes
     auprc = result[result["metric"] == "auprc"].set_index(["gold", "kind"])["value"]
     assert auprc["pinnacle_136", "observed"] > auprc["pinnacle_136", "random"]
+
+
+def test_filter_report_shows_every_rule_and_every_dropped_gene(smoke):
+    summary = pd.read_csv(smoke["out"] / "filter_report.tsv", sep="\t").set_index("rule")
+    dropped = pd.read_csv(smoke["out"] / "filter_dropped.tsv", sep="\t")
+    assert summary.loc["TOTAL DROPPED", "n_dropped"] == len(dropped) > 100
+    assert (
+        dropped["rule"].value_counts().to_dict()
+        == summary["n_dropped"].drop(["TOTAL DROPPED", "KEPT"]).loc[lambda s: s > 0].to_dict()
+    )
+    assert {"gene_symbol", "ensembl_id", "rule", "why"} <= set(dropped.columns) and dropped["rule"].notna().all()
+    assert summary.loc["KEPT", "n_dropped"] == len(pd.read_csv(smoke["out"] / "ranking_full.csv"))
+
+
+def test_mechanism_coverage_is_reported_for_the_submission(smoke):
+    table = pd.read_csv(smoke["out"] / "mechanism_coverage.tsv", sep="\t")
+    assert (
+        list(table.columns) == ["mechanism", "core", "n_genes", "genes"]
+        and len(table) == 24
+        and table["core"].sum() == 17
+    )
+    submission = pd.read_csv(smoke["out"] / "submission_top100.csv")
+    assert (table["n_genes"] > 0).sum() == len(coverage(submission["ensembl_id"])["mechanisms_hit"])
+    benchmark = pd.read_csv(
+        smoke["out"] / "benchmark.csv"
+    )  # and beside recall@100, for the benchmarked ranking and its nulls
+    beside = benchmark[benchmark["metric"] == "mechanisms@100"]
+    assert set(beside["kind"]) == {"observed", *NULLS} and beside["value"].between(0, 24).all()
+
+
+def test_provenance_has_one_justified_row_per_submitted_gene(smoke):
+    table = pd.read_csv(smoke["out"] / "provenance.tsv", sep="\t")
+    submission = pd.read_csv(smoke["out"] / "submission_top100.csv")
+    assert table["ensembl_id"].tolist() == submission["ensembl_id"].tolist() and table["rank"].tolist() == list(
+        range(1, 101)
+    )
+    assert table["gene_symbol"].tolist() == submission["gene"].tolist()
+    channels = [c for c in table.columns if c.startswith("score_")]
+    assert len(channels) == 6 and table["why"].notna().all() and set(table["direction"]) <= {"inhibit", "activate"}
+    assert (table["n_channels_supporting"] >= 1).all()
+    assert list(table.columns[-6:]) == [
+        "n_channels_supporting",
+        "mechanism",
+        "cell_type_expressed",
+        "direction",
+        "clinical_stage",
+        "why",
+    ]
 
 
 def test_replication_table_covers_the_top_100(smoke):

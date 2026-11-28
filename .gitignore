@@ -35,7 +35,7 @@ data/*
 .idea/
 
 # Pipeline outputs and generated fixtures
-outputs/
+outputs/smoke/
 tests/fixtures/
 .coverage
 .pytest_cache/

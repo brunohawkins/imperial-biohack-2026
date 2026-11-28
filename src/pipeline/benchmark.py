@@ -1,6 +1,7 @@
 """Benchmark a ranked gene list against gold standards, with CIs and three nulls.
 
-Metrics: ``recall@100``, ``precision@25``, ``hits@20`` and ``AUPRC``.
+Metrics: ``recall@100``, ``precision@25``, ``hits@20``, ``AUPRC`` and
+``mechanisms@100`` (how many IBD disease mechanisms the top 100 touch).
 Nulls: uniformly random genes, expression-matched random genes (the one that
 matters: it removes "highly expressed genes are better studied") and
 label-shuffled (the ranking re-derived with condition labels permuted).
@@ -10,6 +11,7 @@ from __future__ import annotations
 
 from collections.abc import Callable, Collection, Sequence
 from dataclasses import dataclass
+from pathlib import Path
 
 import anndata as ad
 import numpy as np
@@ -17,9 +19,10 @@ import pandas as pd
 
 from pipeline.evidence import load_clinical_precedence, load_pinnacle
 from pipeline.geneids import to_ensembl
+from pipeline.mechanisms import MECHANISMS_PATH, load_mechanisms
 from pipeline.report import expect, log, log_loss
 
-METRICS = ("recall@100", "precision@25", "hits@20", "auprc")
+METRICS = ("recall@100", "precision@25", "hits@20", "auprc", "mechanisms@100")
 NULLS = ("random", "expression_matched", "label_shuffled")
 # TL1A: two phase-3 IBD programmes, yet absent from clinical-precedence databases.
 ALWAYS_POSITIVE = ("TNFSF15",)
@@ -97,11 +100,22 @@ def expression_strata(expression: pd.DataFrame, n_mean_bins: int = 10, n_detecti
     return (mean_bin * n_detection_bins + detection_bin).astype(int)
 
 
-def _metrics(is_positive: np.ndarray, n_unranked_positives: int = 0) -> dict[str, float]:
-    """Metrics for a best-first boolean vector; unranked positives only enter the denominators."""
+def _membership(ids: np.ndarray, mechanisms_path: Path) -> np.ndarray:
+    """Boolean (genes x mechanisms) matrix for ``ids``, from the committed mechanism table."""
+    table = load_mechanisms(mechanisms_path)
+    matrix = pd.crosstab(table["ensembl_id"], table["mechanism"]) > 0
+    return matrix.reindex(ids, fill_value=False).to_numpy()
+
+
+def _metrics(is_positive: np.ndarray, membership: np.ndarray, n_unranked_positives: int = 0) -> dict[str, float]:
+    """Metrics for a best-first ranking given as a boolean positive vector and its mechanism membership.
+
+    Unranked positives only enter the recall and AUPRC denominators.
+    """
+    mechanisms = float(membership[:100].any(axis=0).sum())
     n_positives = int(is_positive.sum()) + n_unranked_positives
     if n_positives == 0:
-        return dict.fromkeys(METRICS, 0.0)
+        return {**dict.fromkeys(METRICS, 0.0), "mechanisms@100": mechanisms}
     hits = np.cumsum(is_positive)
     precision_at_hits = hits[is_positive] / (np.flatnonzero(is_positive) + 1)
     return {
@@ -109,6 +123,7 @@ def _metrics(is_positive: np.ndarray, n_unranked_positives: int = 0) -> dict[str
         "precision@25": float(hits[24] / 25),
         "hits@20": float(hits[19]),
         "auprc": float(precision_at_hits.sum() / n_positives),
+        "mechanisms@100": mechanisms,
     }
 
 
@@ -140,8 +155,15 @@ def evaluate(
     n_null: int = 200,
     n_boot: int = 1000,
     seed: int = 0,
+    mechanisms_path: Path = MECHANISMS_PATH,
 ) -> pd.DataFrame:
     """Score ``ranking`` against ``gold`` and against null rankings.
+
+    Besides the gold-standard metrics, every row set carries
+    ``mechanisms@100``: the number of IBD disease mechanisms (from
+    ``mechanisms_path``) with at least one gene in the top 100. It does not
+    depend on ``gold``, is compared with the same nulls, and has no bootstrap
+    interval (a resample can only lose mechanisms, so it would be biased low).
 
     ``ranking`` is a frame with ``ensembl_id`` and ``rank`` (1 = best) or a
     best-first sequence of Ensembl IDs. ``universe`` optionally restricts the
@@ -175,14 +197,20 @@ def evaluate(
         int(is_positive.sum()),
         unit="genes",
     )
+    membership = _membership(ids, mechanisms_path)
     rng = np.random.default_rng(seed)
     n = len(ids)
-    observed = _metrics(is_positive, n_unranked)
-    boot = pd.DataFrame([_metrics(is_positive[np.sort(rng.integers(0, n, n))], n_unranked) for _ in range(n_boot)])
+
+    def measure(order: np.ndarray) -> dict[str, float]:
+        """Metrics of the ranking obtained by taking genes in ``order`` (indices into ``ids``)."""
+        return _metrics(is_positive[order], membership[order], n_unranked)
+
+    observed = measure(np.arange(n))
+    boot = pd.DataFrame([measure(np.sort(rng.integers(0, n, n))) for _ in range(n_boot)])
 
     draws: dict[str, pd.DataFrame] = {}
     if "random" in nulls:
-        draws["random"] = pd.DataFrame([_metrics(rng.permutation(is_positive), n_unranked) for _ in range(n_null)])
+        draws["random"] = pd.DataFrame([measure(rng.permutation(n)) for _ in range(n_null)])
     if "expression_matched" in nulls:
         if expression is None:
             raise ValueError("evaluate: the expression_matched null needs expression=")
@@ -195,9 +223,9 @@ def evaluate(
         slots = np.argsort(strata, kind="stable")
         matched = []
         for _ in range(n_null):
-            shuffled = np.empty(n, dtype=bool)
-            shuffled[slots] = is_positive[np.lexsort((rng.random(n), strata))]
-            matched.append(_metrics(shuffled, n_unranked))
+            order = np.empty(n, dtype=int)
+            order[slots] = np.lexsort((rng.random(n), strata))  # each slot gets a random gene of its own stratum
+            matched.append(measure(order))
         draws["expression_matched"] = pd.DataFrame(matched)
     if "label_shuffled" in nulls:
         if rerank is None:
@@ -206,12 +234,15 @@ def evaluate(
         for _ in range(n_null):
             null_ids = _ordered_ids(rerank(rng), universe, "label-shuffled ranking")
             null_positive = np.isin(null_ids, list(gold.positives))
-            shuffled_runs.append(_metrics(null_positive, len(gold.positives) - int(null_positive.sum())))
+            n_null_unranked = len(gold.positives) - int(null_positive.sum())
+            shuffled_runs.append(_metrics(null_positive, _membership(null_ids, mechanisms_path), n_null_unranked))
         draws["label_shuffled"] = pd.DataFrame(shuffled_runs)
 
     rows = []
     for metric in METRICS:
         low, high = np.percentile(boot[metric], [2.5, 97.5])
+        if metric == "mechanisms@100":  # resampling genes with replacement can only lose mechanisms: no honest interval
+            low = high = np.nan
         rows.append((gold.name, metric, "observed", observed[metric], low, high, np.nan, n_boot))
         for kind, frame in draws.items():
             low, high = np.percentile(frame[metric], [2.5, 97.5])
