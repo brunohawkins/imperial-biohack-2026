@@ -650,7 +650,11 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.WARNING, format="%(levelname)-7s %(message)s")
     pd.set_option("display.width", 250, "display.max_colwidth", 90, "display.max_rows", 200)
-    prior = dict(zip(calibrate.SURVIVORS, args.prior, strict=True)) if args.prior else equal_prior()
+    if args.prior:
+        total = sum(args.prior)
+        prior = {name: w / total for name, w in zip(calibrate.SURVIVORS, args.prior, strict=True)}
+    else:
+        prior = equal_prior()
     keep, report = to_ensembl(args.keep, min_rate=0.0)
     expect(
         None not in keep, f"--keep genes that do not resolve to one Ensembl ID: {report.unmapped} {report.ambiguous}"
