@@ -1,0 +1,160 @@
+{
+ "core": "genecore",
+ "query": "INAVA",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_JB55xwFv0rxqfXsRMM96z7l4kEq",
+    "ensemblGeneId": "ENSG00000163362",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25599",
+    "symbol": "INAVA",
+    "name": "innate immunity activator",
+    "synonyms": [
+     "FLJ10901",
+     "C1orf106"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Involved in several processes, including nucleotide-binding activity oligomerization domain containing 2 signaling pathway; positive regulation of cytokine production; and positive regulation of intracellular signal transduction. Located in cytoplasm and nuclear body. Implicated in inflammatory bowel disease 29. [provided by Alliance of Genome Resources, Jul 2025]",
+    "location": "1q32.1",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "55765",
+    "hgncId": "HGNC:25599",
+    "uniprotIds": [
+     "Q3KP66"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000413687.3",
+     "NM_001142569.3"
+    ],
+    "omimId": [
+     "618051"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 294,
+      "expected": 329.39,
+      "oe": 0.8926,
+      "oeLower": 0.8116,
+      "oeUpper": 0.9831,
+      "constraintZ": 1.1634
+     },
+     "missense": {
+      "observed": 756,
+      "expected": 786.37,
+      "oe": 0.9614,
+      "oeLower": 0.9058,
+      "oeUpper": 1.0209,
+      "constraintZ": 0.4619
+     },
+     "lossOfFunction": {
+      "observed": 32,
+      "expected": 55.327,
+      "oe": 0.5784,
+      "oeLower": 0.4365,
+      "oeUpper": 0.7769,
+      "loeuf": 0.7769,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6960
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1252,
+     "dependentCellLines": 4,
+     "meanGeneEffect": -0.0693,
+     "medianGeneEffect": -0.066,
+     "minGeneEffect": -0.5207,
+     "topDependencies": [
+      {
+       "cellLineName": "Caov-4",
+       "depmapId": "ACH-000103",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5207,
+       "expression": 7.594
+      },
+      {
+       "cellLineName": "SK-HEP-1",
+       "depmapId": "ACH-000361",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -0.5197,
+       "expression": 0.2729
+      },
+      {
+       "cellLineName": "SK-MEL-19",
+       "depmapId": "ACH-002005",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.5187,
+       "expression": 0.0832
+      },
+      {
+       "cellLineName": "WERI-Rb-1",
+       "depmapId": "ACH-001421",
+       "tissue": "eye",
+       "disease": "Retinoblastoma",
+       "geneEffect": -0.5128,
+       "expression": 3.1988
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_S1cHVLpXlGO86ht20WVdJQQx5Vh",
+    "ensemblGeneId": "ENSG00000244144",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:56475",
+    "symbol": "INAVAP1",
+    "name": "INAVA pseudogene 1",
+    "synonyms": [],
+    "geneType": "PSEUDO",
+    "summary": null,
+    "location": "3q13.2",
+    "chromosome": "3",
+    "strand": "-",
+    "entrezGeneId": "100420831",
+    "hgncId": "HGNC:56475",
+    "uniprotIds": [],
+    "hgncGeneGroups": [],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

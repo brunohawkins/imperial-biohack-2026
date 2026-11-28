@@ -1,0 +1,115 @@
+{
+ "core": "genecore",
+ "query": "ZNF831",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_EDVCs4Bw6KM6m0QfamR6waz49L5",
+    "ensemblGeneId": "ENSG00000124203",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16167",
+    "symbol": "ZNF831",
+    "name": "zinc finger protein 831",
+    "synonyms": [
+     "dJ492J12.1",
+     "C20orf174"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": null,
+    "location": "20q13.32",
+    "chromosome": "20",
+    "strand": "+",
+    "entrezGeneId": "128611",
+    "hgncId": "HGNC:16167",
+    "uniprotIds": [
+     "Q5JPB2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "28",
+      "name": "Zinc fingers C2H2-type"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000371030.4",
+     "NM_178457.3"
+    ],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 961,
+      "expected": 925.45,
+      "oe": 1.0384,
+      "oeLower": 0.985,
+      "oeUpper": 1.0952,
+      "constraintZ": -0.6972
+     },
+     "missense": {
+      "observed": 2205,
+      "expected": 2164,
+      "oe": 1.019,
+      "oeLower": 0.984,
+      "oeUpper": 1.0554,
+      "constraintZ": -0.3762
+     },
+     "lossOfFunction": {
+      "observed": 59,
+      "expected": 95.757,
+      "oe": 0.6161,
+      "oeLower": 0.4997,
+      "oeUpper": 0.7653,
+      "loeuf": 0.7653,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6801
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1225,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.0065,
+     "medianGeneEffect": 0.0061,
+     "minGeneEffect": -0.8396,
+     "topDependencies": [
+      {
+       "cellLineName": "HT-55",
+       "depmapId": "ACH-000926",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.8396,
+       "expression": 0.0205
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

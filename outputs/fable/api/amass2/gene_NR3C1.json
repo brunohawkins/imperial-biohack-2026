@@ -1,0 +1,1348 @@
+{
+ "core": "genecore",
+ "query": "NR3C1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_FjL9kONRVa3piGP1chx4HWa4XWs",
+    "ensemblGeneId": "ENSG00000113580",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7978",
+    "symbol": "NR3C1",
+    "name": "nuclear receptor subfamily 3 group C member 1",
+    "synonyms": [
+     "GR",
+     "GRL",
+     "GCCR",
+     "GCR",
+     "GCRST"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes glucocorticoid receptor, which can function both as a transcription factor that binds to glucocorticoid response elements in the promoters of glucocorticoid responsive genes to activate their transcription, and as a regulator of other transcription factors. This receptor is typically found in the cytoplasm, but upon ligand binding, is transported into the nucleus. It is involved in inflammatory responses, cellular proliferation, and differentiation in target tissues. Mutations in this gene are associated with generalized glucocorticoid resistance. Alternative splicing of this gene results in transcript variants encoding either the same or different isoforms. Additional isoforms resulting from the use of alternate in-frame translation initiation sites have also been described, and shown to be functional, displaying diverse cytoplasm-to-nucleus trafficking patterns and distinct transcriptional activities (PMID:15866175). [provided by RefSeq, Feb 2011]",
+    "location": "5q31.3",
+    "chromosome": "5",
+    "strand": "-",
+    "entrezGeneId": "2908",
+    "hgncId": "HGNC:7978",
+    "uniprotIds": [
+     "P04150"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2076",
+      "name": "Nuclear receptor subfamily 3 group C"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000394464.7",
+     "NM_000176.3"
+    ],
+    "omimId": [
+     "138040"
+    ],
+    "orphanet": "123916",
+    "iuphar": "HGNC:7978",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of steroid biosynthetic process",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "H295R"
+      ],
+      "sources": [
+       {
+        "name": "CEETOX_H295R_11DCORT_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_11DCORT_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_CORTIC_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_CORTIC_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_CORTISOL_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_CORTISOL_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_DOC_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_DOC_up",
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "regulation of steroid hormone biosynthetic process",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "H295R"
+      ],
+      "sources": [
+       {
+        "name": "CEETOX_H295R_11DCORT_noMTC_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_CORTIC_noMTC_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_CORTIC_noMTC_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_CORTISOL_noMTC_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_DOC_noMTC_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "CEETOX_H295R_DOC_noMTC_up",
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "regulation of transcription factor activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HeLa",
+       "HepG2"
+      ],
+      "sources": [
+       {
+        "name": "ATG_GRE_CIS_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "ATG_GRE_CIS_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "ATG_GR_TRANS_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "ATG_GR_TRANS_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "TOX21_GR_BLA_Agonist_ratio",
+        "type": "cell-based"
+       },
+       {
+        "name": "TOX21_GR_BLA_Antagonist_ratio",
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "receptor binding",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "NVS_NR_hGR",
+        "type": "biochemical"
+       }
+      ]
+     },
+     {
+      "event": "decreased inflammation",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_0050728",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased muscle mass",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0003199",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased pain",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_1904057",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased wound repair",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_0061045",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased blood glucose",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0003074",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased blood pressure",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0032263",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased memory",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "EFO_0004874",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased urinary sodium excretion",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_0035815",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "insulin resistance",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0000855",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "lipid redistribution",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_0010876",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "osteoporosis",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "MONDO_0005298",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased blood potassium",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0002900",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased memory",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "EFO_0001072",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "edema",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "EFO_0009373",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "endometrial thickening",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "MONDO_0041161",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "fatigue",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0012378",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased inflammation",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_0050729",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased/decreased pain",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "nervous system",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_0051930",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "cardiac arrhythmia",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "EFO_0004269",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased plasma potassium",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0002900",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "glaucoma",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "MONDO_0005041",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "hyperglycaemia",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0003074",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "immunosuppression",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_0050777",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased blood pressure",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0032263",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased body weight",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "EFO_0004566",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "insulin resistance",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0000855",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "muscle wasting",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "EFO_0009851",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "osteoporosis",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "MONDO_0005298",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "hypoglycaemia",
+      "datasource": "Bowes et al. (2012)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "general"
+       }
+      ],
+      "biosamples": [
+       "endocrine",
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "HP_0001943",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "Decrease, Population growth rate",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/334",
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Increase, hypertension",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/214",
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Increased, Liver Steatosis",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/318",
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Increased, agitation",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/214",
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Increased, depression",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/214",
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Increased, seizure",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/214",
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "impaired, Fertility",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/64",
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Decreased sperm quantity or quality in the adult, Decreased fertility",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/71",
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/66",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Transcription factor",
+      "Nuclear receptor",
+      "Nuclear hormone receptor subfamily 3",
+      "Nuclear hormone receptor subfamily 3 group C",
+      "Nuclear hormone receptor subfamily 3 group C member 1"
+     ],
+     "leafChemblClassId": 375
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 308,
+      "expected": 332.52,
+      "oe": 0.9263,
+      "oeLower": 0.844,
+      "oeUpper": 1.0179,
+      "constraintZ": 0.8023
+     },
+     "missense": {
+      "observed": 695,
+      "expected": 909.78,
+      "oe": 0.7639,
+      "oeLower": 0.7179,
+      "oeUpper": 0.8133,
+      "constraintZ": 3.037
+     },
+     "lossOfFunction": {
+      "observed": 14,
+      "expected": 74.039,
+      "oe": 0.1891,
+      "oeLower": 0.1249,
+      "oeUpper": 0.2956,
+      "loeuf": 0.2956,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 1202
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 11,
+     "meanGeneEffect": -0.0064,
+     "medianGeneEffect": -0.0059,
+     "minGeneEffect": -1.2239,
+     "topDependencies": [
+      {
+       "cellLineName": "NCI-H1666",
+       "depmapId": "ACH-000448",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.2239,
+       "expression": 5.9364
+      },
+      {
+       "cellLineName": "PACADD-188",
+       "depmapId": "ACH-001382",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.9682,
+       "expression": 3.845
+      },
+      {
+       "cellLineName": "P4E6",
+       "depmapId": "ACH-001627",
+       "tissue": "prostate gland",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.9168,
+       "expression": 3.4763
+      },
+      {
+       "cellLineName": "Shmac 4",
+       "depmapId": "ACH-001648",
+       "tissue": "prostate gland",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.6772,
+       "expression": 3.548
+      },
+      {
+       "cellLineName": "U-2904",
+       "depmapId": "ACH-001677",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6449,
+       "expression": 4.9511
+      },
+      {
+       "cellLineName": "H357",
+       "depmapId": "ACH-001509",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.6354,
+       "expression": 3.3597
+      },
+      {
+       "cellLineName": "SUM-149PT",
+       "depmapId": "ACH-001390",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.5559,
+       "expression": 3.909
+      },
+      {
+       "cellLineName": "UM-UC-16",
+       "depmapId": "ACH-001409",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.5501,
+       "expression": 4.6554
+      },
+      {
+       "cellLineName": "NCC-ES1-C1",
+       "depmapId": "ACH-002780",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.5433,
+       "expression": 4.3031
+      },
+      {
+       "cellLineName": "SUM-185PE",
+       "depmapId": "ACH-001392",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.5086,
+       "expression": 1.9615
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_9FstjOLwlbzAw0HFkrycNWpDZ58",
+    "ensemblGeneId": "ENSG00000300303",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:59268",
+    "symbol": "NR3C1-AS1",
+    "name": "NR3C1 antisense RNA 1",
+    "synonyms": [],
+    "geneType": null,
+    "summary": null,
+    "location": "5q31.3",
+    "chromosome": "5",
+    "strand": "+",
+    "entrezGeneId": null,
+    "hgncId": "HGNC:59268",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_6aWXc0gNaAllSCw1SFhcWI0sKiK",
+    "ensemblGeneId": "ENSG00000143164",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30002",
+    "symbol": "DCAF6",
+    "name": "DDB1 and CUL4 associated factor 6",
+    "synonyms": [
+     "PC326",
+     "IQWD1",
+     "ARCAP",
+     "NRIP",
+     "MSTP055",
+     "1200006M05Rik"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a ligand-dependent coactivator of nuclear receptors, including nuclear receptor subfamily 3 group C member 1 (NR3C1), glucocorticoid receptor (GR), and androgen receptor (AR). The encoded protein and DNA damage binding protein 2 (DDB2) may act as tumor promoters and tumor suppressors, respectively, by regulating the level of androgen receptor in prostate tissues. In addition, this protein can act with glucocorticoid receptor to promote human papillomavirus gene expression. [provided by RefSeq, Mar 2017]",
+    "location": "1q24.2",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "55827",
+    "hgncId": "HGNC:30002",
+    "uniprotIds": [
+     "Q58WW2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "362",
+      "name": "WD repeat domain containing"
+     },
+     {
+      "id": "498",
+      "name": "DDB1 and CUL4 associated factors"
+     },
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000367840.4",
+     "NM_001198956.2"
+    ],
+    "omimId": [
+     "610494"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 371,
+      "expected": 390.37,
+      "oe": 0.9504,
+      "oeLower": 0.8732,
+      "oeUpper": 1.0356,
+      "constraintZ": 0.585
+     },
+     "missense": {
+      "observed": 934,
+      "expected": 1161.7,
+      "oe": 0.804,
+      "oeLower": 0.762,
+      "oeUpper": 0.8486,
+      "constraintZ": 2.8494
+     },
+     "lossOfFunction": {
+      "observed": 54,
+      "expected": 125.14,
+      "oe": 0.4315,
+      "oeLower": 0.3468,
+      "oeUpper": 0.5413,
+      "loeuf": 0.5413,
+      "pli": 0.0114,
+      "loeufDecile": 2,
+      "loeufRank": 3828
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 88,
+     "meanGeneEffect": -0.2709,
+     "medianGeneEffect": -0.2629,
+     "minGeneEffect": -0.8511,
+     "topDependencies": [
+      {
+       "cellLineName": "COR-L47",
+       "depmapId": "ACH-000695",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.8511,
+       "expression": 4.6415
+      },
+      {
+       "cellLineName": "MFE-280",
+       "depmapId": "ACH-000192",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.847,
+       "expression": 4.9745
+      },
+      {
+       "cellLineName": "SKN-3",
+       "depmapId": "ACH-002305",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.8342,
+       "expression": null
+      },
+      {
+       "cellLineName": "NCI-H716",
+       "depmapId": "ACH-000491",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.7601,
+       "expression": 5.3078
+      },
+      {
+       "cellLineName": "SCMC-RM2",
+       "depmapId": "ACH-001184",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdomyosarcoma",
+       "geneEffect": -0.7383,
+       "expression": 5.5345
+      },
+      {
+       "cellLineName": "MOG-G-UVW",
+       "depmapId": "ACH-001126",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.7243,
+       "expression": null
+      },
+      {
+       "cellLineName": "Shmac 5",
+       "depmapId": "ACH-001649",
+       "tissue": "prostate gland",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.6883,
+       "expression": 5.2916
+      },
+      {
+       "cellLineName": "Becker",
+       "depmapId": "ACH-001016",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.684,
+       "expression": 5.1826
+      },
+      {
+       "cellLineName": "SU-DHL-5",
+       "depmapId": "ACH-000660",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6759,
+       "expression": 5.3992
+      },
+      {
+       "cellLineName": "MFE-296",
+       "depmapId": "ACH-000879",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.663,
+       "expression": 5.2719
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

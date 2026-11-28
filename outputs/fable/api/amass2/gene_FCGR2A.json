@@ -1,0 +1,145 @@
+{
+ "core": "genecore",
+ "query": "FCGR2A",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_KBP8pkV5K15b2z1GOpIeYcGPwts",
+    "ensemblGeneId": "ENSG00000143226",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3616",
+    "symbol": "FCGR2A",
+    "name": "Fc gamma receptor IIa",
+    "synonyms": [
+     "CD32",
+     "CD32A",
+     "IGFR2",
+     "CDw32",
+     "Fc-gamma-RIIa",
+     "FcgammaRIIa",
+     "FCG2",
+     "FCGR2A1",
+     "FCGR2",
+     "IgG Fc receptor II-a",
+     "FcRII-a",
+     "FcGR"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes one member of a family of immunoglobulin Fc receptor genes found on the surface of many immune response cells. The protein encoded by this gene is a cell surface receptor found on phagocytic cells such as macrophages and neutrophils, and is involved in the process of phagocytosis and clearing of immune complexes. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Oct 2008]",
+    "location": "1q23.3",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "2212",
+    "hgncId": "HGNC:3616",
+    "uniprotIds": [
+     "P12318"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "594",
+      "name": "Immunoglobulin like domain containing"
+     },
+     {
+      "id": "2120",
+      "name": "Fc receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000271450.12",
+     "NM_001136219.3"
+    ],
+    "omimId": [
+     "146790"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:3616",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 126,
+      "expected": 144.81,
+      "oe": 0.8701,
+      "oeLower": 0.7531,
+      "oeUpper": 1.0088,
+      "constraintZ": 0.9325
+     },
+     "missense": {
+      "observed": 287,
+      "expected": 392.97,
+      "oe": 0.7303,
+      "oeLower": 0.6633,
+      "oeUpper": 0.8053,
+      "constraintZ": 2.2799
+     },
+     "lossOfFunction": {
+      "observed": 18,
+      "expected": 29.263,
+      "oe": 0.6151,
+      "oeLower": 0.4252,
+      "oeUpper": 0.9121,
+      "loeuf": 0.9121,
+      "pli": 0.0003,
+      "loeufDecile": 4,
+      "loeufRank": 9114
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1251,
+     "dependentCellLines": 1,
+     "meanGeneEffect": -0.0058,
+     "medianGeneEffect": -0.0014,
+     "minGeneEffect": -0.618,
+     "topDependencies": [
+      {
+       "cellLineName": "C32",
+       "depmapId": "ACH-000580",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.618,
+       "expression": 7.9646
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

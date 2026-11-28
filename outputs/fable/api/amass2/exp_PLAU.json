@@ -1,0 +1,222 @@
+{
+ "core": "biomedcore",
+ "query": "PLAU knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_Hj7NDWak3809poj0CrlxyD8sWAy",
+    "pmid": "24913672",
+    "pmcid": "PMC4101295",
+    "doi": "10.1016/j.tranon.2014.02.002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24913672/",
+    "title": "Urokinase-type plasminogen activator deficiency promotes neoplasmatogenesis in the colon of mice",
+    "abstract": "Urokinase-type plasminogen activator (uPA) participates in cancer-related biologic processes, such as wound healing and inflammation. The present study aimed to investigate the effect of uPA deficiency on the long-term outcome of early life episodes of dextran sodium sulfate (DSS)-induced colitis in mice. Wild-type (WT) and uPA-deficient (uPA(-/-)) BALB/c mice were treated with DSS or remained untreated. Mice were necropsied either 1 week or 7 months after DSS treatment. Colon samples were analyzed by histopathology, immunohistochemistry, ELISA, and real-time polymerase chain reaction. At 7 months, with no colitis evident, half of the uPA(-/-) mice had large colonic polypoid adenomas, whereas WT mice did not. One week after DSS treatment, there were typical DSS-induced colitis lesions in both WT and uPA(-/-) mice. The affected colon of uPA(-/-) mice, however, had features of delayed ulcer re-epithelialization and dysplastic lesions of higher grade developing on the basis of a significantly altered mucosal inflammatory milieu. The later was characterized by more neutrophils and macrophages, less regulatory T cells (Treg), significantly upregulated cytokines, including interleukin-6 (IL-6), IL-17, tumor necrosis factor-\u03b1, and IL-10, and lower levels of active transforming growth factor-\u03b21 (TGF-\u03b21) compared to WT mice. Dysfunctional Treg, more robust protumorigenic inflammatory events, and an inherited inability to produce adequate amounts of extracellular active TGF-\u03b21 due to uPA deficiency are interlinked as probable explanations for the inflammatory-induced neoplasmatogenesis in the colon of uPA(-/-) mice. ",
+    "authors": [
+     "Elisavet Karamanavi",
+     "Katerina Angelopoulou",
+     "Sophia Lavrentiadou",
+     "Anastasia Tsingotjidou",
+     "Zaphiris Abas",
+     "Ioannis Taitzoglou",
+     "I. Vlemmas",
+     "Suzan E. Erdman",
+     "Theofilos Poutahidis"
+    ],
+    "journal": "Translational oncology",
+    "issn": "1936-5233",
+    "volumeIssue": "7(2)",
+    "language": "eng",
+    "publicationDate": "2014-03-04",
+    "lastUpdateDate": "2026-03-12",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 23,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_N9gwFhlQJub3XtM3GIcaCPKaJc",
+    "pmid": "36806262",
+    "pmcid": "PMC9938860",
+    "doi": "10.1038/s41598-023-29824-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36806262/",
+    "title": "Urokinase-type plasminogen activator blockade ameliorates experimental colitis in mice",
+    "abstract": "Although several angiogenesis-related factors are reportedly involved in the pathogenesis of ulcerative colitis (UC), the mechanisms by which they contribute to disease are unclear. We first examined the expression of angiogenesis-related factors in inflamed colorectal tissue of UC patients using antibody array, and identified the 5 factors with highest expression, which included matrix metalloproteinase-8, urokinase-type plasminogen activator (uPA), angiostatin/plasminogen, hepatocyte growth factor and endoglin. Subsequent real-time PCR experiments using additional colorectal tissues revealed that uPA mRNA levels were significantly higher in inflamed tissues than in non-inflamed tissues, and significantly correlated with the severity of UC. Mirror section immunohistochemistry revealed that uPA was expressed in the neutrophils of inflamed colorectal tissues. We administered dextran sulfate sodium (DSS) in drinking water to uPA knockout (uPA-/-) mice, and found that the disease activity index in uPA-/- mice was marginally lower and the histological score in uPA-/- mice was significantly lower than those in wild-type mice, suggesting the importance of uPA in colitis. When an uPA-selective inhibitor, UK122, was administered to DSS-treated C57BL6J mice, the disease activity index and histological score in those mice were significantly lower compared with control mice. Multiple cytokine/chemokine assay using colorectal tissues from uPA-/- and UK122-treated mice revealed significantly lowered level of RANTES. In conclusion, uPA was highly expressed in neutrophils of the inflamed mucosa of UC patients, and the expression level correlated with the severity of UC. Genetic uPA deletion or pharmacological uPA blockade significantly ameliorated colitis in mice, concomitant with downregulation of RANTES.",
+    "authors": [
+     "Yoshifumi Kida",
+     "Toshiya Okahisa",
+     "Yasushi Sato",
+     "Masahiro Bando",
+     "Shota Fujimoto",
+     "Beibei Ma",
+     "Tadahiko Nakagawa",
+     "Tomoyuki Kawaguchi",
+     "Fumika Nakamura",
+     "Koichi Okamoto",
+     "Hiroshi Miyamoto",
+     "Masahiro Sogabe",
+     "Koichi Tsuneyama",
+     "Tetsuji Takayama"
+    ],
+    "journal": "Scientific reports",
+    "issn": "2045-2322",
+    "volumeIssue": "13(1)",
+    "language": "eng",
+    "publicationDate": "2023-02-18",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 7,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Mice",
+     "Urokinase-Type Plasminogen Activator",
+     "Colitis",
+     "Colitis, Ulcerative",
+     "Serine Proteases",
+     "Colorectal Neoplasms"
+    ],
+    "keywords": [],
+    "substances": [
+     "Urokinase-Type Plasminogen Activator",
+     "Serine Proteases"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_GGTjuMa6TJGROrRQf762SWpvnU4",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/ndt/gfac067.065",
+    "url": "https://doi.org/10.1093/ndt/gfac067.065",
+    "title": "MO266: Deficiency of Urokinase-Type Plasminogen Activator Exacerbates CBSA-Induced Membranous Nephropathy in Mice",
+    "abstract": "Abstract BACKGROUND AND AIMS In nondiabetic population, primary membranous nephropathy (PMN) is the most common cause of idiopathic nephrotic syndrome in the world. Urokinase-type plasminogen activator (uPA) is one of the key members of fibrinolysis system, which functions as dissolving blood clots to prevent obstruction of blood vessels. Currently, the roles of uPA in PMN remain undefined. METHOD Six-week-old male mice with Plau wild-type and knockout in BALB/c strain were used to induce MN by cationic bovine serum albumin (cBSA). Biochemistry assays of blood and urine were measured by a Fuji Dri-Chem FDC NX 500 machine. Glomerular polyanions were determined by using Colloidal Iron Stain Kit. Reactive oxygen species (ROS) was detected by immunohistochemistry stained by 4-HNE antibody. TUNEL positivity in the kidneys of mice was determined using an ApopTag\u00ae Plus Peroxidase In Situ Apoptosis Kit. The deposition of immune complex in glomeruli was examined by a transmission electron microscope. Lymphocyte subsets were determined by flow cytometry. Serum concentrations of IgG1 and IgG2a were measured by ELISA. RESULTS It has been reported that BALB/c mice is an ideal strain for mimicking human PMN. Thus, we generated uPA deficient mice (Plau-/-) in BALB/c strain by backcrossing C.129S2-Plautm1Mlg/J mice with BALB/c wild-type mice to N10. Plau-/- mice exhibited severe urinary albumin-to-creatinine ratio significantly when compared with wild-type mice at 2 weeks post-cBSA administration. Consistently, cBSA-induced Plau-/- mice displayed higher serum creatinine, hypoalbuminemia and hypercholesterolemia than wild-type mice. Histologically, Plau-/- mice presented more severed glomerular basement thickening, IgG granular deposition, intensified podocyte effacement, irregular thickening of glomerular basement membrane and subepithelial deposits than wild-type mice. Attenuated colloidal iron stain was observed in Plau-/- mice when compared with wild-type mice. Moreover, elevated ROS and apoptosis in the kidneys of Plau-/- mice were observed. B lymphocyte subsets were enriched significantly in the Plau-/- mice with MN, suggesting that pathological aggravation of MN is associated with dominant B lymphocyte population. The enriched ratio of IgG1 to IgG2a further confirmed predominant Th2 subset in Plau-/- mice. CONCLUSION uPA deficiency enhances Th2 dominant immune response, leading to enhancement of ROS and apoptosis in the kidneys, which subsequently exacerbates the progression of MN. Maintenance of uPA homeostasis may be a promising therapeutic approach for MN management.",
+    "authors": [
+     "Tzu\u2010Ming Jao",
+     "Chian-Huei Guo",
+     "Chia-Yu Bai",
+     "Jin\u2010Shuen Chen"
+    ],
+    "journal": "Nephrology Dialysis Transplantation",
+    "issn": "0931-0509",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2022-05-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Plasminogen activator",
+     "Nephropathy",
+     "Blood urea nitrogen",
+     "Creatinine",
+     "Medicine",
+     "Molecular biology",
+     "Endocrinology",
+     "Internal medicine",
+     "Immunology",
+     "Pathology",
+     "Biology",
+     "Diabetes mellitus"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_8ZOIdjTPEVWuL77ojlHWzvwzcXo",
+    "pmid": "29107070",
+    "pmcid": null,
+    "doi": "10.1016/j.yexcr.2017.10.025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29107070/",
+    "title": "Inflammation-driven colon neoplasmatogenesis in uPA-deficient mice is associated with an increased expression of Runx transcriptional regulators",
+    "abstract": "Deregulation of the bone morphogenetic protein (BMP) pathway has been documented in colorectal cancer (CRC). Previously, we investigated possible associations between urokinase-type plasminogen activator (uPA) deficiency and expression of extracellular constituents of BMP signaling in a newly developed mouse model of inflammation-driven intestinal neoplasmatogenesis, in which chronic colitis and CRC are induced using dextran sodium sulfate (DSS). In this report, we explored the contribution of intracellular components of Smad-mediated BMP signal transduction using the same model. Interestingly, upon DSS treatment, we noticed an overexpression of Runx1/2/3 transcription factors in both wild-type and uPA-deficient mice. Moreover, Runx1 and Runx2 expression levels exhibited an even higher increase in DSS-treated/uPA-deficient mice as compared to DSS-treated/wild-type animals. In all experimental conditions, in situ investigation of Runx-expressing cell types, revealed detection of all three Runx in the immune cells, yet in the DSS-treated/uPA-deficient mice Runx1 and Runx2 were also identified in the preneoplastic epithelium of advanced high-grade dysplasia and carcinoma in-situ colonic lesions. Finally, the uPA-deficient pro-tumorigenic colitic microenvironment exhibited increased levels of the Runx-induced target genes Snai2, Bim and Claudin1, known to have a role in tumor development and progression. These findings suggest that the absence of uPA correlates with increased levels of Runx transcriptional regulators in a way that promotes inflammation-associated carcinogenesis.",
+    "authors": [
+     "Hara Afaloniati",
+     "George S. Karagiannis",
+     "Alexandros Hardas",
+     "Theofilos Poutahidis",
+     "Katerina Angelopoulou"
+    ],
+    "journal": "Experimental cell research",
+    "issn": "0014-4827",
+    "volumeIssue": "361(2)",
+    "language": "eng",
+    "publicationDate": "2017-10-26",
+    "lastUpdateDate": "2026-03-11",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 8,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Bcl-2-Like Protein 11",
+     "Bone Morphogenetic Proteins",
+     "Claudin-1",
+     "Colitis",
+     "Colorectal Neoplasms",
+     "Core Binding Factor Alpha 1 Subunit",
+     "Core Binding Factor Alpha 2 Subunit",
+     "Core Binding Factor Alpha 3 Subunit",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Expression Regulation, Neoplastic",
+     "Humans",
+     "Mice",
+     "Mice, Knockout",
+     "Signal Transduction",
+     "Smad Proteins",
+     "Snail Family Transcription Factors",
+     "Transcription, Genetic",
+     "Urokinase-Type Plasminogen Activator"
+    ],
+    "keywords": [
+     "Bone morphogenetic proteins (BMP)",
+     "Colorectal cancer (CRC)",
+     "Dextran sodium sulfate (DSS)",
+     "Mouse model",
+     "Runx",
+     "Smad"
+    ],
+    "substances": [
+     "Bcl-2-Like Protein 11",
+     "Bcl2l11 protein, mouse",
+     "Bone Morphogenetic Proteins",
+     "Claudin-1",
+     "Cldn1 protein, mouse",
+     "Core Binding Factor Alpha 1 Subunit",
+     "Core Binding Factor Alpha 2 Subunit",
+     "Core Binding Factor Alpha 3 Subunit",
+     "Runx1 protein, mouse",
+     "Runx2 protein, mouse",
+     "Runx3 protein, mouse",
+     "Smad Proteins",
+     "Snai2 protein, mouse",
+     "Snail Family Transcription Factors",
+     "Dextran Sulfate",
+     "Urokinase-Type Plasminogen Activator"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

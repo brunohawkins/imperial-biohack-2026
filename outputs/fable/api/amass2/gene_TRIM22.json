@@ -1,0 +1,121 @@
+{
+ "core": "genecore",
+ "query": "TRIM22",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Ge7Jsm51cj8tNkS0SSyTi7giJ1v",
+    "ensemblGeneId": "ENSG00000132274",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16379",
+    "symbol": "TRIM22",
+    "name": "tripartite motif containing 22",
+    "synonyms": [
+     "STAF50",
+     "GPSTAF50",
+     "RNF94"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the tripartite motif (TRIM) family. The TRIM motif includes three zinc-binding domains, a RING, a B-box type 1 and a B-box type 2, and a coiled-coil region. This protein localizes to the cytoplasm and its expression is induced by interferon. The protein is involved in innate immunity against different DNA and RNA viruses. [provided by RefSeq, Oct 2021]",
+    "location": "11p15.4",
+    "chromosome": "11",
+    "strand": "+",
+    "entrezGeneId": "10346",
+    "hgncId": "HGNC:16379",
+    "uniprotIds": [
+     "Q8IYM9"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "58",
+      "name": "Ring finger proteins"
+     },
+     {
+      "id": "59",
+      "name": "Tripartite motif family"
+     },
+     {
+      "id": "870",
+      "name": "Minor histocompatibility antigens"
+     },
+     {
+      "id": "4163",
+      "name": "RING finger E3 ubiquitin protein ligases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000379965.8",
+     "NM_006074.5"
+    ],
+    "omimId": [
+     "606559"
+    ],
+    "orphanet": "471254",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 225,
+      "expected": 216.55,
+      "oe": 1.039,
+      "oeLower": 0.9321,
+      "oeUpper": 1.1604,
+      "constraintZ": -0.3426
+     },
+     "missense": {
+      "observed": 616,
+      "expected": 590.93,
+      "oe": 1.0424,
+      "oeLower": 0.976,
+      "oeUpper": 1.1142,
+      "constraintZ": -0.4398
+     },
+     "lossOfFunction": {
+      "observed": 45,
+      "expected": 53.613,
+      "oe": 0.8393,
+      "oeLower": 0.661,
+      "oeUpper": 1.0761,
+      "loeuf": 1.0761,
+      "pli": 0,
+      "loeufDecile": 6,
+      "loeufRank": 11932
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0174,
+     "medianGeneEffect": 0.0167,
+     "minGeneEffect": -0.4595,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

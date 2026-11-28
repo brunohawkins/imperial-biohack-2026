@@ -1,0 +1,246 @@
+{
+ "core": "genecore",
+ "query": "PPP5C",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_2nkREhz3TRWC7eapvHbPhRyfr45",
+    "ensemblGeneId": "ENSG00000011485",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9322",
+    "symbol": "PPP5C",
+    "name": "protein phosphatase 5 catalytic subunit",
+    "synonyms": [
+     "PP5",
+     "PPP5",
+     "PP-T",
+     "PPT"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a serine/threonine phosphatase which is a member of the protein phosphatase catalytic subunit family. Proteins in this family participate in pathways regulated by reversible phosphorylation at serine and threonine residues; many of these pathways are involved in the regulation of cell growth and differentiation. The product of this gene has been shown to participate in signaling pathways in response to hormones or cellular stress, and elevated levels of this protein may be associated with breast cancer development. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Feb 2011]",
+    "location": "19q13.32",
+    "chromosome": "19",
+    "strand": "+",
+    "entrezGeneId": "5536",
+    "hgncId": "HGNC:9322",
+    "uniprotIds": [
+     "P53041"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "693",
+      "name": "Protein phosphatase catalytic subunits"
+     },
+     {
+      "id": "769",
+      "name": "Tetratricopeptide repeat domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000012443.9",
+     "NM_006247.4"
+    ],
+    "omimId": [
+     "600658"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Phosphatase",
+      "Protein Phosphatase",
+      "Serine/threonine protein phosphatase"
+     ],
+     "leafChemblClassId": 222
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 246,
+      "expected": 257.45,
+      "oe": 0.9555,
+      "oeLower": 0.8612,
+      "oeUpper": 1.062,
+      "constraintZ": 0.4259
+     },
+     "missense": {
+      "observed": 464,
+      "expected": 675.92,
+      "oe": 0.6865,
+      "oeLower": 0.6363,
+      "oeUpper": 0.7412,
+      "constraintZ": 3.4764
+     },
+     "lossOfFunction": {
+      "observed": 21,
+      "expected": 66.746,
+      "oe": 0.3146,
+      "oeLower": 0.2231,
+      "oeUpper": 0.4531,
+      "loeuf": 0.4531,
+      "pli": 0.999,
+      "loeufDecile": 1,
+      "loeufRank": 2823
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 16,
+     "meanGeneEffect": -0.05,
+     "medianGeneEffect": -0.0408,
+     "minGeneEffect": -1.0158,
+     "topDependencies": [
+      {
+       "cellLineName": "NB-4",
+       "depmapId": "ACH-000294",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.0158,
+       "expression": 7.9309
+      },
+      {
+       "cellLineName": "NCI-H1882",
+       "depmapId": "ACH-002490",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.8984,
+       "expression": 6.2551
+      },
+      {
+       "cellLineName": "JJN-3",
+       "depmapId": "ACH-000653",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.7681,
+       "expression": 6.3446
+      },
+      {
+       "cellLineName": "P2UR/K-562",
+       "depmapId": "ACH-002061",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -0.7641,
+       "expression": 5.1405
+      },
+      {
+       "cellLineName": "SCaBER",
+       "depmapId": "ACH-000839",
+       "tissue": "renal system",
+       "disease": "Bladder Squamous Cell Carcinoma",
+       "geneEffect": -0.6405,
+       "expression": 5.2385
+      },
+      {
+       "cellLineName": "NB13",
+       "depmapId": "ACH-002280",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.6306,
+       "expression": null
+      },
+      {
+       "cellLineName": "KP-N-SI9s",
+       "depmapId": "ACH-000446",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.6205,
+       "expression": 6.4349
+      },
+      {
+       "cellLineName": "COLO-800",
+       "depmapId": "ACH-000401",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.6144,
+       "expression": 5.9947
+      },
+      {
+       "cellLineName": "SNU-620",
+       "depmapId": "ACH-000325",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5862,
+       "expression": 7.0579
+      },
+      {
+       "cellLineName": "MJ",
+       "depmapId": "ACH-000077",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.5409,
+       "expression": 6.9283
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_VsmOXAW4cr3yeX9PWG1KQZrFTz5",
+    "ensemblGeneId": "ENSG00000269151",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58175",
+    "symbol": "PPP5C-AS1",
+    "name": "PPP5C antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "19q13.32",
+    "chromosome": "19",
+    "strand": "-",
+    "entrezGeneId": "105372426",
+    "hgncId": "HGNC:58175",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

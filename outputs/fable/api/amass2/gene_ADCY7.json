@@ -1,0 +1,116 @@
+{
+ "core": "genecore",
+ "query": "ADCY7",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_PF6DiAI8JQsmndMd8GtX1W6mc5E",
+    "ensemblGeneId": "ENSG00000121281",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:238",
+    "symbol": "ADCY7",
+    "name": "adenylate cyclase 7",
+    "synonyms": [
+     "KIAA0037",
+     "AC7"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a membrane-bound adenylate cyclase that catalyses the formation of cyclic AMP from ATP and is inhibitable by calcium. The product of this gene is a member of the adenylyl cyclase class-4/guanylyl cyclase enzyme family that is characterized by the presence of twelve membrane-spanning domains in its sequences. Several transcript variants have been observed for this gene, but the full-length natures of only two have been determined so far. [provided by RefSeq, Oct 2013]",
+    "location": "16q12.1",
+    "chromosome": "16",
+    "strand": "+",
+    "entrezGeneId": "113",
+    "hgncId": "HGNC:238",
+    "uniprotIds": [
+     "P51828"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "53",
+      "name": "Adenylate cyclases"
+     },
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000673801.1",
+     "NM_001114.5"
+    ],
+    "omimId": [
+     "600385"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:238",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 661,
+      "expected": 628.05,
+      "oe": 1.0525,
+      "oeLower": 0.9876,
+      "oeUpper": 1.1223,
+      "constraintZ": -0.7846
+     },
+     "missense": {
+      "observed": 1227,
+      "expected": 1486,
+      "oe": 0.8257,
+      "oeLower": 0.7879,
+      "oeUpper": 0.8655,
+      "constraintZ": 2.8659
+     },
+     "lossOfFunction": {
+      "observed": 72,
+      "expected": 120.58,
+      "oe": 0.5971,
+      "oeLower": 0.4938,
+      "oeUpper": 0.7265,
+      "loeuf": 0.7265,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6248
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.163,
+     "medianGeneEffect": 0.168,
+     "minGeneEffect": -0.4023,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

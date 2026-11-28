@@ -1,0 +1,308 @@
+{
+ "core": "genecore",
+ "query": "IL12B",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_WYC7h8hc4AOQJVsFppAzUCrdzy5",
+    "ensemblGeneId": "ENSG00000113302",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5970",
+    "symbol": "IL12B",
+    "name": "interleukin 12B",
+    "synonyms": [
+     "CLMF",
+     "IL-12B",
+     "NKSF",
+     "CLMF2",
+     "NKSF2",
+     "CLMF p40",
+     "IMD28",
+     "IMD29"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a subunit of interleukin 12, a cytokine that acts on T and natural killer cells, and has a broad array of biological activities. Interleukin 12 is a disulfide-linked heterodimer composed of the 40 kD cytokine receptor like subunit encoded by this gene, and a 35 kD subunit encoded by IL12A. This cytokine is expressed by activated macrophages that serve as an essential inducer of Th1 cells development. This cytokine has been found to be important for sustaining a sufficient number of memory/effector Th1 cells to mediate long-term protection to an intracellular pathogen. Overexpression of this gene was observed in the central nervous system of patients with multiple sclerosis (MS), suggesting a role of this cytokine in the pathogenesis of the disease. The promoter polymorphism of this gene has been reported to be associated with the severity of atopic and non-atopic asthma in children. [provided by RefSeq, Jul 2008]",
+    "location": "5q33.3",
+    "chromosome": "5",
+    "strand": "-",
+    "entrezGeneId": "3593",
+    "hgncId": "HGNC:5970",
+    "uniprotIds": [
+     "P29460"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "594",
+      "name": "Immunoglobulin like domain containing"
+     },
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3905",
+      "name": "Interleukin 12 type subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000231228.3",
+     "NM_002187.3"
+    ],
+    "omimId": [
+     "161561"
+    ],
+    "orphanet": "122629",
+    "iuphar": "HGNC:5970",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "Med-Quality Pocket"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 142,
+      "expected": 152.13,
+      "oe": 0.9334,
+      "oeLower": 0.8146,
+      "oeUpper": 1.0729,
+      "constraintZ": 0.4898
+     },
+     "missense": {
+      "observed": 351,
+      "expected": 397.63,
+      "oe": 0.8827,
+      "oeLower": 0.8091,
+      "oeUpper": 0.9643,
+      "constraintZ": 0.9974
+     },
+     "lossOfFunction": {
+      "observed": 27,
+      "expected": 39.239,
+      "oe": 0.6881,
+      "oeLower": 0.5072,
+      "oeUpper": 0.9489,
+      "loeuf": 0.9489,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 9725
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1234,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1261,
+     "medianGeneEffect": 0.1258,
+     "minGeneEffect": -0.2794,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Xo6nqfAIJfEbEF94okdfTyDpffv",
+    "ensemblGeneId": "ENSG00000249738",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58156",
+    "symbol": "IL12B-AS1",
+    "name": "IL12B antisense RNA 1",
+    "synonyms": [
+     "Uc003xsl.1",
+     "LOC105377683"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "5q33.3",
+    "chromosome": "5",
+    "strand": "+",
+    "entrezGeneId": "285626",
+    "hgncId": "HGNC:58156",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_WElPyh9oPFubjhotvgEyryGses2",
+    "ensemblGeneId": "ENSG00000110944",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15488",
+    "symbol": "IL23A",
+    "name": "interleukin 23 subunit alpha",
+    "synonyms": [
+     "SGRF",
+     "IL23P19",
+     "IL-23",
+     "IL-23A",
+     "P19",
+     "IL-23 subunit alpha",
+     "IL-23-A",
+     "IL-23p19",
+     "UNQ2498/PRO5798"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a subunit of the heterodimeric cytokine interleukin 23 (IL23). IL23 is composed of this protein and the p40 subunit of interleukin 12 (IL12B). The receptor of IL23 is formed by the beta 1 subunit of IL12 (IL12RB1) and an IL23 specific subunit, IL23R. Both IL23 and IL12 can activate the transcription activator STAT4, and stimulate the production of interferon-gamma (IFNG). In contrast to IL12, which acts mainly on naive CD4(+) T cells, IL23 preferentially acts on memory CD4(+) T cells. [provided by RefSeq, Jul 2008]",
+    "location": "12q13.3",
+    "chromosome": "12",
+    "strand": "+",
+    "entrezGeneId": "51561",
+    "hgncId": "HGNC:15488",
+    "uniprotIds": [
+     "Q9NPF7"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3905",
+      "name": "Interleukin 12 type subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000228534.6",
+     "NM_016584.3"
+    ],
+    "omimId": [
+     "605580"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:15488",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 80,
+      "expected": 88.713,
+      "oe": 0.9018,
+      "oeLower": 0.7528,
+      "oeUpper": 1.0861,
+      "constraintZ": 0.5519
+     },
+     "missense": {
+      "observed": 175,
+      "expected": 229.51,
+      "oe": 0.7625,
+      "oeLower": 0.6743,
+      "oeUpper": 0.8643,
+      "constraintZ": 1.5346
+     },
+     "lossOfFunction": {
+      "observed": 16,
+      "expected": 20.743,
+      "oe": 0.7714,
+      "oeLower": 0.5222,
+      "oeUpper": 1.1716,
+      "loeuf": 1.1716,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 13354
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0264,
+     "medianGeneEffect": -0.0258,
+     "minGeneEffect": -0.5784,
+     "topDependencies": [
+      {
+       "cellLineName": "HCE-4",
+       "depmapId": "ACH-002243",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.5784,
+       "expression": null
+      },
+      {
+       "cellLineName": "KYAE-1",
+       "depmapId": "ACH-001544",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5232,
+       "expression": null
+      },
+      {
+       "cellLineName": "IGROV1",
+       "depmapId": "ACH-000966",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5,
+       "expression": 0.5986
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

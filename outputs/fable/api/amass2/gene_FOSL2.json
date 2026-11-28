@@ -1,0 +1,404 @@
+{
+ "core": "genecore",
+ "query": "FOSL2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_WCyGttOtPfhSGe6Hti44VI0LLMl",
+    "ensemblGeneId": "ENSG00000075426",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3798",
+    "symbol": "FOSL2",
+    "name": "FOS like 2, AP-1 transcription factor subunit",
+    "synonyms": [
+     "FRA2",
+     "FLJ23306",
+     "FRA-2",
+     "ACED"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The Fos gene family consists of 4 members: FOS, FOSB, FOSL1, and FOSL2. These genes encode leucine zipper proteins that can dimerize with proteins of the JUN family, thereby forming the transcription factor complex AP-1. As such, the FOS proteins have been implicated as regulators of cell proliferation, differentiation, and transformation. [provided by RefSeq, Jul 2014]",
+    "location": "2p23.2",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "2355",
+    "hgncId": "HGNC:3798",
+    "uniprotIds": [
+     "P15408"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1256",
+      "name": "Fos transcription factor family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000264716.9",
+     "NM_005253.4"
+    ],
+    "omimId": [
+     "601575"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 179,
+      "expected": 190.08,
+      "oe": 0.9417,
+      "oeLower": 0.8339,
+      "oeUpper": 1.066,
+      "constraintZ": 0.4794
+     },
+     "missense": {
+      "observed": 333,
+      "expected": 445.12,
+      "oe": 0.7481,
+      "oeLower": 0.6841,
+      "oeUpper": 0.8191,
+      "constraintZ": 2.2665
+     },
+     "lossOfFunction": {
+      "observed": 3,
+      "expected": 27.731,
+      "oe": 0.1082,
+      "oeLower": 0.0493,
+      "oeUpper": 0.2796,
+      "loeuf": 0.2796,
+      "pli": 0.9999,
+      "loeufDecile": 0,
+      "loeufRank": 1051
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 75,
+     "meanGeneEffect": -0.1727,
+     "medianGeneEffect": -0.1441,
+     "minGeneEffect": -1.7913,
+     "topDependencies": [
+      {
+       "cellLineName": "SNU-8",
+       "depmapId": "ACH-000460",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.7913,
+       "expression": 5.5669
+      },
+      {
+       "cellLineName": "SU-DHL-1",
+       "depmapId": "ACH-000664",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.4381,
+       "expression": 6.839
+      },
+      {
+       "cellLineName": "RMG-I",
+       "depmapId": "ACH-000719",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.2573,
+       "expression": 5.6008
+      },
+      {
+       "cellLineName": "JHUEM-7",
+       "depmapId": "ACH-000993",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -1.1744,
+       "expression": 5.3812
+      },
+      {
+       "cellLineName": "TEN",
+       "depmapId": "ACH-000397",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -1.1131,
+       "expression": 5.6125
+      },
+      {
+       "cellLineName": "MGH-ICC4",
+       "depmapId": "ACH-001844",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -1.0874,
+       "expression": 5.9911
+      },
+      {
+       "cellLineName": "NP 5",
+       "depmapId": "ACH-001610",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -1.0731,
+       "expression": 7.8642
+      },
+      {
+       "cellLineName": "DoTc2 4510",
+       "depmapId": "ACH-001341",
+       "tissue": "uterine cervix",
+       "disease": "Mixed Cervical Carcinoma",
+       "geneEffect": -1.0623,
+       "expression": 6.0978
+      },
+      {
+       "cellLineName": "NCC-CCS1B-C1",
+       "depmapId": "ACH-002792",
+       "tissue": "external soft tissue zone",
+       "disease": "Clear Cell Sarcoma",
+       "geneEffect": -1.0618,
+       "expression": 4.9133
+      },
+      {
+       "cellLineName": "MOLM-14",
+       "depmapId": "ACH-001574",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.0579,
+       "expression": 2.8193
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_UKsMsaxJMx80SF1V3cgdTp0h5bb",
+    "ensemblGeneId": "ENSG00000229951",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:55784",
+    "symbol": "FOSL2-AS1",
+    "name": "FOSL2 antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "2p23.2",
+    "chromosome": "2",
+    "strand": "-",
+    "entrezGeneId": "403150",
+    "hgncId": "HGNC:55784",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_ASE5frReAe0SUfPMrn0wn8dIH8A",
+    "ensemblGeneId": "ENSG00000175592",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13718",
+    "symbol": "FOSL1",
+    "name": "FOS like 1, AP-1 transcription factor subunit",
+    "synonyms": [
+     "fra-1",
+     "FRA-1",
+     "FRA1",
+     "FRA"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The Fos gene family consists of 4 members: FOS, FOSB, FOSL1, and FOSL2. These genes encode leucine zipper proteins that can dimerize with proteins of the JUN family, thereby forming the transcription factor complex AP-1. As such, the FOS proteins have been implicated as regulators of cell proliferation, differentiation, and transformation. Several transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jul 2014]",
+    "location": "11q13.1",
+    "chromosome": "11",
+    "strand": "-",
+    "entrezGeneId": "8061",
+    "hgncId": "HGNC:13718",
+    "uniprotIds": [
+     "P15407"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1256",
+      "name": "Fos transcription factor family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000312562.7",
+     "NM_005438.5"
+    ],
+    "omimId": [
+     "136515"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 133,
+      "expected": 145.06,
+      "oe": 0.9168,
+      "oeLower": 0.7965,
+      "oeUpper": 1.0588,
+      "constraintZ": 0.5976
+     },
+     "missense": {
+      "observed": 318,
+      "expected": 359.81,
+      "oe": 0.8838,
+      "oeLower": 0.8065,
+      "oeUpper": 0.9698,
+      "constraintZ": 0.9401
+     },
+     "lossOfFunction": {
+      "observed": 14,
+      "expected": 24.862,
+      "oe": 0.5631,
+      "oeLower": 0.3719,
+      "oeUpper": 0.8803,
+      "loeuf": 0.8803,
+      "pli": 0.0043,
+      "loeufDecile": 4,
+      "loeufRank": 8595
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 375,
+     "meanGeneEffect": -0.3635,
+     "medianGeneEffect": -0.2988,
+     "minGeneEffect": -2.1487,
+     "topDependencies": [
+      {
+       "cellLineName": "SW579",
+       "depmapId": "ACH-000163",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -2.1487,
+       "expression": 8.1775
+      },
+      {
+       "cellLineName": "WM3211",
+       "depmapId": "ACH-002508",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -1.8849,
+       "expression": 7.8861
+      },
+      {
+       "cellLineName": "WM3211",
+       "depmapId": "ACH-002508",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -1.8849,
+       "expression": 7.8859
+      },
+      {
+       "cellLineName": "SW 626",
+       "depmapId": "ACH-001399",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.8675,
+       "expression": 7.5662
+      },
+      {
+       "cellLineName": "LCLC-103H",
+       "depmapId": "ACH-000627",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.6828,
+       "expression": 8.1406
+      },
+      {
+       "cellLineName": "CW9019",
+       "depmapId": "ACH-001050",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdomyosarcoma",
+       "geneEffect": -1.5579,
+       "expression": 6.3058
+      },
+      {
+       "cellLineName": "OE33",
+       "depmapId": "ACH-000383",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.5503,
+       "expression": 7.5232
+      },
+      {
+       "cellLineName": "M104325",
+       "depmapId": "ACH-002511",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -1.5484,
+       "expression": 8.7626
+      },
+      {
+       "cellLineName": "M104325",
+       "depmapId": "ACH-002511",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -1.5484,
+       "expression": 8.7625
+      },
+      {
+       "cellLineName": "MON",
+       "depmapId": "ACH-001128",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -1.4649,
+       "expression": 6.5917
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

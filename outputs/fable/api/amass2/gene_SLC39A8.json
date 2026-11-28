@@ -1,0 +1,153 @@
+{
+ "core": "genecore",
+ "query": "SLC39A8",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_8tqE68dhKlVpy0RYg4dl5gvH3el",
+    "ensemblGeneId": "ENSG00000138821",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20862",
+    "symbol": "SLC39A8",
+    "name": "solute carrier family 39 member 8",
+    "synonyms": [
+     "BIGM103",
+     "ZIP8",
+     "ZIP-8",
+     "LZT-Hs6",
+     "PP3105",
+     "CDG2N"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the SLC39 family of solute-carrier genes, which show structural characteristics of zinc transporters. The encoded protein is glycosylated and found in the plasma membrane and mitochondria, and functions in the cellular import of zinc at the onset of inflammation. It is also thought to be the primary transporter of the toxic cation cadmium, which is found in cigarette smoke. Multiple transcript variants encoding different isoforms have been found for this gene. Additional alternatively spliced transcript variants of this gene have been described, but their full-length nature is not known. [provided by RefSeq, Oct 2008]",
+    "location": "4q24",
+    "chromosome": "4",
+    "strand": "-",
+    "entrezGeneId": "64116",
+    "hgncId": "HGNC:20862",
+    "uniprotIds": [
+     "Q9C0K1"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2153",
+      "name": "Solute carrier family 39"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000356736.5",
+     "NM_001135146.2"
+    ],
+    "omimId": [
+     "608732"
+    ],
+    "orphanet": "476906",
+    "iuphar": "HGNC:20862",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "alcoholism",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000138821",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "ethanol induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 223,
+      "expected": 221.59,
+      "oe": 1.0064,
+      "oeLower": 0.9024,
+      "oeUpper": 1.1245,
+      "constraintZ": -0.0566
+     },
+     "missense": {
+      "observed": 472,
+      "expected": 558.82,
+      "oe": 0.8446,
+      "oeLower": 0.7834,
+      "oeUpper": 0.9114,
+      "constraintZ": 1.5664
+     },
+     "lossOfFunction": {
+      "observed": 15,
+      "expected": 40.384,
+      "oe": 0.3714,
+      "oeLower": 0.2485,
+      "oeUpper": 0.5719,
+      "loeuf": 0.5719,
+      "pli": 0.7491,
+      "loeufDecile": 2,
+      "loeufRank": 4229
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0282,
+     "medianGeneEffect": -0.0294,
+     "minGeneEffect": -0.5289,
+     "topDependencies": [
+      {
+       "cellLineName": "MJ",
+       "depmapId": "ACH-000077",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.5289,
+       "expression": 4.0177
+      },
+      {
+       "cellLineName": "HCE-4",
+       "depmapId": "ACH-002243",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.5186,
+       "expression": null
+      },
+      {
+       "cellLineName": "LS123",
+       "depmapId": "ACH-000501",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5111,
+       "expression": 3.5314
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "core": "genecore",
+ "query": "PTPN22",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_LJ4FEj6ylywpPkXCrKze42p6LKQ",
+    "ensemblGeneId": "ENSG00000134242",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9652",
+    "symbol": "PTPN22",
+    "name": "protein tyrosine phosphatase non-receptor type 22",
+    "synonyms": [
+     "Lyp",
+     "Lyp1",
+     "Lyp2",
+     "PTPN8",
+     "LyP",
+     "PEP",
+     "LYP",
+     "LYP1",
+     "LYP2",
+     "PTPN22.5",
+     "PTPN22.6"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes of member of the non-receptor class 4 subfamily of the protein-tyrosine phosphatase family. The encoded protein is a lymphoid-specific intracellular phosphatase that associates with the molecular adapter protein CBL and may be involved in regulating CBL function in the T-cell receptor signaling pathway. Mutations in this gene may be associated with a range of autoimmune disorders including Type 1 Diabetes, rheumatoid arthritis, systemic lupus erythematosus and Graves' disease. Alternatively spliced transcript variants encoding distinct isoforms have been described. [provided by RefSeq, Mar 2009]",
+    "location": "1p13.2",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "26191",
+    "hgncId": "HGNC:9652",
+    "uniprotIds": [
+     "Q9Y2R2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "812",
+      "name": "Protein tyrosine phosphatases non-receptor type"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000359785.10",
+     "NM_015967.8"
+    ],
+    "omimId": [
+     "600716"
+    ],
+    "orphanet": "317445",
+    "iuphar": "HGNC:9652",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Med-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Phosphatase",
+      "Protein Phosphatase",
+      "Tyrosine protein phosphatase"
+     ],
+     "leafChemblClassId": 156
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 323,
+      "expected": 310.19,
+      "oe": 1.0413,
+      "oeLower": 0.9509,
+      "oeUpper": 1.1418,
+      "constraintZ": -0.4339
+     },
+     "missense": {
+      "observed": 865,
+      "expected": 936.87,
+      "oe": 0.9233,
+      "oeLower": 0.8733,
+      "oeUpper": 0.9766,
+      "constraintZ": 1.0014
+     },
+     "lossOfFunction": {
+      "observed": 85,
+      "expected": 103.35,
+      "oe": 0.8224,
+      "oeLower": 0.6902,
+      "oeUpper": 0.985,
+      "loeuf": 0.985,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 10367
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 6,
+     "meanGeneEffect": -0.0204,
+     "medianGeneEffect": -0.0188,
+     "minGeneEffect": -1.0856,
+     "topDependencies": [
+      {
+       "cellLineName": "T.T",
+       "depmapId": "ACH-000561",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -1.0856,
+       "expression": 0.0355
+      },
+      {
+       "cellLineName": "MCF-7",
+       "depmapId": "ACH-000019",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.9956,
+       "expression": 0.3852
+      },
+      {
+       "cellLineName": "MCF-7",
+       "depmapId": "ACH-000019",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.9956,
+       "expression": 0.3852
+      },
+      {
+       "cellLineName": "MFE-296",
+       "depmapId": "ACH-000879",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.8429,
+       "expression": 0.0113
+      },
+      {
+       "cellLineName": "TC-71",
+       "depmapId": "ACH-000424",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.7116,
+       "expression": 0.3834
+      },
+      {
+       "cellLineName": "NCI-H226",
+       "depmapId": "ACH-000367",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -0.5498,
+       "expression": 0.0432
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_R93P0SPKaZedzxjurdLYScOFmFb",
+    "ensemblGeneId": "ENSG00000103653",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2444",
+    "symbol": "CSK",
+    "name": "C-terminal Src kinase",
+    "synonyms": [],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is involved in multiple pathways, including the regulation of Src family kinases. It plays an important role in T-cell activation through its association with the protein encoded by the protein tyrosine phosphatase, non-receptor type 22 (PTPN22) gene. This protein also phosphorylates C-terminal tyrosine residues on multiple substrates, including the protein encoded by the SRC proto-oncogene, non-receptor tyrosine kinase gene. Phosphorylation suppresses the kinase activity of the Src family tyrosine kinases. An intronic polymorphism (rs34933034) in this gene has been found to affect B-cell activation and is associated with systemic lupus erythematosus (SLE). Alternative splicing results in multiple transcript variants. [provided by RefSeq, Aug 2017]",
+    "location": "15q24.1",
+    "chromosome": "15",
+    "strand": "+",
+    "entrezGeneId": "1445",
+    "hgncId": "HGNC:2444",
+    "uniprotIds": [
+     "P41240"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "741",
+      "name": "SH2 domain containing"
+     },
+     {
+      "id": "1460",
+      "name": "Csk family tyrosine kinases"
+     },
+     {
+      "id": "4034",
+      "name": "SH3 domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000220003.14",
+     "NM_004383.3"
+    ],
+    "omimId": [
+     "124095"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:2444",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Literature",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Kinase",
+      "Protein Kinase",
+      "TK protein kinase group",
+      "Tyrosine protein kinase Csk family"
+     ],
+     "leafChemblClassId": 134
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 237,
+      "expected": 246,
+      "oe": 0.9634,
+      "oeLower": 0.8667,
+      "oeUpper": 1.0729,
+      "constraintZ": 0.3424
+     },
+     "missense": {
+      "observed": 294,
+      "expected": 613.46,
+      "oe": 0.4793,
+      "oeLower": 0.4358,
+      "oeUpper": 0.5278,
+      "constraintZ": 5.5009
+     },
+     "lossOfFunction": {
+      "observed": 7,
+      "expected": 62.293,
+      "oe": 0.1124,
+      "oeLower": 0.0639,
+      "oeUpper": 0.2111,
+      "loeuf": 0.2111,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 528
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 68,
+     "meanGeneEffect": -0.0704,
+     "medianGeneEffect": -0.0655,
+     "minGeneEffect": -1.7583,
+     "topDependencies": [
+      {
+       "cellLineName": "PF-382",
+       "depmapId": "ACH-000937",
+       "tissue": "lymphoid tissue",
+       "disease": "T-Lymphoblastic Leukemia/Lymphoma",
+       "geneEffect": -1.7583,
+       "expression": 6.8001
+      },
+      {
+       "cellLineName": "NRH-LMS2",
+       "depmapId": "ACH-003184",
+       "tissue": "external soft tissue zone",
+       "disease": "Leiomyosarcoma",
+       "geneEffect": -1.7366,
+       "expression": 4.6766
+      },
+      {
+       "cellLineName": "RI-1",
+       "depmapId": "ACH-000398",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.2872,
+       "expression": 8.4755
+      },
+      {
+       "cellLineName": "SNU-8",
+       "depmapId": "ACH-000460",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.1998,
+       "expression": 4.4239
+      },
+      {
+       "cellLineName": "94T778",
+       "depmapId": "ACH-001795",
+       "tissue": "external soft tissue zone",
+       "disease": "Liposarcoma",
+       "geneEffect": -1.1672,
+       "expression": 4.748
+      },
+      {
+       "cellLineName": "95T1000",
+       "depmapId": "ACH-001796",
+       "tissue": "external soft tissue zone",
+       "disease": "Liposarcoma",
+       "geneEffect": -1.1511,
+       "expression": 4.3872
+      },
+      {
+       "cellLineName": "WSU-NHL",
+       "depmapId": "ACH-001709",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.0161,
+       "expression": 8.7461
+      },
+      {
+       "cellLineName": "D-502MG",
+       "depmapId": "ACH-002229",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.9966,
+       "expression": null
+      },
+      {
+       "cellLineName": "NRH-UPS1",
+       "depmapId": "ACH-003177",
+       "tissue": "external soft tissue zone",
+       "disease": "Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma",
+       "geneEffect": -0.9795,
+       "expression": 5.4276
+      },
+      {
+       "cellLineName": "SNU-449",
+       "depmapId": "ACH-000420",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -0.9585,
+       "expression": 4.934
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

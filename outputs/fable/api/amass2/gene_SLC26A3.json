@@ -1,0 +1,295 @@
+{
+ "core": "genecore",
+ "query": "SLC26A3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Npb905TIIcj1cOnck3H1JmIrPSc",
+    "ensemblGeneId": "ENSG00000091138",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3018",
+    "symbol": "SLC26A3",
+    "name": "solute carrier family 26 member 3",
+    "synonyms": [
+     "DRA",
+     "CLD",
+     "Protein DRA"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a transmembrane glycoprotein that transports chloride ions across the cell membrane in exchange for bicarbonate ions. It is localized to the mucosa of the lower intestinal tract, particularly to the apical membrane of columnar epithelium and some goblet cells. The protein is essential for intestinal chloride absorption, and mutations in this gene have been associated with congenital chloride diarrhea. [provided by RefSeq, Oct 2008]",
+    "location": "7q22.3-q31.1",
+    "chromosome": "7",
+    "strand": "-",
+    "entrezGeneId": "1811",
+    "hgncId": "HGNC:3018",
+    "uniprotIds": [
+     "P40879"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2177",
+      "name": "Solute carrier family 26"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000340010.10",
+     "NM_000111.3"
+    ],
+    "omimId": [
+     "126650"
+    ],
+    "orphanet": "118817",
+    "iuphar": "HGNC:3018",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Transporter",
+      "Electrochemical transporter",
+      "SLC superfamily of solute carriers",
+      "SLC26 family of anion exchangers"
+     ],
+     "leafChemblClassId": 714
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 349,
+      "expected": 335.97,
+      "oe": 1.0388,
+      "oeLower": 0.9519,
+      "oeUpper": 1.135,
+      "constraintZ": -0.4243
+     },
+     "missense": {
+      "observed": 922,
+      "expected": 927.29,
+      "oe": 0.9943,
+      "oeLower": 0.9421,
+      "oeUpper": 1.0499,
+      "constraintZ": 0.0741
+     },
+     "lossOfFunction": {
+      "observed": 64,
+      "expected": 85.63,
+      "oe": 0.7474,
+      "oeLower": 0.6111,
+      "oeUpper": 0.9203,
+      "loeuf": 0.9203,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 9265
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1233,
+     "dependentCellLines": 2,
+     "meanGeneEffect": 0.0505,
+     "medianGeneEffect": 0.0527,
+     "minGeneEffect": -0.6901,
+     "topDependencies": [
+      {
+       "cellLineName": "ROS-50",
+       "depmapId": "ACH-001639",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6901,
+       "expression": null
+      },
+      {
+       "cellLineName": "EBC-1",
+       "depmapId": "ACH-000563",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.6147,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_7AQzzTg3jTMalSPqshhqismNm5N",
+    "ensemblGeneId": "ENSG00000091137",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8818",
+    "symbol": "SLC26A4",
+    "name": "solute carrier family 26 member 4",
+    "synonyms": [
+     "PDS",
+     "DFNB4",
+     "EVA",
+     "TDH2B"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Mutations in this gene are associated with Pendred syndrome, the most common form of syndromic deafness, an autosomal-recessive disease. It is highly homologous to the SLC26A3 gene; they have similar genomic structures and this gene is located 3' of the SLC26A3 gene. The encoded protein has homology to sulfate transporters. [provided by RefSeq, Jul 2008]",
+    "location": "7q22.3",
+    "chromosome": "7",
+    "strand": "+",
+    "entrezGeneId": "5172",
+    "hgncId": "HGNC:8818",
+    "uniprotIds": [
+     "O43511"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2177",
+      "name": "Solute carrier family 26"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000644269.2",
+     "NM_000441.2"
+    ],
+    "omimId": [
+     "605646"
+    ],
+    "orphanet": "118821",
+    "iuphar": "HGNC:8818",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "Altered, Amphibian metamorphosis",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/192",
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Transporter",
+      "Electrochemical transporter",
+      "SLC superfamily of solute carriers",
+      "SLC26 family of anion exchangers"
+     ],
+     "leafChemblClassId": 714
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 393,
+      "expected": 354.56,
+      "oe": 1.1084,
+      "oeLower": 1.0208,
+      "oeUpper": 1.2049,
+      "constraintZ": -1.2181
+     },
+     "missense": {
+      "observed": 1127,
+      "expected": 946.24,
+      "oe": 1.191,
+      "oeLower": 1.1343,
+      "oeUpper": 1.2511,
+      "constraintZ": -2.5061
+     },
+     "lossOfFunction": {
+      "observed": 93,
+      "expected": 90.428,
+      "oe": 1.0284,
+      "oeLower": 0.8697,
+      "oeUpper": 1.2219,
+      "loeuf": 1.2219,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 14000
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0458,
+     "medianGeneEffect": -0.041,
+     "minGeneEffect": -0.9813,
+     "topDependencies": [
+      {
+       "cellLineName": "EBC-1",
+       "depmapId": "ACH-000563",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.9813,
+       "expression": 0.2514
+      },
+      {
+       "cellLineName": "TUHR10TKB",
+       "depmapId": "ACH-000459",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.5728,
+       "expression": 0.2371
+      },
+      {
+       "cellLineName": "PACADD-135",
+       "depmapId": "ACH-001376",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.5252,
+       "expression": 0.0098
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "core": "genecore",
+ "query": "IRF8",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_JOjckq4swcj0noojqe0mVHrosNK",
+    "ensemblGeneId": "ENSG00000140968",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5358",
+    "symbol": "IRF8",
+    "name": "interferon regulatory factor 8",
+    "synonyms": [
+     "IRF-8",
+     "ICSBP",
+     "ICSBP1",
+     "H-ICSBP",
+     "IMD32A",
+     "IMD32B"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Interferon consensus sequence-binding protein (ICSBP) is a transcription factor of the interferon (IFN) regulatory factor (IRF) family. Proteins of this family are composed of a conserved DNA-binding domain in the N-terminal region and a divergent C-terminal region that serves as the regulatory domain. The IRF family proteins bind to the IFN-stimulated response element (ISRE) and regulate expression of genes stimulated by type I IFNs, namely IFN-alpha and IFN-beta. IRF family proteins also control expression of IFN-alpha and IFN-beta-regulated genes that are induced by viral infection. [provided by RefSeq, Jul 2008]",
+    "location": "16q24.1",
+    "chromosome": "16",
+    "strand": "+",
+    "entrezGeneId": "3394",
+    "hgncId": "HGNC:5358",
+    "uniprotIds": [
+     "Q02556"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     },
+     {
+      "id": "1743",
+      "name": "Interferon regulatory factors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000268638.10",
+     "NM_002163.4"
+    ],
+    "omimId": [
+     "601565"
+    ],
+    "orphanet": "315478",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 278,
+      "expected": 227.33,
+      "oe": 1.2229,
+      "oeLower": 1.109,
+      "oeUpper": 1.3506,
+      "constraintZ": -2.0054
+     },
+     "missense": {
+      "observed": 493,
+      "expected": 580.72,
+      "oe": 0.849,
+      "oeLower": 0.7887,
+      "oeUpper": 0.9146,
+      "constraintZ": 1.5524
+     },
+     "lossOfFunction": {
+      "observed": 14,
+      "expected": 48.678,
+      "oe": 0.2876,
+      "oeLower": 0.19,
+      "oeUpper": 0.4496,
+      "loeuf": 0.4496,
+      "pli": 0.9984,
+      "loeufDecile": 1,
+      "loeufRank": 2783
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1247,
+     "dependentCellLines": 14,
+     "meanGeneEffect": 0.037,
+     "medianGeneEffect": 0.0502,
+     "minGeneEffect": -2.1783,
+     "topDependencies": [
+      {
+       "cellLineName": "OCI-AML2",
+       "depmapId": "ACH-000113",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -2.1783,
+       "expression": 7.8939
+      },
+      {
+       "cellLineName": "THP-1",
+       "depmapId": "ACH-000146",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.4181,
+       "expression": 8.7687
+      },
+      {
+       "cellLineName": "MV4-11",
+       "depmapId": "ACH-000045",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.4132,
+       "expression": 8.0865
+      },
+      {
+       "cellLineName": "OCI-AML3",
+       "depmapId": "ACH-000336",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.4016,
+       "expression": 8.5067
+      },
+      {
+       "cellLineName": "MOLM-14",
+       "depmapId": "ACH-001574",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.2977,
+       "expression": 4.026
+      },
+      {
+       "cellLineName": "EOL-1",
+       "depmapId": "ACH-000198",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.2121,
+       "expression": 7.4264
+      },
+      {
+       "cellLineName": "WSU-NHL",
+       "depmapId": "ACH-001709",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.1641,
+       "expression": 8.9921
+      },
+      {
+       "cellLineName": "SU-DHL-10",
+       "depmapId": "ACH-000271",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.0312,
+       "expression": 7.1685
+      },
+      {
+       "cellLineName": "BLUE-1",
+       "depmapId": "ACH-001450",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.865,
+       "expression": 7.7077
+      },
+      {
+       "cellLineName": "MOLM-13",
+       "depmapId": "ACH-000362",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.8279,
+       "expression": 7.3668
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

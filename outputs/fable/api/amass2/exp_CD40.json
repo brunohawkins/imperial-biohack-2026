@@ -1,0 +1,223 @@
+{
+ "core": "biomedcore",
+ "query": "CD40 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_1tKAHFnw0loMJ33lVnBoolzETyq",
+    "pmid": "32498446",
+    "pmcid": "PMC7345682",
+    "doi": "10.3390/biomedicines8060149",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32498446/",
+    "title": "CD40 Receptor Knockout Protects against Microcystin-LR (MC-LR) Prolongation and Exacerbation of Dextran Sulfate Sodium (DSS)-Induced Colitis",
+    "abstract": "Inflammatory Bowel Disease (IBD) is one of the most common gastrointestinal (GI) disorders around the world, and includes diagnoses such as Crohn's disease and ulcerative colitis. The etiology of IBD is influenced by genetic and environmental factors. One environmental perturbagen that is not well studied within the intestines is microcystin-leucine arginine (MC-LR), which is a toxin produced by cyanobacteria in freshwater environments around the world. We recently reported that MC-LR has limited effects within the intestines of healthy mice, yet interestingly has significant toxicity within the intestines of mice with pre-existing colitis induced by dextran sulfate sodium (DSS). MC-LR was found to prolong DSS-induced weight loss, prolong DSS-induced bloody stools, exacerbate DSS-induced colonic shortening, exacerbate DSS-induced colonic ulceration, and exacerbate DSS-induced inflammatory cytokine upregulation. In addition, we previously reported a significant increase in expression of the pro-inflammatory receptor CD40 in the colons of these mice, along with downstream products of CD40 activation, including plasminogen activator inhibitor-1 (PAI-1) and monocyte chemoattractant protein-1 (MCP-1). In the current study, we demonstrate that knocking out CD40 attenuates the effects of MC-LR in mice with pre-existing colitis by decreasing the severity of weight loss, allowing a full recovery in bloody stools, preventing the exacerbation of colonic shortening, preventing the exacerbation of colonic ulceration, and preventing the upregulation of the pro-inflammatory and pro-fibrotic cytokines IL-1\u03b2, MCP-1, and PAI-1. We also demonstrate the promising efficacy of a CD40 receptor blocking peptide to ameliorate the effects of MC-LR exposure in a proof-of-concept study. Our findings suggest for the first time that MC-LR acts through a CD40-dependent mechanism to exacerbate colitis.",
+    "authors": [
+     "Robin C. Su",
+     "Emily Warner",
+     "Joshua D. Breidenbach",
+     "Apurva Lad",
+     "Thomas Blomquist",
+     "Andrew L. Kleinhenz",
+     "Nikola\u00ef N. Modyanov",
+     "Deepak Malhotra",
+     "David J. Kennedy",
+     "Steven T. Haller"
+    ],
+    "journal": "Biomedicines",
+    "issn": "2227-9059",
+    "volumeIssue": "8(6)",
+    "language": "eng",
+    "publicationDate": "2020-06-02",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 10,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "CD40",
+     "colitis",
+     "colon",
+     "dextran sulfate sodium",
+     "inflammatory bowel disease",
+     "microcystin"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_UAU1oTj0g7X9HQcWz9CxN9OR4KN",
+    "pmid": "17317789",
+    "pmcid": "PMC1954974",
+    "doi": "10.1136/gut.2006.111989",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17317789/",
+    "title": "Critical role of the CD40 CD40-ligand pathway in regulating mucosal inflammation-driven angiogenesis in inflammatory bowel disease",
+    "abstract": "BACKGROUND AND AIMS: \nAngiogenesis is a novel component in inflammatory bowel disease (IBD) pathogenesis. We have previously shown that immune-nonimmune interactions through the CD40-CD40-ligand (CD40L) pathway might sustain gut inflammation, although their effect on regulating inflammation-driven angiogenesis is unknown. The present study evaluated the role of the CD40-CD40L interaction in the promotion of immune-mediated angiogenesis in IBD.\nMETHODS: \nHuman nonimmune cells of colonic origin-namely, human intestinal fibroblasts (HIFs) and human intestinal microvascular endothelial cells (HIMECs)-were activated with either soluble CD40L (sCD40L), or CD40(+) D1.1 cells or CD40L-activated lamina propria T (LPT) cells before measuring pro-angiogenic cytokine release. Blocking antibodies to either CD40 or CD40L were used to disrupt the CD40-CD40L interaction. The dextran sodium sulphate (DSS) model of experimental colitis in CD40 and CD40L knockout mice was established to assess whether the CD40-CD40L pathway was implicated in controlling inflammation-driven angiogenesis in vivo.\nRESULTS: \nEngagement of CD40 on HIFs promoted the release of vascular endothelial growth factor (VEGF), interleukin-8 (IL-8) and hepatocyte growth factor (HGF). LPT cells were potent inducers of pro-angiogenic cytokine secretion by HIFs. Supernatants from sCD40L-activated HIFs induced migration of HIMECs and tubule formation, both of which were inhibited by blocking antibodies to either VEGF, IL-8 or HGF. Both CD40- and CD40L-deficient mice were protected from DSS-induced colitis and displayed a significant impairment of gut inflammation-driven angiogenesis, as assessed by microvascular density.\nCONCLUSIONS: \nThe CD40-CD40L pathway appears to be crucially involved in regulating inflammation-driven angiogenesis, suggesting that strategies aimed at blocking CD40-CD40L interactions might be beneficial in acute and chronic intestinal injury.",
+    "authors": [
+     "Silvio Danese",
+     "Franco Scaldaferri",
+     "Stefania Vetrano",
+     "Tommaso Stefanelli",
+     "C. Graziani",
+     "Alessandro Repici",
+     "R. Ricci",
+     "Giuseppe Straface",
+     "Alessandro Sgambato",
+     "Alberto Malesci",
+     "Claudio Fiocchi",
+     "Sergio Rutella"
+    ],
+    "journal": "Gut",
+    "issn": "0017-5749",
+    "volumeIssue": "56(9)",
+    "language": "eng",
+    "publicationDate": "2007-02-22",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 84,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "CD40 Antigens",
+     "CD40 Ligand",
+     "Cell Line",
+     "Cells, Cultured",
+     "Chemotaxis, Leukocyte",
+     "Colitis",
+     "Colon",
+     "Disease Models, Animal",
+     "Endothelial Cells",
+     "Fibroblasts",
+     "Hepatocyte Growth Factor",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Interleukin-8",
+     "Intestinal Mucosa",
+     "Mice",
+     "Mice, Knockout",
+     "Neovascularization, Pathologic",
+     "Vascular Endothelial Growth Factor A"
+    ],
+    "keywords": [],
+    "substances": [
+     "CD40 Antigens",
+     "Interleukin-8",
+     "Vascular Endothelial Growth Factor A",
+     "CD40 Ligand",
+     "Hepatocyte Growth Factor"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_8o0RAFUDSYtgWSaO46NOeYadIh0",
+    "pmid": "23178664",
+    "pmcid": null,
+    "doi": "10.1016/j.jconrel.2012.11.008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23178664/",
+    "title": "Treatment of experimental murine colitis with CD40 antisense oligonucleotides delivered in amphoteric liposomes",
+    "abstract": "BACKGROUND AND AIMS: \nCD40-CD40L interactions appear to play an important role in the pathogenesis of experimental colitis. We tested the effect and investigated the underlying mechanism of action of systemically administered antisense oligonucleotide (ASO) targeting CD40 formulated in amphoteric liposomes (nov038/CD40). The charge characteristics of the amphoteric liposomes (anionic surface charge at physiological pH that becomes cationic at low pH), facilitate efficient sequestration of the ASO inside the liposomes at low pH and the direction of the carriers towards macrophages and dendritic cells under physiological conditions.\nMETHODS: \nColitis was induced in Balb/c mice using 2,4,6-Trinitrobenzene sulphonic acid (TNBS) and treated with nov038/CD40. Disease was monitored by body weight, histology, cytokine profiling and changes in immune cell populations. CD40 expression on different cell subsets was analyzed by flow cytometry. An antigen challenge model was used to determine neoimmunity under CD40 modulation.\nRESULTS: \nAdministration of nov038/CD40 inhibited the development of TNBS colitis as assessed by weight loss, histology and cytokine profiles; unformulated CD40 ASO or nov038 encapsulating an unrelated ASO (nov038/SCR) were ineffective. The novel agent is potent as it completely suppressed even established colitis with a single treatment and significantly reduced T-cell activation as well as levels of pro-inflammatory mediators in serum. The inhibition of CD40 specifically occurred in macrophages, but not in B-cells. In contrast to prednisolone, standard treatment for inflammatory bowel diseases (IBD) that is effective in a single administration and involves extensive immunosuppression, nov038/CD40 did not affect the number of B- or Treg cells. Eventually, we observed a largely intact neoimmunity under conditions of a CD40 inhibition.\nCONCLUSIONS: \nAdministration of nov038/CD40, but neither naked CD40 ASO nor nov038/SCR, prevents the development and treats established colitis in mice. Delivery of CD40 ASO in nov038 is highly cell-specific as it selectively suppresses CD40 on macrophages, but not on B-cells; the novel agent has strong anti-inflammatory characteristics without being immunosuppressive.",
+    "authors": [
+     "Alicia Arranz",
+     "Christian Reinsch",
+     "Konstantinos Papadakis",
+     "Andreas Dieckmann",
+     "Una Rauchhaus",
+     "Ariadne Androulidaki",
+     "Vassiliki Zacharioudaki",
+     "A.N. Margioris",
+     "Christos Tsatsanis",
+     "Steffen Panzner"
+    ],
+    "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+    "issn": "0168-3659",
+    "volumeIssue": "165(3)",
+    "language": "eng",
+    "publicationDate": "2012-11-21",
+    "lastUpdateDate": "2026-03-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 30,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "B-Lymphocytes",
+     "CD40 Antigens",
+     "Chemokine CXCL10",
+     "Colitis",
+     "Female",
+     "Interleukin-6",
+     "Liposomes",
+     "Macrophages",
+     "Male",
+     "Mice",
+     "Mice, Inbred BALB C",
+     "Oligonucleotides, Antisense",
+     "T-Lymphocytes",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [],
+    "substances": [
+     "CD40 Antigens",
+     "Chemokine CXCL10",
+     "Cxcl10 protein, mouse",
+     "Interleukin-6",
+     "Liposomes",
+     "Oligonucleotides, Antisense",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_YZysh2mGBeTxd8RyOA6ZBnRFRTC",
+    "pmid": "33654962",
+    "pmcid": "PMC7854191",
+    "doi": "10.21769/BioProtoc.3153",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33654962/",
+    "title": "Induction and Analysis of Anti-CD40-induced Colitis in Mice",
+    "abstract": "Colon inflammation or colitis affects more than 1 million people worldwide. Several pre-clinical models, including chemical-induced (i.e., DSS, TNBS) or pathogen-induced (i.e., Citrobacter rodentium) have been used to study mechanisms involved in the development and regulation of colitis. Anti-CD40 induced colitis model has gained acceptance to study the roles of innate immune cells during acute intestinal inflammation. Here we describe a rapid, robust and reproducible protocol to induce and analyze anti-CD40 mediated colitis in mice.",
+    "authors": [
+     "Barbara Joyce-Shaikh",
+     "Daniel Cua",
+     "David Bauch\u00e9"
+    ],
+    "journal": "Bio-protocol",
+    "issn": "2331-8325",
+    "volumeIssue": "9(3)",
+    "language": "eng",
+    "publicationDate": "2019-02-05",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 6,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "Anti-CD40",
+     "Colitis",
+     "IBD",
+     "IL-22",
+     "IL-23",
+     "Inflammation",
+     "Innate immunity"
+    ],
+    "substances": [],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

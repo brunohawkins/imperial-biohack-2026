@@ -1,0 +1,282 @@
+{
+ "core": "genecore",
+ "query": "IL21",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_OgTtUwzFTJxmM554fwwZc0DcjFp",
+    "ensemblGeneId": "ENSG00000138684",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6005",
+    "symbol": "IL21",
+    "name": "interleukin 21",
+    "synonyms": [
+     "Za11",
+     "IL-21",
+     "CVID11"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the common-gamma chain family of cytokines with immunoregulatory activity. The encoded protein plays a role in both the innate and adaptive immune responses by inducing the differentiation, proliferation and activity of multiple target cells including macrophages, natural killer cells, B cells and cytotoxic T cells. Dysregulation of this gene plays a role in multiple immune-mediated diseases including lupus, psoriasis and chronic inflammatory diseases. Alternatively spliced transcript variants encoding multiple isoforms have been observed for this gene. [provided by RefSeq, Dec 2011]",
+    "location": "4q27",
+    "chromosome": "4",
+    "strand": "-",
+    "entrezGeneId": "59067",
+    "hgncId": "HGNC:6005",
+    "uniprotIds": [
+     "Q9HBE4"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3904",
+      "name": "Interleukin 2 family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000648588.1",
+     "NM_021803.4"
+    ],
+    "omimId": [
+     "605384"
+    ],
+    "orphanet": "402379",
+    "iuphar": "HGNC:6005",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 37,
+      "expected": 62.013,
+      "oe": 0.5967,
+      "oeLower": 0.4589,
+      "oeUpper": 0.7849,
+      "constraintZ": 1.8952
+     },
+     "missense": {
+      "observed": 130,
+      "expected": 188.41,
+      "oe": 0.69,
+      "oeLower": 0.5985,
+      "oeUpper": 0.7981,
+      "constraintZ": 1.8149
+     },
+     "lossOfFunction": {
+      "observed": 3,
+      "expected": 18.401,
+      "oe": 0.163,
+      "oeLower": 0.0743,
+      "oeUpper": 0.4214,
+      "loeuf": 0.4214,
+      "pli": 0.9922,
+      "loeufDecile": 1,
+      "loeufRank": 2476
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1212,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0917,
+     "medianGeneEffect": 0.0918,
+     "minGeneEffect": -0.3992,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_PTBlJlfefMjXKJ8usWr96ilfWNO",
+    "ensemblGeneId": "ENSG00000227145",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40299",
+    "symbol": "IL21-AS1",
+    "name": "IL21 antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "4q27",
+    "chromosome": "4",
+    "strand": "+",
+    "entrezGeneId": "100996941",
+    "hgncId": "HGNC:40299",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_NPzxtppIywapnV1ga31seWa0ptd",
+    "ensemblGeneId": "ENSG00000103522",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6006",
+    "symbol": "IL21R",
+    "name": "interleukin 21 receptor",
+    "synonyms": [
+     "CD360",
+     "IL-21 receptor",
+     "IL-21R",
+     "NILR",
+     "UNQ3121/PRO10273",
+     "IMD56"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytokine receptor for interleukin 21 (IL21). It belongs to the type I cytokine receptors, and has been shown to form a heterodimeric receptor complex with the common gamma-chain, a receptor subunit also shared by the receptors for interleukin 2, 4, 7, 9, and 15. This receptor transduces the growth promoting signal of IL21, and is important for the proliferation and differentiation of T cells, B cells, and natural killer (NK) cells. The ligand binding of this receptor leads to the activation of multiple downstream signaling molecules, including JAK1, JAK3, STAT1, and STAT3. Knockout studies of a similar gene in mouse suggest a role for this gene in regulating immunoglobulin production. Three alternatively spliced transcript variants have been described. [provided by RefSeq, Jul 2010]",
+    "location": "16p12.1",
+    "chromosome": "16",
+    "strand": "+",
+    "entrezGeneId": "50615",
+    "hgncId": "HGNC:6006",
+    "uniprotIds": [
+     "Q9HBE5"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000337929.8",
+     "NM_181078.3"
+    ],
+    "omimId": [
+     "605383"
+    ],
+    "orphanet": "357435",
+    "iuphar": "HGNC:6006",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 286,
+      "expected": 287.55,
+      "oe": 0.9946,
+      "oeLower": 0.9032,
+      "oeUpper": 1.0969,
+      "constraintZ": 0.0544
+     },
+     "missense": {
+      "observed": 588,
+      "expected": 681.56,
+      "oe": 0.8627,
+      "oeLower": 0.8065,
+      "oeUpper": 0.9236,
+      "constraintZ": 1.5284
+     },
+     "lossOfFunction": {
+      "observed": 14,
+      "expected": 41.263,
+      "oe": 0.3393,
+      "oeLower": 0.2241,
+      "oeUpper": 0.5304,
+      "loeuf": 0.5304,
+      "pli": 0.9404,
+      "loeufDecile": 2,
+      "loeufRank": 3708
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 2,
+     "meanGeneEffect": -0.0098,
+     "medianGeneEffect": -0.008,
+     "minGeneEffect": -0.609,
+     "topDependencies": [
+      {
+       "cellLineName": "SCC-3",
+       "depmapId": "ACH-001642",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.609,
+       "expression": 0.5215
+      },
+      {
+       "cellLineName": "OS457",
+       "depmapId": "ACH-002688",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.5774,
+       "expression": 2.4981
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "core": "biomedcore",
+ "query": "PTPN22 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_IDfynOSIPsWhUd7HdChqgusY2Th",
+    "pmid": "34089589",
+    "pmcid": null,
+    "doi": "10.1093/ecco-jcc/jjab098",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34089589/",
+    "title": "Loss of PTPN22 Promotes Intestinal Inflammation by Compromising Granulocyte-mediated Antibacterial Defence",
+    "abstract": "BACKGROUND AND AIMS: \nA single nucleotide polymorphism in protein tyrosine phosphatase non-receptor type 22 [PTPN22] has been associated with the onset of autoimmune disorders, but protects from Crohn's disease. PTPN22 deficiency in mice promotes intestinal inflammation by modulating lymphocyte function. However, the impact of myeloid PTPN22 in colitis development remains unclear. The aim of this study was to investigate the role of PTPN2 in the IL-10 and the T cell transfer colitis models.\nMETHODS: \nPTPN22-deficient mice were crossed with IL-10-/- and RAG2-/- mice. Nai\u0308ve T cells were injected in RAG-/- mice to induce T-cell transfer colitis. Spontaneous colitis in IL-10-/- mice was monitored for up to 200 days.\nRESULTS: \nHere, we demonstrate that PTPN22 in non-lymphoid immune cells is required to protect against T cell transfer-mediated and IL-10 knock-out colitis. Analysis of the intestinal immune landscape demonstrated a marked reduction of granulocyte influx into the inflamed colon in PTPN22-deficient mice. On a molecular level, granulocytes were not only reduced by numbers, but also revealed a defective function. In particular, granulocyte activation and granulocyte-mediated bacteria killing was impaired upon loss of PTPN22, resulting in elevated bacterial burden and translocation beyond the intestinal epithelial barrier in PTPN22-deficient mice. Consistently, antibiotic-induced depletion of bacteria reverted the increased colitis susceptibility in PTPN22-deficient mice, whereas granulocyte depletion induced acolitis phenotype in wild-type mice similar to that observed in PTPN22-deficient mice.\nCONCLUSIONS: \nIn conclusion, our data demonstrate that PTPN22 is essential for adequate granulocyte activation and antimicrobial defence to protect the inflamed intestine from bacterial invasion and exacerbated colitis.",
+    "authors": [
+     "Marianne R. Spalinger",
+     "Marlene Schwarzfischer",
+     "Anna Niechcial",
+     "Kirstin Atrott",
+     "Andrea Laimbacher",
+     "Claudia Gottier",
+     "Silvia Lang",
+     "Michael Scharl"
+    ],
+    "journal": "Journal of Crohn's & colitis",
+    "issn": "1873-9946",
+    "volumeIssue": "15(12)",
+    "language": "eng",
+    "publicationDate": "2021-12-18",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 8,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Crohn Disease",
+     "Disease Models, Animal",
+     "Female",
+     "Gastrointestinal Microbiome",
+     "Genetic Predisposition to Disease",
+     "Granulocytes",
+     "Inflammation",
+     "Mice",
+     "Mice, Knockout",
+     "Protein Tyrosine Phosphatase, Non-Receptor Type 22",
+     "Specific Pathogen-Free Organisms"
+    ],
+    "keywords": [
+     "IL-10",
+     "PTPN22",
+     "granulocytes",
+     "microbiota"
+    ],
+    "substances": [
+     "Protein Tyrosine Phosphatase, Non-Receptor Type 22"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_48k0fZ9VdskTYKLEo4cdBfKDeRw",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/ecco-jcc/jjx180.173",
+    "url": "https://doi.org/10.1093/ecco-jcc/jjx180.173",
+    "title": "P046 Presence of an autoimmunity-associated variant in PTPN22 promotes chronic colitis in a microbiota dependent manner",
+    "abstract": "The gut microbiota is an important factor for intestinal health, and intestinal inflammation is accompanied with profound changes in microbiota composition. A variant in the gene locus encoding protein tyrosine phosphatase non-receptor type 22 (PTPN22) is associated with enhanced susceptibility for autoimmune diseases, but negatively associates with inflammatory bowel disease (IBD). In previous work, we demonstrated that PTPN22 affects molecular pathways involved in IBD pathogenesis, but the role of PTPN22 in shaping the intestinal microbiota has not been addressed so far. Acute and chronic DSS colitis was induced in mice expressing the disease-associated PTPN22 variant (TG), PTPN22 deficient (KO) mice, or wild-type (WT) littermates. Stool samples were collected at day 8 (acute colitis), day 18 (recovery from the first DSS cycle) and day 76 (chronic colitis) and sequenced for the V4 hyper-variable region in the bacterial 16S DNA. During acute DSS treatment, TG mice were protected from colitis, while KO mice suffered from enhanced disease. During chronic DSS colitis, however, enhanced colitis was observed in TG mice from the second DSS cycle onwards, which persisted until the end of the experiment. Of interest, at day 7, DSS-induced dysbiosis was milder in TG mice than in WT or KO counterparts. However, at day 18 the microbiota normalised in WT and KO mice, while DSS-induced dysbiosis was still present in TG mice. To address the role of persistent dysbiosis in subsequent disease progression, cecum content from TG or WT mice after recovery from the first DSS cycle (day 18) was collected and transferred it into treatment-na\u00efve TG or WT mice. Of interest, transfer of cecum content from DSS-challenged TG mice promoted subsequent DSS-induced acute colitis, while transfer of cecum content from WT or na\u00efve TG mice had no effect. Furthermore, in TG mice, we observed an initially very high, but transient expression of the anti-microbial peptide Reg3g, which was drastically reduced upon recovery from the first DSS-cycle. On the other hand, KO mice showed delayed induction of anti-microbial peptides upon acute DSS treatment, but normal or even increased levels in following DSS cycles. The presence of beneficial bacteria such as Roseburia gradually decreased in TG mice, while it increased in WT and KO mice after the first DSS cycle. On the other hand, potential pathogenic bacteria, such as Helicobacter ssp increased in TG mice after recovery from the first cycle, while they decreased in KO mice. Taken together, our results indicate that The presence of the PTPN22 variant affects intestinal inflammation via modulating the host\u2019s response to the intestinal microbiota.",
+    "authors": [
+     "Marianne R. Spalinger",
+     "Marlene Schwarzfischer",
+     "Larissa Hering",
+     "Annelies Geirnaert",
+     "Claudia Gottier",
+     "Silvia Lang",
+     "Christophe Lacroix",
+     "Gerhard Rogler",
+     "Michael Scharl"
+    ],
+    "journal": "Journal of Crohn s and Colitis",
+    "issn": "1873-9946",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2018-01-16",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "PTPN22",
+     "Colitis",
+     "Inflammatory bowel disease",
+     "Dysbiosis",
+     "Immunology",
+     "Gut flora",
+     "Pathogenesis",
+     "Biology",
+     "Medicine",
+     "Internal medicine",
+     "Disease",
+     "Gene",
+     "Genotype",
+     "Single-nucleotide polymorphism",
+     "Genetics"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_9PEnZR142UO7X3GH4o4jcgZDu9L",
+    "pmid": "25581833",
+    "pmcid": "PMC4329025",
+    "doi": "10.1097/MIB.0000000000000297",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25581833/",
+    "title": "Role of protein tyrosine phosphatases in regulating the immune system: implications for chronic intestinal inflammation",
+    "abstract": "Current hypothesis suggests that genetic, immunological, and bacterial factors contribute essentially to the pathogenesis of inflammatory bowel disease. Variations within the gene loci encoding protein tyrosine phosphatases (PTPs) have been associated with the onset of inflammatory bowel disease. PTPs modulate the activity of their substrates by dephosphorylation of tyrosine residues and are critical for the regulation of fundamental cellular signaling processes. Evidence emerges that expression levels of PTPN2, PTPN11, and PTPN22 are altered in actively inflamed intestinal tissue. PTPN2 seems to be critical for protecting intestinal epithelial barrier function, regulating innate and adaptive immune responses and finally for maintaining intestinal homeostasis. These observations have been confirmed in PTPN2 knockout mice in vivo. Those animals are clearly more susceptible to intestinal and systemic inflammation and feature alterations in innate and adaptive immune responses. PTPN22 controls inflammatory signaling in lymphocytes and mononuclear cells resulting in aberrant cytokine secretion pattern and autophagosome formation. PTPN22 deficiency in vivo results in more severe colitis demonstrating the relevance of PTPN22 for intestinal homeostasis in vivo. Of note, loss of PTPN22 promotes mitogen-activated protein kinase-induced cytokine secretion but limits secretion of nuclear factor \u03baB-associated cytokines and autophagy in mononuclear cells. Loss of PTPN11 is also associated with increased colitis severity in vivo. In summary, dysfunction of those PTPs results in aberrant and uncontrolled immune responses that result in chronic inflammatory conditions. This way, it becomes more and more evident that dysfunction of PTPs displays an important factor in the pathogenesis of chronic intestinal inflammation, in particular inflammatory bowel disease.",
+    "authors": [
+     "Marianne R. Spalinger",
+     "Declan F. McCole",
+     "Gerhard Rogler",
+     "Michael Scharl"
+    ],
+    "journal": "Inflammatory bowel diseases",
+    "issn": "1078-0998",
+    "volumeIssue": "21(3)",
+    "language": "eng",
+    "publicationDate": "2015-03-01",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 40,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Chronic Disease",
+     "Humans",
+     "Immune System",
+     "Inflammation",
+     "Intestines",
+     "Mice",
+     "Protein Tyrosine Phosphatases"
+    ],
+    "keywords": [],
+    "substances": [
+     "Protein Tyrosine Phosphatases"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_L1z7eaeuOyg2Bdg6ERaupwLrK6j",
+    "pmid": "23913970",
+    "pmcid": null,
+    "doi": "10.4049/jimmunol.1203363",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23913970/",
+    "title": "PTPN22 modulates macrophage polarization and susceptibility to dextran sulfate sodium-induced colitis",
+    "abstract": "PTPN22, a protein tyrosine phosphatase expressed mainly in hematopoietic cells, has been linked to many autoimmune diseases. A C-to-T single nucleotide polymorphism (SNP) at position 1858 of human PTPN22 cDNA decreases the risk of Crohn's disease. However, the function of PTPN22 and the mechanism by which this SNP reduces the risk of Crohn's disease are poorly understood. We find that PTPN22 is expressed in macrophages. It suppresses M1 macrophage polarization and reciprocally promotes the expression of M2-associated genes. PTPN22-deficient mice develop severe colitis induced by dextran sulfate sodium, and their intestinal macrophages express higher levels of M1 genes but lower levels of M2-associated genes. Furthermore, the protective T allele of the C1858T SNP is associated with attenuated expression of inflammatory cytokines and a higher level of PTPN22 in human M1 macrophages. This T allele-associated aberrant expression of PTPN22 is partly attributed to an autoinhibition mechanism, in which PTPN22 suppresses its own expression in M1 but not M2 macrophages. Our data not only demonstrate a critical role of PTPN22 in regulating macrophage polarization but also provide a molecular explanation for the protective effect of the C1858T SNP in Crohn's disease. ",
+    "authors": [
+     "Hui\u2010Hsin Chang",
+     "Shi\u2010Chuen Miaw",
+     "William W. Tseng",
+     "Yi\u2010Wei Sun",
+     "Chih-Chun Liu",
+     "Hsiao\u2010Wei Tsao",
+     "I\u2010Cheng Ho"
+    ],
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "issn": "0022-1767",
+    "volumeIssue": "191(5)",
+    "language": "eng",
+    "publicationDate": "2013-08-02",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 72,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Blotting, Western",
+     "Cell Polarity",
+     "Colitis",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Genetic Predisposition to Disease",
+     "Humans",
+     "Macrophages",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Microscopy, Confocal",
+     "Polymorphism, Single Nucleotide",
+     "Protein Tyrosine Phosphatase, Non-Receptor Type 22",
+     "RNA, Small Interfering"
+    ],
+    "keywords": [],
+    "substances": [
+     "RNA, Small Interfering",
+     "Dextran Sulfate",
+     "PTPN22 protein, human",
+     "Protein Tyrosine Phosphatase, Non-Receptor Type 22"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

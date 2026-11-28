@@ -1,0 +1,134 @@
+{
+ "core": "genecore",
+ "query": "DENND1B",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_C6W8bIJqisKHFkNpfTS9tyVgxkE",
+    "ensemblGeneId": "ENSG00000213047",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28404",
+    "symbol": "DENND1B",
+    "name": "DENN domain containing 1B",
+    "synonyms": [
+     "MGC27044",
+     "FLJ20054",
+     "FAM31B",
+     "C1orf218",
+     "C1ORF18"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Clathrin (see MIM 118955)-mediated endocytosis is a major mechanism for internalization of proteins and lipids. Members of the connecdenn family, such as DENND1B, function as guanine nucleotide exchange factors (GEFs) for the early endosomal small GTPase RAB35 (MIM 604199) and bind to clathrin and clathrin adaptor protein-2 (AP2; see MIM 601024). Thus, connecdenns link RAB35 activation with the clathrin machinery (Marat and McPherson, 2010 [PubMed 20154091]).[supplied by OMIM, Nov 2010]",
+    "location": "1q31.3",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "163486",
+    "hgncId": "HGNC:28404",
+    "uniprotIds": [
+     "Q6P3S1"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "504",
+      "name": "DENN domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000620048.6",
+     "NM_001195215.2"
+    ],
+    "omimId": [
+     "613292"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 337,
+      "expected": 324.59,
+      "oe": 1.0382,
+      "oeLower": 0.9499,
+      "oeUpper": 1.1362,
+      "constraintZ": -0.411
+     },
+     "missense": {
+      "observed": 862,
+      "expected": 912.58,
+      "oe": 0.9446,
+      "oeLower": 0.8934,
+      "oeUpper": 0.9992,
+      "constraintZ": 0.7141
+     },
+     "lossOfFunction": {
+      "observed": 59,
+      "expected": 90.087,
+      "oe": 0.6549,
+      "oeLower": 0.5312,
+      "oeUpper": 0.8135,
+      "loeuf": 0.8135,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 7523
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 3,
+     "meanGeneEffect": 0.0031,
+     "medianGeneEffect": 0.003,
+     "minGeneEffect": -0.6756,
+     "topDependencies": [
+      {
+       "cellLineName": "CCLF_PEDS_0019_T",
+       "depmapId": "ACH-002433",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.6756,
+       "expression": 1.6903
+      },
+      {
+       "cellLineName": "OS457",
+       "depmapId": "ACH-002688",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.5814,
+       "expression": 2.1345
+      },
+      {
+       "cellLineName": "NRH-UPS1",
+       "depmapId": "ACH-003177",
+       "tissue": "external soft tissue zone",
+       "disease": "Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma",
+       "geneEffect": -0.5142,
+       "expression": 2.2102
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

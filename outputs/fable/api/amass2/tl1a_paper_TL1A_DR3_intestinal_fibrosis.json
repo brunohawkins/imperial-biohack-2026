@@ -1,0 +1,332 @@
+{
+ "core": "biomedcore",
+ "query": "TL1A DR3 intestinal fibrosis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_EfYxBvr9uiBIaXV6pbTk7SCN6PO",
+    "pmid": "30972074",
+    "pmcid": "PMC6445966",
+    "doi": "10.3389/fimmu.2019.00583",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30972074/",
+    "title": "TL1A (TNFSF15) and DR3 (TNFRSF25): A Co-stimulatory System of Cytokines With Diverse Functions in Gut Mucosal Immunity",
+    "abstract": "TL1A and its functional receptor DR3 are members of the TNF/TNFR superfamilies of proteins. Binding of APC-derived TL1A to lymphocytic DR3 provides co-stimulatory signals for activated lymphocytes. DR3 signaling affects the proliferative activity of and cytokine production by effector lymphocytes, but also critically influences the development and suppressive function of regulatory T-cells. DR3 was also found to be highly expressed by innate lymphoid cells (ILCS), which respond to stimulation by TL1A. Several recent studies with transgenic and knockout mice as well as neutralizing or agonistic antibodies for these two proteins, have clearly shown that TL1A/DR3 are important mediators of several chronic immunological disorders, including Inflammatory Bowel Disease (IBD). TL1A and DR3 are abundantly localized at inflamed intestinal areas of patients with IBD and mice with experimental ileitis or colitis and actively participate in the immunological pathways that underlie mucosal homeostasis and intestinal inflammation. DR3 signaling has demonstrated a dichotomous role in mucosal immunity. On the one hand, during acute mucosal injury it exerts protective functions by ameliorating the severity of acute inflammatory responses and facilitating tissue repair. On the other hand, it critically participates in the pro-inflammatory pathways that underlie chronic inflammatory responses, such as those that take place in IBD. These effects are mediated through modulation of the relative mucosal abundance and function of Th1, Th2, Th17, Th9, and Treg lymphocytes, but also of all types of ILCs. Recently, an important role was demonstrated for TL1A/DR3 as potential mediators of intestinal fibrosis that is associated with the presence of gut inflammation. These accumulating data have raised the possibility that TL1A/DR3 pathways may represent a valid therapeutic target for chronic immunological diseases. Nevertheless, applicability of such a therapeutic approach will greatly rely on the net result of TL1A/DR3 manipulation on the various cell populations that will be affected by this approach.",
+    "authors": [
+     "Vassilis Valatas",
+     "George Kolios",
+     "Giorgos Bamias"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "10",
+    "language": "eng",
+    "publicationDate": "2019-03-27",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 102,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Cytokines",
+     "Humans",
+     "Ileitis",
+     "Immunity, Innate",
+     "Immunity, Mucosal",
+     "Inflammatory Bowel Diseases",
+     "Intestinal Mucosa",
+     "Mice",
+     "Receptors, Tumor Necrosis Factor, Member 25",
+     "T-Lymphocytes, Helper-Inducer",
+     "T-Lymphocytes, Regulatory",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "keywords": [
+     "DR3",
+     "TL1A",
+     "co-stimulatory",
+     "inflammatory bowel disease",
+     "mucosal immunity"
+    ],
+    "substances": [
+     "Cytokines",
+     "Receptors, Tumor Necrosis Factor, Member 25",
+     "TNFRSF25 protein, human",
+     "TNFSF15 protein, human",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_5KyVcJtJHkJy76YBVInTqJvBvcf",
+    "pmid": "23638306",
+    "pmcid": "PMC3638202",
+    "doi": "10.1556/EuJMI.3.2013.1.2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23638306/",
+    "title": "SUSTAINED TL1A (TNFSF15) EXPRESSION ON BOTH LYMPHOID AND MYELOID CELLS LEADS TO MILD SPONTANEOUS INTESTINAL INFLAMMATION AND FIBROSIS",
+    "abstract": "TL1A is a member of the TNF superfamily, and its expression is increased in the mucosa of inflammatory bowel disease patients. Moreover, patients with certain TNFSF15 variants over-express TL1A and have a higher risk of developing strictures in the small intestine. Consistently, mice with sustained Tl1a expression in either lymphoid or myeloid cells develop spontaneous ileitis and increased intestinal collagen deposition. Transgenic (Tg) mice with constitutive Tl1a expression in both lymphoid and myeloid cells were generated to assess their in vivo consequence. Constitutive expression of Tl1a in both lymphoid and myeloid cells showed increased spontaneous ileitis and collagen deposition than WT mice. T cells with constitutive expression of Tl1a in both lymphoid and myeloid cells were found to have a more activated phenotype, increased gut homing marker CCR9 expression, and enhanced Th1 and Th17 cytokine activity than WT mice. Although no differences in T cell activation marker, Th1 or Th17 cytokine activity, ileitis, or collagen deposition were found between constitutive Tl1a expression in lymphoid only, myeloid only, or combined lymphoid and myeloid cells. Double hemizygous Tl1a-Tg mice appeared to have worsened ileitis and intestinal fibrosis. Our findings confirm that TL1A-DR3 interaction is involved in T cell-dependent ileitis and fibrosis.",
+    "authors": [
+     "Libo Zheng",
+     "Xiaolan Zhang",
+     "Jeremy Chen",
+     "Ryan Ichikawa",
+     "Kori Wallace",
+     "Charalabos Pothoulakis",
+     "Hon Wai Koon",
+     "Stephan R. Targan",
+     "David Q. Shih"
+    ],
+    "journal": "European journal of microbiology & immunology",
+    "issn": "2062-509X",
+    "volumeIssue": "3(1)",
+    "language": "eng",
+    "publicationDate": "2013-03-01",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-08-07",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 45,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "fibrosis",
+     "ileitis",
+     "mucosal inflammation",
+     "transgenic"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_3Qqa1Ot5ff1EyM6OWCAA5ojOfph",
+    "pmid": "42633936",
+    "pmcid": null,
+    "doi": "10.2739/kurumemedj.MS7312004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42633936/",
+    "title": "TL1A-DR3 Signaling in Inflammatory Bowel Disease: From Pathogenesis to Therapeutic Targeting",
+    "abstract": "TNF-like cytokine 1A (TL1A) and its receptor DR3 form a key regulatory axis within mucosal immunity, integrating signals that promote Th1/Th17 responses, modulate innate lymphoid cells, and influence epithelial repair. Beyond inflammation, TL1A directly activates intestinal fibroblasts and contributes to extracellular matrix deposition, positioning the TL1A-DR3 pathway as a central driver of both chronic inflammation and fibrosis in inflammatory bowel disease (IBD). Genetic variants in TNFSF15, which encodes TL1A, further support a causal role, linking increased TL1A expression with susceptibility to Crohn's disease, ulcerative colitis, and fibrostenotic complications. Recent clinical trials of TL1A-neutralizing antibodies, including afimkibart, tulisokibart, and duvakitug, have demonstrated encouraging efficacy and safety in moderate-to-severe IBD, with emerging biomarker strategies suggesting potential for personalized treatment. Collectively, current evidence highlights TL1A blockade as a promising dual-pathway therapeutic approach targeting inflammation and fibrotic remodeling, with ongoing studies expected to define its long-term impact on disease modification.",
+    "authors": [
+     "Kozo Tsuruta",
+     "Shinichiro Yoshioka",
+     "Hidetoshi Takedatsu"
+    ],
+    "journal": "The Kurume medical journal",
+    "issn": "0023-5679",
+    "volumeIssue": "73(1.2)",
+    "language": "eng",
+    "publicationDate": "2026-09-03",
+    "lastUpdateDate": "2026-11-14",
+    "createDate": "2026-08-25",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 0,
+    "meshTerms": [
+     "Humans",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "Inflammatory Bowel Diseases",
+     "Receptors, Tumor Necrosis Factor, Member 25",
+     "Signal Transduction",
+     "Animals"
+    ],
+    "keywords": [
+     "DR3 (TNFRSF25)",
+     "TL1A (TNFSF15)",
+     "fibrosis",
+     "inflammatory bowel disease",
+     "monoclonal antibody therapy"
+    ],
+    "substances": [
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "Receptors, Tumor Necrosis Factor, Member 25",
+     "TNFSF15 protein, human",
+     "TNFRSF25 protein, human"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Atjw50br0oUgvn9bAyq5kLZShk3",
+    "pmid": "33097818",
+    "pmcid": "PMC7584589",
+    "doi": "10.1038/s41598-020-75168-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33097818/",
+    "title": "Direct signaling of TL1A-DR3 on fibroblasts induces intestinal fibrosis in vivo",
+    "abstract": "Tumor necrosis factor-like cytokine 1A (TL1A, TNFSF15) is implicated in inflammatory bowel disease, modulating the location and severity of inflammation and fibrosis. TL1A expression is increased in inflamed mucosa and associated with fibrostenosing Crohn's disease. Tl1a-overexpression in mice causes spontaneous ileitis, and exacerbates induced proximal colitis and fibrosis. Intestinal fibroblasts express Death-receptor 3 (DR3; the only know receptor for TL1A) and stimulation with TL1A induces activation in vitro. However, the contribution of direct TL1A-DR3 activation on fibroblasts to fibrosis in vivo remains unknown. TL1A overexpressing nai\u0308ve T cells were transferred into Rag-/- , Rag-/- mice lacking DR3 in all cell types (Rag-/-Dr3-/-), or Rag-/- mice lacking DR3 only on fibroblasts (Rag-/-Dr3\u2206Col1a2) to induce colitis and fibrosis, assessed by clinical disease activity index, intestinal inflammation, and collagen deposition. Rag-/- mice developed overt colitis with intestinal fibrostenosis. In contrast, Rag-/-Dr3-/- demonstrated decreased inflammation and fibrosis. Despite similar clinical disease and inflammation as Rag-/-, Rag-/-Dr3\u2206Col1a2 exhibited reduced intestinal fibrosis and attenuated fibroblast activation and migration. RNA-Sequencing of TL1A-stimulated fibroblasts identified Rho signal transduction as a major pathway activated by TL1A and inhibition of this pathway modulated TL1A-mediated fibroblast functions. Thus, direct TL1A signaling on fibroblasts promotes intestinal fibrosis in vivo. These results provide novel insight into profibrotic pathways mediated by TL1A paralleling its pro-inflammatory effects.",
+    "authors": [
+     "Noam Jacob",
+     "Kotaro Kumagai",
+     "Jay P. Abraham",
+     "Yosuke Shimodaira",
+     "Yuefang Ye",
+     "Justin Luu",
+     "Anna Y. Blackwood",
+     "Sofi Castanon",
+     "Dalton T. Stamps",
+     "Lisa Thomas",
+     "Rivkah Gonsky",
+     "David Q. Shih",
+     "Kathrin S. Michelsen",
+     "Stephan R. Targan"
+    ],
+    "journal": "Scientific reports",
+    "issn": "2045-2322",
+    "volumeIssue": "10(1)",
+    "language": "eng",
+    "publicationDate": "2020-10-23",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 38,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Fibroblasts",
+     "Fibrosis",
+     "Intestinal Diseases",
+     "Mice",
+     "Mice, Transgenic",
+     "Receptors, Tumor Necrosis Factor, Member 25",
+     "Signal Transduction",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "keywords": [],
+    "substances": [
+     "Receptors, Tumor Necrosis Factor, Member 25",
+     "Tnfrsf25 protein, mouse",
+     "Tnfsf15 protein, mouse",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_RDRrJoLBAI5QPDyUSKzvFA8H79X",
+    "pmid": "38574740",
+    "pmcid": null,
+    "doi": "10.1016/j.medj.2024.03.010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38574740/",
+    "title": "TL1A inhibition for inflammatory bowel disease treatment: From inflammation to fibrosis",
+    "abstract": "The pivotal role of TL1A in modulating immune pathways crucial for inflammatory bowel disease (IBD) and intestinal fibrosis offers a promising therapeutic target. Phase 2 trials (TUSCANY and ARTEMIS-UC) evaluating an anti-TL1A antibody show progress in expanding IBD therapeutic options. First-in-human data reveal reduced expression of genes associated with extracellular matrix remodeling and fibrosis post-anti-TL1A treatment. Investigational drug TEV-48574, potentially exerting dual antifibrotic and anti-inflammatory effects, is undergoing a phase 2 basket study in both ulcerative colitis (UC) and Crohn disease (CD). Results are eagerly awaited, marking advancements in IBD therapeutics. This critical review comprehensively examines the existing literature, illuminating TL1A and the intricate role of DR3 in IBD, emphasizing the evolving therapeutic landscape and ongoing clinical trials, with potential implications for more effective IBD management.",
+    "authors": [
+     "Virginia Solitano",
+     "Vipul Jairath",
+     "Federica Ungaro",
+     "Laurent Peyrin\u2010Biroulet",
+     "Silvio Danese"
+    ],
+    "journal": "Med (New York, N.Y.)",
+    "issn": "2666-6340",
+    "volumeIssue": "5(5)",
+    "language": "eng",
+    "publicationDate": "2024-04-03",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-06-02",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 33,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Humans",
+     "Fibrosis",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "Inflammatory Bowel Diseases",
+     "Inflammation",
+     "Crohn Disease",
+     "Colitis, Ulcerative",
+     "Anti-Inflammatory Agents"
+    ],
+    "keywords": [
+     "DR3",
+     "PF-06480605",
+     "PRA023",
+     "TEV-48574",
+     "TL1A",
+     "TNF/TNFR superfamily",
+     "biomarker",
+     "chronic immunological diseases",
+     "gut inflammation",
+     "intestinal fibrosis",
+     "mucosal homeostasis"
+    ],
+    "substances": [
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "TNFSF15 protein, human",
+     "Anti-Inflammatory Agents"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Fb9lHrz6EhCtNrZuiSByjpJuvCj",
+    "pmid": "40507829",
+    "pmcid": "PMC12154025",
+    "doi": "10.3390/ijms26115017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40507829/",
+    "title": "TL1A as a Target in Inflammatory Bowel Disease: Exploring Mechanisms and Therapeutic Potential",
+    "abstract": "Inflammatory bowel diseases (IBD) are chronic disorders characterized by persistent inflammation of the gastrointestinal tract. Despite advances in treatment, a significant proportion of patients remain refractory to current therapies and develop complications, particularly fibrosis, leading to strictures and fistulae. Tumor necrosis factor-like ligand 1A (TL1A) has emerged as a promising new target for IBD treatment, due to its dual role in inflammatory and fibrotic pathways. TL1A, acting through its receptor death receptor 3 (DR3), orchestrates mucosal inflammation by enhancing T-cell activation and promoting pro-inflammatory mediator secretion. TL1A also drives intestinal fibrosis by activating fibroblasts and increasing collagen deposition. Clinical trials evaluating anti-TL1A monoclonal antibodies have shown encouraging efficacy and safety, with significant improvements in clinical remission rates, endoscopic healing, and histologic outcomes. Beyond IBD, TL1A overexpression has been implicated in other immune-mediated inflammatory diseases, highlighting its broader therapeutic potential. This review explores TL1A's role in IBD pathogenesis, the latest clinical trial data, and its involvement in extraintestinal inflammatory disorders, underscoring its potential as a novel precision-medicine target across multiple diseases.",
+    "authors": [
+     "Enrico Tettoni",
+     "Roberto Gabbiadini",
+     "Arianna Dal Buono",
+     "Giuseppe Privitera",
+     "Vincenzo Vadal\u00e0",
+     "Giulia Migliorisi",
+     "Peter Bertoli",
+     "Alessandro Quadarella",
+     "Cristina Bezzio",
+     "Alessandro Armuzzi"
+    ],
+    "journal": "International journal of molecular sciences",
+    "issn": "1422-0067",
+    "volumeIssue": "26(11)",
+    "language": "eng",
+    "publicationDate": "2025-05-23",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 9,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "Inflammatory Bowel Diseases",
+     "Animals",
+     "Antibodies, Monoclonal"
+    ],
+    "keywords": [
+     "Crohn\u2019s disease",
+     "fibrosis",
+     "inflammation",
+     "new target",
+     "ulcerative colitis"
+    ],
+    "substances": [
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "TNFSF15 protein, human",
+     "Antibodies, Monoclonal"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "core": "genecore",
+ "query": "FOXO1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_DDe7afkkOxdNhgWLGh4nAmvRvVi",
+    "ensemblGeneId": "ENSG00000150907",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3819",
+    "symbol": "FOXO1",
+    "name": "forkhead box O1",
+    "synonyms": [
+     "FKH1",
+     "FKHR",
+     "FOXO1A"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene belongs to the forkhead family of transcription factors which are characterized by a distinct forkhead domain.  The specific function of this gene has not yet been determined; however, it may play a role in myogenic growth and differentiation. Translocation of this gene with PAX3 has been associated with alveolar rhabdomyosarcoma. [provided by RefSeq, Jul 2008]",
+    "location": "13q14.11",
+    "chromosome": "13",
+    "strand": "-",
+    "entrezGeneId": "2308",
+    "hgncId": "HGNC:3819",
+    "uniprotIds": [
+     "Q12778"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "508",
+      "name": "Forkhead boxes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000379561.6",
+     "NM_002015.4"
+    ],
+    "omimId": [
+     "136533"
+    ],
+    "orphanet": "121908",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of transcription factor activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HepG2",
+       "HepaRG"
+      ],
+      "sources": [
+       {
+        "name": "ATG_FoxO_CIS_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "LTEA_HepaRG_FOXO1_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "LTEA_HepaRG_FOXO1_up",
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Transcription factor"
+     ],
+     "leafChemblClassId": 12
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 380,
+      "expected": 362.71,
+      "oe": 1.0477,
+      "oeLower": 0.9635,
+      "oeUpper": 1.1405,
+      "constraintZ": -0.5418
+     },
+     "missense": {
+      "observed": 737,
+      "expected": 888.76,
+      "oe": 0.8292,
+      "oeLower": 0.7807,
+      "oeUpper": 0.8813,
+      "constraintZ": 2.171
+     },
+     "lossOfFunction": {
+      "observed": 6,
+      "expected": 44.147,
+      "oe": 0.1359,
+      "oeLower": 0.0744,
+      "oeUpper": 0.2682,
+      "loeuf": 0.2682,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 954
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 37,
+     "meanGeneEffect": -0.1079,
+     "medianGeneEffect": -0.0932,
+     "minGeneEffect": -1.9146,
+     "topDependencies": [
+      {
+       "cellLineName": "SU-DHL-8",
+       "depmapId": "ACH-000656",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.9146,
+       "expression": 4.2531
+      },
+      {
+       "cellLineName": "JM1",
+       "depmapId": "ACH-000151",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -1.2283,
+       "expression": 4.4174
+      },
+      {
+       "cellLineName": "TANOUE",
+       "depmapId": "ACH-001669",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -1.2055,
+       "expression": 4.935
+      },
+      {
+       "cellLineName": "OCI-LY18",
+       "depmapId": "ACH-001616",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.1241,
+       "expression": 4.8431
+      },
+      {
+       "cellLineName": "OCI-LY-19",
+       "depmapId": "ACH-000124",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9349,
+       "expression": 4.5165
+      },
+      {
+       "cellLineName": "RhJT",
+       "depmapId": "ACH-001745",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdomyosarcoma",
+       "geneEffect": -0.9216,
+       "expression": 4.4158
+      },
+      {
+       "cellLineName": "RhJT",
+       "depmapId": "ACH-001745",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdomyosarcoma",
+       "geneEffect": -0.9216,
+       "expression": 4.6708
+      },
+      {
+       "cellLineName": "ROS-50",
+       "depmapId": "ACH-001639",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.917,
+       "expression": null
+      },
+      {
+       "cellLineName": "WILL-1",
+       "depmapId": "ACH-002678",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.8975,
+       "expression": 4.7721
+      },
+      {
+       "cellLineName": "ST486",
+       "depmapId": "ACH-000567",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.8451,
+       "expression": 3.8982
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

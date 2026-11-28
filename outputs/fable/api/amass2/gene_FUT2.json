@@ -1,0 +1,215 @@
+{
+ "core": "genecore",
+ "query": "FUT2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_T0geKsbRXgdG20SWWUAKtjd0juP",
+    "ensemblGeneId": "ENSG00000176920",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4013",
+    "symbol": "FUT2",
+    "name": "fucosyltransferase 2 (H blood group)",
+    "synonyms": [
+     "sej",
+     "Se2",
+     "SEC2",
+     "SE",
+     "Se",
+     "B12QTL1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene is one of two encoding the galactoside 2-L-fucosyltransferase enzyme. The encoded protein is important for the final step in the soluble ABO blood group antigen synthesis pathway. It is also involved in cell-cell interaction, cell surface expression, and cell proliferation. Mutations in this gene are a cause of the H-Bombay blood group where red blood cells lack the H antigen. [provided by RefSeq, May 2022]",
+    "location": "19q13.33",
+    "chromosome": "19",
+    "strand": "+",
+    "entrezGeneId": "2524",
+    "hgncId": "HGNC:4013",
+    "uniprotIds": [
+     "Q10981"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "434",
+      "name": "Fucosyltransferases"
+     },
+     {
+      "id": "454",
+      "name": "Blood group antigens"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000425340.3",
+     "NM_000511.6"
+    ],
+    "omimId": [
+     "182100"
+    ],
+    "orphanet": "470356",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "alcoholism",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000176920",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "ethanol induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Transferase"
+     ],
+     "leafChemblClassId": 643
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 182,
+      "expected": 193.11,
+      "oe": 0.9424,
+      "oeLower": 0.8354,
+      "oeUpper": 1.0657,
+      "constraintZ": 0.4772
+     },
+     "missense": {
+      "observed": 419,
+      "expected": 465.83,
+      "oe": 0.8995,
+      "oeLower": 0.8305,
+      "oeUpper": 0.9752,
+      "constraintZ": 0.9253
+     },
+     "lossOfFunction": {
+      "observed": null,
+      "expected": null,
+      "oe": null,
+      "oeLower": null,
+      "oeUpper": null,
+      "loeuf": null,
+      "pli": null,
+      "loeufDecile": null,
+      "loeufRank": null
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 25,
+     "meanGeneEffect": -0.1519,
+     "medianGeneEffect": -0.1455,
+     "minGeneEffect": -0.9329,
+     "topDependencies": [
+      {
+       "cellLineName": "CHLA-15",
+       "depmapId": "ACH-001300",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.9329,
+       "expression": 0.432
+      },
+      {
+       "cellLineName": "NB-4",
+       "depmapId": "ACH-000294",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.7752,
+       "expression": 0.5667
+      },
+      {
+       "cellLineName": "HCC202",
+       "depmapId": "ACH-000725",
+       "tissue": "breast",
+       "disease": "Breast Ductal Carcinoma In Situ",
+       "geneEffect": -0.6632,
+       "expression": 1.0519
+      },
+      {
+       "cellLineName": "UOK101",
+       "depmapId": "ACH-000262",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.6238,
+       "expression": 0.7024
+      },
+      {
+       "cellLineName": "OVTOKO",
+       "depmapId": "ACH-000663",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.6096,
+       "expression": 0.0687
+      },
+      {
+       "cellLineName": "ROS-50",
+       "depmapId": "ACH-001639",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6031,
+       "expression": null
+      },
+      {
+       "cellLineName": "OVMANA",
+       "depmapId": "ACH-000646",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5828,
+       "expression": 1.1428
+      },
+      {
+       "cellLineName": "BICR 16",
+       "depmapId": "ACH-000503",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.5781,
+       "expression": 1.5065
+      },
+      {
+       "cellLineName": "LN-340",
+       "depmapId": "ACH-000634",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.5675,
+       "expression": 1.0328
+      },
+      {
+       "cellLineName": "Panc 05.04",
+       "depmapId": "ACH-000093",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.5599,
+       "expression": 3.6636
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

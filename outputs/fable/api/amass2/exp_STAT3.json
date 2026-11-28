@@ -1,0 +1,219 @@
+{
+ "core": "biomedcore",
+ "query": "STAT3 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_9EBabeK9M0rI2h71BzX58023Zqz",
+    "pmid": "23429443",
+    "pmcid": "PMC4330009",
+    "doi": "10.1097/MIB.0b013e31828028ad",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23429443/",
+    "title": "Deletion of intestinal epithelial cell STAT3 promotes T-lymphocyte STAT3 activation and chronic colitis following acute dextran sodium sulfate injury in mice",
+    "abstract": "BACKGROUND: \nIntestinal epithelial cell (IEC) STAT3 is required for wound healing following acute dextran sodium sulfate (DSS) injury. We hypothesized that loss of IEC STAT3 would promote the development of chronic colitis following acute DSS injury.\nMETHODS: \nColitis was induced in IEC-specific STAT3-deficient mice (STAT3)[INCREMENT]IEC and littermate controls (STAT3 Flx/Flx) with 4% DSS for 7 days, followed by water consumption for 21 days. Epithelial and immune mediators and severity of colitis were determined.\nRESULTS: \nSurvival, colon length, and histologic injury were significantly worse at day 28 in STAT3[INCREMENT]IEC mice. IEC proliferation and apoptosis did not vary by genotype at day 14 or day 28. The colonic lamina propria frequency of pSTAT3* cells was increased at day 28 and correlated with histologic injury in STAT3 [INCREMENT]IEC mice. The frequency of colonic F480* pSTAT3* macrophages and CD3* pSTAT3* T lymphocytes were increased in STAT3[INCREMENT]IEC mice as compared with STAT3 Flx/Flx controls. In STAT3[INCREMENT]IEC mice, colonic expression of STAT3 target genes Reg3\u03b2 and Reg3\u03b3, which mediate epithelial restitution, were significantly decreased, whereas expression of interleukin (IL)-17a, IFN\u03b3, CXCL2, CXCL10, and CCL2 were significantly increased and correlated with the increase in histologic severity at day 28(P < 0.05). IL-17a expression also correlated with the increased lamina propria frequency of CD3* pSTAT3* T lymphocytes.\nCONCLUSIONS: \nLoss of intestinal epithelial STAT3 leads to more severe chronic inflammation following acute injury, which is not accounted for by a sustained defect in epithelial proliferation or apoptosis 7 or 21 days after 1 cycle of DSS but rather defective REG3 expression and expansion of pSTAT3* lymphocytes and IL-17A expression.",
+    "authors": [
+     "Tara Willson",
+     "Ingrid Jurickova",
+     "Margaret H. Collins",
+     "Lee A. Denson"
+    ],
+    "journal": "Inflammatory bowel diseases",
+    "issn": "1078-0998",
+    "volumeIssue": "19(3)",
+    "language": "eng",
+    "publicationDate": "2013-03-01",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 63,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Acute Disease",
+     "Animals",
+     "Biomarkers",
+     "Chronic Disease",
+     "Colitis",
+     "Cytokines",
+     "Dextran Sulfate",
+     "Fluorescent Antibody Technique",
+     "Immunohistochemistry",
+     "Interleukin-17",
+     "Intestinal Mucosa",
+     "Macrophages",
+     "Mice",
+     "Mice, Knockout",
+     "Pancreatitis-Associated Proteins",
+     "Proteins",
+     "Real-Time Polymerase Chain Reaction",
+     "Reverse Transcriptase Polymerase Chain Reaction",
+     "STAT3 Transcription Factor",
+     "Severity of Illness Index",
+     "T-Lymphocytes"
+    ],
+    "keywords": [],
+    "substances": [
+     "Biomarkers",
+     "Cytokines",
+     "Il17a protein, mouse",
+     "Interleukin-17",
+     "Pancreatitis-Associated Proteins",
+     "Proteins",
+     "Reg3b protein, mouse",
+     "Reg3g protein, mouse",
+     "STAT3 Transcription Factor",
+     "Stat3 protein, mouse",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_GYkMay8XIwx5XoqUiMxYWdOY4wd",
+    "pmid": "17233738",
+    "pmcid": "PMC2265865",
+    "doi": "10.1111/j.1365-2567.2006.02473.x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17233738/",
+    "title": "Essential crosstalk between myeloid and lymphoid cells for development of chronic colitis in myeloid-specific signal transducer and activator of transcription 3-deficient mice",
+    "abstract": "Dysregulated cytokine responsiveness by myeloid cells can be a trigger for the development of chronic inflammation as well as inflammatory bowel disease. Thus, mice with a myeloid-specific defect in signal transducer and activator of transcription (Stat) 3 develop spontaneous colitis secondary to the inability of myeloid cells to respond to the immunosuppressive cytokine interleukin-10. We now examined whether the inflammation caused by Stat3-deficient macrophages is cell autonomous or dependent on their interaction with lymphocytes. For this purpose, myeloid-specific Stat3-deficient mice (LysMcre/Stat3(flox) mice) were intercrossed with RAG-1 knockout mice to generate LysMcre/Stat3(flox) RAG(-/-) mice. In these mutants and LysMcre/Stat3(flox) littermate control mice we determined the onset and severity of spontaneous chronic enterocolitis, and the reaction to dextran sodium sulphate (DSS)-induced epithelial damage, as well as to lipopolysaccharide (LPS) challenge. In contrast to LysMcre/Stat3(flox) mice, LysMcre/Stat3(flox) RAG(-/-) animals are protected from chronic enterocolitis. Although they respond to oral dextran sulphate with acute colitis symptoms, the inflammation heals similarly to wild type mice whereas LysMcre/Stat3(flox) mice exhibit continued colitis pathology. In addition, the hyperreactivity of LysMcre/Stat3(flox) mice to LPS-challenge in vivo was less severe in the absence of lymphocytes. Despite clear differences in the strength of inflammatory responses, macrophages of both LysMcre/Stat3(flox) mice and LysMcre/Stat3(flox) RAG(-/-) animals exhibited increased costimulatory capacity. In conclusion, our findings demonstrate that Stat3-deficient myeloid cells alone are not capable of inducing the severe pathology seen in LysMcre/Stat3(flox) mice. Yet when these cells can interact with lymphocytes their increased costimulatory potential will trigger an overshooting inflammatory response.",
+    "authors": [
+     "Wolfgang Reindl",
+     "Susanne Wei\u00df",
+     "Hans\u2010Anton Lehr",
+     "Irmgard F\u00f6rster"
+    ],
+    "journal": "Immunology",
+    "issn": "0019-2805",
+    "volumeIssue": "120(1)",
+    "language": "eng",
+    "publicationDate": "2007-01-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 31,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Acute Disease",
+     "Animals",
+     "B7-2 Antigen",
+     "CD4-Positive T-Lymphocytes",
+     "Cell Communication",
+     "Chronic Disease",
+     "Cytokines",
+     "Dextran Sulfate",
+     "Enterocolitis",
+     "Homeodomain Proteins",
+     "Lipopolysaccharides",
+     "Lymphocytes",
+     "Macrophages",
+     "Mice",
+     "Mice, Knockout",
+     "STAT3 Transcription Factor",
+     "Weight Gain"
+    ],
+    "keywords": [],
+    "substances": [
+     "B7-2 Antigen",
+     "Cytokines",
+     "Homeodomain Proteins",
+     "Lipopolysaccharides",
+     "STAT3 Transcription Factor",
+     "RAG-1 protein",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_U1QCYhLkVoEw3eP1VWNZmz2L9ou",
+    "pmid": "30181918",
+    "pmcid": "PMC6117516",
+    "doi": "10.4110/in.2018.18.e30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30181918/",
+    "title": "T Cell-Specific Knockout of STAT3 Ameliorates Dextran Sulfate Sodium-Induced Colitis by Reducing the Inflammatory Response",
+    "abstract": "Signal transducer and activator of transcription 3 (STAT3) has a crucial role in various autoimmune disorders including, inflammatory bowel disease (IBD). Our previous study demonstrated that STAT3 activation by IL-6 in colonic epithelial cells exacerbates experimental ulcerative colitis. Activated T lymphocytes are also found in ulcerative colitis patients with intestinal inflammation, but the role of STAT3 in T cells remains elusive. To determine the STAT3 function of T cells in intestinal inflammation, we generated T cell-specific STAT3 knockout (KO) mice and used dextran sulfate sodium (DSS) to induce colitis. In this study, we demonstrated that T cell-specific STAT3 deletion alleviated DSS-induced colitis in mice, resulting in reduced histological scores and myeloperoxidase (MPO) activity. Importantly, the population of T cells in the spleen and lymph nodes was significantly decreased in the control and DSS-induced groups of STAT3 KO mice. In addition, STAT3 deficiency in T cells markedly reduced the production of interferon (IFN)-\u03b3, IL-6, and IL-17A, whereas IL-10 secretion was increased. Collectively, the results suggest that STAT3 in T cells may be a therapeutic target in ulcerative colitis by balancing the immune response through T cell homeostasis.",
+    "authors": [
+     "Sun\u2010Ho Kwon",
+     "Eun-Bi Seo",
+     "Song Hee Lee",
+     "Chung\u2010Hyun Cho",
+     "Sung Joon Kim",
+     "Sang Jeong Kim",
+     "Hang\u2010Rae Kim",
+     "Sang\u2010Kyu Ye"
+    ],
+    "journal": "Immune network",
+    "issn": "1598-2629",
+    "volumeIssue": "18(4)",
+    "language": "eng",
+    "publicationDate": "2018-08-21",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 29,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "Cytokines",
+     "DSS-induced colitis",
+     "Homeostasis",
+     "STAT3 transcription factor",
+     "T lymphocytes"
+    ],
+    "substances": [],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_BOzIGauKtIPXt6i0IoNuSU7Y0sE",
+    "pmid": "37296943",
+    "pmcid": "PMC10251885",
+    "doi": "10.3390/cancers15112977",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37296943/",
+    "title": "Therapeutic Potential of a Small-Molecule STAT3 Inhibitor in a Mouse Model of Colitis",
+    "abstract": "BACKGROUND AND AIMS: \nInflammatory bowel disease (IBD) predisposes to colorectal cancer (CRC). In the current studies, we used the dextran sodium sulfate (DSS) murine model of colitis, which is widely used in preclinical studies, to determine the contribution of STAT3 to IBD. STAT3 has two isoforms: (STAT3 \u03b1; which has pro-inflammatory and anti-apoptotic functions, and STAT3\u03b2; which attenuates the effects of STAT3\u03b1). In the current study, we determined the contribution of STAT3 to IBD across all tissues by examining DSS-induced colitis in mice that express only STAT3\u03b1 and in mice treated with TTI-101, a direct small-molecule inhibitor of both isoforms of STAT3.\nMETHODS: \nWe examined mortality, weight loss, rectal bleeding, diarrhea, colon shortening, apoptosis of colonic CD4+ T-cells, and colon infiltration with IL-17-producing cells following 7-day administration of DSS (5%) to transgenic STAT3\u03b1 knock-in (STAT3\u03b2-deficient; \u0394\u03b2\u0394\u03b2) mice and wild-type (WT) littermate cage control mice. We also examined the effect of TTI-101 on these endpoints in DSS-induced colitis in WT mice.\nRESULTS: \nEach of the clinical manifestations of DSS-induced colitis examined was exacerbated in \u0394\u03b2\u0394\u03b2 transgenic versus cage-control WT mice. Importantly, TTI-101 treatment of DSS-administered WT mice led to complete attenuation of each of the clinical manifestations and also led to increased apoptosis of colonic CD4+ T cells, reduced colon infiltration with IL-17-producing cells, and down-modulation of colon mRNA levels of STAT3-upregulated genes involved in inflammation, apoptosis resistance, and colorectal cancer metastases.\nCONCLUSIONS: \nThus, small-molecule targeting of STAT3 may be of benefit in treating IBD and preventing IBD-associated colorectal cancer.",
+    "authors": [
+     "Prema Robinson",
+     "Kelsey Montoya",
+     "Emily Magness",
+     "Emma Rodriguez",
+     "Viviana Villalobos",
+     "Nikita Engineer",
+     "Yang Peng",
+     "Uddalak Bharadwaj",
+     "Thomas Kris Eckols",
+     "David John Tweardy"
+    ],
+    "journal": "Cancers",
+    "issn": "2072-6694",
+    "volumeIssue": "15(11)",
+    "language": "eng",
+    "publicationDate": "2023-05-30",
+    "lastUpdateDate": "2026-11-28",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 18,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "STAT3",
+     "inflammatory bowel disease",
+     "small molecule targeting",
+     "ulcerative colitis"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

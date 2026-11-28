@@ -1,0 +1,357 @@
+{
+ "core": "biomedcore",
+ "query": "TNFSF15 Crohn's disease genetic association",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_YoeEGzl8D76ZOZnILgqc88pIROW",
+    "pmid": "18338776",
+    "pmcid": null,
+    "doi": "10.1002/ibd.20399",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18338776/",
+    "title": "Contribution of TNFSF15 gene variants to Crohn's disease susceptibility confirmed in UK population",
+    "abstract": "BACKGROUND: \nIdentification of Crohn's disease (CD)-associated genetic variants is key to understanding pathogenic pathways underlying disease susceptibility. Recent reports of an association between TNFSF15 variants and CD have been modestly replicated in European populations, suggesting heterogeneity at this locus with stronger CD association in Japanese than European populations.\nMETHODS: \nWe investigated the association between variants in TNFSF15 and CD in 756 CD patients and 636 controls. Disease subphenotype associations were also investigated.\nRESULTS: \nTNFSF15 single nucleotide polymorphism (SNP) variants were associated with CD in our panel with peak odds ratio (OR) 1.2 (95% confidence interval [CI] 1.01-1.41) P = 0.033. The presence of a risk haplotype was replicated for the first time in a European population (frequency 67% in cases and 61% in controls) OR = 1.44 (95% CI 1.23-1.68) P = 0.00012. This result mirrors the UK panel in the index study (Yamazaki et al [2005] Hum Mol Genet 14:3499-3506) but is less significant than that reported in Japanese populations. There was no evidence of association with any individual CD subphenotype.\nCONCLUSIONS: \nVariants in TNFSF15 contribute to overall CD susceptibility in European populations, although to a lesser extent than that seen in the Japanese. Further studies to define the precise disease-causing variants as well as targeted functional studies are now required in human CD as TNFSF15 is a potential target for biological therapies.",
+    "authors": [
+     "Mark Tremelling",
+     "Carlo Berzuini",
+     "Dunecan Massey",
+     "Francesca Bredin",
+     "C.J. Price",
+     "Claire Dawson",
+     "Sheila Bingham",
+     "Miles Parkes"
+    ],
+    "journal": "Inflammatory bowel diseases",
+    "issn": "1078-0998",
+    "volumeIssue": "14(6)",
+    "language": "eng",
+    "publicationDate": "2008-06-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 74,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adult",
+     "Crohn Disease",
+     "Disease Susceptibility",
+     "Female",
+     "Genetic Variation",
+     "Genotype",
+     "Haplotypes",
+     "Humans",
+     "Japan",
+     "Male",
+     "Polymorphism, Single Nucleotide",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "United Kingdom"
+    ],
+    "keywords": [],
+    "substances": [
+     "TNFSF15 protein, human",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_87sFjbejbtq4eLLddZsURwrdthg",
+    "pmid": "25501099",
+    "pmcid": "PMC4264777",
+    "doi": "10.1371/journal.pone.0114665",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25501099/",
+    "title": "Protective association of tumor necrosis factor superfamily 15 (TNFSF15) polymorphic haplotype with Ulcerative Colitis and Crohn's disease in an Indian population",
+    "abstract": "BACKGROUND: \nTumor necrosis factor superfamily (TNFSF) proteins are involved in the genesis of inflammatory bowel disease (IBD). We examined the association of seven single nucleotide polymorphisms (SNP) in the TNFSF15 gene with Crohn's disease (CD) and ulcerative colitis (UC) in the Indian population.\nMETHODS: \nSeven SNPs in the TNFSF15 gene (rs10114470, rs3810936, rs6478108, rs4263839, rs6478109, rs7848647 and rs7869487) were genotyped in 309 CD patients, 330 UC patients and 437 healthy controls using the Sequenom iPLEX MassArray platform. Disease associations were evaluated for allelotypes and for genotypes.\nRESULTS: \nThe minor T alleles and the TT genotypes of rs10114470 and rs3810936 were significantly protectively associated with both CD and UC. The CC genotype of rs6478108, AA genotype of rs4263839, the AA genotype of rs6478109, the TT genotype of rs7848647 and the CC genotype of rs7869487 were all protectively associated with CD but not with UC. Two haplotype blocks could be discerned, one where SNPs rs10114470 and rs3810936 were in tight LD (D' = 0.8) and the other where rs6478108, rs4263839, rs6478109, rs7848647 and rs7869487 were in tight LD (D' 0.92-1.00). The second block of haplotypes were not associated with CD or with UC. The first block of haplotypes was very significantly associated with both CD and UC.\nCONCLUSIONS: \nStrong associations exist between TNFSF15 gene polymorphisms and IBD (both CD and UC) in the Indian population.",
+    "authors": [
+     "Kirankumar Baskaran",
+     "Srinivasan Pugazhendhi",
+     "Banumathi Ramakrishna"
+    ],
+    "journal": "PloS one",
+    "issn": "1932-6203",
+    "volumeIssue": "9(12)",
+    "language": "eng",
+    "publicationDate": "2014-12-12",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 38,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adolescent",
+     "Adult",
+     "Aged",
+     "Case-Control Studies",
+     "Child",
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Female",
+     "Genetic Predisposition to Disease",
+     "Haplotypes",
+     "Humans",
+     "India",
+     "Male",
+     "Middle Aged",
+     "Polymorphism, Single Nucleotide",
+     "Protective Factors",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "White People",
+     "Young Adult"
+    ],
+    "keywords": [],
+    "substances": [
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_C1Kv8DrWCTswMSntS29d0Hewk5F",
+    "pmid": "25998826",
+    "pmcid": null,
+    "doi": "10.1111/ped.12686",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25998826/",
+    "title": "Association of TNFSF15 polymorphisms in Korean children with Crohn's disease",
+    "abstract": "BACKGROUND: \nGenome-wide association studies have identified tumor necrosis factor superfamily member 15 (TNFSF15) as a Crohn's disease (CD)-related gene. The aim of this study was to evaluate the association between five TNFSF15 polymorphisms and CD in Korean children and analyze their genotypes in relation to phenotype.\nMETHODS: \nFive single-nucleotide polymorphisms of TNFSF15 (rs3810936, rs6478108, rs6478109, rs7848647, rs7865494) were genotyped in 108 CD patients and in 599 healthy controls. Risk allele, genotype, and haplotype were analyzed in CD patients and controls, and genotype-phenotype relationships were studied.\nRESULTS: \nThere were significant associations of rs3810936, rs6478108, rs6478109, rs7848647 with CD in Korean pediatric patients (P = 6.5\u00d710(-8), P = 1.3\u00d710(-8), P = 3.7\u00d710(-8), P = 2.9\u00d710(-8), respectively). The adjusted OR (aOR) for the homozygous risk allele genotype was significantly higher than that for the homozygous genotype for the opposite allele: rs3810936, aOR, 5.36 (95%CI: 2.61-10.98, P = 4.6\u00d710(-6)); rs6478108, aOR, 6.62 (95%CI: 3.03-14.46, P = 2.2\u00d710(-6)); rs6478109, aOR, 6.24 (95%CI: 2.85-13.66, P = 4.6\u00d710(-6)); rs7848647, aOR, 6.32 (95%CI: 2.89-13.81, P = 3.8\u00d710(-6)). The risk allele of rs3810936 was associated with later symptom onset, later diagnosis, and the presence of perianal lesion (P = 0.013, P = 0.016 and P = 0.029).\nCONCLUSION: \nThere was a significant association of TNFSF15 with pediatric CD in Korean patients.",
+    "authors": [
+     "Yeoun Joo Lee",
+     "Kyung Mo Kim",
+     "Joo Young Jang",
+     "Kyuyoung Song"
+    ],
+    "journal": "Pediatrics international : official journal of the Japan Pediatric Society",
+    "issn": "1328-8067",
+    "volumeIssue": "57(6)",
+    "language": "eng",
+    "publicationDate": "2015-09-10",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Multicenter Study",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 15,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adolescent",
+     "Alleles",
+     "Child",
+     "Child, Preschool",
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "DNA",
+     "Female",
+     "Follow-Up Studies",
+     "Genetic Predisposition to Disease",
+     "Genome-Wide Association Study",
+     "Genotype",
+     "Humans",
+     "Incidence",
+     "Infant",
+     "Male",
+     "Phenotype",
+     "Polymorphism, Single Nucleotide",
+     "Republic of Korea",
+     "Retrospective Studies",
+     "Time Factors",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "keywords": [
+     "Crohn's disease",
+     "Korea",
+     "TNFSF15",
+     "child"
+    ],
+    "substances": [
+     "TNFSF15 protein, human",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "DNA"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_IIwCQroxyADV8X7WcMkV80zdVvR",
+    "pmid": "18422820",
+    "pmcid": null,
+    "doi": "10.1111/j.1572-0241.2007.01752.x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18422820/",
+    "title": "Association of TNFSF15 with Crohn's disease in Koreans",
+    "abstract": "OBJECTIVES: \nA recent genomewide association study from a Japanese population identified tumor necrosis factor superfamily member 15 (TNFSF15) as an inflammatory bowel disease gene. Previous studies have shown that expression of TNFSF15 was upregulated in macrophages and lymphocytes of the intestinal lamina propria of Crohn's disease (CD) patients. Here, we have tested four single nucleotide polymorphisms (SNPs) of TNFSF15 in Korean patients to determine whether the gene is associated with susceptibility to CD in a closely related population.\nMETHODS: \nFour SNPs across TNFSF15 were genotyped in 380 patients with CD and 380 healthy controls.\nRESULTS: \nCarriers of three polymorphisms, including rs3810936, rs6478108, and rs7848647, showed statistically significant association with CD (adjusted OR [aOR] 2.81, 95% confidence interval [CI] 1.94-4.07, P= 4.4 x 10(-8); aOR 3.49, 95% CI 2.42-5.04, P= 2.7 x 10(-11); and aOR 3.49, 95% CI 2.42-5.03, P= 2.2 x 10(-11), respectively). Following haplotype analysis, homozygotes carrying two copies of the haplotype consisting of the risk alleles of those three SNPs showed statistically significant association with CD (aOR 5.39, 95% CI 3.19-9.10, P= 3.07 x 10(-10)).\nCONCLUSIONS: \nOur data support the hypothesis that the TNFSF15 genotypes play an important role in the pathogenesis of CD in Koreans.",
+    "authors": [
+     "Suk\u2010Kyun Yang",
+     "Ji-Young Lim",
+     "Hye\u2010Sook Chang",
+     "Inchul Lee",
+     "Yuqing Li",
+     "Jianjun Liu",
+     "Kyuyoung Song"
+    ],
+    "journal": "The American journal of gastroenterology",
+    "issn": "0002-9270",
+    "volumeIssue": "103(6)",
+    "language": "eng",
+    "publicationDate": "2008-04-16",
+    "lastUpdateDate": "2026-03-11",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 86,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adult",
+     "Asian People",
+     "Case-Control Studies",
+     "Cohort Studies",
+     "Crohn Disease",
+     "Female",
+     "Genetic Predisposition to Disease",
+     "Genotype",
+     "Haplotypes",
+     "Humans",
+     "Korea",
+     "Male",
+     "Middle Aged",
+     "Phenotype",
+     "Polymorphism, Single Nucleotide",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "keywords": [],
+    "substances": [
+     "TNFSF15 protein, human",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_IVYSH2Y50u2qx5qWFq1DjZnp2Pz",
+    "pmid": "29873318",
+    "pmcid": "PMC6080154",
+    "doi": "10.4103/sjg.SJG_5_18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29873318/",
+    "title": "Protective association of TNFSF15 polymorphisms with Crohn's disease and ulcerative colitis: A meta-analysis",
+    "abstract": "Background/Aims: \nThree extensively investigated polymorphisms (rs3810936, rs7848647, and rs6478108) in tumor necrosis factor super family member 15 (TNFSF15) gene have been implicated in risk for inflammatory bowel disease (IBD). We performed a quantitative synthesis of the evidence to clarify these associations of TNFSF15 polymorphisms with IBD.\nMaterials and Methods: \nData were extracted from PubMed and EMBASE, up to March 15, 2018. Meta-analysis was performed by critically reviewing five studies for rs3810936 polymorphism (2251 cases and 2442 controls), four studies for rs7848647 polymorphism (1503 cases and 1816 controls), and four studies for rs6478108 polymorphism (1502 cases and 1817 controls).\nResults: \nOur analysis suggested that rs3810936 polymorphism was significantly associated with decreased risk of Crohn's disease (CD) and ulcerative colitis (UC). For rs7848647 polymorphism, significantly protective association between this polymorphism and CD risk was also observed, but not in UC. For rs6478108 polymorphism, we also detected a significantly protective association with CD risk in all genetic model but not in UC.\nConclusions: \nThis meta-analysis suggests that TNFSF15 polymorphisms may contribute to genetic susceptibility of IBD.",
+    "authors": [
+     "Liwen He",
+     "Jiamin Chen",
+     "Jiachen Sun",
+     "Junsheng Peng",
+     "Qing\u2010Yu He"
+    ],
+    "journal": "Saudi journal of gastroenterology : official journal of the Saudi Gastroenterology Association",
+    "issn": "1319-3767",
+    "volumeIssue": "24(4)",
+    "language": "eng",
+    "publicationDate": "2018-07-01",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Meta-Analysis"
+    ],
+    "isRetracted": false,
+    "citationCount": 7,
+    "journalQualityJufo": 0,
+    "meshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Genetic Predisposition to Disease",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Polymorphism, Single Nucleotide",
+     "Protective Factors",
+     "Risk Factors",
+     "T-Lymphocytes",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "keywords": [
+     "Inflammatory bowel diseases",
+     "TNFSF15",
+     "meta-analysis",
+     "polymorphism"
+    ],
+    "substances": [
+     "TNFSF15 protein, human",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_OtABgXWxUTg6Ibn3wyqvnw4hkzv",
+    "pmid": "16221758",
+    "pmcid": null,
+    "doi": "10.1093/hmg/ddi379",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16221758/",
+    "title": "Single nucleotide polymorphisms in TNFSF15 confer susceptibility to Crohn's disease",
+    "abstract": "The inflammatory bowel diseases (IBDs), Crohn's disease (CD) and ulcerative colitis, are chronic inflammatory disorders of the digestive tract. The pathogenesis of IBD is complicated, and it is widely accepted that immunologic, environmental and genetic components contribute to its etiology. To identify genetic susceptibility factors in CD, we performed a genome-wide association study in Japanese patients and controls using nearly 80,000 gene-based single nucleotide polymorphism (SNP) markers and investigated the haplotype structure of the candidate locus in Japanese and European patients. We identified highly significant associations (P = 1.71 x 10(-14) with odds ratio of 2.17) of SNPs and haplotypes within the TNFSF15 (the gene encoding tumor necrosis factor superfamily, member 15) genes in Japanese CD patients. The association was confirmed in the study of two European IBD cohorts. Interestingly, a core TNFSF15 haplotype showing association with increased risk to the disease was common in the two ethnic groups. Our results suggest that the genetic variations in the TNFSF15 gene contribute to the susceptibility to IBD in the Japanese and European populations.",
+    "authors": [
+     "Keiko Yamazaki",
+     "Dermot McGovern",
+     "Jiannis Ragoussis",
+     "Marta Paolucci",
+     "Helen Butler",
+     "Derek P. Jewell",
+     "Lon R. Cardon",
+     "Masakazu Takazoe",
+     "Torao Tanaka",
+     "Toshiki Ichimori",
+     "Susumu Saito",
+     "Akihiro Sekine",
+     "Aritoshi Iida",
+     "Atsushi Takahashi",
+     "Tatsuhiko Tsunoda",
+     "Mark Lathrop",
+     "Yusuke Nakamura"
+    ],
+    "journal": "Human molecular genetics",
+    "issn": "0964-6906",
+    "volumeIssue": "14(22)",
+    "language": "eng",
+    "publicationDate": "2005-10-12",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 466,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adult",
+     "Asian People",
+     "Case-Control Studies",
+     "Crohn Disease",
+     "Female",
+     "Genetic Predisposition to Disease",
+     "Genome, Human",
+     "Haplotypes",
+     "Humans",
+     "Male",
+     "Middle Aged",
+     "Polymorphism, Single Nucleotide",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "Tumor Necrosis Factor-alpha",
+     "United Kingdom"
+    ],
+    "keywords": [],
+    "substances": [
+     "TNFSF15 protein, human",
+     "Tumor Necrosis Factor Ligand Superfamily Member 15",
+     "Tumor Necrosis Factor-alpha"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

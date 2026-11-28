@@ -1,0 +1,438 @@
+{
+ "core": "genecore",
+ "query": "CARD9",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_N53xkZXuOpTatA88KT2cNi8Exfd",
+    "ensemblGeneId": "ENSG00000187796",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16391",
+    "symbol": "CARD9",
+    "name": "caspase recruitment domain family member 9",
+    "synonyms": [
+     "hCARD9",
+     "CANDF2",
+     "IMD103"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the CARD protein family, which is defined by the presence of a characteristic caspase-associated recruitment domain (CARD). CARD is a protein interaction domain known to participate in activation or suppression of CARD containing members of the caspase family, and thus plays an important regulatory role in cell apoptosis. This protein was identified by its selective association with the CARD domain of BCL10, a postive regulator of apoptosis and NF-kappaB activation, and is thought to function as a molecular scaffold for the assembly of a BCL10 signaling complex that activates NF-kappaB. Several alternatively spliced transcript variants have been observed, but their full-length nature is not clearly defined. [provided by RefSeq, Jul 2008]",
+    "location": "9q34.3",
+    "chromosome": "9",
+    "strand": "-",
+    "entrezGeneId": "64170",
+    "hgncId": "HGNC:16391",
+    "uniprotIds": [
+     "Q9H257"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "959",
+      "name": "Caspase recruitment domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000371732.10",
+     "NM_052813.5"
+    ],
+    "omimId": [
+     "607212"
+    ],
+    "orphanet": "225286",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 387,
+      "expected": 313.78,
+      "oe": 1.2333,
+      "oeLower": 1.1351,
+      "oeUpper": 1.3416,
+      "constraintZ": -2.4662
+     },
+     "missense": {
+      "observed": 769,
+      "expected": 743.18,
+      "oe": 1.0347,
+      "oeLower": 0.9754,
+      "oeUpper": 1.0983,
+      "constraintZ": -0.404
+     },
+     "lossOfFunction": {
+      "observed": 53,
+      "expected": 66.001,
+      "oe": 0.803,
+      "oeLower": 0.644,
+      "oeUpper": 1.0095,
+      "loeuf": 1.0095,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 10774
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 0,
+     "meanGeneEffect": -0.0106,
+     "medianGeneEffect": -0.0148,
+     "minGeneEffect": -0.3963,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_VlmUcwKXfa22DUs8AtEkN0g8SYC",
+    "ensemblGeneId": "ENSG00000205846",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:14556",
+    "symbol": "CLEC6A",
+    "name": "C-type lectin domain containing 6A",
+    "synonyms": [
+     "dectin-2",
+     "hDECTIN-2",
+     "CLECSF10",
+     "DC-associated C-type lectin 2",
+     "Dectin-2",
+     "DECTIN2",
+     "CLEC4N"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a type II membrane receptor with an extracellular C-type lectin-like domain fold. The extracellular portion binds structures with a high mannose content and has been shown to recognize several pathogens, including C. elegans, S. cerevisiae, M. tuberculosis, C. neoformans, and house dust mite. When stimulated, the encoded protein initiates signalling through the CARD9-Bcl10-Malt1 pathway, leading to the induction of cytokines. Two transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Dec 2015]",
+    "location": "12p13.31",
+    "chromosome": "12",
+    "strand": "+",
+    "entrezGeneId": "93978",
+    "hgncId": "HGNC:14556",
+    "uniprotIds": [
+     "Q6EIG7"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1298",
+      "name": "C-type lectin domain containing"
+     },
+     {
+      "id": "3950",
+      "name": "Dectin 2 cluster"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000382073.4",
+     "NM_001007033.2"
+    ],
+    "omimId": [
+     "613579"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:14556",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 92,
+      "expected": 76.697,
+      "oe": 1.1995,
+      "oeLower": 1.0134,
+      "oeUpper": 1.4265,
+      "constraintZ": -1.0426
+     },
+     "missense": {
+      "observed": 240,
+      "expected": 236.85,
+      "oe": 1.0133,
+      "oeLower": 0.9122,
+      "oeUpper": 1.1277,
+      "constraintZ": -0.0873
+     },
+     "lossOfFunction": {
+      "observed": 22,
+      "expected": 25.746,
+      "oe": 0.8545,
+      "oeLower": 0.6106,
+      "oeUpper": 1.2202,
+      "loeuf": 1.2202,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 13975
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1214,
+     "dependentCellLines": 2,
+     "meanGeneEffect": 0.0234,
+     "medianGeneEffect": 0.025,
+     "minGeneEffect": -0.6464,
+     "topDependencies": [
+      {
+       "cellLineName": "SCS-214",
+       "depmapId": "ACH-001280",
+       "tissue": "external soft tissue zone",
+       "disease": "Synovial Sarcoma",
+       "geneEffect": -0.6464,
+       "expression": 0
+      },
+      {
+       "cellLineName": "LS411N",
+       "depmapId": "ACH-000985",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5116,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_PxztNtE3oH7Y0IUYxLjdYKD1whP",
+    "ensemblGeneId": "ENSG00000142867",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:989",
+    "symbol": "BCL10",
+    "name": "BCL10 immune signaling adaptor",
+    "synonyms": [
+     "CARMEN",
+     "CIPER",
+     "mE10",
+     "c-E10",
+     "CLAP",
+     "Bcl-10",
+     "hCLAP",
+     "cCARMEN",
+     "IMD37"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene was identified by its translocation in a case of mucosa-associated lymphoid tissue (MALT) lymphoma. The protein encoded by this gene contains a caspase recruitment domain (CARD), and has been shown to induce apoptosis and to activate NF-kappaB. This protein is reported to interact with other CARD domain containing proteins including CARD9, 10, 11 and 14, which are thought to function as upstream regulators in NF-kappaB signaling. This protein is found to form a complex with MALT1, a protein encoded by another gene known to be translocated in MALT lymphoma. MALT1 and this protein are thought to synergize in the activation of NF-kappaB, and the deregulation of either of them may contribute to the same pathogenetic process that leads to the malignancy. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Mar 2016]",
+    "location": "1p22.3",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "8915",
+    "hgncId": "HGNC:989",
+    "uniprotIds": [
+     "O95999"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "959",
+      "name": "Caspase recruitment domain containing"
+     },
+     {
+      "id": "1405",
+      "name": "CBM complex"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000648566.1",
+     "NM_003921.5"
+    ],
+    "omimId": [
+     "603517"
+    ],
+    "orphanet": "454025",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 110,
+      "expected": 98.762,
+      "oe": 1.1138,
+      "oeLower": 0.9544,
+      "oeUpper": 1.305,
+      "constraintZ": -0.6747
+     },
+     "missense": {
+      "observed": 201,
+      "expected": 271.9,
+      "oe": 0.7393,
+      "oeLower": 0.6591,
+      "oeUpper": 0.831,
+      "constraintZ": 1.8337
+     },
+     "lossOfFunction": {
+      "observed": 5,
+      "expected": 19.247,
+      "oe": 0.2598,
+      "oeLower": 0.1358,
+      "oeUpper": 0.5462,
+      "loeuf": 0.5462,
+      "pli": 0.9432,
+      "loeufDecile": 2,
+      "loeufRank": 3882
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 22,
+     "meanGeneEffect": -0.0536,
+     "medianGeneEffect": -0.0409,
+     "minGeneEffect": -1.1569,
+     "topDependencies": [
+      {
+       "cellLineName": "KARPAS 1718",
+       "depmapId": "ACH-001533",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.1569,
+       "expression": 4.0964
+      },
+      {
+       "cellLineName": "RI-1",
+       "depmapId": "ACH-000398",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.0869,
+       "expression": 3.8689
+      },
+      {
+       "cellLineName": "YH-13",
+       "depmapId": "ACH-000469",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.9339,
+       "expression": 4.2502
+      },
+      {
+       "cellLineName": "786-O",
+       "depmapId": "ACH-000649",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.861,
+       "expression": 4.565
+      },
+      {
+       "cellLineName": "KMRC-1",
+       "depmapId": "ACH-000684",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.818,
+       "expression": 3.5286
+      },
+      {
+       "cellLineName": "SNU-761",
+       "depmapId": "ACH-000537",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -0.763,
+       "expression": 3.2787
+      },
+      {
+       "cellLineName": "SISO",
+       "depmapId": "ACH-001650",
+       "tissue": "uterine cervix",
+       "disease": "Cervical Adenocarcinoma",
+       "geneEffect": -0.724,
+       "expression": 3.8539
+      },
+      {
+       "cellLineName": "KLE",
+       "depmapId": "ACH-000293",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.7079,
+       "expression": 2.5471
+      },
+      {
+       "cellLineName": "CCF-STTG1",
+       "depmapId": "ACH-000329",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.6914,
+       "expression": 3.7307
+      },
+      {
+       "cellLineName": "FLO-1",
+       "depmapId": "ACH-001500",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.6799,
+       "expression": 4.3349
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

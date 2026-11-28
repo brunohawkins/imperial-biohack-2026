@@ -1,0 +1,2027 @@
+{
+ "core": "trialcore",
+ "query": "duvakitug",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CayBVQwo7vZW5medxapj694O99T",
+    "nctId": null,
+    "registryId": "CTIS2025-521037-86-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-521037-86-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-521037-86-00",
+    "briefTitle": "A maintenance study to investigate the efficacy and safety of duvakitug in participants with moderately to severely active Crohn\u2019s disease",
+    "officialTitle": "A multicenter, multinational, randomized, double-blind, placebo-controlled Phase 3, maintenance study to evaluate the efficacy and safety of duvakitug in participants with moderately to severely active Crohn\u2019s disease - EFC18327",
+    "briefSummary": "Main Objective: Pivotal Maintenance Sub-Study Cohort 1: To assess the efficacy of duvakitug as maintenance therapy compared with placebo in participants with moderately to severely active CD\n\nSecondary Objective: Pivotal Maintenance Sub-Study Cohort 1: To assess the efficacy of duvakitug as maintenance therapy by multiple measures of disease activity in participants with moderately to severely active CD, Pivotal Maintenance Sub-Study Cohort 1: To evaluate the PK and immunogenicity of duvakitug in participants with moderately to severely active CD, Pivotal Maintenance Sub-Study Cohort 1: To assess the safety of duvakitug as maintenance therapy compared with placebo in participants with moderately to severely active CD, Open-Label Extension Sub-Study: To assess the safety of long-term administration of duvakitug in participants with moderately to severely active CD",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-07-22",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 751,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi-Aventis Recherche & Developpement",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi-Aventis Recherche & Developpement",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Immune system diseases",
+     "Crohn\u00b4s disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Matched placebo for test product",
+     "Duvakitug"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CL",
+     "US",
+     "NZ",
+     "CH",
+     "ZA",
+     "GB",
+     "KR",
+     "UA",
+     "BR",
+     "GE",
+     "TR",
+     "CO",
+     "TW",
+     "CA",
+     "MD",
+     "AE",
+     "AR",
+     "RS",
+     "CN",
+     "MX",
+     "IL",
+     "AU",
+     "JP",
+     "KZ",
+     "SA",
+     "AT",
+     "BE",
+     "BG",
+     "HU",
+     "LT",
+     "NO",
+     "ES",
+     "GR",
+     "PL",
+     "SK",
+     "CZ",
+     "IT",
+     "FR",
+     "NL",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1314-5471"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Co-primary endpoints US/FDA: Pivotal Maintenance Sub-Study Cohort 1 \u2022 Proportion of participants achieving clinical remission (CDAI) at Week 40, Co-primary endpoints US/FDA: Pivotal Maintenance Sub-Study Cohort 1 \u2022 Proportion of participants achieving Endoscopic Response (SES-CD) at Week 40, Co-primary endpoints EU/EMA: Pivotal Maintenance Sub-Study Cohort 1 \u2022 Proportion of participants achieving clinical remission per PRO-2 at Week 40, Co-primary endpoints EU/EMA: Pivotal Maintenance Sub-Study Cohort 1 \u2022 Proportion of participants achieving Endoscopic Response (SES-CD) at Week 40"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving CDAI clinical response Week 40",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving SES-CD endoscopic remission at Week 40",
+     "Secondary end point(s):US/FDA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving CDAI clinical remission and endoscopic remission at Week 40",
+     "Secondary end point(s):EU/EMA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving PRO-2 clinical remission and endoscopic remission at Week 40",
+     "Secondary end point(s):US/FDA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving PRO-2 clinical remission at Week 40",
+     "Secondary end point(s):EU/EMA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving CDAI clinical remission at Week 40",
+     "Secondary end point(s):US/FDA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving corticosteroids free CDAI clinical remission at Week 40",
+     "Secondary end point(s):EU/EMA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving corticosteroids free PRO-2 remission at Week 40",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving ulcer-free endoscopy (in the subset of participants with ulcers at Baseline) at Week 40",
+     "Secondary end point(s):US/FDA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission per CDAI at Week 40 in the subset of participants with clinical remission per CDAI at Week 0 (maintenance of clinical remission per CDAI)",
+     "Secondary end point(s):EU/EMA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission per PRO-2 at Week 40 in the subset of participants with clinical remission per PRO-2 at Week 0 (maintenance of clinical remission per PRO-2)",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Change from Baseline in PROMIS-Fatigue Short Form 7a T-score at Week 40",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Change from Baseline in IBDQ total score at Week 40",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with no bowel urgency by NRS at Week 40",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Incidence of CD related hospitalization by Week 40",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Serum concentrations of duvakitug measured over time",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Incidence of treatment- emergent antidrug antibody (ADA) against duvakitug",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Incidence of treatment- emergent adverse events (TEAEs), treatment-emergent adverse events of special interest (TEAESIs), treatment-emergent serious adverse events (TESAEs) and TEAEs leading to permanent study intervention discontinuation",
+     "Secondary end point(s):Open-Label Extension Sub-Study: Incidence of TEAEs, TEAESIs, TESAEs, and TEAEs leading to permanent study intervention discontinuation"
+    ],
+    "minAgeYears": 0,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_FralzxDRnxd5zPwI9ISCdHJOVqL",
+    "nctId": null,
+    "registryId": "CTIS2025-521038-27-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-521038-27-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-521038-27-00",
+    "briefTitle": "A maintenance study to investigate the efficacy and safety of duvakitug in participants with moderately to severely active ulcerative colitis",
+    "officialTitle": "A Multicenter, Multinational, Randomized, Double-blind, Placebo-Controlled, Phase 3 Maintenance Study to Evaluate the Efficacy and Safety of Duvakitug in Participants with Moderately to Severely Active Ulcerative Colitis - EFC18359",
+    "briefSummary": "Main Objective: Pivotal Maintenance Sub-Study Cohort 1: To assess the efficacy of duvakitug as maintenance therapy compared to placebo in participants with moderately to severely active UC\n\nSecondary Objective: Pivotal Maintenance Sub-Study Cohort 1: To assess the efficacy of duvakitug as maintenance therapy as assessed by multiple measures of disease activity in participants with moderately to severely active UC, Pivotal Maintenance Sub-Study Cohort 1: To assess the safety of duvakitug as maintenance therapy compared to placebo in participants with moderately-to severely active UC, Pivotal Maintenance Sub-Study Cohort 1: To evaluate the Pharmacokinetics (PK) and immunogenicity of duvakitug in participants with moderately to severely active UC, Open-Label Extension Sub-Study: To assess the safety of long-term administration of duvakitug in participants with moderately to severely active UC",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-06-23",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-02",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 751,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi-Aventis Recherche & Developpement",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi-Aventis Recherche & Developpement",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Immune system diseases",
+     "Colitis ulcerative"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Duvakitug",
+     "matched placebo for test product"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "US",
+     "GB",
+     "BR",
+     "CA",
+     "TR",
+     "CL",
+     "MX",
+     "KR",
+     "SA",
+     "AE",
+     "CH",
+     "RS",
+     "MD",
+     "NZ",
+     "KZ",
+     "ZA",
+     "UA",
+     "GE",
+     "CN",
+     "IL",
+     "JP",
+     "TW",
+     "AU",
+     "AT",
+     "BE",
+     "FR",
+     "LT",
+     "NL",
+     "SK",
+     "NO",
+     "BG",
+     "HU",
+     "DE",
+     "CZ",
+     "PL",
+     "IT",
+     "ES",
+     "GR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1316-0177"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission by modified Mayo Score (mMS)."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with endoscopic improvement.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving histologic endoscopic mucosal improvement.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with corticosteroid-free clinical remission.",
+     "Secondary end point(s):Proportion of participants with no bowel urgency.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Change from Baseline in PROMIS- Fatigue Short Form 7a T-score.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with endoscopic remission.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission by mMS, in the subset of participants who achieved clinical remission by mMs at the end of induction period (maintenance of clinical remission).",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with no abdominal pain by Numerical Rating Scale (NRS).",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Change from baseline in Inflammatory Bowel Disease Questionnaire (IBDQ) total score.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Incidence of UC-related hospitalizations.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with symptomatic (stool-frequency sub score [SFS] and = rectal bleeding sub score [RBS]) remission.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission and no steroid use from the baseline to the time of endpoint analysis.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Incidence of Treatment-Emergent Adverse Events (TEAEs), Treatment-Emergent Adverse Events of Special Interest (TEAESIs), Treatment-Emergent Serious Adverse Events (TESAEs), and Treatment-Emergent Adverse Events (TEAEs) leading to permanent study intervention discontinuation.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Serum concentration of duvakitug measured over time.",
+     "Secondary end point(s):Pivotal Maintenance Sub-Study Cohort 1: Incidence of treatment-emergent Anti-Drug Antibodies (ADA) against duvakitug.",
+     "Secondary end point(s):Open-Label Extension Sub-Study: Incidence of Treatment-Emergent Adverse Events (TEAEs), Treatment-Emergent Adverse Events of Special Interest (TEAESIs), Treatment-Emergent Serious Adverse Events (TESAEs), and Treatment-Emergent Adverse Events (TEAEs) leading to permanent study intervention discontinuation."
+    ],
+    "minAgeYears": 0,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_GHkvfEeBae0sJRoLc4MRajH9mLH",
+    "nctId": null,
+    "registryId": "CTIS2025-521035-37-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-521035-37-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-521035-37-00",
+    "briefTitle": "An induction study to investigate the efficacy and safety of duvakitug in participants with moderately to severely active Ulcerative Colitis",
+    "officialTitle": "A multicenter, multinational, randomized, double-blind, placebo-controlled Phase 3, induction study to evaluate the efficacy and safety of duvakitug in participants with moderately to severely active Ulcerative Colitis. - EFC18325",
+    "briefSummary": "Main Objective: To assess the efficacy of duvakitug as induction therapy in the treatment of moderately to severely active UC compared to placebo.\n\nSecondary Objective: To assess the efficacy of duvakitug using multiple measures of disease activity., To assess the safety of duvakitug as induction therapy compared to placebo in participants with moderately to severely active UC., To evaluate the Pharmacokinetics (PK) and immunogenicity of duvakitug",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-03-02",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-02",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1633,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi-Aventis Recherche & Developpement",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi-Aventis Recherche & Developpement",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Immune system diseases",
+     "Colitis ulcerative"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "matched placebo for test product",
+     "Duvakitug"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "SA",
+     "CN",
+     "AU",
+     "MX",
+     "CH",
+     "NZ",
+     "KZ",
+     "TR",
+     "JP",
+     "BR",
+     "AE",
+     "MD",
+     "ZA",
+     "RS",
+     "KR",
+     "CL",
+     "IL",
+     "TW",
+     "GB",
+     "AR",
+     "CA",
+     "GE",
+     "UA",
+     "AT",
+     "BE",
+     "BG",
+     "FR",
+     "HU",
+     "LT",
+     "PL",
+     "NL",
+     "GR",
+     "SK",
+     "CZ",
+     "IT",
+     "NO",
+     "ES",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1315-4455"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Proportion of participants achieving clinical remission."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Proportion of participants who achieve endoscopic improvement.",
+     "Secondary end point(s):Proportion of participants achieving clinical response by modified Mayo Score (mMS).",
+     "Secondary end point(s):Proportion of participants achieving histological endoscopic mucosal improvement.",
+     "Secondary end point(s):Change from baseline in PROMIS-Fatigue Short Form 7a T-score.",
+     "Secondary end point(s):Proportion of participants with symptomatic (SFS and RBS) remission",
+     "Secondary end point(s):Proportion of participants with no bowel urgency",
+     "Secondary end point(s):Proportion of participants reporting no nocturnal bowel movements",
+     "Secondary end point(s):Proportion of participants with symptomatic (stool-frequency sub score [SFS] and = rectal bleeding sub score [RBS]) remission.",
+     "Secondary end point(s):Proportion of participants who achieve endoscopic remission.",
+     "Secondary end point(s):Proportion of participants with no abdominal pain by Numeric Rating Scale (NRS).",
+     "Secondary end point(s):Change from baseline in Inflammatory Bowel Disease Questionnaire (IBDQ) total score.",
+     "Secondary end point(s):Proportion of participants with UC-related hospitalization",
+     "Secondary end point(s):Proportion of participants achieving clinical remission and no steroid use.",
+     "Secondary end point(s):Incidence of Treatment-Emergent Adverse Events (TEAEs), Treatment- Emergent Adverse Events of Special Interest (TEAESIs), Treatment-Emergent Serious Adverse Events (TESAEs), and Treatment-Emergent Adverse Events (TEAEs) leading to permanent study intervention discontinuation.",
+     "Secondary end point(s):Serum concentration of duvakitug measured over time.",
+     "Secondary end point(s):Incidence of treatment-emergent Anti-Drug Antibodies (ADA) against duvakitug"
+    ],
+    "minAgeYears": 0,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_IWAlBGXOffqk75JJ4nphy8CGT1C",
+    "nctId": null,
+    "registryId": "CTIS2025-521036-11-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-521036-11-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-521036-11-00",
+    "briefTitle": "An induction study to investigate the efficacy and safety of duvakitug in participants with moderately to severely active Crohn's Disease",
+    "officialTitle": "A multicenter, multinational, randomized, double-blind, placebo-controlled Phase 3, induction study to evaluate the efficacy and safety of duvakitug in participants with moderately to severely active Crohn\u2019s Disease - EFC18326",
+    "briefSummary": "Main Objective: Sub-Study 2: To assess the efficacy of duvakitug as induction therapy in participants with moderately to severely active CD compared with placebo.\n\nSecondary Objective: Sub-Study 2: To assess the efficacy of duvakitug by multiple measures of disease activity., Sub-Study 2: To evaluate the safety of duvakitug as induction therapy in participants with moderately to severely active CD compared with placebo., Sub-Study 2: To evaluate the PK and immunogenicity of duvakitug in participants with moderately to severely active CD.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-03-23",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-02",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1935,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi-Aventis Recherche & Developpement",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi-Aventis Recherche & Developpement",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Immune system disseases",
+     "Crohn\u00b4s disease",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Matched placebo for test product",
+     "Duvakitug"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "TW",
+     "RS",
+     "AU",
+     "US",
+     "KR",
+     "NZ",
+     "AR",
+     "MX",
+     "GB",
+     "JP",
+     "ZA",
+     "CN",
+     "CO",
+     "IL",
+     "MD",
+     "BR",
+     "UA",
+     "CH",
+     "CL",
+     "TR",
+     "GE",
+     "SA",
+     "KZ",
+     "AE",
+     "CA",
+     "AT",
+     "BE",
+     "BG",
+     "HU",
+     "LT",
+     "PL",
+     "NO",
+     "ES",
+     "SK",
+     "CZ",
+     "IT",
+     "FR",
+     "NL",
+     "DE",
+     "GR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1314-5319"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Sub-Study 2: Co-primary endpoints US/FDA: Proportion of participants achieving clinical remission per Crohn\u2019s Disease Activity Index (CDAI) at Week 12, Sub-Study 2: Co-primary endpoints US/FDA: Proportion of participants achieving endoscopic response (Simple Endoscopic Score for Crohn's Disease [SES-CD]) at Week 12, Sub-Study 2: Co-primary endpoints EU/EMA: Proportion of participants achieving clinical remission per 2-item patient-reported outcome (PRO-2) at Week 12, Sub-Study 2: Co-primary endpoints EU/EMA: Proportion of participants achieving endoscopic response (SES-CD) at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Sub-Study 2: Proportion of participants achieving CDAI clinical response at Week 12",
+     "Secondary end point(s):Sub-study 2: Proportion of participants achieving CDAI clinical response and endoscopic response (SES-CD) at Week 12",
+     "Secondary end point(s):Sub-study 2: Proportion of participants achieving endoscopic SES- CD remission at Week 12",
+     "Secondary end point(s):Sub-study 2: US/FDA: Proportion of participants achieving clinical remission per PRO-2 at Week 12",
+     "Secondary end point(s):Sub-study 2: EU/EMA: Proportion of participants achieving clinical remission per CDAI at Week 12",
+     "Secondary end point(s):Sub-study 2: Proportion of participants achieving ulcer-free endoscopy (in the subset of participants with ulcers at baseline) at Week 12",
+     "Secondary end point(s):Sub-study 2: Change from baseline in Patient-Reported Outcomes Measurement Information System (PROMIS)-Fatigue Short Form 7a T-score at Week 12",
+     "Secondary end point(s):Sub-study 2: Proportion of participants achieving CDAI clinical response at Week 4",
+     "Secondary end point(s):Sub-study 2: US/FDA: Proportion of participants achieving corticosteroid free remission (in the subset of participants with corticosteroids at baseline) per CDAI at Week 12",
+     "Secondary end point(s):Sub-study 2: EU/EMA: Proportion of participants achieving corticosteroid free remission per PRO-2 (in the subset of participants with corticosteroids at baseline) at Week 12",
+     "Secondary end point(s):Sub-study 2: Proportion of participants achieving CDAI clinical remission and endoscopic remission (SES-CD) at Week 12",
+     "Secondary end point(s):Sub-study 2: Change from baseline in Inflammatory Bowel Disease Questionnaire (IBDQ) total score at Week 12",
+     "Secondary end point(s):Sub-study 2: Proportion of participants with no bowel urgency by Numeric Rating Scale (NRS) at Week 12",
+     "Secondary end point(s):Sub-study 2: Proportion of participants with CD-related hospitalizations by Week 12",
+     "Secondary end point(s):Sub-study 2: Number of participants with any Treatment Emergent Adverse Events (TEAEs), treatment-emergent adverse event of special interest (TEAESIs), treatment-emergent serious adverse event (TESAEs), and TEAEs leading to permanent study intervention discontinuation",
+     "Secondary end point(s):Sub-study 2: Serum concentrations of duvakitug",
+     "Secondary end point(s):Sub-study 2: Incidence of treatment-emergent Anti-drug Antibodies (ADA) against duvakitug"
+    ],
+    "minAgeYears": 0,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_YHvLy7g9SFej2JRoXeUq2kZpVyA",
+    "nctId": "NCT07185009",
+    "registryId": "NCT07185009",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07185009",
+    "url": "https://clinicaltrials.gov/study/NCT07185009",
+    "briefTitle": "A Maintenance Study to Investigate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Ulcerative Colitis",
+    "officialTitle": "A Multicenter, Multinational, Randomized, Double-blind, Placebo-Controlled, Phase 3 Maintenance Study to Evaluate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Ulcerative Colitis",
+    "briefSummary": "This is a multicenter, randomized, double-blind, placebo-controlled Phase 3 maintenance study to evaluate the efficacy and safety of duvakitug in participants with moderately to severely active Ulcerative Colitis (UC).\nStudy details include:\nThe study duration may be up to 286 weeks including:\n* 40-week Pivotal Maintenance Sub-Study\n* 240-week Open-Label Extension (OLE) Sub-Study\n* 45-day Follow-up Visit Note: For the participants who do not enroll into OLE Sub-Study, the duration will be up to 46 weeks, including the 40-week maintenance period and a 45-day follow-up visit.\nThe treatment duration may be up to 280 weeks including:\n* 40 weeks in Pivotal Maintenance Sub-Study\n* 240 weeks in OLE Sub-Study\nThe total number of on-site visit will be up to 32:\n* 21 visits in the Pivotal Maintenance Sub-Study.\n* 11 visits in the OLE Sub-Study.",
+    "acronym": "SUNSCAPE-2",
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-01-16",
+    "primaryCompletionDate": "2028-09-21",
+    "completionDate": "2033-04-28",
+    "lastUpdateDate": "2026-11-25",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 751,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Teva Branded Pharmaceutical Products R&D LLC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Teva Branded Pharmaceutical Products R&D LLC",
+      "organization": {
+       "amassId": "AMOC_AsTGlwVnVFKuQLIWWPxtKxsgjih",
+       "name": "Teva Pharmaceuticals (United States)",
+       "rorId": "03etg4523",
+       "root": {
+        "amassId": "AMOC_VW4HPzG4wRwN8qGK6FsdiTQAsQJ",
+        "name": "Teva Pharmaceuticals (Israel)"
+       }
+      }
+     }
+    ],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Duvakitug",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "FR",
+     "NL",
+     "KR",
+     "BR",
+     "GR",
+     "US",
+     "CN",
+     "RS",
+     "DE",
+     "CH",
+     "SK",
+     "CZ",
+     "HU",
+     "JP",
+     "PL",
+     "ZA",
+     "UA",
+     "MD",
+     "CA",
+     "BG",
+     "ES",
+     "LT",
+     "AT",
+     "GE",
+     "BE",
+     "GB",
+     "NO",
+     "TW",
+     "IT",
+     "AR",
+     "CL",
+     "AU"
+    ],
+    "keywords": [],
+    "orgStudyId": "EFC18359",
+    "secondaryIds": [
+     "2025-521038-27"
+    ],
+    "primaryOutcomeMeasures": [
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission by modified Mayo Score (mMS)."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Open-Label Extension Sub-Study: Incidence of Treatment-Emergent Adverse Events (TEAEs), TEAEs of Special Interest, Treatment-Emergent Serious Adverse Events (TESAEs), and TEAEs leading to permanent study intervention discontinuation.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Change from Baseline in PROMIS-Fatigue Short Form 7a T-score.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Change from baseline in Inflammatory Bowel Disease Questionnaire (IBDQ) total score",
+     "Pivotal Maintenance Sub-Study Cohort 1: Incidence of Treatment-Emergent Adverse Events (TEAEs), TEAEs of Special Interest, Treatment-Emergent Serious Adverse Events (TESAEs), and TEAEs leading to permanent study intervention discontinuation.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Incidence of UC-related hospitalizations.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Incidence of treatment-emergent Anti-Drug Antibodies (ADA) against duvakitug.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission and no steroid use from the baseline to the time of endpoint analysis.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission by mMS, in the subset of participants who achieved clinical remission by mMs at the end of induction period (maintenance of clinical remission).",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving histologic endoscopic mucosal improvement.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with corticosteroid-free clinical remission.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with endoscopic improvement.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with endoscopic remission.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with no abdominal pain by Numerical Rating Scale (NRS).",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with symptomatic (stool-frequency sub score [SFS] and = rectal bleeding sub score [RBS]) remission.",
+     "Pivotal Maintenance Sub-Study Cohort 1: Serum concentration of duvakitug measured over time.",
+     "Proportion of participants with no bowel urgency."
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug - dose 2",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug - dose 3",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug - dose 1",
+      "description": "Subcutaneous (SC) injection as per protocol"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_6dyWCXv3LAIhPR9pgYzKYlaHSSa",
+    "nctId": "NCT07184996",
+    "registryId": "NCT07184996",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07184996",
+    "url": "https://clinicaltrials.gov/study/NCT07184996",
+    "briefTitle": "An Induction Study to Investigate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Ulcerative Colitis",
+    "officialTitle": "A Multicenter, Multinational, Randomized, Double-blind, Placebo-controlled Phase 3, Induction Study to Evaluate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Ulcerative Colitis.",
+    "briefSummary": "This is a multinational, multicenter, randomized, double-blind, placebo-controlled, Phase 3 induction study to evaluate the efficacy and safety of duvakitug in participants with moderately to severely active Ulcerative Colitis (UC). Study details include:\nThe study duration may be up to 35 weeks with:\n* Screening period\n* 12-week Sub-Study 1 (Single-Arm Open-Label Feeder Induction) or Sub-Study 2 (Pivotal Induction)\n* 12-week Sub-Study 3 (Extended Induction for non-responders)\n* 45 days follow-up visit for participants who do not enroll into the maintenance study (EFC18359)\nThe treatment duration will be up to 12 weeks in each sub-study. The number of scheduled on-site visits will be up to 8 for the Sub-Study 1 and Sub Study 2 or a maximum of 15 visits for participants completing extended induction.",
+    "acronym": "SUNSCAPE-1",
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-10-08",
+    "primaryCompletionDate": "2028-05-09",
+    "completionDate": "2028-05-09",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 980,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Teva Branded Pharmaceutical Products R&D LLC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Teva Branded Pharmaceutical Products R&D LLC",
+      "organization": {
+       "amassId": "AMOC_AsTGlwVnVFKuQLIWWPxtKxsgjih",
+       "name": "Teva Pharmaceuticals (United States)",
+       "rorId": "03etg4523",
+       "root": {
+        "amassId": "AMOC_VW4HPzG4wRwN8qGK6FsdiTQAsQJ",
+        "name": "Teva Pharmaceuticals (Israel)"
+       }
+      }
+     }
+    ],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Duvakitug",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "TR",
+     "US",
+     "JP",
+     "NZ",
+     "CN",
+     "RS",
+     "DE",
+     "CH",
+     "SK",
+     "CZ",
+     "HU",
+     "AR",
+     "IT",
+     "UA",
+     "TW",
+     "MD",
+     "ZA",
+     "PR",
+     "PL",
+     "CA",
+     "LT",
+     "GE",
+     "FR",
+     "AU",
+     "NL",
+     "BG",
+     "ES",
+     "AT"
+    ],
+    "keywords": [],
+    "orgStudyId": "EFC18325",
+    "secondaryIds": [
+     "2025-521035-37"
+    ],
+    "primaryOutcomeMeasures": [
+     "Proportion of participants achieving clinical remission."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change from baseline in Inflammatory Bowel Disease Questionnaire (IBDQ) total score.",
+     "Change from baseline in PROMIS-Fatigue Short Form 7a T-score.",
+     "Incidence of Treatment-Emergent Adverse Events (TEAEs), Treatment-Emergent Adverse Events of Special Interest (TEAESIs), Treatment-Emergent Serious Adverse Events (TESAEs), and TEAEs leading to permanent study intervention discontinuation.",
+     "Incidence of treatment-emergent Anti-Drug Antibodies (ADA) against duvakitug.",
+     "Proportion of participants achieving clinical remission and no steroid use.",
+     "Proportion of participants achieving clinical response by modified Mayo Score (mMS).",
+     "Proportion of participants achieving histological endoscopic mucosal improvement.",
+     "Proportion of participants reporting no nocturnal bowel movements.",
+     "Proportion of participants who achieve endoscopic improvement.",
+     "Proportion of participants who achieve endoscopic remission.",
+     "Proportion of participants with UC-related hospitalization.",
+     "Proportion of participants with no abdominal pain by Numeric Rating Scale (NRS).",
+     "Proportion of participants with no bowel urgency.",
+     "Proportion of participants with symptomatic (SFS and RBS) remission",
+     "Proportion of participants with symptomatic (stool-frequency sub score [SFS] and = rectal bleeding sub score [RBS]) remission.",
+     "Serum concentration of duvakitug measured over time."
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug - dose 2",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug - dose 1",
+      "description": "Subcutaneous (SC) injection as per protocol"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_PbF8WQdeaJts0gCx50GCbriZ0yi",
+    "nctId": "NCT07812116",
+    "registryId": "NCT07812116",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07812116",
+    "url": "https://clinicaltrials.gov/study/NCT07812116",
+    "briefTitle": "A Study to Investigate Efficacy and Safety of Duvakitug in Adult Participants With Moderate to Severe Hidradenitis Suppurativa",
+    "officialTitle": "A Phase 2b, Randomized, Double-blind, Placebo-controlled, Parallel Group, Dose-ranging Study to Evaluate the Efficacy and Safety of Duvakitug in Adult Participants With Moderate to Severe Hidradenitis Suppurativa",
+    "briefSummary": "This is a parallel, Phase 2b, 3-arm, double-blind, randomized, multicenter, multinational, placebo-controlled, dose-ranging study to evaluate the efficacy and the safety of different doses of duvakitug in adult participants with moderate to severe hidradenitis suppurativa.\nStudy details include:\n* The study duration will be up to 145 weeks , including a 4-week screening period, a 16-week initial double-blind treatment period, a 24-week active blinded extension period, a 96-week long-term extension period and a 5-week follow-up period.\n* The treatment duration will be up to 40 weeks for the participants who will stop after the active blinded extension period and up to 136 weeks for the participants who will continue in the long-term extension period.\n* The number of visits will be up to 23 for the participants who will stop after the active blinded extension period and up to 71 for the participants who will continue in the long-term extension period.",
+    "acronym": "AURALIGHT",
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-10-19",
+    "primaryCompletionDate": "2028-06-16",
+    "completionDate": "2030-11-08",
+    "lastUpdateDate": "2026-11-11",
+    "createDate": "2026-09-12",
+    "hasResults": false,
+    "enrollment": 156,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Teva Branded Pharmaceutical Products R&D LLC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Teva Branded Pharmaceutical Products R&D LLC",
+      "organization": {
+       "amassId": "AMOC_AsTGlwVnVFKuQLIWWPxtKxsgjih",
+       "name": "Teva Pharmaceuticals (United States)",
+       "rorId": "03etg4523",
+       "root": {
+        "amassId": "AMOC_VW4HPzG4wRwN8qGK6FsdiTQAsQJ",
+        "name": "Teva Pharmaceuticals (Israel)"
+       }
+      }
+     }
+    ],
+    "conditions": [
+     "Hidradenitis"
+    ],
+    "conditionMeshTerms": [
+     "Hidradenitis"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Duvakitug",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "DRI24004",
+    "secondaryIds": [
+     "2026-526166-24",
+     "U1111-1335-9652"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of participants achieving Hidradenitis Suppurativa Clinical Response 75 (HiSCR75)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Absolute change from baseline to Week 16 in International Hidradenitis Suppurativa Severity Score System (IHS4)",
+     "Absolute change from baseline to Week 16 in the Dermatology Life Quality Index (DLQI) total score",
+     "Absolute change from baseline to Week 16 in the total Hidradenitis Suppurativa Quality of Life (HiSQoL) score",
+     "Incidence of treatment-emergent anti-drug antibodies (ADA) against duvakitug over time",
+     "Number of participants with Treatment Emergent Adverse Events (TEAEs) Adverse Events of Special Interest (AESIs), and Serious Adverse Events (SAEs) leading to treatment discontinuation, and TEAESIs, throughout the study",
+     "Percent change from baseline to Week 16 in draining tunnel count",
+     "Percentage of participants achieving Achievement of Hidradenitis Suppurativa Clinical Response 90 (HiSCR90)",
+     "Percentage of participants achieving Hidradenitis Suppurativa Clinical Response 50 (HiSCR50)",
+     "Percentage of participants with improvement from baseline to Week 16 of &gt;=3 points in weekly average Hidradenitis Suppurativa Skin Pain Numeric Rating Scale (HS-Skin Pain NRS) item 1a from HS-SAQ, among participants with baseline HS-Skin Pain NRS \u22653",
+     "Serum concentrations of duvakitug throughout the study"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug Dose Regimen A",
+      "description": "Participants will receive Duvakitug dose regimen A as per protocol"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug Dose Regimen B",
+      "description": "Participants will receive Duvakitug dose regimen B as per protocol"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants will receive Duvakitug matching placebo as per protocol"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_2lS3z9X98n37iRNvBr91cB9WsnC",
+    "nctId": "NCT07184944",
+    "registryId": "NCT07184944",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07184944",
+    "url": "https://clinicaltrials.gov/study/NCT07184944",
+    "briefTitle": "A Maintenance Study to Investigate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Crohn's Disease",
+    "officialTitle": "A Multicenter, Multinational, Randomized, Double-blind, Placebo-controlled Phase 3, Maintenance Study to Evaluate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "This is a multicenter, randomized, double-blind, placebo-controlled, maintenance, Phase 3 study to evaluate the efficacy and safety of duvakitug in participants with moderately to severely active Crohn's Disease (CD). Study details include:\nThe study duration may be up to 286 weeks including:\n* 40-week Pivotal Maintenance Sub-Study\n* 240-week Open-Label Extension (OLE) Sub-Study\n* 45-day Follow-Up visit\nNote: For the participants who do not enroll into OLE Sub-Study, the duration will be up to 46 weeks, including the 40-week maintenance period and a 45-day follow-up visit.\nThe treatment duration may be up to 280 weeks including:\n* 40 weeks in the Pivotal Maintenance Sub-Study\n* 240 weeks in OLE Sub-Study\nThe total number of on-site visits will be up to 43: - 21 visits in the Pivotal Maintenance Sub-Study - 22 visits in the OLE Sub-Study",
+    "acronym": "STARSCAPE-2",
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-01-22",
+    "primaryCompletionDate": "2029-08-13",
+    "completionDate": "2034-03-20",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 751,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Teva Branded Pharmaceutical Products R&D LLC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Teva Branded Pharmaceutical Products R&D LLC",
+      "organization": {
+       "amassId": "AMOC_AsTGlwVnVFKuQLIWWPxtKxsgjih",
+       "name": "Teva Pharmaceuticals (United States)",
+       "rorId": "03etg4523",
+       "root": {
+        "amassId": "AMOC_VW4HPzG4wRwN8qGK6FsdiTQAsQJ",
+        "name": "Teva Pharmaceuticals (Israel)"
+       }
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Duvakitug",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "BR",
+     "CH",
+     "US",
+     "RS",
+     "SK",
+     "CZ",
+     "HU",
+     "KR",
+     "PL",
+     "ZA",
+     "TW",
+     "CN",
+     "MD",
+     "CA",
+     "BG",
+     "ES",
+     "IL",
+     "JP",
+     "LT",
+     "DE",
+     "UA",
+     "BE",
+     "NZ",
+     "IT",
+     "AU",
+     "CL",
+     "GE",
+     "NL",
+     "AT"
+    ],
+    "keywords": [],
+    "orgStudyId": "EFC18327",
+    "secondaryIds": [
+     "2025-521037-86",
+     "U1111-1314-5471"
+    ],
+    "primaryOutcomeMeasures": [
+     "Co-primary endpoints EU/EMA: Pivotal Maintenance Sub-Study Cohort 1 Proportion of participants achieving clinical remission per PRO-2 at Week 40",
+     "Co-primary endpoints US/FDA: Pivotal Maintenance Sub-Study Cohort 1 Proportion of participants achieving clinical remission (CDAI) at Week 40",
+     "Proportion of participants achieving Endoscopic Response (SES-CD) at Week 40"
+    ],
+    "secondaryOutcomeMeasures": [
+     "EU/EMA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving CDAI clinical remission at Week 40",
+     "EU/EMA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving PRO-2 clinical remission and endoscopic remission at Week 40",
+     "EU/EMA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission per PRO-2 at Week 40 in the subset of participants with clinical remission per PRO-2 at Week 0 (maintenance of clinical remission per PRO-2)",
+     "EU/EMA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving corticosteroids free PRO-2 remission at Week 40",
+     "Open-Label Extension Sub-Study: Incidence of TEAEs, TEAESIs, TESAEs, and TEAEsleading to permanent study intervention discontinuation",
+     "Pivotal Maintenance Sub-Study Cohort 1: Change from Baseline in IBDQ total score at Week 40",
+     "Pivotal Maintenance Sub-Study Cohort 1: Change from Baseline in PROMIS-Fatigue Short Form 7a T-score at Week 40",
+     "Pivotal Maintenance Sub-Study Cohort 1: Incidence of CD related hospitalization by Week 40",
+     "Pivotal Maintenance Sub-Study Cohort 1: Incidence of treatment-emergent adverse events (TEAEs), TEAE of special interest (TEAESIs), TE serious adverse events (TESAEs) and TEAEs leading to permanent study intervention discontinuation",
+     "Pivotal Maintenance Sub-Study Cohort 1: Incidence of treatment-emergent antidrug antibody (ADA) against duvakitug",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving CDAI clinical response Week 40",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving SES-CD endoscopic remission at Week 40",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving ulcer-free endoscopy (in the subset of participants with ulcers at Baseline) at Week 40",
+     "Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants with no bowel urgency by NRS at Week 40",
+     "Pivotal Maintenance Sub-Study Cohort 1: Serum concentrations of duvakitug measured over time",
+     "US/FDA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving CDAI clinical remission and endoscopic remission at Week 40",
+     "US/FDA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving PRO-2 clinical remission at Week 40",
+     "US/FDA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving clinical remission per CDAI at Week 40 in the subset of participants with clinical remission per CDAI at Week 0 (maintenance of clinical remission per CDAI)",
+     "US/FDA Pivotal Maintenance Sub-Study Cohort 1: Proportion of participants achieving corticosteroids free CDAI clinical remission at Week 40"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Du vakitug dose 2",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Du vakitug dose 3",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug dose 1",
+      "description": "Subcutaneous (SC) injection as per protocol"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_9wtDFsPeSzEPtyoQmc5kVfbdQzx",
+    "nctId": null,
+    "registryId": "CTIS2025-524617-84-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-524617-84-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-524617-84-00",
+    "briefTitle": "A study to investigate the pharmacokinetics and safety of a single dose of duvakitug in healthy adult participants",
+    "officialTitle": "- PKM23567",
+    "briefSummary": "Main Objective:\n\nSecondary Objective:",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-04-09",
+    "primaryCompletionDate": null,
+    "completionDate": "2026-07-07",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi-Aventis Recherche & Developpement",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi-Aventis Recherche & Developpement",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Healthy Volunteers",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1330-1841"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s):"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_4FSE3KEFVU4zQogAXQ3zeIOtPDR",
+    "nctId": "NCT07923383",
+    "registryId": "NCT07923383",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07923383",
+    "url": "https://clinicaltrials.gov/study/NCT07923383",
+    "briefTitle": "An Open-label, DDI Study to Investigate the Effects of Duvakitug on the PK of Selected Cytochrome P450 Substrates",
+    "officialTitle": "An Open-label, Single-sequence Drug-drug Interaction Study to Investigate the Effects of Duvakitug on the Pharmacokinetics of Selected Cytochrome P450 Substrates in Adult Participants With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease",
+    "briefSummary": "This is an open-label, single group, 2-period, Phase 1, single-arm study. The primary purpose of this study is to investigate the effects of duvakitug on the pharmacokinetics of selected cytochrome P450 substrates in adult participants with moderately to severely active ulcerative colitis or Crohn's disease. Approximately 25 participants will be enrolled. The total study duration per participant will be approximately 166 days.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-11-03",
+    "primaryCompletionDate": "2028-08-08",
+    "completionDate": "2028-08-29",
+    "lastUpdateDate": "2026-11-08",
+    "createDate": "2026-11-08",
+    "hasResults": false,
+    "enrollment": 25,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Teva Branded Pharmaceutical Products R&D LLC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Teva Branded Pharmaceutical Products R&D LLC",
+      "organization": {
+       "amassId": "AMOC_AsTGlwVnVFKuQLIWWPxtKxsgjih",
+       "name": "Teva Pharmaceuticals (United States)",
+       "rorId": "03etg4523",
+       "root": {
+        "amassId": "AMOC_VW4HPzG4wRwN8qGK6FsdiTQAsQJ",
+        "name": "Teva Pharmaceuticals (Israel)"
+       }
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Duvakitug"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [
+     "Colitis ulcerative"
+    ],
+    "orgStudyId": "INT20164",
+    "secondaryIds": [
+     "2026-525939-17",
+     "U1111-1332-7822"
+    ],
+    "primaryOutcomeMeasures": [
+     "AUC for CYP isoform specific substrates midazolam, omeprazole, warfarin, caffeine, and metoprolol",
+     "AUClast for CYP isoform specific substrates midazolam, omeprazole, warfarin, caffeine, and metoprolol"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Cmax of CYP substrates alone and after duvakitug administration",
+     "Duvakitug serum concentrations: Ctrough",
+     "Number of participants with TEAEs, TESAEs, TEAESIs, and TEAEs leading to permanent study intervention discontinuation",
+     "Number of participants with anti-drug antibodies against duvakitug",
+     "t1/2 of CYP substrates alone and after duvakitug administration",
+     "tlast of CYP substrates alone and after duvakitug administration",
+     "tmax of CYP substrates alone and after duvakitug administration"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug",
+      "description": "Subcutaneous injection of duvakitug as per protocol and oral administration of caffeine, metoprolol, midazolam, omeprazole, warfarin and vitamin K as per protocol"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_STSUM4jJUpYKPZ5WwQAc4bJOZiJ",
+    "nctId": "NCT07184931",
+    "registryId": "NCT07184931",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07184931",
+    "url": "https://clinicaltrials.gov/study/NCT07184931",
+    "briefTitle": "An Induction Study to Investigate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Crohn's Disease",
+    "officialTitle": "A Multicenter, Multinational, Randomized, Double-blind, Placebo-controlled Phase 3, Induction Study to Evaluate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "This is a multinational, multicenter, randomized, double-blind, placebo-controlled, Phase 3 induction study, comprised of 3 sub-studies, to evaluate the efficacy and safety of duvakitug in participants with moderately to severely active CD. Study details include:\nThe study duration may be up to 35 weeks with:\n* Up to 5-week Screening Period.\n* 12-week Sub-Study 1 (Single Arm Open-Label Feeder Induction) or Sub-Study 2 (Pivotal Induction).\n* 12-week Sub-Study 3 (Extended Induction for non-responders).\n* 6 weeks (45 days) follow-up period for participants who do not enroll into the Pivotal Maintenance Study (EFC18327). The treatment duration will be up to 12 weeks in each sub-study.\nThe number of scheduled study visits for participants who continue to the Pivotal Maintenance Study (EFC18327) will be up to 8 (Sub-Study 1 and Sub-Study 2) and up to 15 for participants who enroll in Sub-Study 3.",
+    "acronym": "STARSCAPE-1",
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-10-01",
+    "primaryCompletionDate": "2029-05-14",
+    "completionDate": "2029-05-14",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 980,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Sanofi",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Teva Branded Pharmaceutical Products R&D LLC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Teva Branded Pharmaceutical Products R&D LLC",
+      "organization": {
+       "amassId": "AMOC_AsTGlwVnVFKuQLIWWPxtKxsgjih",
+       "name": "Teva Pharmaceuticals (United States)",
+       "rorId": "03etg4523",
+       "root": {
+        "amassId": "AMOC_VW4HPzG4wRwN8qGK6FsdiTQAsQJ",
+        "name": "Teva Pharmaceuticals (Israel)"
+       }
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Duvakitug",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "FR",
+     "NL",
+     "TR",
+     "KR",
+     "BR",
+     "CO",
+     "JP",
+     "GR",
+     "US",
+     "NZ",
+     "CH",
+     "CN",
+     "RS",
+     "DE",
+     "AU",
+     "CA",
+     "SK",
+     "CZ",
+     "HU",
+     "AR",
+     "PL",
+     "GB",
+     "ZA",
+     "TW",
+     "UA",
+     "MD",
+     "PR",
+     "BE",
+     "ES",
+     "BG",
+     "AT",
+     "MX",
+     "LT",
+     "GE",
+     "IT",
+     "NO",
+     "CL"
+    ],
+    "keywords": [],
+    "orgStudyId": "EFC18326",
+    "secondaryIds": [
+     "2025-521036-11",
+     "U1111-1314-5319"
+    ],
+    "primaryOutcomeMeasures": [
+     "Sub-Study 2: Co-primary endpoints EU/EMA: Proportion of participants achieving clinical remission per 2-item patient-reported outcome (PRO-2) at Week 12",
+     "Sub-Study 2: Co-primary endpoints EU/EMA: Proportion of participants achieving endoscopic response (SES-CD) at Week 12",
+     "Sub-Study 2: Co-primary endpoints US/FDA: Proportion of participants achieving clinical remission per Crohn's Disease Activity Index (CDAI) at Week 12",
+     "Sub-Study 2: Co-primary endpoints US/FDA: Proportion of participants achieving endoscopic response (Simple Endoscopic Score for Crohn&#x0027;s Disease [SES-CD]) at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Sub-Study 2: Proportion of participants achieving CDAI clinical response at Week 12",
+     "Sub-study 2: Change from baseline in Inflammatory Bowel Disease Questionnaire (IBDQ) total score at Week 12",
+     "Sub-study 2: Change from baseline in Patient-Reported Outcomes Measurement Information System (PROMIS)-Fatigue Short Form 7a T-score at Week 12",
+     "Sub-study 2: EU/EMA: Proportion of participants achievingclinical remission per CDAI at Week 12",
+     "Sub-study 2: EU/EMA: Proportion of participants achievingcorticosteroid free remission per PRO-2 (in thesubset of participants with corticosteroids atbaseline) at Week 12",
+     "Sub-study 2: Incidence of treatment-emergent Anti-drug Antibodies (ADA) against duvakitug",
+     "Sub-study 2: Number of participants with any Treatment Emergent Adverse Events (TEAEs), TEAE of special interest (TEAESIs), TE serious adverse event (TESAEs), and TEAEs leading to permanent study intervention discontinuation",
+     "Sub-study 2: Proportion of participants achieving CDAI clinical remission and endoscopic remission (SES-CD) at Week 12",
+     "Sub-study 2: Proportion of participants achieving CDAI clinical response and endoscopic response (SES-CD) at Week 12",
+     "Sub-study 2: Proportion of participants achieving CDAI clinicalresponse at Week 4",
+     "Sub-study 2: Proportion of participants achieving endoscopic SES-CD remission at Week 12",
+     "Sub-study 2: Proportion of participants achieving ulcer-free endoscopy (in the subset of participants with ulcers at baseline) at Week 12",
+     "Sub-study 2: Proportion of participants with CD-related hospitalizations by Week 12",
+     "Sub-study 2: Proportion of participants with no bowel urgency byNumeric Rating Scale (NRS) at Week 12",
+     "Sub-study 2: Serum concentrations of duvakitug",
+     "Sub-study 2: US/FDA: Proportion of participants achieving clinical remission per PRO-2 at Week 12",
+     "Sub-study 2: US/FDA: Proportion of participants achievingcorticosteroid free remission (in the subset ofparticipants with corticosteroids at baseline) perCDAI at Week 12"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug Dose 2",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "SC injection as per protocol"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Duvakitug Dose 1",
+      "description": "Subcutaneous (SC) Injection as per protocol"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_GNrhDCohxZDJ5gBqkT6gbZyWj9O",
+    "nctId": null,
+    "registryId": "CTIS2026-525939-17-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2026-525939-17-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2026-525939-17-00",
+    "briefTitle": "An open-label, DDI study to investigate the effects of duvakitug on the PK of selected cytochrome P450 substrates",
+    "officialTitle": "- INT20164",
+    "briefSummary": "Main Objective:\n\nSecondary Objective:",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-10-24",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": null,
+    "sponsorName": "Sanofi-Aventis Recherche & Developpement",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi-Aventis Recherche & Developpement",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis ulcerative, Crohn's disease",
+     "Crohn\u00b4s disease",
+     "Colitis ulcerative",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1332-7822"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s):"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_AqeV6GJ7zH4UrBebpfTMOtRKOCS",
+    "nctId": "NCT05668013",
+    "registryId": "NCT05668013",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05668013",
+    "url": "https://clinicaltrials.gov/study/NCT05668013",
+    "briefTitle": "A Study to Evaluate the Long-Term Effect of TEV-48574 in Moderate to Severe Ulcerative Colitis or Crohn's Disease",
+    "officialTitle": "A Phase 2b, Randomized, Double-Blind Long-Term Extension Study to Evaluate Pharmacokinetics, Efficacy, Safety, and Tolerability of TEV-48574 in Adult Patients With Moderate to Severe Ulcerative Colitis or Crohn's Disease Who Completed the Treatment Phase of the Dose-Ranging Study (RELIEVE UCCD LTE)",
+    "briefSummary": "The primary objective of the study is to evaluate the efficacy of 2 different maintenance dose regimens of TEV-48574 subcutaneous (sc) administered every 4 weeks (Q4W) in adult participants with inflammatory bowel disease (IBD).\nSecondary objectives of the study are to:\n* evaluate the efficacy of 2 different maintenance dose regimens of TEV-48574 sc administered Q4W in adult participants with IBD\n* evaluate the safety and tolerability of 2 different maintenance dose regimens of TEV-48574 sc administered Q4W in adult participants with IBD\n* evaluate the immunogenicity of 2 different maintenance dose regimens of TEV-48574 sc administered Q4W in adult participants with IBD\nThe total duration for a participant in the double-blind period only is 66 weeks; and for a participant in the open-label extension (OLE) period, up to an additional 268 weeks.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-01-11",
+    "primaryCompletionDate": "2026-01-05",
+    "completionDate": "2027-01-31",
+    "lastUpdateDate": "2026-11-14",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 247,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Teva Branded Pharmaceutical Products R&D LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Sanofi"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Teva Branded Pharmaceutical Products R&D LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_AsTGlwVnVFKuQLIWWPxtKxsgjih",
+      "name": "Teva Pharmaceuticals (United States)",
+      "rorId": "03etg4523",
+      "root": {
+       "amassId": "AMOC_VW4HPzG4wRwN8qGK6FsdiTQAsQJ",
+       "name": "Teva Pharmaceuticals (Israel)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Sanofi",
+      "organization": {
+       "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+       "name": "Sanofi (France)",
+       "rorId": "02n6c9837",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "TEV-48574 Dose Regimen A",
+     "TEV-48574 Dose Regiment B"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "SK",
+     "US",
+     "CZ",
+     "HU",
+     "PL",
+     "UA",
+     "BG",
+     "ES",
+     "JP",
+     "DE",
+     "GB",
+     "NO",
+     "IT",
+     "GE",
+     "AT"
+    ],
+    "keywords": [],
+    "orgStudyId": "TV48574-IMM-20038",
+    "secondaryIds": [
+     "2022-002593-89",
+     "2024-515027-11-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of participants with moderate to severe Crohn's disease (CD) who show an endoscopic response as defined by the Endoscopic Score for Crohn's Disease",
+     "Number of participants with moderate to severe ulcerative colitis (UC) who show clinical remission as defined by the Mayo score"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of ADA positive participants with the presence of neutralizing ADA",
+     "Number of participants who experience adverse events in the double-blind period",
+     "Number of participants who experience adverse events in the open-label (OL) period",
+     "Number of participants who stopped taking the investigational medicinal product (IMP) due to adverse events in the double-blind period",
+     "Number of participants who stopped taking the investigational medicinal product (IMP) due to adverse events in the open-label (OL) period",
+     "Number of participants with moderate to severe CD in clinical remission as defined by CDAI score",
+     "Number of participants with moderate to severe CD with Corticosteroid-free clinical remission based on CDAI",
+     "Number of participants with moderate to severe CD with Corticosteroid-free endoscopic response based on SES-CD",
+     "Number of participants with moderate to severe CD with a clinical response based on Crohn's Disease Activity Index",
+     "Number of participants with moderate to severe UC in Endoscopic remission as defined by Mayo score",
+     "Number of participants with moderate to severe UC with Corticosteroid-free clinical remission based on the modified Mayo score",
+     "Number of participants with moderate to severe UC with Endoscopic improvement as defined by Mayo score",
+     "Number of participants with moderate to severe UC with a clinical response as defined by Mayo score",
+     "Number of participants with treatment emergent Anti-Drug Antibodies (ADA)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574 Dose Regimen A for Crohn's Disease (CD)",
+      "description": "Administered by subcutaneous infusion for participants with CD"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574 Dose Regimen B for Crohn's Disease (CD)",
+      "description": "Administered by subcutaneous infusion for participants with CD"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574 Dose Regimen A for Ulcerative Colitis (UC)",
+      "description": "Administered by subcutaneous infusion for participants with UC"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574 Dose Regimen B for Ulcerative Colitis (UC)",
+      "description": "Administered by subcutaneous infusion for participants with UC"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_7YQC4QP3OA6OSoyyroHPJm6bDQ3",
+    "nctId": "NCT05499130",
+    "registryId": "NCT05499130",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05499130",
+    "url": "https://clinicaltrials.gov/study/NCT05499130",
+    "briefTitle": "A Study to Test the Effect of TEV-48574 in Moderate to Severe Ulcerative Colitis or Crohn's Disease",
+    "officialTitle": "A 14 Week Phase 2b, Randomized, Double-Blind, Dose-Ranging Study to Determine the Pharmacokinetics, Efficacy, Safety and Tolerability of TEV-48574 in Adult Patients With Ulcerative Colitis or Crohn's Disease (RELIEVE UCCD)",
+    "briefSummary": "The primary objective is to characterize the efficacy TEV-48574 in adult participants with IBD (moderate to severe Ulcerative Colitis (UC) or Crohn's Disease (CD)) as assessed by induction of clinical remission (UC) and endoscopic response (CD) at week 14.\nSecondary objectives:\n* To evaluate the efficacy of 2 different doses of TEV-48574 as assessed by multiple standard measures\n* To evaluate the safety and tolerability of 2 different doses of TEV-48574\n* To evaluate the immunogenicity of 2 different dioses of TEV-48574\nThe study will consist of a screening period of up to 6 weeks (42 days), a 14-week treatment period, and a 4-week follow-up period.",
+    "acronym": "RELIEVE UCCD",
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-09-30",
+    "primaryCompletionDate": "2024-11-12",
+    "completionDate": "2024-11-12",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 290,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Teva Branded Pharmaceutical Products R&D, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Sanofi"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Teva Branded Pharmaceutical Products R&D, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_AsTGlwVnVFKuQLIWWPxtKxsgjih",
+      "name": "Teva Pharmaceuticals (United States)",
+      "rorId": "03etg4523",
+      "root": {
+       "amassId": "AMOC_VW4HPzG4wRwN8qGK6FsdiTQAsQJ",
+       "name": "Teva Pharmaceuticals (Israel)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Sanofi",
+      "organization": {
+       "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+       "name": "Sanofi (France)",
+       "rorId": "02n6c9837",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "TEV-48574"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "ES",
+     "US",
+     "SK",
+     "DE",
+     "IT",
+     "CZ",
+     "HU",
+     "PL",
+     "FR",
+     "UA",
+     "BE",
+     "JP",
+     "BG",
+     "AT",
+     "GB",
+     "NO",
+     "GE",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "TV48574-IMM-20036",
+    "secondaryIds": [
+     "2021-006881-19",
+     "2024-511089-36-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Moderate to Severe CD Who Showed an Endoscopic Response as Defined by the SES-CD",
+     "Number of Participants With Moderate to Severe UC Who Showed Clinical Remission as Defined by the MMS"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of ADA Positive Participants With the Presence of Neutralizing ADA",
+     "Number of Participants Who Experienced Treatment-emergent Adverse Events (TEAEs)",
+     "Number of Participants Who Stopped Taking the Investigational Medicinal Product (IMP) Due to AEs",
+     "Number of Participants With Moderate to Severe CD With a Clinical Remission as Defined by CDAI Score",
+     "Number of Participants With Moderate to Severe CD With a Clinical Remission as Defined by PRO2-CD Score",
+     "Number of Participants With Moderate to Severe CD With a Clinical Response as Defined by Crohn's Disease Activity Index (CDAI) Score",
+     "Number of Participants With Moderate to Severe CD With a Clinical Response as Defined by PRO2-CD Score",
+     "Number of Participants With Moderate to Severe CD With an Endoscopic Response as Defined by the Modified Multiplier-Simple Endoscopic Score (MM-SES-CD)",
+     "Number of Participants With Moderate to Severe UC With Endoscopic Improvement as Defined by the Mayo Endoscopic Subscore (MES)",
+     "Number of Participants With Moderate to Severe UC With Endoscopic Remission as Defined by the MES",
+     "Number of Participants With Moderate to Severe UC With a Clinical Remission as Defined by PRO2 Score",
+     "Number of Participants With Moderate to Severe UC With a Clinical Response as Defined by 2-item Patient-reported Outcome (PRO2) Score",
+     "Number of Participants With Moderate to Severe UC With a Clinical Response as Defined by the MMS",
+     "Number of Participants With Treatment-emergent Anti-Drug Antibodies (ADAs)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2025-12-05",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574, 450 mg (CD)",
+      "description": "Administered by subcutaneous infusion for participants with CD"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574, 900 mg (CD)",
+      "description": "Administered by subcutaneous infusion for participants with CD"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574, 1800 mg (CD)",
+      "description": "Administered by subcutaneous infusion for participants with CD. This arm was discontinued with Amend 03."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574, 450 mg (UC)",
+      "description": "Administered by subcutaneous infusion for participants with UC"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574, 900 mg (UC)",
+      "description": "Administered by subcutaneous infusion for participants with UC"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TEV-48574, 1800 mg (UC)",
+      "description": "Administered by subcutaneous infusion for participants with UC. This arm was discontinued with Amend 03."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo CD",
+      "description": "Matching Placebo"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo UC",
+      "description": "Matching Placebo"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_GlOUbxPDm6dcdpi2EEhJtLgtMVl",
+    "nctId": null,
+    "registryId": "ChiCTR2100042248",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=119846",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=119846",
+    "briefTitle": "Flumatinib combined with chemotherapy for adult Philadelphia chromosome/BCR-ABL1 positive acute lymphoblastic leukemia: a prospective study",
+    "officialTitle": "Flumatinib combined with chemotherapy for adult Philadelphia chromosome/BCR-ABL1 positive acute lymphoblastic leukemia: a prospective study",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-01-18",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-28",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 61,
+    "enrollmentType": null,
+    "sponsorName": "Shanghai Institute of Hematology, Ruijin Hospital Affiliated to Shanghai Jiaotong University School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shanghai Institute of Hematology, Ruijin Hospital Affiliated to Shanghai Jiaotong University School of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_TZLEi4kE0ArYFhsdYniIEtPaw7I",
+      "name": "Shanghai Institute of Hematology",
+      "rorId": "03fz4ce66",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "adult Philadelphia chromosome/BCR-ABL1 positive acute lymphoblastic leukemia"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "flumatinib combined with chemotherapy"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "progression free survival",
+     "overall survival",
+     "minimal residual disease"
+    ],
+    "secondaryOutcomeMeasures": [
+     "complete remission",
+     "safety",
+     "mutation rate of Abl kinase domain"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

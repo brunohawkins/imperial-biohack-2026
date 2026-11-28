@@ -1,0 +1,212 @@
+{
+ "core": "genecore",
+ "query": "MMP9",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_OVAcnPQszrxrl9UZ2VqM2Rnd8TX",
+    "ensemblGeneId": "ENSG00000100985",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7176",
+    "symbol": "MMP9",
+    "name": "matrix metallopeptidase 9",
+    "synonyms": [
+     "CLG4B",
+     "MMP-9",
+     "GELB",
+     "MANDP2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Proteins of the matrix metalloproteinase (MMP) family are involved in the breakdown of extracellular matrix in normal physiological processes, such as embryonic development, reproduction, and tissue remodeling, as well as in disease processes, such as arthritis and metastasis. Most MMP's are secreted as inactive proproteins which are activated when cleaved by extracellular proteinases. The enzyme encoded by this gene degrades type IV and V collagens. Studies in rhesus monkeys suggest that the enzyme is involved in IL-8-induced mobilization of hematopoietic progenitor cells from bone marrow, and murine studies suggest a role in tumor-associated tissue remodeling. [provided by RefSeq, Jul 2008]",
+    "location": "20q13.12",
+    "chromosome": "20",
+    "strand": "+",
+    "entrezGeneId": "4318",
+    "hgncId": "HGNC:7176",
+    "uniprotIds": [
+     "P14780"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "891",
+      "name": "M10 matrix metallopeptidases"
+     },
+     {
+      "id": "3607",
+      "name": "Elastases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000372330.3",
+     "NM_004994.3"
+    ],
+    "omimId": [
+     "120361"
+    ],
+    "orphanet": "208342",
+    "iuphar": "HGNC:7176",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of catalytic activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "NVS_ENZ_hMMP9",
+        "type": "biochemical"
+       },
+       {
+        "name": "NVS_ENZ_hMMP9_Activator",
+        "type": "biochemical"
+       }
+      ]
+     },
+     {
+      "event": "regulation of gene expression",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "keratinocytes and foreskin fibroblasts"
+      ],
+      "sources": [
+       {
+        "name": "BSK_KF3CT_MMP9_down",
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Protease",
+      "Metallo protease",
+      "Metallo protease MAM clan",
+      "Metallo protease M10A subfamily"
+     ],
+     "leafChemblClassId": 82
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 412,
+      "expected": 408.39,
+      "oe": 1.0088,
+      "oeLower": 0.9309,
+      "oeUpper": 1.0945,
+      "constraintZ": -0.1067
+     },
+     "missense": {
+      "observed": 943,
+      "expected": 972.97,
+      "oe": 0.9692,
+      "oeLower": 0.9189,
+      "oeUpper": 1.0227,
+      "constraintZ": 0.4098
+     },
+     "lossOfFunction": {
+      "observed": 73,
+      "expected": 76.374,
+      "oe": 0.9558,
+      "oeLower": 0.7914,
+      "oeUpper": 1.1613,
+      "loeuf": 1.1613,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 13222
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1253,
+     "dependentCellLines": 1,
+     "meanGeneEffect": -0.0114,
+     "medianGeneEffect": -0.0097,
+     "minGeneEffect": -0.5176,
+     "topDependencies": [
+      {
+       "cellLineName": "OC 314",
+       "depmapId": "ACH-000962",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5176,
+       "expression": 0.0224
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_1DA87dgItcD5tSxbI5dvF9I7fnm",
+    "ensemblGeneId": "ENSG00000204044",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53143",
+    "symbol": "SLC12A5-AS1",
+    "name": "SLC12A5 and MMP9 antisense RNA 1",
+    "synonyms": [
+     "RP11-465L10.10"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "20q13.12",
+    "chromosome": "20",
+    "strand": "-",
+    "entrezGeneId": "109729184",
+    "hgncId": "HGNC:53143",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

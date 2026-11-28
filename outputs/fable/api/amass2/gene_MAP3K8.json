@@ -1,0 +1,174 @@
+{
+ "core": "genecore",
+ "query": "MAP3K8",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_YcTipAdzuOUAbR3otctJAlGpuml",
+    "ensemblGeneId": "ENSG00000107968",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6860",
+    "symbol": "MAP3K8",
+    "name": "mitogen-activated protein kinase kinase kinase 8",
+    "synonyms": [
+     "Tpl-2",
+     "EST",
+     "c-COT",
+     "MEKK8",
+     "COT",
+     "ESTF",
+     "TPL-2",
+     "AURA2",
+     "TPL2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene is an oncogene that encodes a member of the serine/threonine protein kinase family. The encoded protein localizes to the cytoplasm and can activate both the MAP kinase and JNK kinase pathways. This protein was shown to activate IkappaB kinases, and thus induce the nuclear production of NF-kappaB. This protein was also found to promote the production of TNF-alpha and IL-2 during T lymphocyte activation. This gene may also utilize a downstream in-frame translation start codon, and thus produce an isoform containing a shorter N-terminus. The shorter isoform has been shown to display weaker transforming activity. Alternate splicing results in multiple transcript variants that encode the same protein. [provided by RefSeq, Sep 2011]",
+    "location": "10p11.23",
+    "chromosome": "10",
+    "strand": "+",
+    "entrezGeneId": "1326",
+    "hgncId": "HGNC:6860",
+    "uniprotIds": [
+     "P41279"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "654",
+      "name": "Mitogen-activated protein kinase kinase kinases"
+     },
+     {
+      "id": "3938",
+      "name": "STE-unique family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000263056.6",
+     "NM_005204.4"
+    ],
+    "omimId": [
+     "191195"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:6860",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Kinase",
+      "Protein Kinase",
+      "STE protein kinase group",
+      "STE protein kinase STE11 family"
+     ],
+     "leafChemblClassId": 261
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 223,
+      "expected": 214.26,
+      "oe": 1.0408,
+      "oeLower": 0.9333,
+      "oeUpper": 1.1629,
+      "constraintZ": -0.3561
+     },
+     "missense": {
+      "observed": 419,
+      "expected": 584.95,
+      "oe": 0.7163,
+      "oeLower": 0.6614,
+      "oeUpper": 0.7766,
+      "constraintZ": 2.9264
+     },
+     "lossOfFunction": {
+      "observed": 22,
+      "expected": 45.81,
+      "oe": 0.4803,
+      "oeLower": 0.3431,
+      "oeUpper": 0.6858,
+      "loeuf": 0.6858,
+      "pli": 0.0083,
+      "loeufDecile": 3,
+      "loeufRank": 5721
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1256,
+     "dependentCellLines": 5,
+     "meanGeneEffect": 0.0379,
+     "medianGeneEffect": 0.0438,
+     "minGeneEffect": -0.9621,
+     "topDependencies": [
+      {
+       "cellLineName": "FLO-1",
+       "depmapId": "ACH-001500",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.9621,
+       "expression": 5.2117
+      },
+      {
+       "cellLineName": "HCC70",
+       "depmapId": "ACH-000668",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.7055,
+       "expression": 5.5684
+      },
+      {
+       "cellLineName": "BC-1",
+       "depmapId": "ACH-002214",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6725,
+       "expression": 3.3075
+      },
+      {
+       "cellLineName": "SNU-C1",
+       "depmapId": "ACH-000722",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5836,
+       "expression": 3.3624
+      },
+      {
+       "cellLineName": "WSU-NHL",
+       "depmapId": "ACH-001709",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5775,
+       "expression": 6.3703
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

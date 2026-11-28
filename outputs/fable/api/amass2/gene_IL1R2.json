@@ -1,0 +1,354 @@
+{
+ "core": "genecore",
+ "query": "IL1R2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_5DkF5gmpZe4ReZXVk08QdlvPgP3",
+    "ensemblGeneId": "ENSG00000115590",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5994",
+    "symbol": "IL1R2",
+    "name": "interleukin 1 receptor type 2",
+    "synonyms": [
+     "CD121b",
+     "IL1RB",
+     "IL-1R-2",
+     "IL-1RT-2",
+     "IL-1RT2",
+     "IL-1R-beta",
+     "mIL-1R2",
+     "mIL-1RII",
+     "sIL-1R2",
+     "sIL-1RII",
+     "CDw121b",
+     "IL1R2c"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytokine receptor that belongs to the interleukin 1 receptor family. This protein binds interleukin alpha (IL1A), interleukin beta (IL1B), and interleukin 1 receptor, type I(IL1R1/IL1RA), and acts as a decoy receptor that inhibits the activity of its ligands. Interleukin 4 (IL4) is reported to antagonize the activity of interleukin 1 by inducing the expression and release of this cytokine. This gene and three other genes form a cytokine receptor gene cluster on chromosome 2q12. Alternative splicing results in multiple transcript variants and protein isoforms. Alternative splicing produces both membrane-bound and soluble proteins. A soluble protein is also produced by proteolytic cleavage. [provided by RefSeq, May 2012]",
+    "location": "2q11.2",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "7850",
+    "hgncId": "HGNC:5994",
+    "uniprotIds": [
+     "P27930"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "594",
+      "name": "Immunoglobulin like domain containing"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000332549.8",
+     "NM_004633.4"
+    ],
+    "omimId": [
+     "147811"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:5994",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 207,
+      "expected": 189.58,
+      "oe": 1.0919,
+      "oeLower": 0.9751,
+      "oeUpper": 1.2252,
+      "constraintZ": -0.7547
+     },
+     "missense": {
+      "observed": 537,
+      "expected": 502.01,
+      "oe": 1.0697,
+      "oeLower": 0.9968,
+      "oeUpper": 1.1488,
+      "constraintZ": -0.6661
+     },
+     "lossOfFunction": {
+      "observed": 46,
+      "expected": 39.494,
+      "oe": 1.1647,
+      "oeLower": 0.9196,
+      "oeUpper": 1.4892,
+      "loeuf": 1.4892,
+      "pli": 0,
+      "loeufDecile": 8,
+      "loeufRank": 16267
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1243,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.02,
+     "medianGeneEffect": 0.0263,
+     "minGeneEffect": -0.6488,
+     "topDependencies": [
+      {
+       "cellLineName": "SUM-52PE",
+       "depmapId": "ACH-001396",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.6488,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_gCxfWo2gVZdJm66cAbrg1dIe1x",
+    "ensemblGeneId": "ENSG00000115602",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5998",
+    "symbol": "IL33R",
+    "name": "interleukin 33 receptor",
+    "synonyms": [
+     "IL-33R",
+     "ST2",
+     "FIT-1",
+     "ST2L",
+     "ST2V",
+     "DER4",
+     "T1",
+     "IL1RL1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the interleukin 1 receptor family. Studies of the similar gene in mouse suggested that this receptor can be induced by proinflammatory stimuli, and may be involved in the function of helper T cells. This gene, interleukin 1 receptor, type I (IL1R1), interleukin 1 receptor, type II (IL1R2) and interleukin 1 receptor-like 2 (IL1RL2) form a cytokine receptor gene cluster in a region mapped to chromosome 2q12. Alternative splicing of this gene results in multiple transcript variants. [provided by RefSeq, Jul 2008]",
+    "location": "2q12.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "9173",
+    "hgncId": "HGNC:5998",
+    "uniprotIds": [
+     "Q01638"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "593",
+      "name": "I-set domain containing"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     },
+     {
+      "id": "1296",
+      "name": "TIR domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000233954.6",
+     "NM_016232.5"
+    ],
+    "omimId": [
+     "601203"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:5998",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 275,
+      "expected": 236.01,
+      "oe": 1.1652,
+      "oeLower": 1.0561,
+      "oeUpper": 1.2876,
+      "constraintZ": -1.5141
+     },
+     "missense": {
+      "observed": 773,
+      "expected": 662.88,
+      "oe": 1.1661,
+      "oeLower": 1.0995,
+      "oeUpper": 1.2375,
+      "constraintZ": -1.8242
+     },
+     "lossOfFunction": {
+      "observed": 32,
+      "expected": 50.87,
+      "oe": 0.6291,
+      "oeLower": 0.4748,
+      "oeUpper": 0.845,
+      "loeuf": 0.845,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 8019
+     }
+    },
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_PAK7IR8Yj0WxTCTNA8IwWQnPOzf",
+    "ensemblGeneId": "ENSG00000115598",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5999",
+    "symbol": "IL36R",
+    "name": "interleukin 36 receptor",
+    "synonyms": [
+     "IL1R-rp2",
+     "IL1RRP2",
+     "IL-36R",
+     "IL1RL2",
+     "IL-1Rrp2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the interleukin 1 receptor family. An experiment with transient gene expression demonstrated that this receptor was incapable of binding to interleukin 1 alpha and interleukin 1 beta with high affinity. This gene and four other interleukin 1 receptor family genes, including interleukin 1 receptor, type I (IL1R1), interleukin 1 receptor, type II (IL1R2), interleukin 1 receptor-like 1 (IL1RL1), and interleukin 18 receptor 1 (IL18R1), form a cytokine receptor gene cluster in a region mapped to chromosome 2q12. [provided by RefSeq, Jul 2008]",
+    "location": "2q12.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "8808",
+    "hgncId": "HGNC:5999",
+    "uniprotIds": [
+     "Q9HB29"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "594",
+      "name": "Immunoglobulin like domain containing"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     },
+     {
+      "id": "1296",
+      "name": "TIR domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000264257.7",
+     "NM_003854.4"
+    ],
+    "omimId": [
+     "604512"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:5999",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 305,
+      "expected": 264.58,
+      "oe": 1.1528,
+      "oeLower": 1.05,
+      "oeUpper": 1.2674,
+      "constraintZ": -1.4828
+     },
+     "missense": {
+      "observed": 729,
+      "expected": 709.26,
+      "oe": 1.0278,
+      "oeLower": 0.9674,
+      "oeUpper": 1.0927,
+      "constraintZ": -0.3161
+     },
+     "lossOfFunction": {
+      "observed": 68,
+      "expected": 66.756,
+      "oe": 1.0186,
+      "oeLower": 0.8378,
+      "oeUpper": 1.2464,
+      "loeuf": 1.2464,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 14288
+     }
+    },
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

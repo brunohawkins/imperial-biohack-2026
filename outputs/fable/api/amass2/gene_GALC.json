@@ -1,0 +1,144 @@
+{
+ "core": "genecore",
+ "query": "GALC",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_JmHLvqFcaLAsFpWkd0Ltzxi3S5Y",
+    "ensemblGeneId": "ENSG00000054983",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4115",
+    "symbol": "GALC",
+    "name": "galactosylceramidase",
+    "synonyms": [
+     "GALCERase"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a lysosomal protein which hydrolyzes the galactose ester bonds of galactosylceramide, galactosylsphingosine, lactosylceramide, and monogalactosyldiglyceride. Mutations in this gene have been associated with Krabbe disease, also known as globoid cell leukodystrophy. Alternate transcriptional splice variants, encoding different isoforms, have been characterized. [provided by RefSeq, Jul 2008]",
+    "location": "14q31.3",
+    "chromosome": "14",
+    "strand": "-",
+    "entrezGeneId": "2581",
+    "hgncId": "HGNC:4115",
+    "uniprotIds": [
+     "P54803"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1650",
+      "name": "Glycoside hydrolase family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000261304.7",
+     "NM_000153.4"
+    ],
+    "omimId": [
+     "606890"
+    ],
+    "orphanet": "121995",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Hydrolase"
+     ],
+     "leafChemblClassId": 646
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 357,
+      "expected": 306.7,
+      "oe": 1.164,
+      "oeLower": 1.0677,
+      "oeUpper": 1.2706,
+      "constraintZ": -1.7137
+     },
+     "missense": {
+      "observed": 882,
+      "expected": 855.93,
+      "oe": 1.0305,
+      "oeLower": 0.9752,
+      "oeUpper": 1.0894,
+      "constraintZ": -0.38
+     },
+     "lossOfFunction": {
+      "observed": 77,
+      "expected": 91.795,
+      "oe": 0.8388,
+      "oeLower": 0.6979,
+      "oeUpper": 1.0139,
+      "loeuf": 1.0139,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 10858
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1255,
+     "dependentCellLines": 4,
+     "meanGeneEffect": -0.0631,
+     "medianGeneEffect": -0.0577,
+     "minGeneEffect": -0.5164,
+     "topDependencies": [
+      {
+       "cellLineName": "HEC-151",
+       "depmapId": "ACH-000972",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.5164,
+       "expression": 0.1442
+      },
+      {
+       "cellLineName": "BT-16",
+       "depmapId": "ACH-001020",
+       "tissue": "other",
+       "disease": "Embryonal Tumor",
+       "geneEffect": -0.5145,
+       "expression": 3.1673
+      },
+      {
+       "cellLineName": "SNU-1079",
+       "depmapId": "ACH-000209",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -0.5054,
+       "expression": 0.2106
+      },
+      {
+       "cellLineName": "TC-138",
+       "depmapId": "ACH-001430",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.5006,
+       "expression": 0.445
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

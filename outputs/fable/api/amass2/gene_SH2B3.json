@@ -1,0 +1,116 @@
+{
+ "core": "genecore",
+ "query": "SH2B3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_5d5F8G88vEVZP9Zl7yxoOogSDIf",
+    "ensemblGeneId": "ENSG00000111252",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29605",
+    "symbol": "SH2B3",
+    "name": "SH2B adaptor protein 3",
+    "synonyms": [
+     "LNK",
+     "IDDM20"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the SH2B adaptor family of proteins, which are involved in a range of signaling activities by growth factor and cytokine receptors. The encoded protein is a key negative regulator of cytokine signaling and plays a critical role in hematopoiesis. Mutations in this gene have been associated with susceptibility to celiac disease type 13 and susceptibility to insulin-dependent diabetes mellitus. Alternatively spliced transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Apr 2014]",
+    "location": "12q24.12",
+    "chromosome": "12",
+    "strand": "+",
+    "entrezGeneId": "10019",
+    "hgncId": "HGNC:29605",
+    "uniprotIds": [
+     "Q9UQQ2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "682",
+      "name": "Pleckstrin homology domain containing"
+     },
+     {
+      "id": "741",
+      "name": "SH2 domain containing"
+     },
+     {
+      "id": "4018",
+      "name": "SH2B adaptor protein family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000341259.7",
+     "NM_005475.3"
+    ],
+    "omimId": [
+     "605093"
+    ],
+    "orphanet": "394580",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 396,
+      "expected": 376,
+      "oe": 1.0532,
+      "oeLower": 0.9702,
+      "oeUpper": 1.1445,
+      "constraintZ": -0.6154
+     },
+     "missense": {
+      "observed": 952,
+      "expected": 834.28,
+      "oe": 1.1411,
+      "oeLower": 1.0821,
+      "oeUpper": 1.2038,
+      "constraintZ": -1.7382
+     },
+     "lossOfFunction": {
+      "observed": 43,
+      "expected": 51.882,
+      "oe": 0.8288,
+      "oeLower": 0.6493,
+      "oeUpper": 1.0688,
+      "loeuf": 1.0688,
+      "pli": 0,
+      "loeufDecile": 6,
+      "loeufRank": 11803
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0275,
+     "medianGeneEffect": 0.0239,
+     "minGeneEffect": -0.4656,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

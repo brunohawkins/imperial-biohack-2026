@@ -1,0 +1,720 @@
+{
+ "core": "genecore",
+ "query": "TNF",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_ETfcNljIN20ph4W7AXTgMhPNP6U",
+    "ensemblGeneId": "ENSG00000232810",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11892",
+    "symbol": "TNF",
+    "name": "tumor necrosis factor",
+    "synonyms": [
+     "TNFSF2",
+     "DIF",
+     "TNF-alpha",
+     "TNFA",
+     "TNF-a",
+     "NTF",
+     "ICD1",
+     "ICD2",
+     "IMD127",
+     "TNLG1F"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a multifunctional proinflammatory cytokine that belongs to the tumor necrosis factor (TNF) superfamily. This cytokine is mainly secreted by macrophages. It can bind to, and thus functions through its receptors TNFRSF1A/TNFR1 and TNFRSF1B/TNFBR. This cytokine is involved in the regulation of a wide spectrum of biological processes including cell proliferation, differentiation, apoptosis, lipid metabolism, and coagulation. This cytokine has been implicated in a variety of diseases, including autoimmune diseases, insulin resistance, psoriasis, rheumatoid arthritis ankylosing spondylitis, tuberculosis, autosomal dominant polycystic kidney disease, and cancer. Mutations in this gene affect susceptibility to cerebral malaria, septic shock, and Alzheimer disease. Knockout studies in mice also suggested the neuroprotective function of this cytokine. [provided by RefSeq, Aug 2020]",
+    "location": "6p21.33",
+    "chromosome": "6",
+    "strand": "+",
+    "entrezGeneId": "7124",
+    "hgncId": "HGNC:11892",
+    "uniprotIds": [
+     "P01375"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "781",
+      "name": "Tumor necrosis factor superfamily"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000449264.3",
+     "NM_000594.4"
+    ],
+    "omimId": [
+     "191160"
+    ],
+    "orphanet": "139204",
+    "iuphar": "HGNC:11892",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of gene expression",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "umbilical vein endothelium and peripheral blood mononuclear cells"
+      ],
+      "sources": [
+       {
+        "name": "BSK_LPS_TNFa_down",
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Toxic liver disease",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000232810",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "ethambutol induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "isoniazid induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "pyrazinamide induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "rifampin induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "chance of severe hypersensitivity to carbamazepine treatment",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000232810",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "carbamazepine induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "chance of severe hypersensitivity",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000232810",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "carbamazepine induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "hand-foot syndrome",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000232810",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "sorafenib induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "insufficient data",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000232810",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "carbamazepine induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "neuropathy",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000232810",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "stavudine induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "thrombocytopenia",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000232810",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "carboplatin induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "gemcitabine induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 123,
+      "expected": 130.23,
+      "oe": 0.9445,
+      "oeLower": 0.816,
+      "oeUpper": 1.0971,
+      "constraintZ": 0.3779
+     },
+     "missense": {
+      "observed": 216,
+      "expected": 296.64,
+      "oe": 0.7282,
+      "oeLower": 0.6518,
+      "oeUpper": 0.8151,
+      "constraintZ": 1.9968
+     },
+     "lossOfFunction": {
+      "observed": 7,
+      "expected": 21.797,
+      "oe": 0.3211,
+      "oeLower": 0.1826,
+      "oeUpper": 0.6032,
+      "loeuf": 0.6032,
+      "pli": 0.8361,
+      "loeufDecile": 2,
+      "loeufRank": 4651
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1252,
+     "dependentCellLines": 6,
+     "meanGeneEffect": -0.12,
+     "medianGeneEffect": -0.1232,
+     "minGeneEffect": -0.5626,
+     "topDependencies": [
+      {
+       "cellLineName": "H357",
+       "depmapId": "ACH-001509",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.5626,
+       "expression": 0.7541
+      },
+      {
+       "cellLineName": "BICR 78",
+       "depmapId": "ACH-001332",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.5518,
+       "expression": 0.4783
+      },
+      {
+       "cellLineName": "OCUM-1",
+       "depmapId": "ACH-000247",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5166,
+       "expression": 0.0347
+      },
+      {
+       "cellLineName": "Mel270",
+       "depmapId": "ACH-002014",
+       "tissue": "eye",
+       "disease": "Ocular Melanoma",
+       "geneEffect": -0.5127,
+       "expression": 0
+      },
+      {
+       "cellLineName": "SMZ-1",
+       "depmapId": "ACH-001197",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.5075,
+       "expression": 4.3548
+      },
+      {
+       "cellLineName": "C32",
+       "depmapId": "ACH-000580",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.5049,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_CuU8Gk35Y9qbnxanRABdPVTah9u",
+    "ensemblGeneId": "ENSG00000028137",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11917",
+    "symbol": "TNFRSF1B",
+    "name": "TNF receptor superfamily member 1B",
+    "synonyms": [
+     "TNFBR",
+     "TNFR80",
+     "TNF-R75",
+     "TNF-R-II",
+     "p75",
+     "CD120b",
+     "TNFR2",
+     "TNF-R2",
+     "TNF-RII",
+     "TNFR-II",
+     "TBPII",
+     "TNFR1B",
+     "p75TNFR"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the TNF-receptor superfamily. This protein and TNF-receptor 1 form a heterocomplex that mediates the recruitment of two anti-apoptotic proteins, c-IAP1 and c-IAP2, which possess E3 ubiquitin ligase activity. The function of IAPs in TNF-receptor signalling is unknown, however, c-IAP1 is thought to potentiate TNF-induced apoptosis by the ubiquitination and degradation of TNF-receptor-associated factor 2, which mediates anti-apoptotic signals. Knockout studies in mice also suggest a role of this protein in protecting neurons from apoptosis by stimulating antioxidative pathways. [provided by RefSeq, Jul 2008]",
+    "location": "1p36.22",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "7133",
+    "hgncId": "HGNC:11917",
+    "uniprotIds": [
+     "P20333"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "782",
+      "name": "Tumor necrosis factor receptor superfamily"
+     },
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000376259.7",
+     "NM_001066.3"
+    ],
+    "omimId": [
+     "191191"
+    ],
+    "orphanet": "448527",
+    "iuphar": "HGNC:11917",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 252,
+      "expected": 261.1,
+      "oe": 0.9651,
+      "oeLower": 0.871,
+      "oeUpper": 1.0713,
+      "constraintZ": 0.3361
+     },
+     "missense": {
+      "observed": 541,
+      "expected": 619.89,
+      "oe": 0.8727,
+      "oeLower": 0.8135,
+      "oeUpper": 0.937,
+      "constraintZ": 1.3513
+     },
+     "lossOfFunction": {
+      "observed": 19,
+      "expected": 44.65,
+      "oe": 0.4255,
+      "oeLower": 0.2968,
+      "oeUpper": 0.6244,
+      "loeuf": 0.6244,
+      "pli": 0.1565,
+      "loeufDecile": 2,
+      "loeufRank": 4928
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 1,
+     "meanGeneEffect": -0.0192,
+     "medianGeneEffect": -0.0201,
+     "minGeneEffect": -0.5063,
+     "topDependencies": [
+      {
+       "cellLineName": "KP-2",
+       "depmapId": "ACH-000281",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.5063,
+       "expression": 0.8153
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_ExPxzVBNaipR3AKa63FD5E44XNO",
+    "ensemblGeneId": "ENSG00000067182",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11916",
+    "symbol": "TNFRSF1A",
+    "name": "TNF receptor superfamily member 1A",
+    "synonyms": [
+     "TNF-R",
+     "TNFAR",
+     "TNFR60",
+     "TNF-R-I",
+     "CD120a",
+     "TNF-R55",
+     "TNFR1",
+     "TNF-R1",
+     "TNF-RI",
+     "TNFR-I",
+     "TBPI",
+     "FPF",
+     "TBP1",
+     "TNFR55",
+     "p55",
+     "p55-R",
+     "p60"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the TNF receptor superfamily of proteins. The encoded receptor is found in membrane-bound and soluble forms that interact with membrane-bound and soluble forms, respectively, of its ligand, tumor necrosis factor alpha. Binding of membrane-bound tumor necrosis factor alpha to the membrane-bound receptor induces receptor trimerization and activation, which plays a role in cell survival, apoptosis, and inflammation. Proteolytic processing of the encoded receptor results in release of the soluble form of the receptor, which can interact with free tumor necrosis factor alpha to inhibit inflammation. Mutations in this gene underlie tumor necrosis factor receptor-associated periodic syndrome (TRAPS), characterized by fever, abdominal pain and other features. Mutations in this gene may also be associated with multiple sclerosis in human patients. [provided by RefSeq, Sep 2016]",
+    "location": "12p13.31",
+    "chromosome": "12",
+    "strand": "-",
+    "entrezGeneId": "7132",
+    "hgncId": "HGNC:11916",
+    "uniprotIds": [
+     "P19438"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "782",
+      "name": "Tumor necrosis factor receptor superfamily"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000162749.7",
+     "NM_001065.4"
+    ],
+    "omimId": [
+     "191190"
+    ],
+    "orphanet": "120173",
+    "iuphar": "HGNC:11916",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Phase 1 Clinical"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of transcription factor activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HepaRG"
+      ],
+      "sources": [
+       {
+        "name": "LTEA_HepaRG_TNFRSF1A_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "LTEA_HepaRG_TNFRSF1A_up",
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "decreased blood pressure",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "MONDO_0005468",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased pain",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_1904058",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "inflammation",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_0006954",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased pain",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "GO_1904057",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "lupus-like syndrome",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "MONDO_0016474",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "sarcoidosis",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": "MONDO_0019338",
+        "type": "preclinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 254,
+      "expected": 248.56,
+      "oe": 1.0219,
+      "oeLower": 0.9226,
+      "oeUpper": 1.1338,
+      "constraintZ": -0.2057
+     },
+     "missense": {
+      "observed": 463,
+      "expected": 591.48,
+      "oe": 0.7828,
+      "oeLower": 0.7255,
+      "oeUpper": 0.8453,
+      "constraintZ": 2.2531
+     },
+     "lossOfFunction": {
+      "observed": 9,
+      "expected": 41.605,
+      "oe": 0.2163,
+      "oeLower": 0.1304,
+      "oeUpper": 0.3775,
+      "loeuf": 0.3775,
+      "pli": 0.9999,
+      "loeufDecile": 1,
+      "loeufRank": 2006
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.1133,
+     "medianGeneEffect": 0.1074,
+     "minGeneEffect": -0.5492,
+     "topDependencies": [
+      {
+       "cellLineName": "RI-1",
+       "depmapId": "ACH-000398",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5492,
+       "expression": 2.8722
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

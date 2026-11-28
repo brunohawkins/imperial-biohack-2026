@@ -1,0 +1,251 @@
+{
+ "core": "genecore",
+ "query": "IMPDH1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_3YszMODNJXf72jtOAYdIm8UHRAg",
+    "ensemblGeneId": "ENSG00000106348",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6052",
+    "symbol": "IMPDH1",
+    "name": "inosine monophosphate dehydrogenase 1",
+    "synonyms": [
+     "sWSS2608",
+     "LCA11",
+     "RP10",
+     "IMP dehydrogenase 1",
+     "IMPD 1",
+     "IMPDH 1",
+     "IMPD1",
+     "IMPD",
+     "IMPDH-I"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene acts as a homotetramer to regulate cell growth. The encoded protein is an enzyme that catalyzes the synthesis of xanthine monophosphate (XMP) from inosine-5'-monophosphate (IMP). This is the rate-limiting step in the de novo synthesis of guanine nucleotides. Defects in this gene are a cause of retinitis pigmentosa type 10 (RP10). Several transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Dec 2008]",
+    "location": "7q32.1",
+    "chromosome": "7",
+    "strand": "-",
+    "entrezGeneId": "3614",
+    "hgncId": "HGNC:6052",
+    "uniprotIds": [
+     "P20839"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3454",
+      "name": "Inosine monophosphate dehydrogenase family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000338791.11",
+     "NM_000883.4"
+    ],
+    "omimId": [
+     "146690"
+    ],
+    "orphanet": "122649",
+    "iuphar": "HGNC:6052",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Med-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "acute rejection after kidney transplantation",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000106348",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "mycophenolate mofetil induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "gastrointestinal intolerance",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000106348",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "mycophenolate mofetil induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "leukopenia",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000106348",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "mycophenolate mofetil induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Oxidoreductase"
+     ],
+     "leafChemblClassId": 10
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 318,
+      "expected": 334.34,
+      "oe": 0.9511,
+      "oeLower": 0.868,
+      "oeUpper": 1.0436,
+      "constraintZ": 0.5333
+     },
+     "missense": {
+      "observed": 645,
+      "expected": 824.8,
+      "oe": 0.782,
+      "oeLower": 0.7332,
+      "oeUpper": 0.8346,
+      "constraintZ": 2.6701
+     },
+     "lossOfFunction": {
+      "observed": 41,
+      "expected": 73.507,
+      "oe": 0.5578,
+      "oeLower": 0.4345,
+      "oeUpper": 0.7237,
+      "loeuf": 0.7237,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6198
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 111,
+     "meanGeneEffect": -0.2219,
+     "medianGeneEffect": -0.2075,
+     "minGeneEffect": -1.0498,
+     "topDependencies": [
+      {
+       "cellLineName": "L-428",
+       "depmapId": "ACH-000754",
+       "tissue": "lymphoid tissue",
+       "disease": "Hodgkin Lymphoma",
+       "geneEffect": -1.0498,
+       "expression": 5.0084
+      },
+      {
+       "cellLineName": "EWS502",
+       "depmapId": "ACH-000279",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.9935,
+       "expression": 6.9826
+      },
+      {
+       "cellLineName": "AML-193",
+       "depmapId": "ACH-000557",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.8549,
+       "expression": 6.512
+      },
+      {
+       "cellLineName": "AML-193",
+       "depmapId": "ACH-000557",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.8549,
+       "expression": 6.5127
+      },
+      {
+       "cellLineName": "NCI-H2030",
+       "depmapId": "ACH-000521",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.8414,
+       "expression": 4.7082
+      },
+      {
+       "cellLineName": "HS-Os-1",
+       "depmapId": "ACH-002069",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.839,
+       "expression": 5.8464
+      },
+      {
+       "cellLineName": "NCI-H526",
+       "depmapId": "ACH-000767",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.7851,
+       "expression": 6.0173
+      },
+      {
+       "cellLineName": "SEM",
+       "depmapId": "ACH-000782",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -0.7805,
+       "expression": 5.4803
+      },
+      {
+       "cellLineName": "Lu-135",
+       "depmapId": "ACH-001549",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.7782,
+       "expression": 5.8019
+      },
+      {
+       "cellLineName": "HT-3",
+       "depmapId": "ACH-001525",
+       "tissue": "uterine cervix",
+       "disease": "Cervical Adenocarcinoma",
+       "geneEffect": -0.7768,
+       "expression": 2.8351
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

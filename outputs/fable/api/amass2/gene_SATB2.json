@@ -1,0 +1,231 @@
+{
+ "core": "genecore",
+ "query": "SATB2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_CxShcBtfqmgC1udYUSxiS5nnG5T",
+    "ensemblGeneId": "ENSG00000119042",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21637",
+    "symbol": "SATB2",
+    "name": "SATB homeobox 2",
+    "synonyms": [
+     "KIAA1034",
+     "FLJ21474",
+     "C2DELq32q33",
+     "DEL2Q32Q33",
+     "GLSS"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a DNA binding protein that specifically binds nuclear matrix attachment regions. The encoded protein is involved in transcription regulation and chromatin remodeling. Defects in this gene are associated with isolated cleft palate and cognitive disability. Alternate splicing results in multiple transcript variants that encode the same protein. [provided by RefSeq, Feb 2010]",
+    "location": "2q33.1",
+    "chromosome": "2",
+    "strand": "-",
+    "entrezGeneId": "23314",
+    "hgncId": "HGNC:21637",
+    "uniprotIds": [
+     "Q9UPW6"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "527",
+      "name": "CUT class homeoboxes and pseudogenes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000417098.6",
+     "NM_001172509.2"
+    ],
+    "omimId": [
+     "608148"
+    ],
+    "orphanet": "138514",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Oxidoreductase"
+     ],
+     "leafChemblClassId": 10
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 397,
+      "expected": 367.02,
+      "oe": 1.0817,
+      "oeLower": 0.9966,
+      "oeUpper": 1.1753,
+      "constraintZ": -0.9338
+     },
+     "missense": {
+      "observed": 459,
+      "expected": 945.81,
+      "oe": 0.4853,
+      "oeLower": 0.4497,
+      "oeUpper": 0.5242,
+      "constraintZ": 6.751
+     },
+     "lossOfFunction": {
+      "observed": 1,
+      "expected": 73.381,
+      "oe": 0.0136,
+      "oeLower": 0.0048,
+      "oeUpper": 0.0646,
+      "loeuf": 0.0646,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 9
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 20,
+     "meanGeneEffect": -0.0192,
+     "medianGeneEffect": -0.0082,
+     "minGeneEffect": -2.1223,
+     "topDependencies": [
+      {
+       "cellLineName": "CCK-81",
+       "depmapId": "ACH-000963",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -2.1223,
+       "expression": 5.7509
+      },
+      {
+       "cellLineName": "HCC-56",
+       "depmapId": "ACH-000467",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.9691,
+       "expression": 5.601
+      },
+      {
+       "cellLineName": "Du4475",
+       "depmapId": "ACH-000258",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.9033,
+       "expression": 5.9177
+      },
+      {
+       "cellLineName": "SNU-C4",
+       "depmapId": "ACH-000959",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.7932,
+       "expression": 4.9936
+      },
+      {
+       "cellLineName": "C75",
+       "depmapId": "ACH-001458",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.1742,
+       "expression": 4.5781
+      },
+      {
+       "cellLineName": "JVE-187",
+       "depmapId": "ACH-002660",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.0963,
+       "expression": 3.7746
+      },
+      {
+       "cellLineName": "LS1034",
+       "depmapId": "ACH-000252",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.0149,
+       "expression": 4.5946
+      },
+      {
+       "cellLineName": "DLD-1",
+       "depmapId": "ACH-001061",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.9557,
+       "expression": 4.8857
+      },
+      {
+       "cellLineName": "GP5d",
+       "depmapId": "ACH-001345",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.9294,
+       "expression": 5.171
+      },
+      {
+       "cellLineName": "NOS-1",
+       "depmapId": "ACH-002067",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.8973,
+       "expression": 5.77
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_F8L6MqwYfdEc9zPmDOSaOI8FkEv",
+    "ensemblGeneId": "ENSG00000225953",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26490",
+    "symbol": "SATB2-AS1",
+    "name": "SATB2 antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "2q33.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "150538",
+    "hgncId": "HGNC:26490",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

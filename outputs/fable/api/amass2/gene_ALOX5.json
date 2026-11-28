@@ -1,0 +1,198 @@
+{
+ "core": "genecore",
+ "query": "ALOX5",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_WkfFdFcWPMAICaf94HllWsYyCof",
+    "ensemblGeneId": "ENSG00000012779",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:435",
+    "symbol": "ALOX5",
+    "name": "arachidonate 5-lipoxygenase",
+    "synonyms": [
+     "5-LOX",
+     "5-LO",
+     "5-lipoxygenase",
+     "LOG5",
+     "5LPG"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the lipoxygenase gene family and plays a dual role in the synthesis of leukotrienes from arachidonic acid. The encoded protein, which is expressed specifically in bone marrow-derived cells, catalyzes the conversion of arachidonic acid to 5(S)-hydroperoxy-6-trans-8,11,14-cis-eicosatetraenoic acid, and further to the allylic epoxide 5(S)-trans-7,9-trans-11,14-cis-eicosatetrenoic acid (leukotriene A4). Leukotrienes are important mediators of a number of inflammatory and allergic conditions. Mutations in the promoter region of this gene lead to a diminished response to antileukotriene drugs used in the treatment of asthma and may also be associated with atherosclerosis and several cancers. Alternatively spliced transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jan 2012]",
+    "location": "10q11.21",
+    "chromosome": "10",
+    "strand": "+",
+    "entrezGeneId": "240",
+    "hgncId": "HGNC:435",
+    "uniprotIds": [
+     "P09917"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "407",
+      "name": "Arachidonate lipoxygenases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000374391.7",
+     "NM_000698.5"
+    ],
+    "omimId": [
+     "152390"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:435",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Oxidoreductase"
+     ],
+     "leafChemblClassId": 10
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 388,
+      "expected": 355.15,
+      "oe": 1.0925,
+      "oeLower": 1.0056,
+      "oeUpper": 1.1882,
+      "constraintZ": -1.0401
+     },
+     "missense": {
+      "observed": 822,
+      "expected": 907.5,
+      "oe": 0.9058,
+      "oeLower": 0.8555,
+      "oeUpper": 0.9595,
+      "constraintZ": 1.2105
+     },
+     "lossOfFunction": {
+      "observed": 64,
+      "expected": 87.899,
+      "oe": 0.7281,
+      "oeLower": 0.5954,
+      "oeUpper": 0.8965,
+      "loeuf": 0.8965,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 8857
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1249,
+     "dependentCellLines": 9,
+     "meanGeneEffect": -0.1041,
+     "medianGeneEffect": -0.094,
+     "minGeneEffect": -0.7695,
+     "topDependencies": [
+      {
+       "cellLineName": "RERF-GC-1B",
+       "depmapId": "ACH-000144",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.7695,
+       "expression": 0.4556
+      },
+      {
+       "cellLineName": "AM-38",
+       "depmapId": "ACH-000269",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.6651,
+       "expression": 0.0224
+      },
+      {
+       "cellLineName": "NCC-OS1-X2-C1",
+       "depmapId": "ACH-002778",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.6339,
+       "expression": 0
+      },
+      {
+       "cellLineName": "RERF-LC-Sq1",
+       "depmapId": "ACH-000442",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5967,
+       "expression": 0.1588
+      },
+      {
+       "cellLineName": "INA6",
+       "depmapId": "ACH-000512",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5759,
+       "expression": 6.3907
+      },
+      {
+       "cellLineName": "SNU-16",
+       "depmapId": "ACH-000581",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5663,
+       "expression": 0.4462
+      },
+      {
+       "cellLineName": "NCI-H650",
+       "depmapId": "ACH-000945",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5343,
+       "expression": 0.1808
+      },
+      {
+       "cellLineName": "RS4;11",
+       "depmapId": "ACH-000874",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -0.5109,
+       "expression": 0.0496
+      },
+      {
+       "cellLineName": "H3118",
+       "depmapId": "ACH-002239",
+       "tissue": "craniocervical region",
+       "disease": "Salivary Carcinoma",
+       "geneEffect": -0.5083,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

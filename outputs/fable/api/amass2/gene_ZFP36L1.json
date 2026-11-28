@@ -1,0 +1,195 @@
+{
+ "core": "genecore",
+ "query": "ZFP36L1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_MQKqVADnAk7d99ikazunkwMll0E",
+    "ensemblGeneId": "ENSG00000185650",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1107",
+    "symbol": "ZFP36L1",
+    "name": "ZFP36 like 1 zinc finger CCCH-type",
+    "synonyms": [
+     "Berg36",
+     "ERF1",
+     "TIS11B",
+     "cMG1",
+     "BRF1",
+     "ERF-1",
+     "ZFP36-like 1",
+     "BERG36",
+     "RNF162B"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene is a member of the TIS11 family of early response genes, which are induced by various agonists such as the phorbol ester TPA and the polypeptide mitogen EGF. This gene is well conserved across species and has a promoter that contains motifs seen in other early-response genes. The encoded protein contains a distinguishing putative zinc finger domain with a repeating cys-his motif. This putative nuclear transcription factor most likely functions in regulating the response to growth factors. Alternatively spliced transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Sep 2011]",
+    "location": "14q24.1",
+    "chromosome": "14",
+    "strand": "-",
+    "entrezGeneId": "677",
+    "hgncId": "HGNC:1107",
+    "uniprotIds": [
+     "Q07352"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "73",
+      "name": "Zinc fingers CCCH-type"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000439696.3",
+     "NM_004926.4"
+    ],
+    "omimId": [
+     "601064"
+    ],
+    "orphanet": "471354",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 220,
+      "expected": 190.81,
+      "oe": 1.153,
+      "oeLower": 1.0331,
+      "oeUpper": 1.2893,
+      "constraintZ": -1.2607
+     },
+     "missense": {
+      "observed": 311,
+      "expected": 449.19,
+      "oe": 0.6924,
+      "oeLower": 0.6312,
+      "oeUpper": 0.7605,
+      "constraintZ": 2.7808
+     },
+     "lossOfFunction": {
+      "observed": 4,
+      "expected": 16.712,
+      "oe": 0.2393,
+      "oeLower": 0.1179,
+      "oeUpper": 0.5477,
+      "loeuf": 0.5477,
+      "pli": 0.941,
+      "loeufDecile": 2,
+      "loeufRank": 3901
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 296,
+     "meanGeneEffect": -0.276,
+     "medianGeneEffect": -0.2124,
+     "minGeneEffect": -1.8797,
+     "topDependencies": [
+      {
+       "cellLineName": "CW9019",
+       "depmapId": "ACH-001050",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdomyosarcoma",
+       "geneEffect": -1.8797,
+       "expression": 8.034
+      },
+      {
+       "cellLineName": "SNU-216",
+       "depmapId": "ACH-000466",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.7478,
+       "expression": 8.141
+      },
+      {
+       "cellLineName": "SNU-216",
+       "depmapId": "ACH-000466",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.7478,
+       "expression": 8.1422
+      },
+      {
+       "cellLineName": "HCC-461",
+       "depmapId": "ACH-000339",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.7151,
+       "expression": 7.614
+      },
+      {
+       "cellLineName": "NCI-H28",
+       "depmapId": "ACH-000648",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -1.6501,
+       "expression": 6.8379
+      },
+      {
+       "cellLineName": "OS384",
+       "depmapId": "ACH-002834",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -1.6029,
+       "expression": 6.9689
+      },
+      {
+       "cellLineName": "MGH-ICC8",
+       "depmapId": "ACH-001848",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -1.5545,
+       "expression": 7.3317
+      },
+      {
+       "cellLineName": "JHOC-5",
+       "depmapId": "ACH-000324",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.5249,
+       "expression": 7.7994
+      },
+      {
+       "cellLineName": "T98G",
+       "depmapId": "ACH-000571",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -1.5184,
+       "expression": 7.3366
+      },
+      {
+       "cellLineName": "PEA1",
+       "depmapId": "ACH-001628",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.5053,
+       "expression": 7.8043
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

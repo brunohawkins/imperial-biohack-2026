@@ -1,0 +1,483 @@
+{
+ "core": "genecore",
+ "query": "CD40",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_VuAd8nmXm61t9jenKC8Cyx0MOF2",
+    "ensemblGeneId": "ENSG00000101017",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11919",
+    "symbol": "CD40",
+    "name": "CD40 molecule",
+    "synonyms": [
+     "p50",
+     "Bp50",
+     "TNFRSF5",
+     "CDW40"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene is a member of the TNF-receptor superfamily. The encoded protein is a receptor on antigen-presenting cells of the immune system and is essential for mediating a broad variety of immune and inflammatory responses including T cell-dependent immunoglobulin class switching, memory B cell development, and germinal center formation. AT-hook transcription factor AKNA is reported to coordinately regulate the expression of this receptor and its ligand, which may be important for homotypic cell interactions. Adaptor protein TNFR2 interacts with this receptor and serves as a mediator of the signal transduction. The interaction of this receptor and its ligand is found to be necessary for amyloid-beta-induced microglial activation, and thus is thought to be an early event in Alzheimer disease pathogenesis. Mutations affecting this gene are the cause of autosomal recessive hyper-IgM immunodeficiency type 3 (HIGM3). Multiple alternatively spliced transcript variants of this gene encoding distinct isoforms have been reported. [provided by RefSeq, Nov 2014]",
+    "location": "20q13.12",
+    "chromosome": "20",
+    "strand": "+",
+    "entrezGeneId": "958",
+    "hgncId": "HGNC:11919",
+    "uniprotIds": [
+     "P25942"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "782",
+      "name": "Tumor necrosis factor receptor superfamily"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000372285.8",
+     "NM_001250.6"
+    ],
+    "omimId": [
+     "109535"
+    ],
+    "orphanet": "119244",
+    "iuphar": "HGNC:11919",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of gene expression",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "umbilical vein endothelium and peripheral blood mononuclear cells"
+      ],
+      "sources": [
+       {
+        "name": "BSK_LPS_CD40_down",
+        "type": "cell-based"
+       },
+       {
+        "name": "BSK_SAg_CD40_down",
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 130,
+      "expected": 128.73,
+      "oe": 1.0099,
+      "oeLower": 0.8759,
+      "oeUpper": 1.1682,
+      "constraintZ": -0.0669
+     },
+     "missense": {
+      "observed": 256,
+      "expected": 344.13,
+      "oe": 0.7439,
+      "oeLower": 0.6719,
+      "oeUpper": 0.825,
+      "constraintZ": 2.0262
+     },
+     "lossOfFunction": {
+      "observed": 19,
+      "expected": 38.493,
+      "oe": 0.4936,
+      "oeLower": 0.3443,
+      "oeUpper": 0.7243,
+      "loeuf": 0.7243,
+      "pli": 0.0085,
+      "loeufDecile": 3,
+      "loeufRank": 6209
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.008,
+     "medianGeneEffect": 0.001,
+     "minGeneEffect": -0.4131,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_FfOLqNan1Jc1OpN8mFoadN8GXqZ",
+    "ensemblGeneId": "ENSG00000102245",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11935",
+    "symbol": "CD40LG",
+    "name": "CD40 ligand",
+    "synonyms": [
+     "CD40L",
+     "TRAP",
+     "gp39",
+     "hCD40L",
+     "CD154",
+     "CD40-L",
+     "HIGM1",
+     "T-BAM",
+     "IMD3",
+     "TNFSF5",
+     "sCD40L",
+     "IGM"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is expressed on the surface of T cells. It regulates B cell function by engaging CD40 on the B cell surface. A defect in this gene results in an inability to undergo immunoglobulin class switch and is associated with hyper-IgM syndrome. [provided by RefSeq, Jul 2008]",
+    "location": "Xq26.3",
+    "chromosome": "X",
+    "strand": "+",
+    "entrezGeneId": "959",
+    "hgncId": "HGNC:11935",
+    "uniprotIds": [
+     "P29965"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "781",
+      "name": "Tumor necrosis factor superfamily"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000370629.7",
+     "NM_000074.3"
+    ],
+    "omimId": [
+     "300386"
+    ],
+    "orphanet": "119249",
+    "iuphar": "HGNC:11935",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Pocket"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 66,
+      "expected": 74.409,
+      "oe": 0.887,
+      "oeLower": 0.7275,
+      "oeUpper": 1.0887,
+      "constraintZ": 0.5816
+     },
+     "missense": {
+      "observed": 133,
+      "expected": 193.18,
+      "oe": 0.6885,
+      "oeLower": 0.5981,
+      "oeUpper": 0.7951,
+      "constraintZ": 1.8465
+     },
+     "lossOfFunction": {
+      "observed": 1,
+      "expected": 17.216,
+      "oe": 0.0581,
+      "oeLower": 0.0206,
+      "oeUpper": 0.2756,
+      "loeuf": 0.2756,
+      "pli": 0.9988,
+      "loeufDecile": 0,
+      "loeufRank": 1015
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1216,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.0716,
+     "medianGeneEffect": 0.073,
+     "minGeneEffect": -0.5177,
+     "topDependencies": [
+      {
+       "cellLineName": "NRH-UPS3",
+       "depmapId": "ACH-003186",
+       "tissue": "external soft tissue zone",
+       "disease": "Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma",
+       "geneEffect": -0.5177,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_SKzWePQIxNP87Y3rd6hCnHVqtV1",
+    "ensemblGeneId": "ENSG00000131323",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12033",
+    "symbol": "TRAF3",
+    "name": "TNF receptor associated factor 3",
+    "synonyms": [
+     "CAP-1",
+     "CD40bp",
+     "CRAF1",
+     "LAP1",
+     "RNF118",
+     "CD40BP",
+     "TRAFAMN",
+     "IIAE5",
+     "IMD132A",
+     "IMD132B"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the TNF receptor associated factor (TRAF) protein family. TRAF proteins associate with, and mediate the signal transduction from, members of the TNF receptor (TNFR) superfamily. This protein participates in the signal transduction of CD40, a TNFR family member important for the activation of the immune response. This protein is found to be a critical component of the lymphotoxin-beta receptor (LTbetaR) signaling complex, which induces NF-kappaB activation and cell death initiated by LTbeta ligation. Epstein-Barr virus encoded latent infection membrane protein-1 (LMP1) can interact with this and several other members of the TRAF family, which may be essential for the oncogenic effects of LMP1. The protein also plays a role in the regulation of antiviral response. Mutations in this are associated with Encephalopathy, acute, infection-induced, herpes-specific 5. [provided by RefSeq, Jul 2020]",
+    "location": "14q32.32",
+    "chromosome": "14",
+    "strand": "+",
+    "entrezGeneId": "7187",
+    "hgncId": "HGNC:12033",
+    "uniprotIds": [
+     "Q13114"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "58",
+      "name": "Ring finger proteins"
+     },
+     {
+      "id": "1056",
+      "name": "TNF receptor associated factors"
+     },
+     {
+      "id": "2139",
+      "name": "Zinc fingers TRAF-type"
+     },
+     {
+      "id": "4163",
+      "name": "RING finger E3 ubiquitin protein ligases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000392745.8",
+     "NM_145725.3"
+    ],
+    "omimId": [
+     "601896"
+    ],
+    "orphanet": "292425",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 269,
+      "expected": 283.41,
+      "oe": 0.9492,
+      "oeLower": 0.8594,
+      "oeUpper": 1.05,
+      "constraintZ": 0.5108
+     },
+     "missense": {
+      "observed": 440,
+      "expected": 741.78,
+      "oe": 0.5932,
+      "oeLower": 0.5487,
+      "oeUpper": 0.6418,
+      "constraintZ": 4.7256
+     },
+     "lossOfFunction": {
+      "observed": 13,
+      "expected": 62.321,
+      "oe": 0.2086,
+      "oeLower": 0.1358,
+      "oeUpper": 0.3316,
+      "loeuf": 0.3316,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 1548
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 27,
+     "meanGeneEffect": -0.012,
+     "medianGeneEffect": -0.0054,
+     "minGeneEffect": -1.166,
+     "topDependencies": [
+      {
+       "cellLineName": "KP-N-SI9s",
+       "depmapId": "ACH-000446",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -1.166,
+       "expression": 3.8568
+      },
+      {
+       "cellLineName": "KARPAS-299",
+       "depmapId": "ACH-000053",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -0.9964,
+       "expression": 3.8345
+      },
+      {
+       "cellLineName": "COV413A",
+       "depmapId": "ACH-001340",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.8481,
+       "expression": 2.909
+      },
+      {
+       "cellLineName": "UM-UC-13",
+       "depmapId": "ACH-001407",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.8176,
+       "expression": 5.309
+      },
+      {
+       "cellLineName": "COV318",
+       "depmapId": "ACH-000256",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.78,
+       "expression": 2.9148
+      },
+      {
+       "cellLineName": "NCI-H650",
+       "depmapId": "ACH-000945",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.7085,
+       "expression": 4.5861
+      },
+      {
+       "cellLineName": "TM-87",
+       "depmapId": "ACH-000172",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -0.7016,
+       "expression": 3.867
+      },
+      {
+       "cellLineName": "SEM",
+       "depmapId": "ACH-000782",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -0.6662,
+       "expression": 3.2494
+      },
+      {
+       "cellLineName": "RERF-GC-1B",
+       "depmapId": "ACH-000144",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.6366,
+       "expression": 3.2682
+      },
+      {
+       "cellLineName": "OAW42",
+       "depmapId": "ACH-000704",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.6335,
+       "expression": 3.8066
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

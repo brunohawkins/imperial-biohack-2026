@@ -1,0 +1,302 @@
+{
+ "core": "genecore",
+ "query": "MST1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_BmeJs9vdeNtXeVzJQbauvtT9YYF",
+    "ensemblGeneId": "ENSG00000173531",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7380",
+    "symbol": "MST1",
+    "name": "macrophage stimulating 1",
+    "synonyms": [
+     "MSP",
+     "NF15S2",
+     "D3F15S2",
+     "HGFL",
+     "DNF15S2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene contains four kringle domains and a serine protease domain, similar to that found in hepatic growth factor. Despite the presence of the serine protease domain, the encoded protein may not have any proteolytic activity. The receptor for this protein is RON tyrosine kinase, which upon activation stimulates ciliary motility of ciliated epithelial lung cells. This protein is secreted and cleaved to form an alpha chain and a beta chain bridged by disulfide bonds. [provided by RefSeq, Jan 2010]",
+    "location": "3p21.31",
+    "chromosome": "3",
+    "strand": "-",
+    "entrezGeneId": "4485",
+    "hgncId": "HGNC:7380",
+    "uniprotIds": [
+     "P26927"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3654",
+      "name": "Kringle domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000449682.3",
+     "NM_020998.4"
+    ],
+    "omimId": [
+     "142408"
+    ],
+    "orphanet": "367104",
+    "iuphar": "HGNC:7380",
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 352,
+      "expected": 385.38,
+      "oe": 0.9134,
+      "oeLower": 0.8373,
+      "oeUpper": 0.9976,
+      "constraintZ": 1.0145
+     },
+     "missense": {
+      "observed": 850,
+      "expected": 990.05,
+      "oe": 0.8585,
+      "oeLower": 0.8117,
+      "oeUpper": 0.9086,
+      "constraintZ": 1.8983
+     },
+     "lossOfFunction": {
+      "observed": 76,
+      "expected": 100.09,
+      "oe": 0.7594,
+      "oeLower": 0.631,
+      "oeUpper": 0.919,
+      "loeuf": 0.919,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 9242
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 394,
+     "dependentCellLines": 2,
+     "meanGeneEffect": -0.1082,
+     "medianGeneEffect": -0.0997,
+     "minGeneEffect": -0.6586,
+     "topDependencies": [
+      {
+       "cellLineName": "H357",
+       "depmapId": "ACH-001509",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.6586,
+       "expression": 4.8233
+      },
+      {
+       "cellLineName": "NUGC-3",
+       "depmapId": "ACH-000911",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5057,
+       "expression": 2.0029
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_D25CFRV3QFbEvTvs3VCVzStbagR",
+    "ensemblGeneId": "ENSG00000101109",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11408",
+    "symbol": "STK4",
+    "name": "serine/threonine kinase 4",
+    "synonyms": [
+     "MST1",
+     "KRS2",
+     "YSK3",
+     "MST-1",
+     "MST1/N",
+     "MST1/C"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytoplasmic kinase that is structurally similar to the yeast Ste20p kinase, which acts upstream of the stress-induced mitogen-activated protein kinase cascade. The encoded protein can phosphorylate myelin basic protein and undergoes autophosphorylation. A caspase-cleaved fragment of the encoded protein has been shown to be capable of phosphorylating histone H2B. The particular phosphorylation catalyzed by this protein has been correlated with apoptosis, and it's possible that this protein induces the chromatin condensation observed in this process. [provided by RefSeq, Jul 2008]",
+    "location": "20q13.12",
+    "chromosome": "20",
+    "strand": "+",
+    "entrezGeneId": "6789",
+    "hgncId": "HGNC:11408",
+    "uniprotIds": [
+     "Q13043"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3688",
+      "name": "STK3/STK4 kinase family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000372806.8",
+     "NM_006282.5"
+    ],
+    "omimId": [
+     "604965"
+    ],
+    "orphanet": "317798",
+    "iuphar": "HGNC:11408",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Med-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Literature",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "cardiac arrhythmia",
+      "datasource": "Lamore et al. (2017)",
+      "url": null,
+      "effects": [],
+      "biosamples": [
+       "cardiovascular system"
+      ],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Kinase",
+      "Protein Kinase",
+      "STE protein kinase group",
+      "STE protein kinase STE20 family",
+      "STE protein kinase MST subfamily"
+     ],
+     "leafChemblClassId": 343
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 177,
+      "expected": 199.02,
+      "oe": 0.8894,
+      "oeLower": 0.7871,
+      "oeUpper": 1.0075,
+      "constraintZ": 0.9312
+     },
+     "missense": {
+      "observed": 466,
+      "expected": 598.51,
+      "oe": 0.7786,
+      "oeLower": 0.7218,
+      "oeUpper": 0.8406,
+      "constraintZ": 2.3101
+     },
+     "lossOfFunction": {
+      "observed": 30,
+      "expected": 64.856,
+      "oe": 0.4626,
+      "oeLower": 0.3461,
+      "oeUpper": 0.6274,
+      "loeuf": 0.6274,
+      "pli": 0.0061,
+      "loeufDecile": 2,
+      "loeufRank": 4969
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 2,
+     "meanGeneEffect": -0.0249,
+     "medianGeneEffect": -0.0261,
+     "minGeneEffect": -0.6195,
+     "topDependencies": [
+      {
+       "cellLineName": "RERF-GC-1B",
+       "depmapId": "ACH-000144",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.6195,
+       "expression": 5.7808
+      },
+      {
+       "cellLineName": "NCI-H226",
+       "depmapId": "ACH-000367",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -0.503,
+       "expression": 5.0944
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_3cZf4zIG2TOYmzkcRVljPBkBHEO",
+    "ensemblGeneId": "ENSG00000243479",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:48954",
+    "symbol": "MNX1-AS1",
+    "name": "MNX1 antisense RNA 1",
+    "synonyms": [
+     "CCAT5",
+     "LOC645249",
+     "MAYA"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "7q36.3",
+    "chromosome": "7",
+    "strand": "+",
+    "entrezGeneId": "645249",
+    "hgncId": "HGNC:48954",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

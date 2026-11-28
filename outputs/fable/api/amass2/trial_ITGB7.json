@@ -1,0 +1,564 @@
+{
+ "core": "trialcore",
+ "query": "ITGB7 inhibitor Crohn's disease OR ulcerative colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_AYaKf1C8ACPWS6iJLxGnFQfN2CU",
+    "nctId": "NCT02743806",
+    "registryId": "NCT02743806",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02743806",
+    "url": "https://clinicaltrials.gov/study/NCT02743806",
+    "briefTitle": "Extended Access Program of Vedolizumab IV in Ulcerative Colitis and Crohn's Disease",
+    "officialTitle": "Entyvio (Vedolizumab IV) Extended Access Program in Ulcerative Colitis and Crohn's Disease",
+    "briefSummary": "The purpose of this study is to monitor ongoing safety in participants with ulcerative colitis (UC) and Crohn's disease (CD) and to provide access to vedolizumab for qualifying participants who, in the opinion of the investigator, continue to derive benefit from vedolizumab and for whom continued treatment with vedolizumab is desired because there is no other comparable product available or the participant may be expected to develop worsening of disease if they were to modify treatment.",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-08-01",
+    "primaryCompletionDate": "2023-01-03",
+    "completionDate": "2023-01-03",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 331,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Takeda",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Takeda",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+      "name": "Takeda (Japan)",
+      "rorId": "04hjbmv12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Vedolizumab"
+    ],
+    "interventionMeshTerms": [
+     "vedolizumab"
+    ],
+    "facilityCountries": [
+     "NZ",
+     "HU",
+     "RS",
+     "PL",
+     "ZA",
+     "AU",
+     "RO",
+     "IN",
+     "KR",
+     "CZ",
+     "TR",
+     "MY",
+     "RU",
+     "UA",
+     "LV",
+     "BG",
+     "IT",
+     "EE"
+    ],
+    "keywords": [
+     "Drug Therapy"
+    ],
+    "orgStudyId": "Vedolizumab-4013",
+    "secondaryIds": [
+     "2016-000678-40",
+     "U1111-1180-9339"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+     "Percentage of Participants With Adverse Events of Special Interest (AESIs)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2023-11-18",
+    "whyStopped": "Early Completed - Alternative Source of Drug Available",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Vedolizumab 300 mg",
+      "description": "Vedolizumab 300 mg, IV infusion, once every 8 weeks (Q8W) that maybe reduced to once every 4 weeks (Q4W) based on the investigator's judgment of participant's clinical status and acknowledged by the medical monitor for up to 6 years."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_HqnK32QkWrOGGMmS3Epe2jfCpTQ",
+    "nctId": "NCT00619489",
+    "registryId": "NCT00619489",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00619489",
+    "url": "https://clinicaltrials.gov/study/NCT00619489",
+    "briefTitle": "Long Term Safety of Vedolizumab (MLN0002) in Patients With Ulcerative Colitis and Crohn's Disease",
+    "officialTitle": "Phase 2, Multiple Dose, Open-Label Study to Determine the Long Term Safety of MLN0002 in Patients With Ulcerative Colitis and Crohn's Disease",
+    "briefSummary": "This was an open-label study to provide an opportunity for participants with Ulcerative Colitis (UC) who previously completed Study C13002 (NCT01177228), and for treatment-na\u00efve participants with UC or Crohn's Disease (CD) to receive treatment with vedolizumab, and to determine the long term safety of vedolizumab in patients afflicted with these diseases.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-12-31",
+    "primaryCompletionDate": "2010-03-31",
+    "completionDate": "2010-03-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 72,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Millennium Pharmaceuticals, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Millennium Pharmaceuticals, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Aw0joRgIHthMgvZUTuy2fAIn4FO",
+      "name": "Takeda Oncology (United States)",
+      "rorId": "05vm7p871",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "vedolizumab"
+    ],
+    "interventionMeshTerms": [
+     "LDP-02",
+     "vedolizumab"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "C13004",
+    "secondaryIds": [
+     "U1111-1156-8608"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Adverse Events (AEs)",
+     "Number of Participants With Clinically Significant Laboratory Findings",
+     "Number of Participants With Human Anti-human Antibodies (HAHA)",
+     "Number of Participants With Signs and Symptoms of Progressive Multifocal Leukoencephalopathy (PML)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Saturation of Receptors by Vedolizumab Before Dosing Using the MAdCAM-1-Fc Assay",
+     "Saturation of Receptors by Vedolizumab Before Dosing on Days 1, 43, 99, 155 and 267 by ACT-1 Assay",
+     "Serum Concentration of Vedolizumab Before Dosing"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2014-07-18",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Vedolizumab 2 mg/kg",
+      "description": "Participants received vedolizumab, 2 mg/kg, intravenously (IV), on Days 1, 15 and 43, and thereafter once every 8 weeks for up to 78 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Vedolizumab 6 mg/kg",
+      "description": "Participants received vedolizumab, 6 mg/kg, IV, on Days 1, 15 and 43, and thereafter once every 8 weeks for up to 78 weeks."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_A4Aqt91l3CA6Ly68s5pPspVoGE7",
+    "nctId": "NCT04804540",
+    "registryId": "NCT04804540",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04804540",
+    "url": "https://clinicaltrials.gov/study/NCT04804540",
+    "briefTitle": "A Study of Vedolizumab in People With Ulcerative Colitis and Crohn's Disease",
+    "officialTitle": "A Multicenter, Single-arm, Open-label, Phase 4 Study to Evaluate the Safety and Efficacy of Vedolizumab in Indian Patients With Ulcerative Colitis and Crohn's Disease",
+    "briefSummary": "Vedolizumab is a medicine that helps to reduce inflammation and pain in the digestive system. In this study, people with ulcerative colitis or Crohn's disease will be treated with vedolizumab. The main aim of the study is to check for side effects from vedolizumab.\nAt the first visit, the study doctor will check who can take part. Participants will receive vedolizumab slowly through a vein (infusion). Participants will regularly visit the clinic for up to 46 weeks for more infusions of Vedolizumab. During these visits, the study doctor will check if there are any side effects from this treatment.\nParticipants will visit the clinic for a final check-up up to 16 weeks after their final infusion of Vedolizumab. Clinic staff will arrange a phone call 6 months after their final infusion of Vedolizumab for a further check-up.",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-12-08",
+    "primaryCompletionDate": "2024-02-02",
+    "completionDate": "2024-02-02",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 150,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Takeda",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Takeda",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+      "name": "Takeda (Japan)",
+      "rorId": "04hjbmv12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Vedolizumab IV"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [
+     "Drug Therapy"
+    ],
+    "orgStudyId": "Vedolizumab-4020",
+    "secondaryIds": [
+     "EUPAS23702"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Adverse Drug Reactions (ADRs) and Unexpected ADRs",
+     "Number of Participants With Adverse Events (AEs), Serious Adverse Events (SAEs) and Adverse Events of Special Interest (AESIs)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Patient-reported Quality of Life (Short Inflammatory Bowel Disease Questionnaire [SIBDQ]) Scores at Weeks 14, 30, and 46",
+     "Percentage of CD Participants With Clinical Remission at Weeks 14, 30 and 46",
+     "Percentage of CD Participants With Clinical Response at Weeks 14, 30 and 46",
+     "Percentage of CD Participants With Endoscopic Response at Week 46",
+     "Percentage of CD Participants With Mucosal Healing at Week 46",
+     "Percentage of UC Participants With Clinical Remission at Weeks 14, 30 and 46",
+     "Percentage of UC Participants With Clinical Response at Weeks 14, 30 and 46",
+     "Percentage of UC Participants With Endoscopic Response at Week 46",
+     "Percentage of UC Participants With Mucosal Healing at Week 46",
+     "Percentage of UC and CD Participants Who Discontinued Vedolizumab"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2025-02-12",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Vedolizumab 300 mg",
+      "description": "Vedolizumab 300 mg IV infusion will be administered once in Weeks 0, 2 and 6 during induction phase and in Weeks 14, 22, 30, 38 and 46 during maintenance phase."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_UVNnZUyL55YEJ01XmZTmPgFN0Uq",
+    "nctId": "NCT05481619",
+    "registryId": "NCT05481619",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05481619",
+    "url": "https://clinicaltrials.gov/study/NCT05481619",
+    "briefTitle": "Study of the Effect of Vedolizumab on Intestinal Microecological Changes and Its Efficacy in the Treatment of Ulcerative Colitis",
+    "officialTitle": "Changes in Intestinal Microecology Before and After Vedolizumab Treatment for Ulcerative Colitis and Correlation With Efficacy",
+    "briefSummary": "Inflammatory bowel disease is a group of chronic, non-specific inflammatory diseases of the intestinal tract whose etiology has not yet been fully elucidated, including ulcerative colitis and Crohn's disease. Vedolizumab, a novel biologic agent, is a recombinant humanized monoclonal antibody that specifically antagonizes intestine-selective \u03b14\u03b27 integrins on the surface of leukocyte subsets, thereby preventing migration of leukocyte subsets from the blood to the intestinal mucosa and reducing local inflammation in the gut. In this study the investigators propose to build on an existing cohort and analyse, by means of a multi-omics approach, the baseline gut microbial composition and abundance, intestinal and serum metabolome characteristics of UC patients and their changes during treatment, to predict the functional mechanisms by which these changing characteristics influence the therapeutic response to vindolizumab.",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-01-01",
+    "primaryCompletionDate": "2026-01-01",
+    "completionDate": "2026-01-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_JLeGUYlGsn66DH7YgozE6q3SO1c",
+      "name": "Second Affiliated Hospital of Zhejiang University",
+      "rorId": "059cjpv64",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Vedolizumab"
+    ],
+    "interventionMeshTerms": [
+     "vedolizumab"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "I20210001091",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Remission rate of patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Baseline gut microbial composition and abundance of patients",
+     "Gut and serum metabolome characteristics of UC patients"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "SINGLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Group of UC patients treated with vedolizumab",
+      "description": "Generic Name\uff1avedolizumab Specification\uff1a300mg/bottle Dosage and Method of Administration\uff1aUsual adult dose for ulcerative colitis.300 mg IV every 30 minutes at weeks 0, 2, and 6, then every 8 weeks"
+     },
+     {
+      "type": "NO_INTERVENTION",
+      "title": "Normal control group",
+      "description": "On the basis of the exclusion criteria, there are no significant intestinal inflammatory, autoimmune or neoplastic disorders."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_ToDCje1l7qXABJvaXdHDbKwPErL",
+    "nctId": "NCT02620046",
+    "registryId": "NCT02620046",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02620046",
+    "url": "https://clinicaltrials.gov/study/NCT02620046",
+    "briefTitle": "A Study of Long-term Effects of Vedolizumab Subcutaneous in Adults With Ulcerative Colitis and Crohn's Disease",
+    "officialTitle": "A Phase 3b Open-label Study to Determine the Long-term Safety and Efficacy of Vedolizumab Subcutaneous in Subjects With Ulcerative Colitis and Crohn's Disease",
+    "briefSummary": "The main aim of the study is to check for long-term side effects of Vedolizumab Subcutaneous (also known as Vedolizumab SC) in people with ulcerative colitis (UC) and Crohn's disease (CD). Vedolizumab SC will be given as an injection just under the skin. This type of injection is called a subcutaneous injection or SC for short. Another aim of the study is to collect information on whether the participant's condition remains under control or improves during and after treatment with Vedolizumab SC.\nParticipants who previously took part in studies MLN0002SC-3027 or MLN0002SC-3031 will be invited to visit the study clinic. At this visit, the study doctor will check if each participant can take part in this study.\nFor those who can take part, participants will receive a subcutaneous injection of vedolizumab SC either once a week or once every 2 weeks. How often each participant receives vedolizumab SC will depend on their results from the previous study and on how active their condition is. Participants might be able to self-inject vedolizumab SC after being trained by the study doctors. During this study, the dose of vedolizumab SC might be increased for participants whose condition worsens.\nParticipants will continue treatment with vedolizumab SC until it is approved in their particular country, the participant decides to stop treatment, or the sponsor stops the study. If the sponsor stops the study before vedolizumab SC is approved in all countries, the sponsor will make sure all affected participants will have access to vedolizumab SC outside of the study.\nAfter their final dose of vedolizumab SC, participants will visit the clinic 18 weeks later for a final check-up. Then, the clinic will telephone the participants 6 months after their final dose of vedolizumab SC to check if they have any health problems.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-04-15",
+    "primaryCompletionDate": "2024-06-12",
+    "completionDate": "2024-06-12",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 746,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Takeda",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Takeda",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+      "name": "Takeda (Japan)",
+      "rorId": "04hjbmv12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Vedolizumab SC"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU",
+     "IL",
+     "ES",
+     "NL",
+     "TR",
+     "US",
+     "BA",
+     "SK",
+     "RS",
+     "DE",
+     "PL",
+     "IT",
+     "BE",
+     "BR",
+     "CZ",
+     "RO",
+     "HU",
+     "AR",
+     "JP",
+     "ZA",
+     "UA",
+     "GB",
+     "KR",
+     "MX",
+     "CA",
+     "LT",
+     "RU",
+     "DK",
+     "HR",
+     "BG",
+     "SE",
+     "TW",
+     "EE"
+    ],
+    "keywords": [
+     "Drug therapy"
+    ],
+    "orgStudyId": "MLN0002SC-3030",
+    "secondaryIds": [
+     "2015-000482-31",
+     "MOH_2017-01-05_000040",
+     "16/LO/0110",
+     "163300410A0052",
+     "189751",
+     "JapicCTI-163220",
+     "MLN0002SC-3030CTIL",
+     "NL55765.056.16",
+     "U1111-1168-0921"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Treatment Emergent Adverse Events (TEAEs) and Serious TEAEs Adjusted by Duration of Participant's Exposure to Long-term Vedolizumab Treatment"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Adverse Events of Special Interest (AESIs) Adjusted by Duration of Participant's Exposure to Long-term Vedolizumab Treatment",
+     "Number of Participants With Crohn's Disease Achieving Clinical Remission Based on Harvey-Bradshaw Index (HBI) Scores",
+     "Number of Participants With Crohn's Disease Achieving Clinical Response Based on Harvey-Bradshaw Index (HBI) Scores at Week 48",
+     "Number of Participants With Ulcerative Colitis Achieving Clinical Remission Based on Partial Mayo Score",
+     "Number of Participants With Ulcerative Colitis Achieving Partial Mayo Scoring Clinical Response at Week 48"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2025-04-03",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Crohn's Disease: Vedolizumab 108 mg",
+      "description": "Participants with Crohn's disease (CD) who completed the Maintenance Phase in MLN0002SC-3031 (Week 52 assessment) or who did not achieve a clinical response at Week 6 in MLN0002SC-3031 but who did achieve a clinical response at Week 14 of the parent study after having received a third vedolizumab IV infusion at Week 6 in the parent study received vedolizumab SC 108 mg Q2W in this study whereas who withdrew early from the Maintenance Phase (at Week 14 onwards) in MLN0002SC-3031 due to disease worsening or need for rescue medications received vedolizumab SC 108 mg QW."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ulcerative Colitis: Vedolizumab 108 mg",
+      "description": "Participants with ulcerative colitis (UC) who completed the Maintenance Phase in MLN0002SC-3027 (Week 52 assessment) or who did not achieve a clinical response at Week 6 in MLN0002SC-3027 but who did achieve a clinical response at Week 14 of the parent study after having received a third vedolizumab IV infusion at Week 6 in the parent study received vedolizumab SC 108 mg Q2W in this study whereas who withdrew early from the Maintenance Phase (at Week 14 onwards) in MLN0002SC-3027 due to disease worsening or need for rescue medications received vedolizumab SC 108 mg QW."
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

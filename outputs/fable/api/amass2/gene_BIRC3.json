@@ -1,0 +1,330 @@
+{
+ "core": "genecore",
+ "query": "BIRC3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_XnaA1Lp43zZvz9mgBqxlSdON3JS",
+    "ensemblGeneId": "ENSG00000023445",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:591",
+    "symbol": "BIRC3",
+    "name": "baculoviral IAP repeat containing 3",
+    "synonyms": [
+     "cIAP2",
+     "hiap-1",
+     "MIHC",
+     "RNF49",
+     "MALT2",
+     "c-IAP2",
+     "API2",
+     "C-IAP2",
+     "hIAP-1",
+     "hIAP1",
+     "AIP1",
+     "CIAP2",
+     "HAIP1",
+     "HIAP1",
+     "IAP-1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the IAP family of proteins that inhibit apoptosis by binding to tumor necrosis factor receptor-associated factors TRAF1 and TRAF2, probably by interfering with activation of ICE-like proteases. The encoded protein inhibits apoptosis induced by serum deprivation but does not affect apoptosis resulting from exposure to menadione, a potent inducer of free radicals. It contains 3 baculovirus IAP repeats and a ring finger domain. Transcript variants encoding the same isoform have been identified. [provided by RefSeq, Aug 2011]",
+    "location": "11q22.2",
+    "chromosome": "11",
+    "strand": "+",
+    "entrezGeneId": "330",
+    "hgncId": "HGNC:591",
+    "uniprotIds": [
+     "Q13489"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "58",
+      "name": "Ring finger proteins"
+     },
+     {
+      "id": "419",
+      "name": "Baculoviral IAP repeat containing"
+     },
+     {
+      "id": "959",
+      "name": "Caspase recruitment domain containing"
+     },
+     {
+      "id": "4163",
+      "name": "RING finger E3 ubiquitin protein ligases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000263464.9",
+     "NM_001165.5"
+    ],
+    "omimId": [
+     "601721"
+    ],
+    "orphanet": "201152",
+    "iuphar": "HGNC:591",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme"
+     ],
+     "leafChemblClassId": 1
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 243,
+      "expected": 249.23,
+      "oe": 0.975,
+      "oeLower": 0.8783,
+      "oeUpper": 1.0843,
+      "constraintZ": 0.2354
+     },
+     "missense": {
+      "observed": 641,
+      "expected": 711.51,
+      "oe": 0.9009,
+      "oeLower": 0.8445,
+      "oeUpper": 0.9617,
+      "constraintZ": 1.1274
+     },
+     "lossOfFunction": {
+      "observed": 26,
+      "expected": 58.95,
+      "oe": 0.441,
+      "oeLower": 0.3233,
+      "oeUpper": 0.612,
+      "loeuf": 0.612,
+      "pli": 0.0416,
+      "loeufDecile": 2,
+      "loeufRank": 4774
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 3,
+     "meanGeneEffect": 0.0453,
+     "medianGeneEffect": 0.0456,
+     "minGeneEffect": -0.7217,
+     "topDependencies": [
+      {
+       "cellLineName": "Detroit 562",
+       "depmapId": "ACH-000207",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.7217,
+       "expression": 6.1124
+      },
+      {
+       "cellLineName": "HCE-4",
+       "depmapId": "ACH-002243",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.627,
+       "expression": null
+      },
+      {
+       "cellLineName": "L-363",
+       "depmapId": "ACH-000183",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5708,
+       "expression": 6.5533
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_MC1veM5rv0H5omrVvoaf7U5Z8V0",
+    "ensemblGeneId": "ENSG00000172175",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6819",
+    "symbol": "MALT1",
+    "name": "MALT1 paracaspase",
+    "synonyms": [
+     "PCASP1",
+     "MLT",
+     "IMD12",
+     "MLT1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a caspase-like protease that plays a role in BCL10-induced activation of NF-kappaB. The protein is a component of the CARMA1-BCL10-MALT1 (CBM) signalosome that triggers NF-kappaB signaling and lymphoctye activation following antigen-receptor stimulation. Mutations in this gene result in immunodeficiency 12 (IMD12). This gene has been found to be recurrently rearranged in chromosomal translocations with other genes in mucosa-associated lymphoid tissue lymphomas, including a t(11;18)(q21;q21) translocation with the baculoviral IAP repeat-containing protein 3 (also known as apoptosis inhibitor 2) locus [BIRC3(API2)-MALT1], and a t(14;18)(q32;q21) translocation with the immunoglobulin heavy chain locus (IGH-MALT1). Alternatively spliced transcript variants have been described for this gene. [provided by RefSeq, May 2018]",
+    "location": "18q21.32",
+    "chromosome": "18",
+    "strand": "+",
+    "entrezGeneId": "10892",
+    "hgncId": "HGNC:6819",
+    "uniprotIds": [
+     "Q9UDY8"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "594",
+      "name": "Immunoglobulin like domain containing"
+     },
+     {
+      "id": "1405",
+      "name": "CBM complex"
+     },
+     {
+      "id": "4148",
+      "name": "Cysteine endopeptidases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000649217.2",
+     "NM_006785.4"
+    ],
+    "omimId": [
+     "604860"
+    ],
+    "orphanet": "159756",
+    "iuphar": "HGNC:6819",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "Severe reduction in regulatory T cells",
+      "datasource": "Brennan et al. (2024)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": null,
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "signs of immune dysregulation, polyendocrinopathy, enteropathy, X-linked (IPEX)-like pathology",
+      "datasource": "Brennan et al. (2024)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [
+       "immune"
+      ],
+      "sources": [
+       {
+        "name": null,
+        "type": "preclinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Hydrolase"
+     ],
+     "leafChemblClassId": 646
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 359,
+      "expected": 361.3,
+      "oe": 0.9936,
+      "oeLower": 0.9116,
+      "oeUpper": 1.0843,
+      "constraintZ": 0.0723
+     },
+     "missense": {
+      "observed": 716,
+      "expected": 981.59,
+      "oe": 0.7294,
+      "oeLower": 0.6862,
+      "oeUpper": 0.7759,
+      "constraintZ": 3.6154
+     },
+     "lossOfFunction": {
+      "observed": 36,
+      "expected": 85.518,
+      "oe": 0.421,
+      "oeLower": 0.3227,
+      "oeUpper": 0.5559,
+      "loeuf": 0.5559,
+      "pli": 0.1045,
+      "loeufDecile": 2,
+      "loeufRank": 4022
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1245,
+     "medianGeneEffect": 0.1285,
+     "minGeneEffect": -0.4715,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

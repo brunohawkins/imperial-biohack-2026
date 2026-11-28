@@ -1,0 +1,214 @@
+{
+ "core": "biomedcore",
+ "query": "NDFIP1 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_56z98u1jLmbymZEGR3OUKSFXg4b",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.4049/jimmunol.182.supp.90.17",
+    "url": "https://doi.org/10.4049/jimmunol.182.supp.90.17",
+    "title": "Ndfip1 Regulates Adaptive and Innate Immune Responses in a Model of Inflammatory Bowel Disease (90.17)",
+    "abstract": "Abstract Ndfip1 is an adaptor protein that regulates the E3 ubiquitin ligase Itch. Ndfip1 promotes Itch ubiquitination of JunB, a transcription factor involved in TH2 differentiation. Ndfip1-/- mice develop a TH2-mediated inflammatory disease in the skin and lungs. We now show that Ndfip1-/- mice also develop gastrointestinal (GI) inflammation, characterized by the infiltration of eosinophils. The GI inflammation is accompanied by weight loss and premature death. We have found that Ndfip1-/- T cells are both necessary and sufficient to recruit eosinophils into the GI tract. Furthermore, we have found that IL-5 plays a major role in disease induction. Ndfip1-/- mice show increased IL-5 levels in the blood and Ndfip1-/- T cells secrete IL-5 when activated ex vivo. Taken together, our results indicate that the eosinophilic inflammation of the GI track in Ndfip1-/- mice is caused by T cell activation and consequent secretion of IL-5. A similar mechanism could lead to Inflammatory Bowel Disease (IBD) in humans, in particular, TH2-mediated forms of the disease. Single Nucleotide Polymorphisms (SNPs) were analyzed within the Ndfip1 gene. Comparing patient populations with or without IBD, significant differences were found (p-value <0.001) in several SNPs. Thus, Ndfip1-/- mice are a novel genetic model of TH2-driven gastrointestinal inflammatory disease that could provide novel insights into IBD. NIH training grant: T Lymphocyte Development and Activation.",
+    "authors": [
+     "Hilda E. Ram\u00f3n",
+     "Christopher Riling",
+     "H\u00e5kon H\u00e5konarson",
+     "Paula Oliver"
+    ],
+    "journal": "The Journal of Immunology",
+    "issn": "0022-1767",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2009-04-01",
+    "lastUpdateDate": "2026-09-17",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Inflammation",
+     "Immunology",
+     "Inflammatory bowel disease",
+     "Biology",
+     "Immune system",
+     "Medicine",
+     "Disease",
+     "Internal medicine"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_VC6gINQIrp0d5WYP3tr0K0hdAEu",
+    "pmid": "20962770",
+    "pmcid": "PMC3905456",
+    "doi": "10.1038/mi.2010.69",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20962770/",
+    "title": "The ubiquitin ligase adaptor Ndfip1 regulates T cell-mediated gastrointestinal inflammation and inflammatory bowel disease susceptibility",
+    "abstract": "Nedd4 family interacting protein 1 (Ndfip1) is an adaptor protein that regulates Itch, an E3 ubiquitin ligase that ubiquitylates JunB, thereby preventing interleukin (IL)-4 and IL-5 production. Mice lacking Ndfip1 or Itch develop T helper type 2 (T(H)2)-mediated inflammation in the skin and lungs and die prematurely. In this study we show that Ndfip1-/- mice also develop inflammation in the gastrointestinal tract. Inflammation is characterized by infiltration of eosinophils and T cells and is accompanied by a failure to gain weight. T cells are both necessary and sufficient for eosinophil recruitment and inflammation. This is because Ndfip1-/- T cells become activated and produce IL-5. Itch mutant mice develop much less severe gastrointestinal inflammation, suggesting that Ndfip1 regulation of Itch cannot entirely account for this phenotype and that Ndfip1 has both Itch-dependent and Itch-independent roles. Ndfip1 may also regulate human disease. We found single-nucleotide polymorphisms in the Ndfip1 locus that associate with inflammatory bowel disease. Taken together, our data support a role for Ndfip1 in gastrointestinal inflammation in both mice and humans.",
+    "authors": [
+     "Hilda E. Ram\u00f3n",
+     "Christopher Riling",
+     "Jonathan P. Bradfield",
+     "Baoli Yang",
+     "H\u00e5kon H\u00e5konarson",
+     "Paula Oliver"
+    ],
+    "journal": "Mucosal immunology",
+    "issn": "1933-0219",
+    "volumeIssue": "4(3)",
+    "language": "eng",
+    "publicationDate": "2010-10-20",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 33,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Carrier Proteins",
+     "Cell Movement",
+     "Cells, Cultured",
+     "Eosinophils",
+     "Genetic Predisposition to Disease",
+     "Inflammation",
+     "Inflammatory Bowel Diseases",
+     "Intercellular Signaling Peptides and Proteins",
+     "Interleukin-5",
+     "Intestinal Mucosa",
+     "Intestines",
+     "Membrane Proteins",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Mice, Mutant Strains",
+     "Polymorphism, Single Nucleotide",
+     "T-Lymphocytes",
+     "Th1-Th2 Balance",
+     "Ubiquitin-Protein Ligases"
+    ],
+    "keywords": [],
+    "substances": [
+     "Carrier Proteins",
+     "Intercellular Signaling Peptides and Proteins",
+     "Interleukin-5",
+     "Membrane Proteins",
+     "Ndfip1 protein, mouse",
+     "Itch protein, mouse",
+     "Ubiquitin-Protein Ligases"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_QQTaw3IgUTkoLRZ5tILnCYX0Kmo",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.4049/jimmunol.190.supp.203.8",
+    "url": "https://doi.org/10.4049/jimmunol.190.supp.203.8",
+    "title": "Nedd4-family interacting proteins activate Nedd4-family E3 ubiquitin ligases in T cells to limit pathogenic inflammation. (P1382)",
+    "abstract": "Abstract E3 ubiquitin ligases tune signaling pathways in activated T cells to regulate differentiation and cytokine production. Nedd4-family ligases have distinct roles in these processes. These ligases often function with adaptors, which have been shown to aid binding to substrates and/or E2 enzymes. We have found that Nedd4-family interacting protein 1 (Ndfip1) and Ndfip2 promote Nedd4-family E3 ligase catalytic activity by a new mechanism. Our in vitro studies also indicate that Ndfip1 and Ndfip2 have overlapping function. In vivo, Ndfip1 negatively regulates T cell activation and TH2 cytokine production. The in vivo function of Ndfip2 is unknown; therefore, we generated Ndfip2-/- mice. Our studies revealed that, unlike Ndfip1, Ndfip2 is not a prominent negative regulator of T cell activation or TH2 polarization. However, loss of Ndfip2 exacerbated the inflammatory Ndfip1-/- phenotype. This suggested that, like Ndfip1, Ndfip2 limits inflammation. Supporting this, using a T cell transfer model of colitis, we found that transfer of doubly deficient T cells caused more severe disease compared to transfer of Ndfip1-/- T cells. These data indicate that Ndfip2 negatively regulates effector cell function following activation. We have now tested the effects of Ndfip2 deficiency on distinct cellular subsets in models of both acute and chronic inflammatory bowel disease. These studies suggest that Ndfip1 and Ndfip2 are pleiotropic modulators of inflammation.",
+    "authors": [
+     "Claire E. O\u2019Leary",
+     "Chris Riling",
+     "Paula Oliver"
+    ],
+    "journal": "The Journal of Immunology",
+    "issn": "0022-1767",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2013-05-01",
+    "lastUpdateDate": "2026-09-17",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "NEDD4",
+     "Ubiquitin ligase",
+     "Ubiquitin",
+     "Cell biology",
+     "Biology",
+     "Inflammation",
+     "Cytokine",
+     "T cell",
+     "Immunology",
+     "Immune system",
+     "Genetics"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_RMWLHV9FKCp1DKaiIJcNHDJXZew",
+    "pmid": "28051111",
+    "pmcid": "PMC5209687",
+    "doi": "10.1038/srep39649",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28051111/",
+    "title": "Ndfip1 restricts Th17 cell potency by limiting lineage stability and proinflammatory cytokine production",
+    "abstract": "While Th17 cells can protect against colonization by pathogenic organisms, they also have the potential to become pathogenic and promote autoimmune and inflammatory diseases. Mechanisms that control their pathogenic potential remain poorly understood. Here we show that Ndfip1, a co-activator of the E3 ubiquitin ligase Itch, restricts the frequency and pathogenicity of Th17 cells. Mice lacking Ndfip1 have increased numbers of Th17 cells, and this increase is cell intrinsic. We found that Ndfip1 restricts production of the proinflammatory cytokines in Th17 cells. Increased cytokine production correlated with reduced degradation and accumulation of ROR\u03b3T. When transferred in vivo, Th17 cells lacking Ndfip1 were more likely to maintain their ability to make IL-17, were more potent proinflammatory cytokine producers, and were powerful inducers of colitis. Together our data support an essential role for Ndfip1 in degrading ROR\u03b3T and suppressing Th17 lineage stability, proinflammatory cytokine production, and pathogenicity.",
+    "authors": [
+     "Awo Akosua Kesewa Layman",
+     "Stephanie L Sprout",
+     "Dylan Phillips",
+     "Paula M. Oliver"
+    ],
+    "journal": "Scientific reports",
+    "issn": "2045-2322",
+    "volumeIssue": "7",
+    "language": "eng",
+    "publicationDate": "2017-01-04",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 17,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Carrier Proteins",
+     "Cell Differentiation",
+     "Cell Lineage",
+     "Cytokines",
+     "Female",
+     "Inflammation",
+     "Inflammation Mediators",
+     "Intercellular Signaling Peptides and Proteins",
+     "Male",
+     "Membrane Proteins",
+     "Mice, Knockout",
+     "Nuclear Receptor Subfamily 1, Group F, Member 3",
+     "Th17 Cells"
+    ],
+    "keywords": [],
+    "substances": [
+     "Carrier Proteins",
+     "Cytokines",
+     "Inflammation Mediators",
+     "Intercellular Signaling Peptides and Proteins",
+     "Membrane Proteins",
+     "Ndfip1 protein, mouse",
+     "Nuclear Receptor Subfamily 1, Group F, Member 3"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

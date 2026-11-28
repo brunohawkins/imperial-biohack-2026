@@ -1,0 +1,124 @@
+{
+ "core": "genecore",
+ "query": "TNFSF15",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Shkogb8lvSZjXB9DtzRzwS3qza2",
+    "ensemblGeneId": "ENSG00000181634",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11931",
+    "symbol": "TNFSF15",
+    "name": "TNF superfamily member 15",
+    "synonyms": [
+     "TL1",
+     "VEGI",
+     "TL1A",
+     "VEGI192A",
+     "MGC129934",
+     "MGC129935",
+     "TNLG1B"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytokine that belongs to the tumor necrosis factor (TNF) ligand family. This protein is abundantly expressed in endothelial cells, but is not expressed in either B or T cells. The expression of this protein is inducible by TNF and IL-1 alpha. This cytokine is a ligand for receptor TNFRSF25 and decoy receptor TNFRSF21/DR6. It can activate NF-kappaB and MAP kinases, and acts as an autocrine factor to induce apoptosis in endothelial cells. This cytokine is also found to inhibit endothelial cell proliferation, and thus may function as an angiogenesis inhibitor. Two transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Feb 2011]",
+    "location": "9q32",
+    "chromosome": "9",
+    "strand": "-",
+    "entrezGeneId": "9966",
+    "hgncId": "HGNC:11931",
+    "uniprotIds": [
+     "O95150"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "781",
+      "name": "Tumor necrosis factor superfamily"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000374045.5",
+     "NM_005118.4"
+    ],
+    "omimId": [
+     "604052"
+    ],
+    "orphanet": "317398",
+    "iuphar": "HGNC:11931",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Med-Quality Pocket"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 116,
+      "expected": 114.97,
+      "oe": 1.009,
+      "oeLower": 0.868,
+      "oeUpper": 1.1772,
+      "constraintZ": -0.0574
+     },
+     "missense": {
+      "observed": 290,
+      "expected": 306.08,
+      "oe": 0.9475,
+      "oeLower": 0.8609,
+      "oeUpper": 1.0442,
+      "constraintZ": 0.392
+     },
+     "lossOfFunction": {
+      "observed": 15,
+      "expected": 26.426,
+      "oe": 0.5676,
+      "oeLower": 0.3798,
+      "oeUpper": 0.874,
+      "loeuf": 0.874,
+      "pli": 0.0028,
+      "loeufDecile": 4,
+      "loeufRank": 8488
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1252,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.0383,
+     "medianGeneEffect": 0.0411,
+     "minGeneEffect": -0.5722,
+     "topDependencies": [
+      {
+       "cellLineName": "C80",
+       "depmapId": "ACH-001459",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5722,
+       "expression": 0.8754
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

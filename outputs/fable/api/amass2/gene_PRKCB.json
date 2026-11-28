@@ -1,0 +1,163 @@
+{
+ "core": "genecore",
+ "query": "PRKCB",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_5DOlNG0kjU8RBu6rT9XavVpTyeI",
+    "ensemblGeneId": "ENSG00000166501",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9395",
+    "symbol": "PRKCB",
+    "name": "protein kinase C beta",
+    "synonyms": [
+     "PKC\u03b2",
+     "PRKCB2",
+     "PKCB",
+     "PRKCB1",
+     "PKC-B",
+     "PKC-beta",
+     "PKCI(2)",
+     "PKCbeta"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Protein kinase C (PKC) is a family of serine- and threonine-specific protein kinases that can be activated by calcium and second messenger diacylglycerol. PKC family members phosphorylate a wide variety of protein targets and are known to be involved in diverse cellular signaling pathways. PKC family members also serve as major receptors for phorbol esters, a class of tumor promoters. Each member of the PKC family has a specific expression profile and is believed to play a distinct role in cells. The protein encoded by this gene is one of the PKC family members. This protein kinase has been reported to be involved in many different cellular functions, such as B cell activation, apoptosis induction, endothelial cell proliferation, and intestinal sugar absorption. Studies in mice also suggest that this kinase may also regulate neuronal functions and correlate fear-induced conflict behavior after stress. Alternatively spliced transcript variants encoding distinct isoforms have been reported. [provided by RefSeq, Jul 2008]",
+    "location": "16p12.2-p12.1",
+    "chromosome": "16",
+    "strand": "+",
+    "entrezGeneId": "5579",
+    "hgncId": "HGNC:9395",
+    "uniprotIds": [
+     "P05771"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "835",
+      "name": "C2 domain containing protein kinases"
+     },
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     },
+     {
+      "id": "3523",
+      "name": "Protein kinase C family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000643927.1",
+     "NM_002738.7"
+    ],
+    "omimId": [
+     "176970"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:9395",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "hyperglycemia",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000166501",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "atenolol induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Kinase",
+      "Protein Kinase",
+      "AGC protein kinase group",
+      "AGC protein kinase PKC family",
+      "AGC protein kinase PKC alpha subfamily"
+     ],
+     "leafChemblClassId": 317
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 335,
+      "expected": 321.42,
+      "oe": 1.0423,
+      "oeLower": 0.9534,
+      "oeUpper": 1.1409,
+      "constraintZ": -0.4521
+     },
+     "missense": {
+      "observed": 509,
+      "expected": 875.74,
+      "oe": 0.5812,
+      "oeLower": 0.5406,
+      "oeUpper": 0.6254,
+      "constraintZ": 5.2854
+     },
+     "lossOfFunction": {
+      "observed": 13,
+      "expected": 81.491,
+      "oe": 0.1595,
+      "oeLower": 0.1039,
+      "oeUpper": 0.2536,
+      "loeuf": 0.2536,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 828
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1252,
+     "dependentCellLines": 1,
+     "meanGeneEffect": -0.0181,
+     "medianGeneEffect": -0.0139,
+     "minGeneEffect": -0.682,
+     "topDependencies": [
+      {
+       "cellLineName": "KARPAS 1718",
+       "depmapId": "ACH-001533",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.682,
+       "expression": 4.2444
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

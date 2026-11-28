@@ -1,0 +1,305 @@
+{
+ "core": "genecore",
+ "query": "STAT3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_EiV2GpBllvEkKyhyp0Tjjy5mhhZ",
+    "ensemblGeneId": "ENSG00000168610",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11364",
+    "symbol": "STAT3",
+    "name": "signal transducer and activator of transcription 3",
+    "synonyms": [
+     "APRF",
+     "ADMIO",
+     "ADMIO1",
+     "HIES"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the STAT protein family. In response to cytokines and growth factors, STAT family members are phosphorylated by the receptor associated kinases, and then form homo- or heterodimers that translocate to the cell nucleus where they act as transcription activators. This protein is activated through phosphorylation in response to various cytokines and growth factors including IFNs, EGF, IL5, IL6, HGF, LIF and BMP2. This protein mediates the expression of a variety of genes in response to cell stimuli, and thus plays a key role in many cellular processes such as cell growth and apoptosis. The small GTPase Rac1 has been shown to bind and regulate the activity of this protein. PIAS3 protein is a specific inhibitor of this protein. This gene also plays a role in regulating host response to viral and bacterial infections. Mutations in this gene are associated with infantile-onset multisystem autoimmune disease and hyper-immunoglobulin E syndrome. [provided by RefSeq, Aug 2020]",
+    "location": "17q21.2",
+    "chromosome": "17",
+    "strand": "-",
+    "entrezGeneId": "6774",
+    "hgncId": "HGNC:11364",
+    "uniprotIds": [
+     "P40763"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "741",
+      "name": "SH2 domain containing"
+     },
+     {
+      "id": "3828",
+      "name": "Signal transducer and activator of transcription family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000264657.10",
+     "NM_139276.3"
+    ],
+    "omimId": [
+     "102582"
+    ],
+    "orphanet": "138523",
+    "iuphar": "HGNC:11364",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Literature",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of transcription factor activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HepG2",
+       "HepaRG"
+      ],
+      "sources": [
+       {
+        "name": "ATG_STAT3_CIS_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "ATG_STAT3_CIS_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "LTEA_HepaRG_STAT3_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "LTEA_HepaRG_STAT3_up",
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Transcription factor"
+     ],
+     "leafChemblClassId": 12
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 331,
+      "expected": 354.46,
+      "oe": 0.9338,
+      "oeLower": 0.8537,
+      "oeUpper": 1.0227,
+      "constraintZ": 0.7436
+     },
+     "missense": {
+      "observed": 364,
+      "expected": 960.87,
+      "oe": 0.3788,
+      "oeLower": 0.3478,
+      "oeUpper": 0.4132,
+      "constraintZ": 8.2121
+     },
+     "lossOfFunction": {
+      "observed": 7,
+      "expected": 114.35,
+      "oe": 0.0612,
+      "oeLower": 0.0348,
+      "oeUpper": 0.115,
+      "loeuf": 0.115,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 78
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 36,
+     "meanGeneEffect": -0.1141,
+     "medianGeneEffect": -0.0898,
+     "minGeneEffect": -3.1556,
+     "topDependencies": [
+      {
+       "cellLineName": "KARPAS-299",
+       "depmapId": "ACH-000053",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -3.1556,
+       "expression": 6.8234
+      },
+      {
+       "cellLineName": "SU-DHL-1",
+       "depmapId": "ACH-000664",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.7548,
+       "expression": 8.1812
+      },
+      {
+       "cellLineName": "NCI-H2087",
+       "depmapId": "ACH-000841",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.5269,
+       "expression": 4.9715
+      },
+      {
+       "cellLineName": "Ki-JK",
+       "depmapId": "ACH-000773",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.4725,
+       "expression": 6.725
+      },
+      {
+       "cellLineName": "DEL",
+       "depmapId": "ACH-000233",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.3961,
+       "expression": 6.5373
+      },
+      {
+       "cellLineName": "SUP-M2",
+       "depmapId": "ACH-000226",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.362,
+       "expression": 6.4582
+      },
+      {
+       "cellLineName": "KE-39",
+       "depmapId": "ACH-000507",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.0588,
+       "expression": 5.1255
+      },
+      {
+       "cellLineName": "OCI-My7",
+       "depmapId": "ACH-000436",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.0566,
+       "expression": 4.6294
+      },
+      {
+       "cellLineName": "KMS-34",
+       "depmapId": "ACH-000541",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9266,
+       "expression": 5.0235
+      },
+      {
+       "cellLineName": "NCI-H1793",
+       "depmapId": "ACH-000888",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.8046,
+       "expression": 6.4851
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_QpxfXNgp5OkChJ4IGJmweNcfVgc",
+    "ensemblGeneId": "ENSG00000289579",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58351",
+    "symbol": "TMZR1",
+    "name": "temozolomide resistance associated STAT3 regulator 1",
+    "synonyms": [],
+    "geneType": null,
+    "summary": null,
+    "location": "17q21.2",
+    "chromosome": "17",
+    "strand": "-",
+    "entrezGeneId": null,
+    "hgncId": "HGNC:58351",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1992",
+      "name": "Long non-coding RNAs with non-systematic symbols"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_O2QEjVuV9R29nrV6cs3zD4BbHBn",
+    "ensemblGeneId": "ENSG00000270607",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:55264",
+    "symbol": "LEISA1",
+    "name": "lncRNA enhancing IL-6/STAT3 signaling activation 1",
+    "synonyms": [
+     "LEISA",
+     "NAV2-AS6"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "11p15.1",
+    "chromosome": "11",
+    "strand": "-",
+    "entrezGeneId": "100126784",
+    "hgncId": "HGNC:55264",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1992",
+      "name": "Long non-coding RNAs with non-systematic symbols"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,390 @@
+{
+ "core": "genecore",
+ "query": "IL10",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_RNbtBd9YVhhoOuZ4mmwa0DPrkqW",
+    "ensemblGeneId": "ENSG00000136634",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5962",
+    "symbol": "IL10",
+    "name": "interleukin 10",
+    "synonyms": [
+     "CSIF",
+     "TGIF",
+     "IL10A",
+     "IL-10",
+     "GVHDS"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytokine produced primarily by monocytes and to a lesser extent by lymphocytes. This cytokine has pleiotropic effects in immunoregulation and inflammation. It down-regulates the expression of Th1 cytokines, MHC class II Ags, and costimulatory molecules on macrophages. It also enhances B cell survival, proliferation, and antibody production. This cytokine can block NF-kappa B activity, and is involved in the regulation of the JAK-STAT signaling pathway. Knockout studies in mice suggested the function of this cytokine as an essential immunoregulator in the intestinal tract. Mutations in this gene are associated with an increased susceptibility to HIV-1 infection and rheumatoid arthritis. [provided by RefSeq, May 2020]",
+    "location": "1q32.1",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "3586",
+    "hgncId": "HGNC:5962",
+    "uniprotIds": [
+     "P22301"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3903",
+      "name": "Interleukin 10 family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000423557.1",
+     "NM_000572.3"
+    ],
+    "omimId": [
+     "124092"
+    ],
+    "orphanet": "122623",
+    "iuphar": "HGNC:5962",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Med-Quality Pocket"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "Drug Hypersensitivity",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000136634",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "efavirenz induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "a hypersensitivity reaction to NSAIDs",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000136634",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "antiinflammatory agents, non-steroids induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "hypersensitivity reaction to NSAIDs",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000136634",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "antiinflammatory agents, non-steroids induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 83,
+      "expected": 79.703,
+      "oe": 1.0414,
+      "oeLower": 0.8722,
+      "oeUpper": 1.2499,
+      "constraintZ": -0.2203
+     },
+     "missense": {
+      "observed": 161,
+      "expected": 212.99,
+      "oe": 0.7559,
+      "oeLower": 0.6651,
+      "oeUpper": 0.8615,
+      "constraintZ": 1.5193
+     },
+     "lossOfFunction": {
+      "observed": 7,
+      "expected": 21.007,
+      "oe": 0.3332,
+      "oeLower": 0.1895,
+      "oeUpper": 0.6259,
+      "loeuf": 0.6259,
+      "pli": 0.7745,
+      "loeufDecile": 2,
+      "loeufRank": 4947
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1222,
+     "dependentCellLines": 0,
+     "meanGeneEffect": -0.0145,
+     "medianGeneEffect": -0.0115,
+     "minGeneEffect": -0.4951,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_3gLSaVdTxTEOXmo6cavRv6QnDqf",
+    "ensemblGeneId": "ENSG00000111536",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:17119",
+    "symbol": "IL26",
+    "name": "interleukin 26",
+    "synonyms": [
+     "AK155",
+     "IL-26"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene was identified by its overexpression specifically in herpesvirus samimiri-transformed T cells. The encoded protein is a member of the IL10 family of cytokines. It is a secreted protein and may function as a homodimer. This protein is thought to contribute to the transformed phenotype of T cells after infection by herpesvirus samimiri. [provided by RefSeq, Jul 2008]",
+    "location": "12q15",
+    "chromosome": "12",
+    "strand": "-",
+    "entrezGeneId": "55801",
+    "hgncId": "HGNC:17119",
+    "uniprotIds": [
+     "Q9NPH9"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3903",
+      "name": "Interleukin 10 family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000229134.5",
+     "NM_018402.2"
+    ],
+    "omimId": [
+     "605679"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 63,
+      "expected": 67.755,
+      "oe": 0.9298,
+      "oeLower": 0.7591,
+      "oeUpper": 1.1468,
+      "constraintZ": 0.3447
+     },
+     "missense": {
+      "observed": 204,
+      "expected": 196.04,
+      "oe": 1.0406,
+      "oeLower": 0.9285,
+      "oeUpper": 1.1687,
+      "constraintZ": -0.2425
+     },
+     "lossOfFunction": {
+      "observed": 23,
+      "expected": 21.662,
+      "oe": 1.0618,
+      "oeLower": 0.764,
+      "oeUpper": 1.5043,
+      "loeuf": 1.5043,
+      "pli": 0,
+      "loeufDecile": 8,
+      "loeufRank": 16351
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1222,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0587,
+     "medianGeneEffect": 0.0538,
+     "minGeneEffect": -0.3991,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Gf3FtyEX3GO1kTaTRiPkJJhsNGv",
+    "ensemblGeneId": "ENSG00000162891",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6002",
+    "symbol": "IL20",
+    "name": "interleukin 20",
+    "synonyms": [
+     "ZCYTO10",
+     "IL10D",
+     "IL-20",
+     "UNQ852/PRO1801"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytokine structurally related to interleukin 10 (IL10). This cytokine has been shown to transduce its signal through signal transducer and activator of transcription 3 (STAT3) in keratinocytes. A specific receptor for this cytokine is found to be expressed in skin and upregulated dramatically in psoriatic skin, suggesting a role for this protein in epidermal function and psoriasis. [provided by RefSeq, Jul 2008]",
+    "location": "1q32.1",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "50604",
+    "hgncId": "HGNC:6002",
+    "uniprotIds": [
+     "Q9NYY1"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3903",
+      "name": "Interleukin 10 family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000367098.6",
+     "NM_018724.4"
+    ],
+    "omimId": [
+     "605619"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:6002",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 70,
+      "expected": 76.239,
+      "oe": 0.9182,
+      "oeLower": 0.7572,
+      "oeUpper": 1.1202,
+      "constraintZ": 0.4263
+     },
+     "missense": {
+      "observed": 215,
+      "expected": 212.84,
+      "oe": 1.0101,
+      "oeLower": 0.904,
+      "oeUpper": 1.131,
+      "constraintZ": -0.0631
+     },
+     "lossOfFunction": {
+      "observed": 22,
+      "expected": 19.208,
+      "oe": 1.1453,
+      "oeLower": 0.8184,
+      "oeUpper": 1.6355,
+      "loeuf": 1.6355,
+      "pli": 0,
+      "loeufDecile": 9,
+      "loeufRank": 16890
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1223,
+     "dependentCellLines": 1,
+     "meanGeneEffect": -0.0196,
+     "medianGeneEffect": -0.021,
+     "minGeneEffect": -0.5212,
+     "topDependencies": [
+      {
+       "cellLineName": "MOG-G-UVW",
+       "depmapId": "ACH-001126",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.5212,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

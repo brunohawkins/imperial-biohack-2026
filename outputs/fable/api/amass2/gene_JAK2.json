@@ -1,0 +1,615 @@
+{
+ "core": "genecore",
+ "query": "JAK2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Zt30exnxYcFPTYmZfn2OEngmyEy",
+    "ensemblGeneId": "ENSG00000096968",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6192",
+    "symbol": "JAK2",
+    "name": "Janus kinase 2",
+    "synonyms": [
+     "JTK10",
+     "JAK-2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a non-receptor tyrosine kinase that plays a central role in cytokine and growth factor signalling. The primary isoform of this protein has an N-terminal FERM domain that is required for erythropoietin receptor association, an SH2 domain that binds STAT transcription factors, a pseudokinase domain and a C-terminal tyrosine kinase domain. Cytokine binding induces autophosphorylation and activation of this kinase. This kinase then recruits and phosphorylates signal transducer and activator of transcription (STAT) proteins. Growth factors like TGF-beta 1 also induce phosphorylation and activation of this kinase and translocation of downstream STAT proteins to the nucleus where they influence gene transcription. Mutations in this gene are associated with numerous inflammatory diseases and malignancies. This gene is a downstream target of the pleiotropic cytokine IL6 that is produced by B cells, T cells, dendritic cells and macrophages to produce an immune response or inflammation. Disregulation of the IL6/JAK2/STAT3 signalling pathways produces increased cellular proliferation and myeloproliferative neoplasms of hematopoietic stem cells. A nonsynonymous mutation in the pseudokinase domain of this gene disrupts the domains inhibitory effect and results in constitutive tyrosine phosphorylation activity and hypersensitivity to cytokine signalling. This gene and the IL6/JAK2/STAT3 signalling pathway is a therapeutic target for the treatment of excessive inflammatory responses to viral infections. Alternative splicing results in multiple transcript variants encoding distinct isoforms. [provided by RefSeq, Jul 2020]",
+    "location": "9p24.1",
+    "chromosome": "9",
+    "strand": "+",
+    "entrezGeneId": "3717",
+    "hgncId": "HGNC:6192",
+    "uniprotIds": [
+     "O60674"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "741",
+      "name": "SH2 domain containing"
+     },
+     {
+      "id": "1293",
+      "name": "FERM domain containing"
+     },
+     {
+      "id": "1459",
+      "name": "Jak family tyrosine kinases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000381652.4",
+     "NM_004972.4"
+    ],
+    "omimId": [
+     "147796"
+    ],
+    "orphanet": "122727",
+    "iuphar": "HGNC:6192",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Literature",
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of catalytic activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "NVS_ENZ_hJak2",
+        "type": "biochemical"
+       }
+      ]
+     },
+     {
+      "event": "heart disease",
+      "datasource": "Force et al. (2011)",
+      "url": null,
+      "effects": [],
+      "biosamples": [
+       "cardiovascular system"
+      ],
+      "sources": [
+       {
+        "name": null,
+        "type": "preclinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Kinase",
+      "Protein Kinase",
+      "TK protein kinase group",
+      "Tyrosine protein kinase JakA family"
+     ],
+     "leafChemblClassId": 152
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 490,
+      "expected": 437.68,
+      "oe": 1.1195,
+      "oeLower": 1.0399,
+      "oeUpper": 1.2064,
+      "constraintZ": -1.4923
+     },
+     "missense": {
+      "observed": 1421,
+      "expected": 1360.3,
+      "oe": 1.0447,
+      "oeLower": 1.0002,
+      "oeUpper": 1.0914,
+      "constraintZ": -0.7024
+     },
+     "lossOfFunction": {
+      "observed": 86,
+      "expected": 139.28,
+      "oe": 0.6174,
+      "oeLower": 0.5187,
+      "oeUpper": 0.7387,
+      "loeuf": 0.7387,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6407
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 9,
+     "meanGeneEffect": 0.1272,
+     "medianGeneEffect": 0.1368,
+     "minGeneEffect": -1.5662,
+     "topDependencies": [
+      {
+       "cellLineName": "M-07e",
+       "depmapId": "ACH-000602",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.5662,
+       "expression": 3.569
+      },
+      {
+       "cellLineName": "TF-1",
+       "depmapId": "ACH-000387",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.4901,
+       "expression": 3.1776
+      },
+      {
+       "cellLineName": "SKNO-1",
+       "depmapId": "ACH-001656",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.3538,
+       "expression": 3.1552
+      },
+      {
+       "cellLineName": "Set-2",
+       "depmapId": "ACH-000195",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.0317,
+       "expression": 6.18
+      },
+      {
+       "cellLineName": "MUTZ-8",
+       "depmapId": "ACH-001577",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.7935,
+       "expression": 3.0041
+      },
+      {
+       "cellLineName": "HEL",
+       "depmapId": "ACH-000004",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.7092,
+       "expression": 6.1375
+      },
+      {
+       "cellLineName": "HEL",
+       "depmapId": "ACH-000004",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.7092,
+       "expression": 6.1367
+      },
+      {
+       "cellLineName": "CMS",
+       "depmapId": "ACH-002709",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.5825,
+       "expression": 3.2352
+      },
+      {
+       "cellLineName": "OCI-AML4",
+       "depmapId": "ACH-001613",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.5721,
+       "expression": 2.6524
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_PDKnBVssO6gQ4Yq5dvtnVerA7xy",
+    "ensemblGeneId": "ENSG00000184557",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19391",
+    "symbol": "SOCS3",
+    "name": "suppressor of cytokine signaling 3",
+    "synonyms": [
+     "SSI-3",
+     "CIS3",
+     "SOCS-3",
+     "Cish3",
+     "CIS-3",
+     "SSI3",
+     "ATOD4"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the STAT-induced STAT inhibitor (SSI), also known as suppressor of cytokine signaling (SOCS), family. SSI family members are cytokine-inducible negative regulators of cytokine signaling. The expression of this gene is induced by various cytokines, including IL6, IL10, and interferon (IFN)-gamma. The protein encoded by this gene can bind to JAK2 kinase, and inhibit the activity of JAK2 kinase. Studies of the mouse counterpart of this gene suggested the roles of this gene in the negative regulation of fetal liver hematopoiesis, and placental development. [provided by RefSeq, Jul 2008]",
+    "location": "17q25.3",
+    "chromosome": "17",
+    "strand": "-",
+    "entrezGeneId": "9021",
+    "hgncId": "HGNC:19391",
+    "uniprotIds": [
+     "O14543"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "741",
+      "name": "SH2 domain containing"
+     },
+     {
+      "id": "764",
+      "name": "Suppressors of cytokine signaling"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000330871.3",
+     "NM_003955.5"
+    ],
+    "omimId": [
+     "604176"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 143,
+      "expected": 136.28,
+      "oe": 1.0493,
+      "oeLower": 0.9161,
+      "oeUpper": 1.2056,
+      "constraintZ": -0.3437
+     },
+     "missense": {
+      "observed": 203,
+      "expected": 301.96,
+      "oe": 0.6723,
+      "oeLower": 0.5997,
+      "oeUpper": 0.7552,
+      "constraintZ": 2.4288
+     },
+     "lossOfFunction": {
+      "observed": 5,
+      "expected": 11.674,
+      "oe": 0.4283,
+      "oeLower": 0.2238,
+      "oeUpper": 0.9006,
+      "loeuf": 0.9006,
+      "pli": 0.2666,
+      "loeufDecile": 4,
+      "loeufRank": 8924
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 148,
+     "meanGeneEffect": -0.1879,
+     "medianGeneEffect": -0.134,
+     "minGeneEffect": -1.8649,
+     "topDependencies": [
+      {
+       "cellLineName": "D-542MG",
+       "depmapId": "ACH-002230",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -1.8649,
+       "expression": null
+      },
+      {
+       "cellLineName": "TMK-1",
+       "depmapId": "ACH-002202",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.7524,
+       "expression": null
+      },
+      {
+       "cellLineName": "MJ",
+       "depmapId": "ACH-000077",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -1.6531,
+       "expression": 3.8923
+      },
+      {
+       "cellLineName": "KNS-42",
+       "depmapId": "ACH-000622",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -1.5475,
+       "expression": 7.3046
+      },
+      {
+       "cellLineName": "A-172",
+       "depmapId": "ACH-000558",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -1.5086,
+       "expression": 5.0313
+      },
+      {
+       "cellLineName": "C32",
+       "depmapId": "ACH-000580",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -1.4767,
+       "expression": 4.3461
+      },
+      {
+       "cellLineName": "HCC70",
+       "depmapId": "ACH-000668",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.4044,
+       "expression": 3.2816
+      },
+      {
+       "cellLineName": "EW-16",
+       "depmapId": "ACH-002114",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -1.3423,
+       "expression": null
+      },
+      {
+       "cellLineName": "OAW28",
+       "depmapId": "ACH-000116",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.309,
+       "expression": 6.0968
+      },
+      {
+       "cellLineName": "RCC-FG2",
+       "depmapId": "ACH-002189",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -1.1271,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_2AcrtkFo8bkE4tG7V0jvLrnTXpL",
+    "ensemblGeneId": "ENSG00000181852",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18401",
+    "symbol": "RNF41",
+    "name": "ring finger protein 41",
+    "synonyms": [
+     "SBBI03",
+     "NRDP1",
+     "FLRF"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes an E3 ubiquitin ligase. The encoded protein plays a role in type 1 cytokine receptor signaling by controlling the balance between JAK2-associated cytokine receptor degradation and ectodomain shedding. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Jun 2011]",
+    "location": "12q13.3",
+    "chromosome": "12",
+    "strand": "-",
+    "entrezGeneId": "10193",
+    "hgncId": "HGNC:18401",
+    "uniprotIds": [
+     "Q9H4P4"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "58",
+      "name": "Ring finger proteins"
+     },
+     {
+      "id": "4163",
+      "name": "RING finger E3 ubiquitin protein ligases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000345093.9",
+     "NM_005785.4"
+    ],
+    "omimId": [
+     "620051"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 164,
+      "expected": 153.17,
+      "oe": 1.0707,
+      "oeLower": 0.9431,
+      "oeUpper": 1.2188,
+      "constraintZ": -0.5224
+     },
+     "missense": {
+      "observed": 228,
+      "expected": 432.55,
+      "oe": 0.5271,
+      "oeLower": 0.4732,
+      "oeUpper": 0.5882,
+      "constraintZ": 4.1946
+     },
+     "lossOfFunction": {
+      "observed": 4,
+      "expected": 33.016,
+      "oe": 0.1212,
+      "oeLower": 0.0597,
+      "oeUpper": 0.2772,
+      "loeuf": 0.2772,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 1034
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 88,
+     "meanGeneEffect": -0.22,
+     "medianGeneEffect": -0.2081,
+     "minGeneEffect": -1.1672,
+     "topDependencies": [
+      {
+       "cellLineName": "NCI-H2286",
+       "depmapId": "ACH-000912",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -1.1672,
+       "expression": 5.3656
+      },
+      {
+       "cellLineName": "SNU-668",
+       "depmapId": "ACH-000344",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.0509,
+       "expression": 4.6892
+      },
+      {
+       "cellLineName": "SNU-251",
+       "depmapId": "ACH-002524",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.0119,
+       "expression": 4.2474
+      },
+      {
+       "cellLineName": "SNU-2372",
+       "depmapId": "ACH-001662",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.004,
+       "expression": 2.2196
+      },
+      {
+       "cellLineName": "ESO51",
+       "depmapId": "ACH-001497",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.9022,
+       "expression": 4.1364
+      },
+      {
+       "cellLineName": "SNU-201",
+       "depmapId": "ACH-000623",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.8632,
+       "expression": 5.1203
+      },
+      {
+       "cellLineName": "KNS-60",
+       "depmapId": "ACH-000445",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.8022,
+       "expression": 4.8361
+      },
+      {
+       "cellLineName": "U-118 MG",
+       "depmapId": "ACH-000040",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.7862,
+       "expression": 5.4904
+      },
+      {
+       "cellLineName": "DIFI",
+       "depmapId": "ACH-002233",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.7771,
+       "expression": null
+      },
+      {
+       "cellLineName": "MGH-ICC13-7",
+       "depmapId": "ACH-001839",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -0.7605,
+       "expression": 4.019
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

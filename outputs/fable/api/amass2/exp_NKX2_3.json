@@ -1,0 +1,255 @@
+{
+ "core": "biomedcore",
+ "query": "NKX2-3 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_ZpLyp2wU8LWiiSfpV8aLEBdhH3L",
+    "pmid": "30700585",
+    "pmcid": null,
+    "doi": "10.4049/jimmunol.1801117",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30700585/",
+    "title": "IL-22-Independent Protection from Colitis in the Absence of Nkx2.3 Transcription Factor in Mice",
+    "abstract": "The transcription factor Nkx2.3 regulates the vascular specification of Peyer patches in mice through determining endothelial addressin preference and may function as a susceptibility factor in inflammatory bowel diseases in humans. We wished to analyze the role of Nkx2.3 in colonic solitary intestinal lymphoid tissue composition and in colitis pathogenesis. We studied the colonic solitary intestinal lymphoid tissue of Nkx2.3-deficient mice with immunofluorescence and flow cytometry. Colitis was induced in mice using 2.5% dextran sodium sulfate, and severity was assessed with histology, flow cytometry, and quantitative PCR. We found that the lack of Nkx2.3 impairs maturation of isolated lymphoid follicles and attenuates dextran sodium sulfate-induced colitis independent of endothelial absence of mucosal addressin cell-adhesion molecule-1 (MAdCAM-1), which was also coupled with enhanced colonic epithelial regeneration. Although we observed increased numbers of group 3 innate lymphoid cells and Th17 cells and enhanced transcription of IL-22, Ab-mediated neutralization of IL-22 did not abolish the protection from colitis in Nkx2.3-deficient mice. Nkx2.3-/- hematopoietic cells could not rescue wild-type mice from colitis. Using LacZ-Nkx2.3 reporter mice, we found that Nkx2.3 expression was restricted to VAP-1+ myofibroblast-like pericryptal cells. These results hint at a previously unknown stromal role of Nkx2.3 as driver of colitis and indicate that Nkx2.3+ stromal cells play a role in epithelial cell homeostasis.",
+    "authors": [
+     "Zolt\u00e1n Kellermayer",
+     "D\u00f3ra Vojkovics",
+     "Tareq Abu Dakah",
+     "Korn\u00e9lia Bod\u00f3",
+     "B\u00e1lint Botz",
+     "Zsuzsanna Helyes",
+     "Gergely Berta",
+     "B\u00e9la Kajt\u00e1r",
+     "Angela Schippers",
+     "Norbert Wagner",
+     "Luigi Scotto",
+     "Owen A. O\u2019Connor",
+     "Hans-Henning Arnold",
+     "P\u00e9ter Balogh"
+    ],
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "issn": "0022-1767",
+    "volumeIssue": "202(6)",
+    "language": "eng",
+    "publicationDate": "2019-01-30",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 7,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Homeodomain Proteins",
+     "Interleukins",
+     "Lymphocytes",
+     "Mice",
+     "Mice, Inbred BALB C",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Peyer's Patches",
+     "Stromal Cells",
+     "Transcription Factors",
+     "Interleukin-22"
+    ],
+    "keywords": [],
+    "substances": [
+     "Homeodomain Proteins",
+     "Interleukins",
+     "Transcription Factors",
+     "Interleukin-22",
+     "Nkx2.3 protein, mouse"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_MJuOk6XX9Tdm4LVhCmdKbMuevox",
+    "pmid": "38063211",
+    "pmcid": "PMC10795564",
+    "doi": "10.1369/00221554231217336",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38063211/",
+    "title": "Quantitative Analysis of NKX2-3 Expression in Human Colon: An Immunohistochemical Study",
+    "abstract": "In mice, Nkx2-3 homeodomain transcription factor defines the vascular specification of secondary and tertiary lymphoid tissues of the intestines. In human studies, polymorphisms in NKX2-3 have been identified as a susceptibility factor in inflammatory bowel diseases, whereas in mice, its absence is associated with protection against experimental colitis and enhanced intestinal epithelial proliferation. Here, we investigated the expression of NKX2-3 in normal, polyp, and adenocarcinoma human colon samples using immunohistochemistry and quantitative morphometry, correlating its expression with endothelial and mesenchymal stromal markers. Our results revealed that the expression of NKX2-3 is regionally confined to the lamina propria and lamina muscularis mucosae, and its production is restricted mostly to endothelial cells and smooth muscle cells with variable co-expression of CD34, alpha smooth muscle antigen (\u03b1SMA), and vascular adhesion protein-1 (VAP-1). The frequency of NKX2-3-positive cells and intensity of expression correlated inversely with aging. Furthermore, in most colorectal carcinoma samples, we observed a significant reduction of NKX2-3 expression. These findings indicate that the NKX2-3 transcription factor is produced by both endothelial and non-endothelial tissue constituents in the colon, and its expression changes during aging and in colorectal malignancies. (J Histochem Cytochem XX: XXX-XXX, XXXX).",
+    "authors": [
+     "Fanni G\u00e1bris",
+     "B\u00e9la Kajt\u00e1r",
+     "Zolt\u00e1n Kellermayer",
+     "P\u00e9ter Balogh"
+    ],
+    "journal": "The journal of histochemistry and cytochemistry : official journal of the Histochemistry Society",
+    "issn": "0022-1554",
+    "volumeIssue": "72(1)",
+    "language": "eng",
+    "publicationDate": "2023-12-08",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Animals",
+     "Mice",
+     "Endothelial Cells",
+     "Transcription Factors",
+     "Colorectal Neoplasms",
+     "Intestines",
+     "Colon"
+    ],
+    "keywords": [
+     "NKX2-3",
+     "adenocarcinoma",
+     "colon",
+     "endothelium",
+     "polyp",
+     "stroma"
+    ],
+    "substances": [
+     "Transcription Factors"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_TrUj0yPaYWWEfs11omq23AO0MJb",
+    "pmid": "30891037",
+    "pmcid": "PMC6413488",
+    "doi": "10.3389/fimmu.2019.00366",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30891037/",
+    "title": "Differential Effects of the Absence of Nkx2-3 and MAdCAM-1 on the Distribution of Intestinal Type 3 Innate Lymphoid Cells and Postnatal SILT Formation in Mice",
+    "abstract": "Seeding of leukocytes to developing lymphoid tissues in embryonic and early postnatal age and to the mucosa throughout adulthood depends on the interaction between endothelial MAdCAM-1 addressin and its cognate ligand \u03b14\u03b27 integrin. Nkx2-3 as a transcriptional regulator of MAdCAM-1 controls vascular patterning in visceral lymphoid tissues in mice, and has been identified as a susceptibility factor for inflammatory bowel diseases in humans, associated with lymphoid neogenesis in the inflamed intestines. The role of Nkx2-3 in the organogenesis of the solitary intestinal lymphoid tissues (SILTs) involving type 3 innate lymphoid cells (ILC3) is still unknown. Here we investigated the effect of Nkx2-3 on the postnatal distribution of intestinal ILC3s and the development of SILTs, comparing these to mice lacking MAdCAM-1, but preserving Nkx2-3. At 1 week of age small intestines (SI) contained significantly higher number of ILC3s relative to the colon, with a substantial reduction in MAdCAM-1-/- mice compared to C57BL/6 controls. One week later SI ILC3 number decreased in all genotypes, the number of colonic ILC3 of both Nkx2-3-deficient and Nkx2-3-heterozygous mice significantly increased. On the fourth postnatal week a further reduction of SI ILC3s was observed in both Nkx2-3-deficient and Nkx2-3-heterozygous mice, while in the colon the number of ILC3s showed a significant reduction in all genotypes. At 1 week of age only sporadic SILT components were present in all genotypes. By the second week mice deficient for either Nkx2-3 or MAdCAM-1 showed absence of SILT maturation compared to their relevant controls, lacking mature isolated lymphoid follicles (ILF). By the fourth week both Nkx2-3-deficient and Nkx2-3-heterozygous mice showed a similar distribution of ILFs relative to cryptopatches (CP), whereas in MAdCAM-1-/- mice CPs and immature ILFs were present, mature ILFs were scarce. Our data demonstrate that the complete absence of MAdCAM-1 partially impairs intestinal seeding of ILC3s and causes partial blockade of SILT maturation, without affecting peripheral lymph node development. In contrast, the inactivation of Nkx2-3 permits postnatal seeding, and its blocking effect on SILT maturation prevails at later stage, thus other adhesion molecules may compensate for the intestinal homing of ILC3s in the absence of MAdCAM-1.",
+    "authors": [
+     "D\u00f3ra Vojkovics",
+     "Zolt\u00e1n Kellermayer",
+     "Fanni G\u00e1bris",
+     "Angela Schippers",
+     "Norbert Wagner",
+     "Gergely Berta",
+     "Korn\u00e9lia Farkas",
+     "P\u00e9ter Balogh"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "10",
+    "language": "eng",
+    "publicationDate": "2019-03-05",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 7,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Biomarkers",
+     "Cell Adhesion Molecules",
+     "Homeodomain Proteins",
+     "Immunity, Innate",
+     "Immunophenotyping",
+     "Intestinal Mucosa",
+     "Lymph Nodes",
+     "Lymphocytes",
+     "Mice",
+     "Mice, Knockout",
+     "Mucoproteins",
+     "Peyer's Patches",
+     "RNA, Messenger",
+     "Transcription Factors"
+    ],
+    "keywords": [
+     "ILC3",
+     "MAdCAM-1",
+     "NKX2-3",
+     "cryptopatch",
+     "isolated lymphoid follicle"
+    ],
+    "substances": [
+     "Biomarkers",
+     "Cell Adhesion Molecules",
+     "Homeodomain Proteins",
+     "Madcam1 protein, mouse",
+     "Mucoproteins",
+     "Nkx2.3 protein, mouse",
+     "RNA, Messenger",
+     "Transcription Factors"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_7Io2Jyb2jjEiKHuAp0fSSeorRuH",
+    "pmid": "21968973",
+    "pmcid": null,
+    "doi": "10.1007/s10753-011-9390-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21968973/",
+    "title": "Genes differentially regulated by NKX2-3 in B cells between ulcerative colitis and Crohn's disease patients and possible involvement of EGR1",
+    "abstract": "Ulcerative colitis (UC) and Crohn's disease (CD) are two related yet different forms of chronic intestinal inflammation. We investigated the genes regulated by NKX2-3 in B cells from a UC patient by cDNA microarray and compared the results to those genes regulated by NKX2-3 in B cells from a CD patient. Genes regulated by NKX2-3 in B cells from UC were mainly involved in cell growth, inflammation, and immune response. Among the genes regulated by NKX2-3 in both UC and CD, expression of 145 genes was similarly altered and 34 genes was differentially affected by NKX2-3 knockdown. EGR1 was up-regulated in NKX2-3 knockdown B cells from UC while down-regulated in NKX2-3 knockdown B cells from CD. mRNA expressions of NKX2-3 and EGR1 were increased in diseased intestinal tissues from 19 CD patients. NKX2-3 may play different roles in UC and CD pathogenesis by differential regulation of EGR1.",
+    "authors": [
+     "Wei Yu",
+     "Zhenwu Lin",
+     "John P. Hegarty",
+     "Xi Chen",
+     "Ashley A. Kelly",
+     "Yunhua Wang",
+     "Lisa S. Poritz",
+     "Walter A. Koltun"
+    ],
+    "journal": "Inflammation",
+    "issn": "0360-3997",
+    "volumeIssue": "35(3)",
+    "language": "eng",
+    "publicationDate": "2012-06-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 14,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "B-Lymphocytes",
+     "Cell Line",
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Down-Regulation",
+     "Early Growth Response Protein 1",
+     "Female",
+     "Gene Expression Regulation",
+     "Homeodomain Proteins",
+     "Humans",
+     "Intestinal Mucosa",
+     "Intestines",
+     "Male",
+     "Middle Aged",
+     "RNA Interference",
+     "RNA, Messenger",
+     "RNA, Small Interfering",
+     "Transcription Factors",
+     "Up-Regulation"
+    ],
+    "keywords": [],
+    "substances": [
+     "EGR1 protein, human",
+     "Early Growth Response Protein 1",
+     "Homeodomain Proteins",
+     "NKX2-3 protein, human",
+     "RNA, Messenger",
+     "RNA, Small Interfering",
+     "Transcription Factors"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

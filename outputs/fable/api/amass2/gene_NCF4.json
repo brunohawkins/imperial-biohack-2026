@@ -1,0 +1,168 @@
+{
+ "core": "genecore",
+ "query": "NCF4",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_6ALO31AwcwrZVjfpHnGcUvOXftc",
+    "ensemblGeneId": "ENSG00000100365",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7662",
+    "symbol": "NCF4",
+    "name": "neutrophil cytosolic factor 4",
+    "synonyms": [
+     "p40phox",
+     "SH3PXD4",
+     "NCF-4",
+     "CGD3",
+     "NCF",
+     "P40PHOX"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytosolic regulatory component of the superoxide-producing phagocyte NADPH-oxidase, a multicomponent enzyme system important for host defense. This protein is preferentially expressed in cells of myeloid lineage. It interacts primarily with neutrophil cytosolic factor 2 (NCF2/p67-phox) to form a complex with neutrophil cytosolic factor 1 (NCF1/p47-phox), which further interacts with the small G protein RAC1 and translocates to the membrane upon cell stimulation. This complex then activates flavocytochrome b, the membrane-integrated catalytic core of the enzyme system. The PX domain of this protein can bind phospholipid products of the PI(3) kinase, which suggests its role in PI(3) kinase-mediated signaling events. The phosphorylation of this protein was found to negatively regulate the enzyme activity. Alternatively spliced transcript variants encoding distinct isoforms have been observed. [provided by RefSeq, Jul 2008]",
+    "location": "22q12.3",
+    "chromosome": "22",
+    "strand": "+",
+    "entrezGeneId": "4689",
+    "hgncId": "HGNC:7662",
+    "uniprotIds": [
+     "Q15080"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "4034",
+      "name": "SH3 domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000248899.11",
+     "NM_000631.5"
+    ],
+    "omimId": [
+     "601488"
+    ],
+    "orphanet": "204415",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "cardiotoxicity",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000100365",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "doxorubicin induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "idarubicin induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 195,
+      "expected": 175.77,
+      "oe": 1.1094,
+      "oeLower": 0.9874,
+      "oeUpper": 1.2492,
+      "constraintZ": -0.8653
+     },
+     "missense": {
+      "observed": 432,
+      "expected": 460.88,
+      "oe": 0.9373,
+      "oeLower": 0.8665,
+      "oeUpper": 1.015,
+      "constraintZ": 0.5738
+     },
+     "lossOfFunction": {
+      "observed": 30,
+      "expected": 41.743,
+      "oe": 0.7187,
+      "oeLower": 0.5377,
+      "oeUpper": 0.9748,
+      "loeuf": 0.9748,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 10187
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1241,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0401,
+     "medianGeneEffect": 0.0404,
+     "minGeneEffect": -0.3133,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_HFyRiaesnhuBX2lyIBHzAT7k9xg",
+    "ensemblGeneId": "ENSG00000183822",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40393",
+    "symbol": "NCF4-AS1",
+    "name": "NCF4 antisense RNA 1",
+    "synonyms": [
+     "CTA-833B7.2"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "22q12.3",
+    "chromosome": "22",
+    "strand": "-",
+    "entrezGeneId": "107985578",
+    "hgncId": "HGNC:40393",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

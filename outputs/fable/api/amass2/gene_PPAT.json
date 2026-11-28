@@ -1,0 +1,393 @@
+{
+ "core": "genecore",
+ "query": "PPAT",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_3zKwAFOjtovbcIBhEyQPUEBtlZC",
+    "ensemblGeneId": "ENSG00000128059",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9238",
+    "symbol": "PPAT",
+    "name": "phosphoribosyl pyrophosphate amidotransferase",
+    "synonyms": [
+     "GPAT",
+     "PRAT",
+     "ATase",
+     "ATASE"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the purine/pyrimidine phosphoribosyltransferase family. It is a regulatory allosteric enzyme that catalyzes the first step of de novo purine nucleotide biosythetic pathway. This gene and PAICS/AIRC gene, a bifunctional enzyme catalyzing steps six and seven of this pathway, are located in close proximity on chromosome 4, and divergently transcribed from an intergenic region. [provided by RefSeq, Mar 2011]",
+    "location": "4q12",
+    "chromosome": "4",
+    "strand": "-",
+    "entrezGeneId": "5471",
+    "hgncId": "HGNC:9238",
+    "uniprotIds": [
+     "Q06203"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1569",
+      "name": "Purinosome"
+     },
+     {
+      "id": "4139",
+      "name": "Phosphoribosyltransferases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000264220.6",
+     "NM_002703.5"
+    ],
+    "omimId": [
+     "172450"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:9238",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Transferase"
+     ],
+     "leafChemblClassId": 643
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 194,
+      "expected": 215.11,
+      "oe": 0.9018,
+      "oeLower": 0.8024,
+      "oeUpper": 1.0158,
+      "constraintZ": 0.859
+     },
+     "missense": {
+      "observed": 349,
+      "expected": 629.64,
+      "oe": 0.5543,
+      "oeLower": 0.5079,
+      "oeUpper": 0.6056,
+      "constraintZ": 4.7699
+     },
+     "lossOfFunction": {
+      "observed": 20,
+      "expected": 60.16,
+      "oe": 0.3325,
+      "oeLower": 0.2339,
+      "oeUpper": 0.4831,
+      "loeuf": 0.4831,
+      "pli": 0.9921,
+      "loeufDecile": 1,
+      "loeufRank": 3168
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": true,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 657,
+     "meanGeneEffect": -0.6073,
+     "medianGeneEffect": -0.5258,
+     "minGeneEffect": -2.589,
+     "topDependencies": [
+      {
+       "cellLineName": "COLO 205",
+       "depmapId": "ACH-001039",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -2.589,
+       "expression": null
+      },
+      {
+       "cellLineName": "ES5",
+       "depmapId": "ACH-002106",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -2.4397,
+       "expression": null
+      },
+      {
+       "cellLineName": "DIFI",
+       "depmapId": "ACH-002233",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -2.4147,
+       "expression": null
+      },
+      {
+       "cellLineName": "HCC2998",
+       "depmapId": "ACH-001081",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -2.3589,
+       "expression": null
+      },
+      {
+       "cellLineName": "OCI-AML3",
+       "depmapId": "ACH-000336",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -2.1892,
+       "expression": 3.607
+      },
+      {
+       "cellLineName": "SU-DHL-8",
+       "depmapId": "ACH-000656",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -2.1476,
+       "expression": 5.1291
+      },
+      {
+       "cellLineName": "Reh",
+       "depmapId": "ACH-000960",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -2.0895,
+       "expression": 5.915
+      },
+      {
+       "cellLineName": "HARA",
+       "depmapId": "ACH-000843",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -2.0432,
+       "expression": 4.8328
+      },
+      {
+       "cellLineName": "AsPC-1",
+       "depmapId": "ACH-000222",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -1.9983,
+       "expression": 3.781
+      },
+      {
+       "cellLineName": "CMS",
+       "depmapId": "ACH-002709",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.9407,
+       "expression": 5.0495
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_WcICAsABCVC4PbJIkzMfIXJoD1b",
+    "ensemblGeneId": "ENSG00000068120",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29932",
+    "symbol": "COASY",
+    "name": "Coenzyme A synthase",
+    "synonyms": [
+     "DPCK",
+     "NBP",
+     "PPAT",
+     "CoA synthase",
+     "DPCOAK",
+     "PSEC0106",
+     "NBIA6",
+     "PCH12",
+     "UKR1",
+     "pOV-2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Coenzyme A (CoA) functions as a carrier of acetyl and acyl groups in cells and thus plays an important role in numerous synthetic and degradative metabolic pathways in all organisms. In eukaryotes, CoA and its derivatives are also involved in membrane trafficking and signal transduction. This gene encodes the bifunctional protein coenzyme A synthase (CoAsy) which carries out the last two steps in the biosynthesis of CoA from pantothenic acid (vitamin B5). The phosphopantetheine adenylyltransferase domain of this bifunctional protein catalyzes the conversion of 4'-phosphopantetheine into dephospho-coenzyme A (dpCoA) while its dephospho-CoA kinase domain completes the final step by phosphorylating dpCoA to form CoA. Mutations in this gene are associated with neurodegeneration with brain iron accumulation (NBIA). Alternative splicing results in multiple isoforms. [provided by RefSeq, Apr 2014]",
+    "location": "17q21.2",
+    "chromosome": "17",
+    "strand": "+",
+    "entrezGeneId": "80347",
+    "hgncId": "HGNC:29932",
+    "uniprotIds": [
+     "Q13057"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000393818.3",
+     "NM_025233.7"
+    ],
+    "omimId": [
+     "609855"
+    ],
+    "orphanet": "401757",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Transferase"
+     ],
+     "leafChemblClassId": 643
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 285,
+      "expected": 310.88,
+      "oe": 0.9168,
+      "oeLower": 0.8324,
+      "oeUpper": 1.0112,
+      "constraintZ": 0.8759
+     },
+     "missense": {
+      "observed": 730,
+      "expected": 734.09,
+      "oe": 0.9944,
+      "oeLower": 0.936,
+      "oeUpper": 1.0571,
+      "constraintZ": 0.0644
+     },
+     "lossOfFunction": {
+      "observed": 31,
+      "expected": 49.449,
+      "oe": 0.6269,
+      "oeLower": 0.4711,
+      "oeUpper": 0.8461,
+      "loeuf": 0.8461,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 8041
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": true,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 828,
+     "meanGeneEffect": -0.6666,
+     "medianGeneEffect": -0.6582,
+     "minGeneEffect": -1.9367,
+     "topDependencies": [
+      {
+       "cellLineName": "UM-UC-10",
+       "depmapId": "ACH-001412",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -1.9367,
+       "expression": 5.0962
+      },
+      {
+       "cellLineName": "DMS 273",
+       "depmapId": "ACH-000749",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -1.812,
+       "expression": 4.9352
+      },
+      {
+       "cellLineName": "MC116",
+       "depmapId": "ACH-000583",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -1.765,
+       "expression": 5.5063
+      },
+      {
+       "cellLineName": "JVE-207",
+       "depmapId": "ACH-002662",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.731,
+       "expression": 6.4295
+      },
+      {
+       "cellLineName": "SU-DHL-8",
+       "depmapId": "ACH-000656",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.6701,
+       "expression": 5.929
+      },
+      {
+       "cellLineName": "NCO2",
+       "depmapId": "ACH-000076",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -1.6454,
+       "expression": 5.6871
+      },
+      {
+       "cellLineName": "YCUB-2",
+       "depmapId": "ACH-003590",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -1.6191,
+       "expression": 5.4728
+      },
+      {
+       "cellLineName": "DLD-1",
+       "depmapId": "ACH-001061",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.6144,
+       "expression": 6.7057
+      },
+      {
+       "cellLineName": "C337",
+       "depmapId": "ACH-003573",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -1.612,
+       "expression": 5.6917
+      },
+      {
+       "cellLineName": "OVCAR-5",
+       "depmapId": "ACH-001151",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.5998,
+       "expression": 6.0318
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

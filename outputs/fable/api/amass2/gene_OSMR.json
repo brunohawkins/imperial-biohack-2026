@@ -1,0 +1,338 @@
+{
+ "core": "genecore",
+ "query": "OSMR",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_CGgPOTqmEo0HsyqXtt6P2YlNFGi",
+    "ensemblGeneId": "ENSG00000145623",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8507",
+    "symbol": "OSMR",
+    "name": "oncostatin M receptor",
+    "synonyms": [
+     "OSMRB",
+     "OSMRbeta",
+     "IL-31 receptor subunit beta",
+     "IL-31R subunit beta",
+     "IL-31R-beta",
+     "IL-31RB",
+     "PLCA1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the type I cytokine receptor family. The encoded protein heterodimerizes with interleukin 6 signal transducer to form the type II oncostatin M receptor and with interleukin 31 receptor A to form the interleukin 31 receptor, and thus transduces oncostatin M and interleukin 31 induced signaling events. Mutations in this gene have been associated with familial primary localized cutaneous amyloidosis. Alternatively spliced transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Dec 2009]",
+    "location": "5p13.1",
+    "chromosome": "5",
+    "strand": "+",
+    "entrezGeneId": "9180",
+    "hgncId": "HGNC:8507",
+    "uniprotIds": [
+     "Q99650"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "555",
+      "name": "Fibronectin type III domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000274276.8",
+     "NM_003999.3"
+    ],
+    "omimId": [
+     "601743"
+    ],
+    "orphanet": "140041",
+    "iuphar": "HGNC:8507",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Unclassified protein"
+     ],
+     "leafChemblClassId": 601
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 406,
+      "expected": 410.43,
+      "oe": 0.9892,
+      "oeLower": 0.9122,
+      "oeUpper": 1.0738,
+      "constraintZ": 0.1305
+     },
+     "missense": {
+      "observed": 1099,
+      "expected": 1153.4,
+      "oe": 0.9528,
+      "oeLower": 0.9069,
+      "oeUpper": 1.0014,
+      "constraintZ": 0.6838
+     },
+     "lossOfFunction": {
+      "observed": 81,
+      "expected": 99.94,
+      "oe": 0.8105,
+      "oeLower": 0.6773,
+      "oeUpper": 0.975,
+      "loeuf": 0.975,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 10191
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1187,
+     "medianGeneEffect": 0.1212,
+     "minGeneEffect": -0.4299,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_9y6pyPUrfjqsmciJJSOQ3XRsaxX",
+    "ensemblGeneId": "ENSG00000249740",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:50296",
+    "symbol": "OSMR-DT",
+    "name": "OSMR divergent transcript",
+    "synonyms": [
+     "OSMR-AS1",
+     "LINC01265",
+     "CTD-2127H9.1"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "5p13.1",
+    "chromosome": "5",
+    "strand": "-",
+    "entrezGeneId": "101929768",
+    "hgncId": "HGNC:50296",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1990",
+      "name": "Divergent transcripts"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_AVwaVLIh7uxcsIrMmQf7AZ1HtSD",
+    "ensemblGeneId": "ENSG00000204671",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19372",
+    "symbol": "IL31",
+    "name": "interleukin 31",
+    "synonyms": [
+     "IL-31"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "IL31, which is made principally by activated Th2-type T cells, interacts with a heterodimeric receptor consisting of IL31RA (MIM 609510) and OSMR (MIM 601743) that is constitutively expressed on epithelial cells and keratinocytes. IL31 may be involved in the promotion of allergic skin disorders and in regulating other allergic diseases, such as asthma (Dillon et al., 2004 [PubMed 15184896]).[supplied by OMIM, Mar 2008]",
+    "location": "12q24.31",
+    "chromosome": "12",
+    "strand": "-",
+    "entrezGeneId": "386653",
+    "hgncId": "HGNC:19372",
+    "uniprotIds": [
+     "Q6EBC2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000377035.2",
+     "NM_001014336.2"
+    ],
+    "omimId": [
+     "609509"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:19372",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 87,
+      "expected": 86.464,
+      "oe": 1.0062,
+      "oeLower": 0.8461,
+      "oeUpper": 1.2025,
+      "constraintZ": -0.0344
+     },
+     "missense": {
+      "observed": 162,
+      "expected": 205.6,
+      "oe": 0.788,
+      "oeLower": 0.6935,
+      "oeUpper": 0.8977,
+      "constraintZ": 1.2967
+     },
+     "lossOfFunction": {
+      "observed": 8,
+      "expected": 7.8279,
+      "oe": 1.022,
+      "oeLower": 0.5998,
+      "oeUpper": 1.844,
+      "loeuf": 1.844,
+      "pli": 0.001,
+      "loeufDecile": 9,
+      "loeufRank": 17379
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1215,
+     "dependentCellLines": 11,
+     "meanGeneEffect": -0.1242,
+     "medianGeneEffect": -0.1211,
+     "minGeneEffect": -0.6996,
+     "topDependencies": [
+      {
+       "cellLineName": "GSU",
+       "depmapId": "ACH-000485",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.6996,
+       "expression": 0
+      },
+      {
+       "cellLineName": "DIFI",
+       "depmapId": "ACH-002233",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.6581,
+       "expression": null
+      },
+      {
+       "cellLineName": "MONO-MAC-1",
+       "depmapId": "ACH-001129",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.6464,
+       "expression": 0
+      },
+      {
+       "cellLineName": "TUHR10TKB",
+       "depmapId": "ACH-000459",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.6047,
+       "expression": 0
+      },
+      {
+       "cellLineName": "Becker",
+       "depmapId": "ACH-001016",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.5601,
+       "expression": 0
+      },
+      {
+       "cellLineName": "NCI-H226",
+       "depmapId": "ACH-000367",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -0.5513,
+       "expression": 0
+      },
+      {
+       "cellLineName": "SG231",
+       "depmapId": "ACH-001857",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -0.5261,
+       "expression": 0
+      },
+      {
+       "cellLineName": "KMCH-1",
+       "depmapId": "ACH-001853",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma plus Intrahepatic Cholangiocarcinoma",
+       "geneEffect": -0.5151,
+       "expression": 0.1071
+      },
+      {
+       "cellLineName": "SKN-3",
+       "depmapId": "ACH-002305",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.5129,
+       "expression": null
+      },
+      {
+       "cellLineName": "GI-ME-N",
+       "depmapId": "ACH-001344",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.5126,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

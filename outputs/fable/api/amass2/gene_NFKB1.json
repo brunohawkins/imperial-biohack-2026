@@ -1,0 +1,328 @@
+{
+ "core": "genecore",
+ "query": "NFKB1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_XNs0VBstEBKpDkKZ5sPHesHipv8",
+    "ensemblGeneId": "ENSG00000109320",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7794",
+    "symbol": "NFKB1",
+    "name": "nuclear factor kappa B subunit 1",
+    "synonyms": [
+     "KBF1",
+     "p105",
+     "NFKB-p50",
+     "p50",
+     "NF-kappaB",
+     "NFkappaB",
+     "NF-kB1",
+     "CVID12",
+     "EBP-1",
+     "NF-kB",
+     "NF-kappa-B1",
+     "NF-kappabeta",
+     "NFKB-p105"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a 105 kD protein which can undergo cotranslational processing by the 26S proteasome to produce a 50 kD protein. The 105 kD protein is a Rel protein-specific transcription inhibitor and the 50 kD protein is a DNA binding subunit of the NF-kappa-B (NFKB) protein complex. NFKB is a transcription regulator that is activated by various intra- and extra-cellular stimuli such as cytokines, oxidant-free radicals, ultraviolet irradiation, and bacterial or viral products. Activated NFKB translocates into the nucleus and stimulates the expression of genes involved in a wide variety of biological functions. Inappropriate activation of NFKB has been associated with a number of inflammatory diseases while persistent inhibition of NFKB leads to inappropriate immune cell development or delayed cell growth. NFKB is a critical regulator of the immediate-early response to viral infection. Alternative splicing results in multiple transcript variants encoding different isoforms, at least one of which is proteolytically processed. [provided by RefSeq, Aug 2020]",
+    "location": "4q24",
+    "chromosome": "4",
+    "strand": "+",
+    "entrezGeneId": "4790",
+    "hgncId": "HGNC:7794",
+    "uniprotIds": [
+     "P19838"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "403",
+      "name": "Ankyrin repeat domain containing"
+     },
+     {
+      "id": "1254",
+      "name": "NF-kappa B complex subunits"
+     },
+     {
+      "id": "1752",
+      "name": "IPT domain containing"
+     },
+     {
+      "id": "4007",
+      "name": "NFKB inhibitor family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000226574.9",
+     "NM_003998.4"
+    ],
+    "omimId": [
+     "164011"
+    ],
+    "orphanet": "438054",
+    "iuphar": "HGNC:7794",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of transcription factor activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HepG2",
+       "HepaRG",
+       "ME-180"
+      ],
+      "sources": [
+       {
+        "name": "ATG_NF_kB_CIS_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "ATG_NF_kB_CIS_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "LTEA_HepaRG_NFKB1_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "LTEA_HepaRG_NFKB1_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "TOX21_NFkB_BLA_agonist_ratio",
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Other cytosolic protein"
+     ],
+     "leafChemblClassId": 8
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 440,
+      "expected": 442.19,
+      "oe": 0.9951,
+      "oeLower": 0.9205,
+      "oeUpper": 1.0767,
+      "constraintZ": 0.062
+     },
+     "missense": {
+      "observed": 830,
+      "expected": 1203.7,
+      "oe": 0.6895,
+      "oeLower": 0.6515,
+      "oeUpper": 0.7302,
+      "constraintZ": 4.5938
+     },
+     "lossOfFunction": {
+      "observed": 9,
+      "expected": 105.06,
+      "oe": 0.0857,
+      "oeLower": 0.0516,
+      "oeUpper": 0.1495,
+      "loeuf": 0.1495,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 181
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 20,
+     "meanGeneEffect": 0.0247,
+     "medianGeneEffect": 0.0379,
+     "minGeneEffect": -1.4557,
+     "topDependencies": [
+      {
+       "cellLineName": "KMS-27",
+       "depmapId": "ACH-000576",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.4557,
+       "expression": 4.5785
+      },
+      {
+       "cellLineName": "JJN-3",
+       "depmapId": "ACH-000653",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.4079,
+       "expression": 5.472
+      },
+      {
+       "cellLineName": "KMM-1",
+       "depmapId": "ACH-000889",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.4045,
+       "expression": 4.6861
+      },
+      {
+       "cellLineName": "AMO-1",
+       "depmapId": "ACH-000838",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.2645,
+       "expression": 4.3249
+      },
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -1.1658,
+       "expression": 6.7284
+      },
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -1.1658,
+       "expression": 6.2756
+      },
+      {
+       "cellLineName": "BC-1",
+       "depmapId": "ACH-002214",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.0744,
+       "expression": 5.486
+      },
+      {
+       "cellLineName": "RPMI 8226",
+       "depmapId": "ACH-000817",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9502,
+       "expression": 3.3975
+      },
+      {
+       "cellLineName": "MM1-S",
+       "depmapId": "ACH-000763",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.95,
+       "expression": 4.8705
+      },
+      {
+       "cellLineName": "WSU-NHL",
+       "depmapId": "ACH-001709",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.8692,
+       "expression": 5.0077
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Gp3TRuNyoabrLKcNnilAYxf23hT",
+    "ensemblGeneId": "ENSG00000304360",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58861",
+    "symbol": "NFKB1-AS2",
+    "name": "NFKB1 antisense RNA 2",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "4q24",
+    "chromosome": "4",
+    "strand": "-",
+    "entrezGeneId": "105377347",
+    "hgncId": "HGNC:58861",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_BkAvwmNPdg38U3mfW1rJdTtqr1R",
+    "ensemblGeneId": "ENSG00000248161",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58149",
+    "symbol": "NFKB1-AS1",
+    "name": "NFKB1 antisense RNA 1",
+    "synonyms": [
+     "RP11-499E18.1"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": null,
+    "chromosome": "4",
+    "strand": "-",
+    "entrezGeneId": "105377621",
+    "hgncId": "HGNC:58149",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

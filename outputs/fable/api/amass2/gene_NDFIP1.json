@@ -1,0 +1,113 @@
+{
+ "core": "genecore",
+ "query": "NDFIP1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_8X77mqu9Rk5ABTvxxBAYNc0li2A",
+    "ensemblGeneId": "ENSG00000131507",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:17592",
+    "symbol": "NDFIP1",
+    "name": "Nedd4 family interacting protein 1",
+    "synonyms": [
+     "N4WBP5",
+     "MGC10924",
+     "PSEC0192",
+     "PSEC0223"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene belongs to a small group of evolutionarily conserved proteins with three transmembrane domains. It is a potential target for ubiquitination by the Nedd4 family of proteins. This protein is thought to be part of a family of integral Golgi membrane proteins. [provided by RefSeq, Jul 2008]",
+    "location": "5q31.3",
+    "chromosome": "5",
+    "strand": "+",
+    "entrezGeneId": "80762",
+    "hgncId": "HGNC:17592",
+    "uniprotIds": [
+     "Q9BT67"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3742",
+      "name": "NDFIP family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000253814.6",
+     "NM_030571.4"
+    ],
+    "omimId": [
+     "612050"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "UniProt SigP or TMHMM",
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 92,
+      "expected": 100.98,
+      "oe": 0.9111,
+      "oeLower": 0.7697,
+      "oeUpper": 1.0835,
+      "constraintZ": 0.533
+     },
+     "missense": {
+      "observed": 194,
+      "expected": 269.06,
+      "oe": 0.721,
+      "oeLower": 0.6416,
+      "oeUpper": 0.8122,
+      "constraintZ": 1.9516
+     },
+     "lossOfFunction": {
+      "observed": 7,
+      "expected": 28.841,
+      "oe": 0.2427,
+      "oeLower": 0.138,
+      "oeUpper": 0.4559,
+      "loeuf": 0.4559,
+      "pli": 0.9942,
+      "loeufDecile": 1,
+      "loeufRank": 2854
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0279,
+     "medianGeneEffect": 0.025,
+     "minGeneEffect": -0.4332,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}
