@@ -1,17 +1,33 @@
-embedding	label	val_cells	val_donors	cell_auroc	cell_macro_f1	donor_auroc
-hvg_pca	ALL	20441	153	0.831	0.757	0.899
-hvg_pca	Fibroblasts	2698	148	0.765	0.706	0.865
-hvg_pca	Macrophages CCL3/4+ CXCL9/10+	613	47	0.885	0.757	0.840
-hvg_pca	Macrophages CD163-hi	4281	150	0.866	0.788	0.883
-hvg_pca	Macrophages CD163-lo	6230	152	0.747	0.675	0.842
-hvg_pca	Macrophages ITGA4+	3901	150	0.805	0.720	0.888
-hvg_pca	Monocytes S100A8/9+	2005	97	0.837	0.694	0.852
-hvg_pca	Monocytes SOD2+	713	32	0.910	0.734	0.812
-random_proj	ALL	20441	153	0.501	0.412	0.454
-random_proj	Fibroblasts	2698	148	0.617	0.412	0.645
-random_proj	Macrophages CCL3/4+ CXCL9/10+	613	47	0.437	0.286	0.511
-random_proj	Macrophages CD163-hi	4281	150	0.428	0.375	0.539
-random_proj	Macrophages CD163-lo	6230	152	0.501	0.432	0.588
-random_proj	Macrophages ITGA4+	3901	150	0.505	0.403	0.599
-random_proj	Monocytes S100A8/9+	2005	97	0.534	0.187	0.539
-random_proj	Monocytes SOD2+	713	32	0.632	0.146	0.575
+embedding	method	label	val_cells	val_donors	cell_auroc	cell_macro_f1	donor_auroc
+hvg_pca	logreg	ALL	20441	153	0.831	0.757	0.899
+hvg_pca	centroid	ALL	20441	153	0.704		0.830
+hvg_pca	logreg	Fibroblasts	2698	148	0.765	0.706	0.865
+hvg_pca	centroid	Fibroblasts	2698	148	0.597		0.678
+hvg_pca	logreg	Macrophages CCL3/4+ CXCL9/10+	613	47	0.885	0.757	0.840
+hvg_pca	centroid	Macrophages CCL3/4+ CXCL9/10+	613	47	0.693		0.477
+hvg_pca	logreg	Macrophages CD163-hi	4281	150	0.866	0.788	0.883
+hvg_pca	centroid	Macrophages CD163-hi	4281	150	0.712		0.800
+hvg_pca	logreg	Macrophages CD163-lo	6230	152	0.747	0.675	0.842
+hvg_pca	centroid	Macrophages CD163-lo	6230	152	0.662		0.776
+hvg_pca	logreg	Macrophages ITGA4+	3901	150	0.805	0.720	0.888
+hvg_pca	centroid	Macrophages ITGA4+	3901	150	0.664		0.808
+hvg_pca	logreg	Monocytes S100A8/9+	2005	97	0.837	0.694	0.852
+hvg_pca	centroid	Monocytes S100A8/9+	2005	97	0.808		0.858
+hvg_pca	logreg	Monocytes SOD2+	713	32	0.910	0.734	0.812
+hvg_pca	centroid	Monocytes SOD2+	713	32	0.907		0.884
+random_proj	logreg	ALL	20441	153	0.501	0.412	0.454
+random_proj	centroid	ALL	20441	153	0.584		0.717
+random_proj	logreg	Fibroblasts	2698	148	0.617	0.412	0.645
+random_proj	centroid	Fibroblasts	2698	148	0.534		0.601
+random_proj	logreg	Macrophages CCL3/4+ CXCL9/10+	613	47	0.437	0.286	0.511
+random_proj	centroid	Macrophages CCL3/4+ CXCL9/10+	613	47	0.438		0.451
+random_proj	logreg	Macrophages CD163-hi	4281	150	0.428	0.375	0.539
+random_proj	centroid	Macrophages CD163-hi	4281	150	0.520		0.558
+random_proj	logreg	Macrophages CD163-lo	6230	152	0.501	0.432	0.588
+random_proj	centroid	Macrophages CD163-lo	6230	152	0.538		0.610
+random_proj	logreg	Macrophages ITGA4+	3901	150	0.505	0.403	0.599
+random_proj	centroid	Macrophages ITGA4+	3901	150	0.522		0.584
+random_proj	logreg	Monocytes S100A8/9+	2005	97	0.534	0.187	0.539
+random_proj	centroid	Monocytes S100A8/9+	2005	97	0.576		0.573
+random_proj	logreg	Monocytes SOD2+	713	32	0.632	0.146	0.575
+random_proj	centroid	Monocytes SOD2+	713	32	0.612		0.599
