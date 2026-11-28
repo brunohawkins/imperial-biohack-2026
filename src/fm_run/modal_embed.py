@@ -13,6 +13,10 @@ Smoke test then full run:
 
 Fetch results:
     modal volume get biohack-data /emb_geneformer.npy outputs/embeddings/
+
+Another input on the same volume (e.g. the combined perturbation file):
+    modal run src/fm_run/modal_embed.py --model geneformer --input-name perturb_combined.h5ad
+    # -> /emb_perturb_combined_geneformer.npy and /emb_perturb_combined_geneformer_obs.csv
 """
 import modal
 
@@ -30,7 +34,8 @@ GPU = "T4"
 
 @app.function(image=image, gpu=GPU, volumes={"/data": vol}, timeout=60 * 90,
               memory=65536)
-def embed(model: str, n_cells: int = 0, batch_size: int = 32) -> dict:
+def embed(model: str, n_cells: int = 0, batch_size: int = 32,
+          input_name: str = "fm_input_focus.h5ad") -> dict:
     import time
     import numpy as np
     import anndata as ad
@@ -38,7 +43,7 @@ def embed(model: str, n_cells: int = 0, batch_size: int = 32) -> dict:
 
     t0 = time.time()
     assert torch.cuda.is_available(), "no CUDA device visible"
-    adata = ad.read_h5ad("/data/fm_input_focus.h5ad")
+    adata = ad.read_h5ad(f"/data/{input_name}")
     if n_cells:
         rng = np.random.default_rng(0)
         adata = adata[np.sort(rng.choice(adata.n_obs, n_cells, replace=False))].copy()
@@ -91,7 +96,9 @@ def embed(model: str, n_cells: int = 0, batch_size: int = 32) -> dict:
         f"row count changed: {n_in} cells in, {emb.shape[0]} embeddings out. "
         "Cannot assume row order - investigate before using.")
 
-    tag = f"{model}" + (f"_smoke{n_cells}" if n_cells else "")
+    # any input other than the default gets its name in the output, so nothing is overwritten
+    stem = "" if input_name == "fm_input_focus.h5ad" else input_name.rsplit(".", 1)[0] + "_"
+    tag = f"{stem}{model}" + (f"_smoke{n_cells}" if n_cells else "")
     np.save(f"/data/emb_{tag}.npy", emb.astype(np.float32))
     adata.obs.to_csv(f"/data/emb_{tag}_obs.csv")
     vol.commit()
@@ -102,5 +109,6 @@ def embed(model: str, n_cells: int = 0, batch_size: int = 32) -> dict:
 
 
 @app.local_entrypoint()
-def main(model: str = "geneformer", n_cells: int = 0, batch_size: int = 32):
-    print(embed.remote(model, n_cells, batch_size))
+def main(model: str = "geneformer", n_cells: int = 0, batch_size: int = 32,
+         input_name: str = "fm_input_focus.h5ad"):
+    print(embed.remote(model, n_cells, batch_size, input_name))
