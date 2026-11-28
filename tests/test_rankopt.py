@@ -6,7 +6,7 @@ import pytest
 
 from pipeline.paths import OUTPUT_DIR
 from pipeline.validate import validate_submission
-from rankopt import calibrate, optimise, partitions, rules
+from rankopt import amass_rules, calibrate, optimise, partitions, rules
 from rankopt.partitions import V3_AXES
 
 A, B, C = calibrate.SURVIVORS
@@ -697,3 +697,78 @@ def test_cli_builds_the_clinical_hedge_and_compares_it_with_other_lists(cached_d
 def test_cli_rejects_a_gene_it_cannot_resolve(cached_dge, tmp_path):
     with pytest.raises(AssertionError, match="--keep genes that do not resolve to one Ensembl ID"):
         optimise.main(["--keep", "NOTAGENE", "--out", str(tmp_path / "x.csv"), "--report-dir", str(tmp_path)])
+
+
+# ------------------------------------------------------------------ amass rules
+
+
+def _amass_files(tmp_path):
+    """Minimal Amass inputs: the real avoid seven, and a verdicts file holding the real
+    drug-backed seven plus a made-up no-drug-route gene."""
+    avoid = tmp_path / "avoid.csv"
+    pd.DataFrame({"gene": sorted(amass_rules.EXPECTED_AVOID)}).to_csv(avoid, index=False)
+    verdicts = tmp_path / "verdicts.csv"
+    pd.DataFrame(
+        {
+            "gene": sorted(amass_rules.EXPECTED_DRUG_BACKED) + ["NODRUG1", "NODRUG2"],
+            "verdict": ["drug-backed"] * len(amass_rules.EXPECTED_DRUG_BACKED)
+            + ["no drug route", "no drug route"],
+        }
+    ).to_csv(verdicts, index=False)
+    return avoid, verdicts
+
+
+def test_amass_avoid_marks_genes_ineligible(tmp_path):
+    avoid, verdicts = _amass_files(tmp_path)
+    table, ids = synthetic({"PTGS1": "abc", "T1": "abc", "N1": "a"})
+    out, rule_of = amass_rules.apply(
+        table, avoid=True, avoid_path=avoid, candidates_path=verdicts
+    )
+    assert out.loc[ids["PTGS1"], "eligible"] == False  # noqa: E712
+    assert out.loc[ids["T1"], "eligible"] == True  # noqa: E712
+    assert rule_of["PTGS1"] == "avoid"
+    # and the solver cannot pick it
+    chosen = optimise.select(out, NO_AXES, size=2, min_per_mechanism=0)
+    assert ids["PTGS1"] not in chosen.genes
+
+
+def test_amass_nodrug_penalty_changes_only_the_objective(tmp_path):
+    avoid, verdicts = _amass_files(tmp_path)
+    table, ids = synthetic({"NODRUG1": "abc", "T1": "abc", "AC1": "ac"})
+    out, _ = amass_rules.apply(
+        table, nodrug_penalty=0.5, avoid_path=avoid, candidates_path=verdicts
+    )
+    assert out.loc[ids["NODRUG1"], "p_hit"] == pytest.approx(1.0)  # true p_hit untouched
+    assert out.loc[ids["NODRUG1"], amass_rules.OBJECTIVE_COLUMN] == pytest.approx(0.5)
+    assert out.loc[ids["T1"], amass_rules.OBJECTIVE_COLUMN] == pytest.approx(1.0)
+    # ordering still follows the true p_hit
+    assert optimise.order_genes(out, list(ids.values()))[0] in {ids["NODRUG1"], ids["T1"]}
+    # and with a big enough penalty the solver drops the penalised gene
+    out, _ = amass_rules.apply(
+        table, nodrug_penalty=0.9, avoid_path=avoid, candidates_path=verdicts
+    )
+    chosen = optimise.select(
+        out, NO_AXES, size=2, min_per_mechanism=0, tolerance=0.0,
+        objective_column=amass_rules.OBJECTIVE_COLUMN,
+    )
+    assert sorted(table.loc[chosen.genes, "gene_symbol"]) == ["AC1", "T1"]
+    assert chosen.true_expected_hits == pytest.approx(5 / 3)
+
+
+def test_amass_drug_bonus_applies_only_to_the_seven(tmp_path):
+    avoid, verdicts = _amass_files(tmp_path)
+    table, ids = synthetic({"IMPDH1": "a", "NODRUG1": "a", "T1": "abc"})
+    out, rule_of = amass_rules.apply(
+        table, drug_bonus=0.1, avoid_path=avoid, candidates_path=verdicts
+    )
+    assert out.loc[ids["IMPDH1"], amass_rules.OBJECTIVE_COLUMN] == pytest.approx(1 / 3 + 0.1)
+    assert out.loc[ids["T1"], amass_rules.OBJECTIVE_COLUMN] == pytest.approx(1.0)
+    assert out.loc[ids["NODRUG1"], amass_rules.OBJECTIVE_COLUMN] == pytest.approx(1 / 3)
+    assert rule_of["IMPDH1"] == "drug_bonus" and "T1" not in rule_of
+
+
+def test_amass_no_flags_leaves_the_table_untouched(tmp_path):
+    avoid, verdicts = _amass_files(tmp_path)
+    table, _ = synthetic(POOL, STRENGTH)
+    out, rule_of = amass_rules.apply(table, avoid_path=avoid, candidates_path=verdicts)
+    assert amass_rules.OBJECTIVE_COLUMN not in out.columns and rule_of == {}

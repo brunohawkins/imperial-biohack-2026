@@ -47,7 +47,7 @@ from pipeline.mechanisms import load_mechanisms
 from pipeline.paths import OUTPUT_DIR, REFERENCE_DIR, REPO_ROOT, require_file
 from pipeline.report import expect, log, log_loss
 from pipeline.validate import validate_submission
-from rankopt import calibrate, rules
+from rankopt import amass_rules, calibrate, rules
 from rankopt.partitions import N_GROUPS, V3_AXES, group_counts, groups_covered, partition_sets, read_literal, v3_axis_of
 
 BASELINE_PATH = OUTPUT_DIR / "submission_v4.csv"  # the current submission
@@ -209,6 +209,7 @@ class Selection:
     genes: list[str]
     frontier: pd.DataFrame  # one row per achievable worst case: the best expected hits that still reach it
     expected_hits: float
+    true_expected_hits: float  # expected hits under the true p_hit (differs when Amass rules adjust the objective)
     min_hits: int
 
 
@@ -228,6 +229,7 @@ def select(
     min_per_mechanism: int = MIN_PER_MECHANISM,
     tolerance: float = TOLERANCE,
     keep: Sequence[str] = (),
+    objective_column: str = "p_hit",
 ) -> Selection:
     """Choose ``size`` eligible genes by mixed-integer programming.
 
@@ -236,11 +238,12 @@ def select(
     genes; ``min_per_mechanism`` genes in each curated mechanism; every gene in
     ``keep`` (Ensembl IDs) included.
 
-    Objective, in order: (1) expected hits under ``prior``; (2) the largest
-    worst-case scenario whose best expected hits are within ``tolerance`` of
-    (1); (3) expected hits again given that worst case; (4) total
-    ``proximity``, with a slight preference for genes already in the baseline,
-    to settle ties.
+    Objective, in order: (1) expected hits under ``prior`` (computed from
+    ``objective_column``, which the Amass rules may adjust; ``p_hit`` itself is
+    reported separately as ``true_expected_hits``); (2) the largest worst-case
+    scenario whose best expected hits are within ``tolerance`` of (1); (3)
+    expected hits again given that worst case; (4) total ``proximity``, with a
+    slight preference for genes already in the baseline, to settle ties.
     """
     prior = equal_prior() if prior is None else prior
     pool = table[table["eligible"]]
@@ -278,7 +281,8 @@ def select(
         worst[t_index] = -1.0  # t <= hits under every scenario
         rows, lower, upper = [*rows, worst], [*lower, 0.0], [*upper, np.inf]
 
-    expected = np.concatenate([pool["p_hit"].to_numpy(), np.zeros(n_y + 1)])
+    expected = np.concatenate([pool[objective_column].to_numpy(), np.zeros(n_y + 1)])
+    expected_true = np.concatenate([pool["p_hit"].to_numpy(), np.zeros(n_y + 1)])
     worst_case = np.zeros(t_index + 1)
     worst_case[t_index] = 1.0
     # Proximity moves in steps of 1/1500. Being in the baseline already is worth 1e-3 (about one and a half steps);
@@ -309,8 +313,10 @@ def select(
     lowest = int(worst_case @ solve(worst_case, [(expected, best_expected - 1e-6)]))  # best worst case at no cost
     highest = int(worst_case @ solve(worst_case))  # best worst case at any cost
     targets = list(range(lowest, highest + 1))
-    best_at = [float(expected @ solve(expected, [(worst_case, float(target))])) for target in targets]
+    solutions = [solve(expected, [(worst_case, float(target))]) for target in targets]
+    best_at = [float(expected @ x) for x in solutions]
     frontier = pd.DataFrame({"worst_case_at_least": targets, "expected_hits": best_at})
+    frontier["expected_hits_true"] = [float(expected_true @ x) for x in solutions]
     frontier["within_tolerance"] = frontier["expected_hits"] >= best_expected - tolerance - 1e-9
     chosen = frontier[frontier["within_tolerance"]].iloc[-1]
     x = solve(
@@ -324,6 +330,7 @@ def select(
         genes=genes,
         frontier=frontier,
         expected_hits=float(chosen["expected_hits"]),
+        true_expected_hits=float(chosen["expected_hits_true"]),
         min_hits=int(chosen["worst_case_at_least"]),
     )
 
@@ -471,6 +478,9 @@ def run(
     baseline_path: Path = BASELINE_PATH,
     out_path: Path = OUT_PATH,
     report_dir: Path | None = REPORT_DIR,
+    avoid: bool = False,
+    nodrug_penalty: float = 0.0,
+    drug_bonus: float = 0.0,
 ) -> dict[str, object]:
     """Reproduce the calibration, build the list, write it with its comparison tables, and return them.
 
@@ -483,7 +493,20 @@ def run(
     prior = equal_prior() if prior is None else prior
     calibration = calibrate.check_calibration()  # raises if the DE baseline does not hit each surviving list twice
     table, sets = gene_table(prior, baseline_path), partition_sets()
-    selection = select(table, sets, prior, tolerance=tolerance, keep=keep, min_per_mechanism=min_per_mechanism)
+    table, amass_rule_of = amass_rules.apply(
+        table, avoid=avoid, nodrug_penalty=nodrug_penalty, drug_bonus=drug_bonus
+    )
+    selection = select(
+        table,
+        sets,
+        prior,
+        tolerance=tolerance,
+        keep=keep,
+        min_per_mechanism=min_per_mechanism,
+        objective_column=amass_rules.OBJECTIVE_COLUMN
+        if amass_rules.OBJECTIVE_COLUMN in table.columns
+        else "p_hit",
+    )
 
     out_path = Path(out_path)
     label, baseline_label = label_of(out_path), label_of(baseline_path)
@@ -497,6 +520,10 @@ def run(
     lists |= {label_of(path): read_ranking(path) for path in also}
     comparison = compare(lists, sets, prior)
     annotated = annotate(table, lists[label], keep, baseline_label)
+    if amass_rule_of or avoid or nodrug_penalty or drug_bonus:
+        annotated["amass_verdict"], annotated["amass_rule"] = amass_rules.amass_columns(
+            annotated["gene_symbol"], amass_rule_of
+        )
     covered = groups_covered(lists[label], sets, MIN_PER_AXIS)
     expect(
         covered[V3_AXES] == N_GROUPS,
@@ -549,6 +576,7 @@ def run(
         "label": label,
         "table": table,
         "selection": selection,
+        "amass_rule_of": amass_rule_of,
         "lists": lists,
         "annotated": annotated,
         "warnings": validation.warnings,
@@ -597,6 +625,24 @@ def main(argv: list[str] | None = None) -> int:
         default=[],
         help="other submission CSVs to show as extra columns of the comparison",
     )
+    parser.add_argument(
+        "--avoid",
+        action="store_true",
+        help="make the seven Amass avoid-list genes ineligible (outputs/fable/avoid_list_amass.csv)",
+    )
+    parser.add_argument(
+        "--nodrug-penalty",
+        type=float,
+        default=0.0,
+        help="subtract this from the objective coefficient of 'no drug route' genes "
+        "(outputs/fable/v5_swap_candidates_amass.csv); a penalty, not an exclusion",
+    )
+    parser.add_argument(
+        "--drug-bonus",
+        type=float,
+        default=0.0,
+        help="add this to the objective coefficient of the seven 'drug-backed' genes",
+    )
     parser.add_argument("--out", type=Path, default=None, help="default: outputs/submission_v5.csv")
     parser.add_argument(
         "--report-dir", type=Path, default=None, help="default: outputs/rankopt (none with --hedge-clinical)"
@@ -624,6 +670,9 @@ def main(argv: list[str] | None = None) -> int:
         baseline_path=args.baseline,
         out_path=out,
         report_dir=report_dir,
+        avoid=args.avoid,
+        nodrug_penalty=args.nodrug_penalty,
+        drug_bonus=args.drug_bonus,
     )
     selection, annotated, label = result["selection"], result["annotated"], result["label"]
 
@@ -636,7 +685,9 @@ def main(argv: list[str] | None = None) -> int:
     )
     print(f"prior: { {k: round(v, 3) for k, v in prior.items()} }; {len(keep)} genes forced in")
     print(
-        f"\nexpected hits against worst case (tolerance {args.tolerance:g} expected hits):\n{selection.frontier.round(2).to_string(index=False)}"
+        f"\nexpected hits against worst case (tolerance {args.tolerance:g} expected hits"
+        f"{'; objective adjusted by the Amass rules, expected_hits_true is the unadjusted value' if amass_rules.OBJECTIVE_COLUMN in result['table'].columns else ''}):\n"
+        f"{selection.frontier.round(2).to_string(index=False)}"
     )
     print(f"\nwhat each coverage guarantee costs:\n{result['constraint_cost'].round(2).to_string(index=False)}")
     baseline_rank = annotated.columns[-1]
