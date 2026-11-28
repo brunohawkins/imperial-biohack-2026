@@ -1,0 +1,61 @@
+rule	team	hits	observed	worst_placement	best_placement	feasible	all_teams_feasible
+ndcg	EEEcon Tech	60	9.35	7.0546298588535885	10.471093762241622	True	False
+ndcg	Base Coders	56	10.19	6.528095716098774	9.984955597374302	False	False
+ndcg	Nodal	48	10.27	5.509611659422676	8.986428166329684	False	False
+ndcg	The Fourth Codon	42	7.87	4.770975260417785	8.210242151493226	True	False
+ndcg	vit angels	34	7.51	3.8137772637527694	7.128920659926891	False	False
+ndcg	AY AYE	29	5.4	3.229346355993289	6.418553504939083	True	False
+ndcg	Construct Bio	26	5.76	2.883232463998183	5.976078086416133	True	False
+ndcg	14 Blubbery Farmers	24	3.34	2.6542605601625704	5.673010159647564	True	False
+ndcg	DE baseline	2	0.31	0.21541874567480532	1.168361948590588	True	False
+ndcg	panacea	2	0.29	0.21541874567480532	1.168361948590588	True	False
+mean_precision_at_k	EEEcon Tech	60	9.35	3.5469931277805347	13.567563942190942	True	True
+mean_precision_at_k	Base Coders	56	10.19	3.023299279550566	13.237628567993672	True	True
+mean_precision_at_k	Nodal	48	10.27	2.1351981778510654	12.445778466543608	True	True
+mean_precision_at_k	The Fourth Codon	42	7.87	1.5922305620967785	11.721998679245074	True	True
+mean_precision_at_k	vit angels	34	7.51	1.011790214362565	10.55275438869036	True	True
+mean_precision_at_k	AY AYE	29	5.4	0.7241409059835089	9.681898182228647	True	True
+mean_precision_at_k	Construct Bio	26	5.76	0.5771570533390407	9.098535425555843	True	True
+mean_precision_at_k	14 Blubbery Farmers	24	3.34	0.4893504872130688	8.681109623590007	True	True
+mean_precision_at_k	DE baseline	2	0.31	0.0045151515151515146	1.4062132552918862	True	True
+mean_precision_at_k	panacea	2	0.29	0.0045151515151515146	1.4062132552918862	True	True
+average_precision	EEEcon Tech	60	9.35	3.5469931277805347	9.0	False	False
+average_precision	Base Coders	56	10.19	3.023299279550566	8.4	False	False
+average_precision	Nodal	48	10.27	2.1351981778510654	7.199999999999999	False	False
+average_precision	The Fourth Codon	42	7.87	1.5922305620967785	6.3	False	False
+average_precision	vit angels	34	7.51	1.011790214362565	5.1000000000000005	False	False
+average_precision	AY AYE	29	5.4	0.7241409059835089	4.35	False	False
+average_precision	Construct Bio	26	5.76	0.5771570533390407	3.9000000000000004	False	False
+average_precision	14 Blubbery Farmers	24	3.34	0.4893504872130688	3.5999999999999996	True	False
+average_precision	DE baseline	2	0.31	0.0045151515151515146	0.3	False	False
+average_precision	panacea	2	0.29	0.0045151515151515146	0.3	True	False
+mrr_hits	EEEcon Tech	60	9.35	0.22720861967581107	1.1699676032379345	False	False
+mrr_hits	Base Coders	56	10.19	0.2182102565117465	1.235215005745508	False	False
+mrr_hits	Nodal	48	10.27	0.20291673966942844	1.3933741172075371	False	False
+mrr_hits	The Fourth Codon	42	7.87	0.19325818710604356	1.5452652880886923	False	False
+mrr_hits	vit angels	34	7.51	0.18218403679311213	1.816857348725926	False	False
+mrr_hits	AY AYE	29	5.4	0.1760980618754974	2.0491312746139956	False	False
+mrr_hits	Construct Bio	26	5.76	0.17270493485763821	2.223703682431757	False	False
+mrr_hits	14 Blubbery Farmers	24	3.34	0.17053999521858176	2.359973861095942	False	False
+mrr_hits	DE baseline	2	0.31	0.15075757575757576	11.25	True	False
+mrr_hits	panacea	2	0.29	0.15075757575757576	11.25	True	False
+reciprocal_rank_sum	EEEcon Tech	60	9.35	2.6280171694062053	13.532474926987353	True	True
+reciprocal_rank_sum	Base Coders	56	10.19	2.355674774605202	13.334684064641465	True	True
+reciprocal_rank_sum	Nodal	48	10.27	1.8776353698977548	12.893211916528228	True	True
+reciprocal_rank_sum	The Fourth Codon	42	7.87	1.5647297369147686	12.511358943710855	True	True
+reciprocal_rank_sum	vit angels	34	7.51	1.1941018809412478	11.908358249736512	True	True
+reciprocal_rank_sum	AY AYE	29	5.4	0.9844750602830925	11.455654955077485	True	True
+reciprocal_rank_sum	Construct Bio	26	5.76	0.8656258949785862	11.14557318155889	True	True
+reciprocal_rank_sum	14 Blubbery Farmers	24	3.34	0.7890229448941968	10.918691086912615	True	True
+reciprocal_rank_sum	DE baseline	2	0.31	0.05812477508911826	4.337451809414101	True	True
+reciprocal_rank_sum	panacea	2	0.29	0.05812477508911826	4.337451809414101	True	True
+linear_position	EEEcon Tech	60	9.35	5.435643564356435	12.564356435643564	True	True
+linear_position	Base Coders	56	10.19	4.74059405940594	12.05940594059406	True	True
+linear_position	Nodal	48	10.27	3.493069306930693	10.906930693069306	True	True
+linear_position	The Fourth Codon	42	7.87	2.682178217821782	9.917821782178219	True	True
+linear_position	vit angels	34	7.51	1.7673267326732671	8.432673267326734	True	True
+linear_position	AY AYE	29	5.4	1.292079207920792	7.407920792079208	True	True
+linear_position	Construct Bio	26	5.76	1.0425742574257426	6.757425742574258	True	True
+linear_position	14 Blubbery Farmers	24	3.34	0.891089108910891	6.308910891089108	True	True
+linear_position	DE baseline	2	0.31	0.00891089108910891	0.5910891089108911	True	True
+linear_position	panacea	2	0.29	0.00891089108910891	0.5910891089108911	True	True

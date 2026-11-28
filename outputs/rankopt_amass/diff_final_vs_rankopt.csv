@@ -1,0 +1,13 @@
+gene,in_out,cd_rank,ibd_rank,amass_verdict,reason
+IAH1,in,,70,,in: replaces penalised/avoided gene
+PPP5C,in,71,141,drug-backed,in: drug-bonus hit
+PTPRC,in,92,166,drug-backed,in: drug-bonus hit
+RSPO3,in,68,177,drug-backed,in: drug-bonus hit
+S1PR5,in,100,31,,in: replaces penalised/avoided gene
+SATB2,in,948,67,,in: replaces penalised/avoided gene
+BCL2L11,out,61,136,no drug route,"out: no drug route, penalised"
+KLF3,out,64,145,no drug route,"out: no drug route, penalised"
+PTGS1,out,99,23,,out: Amass avoid list
+PTGS2,out,89,16,,out: Amass avoid list
+PUS10,out,73,116,no drug route,"out: no drug route, penalised"
+SP140,out,44,129,no drug route,"out: no drug route, penalised"
