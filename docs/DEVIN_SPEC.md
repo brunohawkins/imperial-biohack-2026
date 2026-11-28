@@ -246,3 +246,107 @@ the 4.8 GB of atlases. Devin builds against synthetic fixtures it generates.
 > Foundation models, Geneformer, GPU code, in-silico perturbation, batch
 > correction or atlas integration, runtime network calls, and the actual ranking.
 > Build the frame; we fill it.
+
+---
+
+# TICKET 2 — run in parallel, separate branch
+
+Independent of ticket 1: different files, different branch (`evidence-api`).
+No shared modules, so the two can run at once without conflicts.
+
+## THE PROMPT
+
+> **Task: build an Open Targets evidence client and a pathway annotation table.**
+>
+> Repo: `github.com/brunohawkins/imperial-biohack-2026`. Branch off `main` as
+> `evidence-api`. Python 3.12, `uv`. Open a PR when done.
+>
+> **Do not touch `src/pipeline/`** — another agent is working there. Everything
+> here goes in `src/evidence/`.
+>
+> ### Context
+>
+> We rank drug targets for inflammatory bowel disease. We need the druggability,
+> safety and essentiality layer: for any gene, is it a plausible drug target at
+> all, and would hitting it be dangerous.
+>
+> ### Part A — Open Targets client, `src/evidence/opentargets.py`
+>
+> Endpoint `https://api.platform.opentargets.org/api/v4/graphql`, data version
+> 26.09. The published docs are several releases stale; the notes below are from
+> a live API session and supersede them.
+>
+> **Four things the docs get wrong:**
+> 1. **EFO disease IDs are dead — the platform moved to MONDO.** Use
+>    `MONDO_0005265` (IBD), `MONDO_0005011` (Crohn's), `MONDO_0005101` (UC).
+>    A legacy EFO id returns `disease: null` with **HTTP 200** — silent failure.
+>    Assert non-null on every disease query.
+> 2. **`knownDrugs` and `knownDrugsAggregated` no longer exist.** Use
+>    `drugAndClinicalCandidates`.
+> 3. Removed fields: `isApproved`, `hasBeenWithdrawn`,
+>    `maximumClinicalTrialPhase` → now `maximumClinicalStage`, an **enum string,
+>    not a number**.
+> 4. The known-drug datasource id is **`clinical_precedence`**, not `chembl`.
+>    Querying `{id:"chembl"}` returns zero rows without erroring.
+>
+> **The query that does most of the work** — `targets(ensemblIds: [...])`, plural,
+> accepts **100 Ensembl IDs per request** (measured: 290 KB, ~1.0 s). It carries
+> `isEssential`, `depMapEssentiality`, `tractability`, `prioritisation`,
+> `subcellularLocations`, `drugAndClinicalCandidates`, `safetyLiabilities`.
+>
+> Implement:
+> - `get_targets(ensembl_ids: list[str]) -> DataFrame` — chunks into 100s, retries
+>   with backoff, caches responses to disk under `data/cache/opentargets/` keyed
+>   by a hash of the request. **Cached results must be reusable offline.**
+> - `get_disease_associations(mondo_id, datasources=None, size=3000) -> DataFrame`
+> - `build_druggability_channel(ensembl_ids) -> parquet` emitting
+>   `outputs/scores/druggability.parquet` with the standard columns
+>   (`ensembl_id`, `gene_symbol`, `score`) — score composed from tractability
+>   bucket, membrane/secreted status, and clinical stage. Document the weighting
+>   in the docstring; keep it a single readable function so we can tune it.
+> - `build_safety_flags(ensembl_ids) -> DataFrame` — a separate non-score table
+>   with `is_pan_essential`, `depmap_score`, `has_safety_event`,
+>   `safety_liabilities`. **Safety is a flag, not a score** — we want to see it,
+>   not silently fold it into a ranking.
+>
+> Ship a **committed snapshot** of the results for the ~2,000 genes in
+> `data/reference/` so the pipeline runs offline. Include the query date and
+> data version in the file.
+>
+> ### Part B — pathway annotation, `src/evidence/pathways.py`
+>
+> We must cap any single pathway at ~10 genes in the final 100, so we need gene →
+> pathway membership.
+>
+> - Build a committed lookup `data/reference/gene_pathways.tsv`
+>   (`ensembl_id`, `gene_symbol`, `pathway_id`, `pathway_name`, `source`) from
+>   **Reactome** and **GO biological process**, restricted to immune, inflammatory,
+>   cytokine-signalling, extracellular-matrix and chemotaxis terms.
+> - Also hand-curate a small `data/reference/ibd_axes.tsv` assigning genes to the
+>   coarse axes we actually reason about, since Reactome is too granular for a
+>   diversity quota: `IL1`, `TNF`, `IL23_Th17`, `JAK_STAT`, `gp130_IL6_OSM`,
+>   `integrin_trafficking`, `chemokine_recruitment`, `innate_sensing_autophagy`,
+>   `fibrosis_TGFb`, `S1P`, `epithelial_barrier`, `epigenetic_regulator`.
+>   Seed it from the gene lists in `docs/BIOLOGY_PRIMER.md` §4 and extend.
+> - `assign_axes(genes) -> DataFrame` and
+>   `check_diversity(ranked_genes, max_per_axis=10) -> report`.
+>
+> ### Part C — results report, `src/evidence/report.py`
+>
+> `make_report(ranking, benchmark_results, out_path)` producing a single
+> self-contained HTML file: the top 100 with scores per channel, benchmark
+> metrics against both gold standards with their null comparisons, axis-diversity
+> breakdown, and flags for anything excluded or safety-flagged.
+>
+> No JS frameworks, no CDN links — inline CSS, works offline, prints sensibly.
+>
+> ### Definition of done
+>
+> - `pytest` passes; network-dependent tests marked and skippable
+> - Every API call cached; the full flow runs offline from committed snapshots
+> - `data/reference/gene_pathways.tsv` and `ibd_axes.tsv` committed
+> - PR lists the exact Open Targets data version used and the date queried
+>
+> ### Out of scope
+>
+> Anything in `src/pipeline/`. The atlases. GPU work. The ranking itself.
