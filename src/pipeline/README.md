@@ -5,11 +5,15 @@ run time. It runs end to end on synthetic fixtures and is built so that each rea
 atlas drops in with one path change.
 
 ```sh
-uv sync            # Python 3.12, creates .venv from uv.lock
 make test          # 250+ tests, coverage on src/pipeline (fails under 80%)
 make lint          # ruff check + format check
 make all           # end-to-end smoke run on fixtures -> outputs/smoke/
 ```
+
+The targets go through `uv run`, which installs what is missing into `.venv` and
+leaves everything else alone. If you sync by hand, use `uv sync --inexact`: a plain
+`uv sync` removes every package that is not in `uv.lock`, which includes the
+notebook stack from `requirements.txt` (jupyterlab, matplotlib, modal).
 
 ## The three things the rubric scores
 

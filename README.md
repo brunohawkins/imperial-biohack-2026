@@ -44,7 +44,7 @@ The deterministic pipeline lives in `src/pipeline/` and is managed with `uv`
 (see [`src/pipeline/README.md`](src/pipeline/README.md)):
 
 ```bash
-uv sync && make test && make all                              # tests, then the end-to-end smoke run on fixtures
+make test && make all                                            # tests, then the end-to-end smoke run on fixtures
 uv run python -m pipeline.provenance outputs/submission_v0.csv   # mechanism coverage, filter report, per-gene provenance
 uv run python -m pipeline.validate outputs/submission_v0.csv     # submission checks
 ```
