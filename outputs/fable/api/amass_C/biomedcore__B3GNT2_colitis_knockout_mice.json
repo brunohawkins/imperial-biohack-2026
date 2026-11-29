@@ -1,0 +1,298 @@
+{
+ "core": "biomedcore",
+ "query": "B3GNT2 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_SetYea0CI93LnfunK3vfhCTb1Dk",
+    "pmid": "20816167",
+    "pmcid": null,
+    "doi": "10.1016/S0076-6879(10)79011-X",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20816167/",
+    "title": "Beta3GnT2 (B3GNT2), a major polylactosamine synthase: analysis of B3GNT2-deficient mice",
+    "abstract": "The polylactosamine structure is a fundamental structure of carbohydrate chains and carries a lot of biofunctional carbohydrate epitopes. To investigate the biological function of polylactosamine chains, here we generated and analyzed knockout mice lacking the gene B3gnt2, which encodes a major polylactosamine synthase. In beta1,3-N-acetylglucosaminyltransferase (B3gnt2) B3gnt2-deficient (B3gnt2-/-) mice, the number of polylactosamine structures was markedly lower than in wild-type mice. Flow cytometry, LEL lectin-blotting, and glycan analysis by metabolic labeling demonstrated that the amount of polylactosamine chains on N-glycans was greatly reduced in the tissues of B3gnt2-/- mice. We examined whether immunological abnormalities were present in B3gnt2-/- mice. We screened polylactosamine-carrying molecules of wild-type mice by lectin microarray analysis and found that polylactosamine was present on CD28 and CD19, two established immune co-stimulatory molecules. Polylactosamine levels on these molecules were lower in B3gnt2-/- mice than in wild-type mice. B3gnt2-/- T cells were more sensitive to the induction of intracellular Ca2+ flux on stimulation with anti-CD3epsilon/CD28 antibodies and proliferated more strongly than wild-type T cells. B3gnt2-/- B cells also showed hyperproliferation on BCR stimulation. These results showed that hyperactivation of lymphocytes occurred due to a lack of polylactosamine on receptor molecules in B3gnt2-/- mice. This finding indicates that polylactosamine has an important role in immunological biofunctions. We can therefore attempt to identify the in vivo biological function of glycans using glycogene-deficient mice.",
+    "authors": [
+     "Akira Togayachi",
+     "Yuko Kozono",
+     "Atsushi Kuno",
+     "Takashi Ohkura",
+     "Takashi Sato",
+     "Jun Hirabayashi",
+     "Yuzuru Ikehara",
+     "Hisashi Narimatsu"
+    ],
+    "journal": "Methods in enzymology",
+    "issn": "0076-6879",
+    "volumeIssue": "479",
+    "language": "eng",
+    "publicationDate": "2010-01-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 54,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Amino Sugars",
+     "Animals",
+     "Down-Regulation",
+     "Flow Cytometry",
+     "Genotype",
+     "Immunohistochemistry",
+     "Mice",
+     "Mice, Knockout",
+     "Microarray Analysis",
+     "N-Acetylglucosaminyltransferases",
+     "Phylogeny",
+     "Polysaccharides"
+    ],
+    "keywords": [],
+    "substances": [
+     "Amino Sugars",
+     "Polysaccharides",
+     "polylactosamine",
+     "N-Acetylglucosaminyltransferases",
+     "B3GNT2 protein, human"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_SAoY3LSfOFsCd6EpmaKDiIj0acR",
+    "pmid": "41380967",
+    "pmcid": "PMC12805103",
+    "doi": "10.1016/j.jbc.2025.111014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41380967/",
+    "title": "B3GNT8-mediated glycosylation maintains intestinal homeostasis and protects against colitis",
+    "abstract": "Emerging evidence suggests that alterations in intestinal epithelial glycosylation are implicated in the pathogenesis of inflammatory bowel disease (IBD). However, the intricate roles of gut glycosylation in maintaining intestinal homeostasis remain inadequately elucidated. Beta 1, 3-N-acetylglucosaminyltransferases (B3GNTs) are Golgi glycosyltransferases involved in the biosynthesis of poly-N-acetyl-lactosamine chains. In this study, we here create B3gnt8 knockout (B3gnt8-/-) mice to investigate its precise effects on intestinal homeostasis. Our findings reveal that both messenger RNA (mRNA) and protein levels of B3GNT8 are significantly diminished in the inflamed mucosa of pediatric IBD patients. Furthermore, the levels of B3GNT8 were negatively correlated with ulcerative colitis (UC) progression. B3gnt8-/- mice exhibited heightened vulnerability to Dextran sodium sulfate (DSS)-induced intestinal inflammation, characterized by compromised tight junction integrity and impaired secretion of Mucin from goblet cells. The loss of B3gnt8 resulted in a significant reduction in Paneth cell populations as well as diminished lysozyme content, leading to an altered composition and adhesion properties of intestinal bacteria. Additionally, B3gnt8 deficiency impaired lysosomal stability, potentially reducing glycosylation of lysosomal-associated membrane proteins half (LAMP1/2). From a mechanistic perspective, deficiency in B3gnt8 disrupted autophagy-lysosomal processes within Paneth cells may via the ATG16L1-ATG12-ATG5 pathway. Notably, the absence of B3gnt8 rendered these mice more susceptible to DSS-induced colitis. In conclusion, our findings identify B3GNT8 as a key player in intestinal epithelial glycosylation, thereby revealing a potential target for new IBD therapeutics.",
+    "authors": [
+     "Haoyun Mao",
+     "Yi Cao",
+     "Ying Lu",
+     "Shicheng Peng",
+     "Bo Wu",
+     "Ying Wang",
+     "Yongtao Xiao"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "issn": "0021-9258",
+    "volumeIssue": "302(2)",
+    "language": "eng",
+    "publicationDate": "2025-12-10",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-09",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Glycosylation",
+     "N-Acetylglucosaminyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "Homeostasis",
+     "Humans",
+     "Intestinal Mucosa",
+     "Dextran Sulfate",
+     "Colitis, Ulcerative",
+     "Colitis",
+     "Mice, Inbred C57BL"
+    ],
+    "keywords": [
+     "B3GNT8",
+     "Paneth cells",
+     "epithelial glycosylation",
+     "goblet cells",
+     "intestinal barrier"
+    ],
+    "substances": [
+     "N-Acetylglucosaminyltransferases",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_FJmyFZo9jtL2wDwwZ0YdoS1jcOi",
+    "pmid": "29678794",
+    "pmcid": "PMC6003866",
+    "doi": "10.1016/j.bbi.2018.04.010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29678794/",
+    "title": "Aggravated gut inflammation in mice lacking the taste signaling protein \u03b1-gustducin",
+    "abstract": "Inflammatory bowel disease (IBD) is a debilitating immune-related condition that affects over 1.4 million Americans. Recent studies indicate that taste receptor signaling is involved in much more than sensing food flavor, and taste receptors have been localized in a variety of extra-oral tissues. One of the newly revealed functions of taste receptors and downstream signaling proteins is modulation of immune responses to microbes and parasites. We previously found that components of the taste receptor signaling pathway are expressed in subsets of the intestinal epithelial cells. \u03b1-Gustducin, a key G-protein \u03b1 subunit involved in sweet, umami, and bitter taste receptor signaling, is expressed in the intestinal mucosa. In this study, we investigated the role of \u03b1-gustducin in regulation of gut mucosal immunity and inflammation using \u03b1-gustducin knockout mice in the dextran sulfate sodium (DSS)-induced IBD model. DSS is a chemical colitogen that can cause intestinal epithelial damage and inflammation. We analyzed DSS-induced colitis in \u03b1-gustducin knockout versus wild-type control mice after administration of DSS in drinking water. Our results show that the knockout mice had aggravated weight loss, diarrhea, intestinal bleeding, and inflammation over the experimental period compared to wild-type mice, concurrent with augmented immune cell infiltration and increased expression of TNF and IFN-\u03b3 but decreased expression of IL-13 and IL-5 in the colon. These results suggest that the taste receptor signaling pathway may play critical roles in regulating gut immune balance and inflammation.",
+    "authors": [
+     "Pu Feng",
+     "Jinghua Chai",
+     "Huilan Yi",
+     "Kevin Redding",
+     "Robert F. Margolskee",
+     "Liquan Huang",
+     "Hong Wang"
+    ],
+    "journal": "Brain, behavior, and immunity",
+    "issn": "0889-1591",
+    "volumeIssue": "71",
+    "language": "eng",
+    "publicationDate": "2018-04-17",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 36,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Colon",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Inflammation",
+     "Inflammatory Bowel Diseases",
+     "Interferon-gamma",
+     "Intestinal Mucosa",
+     "Intestines",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Signal Transduction",
+     "Taste",
+     "Taste Buds",
+     "Transducin",
+     "Tumor Necrosis Factor-alpha"
+    ],
+    "keywords": [
+     "Colitis",
+     "Cytokine",
+     "Inflammation",
+     "Taste receptor signaling",
+     "\u03b1-gustducin"
+    ],
+    "substances": [
+     "Tumor Necrosis Factor-alpha",
+     "gustducin",
+     "Interferon-gamma",
+     "Dextran Sulfate",
+     "Transducin"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

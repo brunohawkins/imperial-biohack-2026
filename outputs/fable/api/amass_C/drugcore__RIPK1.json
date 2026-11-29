@@ -1,0 +1,51 @@
+{
+ "core": "drugcore",
+ "query": "RIPK1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_UCJgLxDpFA5ELswNB9g4rjYefAp",
+    "chemblId": "CHEMBL4071864",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4071864",
+    "name": "GSK2982772",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 4 investigational indications.",
+    "synonyms": [
+     "7MJ",
+     "CPD 5",
+     "GSK 2982772",
+     "GSK-2982772",
+     "GSK2982772",
+     "Gsk2982772"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "LYPAFUINURXJSG-AWEZNQCLSA-N",
+    "canonicalSmiles": "CN1C(=O)[C@@H](NC(=O)c2n[nH]c(Cc3ccccc3)n2)COc2ccccc21",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Receptor-interacting serine/threonine-protein kinase 1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000137275",
+        "symbol": "RIPK1",
+        "name": "receptor interacting serine/threonine kinase 1",
+        "synonyms": [
+         "RIP",
+         "RIP1",
+         "RIP-1",
+         "AIEFL",
+         "IMD57"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

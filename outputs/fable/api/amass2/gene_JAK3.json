@@ -1,0 +1,510 @@
+{
+ "core": "genecore",
+ "query": "JAK3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Nv1aKCu5NWYQ7IhgBqZTacKklCZ",
+    "ensemblGeneId": "ENSG00000105639",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6193",
+    "symbol": "JAK3",
+    "name": "Janus kinase 3",
+    "synonyms": [
+     "L-JAK",
+     "JAKL",
+     "LJAK",
+     "JAK3_HUMAN",
+     "JAK-3"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the Janus kinase (JAK) family of tyrosine kinases involved in cytokine receptor-mediated intracellular signal transduction. It is predominantly expressed in immune cells and transduces a signal in response to its activation via tyrosine phosphorylation by interleukin receptors. Mutations in this gene are associated with autosomal SCID (severe combined immunodeficiency disease). [provided by RefSeq, Jul 2008]",
+    "location": "19p13.11",
+    "chromosome": "19",
+    "strand": "-",
+    "entrezGeneId": "3718",
+    "hgncId": "HGNC:6193",
+    "uniprotIds": [
+     "P52333"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1459",
+      "name": "Jak family tyrosine kinases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000458235.7",
+     "NM_000215.4"
+    ],
+    "omimId": [
+     "600173"
+    ],
+    "orphanet": "122729",
+    "iuphar": "HGNC:6193",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Literature",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Kinase",
+      "Protein Kinase",
+      "TK protein kinase group",
+      "Tyrosine protein kinase JakA family"
+     ],
+     "leafChemblClassId": 152
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 592,
+      "expected": 628.61,
+      "oe": 0.9418,
+      "oeLower": 0.8806,
+      "oeUpper": 1.008,
+      "constraintZ": 0.8713
+     },
+     "missense": {
+      "observed": 1254,
+      "expected": 1501.4,
+      "oe": 0.8352,
+      "oeLower": 0.7974,
+      "oeUpper": 0.8751,
+      "constraintZ": 2.7235
+     },
+     "lossOfFunction": {
+      "observed": 88,
+      "expected": 120.78,
+      "oe": 0.7286,
+      "oeLower": 0.6133,
+      "oeUpper": 0.8698,
+      "loeuf": 0.8698,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 8419
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 7,
+     "meanGeneEffect": -0.096,
+     "medianGeneEffect": -0.0939,
+     "minGeneEffect": -1.9938,
+     "topDependencies": [
+      {
+       "cellLineName": "U-937",
+       "depmapId": "ACH-000406",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.9938,
+       "expression": 2.6581
+      },
+      {
+       "cellLineName": "MYLA",
+       "depmapId": "ACH-001134",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.7839,
+       "expression": 4.4183
+      },
+      {
+       "cellLineName": "CMK-11-5",
+       "depmapId": "ACH-001036",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.6517,
+       "expression": 3.497
+      },
+      {
+       "cellLineName": "MJ",
+       "depmapId": "ACH-000077",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.6164,
+       "expression": 4.9539
+      },
+      {
+       "cellLineName": "MFE-280",
+       "depmapId": "ACH-000192",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.6036,
+       "expression": 1.3531
+      },
+      {
+       "cellLineName": "SNU-1033",
+       "depmapId": "ACH-000286",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5333,
+       "expression": 0.3449
+      },
+      {
+       "cellLineName": "SNU-626",
+       "depmapId": "ACH-000370",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.5329,
+       "expression": 0.071
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_DFcR8BljVWCT9OlHsa0pEwvQ2AW",
+    "ensemblGeneId": "ENSG00000196535",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:31104",
+    "symbol": "MYO18A",
+    "name": "myosin XVIIIA",
+    "synonyms": [
+     "KIAA0216",
+     "MysPDZ",
+     "TIAF1",
+     "MAJN",
+     "SP-R210",
+     "CD245",
+     "MYSPDZ",
+     "SPR210"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene can bind GOLPH3, linking the Golgi to the cytoskeleton and influencing Golgi membrane trafficking. The encoded protein is also part of a complex that assembles lamellar actomyosin bundles and may be required for cell migration. [provided by RefSeq, Oct 2016]",
+    "location": "17q11.2",
+    "chromosome": "17",
+    "strand": "-",
+    "entrezGeneId": "399687",
+    "hgncId": "HGNC:31104",
+    "uniprotIds": [
+     "O95411",
+     "Q92614"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1107",
+      "name": "Myosin heavy chains, class XVIII"
+     },
+     {
+      "id": "1220",
+      "name": "PDZ domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000527372.7",
+     "NM_078471.4"
+    ],
+    "omimId": [
+     "609517",
+     "610067"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 977,
+      "expected": 1077.8,
+      "oe": 0.9064,
+      "oeLower": 0.8602,
+      "oeUpper": 0.9556,
+      "constraintZ": 1.8327
+     },
+     "missense": {
+      "observed": 2215,
+      "expected": 2699.3,
+      "oe": 0.8206,
+      "oeLower": 0.7925,
+      "oeUpper": 0.8499,
+      "constraintZ": 3.9754
+     },
+     "lossOfFunction": {
+      "observed": 78,
+      "expected": 235.81,
+      "oe": 0.3308,
+      "oeLower": 0.2755,
+      "oeUpper": 0.3993,
+      "loeuf": 0.3993,
+      "pli": 1,
+      "loeufDecile": 1,
+      "loeufRank": 2222
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 101,
+     "meanGeneEffect": -0.2801,
+     "medianGeneEffect": -0.2725,
+     "minGeneEffect": -0.9877,
+     "topDependencies": [
+      {
+       "cellLineName": "L-428",
+       "depmapId": "ACH-000754",
+       "tissue": "lymphoid tissue",
+       "disease": "Hodgkin Lymphoma",
+       "geneEffect": -0.9877,
+       "expression": 3.904
+      },
+      {
+       "cellLineName": "KYSE-410",
+       "depmapId": "ACH-000809",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.9322,
+       "expression": 7.7385
+      },
+      {
+       "cellLineName": "HCC202",
+       "depmapId": "ACH-000725",
+       "tissue": "breast",
+       "disease": "Breast Ductal Carcinoma In Situ",
+       "geneEffect": -0.8787,
+       "expression": 6.7087
+      },
+      {
+       "cellLineName": "NCI-H82",
+       "depmapId": "ACH-000355",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.8426,
+       "expression": 4.5414
+      },
+      {
+       "cellLineName": "SCS-214",
+       "depmapId": "ACH-001280",
+       "tissue": "external soft tissue zone",
+       "disease": "Synovial Sarcoma",
+       "geneEffect": -0.8155,
+       "expression": 3.3776
+      },
+      {
+       "cellLineName": "BICR 6",
+       "depmapId": "ACH-000415",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.7882,
+       "expression": 3.2256
+      },
+      {
+       "cellLineName": "JURKAT",
+       "depmapId": "ACH-000995",
+       "tissue": "lymphoid tissue",
+       "disease": "T-Lymphoblastic Leukemia/Lymphoma",
+       "geneEffect": -0.7791,
+       "expression": 7.002
+      },
+      {
+       "cellLineName": "NCI-H1882",
+       "depmapId": "ACH-002490",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.7774,
+       "expression": 2.8045
+      },
+      {
+       "cellLineName": "NIH:OVCAR-3",
+       "depmapId": "ACH-000001",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.7515,
+       "expression": 4.5954
+      },
+      {
+       "cellLineName": "DB",
+       "depmapId": "ACH-000334",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.7445,
+       "expression": 5.5325
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_NPzxtppIywapnV1ga31seWa0ptd",
+    "ensemblGeneId": "ENSG00000103522",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6006",
+    "symbol": "IL21R",
+    "name": "interleukin 21 receptor",
+    "synonyms": [
+     "CD360",
+     "IL-21 receptor",
+     "IL-21R",
+     "NILR",
+     "UNQ3121/PRO10273",
+     "IMD56"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytokine receptor for interleukin 21 (IL21). It belongs to the type I cytokine receptors, and has been shown to form a heterodimeric receptor complex with the common gamma-chain, a receptor subunit also shared by the receptors for interleukin 2, 4, 7, 9, and 15. This receptor transduces the growth promoting signal of IL21, and is important for the proliferation and differentiation of T cells, B cells, and natural killer (NK) cells. The ligand binding of this receptor leads to the activation of multiple downstream signaling molecules, including JAK1, JAK3, STAT1, and STAT3. Knockout studies of a similar gene in mouse suggest a role for this gene in regulating immunoglobulin production. Three alternatively spliced transcript variants have been described. [provided by RefSeq, Jul 2010]",
+    "location": "16p12.1",
+    "chromosome": "16",
+    "strand": "+",
+    "entrezGeneId": "50615",
+    "hgncId": "HGNC:6006",
+    "uniprotIds": [
+     "Q9HBE5"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000337929.8",
+     "NM_181078.3"
+    ],
+    "omimId": [
+     "605383"
+    ],
+    "orphanet": "357435",
+    "iuphar": "HGNC:6006",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 286,
+      "expected": 287.55,
+      "oe": 0.9946,
+      "oeLower": 0.9032,
+      "oeUpper": 1.0969,
+      "constraintZ": 0.0544
+     },
+     "missense": {
+      "observed": 588,
+      "expected": 681.56,
+      "oe": 0.8627,
+      "oeLower": 0.8065,
+      "oeUpper": 0.9236,
+      "constraintZ": 1.5284
+     },
+     "lossOfFunction": {
+      "observed": 14,
+      "expected": 41.263,
+      "oe": 0.3393,
+      "oeLower": 0.2241,
+      "oeUpper": 0.5304,
+      "loeuf": 0.5304,
+      "pli": 0.9404,
+      "loeufDecile": 2,
+      "loeufRank": 3708
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 2,
+     "meanGeneEffect": -0.0098,
+     "medianGeneEffect": -0.008,
+     "minGeneEffect": -0.609,
+     "topDependencies": [
+      {
+       "cellLineName": "SCC-3",
+       "depmapId": "ACH-001642",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.609,
+       "expression": 0.5215
+      },
+      {
+       "cellLineName": "OS457",
+       "depmapId": "ACH-002688",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.5774,
+       "expression": 2.4981
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

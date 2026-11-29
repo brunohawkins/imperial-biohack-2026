@@ -1,0 +1,423 @@
+{
+ "core": "genecore",
+ "query": "JAZF1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_5ZwNwIfRsGs4GSgGiFQorc0spYH",
+    "ensemblGeneId": "ENSG00000153814",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28917",
+    "symbol": "JAZF1",
+    "name": "JAZF zinc finger 1",
+    "synonyms": [
+     "TIP27",
+     "DKFZp761K2222",
+     "ZNF802"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a nuclear protein with three C2H2-type zinc fingers, and functions as a transcriptional repressor. Chromosomal aberrations involving this gene are associated with endometrial stromal tumors. Alternatively spliced variants which encode different protein isoforms have been described; however, not all variants have been fully characterized [provided by RefSeq, Jul 2008]",
+    "location": "7p15.2-p15.1",
+    "chromosome": "7",
+    "strand": "-",
+    "entrezGeneId": "221895",
+    "hgncId": "HGNC:28917",
+    "uniprotIds": [
+     "Q86VZ6"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "28",
+      "name": "Zinc fingers C2H2-type"
+     },
+     {
+      "id": "1634",
+      "name": "Tip60/Nua4 histone acetyltransferase complex subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000283928.10",
+     "NM_175061.4"
+    ],
+    "omimId": [
+     "606246"
+    ],
+    "orphanet": "364833",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 126,
+      "expected": 122.34,
+      "oe": 1.0299,
+      "oeLower": 0.8913,
+      "oeUpper": 1.1941,
+      "constraintZ": -0.1973
+     },
+     "missense": {
+      "observed": 199,
+      "expected": 322.02,
+      "oe": 0.618,
+      "oeLower": 0.5507,
+      "oeUpper": 0.695,
+      "constraintZ": 2.9238
+     },
+     "lossOfFunction": {
+      "observed": 8,
+      "expected": 26.438,
+      "oe": 0.3026,
+      "oeLower": 0.1776,
+      "oeUpper": 0.546,
+      "loeuf": 0.546,
+      "pli": 0.9383,
+      "loeufDecile": 2,
+      "loeufRank": 3879
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 349,
+     "meanGeneEffect": -0.3954,
+     "medianGeneEffect": -0.3907,
+     "minGeneEffect": -1.563,
+     "topDependencies": [
+      {
+       "cellLineName": "MM253",
+       "depmapId": "ACH-001970",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -1.563,
+       "expression": 4.0552
+      },
+      {
+       "cellLineName": "SNU-1544",
+       "depmapId": "ACH-001786",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.3392,
+       "expression": 1.1168
+      },
+      {
+       "cellLineName": "JVE-015",
+       "depmapId": "ACH-002654",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.2873,
+       "expression": 1.0408
+      },
+      {
+       "cellLineName": "SCS-214",
+       "depmapId": "ACH-001280",
+       "tissue": "external soft tissue zone",
+       "disease": "Synovial Sarcoma",
+       "geneEffect": -1.2071,
+       "expression": 4.7638
+      },
+      {
+       "cellLineName": "SNU-349",
+       "depmapId": "ACH-000907",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -1.2014,
+       "expression": 4.3384
+      },
+      {
+       "cellLineName": "JHUEM-1",
+       "depmapId": "ACH-000928",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -1.1603,
+       "expression": 0.5514
+      },
+      {
+       "cellLineName": "COR-L279",
+       "depmapId": "ACH-000257",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -1.1079,
+       "expression": 4.2217
+      },
+      {
+       "cellLineName": "SH-SY5Y",
+       "depmapId": "ACH-001188",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -1.0966,
+       "expression": 4.4482
+      },
+      {
+       "cellLineName": "SK-HEP-1",
+       "depmapId": "ACH-000361",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -0.9916,
+       "expression": 2.4638
+      },
+      {
+       "cellLineName": "Lu-134-A",
+       "depmapId": "ACH-002051",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.9771,
+       "expression": 4.4274
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_YyUwjtIPnXqDBpv2T0hM8SdaD1r",
+    "ensemblGeneId": "ENSG00000234336",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:41218",
+    "symbol": "JAZF1-AS1",
+    "name": "JAZF1 antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "7p15.1",
+    "chromosome": "7",
+    "strand": "+",
+    "entrezGeneId": "100128081",
+    "hgncId": "HGNC:41218",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_3GHYb85G6pX2okOfuQ5FQUv3ATF",
+    "ensemblGeneId": "ENSG00000178691",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:17101",
+    "symbol": "SUZ12",
+    "name": "SUZ12 polycomb repressive complex 2 subunit",
+    "synonyms": [
+     "JJAZ1",
+     "KIAA0160",
+     "CHET9",
+     "ChET 9 protein",
+     "IMMAS"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This zinc finger gene has been identified at the breakpoints of a recurrent chromosomal translocation reported in endometrial stromal sarcoma. Recombination of these breakpoints results in the fusion of this gene and JAZF1. The protein encoded by this gene contains a zinc finger domain in the C terminus of the coding region. [provided by RefSeq, Jul 2009]",
+    "location": "17q11.2",
+    "chromosome": "17",
+    "strand": "+",
+    "entrezGeneId": "23512",
+    "hgncId": "HGNC:17101",
+    "uniprotIds": [
+     "Q15022"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "28",
+      "name": "Zinc fingers C2H2-type"
+     },
+     {
+      "id": "1347",
+      "name": "Polycomb repressive complex 2"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000322652.10",
+     "NM_015355.4"
+    ],
+    "omimId": [
+     "606245"
+    ],
+    "orphanet": "431087",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Literature",
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Unclassified protein"
+     ],
+     "leafChemblClassId": 601
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 253,
+      "expected": 312.45,
+      "oe": 0.8097,
+      "oeLower": 0.7309,
+      "oeUpper": 0.8986,
+      "constraintZ": 2.0067
+     },
+     "missense": {
+      "observed": 526,
+      "expected": 912.18,
+      "oe": 0.5766,
+      "oeLower": 0.537,
+      "oeUpper": 0.6198,
+      "constraintZ": 5.4532
+     },
+     "lossOfFunction": {
+      "observed": 17,
+      "expected": 87.338,
+      "oe": 0.1946,
+      "oeLower": 0.1332,
+      "oeUpper": 0.292,
+      "loeuf": 0.292,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 1175
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 445,
+     "meanGeneEffect": -0.4041,
+     "medianGeneEffect": -0.3937,
+     "minGeneEffect": -1.7955,
+     "topDependencies": [
+      {
+       "cellLineName": "SNU-C1",
+       "depmapId": "ACH-000722",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.7955,
+       "expression": 4.7246
+      },
+      {
+       "cellLineName": "SU-DHL-10",
+       "depmapId": "ACH-000271",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.4743,
+       "expression": 4.9474
+      },
+      {
+       "cellLineName": "CHLA-266",
+       "depmapId": "ACH-001031",
+       "tissue": "other",
+       "disease": "Embryonal Tumor",
+       "geneEffect": -1.4604,
+       "expression": 5.0113
+      },
+      {
+       "cellLineName": "OCUM-1",
+       "depmapId": "ACH-000247",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.3767,
+       "expression": 4.6977
+      },
+      {
+       "cellLineName": "BIN-67",
+       "depmapId": "ACH-001278",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.3721,
+       "expression": 5.5623
+      },
+      {
+       "cellLineName": "SNU-216",
+       "depmapId": "ACH-000466",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.3712,
+       "expression": 4.8916
+      },
+      {
+       "cellLineName": "SNU-216",
+       "depmapId": "ACH-000466",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.3712,
+       "expression": 4.8899
+      },
+      {
+       "cellLineName": "SK-BR-3",
+       "depmapId": "ACH-000017",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.3472,
+       "expression": 3.7466
+      },
+      {
+       "cellLineName": "AU565",
+       "depmapId": "ACH-000248",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.2996,
+       "expression": 4.2728
+      },
+      {
+       "cellLineName": "MC-IXC",
+       "depmapId": "ACH-002160",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -1.2904,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

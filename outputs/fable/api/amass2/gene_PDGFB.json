@@ -1,0 +1,577 @@
+{
+ "core": "genecore",
+ "query": "PDGFB",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_IvauORdLqQ171einH6wnYX79jrj",
+    "ensemblGeneId": "ENSG00000100311",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8800",
+    "symbol": "PDGFB",
+    "name": "platelet derived growth factor subunit B",
+    "synonyms": [
+     "SSV",
+     "SIS",
+     "PDGF subunit B",
+     "PDGF2",
+     "IBGC5",
+     "PDGF-2",
+     "c-sis"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the protein family comprised of both platelet-derived growth factors (PDGF) and vascular endothelial growth factors (VEGF). The encoded preproprotein is proteolytically processed to generate platelet-derived growth factor subunit B, which can homodimerize, or alternatively, heterodimerize with the related platelet-derived growth factor subunit A. These proteins bind and activate PDGF receptor tyrosine kinases, which play a role in a wide range of developmental processes. Mutations in this gene are associated with meningioma. Reciprocal translocations between chromosomes 22 and 17, at sites where this gene and that for collagen type 1, alpha 1 are located, are associated with dermatofibrosarcoma protuberans, a rare skin tumor. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Oct 2015]",
+    "location": "22q13.1",
+    "chromosome": "22",
+    "strand": "-",
+    "entrezGeneId": "5155",
+    "hgncId": "HGNC:8800",
+    "uniprotIds": [
+     "P01127"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3889",
+      "name": "PDGF family ligands"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000331163.11",
+     "NM_002608.4"
+    ],
+    "omimId": [
+     "190040"
+    ],
+    "orphanet": "168409",
+    "iuphar": "HGNC:8800",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 144,
+      "expected": 140.8,
+      "oe": 1.0227,
+      "oeLower": 0.8933,
+      "oeUpper": 1.1744,
+      "constraintZ": -0.1608
+     },
+     "missense": {
+      "observed": 299,
+      "expected": 341.77,
+      "oe": 0.8748,
+      "oeLower": 0.7961,
+      "oeUpper": 0.9628,
+      "constraintZ": 0.9868
+     },
+     "lossOfFunction": {
+      "observed": 6,
+      "expected": 29.01,
+      "oe": 0.2068,
+      "oeLower": 0.1133,
+      "oeUpper": 0.4082,
+      "loeuf": 0.4082,
+      "pli": 0.9984,
+      "loeufDecile": 1,
+      "loeufRank": 2316
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 4,
+     "meanGeneEffect": 0.0519,
+     "medianGeneEffect": 0.0601,
+     "minGeneEffect": -0.5768,
+     "topDependencies": [
+      {
+       "cellLineName": "GI-ME-N",
+       "depmapId": "ACH-001344",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.5768,
+       "expression": 0.006
+      },
+      {
+       "cellLineName": "CCLF_PEDS_0019_T",
+       "depmapId": "ACH-002433",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.5425,
+       "expression": 0.1749
+      },
+      {
+       "cellLineName": "OS457",
+       "depmapId": "ACH-002688",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.5395,
+       "expression": 0.2055
+      },
+      {
+       "cellLineName": "KYO-1",
+       "depmapId": "ACH-000604",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -0.5163,
+       "expression": 2.4901
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_EjtuKgLFFErKG96kpq71Rkyz46h",
+    "ensemblGeneId": "ENSG00000106244",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:14634",
+    "symbol": "PDAP1",
+    "name": "PDGFA associated protein 1",
+    "synonyms": [
+     "PAP1",
+     "PAP",
+     "HASPP28"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a phosphoprotein that may upregulate the PDGFA-stimulated growth of fibroblasts and also downregulate the mitogenicity of PDGFB. The encoded protein in rodents has been shown to bind PDGFA with a low affinity. [provided by RefSeq, Dec 2010]",
+    "location": "7q22.1",
+    "chromosome": "7",
+    "strand": "-",
+    "entrezGeneId": "11333",
+    "hgncId": "HGNC:14634",
+    "uniprotIds": [
+     "Q13442"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000350498.8",
+     "NM_014891.7"
+    ],
+    "omimId": [
+     "607075"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Unclassified protein"
+     ],
+     "leafChemblClassId": 601
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 77,
+      "expected": 85.073,
+      "oe": 0.9051,
+      "oeLower": 0.753,
+      "oeUpper": 1.094,
+      "constraintZ": 0.5223
+     },
+     "missense": {
+      "observed": 150,
+      "expected": 230.02,
+      "oe": 0.6521,
+      "oeLower": 0.5711,
+      "oeUpper": 0.7467,
+      "constraintZ": 2.2502
+     },
+     "lossOfFunction": {
+      "observed": 13,
+      "expected": 27.979,
+      "oe": 0.4646,
+      "oeLower": 0.3025,
+      "oeUpper": 0.7387,
+      "loeuf": 0.7387,
+      "pli": 0.0661,
+      "loeufDecile": 3,
+      "loeufRank": 6409
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": true,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1198,
+     "meanGeneEffect": -1.0453,
+     "medianGeneEffect": -1.0214,
+     "minGeneEffect": -2.5169,
+     "topDependencies": [
+      {
+       "cellLineName": "SNU-840",
+       "depmapId": "ACH-000280",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -2.5169,
+       "expression": 7.8264
+      },
+      {
+       "cellLineName": "JVE-015",
+       "depmapId": "ACH-002654",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -2.3149,
+       "expression": 6.9776
+      },
+      {
+       "cellLineName": "JAR",
+       "depmapId": "ACH-001529",
+       "tissue": "uterus",
+       "disease": "Gestational Trophoblastic Disease",
+       "geneEffect": -2.2508,
+       "expression": 6.1493
+      },
+      {
+       "cellLineName": "F-36P",
+       "depmapId": "ACH-000487",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -2.2478,
+       "expression": 6.9923
+      },
+      {
+       "cellLineName": "SUP-T1",
+       "depmapId": "ACH-000953",
+       "tissue": "lymphoid tissue",
+       "disease": "T-Lymphoblastic Leukemia/Lymphoma",
+       "geneEffect": -2.2182,
+       "expression": 7.4882
+      },
+      {
+       "cellLineName": "RL95-2",
+       "depmapId": "ACH-000965",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -2.1401,
+       "expression": 7.3181
+      },
+      {
+       "cellLineName": "GSU",
+       "depmapId": "ACH-000485",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -2.1401,
+       "expression": 7.2362
+      },
+      {
+       "cellLineName": "P31/FUJ",
+       "depmapId": "ACH-000770",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -2.1324,
+       "expression": 8.059
+      },
+      {
+       "cellLineName": "MDA-MB-435S",
+       "depmapId": "ACH-000884",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -2.1141,
+       "expression": 7.646
+      },
+      {
+       "cellLineName": "KELLY",
+       "depmapId": "ACH-000259",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -2.0946,
+       "expression": 7.4543
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_2e9bVjRc3sUyYxjNxwJslCVsZts",
+    "ensemblGeneId": "ENSG00000113721",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8804",
+    "symbol": "PDGFRB",
+    "name": "platelet derived growth factor receptor beta",
+    "synonyms": [
+     "JTK12",
+     "CD140b",
+     "PDGFR1",
+     "PDGFR",
+     "PDGF-R-beta",
+     "PDGFR-beta",
+     "PDGFR-1",
+     "CD140B",
+     "IBGC4",
+     "IMF1",
+     "KOGS",
+     "OPDKD",
+     "PENTT"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cell surface tyrosine kinase receptor for members of the platelet-derived growth factor family. These growth factors are mitogens for cells of mesenchymal origin. The identity of the growth factor bound to a receptor monomer determines whether the functional receptor is a homodimer (PDGFB or PDGFD) or a heterodimer (PDGFA and PDGFB). This gene is essential for normal development of the cardiovascular system and aids in rearrangement of the actin cytoskeleton. This gene is flanked on chromosome 5 by the genes for granulocyte-macrophage colony-stimulating factor and macrophage-colony stimulating factor receptor; all three genes may be implicated in the 5-q syndrome. A translocation between chromosomes 5 and 12, that fuses this gene to that of the ETV6 gene, results in chronic myeloproliferative disorder with eosinophilia. [provided by RefSeq, Aug 2017]",
+    "location": "5q32",
+    "chromosome": "5",
+    "strand": "-",
+    "entrezGeneId": "5159",
+    "hgncId": "HGNC:8804",
+    "uniprotIds": [
+     "P09619"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "593",
+      "name": "I-set domain containing"
+     },
+     {
+      "id": "3864",
+      "name": "Platelet derived growth factor receptor family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000261799.9",
+     "NM_002609.4"
+    ],
+    "omimId": [
+     "173410"
+    ],
+    "orphanet": "138376",
+    "iuphar": "HGNC:8804",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "heart disease",
+      "datasource": "Force et al. (2011)",
+      "url": null,
+      "effects": [],
+      "biosamples": [
+       "cardiovascular system"
+      ],
+      "sources": [
+       {
+        "name": null,
+        "type": "preclinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Kinase",
+      "Protein Kinase",
+      "TK protein kinase group",
+      "Tyrosine protein kinase PDGFR family"
+     ],
+     "leafChemblClassId": 159
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 586,
+      "expected": 606.82,
+      "oe": 0.9657,
+      "oeLower": 0.9026,
+      "oeUpper": 1.0339,
+      "constraintZ": 0.5042
+     },
+     "missense": {
+      "observed": 1149,
+      "expected": 1476.3,
+      "oe": 0.7783,
+      "oeLower": 0.7416,
+      "oeUpper": 0.8171,
+      "constraintZ": 3.6328
+     },
+     "lossOfFunction": {
+      "observed": 42,
+      "expected": 120.17,
+      "oe": 0.3495,
+      "oeLower": 0.2731,
+      "oeUpper": 0.4521,
+      "loeuf": 0.4521,
+      "pli": 0.9996,
+      "loeufDecile": 1,
+      "loeufRank": 2808
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1256,
+     "dependentCellLines": 28,
+     "meanGeneEffect": -0.0848,
+     "medianGeneEffect": -0.0705,
+     "minGeneEffect": -1.6967,
+     "topDependencies": [
+      {
+       "cellLineName": "KD",
+       "depmapId": "ACH-001099",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -1.6967,
+       "expression": 5.8394
+      },
+      {
+       "cellLineName": "T98G",
+       "depmapId": "ACH-000571",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -1.4179,
+       "expression": 6.7644
+      },
+      {
+       "cellLineName": "OS384",
+       "depmapId": "ACH-002834",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.9537,
+       "expression": 6.3658
+      },
+      {
+       "cellLineName": "WILL-1",
+       "depmapId": "ACH-002678",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.7859,
+       "expression": 0.1121
+      },
+      {
+       "cellLineName": "SNU-739",
+       "depmapId": "ACH-002523",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -0.7827,
+       "expression": 6.6664
+      },
+      {
+       "cellLineName": "DK-MG",
+       "depmapId": "ACH-000244",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.7493,
+       "expression": 6.9292
+      },
+      {
+       "cellLineName": "CAS-1",
+       "depmapId": "ACH-000464",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.6433,
+       "expression": 5.4138
+      },
+      {
+       "cellLineName": "MDA-MB-157",
+       "depmapId": "ACH-000621",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.6218,
+       "expression": 7.1575
+      },
+      {
+       "cellLineName": "LN382",
+       "depmapId": "ACH-000215",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.6123,
+       "expression": 5.5579
+      },
+      {
+       "cellLineName": "KYO-1",
+       "depmapId": "ACH-000604",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -0.6066,
+       "expression": 0.4616
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

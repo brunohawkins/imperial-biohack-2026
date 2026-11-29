@@ -1,0 +1,466 @@
+{
+ "core": "drugcore",
+ "query": "PPARG",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_EuvzzVfvKNADwhGo0L1Pms1jliU",
+    "chemblId": "CHEMBL1236924",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1236924",
+    "name": "INT131",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "AMG-131",
+     "CHS-131",
+     "INT-131",
+     "Ibrigampar",
+     "Int131",
+     "T-0903131",
+     "T0903131",
+     "T131",
+     "int131 besylate"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "NMRWDFUZLLQSBN-UHFFFAOYSA-N",
+    "canonicalSmiles": "O=S(=O)(Nc1cc(Cl)c(Oc2cnc3ccccc3c2)c(Cl)c1)c1ccc(Cl)cc1Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_3mbvW0vV9R97UOSvScwYNFdPsiK",
+    "chemblId": "CHEMBL3545278",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545278",
+    "name": "ATX08-001",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "Atx08-001",
+     "FK-614",
+     "FK614"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "UYGZODVVDUIDDQ-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCCCCS(=O)(=O)NC(=O)c1ccc2nc(C)n(Cc3ccc(Cl)cc3Cl)c2c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Fqj8wAuPCQ49eg0vkKpmyWwnVBP",
+    "chemblId": "CHEMBL5314405",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314405",
+    "name": "CLX-0921",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+    "synonyms": [
+     "Clx-0921",
+     "THR-0921"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE1",
+    "inchiKey": "IVAQJHSXBVHUQT-ZVHZXABRSA-N",
+    "canonicalSmiles": "COC(=O)/C(=C/c1cc(OC)cc(OC)c1)c1ccc(Oc2ccc(CC3SC(=O)NC3=O)cc2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_64XKR8ydyhABiEqrouMV9AwjEM3",
+    "chemblId": "CHEMBL408",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL408",
+    "name": "TROGLITAZONE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for diabetes mellitus and 3 investigational indications.",
+    "synonyms": [
+     "CI-991",
+     "CS-045",
+     "GR-92132X",
+     "GR92132X",
+     "Troglitazona",
+     "Troglitazone"
+    ],
+    "tradeNames": [
+     "Prelay",
+     "Rezulin",
+     "Romozin"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "GXPHKUHSUJUWKP-UHFFFAOYSA-N",
+    "canonicalSmiles": "Cc1c(C)c2c(c(C)c1O)CCC(C)(COc1ccc(CC3SC(=O)NC3=O)cc1)O2",
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_9cOLOOI9cOpOyCQ7rmQrdfluMXA",
+    "chemblId": "CHEMBL93747",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL93747",
+    "name": "NETOGLITAZONE",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "MCC 555",
+     "MCC555",
+     "Mcc-555",
+     "Netoglitazona",
+     "Netoglitazone",
+     "PGX-510",
+     "RWJ-241947"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "PKWDZWYVIHVNKS-UHFFFAOYSA-N",
+    "canonicalSmiles": "O=C1NC(=O)C(Cc2ccc3cc(OCc4ccccc4F)ccc3c2)S1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_99o1nzv5yaIHF444mGsUgkpmqm0",
+    "chemblId": "CHEMBL5095027",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5095027",
+    "name": "OMS405",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "Oms405"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "QINWTFKFPMRNJP-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCP(=S)(Oc1ccc([N+](=O)[O-])cc1Cl)OC(C)C",
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_M2QLa9gFdHQChDq8CGYy6TqW3fO",
+    "chemblId": "CHEMBL490029",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL490029",
+    "name": "MK-0533",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "MK0533",
+     "Mk-0533"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "STWITCBWQHTJFJ-XMMPIXPASA-N",
+    "canonicalSmiles": "CC[C@@H](Oc1cccc(-n2c(C)c(C(=O)c3ccc(OC)cc3)c3ccc(OC(F)(F)F)cc32)c1)C(=O)O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Yt4oU3HJ2N3HRRNyvJ3qNjjjCXi",
+    "chemblId": "CHEMBL107367",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL107367",
+    "name": "FARGLITAZAR",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "Farglitazar",
+     "G1-262570",
+     "GI-262570",
+     "GI-262570X",
+     "GI262570X",
+     "Gi262570"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "ZZCHHVUQYRMYLW-HKBQPEDESA-N",
+    "canonicalSmiles": "Cc1oc(-c2ccccc2)nc1CCOc1ccc(C[C@H](Nc2ccccc2C(=O)c2ccccc2)C(=O)O)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_LtAzrFkKKXI3jAds08tJBUwLuQ5",
+    "chemblId": "CHEMBL2104753",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2104753",
+    "name": "RIVOGLITAZONE",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "CS-011",
+     "DE-101",
+     "R 106056",
+     "R-106056",
+     "Rivoglitazona",
+     "Rivoglitazone",
+     "rivoglitazone hcl"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "XMSXOLDPMGMWTH-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1ccc2nc(COc3ccc(CC4SC(=O)NC4=O)cc3)n(C)c2c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_EngKsuR7ere4JFQ1Cdr4sUOlYG3",
+    "chemblId": "CHEMBL3545020",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545020",
+    "name": "MBX-2044",
+    "description": "Unknown drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "Mbx-2044"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Peroxisome proliferator-activated receptor gamma modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000132170",
+        "symbol": "PPARG",
+        "name": "peroxisome proliferator activated receptor gamma",
+        "synonyms": [
+         "PPARG1",
+         "PPARG2",
+         "NR1C3",
+         "PPARgamma",
+         "PPAR-gamma",
+         "CIMT1",
+         "FPLD3",
+         "GLM1",
+         "PPARG5"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

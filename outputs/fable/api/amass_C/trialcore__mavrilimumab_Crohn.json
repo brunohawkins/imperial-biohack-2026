@@ -1,0 +1,921 @@
+{
+ "core": "trialcore",
+ "query": "mavrilimumab Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_NSWRX54qnRtDEK5YTsOLKre7uoa",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2080223890",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "briefTitle": "Phase 2a clinical trial for Crohn disease using adrenomedullin",
+    "officialTitle": "Effects of adrenomedullin in biologics-resistant patients with Crohn disease: randomized, double-blind, placebo-controlled phase 2a clinical trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-05-23",
+    "primaryCompletionDate": null,
+    "completionDate": "2019-11-22",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Miyazaki",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Miyazaki",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_3fK1SrPKR7Sd1gA2VyVhlVby56Y",
+      "name": "University of Miyazaki",
+      "rorId": "0447kww10",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : adrenomedullin INN of investigational material : adrenomedullin Therapeutic category code : 249 Other hormone preparations (including antihormone preparations) Dosage and Administration for Investigational material : 8 hours infusion per day control material(s) Generic name etc : placebo INN of investigational material : placebo Therapeutic category code : --- Other Dosage and Administration for Investigational material : 8 hours infusion per day"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-183947"
+    ],
+    "primaryOutcomeMeasures": [
+     "efficacy change of CDAI at week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "safety efficacy change of CDAIat week 4 and 6 effective rate of CDAI at week 8 endoscopic evaluation (SESCD) at week 8 change of CRP at week 4 and 8 fecal immunochemical test and calprotectin at week 1"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_FQX7IT3D3jwo4sDg0sPeOKac69v",
+    "nctId": null,
+    "registryId": "EUCTR2010-020137-10-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020137-10",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020137-10",
+    "briefTitle": "An Open-Label, Multicenter, Efficacy and Safety Study to Evaluate Two Treatment Algorithms in Subjects with Moderate to Severe Crohn`s Disease. - CALM",
+    "officialTitle": "An Open-Label, Multicenter, Efficacy and Safety Study to Evaluate Two Treatment Algorithms in Subjects with Moderate to Severe Crohn`s Disease. - CALM",
+    "briefSummary": "Main Objective: To demonstrate that tight control of disease activity using stringent criteria based on CDAI, hs-CRP, fecal Calprotectin, and corticosteroid use improves the rate of mucosal healing at Week 56, as compared to management using less stringent criteria based on CDAI and corticosteroid use.\n\nSecondary Objective: To assess the pharmacokinetics (PK) of adalimumab following subcutaneous administration.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-11-07",
+    "primaryCompletionDate": null,
+    "completionDate": "2017-01-05",
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 240,
+    "enrollmentType": null,
+    "sponsorName": "Abbott GmBH & Co. KG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Abbott GmBH & Co. KG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Ljxfm4K2pWuXXC2CVqQCsXAdgdb",
+      "name": "Abbott (United States)",
+      "rorId": "0052svj16",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn`s disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "HUMIRA*SC 2SIR+F 40MG 0,8ML+2T",
+     "Adalimumab",
+     "Azathioprin-ratiopharm 25 mg",
+     "Azathioprine",
+     "Azathioprine - ratiopharm 50 mg",
+     "Decortin 5 mg",
+     "Prednisone",
+     "Decortin 20 mg"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "HU",
+     "CZ",
+     "BE",
+     "ES",
+     "LT",
+     "AT",
+     "NL",
+     "DE",
+     "GB",
+     "IT",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "M11-271",
+     "2010-020137-10-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary efficacy variable is the proportion of subjects with mucosal healing (CDEIS < 4) and no deep ulcerations on ileocolonoscopy (absence of all deep ulcerations in all segments explored in CDEIS) at Week 56."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HAe4B4NvuCubj5Gs0QA6z5fRGD",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000003666",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000004443",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000004443",
+    "briefTitle": "Open-labeled prospective randomized study between weekly and intensive(twice a week) treatment of GMA(granulocyte and monocyte absorption apheresis) for crohn disease",
+    "officialTitle": "Open-labeled prospective randomized study between weekly and intensive(twice a week) treatment of GMA(granulocyte and monocyte absorption apheresis) for crohn disease - Open-labeled prospective randomized study between weekly and intensive(twice a week) treatment of GMA(granulocyte and monocyte absorption apheresis) for crohn disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2014-03-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 200,
+    "enrollmentType": null,
+    "sponsorName": "Division of Gastroenterology and Hepatology,Drpartment of Internal Medicine,Keio University Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Keio Center for Clinical Research"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Division of Gastroenterology and Hepatology,Drpartment of Internal Medicine,Keio University Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_GpocZ8e5JzBPSeaUWOeh1w8ZDPD",
+      "name": "Keio University Hospital",
+      "rorId": "01k8ej563",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Keio Center for Clinical Research",
+      "organization": {
+       "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+       "name": "Keio University",
+       "rorId": "02kn6nx58",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Patiens in weekly GMA receive one treatment per week.The maximum number of treatments allowed is ten. Patiens in intensive GMA receive two treatment per week. The maximum number of treatments allowed is ten."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The primary measure of response was clinical remission at the end of the study (weekly GMA:11week,intensive GMA:6week).Clinical remission is defined as CDAI<150"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical remission at 6week Clinical response at 6week Clinical response is defined as 70points reduction in their CDAI Reduction in CDAI Reduction in CRP Induction time to remission Safety assessment"
+    ],
+    "minAgeYears": 12,
+    "maxAgeYears": 75,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_U4gGTcmImHkj8Bjxteufd16yGYF",
+    "nctId": null,
+    "registryId": "EUCTR2011-005649-10-GB",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005649-10",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005649-10",
+    "briefTitle": "An exploratory clinical study to investigate mavrilimumab, an antibody being developed for the treatment of moderate to severe rheumatoid arthritis, an inflammatory condition that affects the joints versus a different antibody whose mechanism works by inhibiting tumor necrosis factor.",
+    "officialTitle": "A Phase 2 Exploratory Study of Mavrilimumab versus Anti tumor Necrosis Factor in Subjects with Rheumatoid Arthritis Protocol:CD-IA-CAM-3001-1107 - Mavrilimumab versus Anti tumor Necrosis Factor in Rheumatoid Arthritis",
+    "briefSummary": "Main Objective: To explore the efficacy of mavrilimumab compared to an anti-TNF antibody in adult subjects with moderate-to-severe active RA who have had an inadequate response to one or two other anti-TNF agents for efficacy and safety reasons.\n\nSecondary Objective: Evaluation of safety tolerability, pharmacokinetic effects and immunogenicity of mavrilimumab.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-07-05",
+    "primaryCompletionDate": null,
+    "completionDate": "2015-02-06",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 120,
+    "enrollmentType": null,
+    "sponsorName": "MedImmune Limited",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MedImmune Limited",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid arthritis",
+     "Musculoskeletal Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "mavrilimumab",
+     "Simponi",
+     "Golimumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PT",
+     "SK",
+     "GR",
+     "ES",
+     "RU",
+     "IL",
+     "GB",
+     "FR",
+     "HU",
+     "CZ",
+     "MX",
+     "AR",
+     "BR",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CD-IA-CAM-3001-1107",
+     "2011-005649-10-DE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: Week 24",
+     "Primary end point(s): Established endpoints of RA efficacy, as defined in the protocol."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): Safety and tolerability via assessment of AEs and SAEs. Assessment of PK and IM parameters, as defined in the protocol.",
+     "Timepoint(s) of evaluation of this end point: 36 weeks (24 weeks treatment + 12 weeks Safety Follow-up)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Qb1w05vepowIsU1WtQtl8fFBXvq",
+    "nctId": null,
+    "registryId": "EUCTR2011-005634-19-BG",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005634-19",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005634-19",
+    "briefTitle": "A Phase 2b to investigate the effectiveness of mavrilimumab, an antibody being developed for the treatment of moderate to severe rheumatoid arthritis, an inflammatory condition that affects the joints.",
+    "officialTitle": "A Phase 2b Study to Evaluate the Efficacy and Safety of Mavrilimumab in Subjects with Moderate-to-Severe Rheumatoid Arthritis.",
+    "briefSummary": "Main Objective: To evaluate the efficacy of mavrilimumab in subjects with moderate-to-severe adult onset RA.\n\nSecondary Objective: To evaluate the safety, tolerability, PK, IM and other clinical outcomes in RA.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-10-24",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 280,
+    "enrollmentType": null,
+    "sponsorName": "MedImmune Ltd",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MedImmune Ltd",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid arthritis",
+     "Musculoskeletal Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "mavrilimumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "RS",
+     "EE",
+     "ES",
+     "UA",
+     "RU",
+     "CL",
+     "FR",
+     "CZ",
+     "HU",
+     "MX",
+     "AR",
+     "PL",
+     "BG",
+     "ZA",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CD-IA-CAM-3001-1071",
+     "2011-005634-19-HU"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Change from Day 1 score at Week 12 (assessment 1) and Week 24 (assessment 2) in protocol-defined assessments of RA efficacy.",
+     "Timepoint(s) of evaluation of this end point: Week 12 and Week 24."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): To evaluate the safety, tolerability, PK, IM and other clinical outcomes in RA.",
+     "Timepoint(s) of evaluation of this end point: As specified by the protocol (Table 5.1-1)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_BwZpTryJONfzTLPdlxYU26dfzWN",
+    "nctId": null,
+    "registryId": "NL-OMON53395",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/53395",
+    "url": "https://onderzoekmetmensen.nl/en/trial/53395",
+    "briefTitle": "Prospective rAndomized controlled tRial of Crohn*s diseAse exclusion Diet vs corticosteroIds in patientS with activE Crohn*s disease",
+    "officialTitle": "Prospective rAndomized controlled tRial of Crohn*s diseAse exclusion Diet vs corticosteroIds in patientS with activE Crohn*s disease - PARADISE",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-04-09",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 25,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assistance Publique \u2013 H\u00f4pitaux de Paris (AP-HP)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assistance Publique \u2013 H\u00f4pitaux de Paris (AP-HP)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_8YPoufps73aNwJxLqVC6zynFpaI",
+      "name": "Assistance Publique \u2013 H\u00f4pitaux de Paris",
+      "rorId": "00pg5jh14",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Groep 1 ontvangt het Crohns Disease Exclusie Dieet plus drinkvoeding Groep 2 ontvangt corticosteroiden en kan daarna voor het Crohns Disease Exclusie Dieet kiezen."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "FR",
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2021-A01995-36",
+     "NL82030.018.22",
+     "NL-007159"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary endpoint: endoscopic response at week 16, without corticosteroids or further therapeutic intervention, assessed by a centralized, anonymous and blinded, double lecture panel of panenteric PillCam Crohn*s Capsule (PCC). Endoscopic response is defined by a decrease of at least 50% in the Lewis score for patients with small bowel CD, decrease of SES-CD of at least 50% in patients with colonic CD and both of these in patients with small bowel and colonic CD, compared to baseline"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Compare between the 2 arms of the trial: - (Steroid-free) clinical remission (HBI least 3 points in HBI) - (Steroid-free) clinical remission (CDAI least 70 points in CDAI) - Need for further therapeutic intervention (i.e., steroids, immunosuppressants, new biologic or surgery) - Decrease of fecal calprotectin of at least 50%, off steroids. - Fecal calprotectin of less than 250 \u00b5g/g, less than 100 \u00b5g/g and less than 50 \u00b5g/g - CRP serum level - Median HBI, calprotectin and CRP - Endoscopic remission as defined as Lewis score SES-CD=0-2 in the colon, without further therapeutic intervention (surgery, biologics or dietary intervention) - Endoscopic response and remission graded by Eliakim scores - Segmental endoscopic response and remission - Body weight, arterial pressure and fasting serum glucose - Gut microbiota composition (PCR 16s, PCR 18S for fungi and protists, metabolomics and shotgun metagenomics) at baseline, week 6 and week 16 - Complianceto corticosteroid treatment: Medication Adherence Report Scale - Compliance to CDED: - o Dietary habits questionnaires - o 72-H food diaries - Safety will be assessed by the adverse events, either severe or not, and the SUSARQuality of life will be assessed by short IBDQ - Work productivity and activity will be assessed by the WPAI questionnaire"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_UBAcEvvAperRLbUaraojftOMA6o",
+    "nctId": null,
+    "registryId": "EUCTR2008-006484-36-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-006484-36",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-006484-36",
+    "briefTitle": "MULTICENTER COMPARATIVE STUDY BETWEEN NUTRITIONAL THERAPY ALONE ANDANTI-TNF-alpha MONOCLONAL ANTIBODY IN INDUCING AND MAINTAINING REMISSION INPEDIATRIC CROHN`S DISEASE: A RANDOMIZED CONTROLLED TRIAL - NUTRITION AND BIOLOGICS IN CROHN`S DISEASE",
+    "officialTitle": "MULTICENTER COMPARATIVE STUDY BETWEEN NUTRITIONAL THERAPY ALONE ANDANTI-TNF-alpha MONOCLONAL ANTIBODY IN INDUCING AND MAINTAINING REMISSION INPEDIATRIC CROHN`S DISEASE: A RANDOMIZED CONTROLLED TRIAL - NUTRITION AND BIOLOGICS IN CROHN`S DISEASE",
+    "briefSummary": "Main Objective: The proportion of patients with both clinical remission and intestinal mucosa healing (as documented by endoscopy and histology) at the end of the induction phase, as well as at the end of maintaining remission phase\n\nSecondary Objective: the mean changes in clinical and laboratory indexes of disease activity, the mean change in anthropometric parameters, the safety profile and the costs of the two treatment regimens, and finally, changes in the intestinal mucosa expression of pro-inflammatory cytokines.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-04-16",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "AZIENDA UNIVERSITARIA POLICLINICO UMBERTO I DI ROMA",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AZIENDA UNIVERSITARIA POLICLINICO UMBERTO I DI ROMA",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_9r3HjbO1NZwGU5WzJqPmIKdu1H4",
+      "name": "Policlinico Umberto I",
+      "rorId": "011cabk38",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderate-to-severe active Crohn`sdisease",
+     "Crohn's"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "REMICADE",
+     "INFLIXIMAB"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "FARM79YXLN"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The study aims at comparing the efficacy of nutritional therapy alone (a polymeric formula given orally, without adding any drug) with biological therapy (intravenous infusions of a chimeric monoclonal antibody anti-TNFalpha) in inducing and maintaining remission in children with moderate-to-severe active Crohn`s disease (CD)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_KkoiCPDdO5EySXTMBScVpi4XjL2",
+    "nctId": null,
+    "registryId": "EUCTR2011-005648-93-GB",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005648-93",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005648-93",
+    "briefTitle": "A clinical study to investigate the safety of mavrilimumab, an antibody being developed for the treatment of moderate to severe rheumatoid arthritis, an inflammatory condition that affects the joints.",
+    "officialTitle": "An Open-label Extension Study to Evaluate the Long-term Safety of Mavrilimumab in Adult Subjects with Rheumatoid Arthritis Protocol Ref: CD-IA-CAM-3001-1109 - An Open-label of Mavrilimumab in Rheumatoid Arthritis",
+    "briefSummary": "Main Objective: To evaluate the long-term safety of mavrilimumab in adult subjects with moderate-to-severe active Rheumatoid Arthritis (RA) who were previously treated in a qualifying study. The qualifying study in the UK is CD-IA-CAM-3001-1107.\n\nSecondary Objective: Evaluation of clinical effiacy and patient reported outcomes, pharmacodynamic (PD) effects and immunogenicity (IM).",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-07-12",
+    "primaryCompletionDate": null,
+    "completionDate": "2015-09-30",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 400,
+    "enrollmentType": null,
+    "sponsorName": "MedImmune Ltd",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MedImmune Ltd",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid arthritis",
+     "Musculoskeletal Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "mavrilimumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PT",
+     "RS",
+     "EE",
+     "SK",
+     "GR",
+     "ES",
+     "UA",
+     "RU",
+     "CL",
+     "GB",
+     "FR",
+     "HU",
+     "CZ",
+     "MX",
+     "AR",
+     "ZA",
+     "BG",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CD-IA-CAM-3001-1109",
+     "103,411",
+     "2011-005648-93-EE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Long-term safety of mavrilimumab.",
+     "Timepoint(s) of evaluation of this end point: At protocol-scheduled evaluation visits, up to 5 years, commercial availability or discontinuation of development, whichever is sooner."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

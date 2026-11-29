@@ -1,0 +1,46 @@
+{
+ "core": "drugcore",
+ "query": "fontolizumab",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_2X13g0iOWLD7QPdteIYx2P0lg48",
+    "chemblId": "CHEMBL2108459",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108459",
+    "name": "FONTOLIZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "Fontolizumab",
+     "HUZAF"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Interferon gamma inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000111537",
+        "symbol": "IFNG",
+        "name": "interferon gamma",
+        "synonyms": [
+         "IFN-gamma",
+         "IFG",
+         "IFI",
+         "IMD69"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

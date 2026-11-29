@@ -52,3 +52,6 @@ outputs/**/*.npy
 !data/priors/**
 docs/reference/*.pdf
 results/de/
+
+# Downloaded sources cached by scripts/calibration_audit.py
+outputs/calib_audit/external/

@@ -1,0 +1,641 @@
+{
+ "core": "genecore",
+ "query": "NFKBIA",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_BMWnkEyYll5MFwLagODCtuI8ZVy",
+    "ensemblGeneId": "ENSG00000100906",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7797",
+    "symbol": "NFKBIA",
+    "name": "NFKB inhibitor alpha",
+    "synonyms": [
+     "IKBA",
+     "MAD-3",
+     "IkappaBalpha",
+     "NFKBI",
+     "IkB-alpha",
+     "MAD3",
+     "EDAID2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the NF-kappa-B inhibitor family, which contain multiple ankrin repeat domains. The encoded protein interacts with REL dimers to inhibit NF-kappa-B/REL complexes which are involved in inflammatory responses. The encoded protein moves between the cytoplasm and the nucleus via a nuclear localization signal and CRM1-mediated nuclear export. Mutations in this gene have been found in ectodermal dysplasia anhidrotic with T-cell immunodeficiency autosomal dominant disease. [provided by RefSeq, Aug 2011]",
+    "location": "14q13.2",
+    "chromosome": "14",
+    "strand": "-",
+    "entrezGeneId": "4792",
+    "hgncId": "HGNC:7797",
+    "uniprotIds": [
+     "P25963"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "403",
+      "name": "Ankyrin repeat domain containing"
+     },
+     {
+      "id": "4007",
+      "name": "NFKB inhibitor family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000216797.10",
+     "NM_020529.3"
+    ],
+    "omimId": [
+     "164008"
+    ],
+    "orphanet": "159788",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand",
+       "Med-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "diarrhea",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000100906",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "gefitinib induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "hepatotoxicity",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000100906",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "gefitinib induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "skin rash",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000100906",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "gefitinib induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Other cytosolic protein"
+     ],
+     "leafChemblClassId": 8
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 205,
+      "expected": 164.43,
+      "oe": 1.2467,
+      "oeLower": 1.1128,
+      "oeUpper": 1.3998,
+      "constraintZ": -1.8879
+     },
+     "missense": {
+      "observed": 355,
+      "expected": 399.27,
+      "oe": 0.8891,
+      "oeLower": 0.8153,
+      "oeUpper": 0.9708,
+      "constraintZ": 0.9449
+     },
+     "lossOfFunction": {
+      "observed": 10,
+      "expected": 36.324,
+      "oe": 0.2753,
+      "oeLower": 0.1698,
+      "oeUpper": 0.467,
+      "loeuf": 0.467,
+      "pli": 0.9945,
+      "loeufDecile": 1,
+      "loeufRank": 2972
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 52,
+     "meanGeneEffect": -0.1258,
+     "medianGeneEffect": -0.1046,
+     "minGeneEffect": -1.5001,
+     "topDependencies": [
+      {
+       "cellLineName": "U-HO1",
+       "depmapId": "ACH-001685",
+       "tissue": "lymphoid tissue",
+       "disease": "Hodgkin Lymphoma",
+       "geneEffect": -1.5001,
+       "expression": 8.064
+      },
+      {
+       "cellLineName": "FaDu",
+       "depmapId": "ACH-000846",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -1.2944,
+       "expression": 6.4217
+      },
+      {
+       "cellLineName": "OCI-LY-19",
+       "depmapId": "ACH-000124",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.2877,
+       "expression": 7.1709
+      },
+      {
+       "cellLineName": "NCI-H3122",
+       "depmapId": "ACH-000337",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.0773,
+       "expression": 8.569
+      },
+      {
+       "cellLineName": "NCI-H3122",
+       "depmapId": "ACH-000337",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.0773,
+       "expression": 8.2511
+      },
+      {
+       "cellLineName": "L-363",
+       "depmapId": "ACH-000183",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9927,
+       "expression": 6.5947
+      },
+      {
+       "cellLineName": "EJM",
+       "depmapId": "ACH-000821",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9609,
+       "expression": 5.7919
+      },
+      {
+       "cellLineName": "AsPC-1",
+       "depmapId": "ACH-000222",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.8514,
+       "expression": 6.0242
+      },
+      {
+       "cellLineName": "NCI-H2122",
+       "depmapId": "ACH-000311",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.828,
+       "expression": 5.8639
+      },
+      {
+       "cellLineName": "OS457",
+       "depmapId": "ACH-002688",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.8215,
+       "expression": 5.8447
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_97PjareD4H2p653nrEgWq3itlXK",
+    "ensemblGeneId": "ENSG00000112701",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20944",
+    "symbol": "SENP6",
+    "name": "SUMO specific peptidase 6",
+    "synonyms": [
+     "SUSP1",
+     "KIAA0797",
+     "SSP1",
+     "FKSG6"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Ubiquitin-like molecules (UBLs), such as SUMO1 (UBL1; MIM 601912), are structurally related to ubiquitin (MIM 191339) and can be ligated to target proteins in a similar manner as ubiquitin. However, covalent attachment of UBLs does not result in degradation of the modified proteins. SUMO1 modification is implicated in the targeting of RANGAP1 (MIM 602362) to the nuclear pore complex, as well as in stabilization of I-kappa-B-alpha (NFKBIA; MIM 164008) from degradation by the 26S proteasome. Like ubiquitin, UBLs are synthesized as precursor proteins, with 1 or more amino acids following the C-terminal glycine-glycine residues of the mature UBL protein. Thus, the tail sequences of the UBL precursors need to be removed by UBL-specific proteases, such as SENP6, prior to their conjugation to target proteins (Kim et al., 2000 [PubMed 10799485]). SENPs also display isopeptidase activity for deconjugation of SUMO-conjugated substrates (Lima and Reverter, 2008 [PubMed 18799455]).[supplied by OMIM, Jun 2009]",
+    "location": "6q14.1",
+    "chromosome": "6",
+    "strand": "+",
+    "entrezGeneId": "26054",
+    "hgncId": "HGNC:20944",
+    "uniprotIds": [
+     "Q9GZR1"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "984",
+      "name": "SUMO specific peptidases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000447266.7",
+     "NM_015571.4"
+    ],
+    "omimId": [
+     "605003"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:20944",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Protease",
+      "Cysteine protease",
+      "Cysteine protease CE clan",
+      "Cysteine protease C48 family"
+     ],
+     "leafChemblClassId": 927
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 395,
+      "expected": 429.83,
+      "oe": 0.919,
+      "oeLower": 0.8465,
+      "oeUpper": 0.9987,
+      "constraintZ": 1.0023
+     },
+     "missense": {
+      "observed": 1248,
+      "expected": 1312.5,
+      "oe": 0.9509,
+      "oeLower": 0.9078,
+      "oeUpper": 0.9964,
+      "constraintZ": 0.7588
+     },
+     "lossOfFunction": {
+      "observed": 41,
+      "expected": 134.48,
+      "oe": 0.3049,
+      "oeLower": 0.2375,
+      "oeUpper": 0.3956,
+      "loeuf": 0.3956,
+      "pli": 1,
+      "loeufDecile": 1,
+      "loeufRank": 2190
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": true,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1232,
+     "meanGeneEffect": -1.1908,
+     "medianGeneEffect": -1.1792,
+     "minGeneEffect": -2.7264,
+     "topDependencies": [
+      {
+       "cellLineName": "HCC38",
+       "depmapId": "ACH-000276",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -2.7264,
+       "expression": 5.1685
+      },
+      {
+       "cellLineName": "NO36",
+       "depmapId": "ACH-001977",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -2.4645,
+       "expression": 5.5774
+      },
+      {
+       "cellLineName": "KP-3",
+       "depmapId": "ACH-000108",
+       "tissue": "pancreas",
+       "disease": "Adenosquamous Carcinoma of the Pancreas",
+       "geneEffect": -2.3284,
+       "expression": 4.5644
+      },
+      {
+       "cellLineName": "M104325",
+       "depmapId": "ACH-002511",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -2.3264,
+       "expression": 5.3242
+      },
+      {
+       "cellLineName": "M104325",
+       "depmapId": "ACH-002511",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -2.3264,
+       "expression": 5.3241
+      },
+      {
+       "cellLineName": "MFE-280",
+       "depmapId": "ACH-000192",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -2.2979,
+       "expression": 4.5732
+      },
+      {
+       "cellLineName": "Daoy",
+       "depmapId": "ACH-000211",
+       "tissue": "other",
+       "disease": "Embryonal Tumor",
+       "geneEffect": -2.2769,
+       "expression": 6.08
+      },
+      {
+       "cellLineName": "T3M-3",
+       "depmapId": "ACH-002021",
+       "tissue": "uterus",
+       "disease": "Gestational Trophoblastic Disease",
+       "geneEffect": -2.2725,
+       "expression": 6.3233
+      },
+      {
+       "cellLineName": "EJM",
+       "depmapId": "ACH-000821",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -2.2599,
+       "expression": 4.4861
+      },
+      {
+       "cellLineName": "NCI-H1869",
+       "depmapId": "ACH-000894",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -2.2446,
+       "expression": 3.4182
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_FeupK8Lnxyuj2vv5ylZctr3MDy0",
+    "ensemblGeneId": "ENSG00000166167",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1144",
+    "symbol": "BTRC",
+    "name": "beta-transducin repeat containing E3 ubiquitin protein ligase",
+    "synonyms": [
+     "bTrCP",
+     "betaTrCP",
+     "FBXW1A",
+     "Fwd1",
+     "beta-TrCP1",
+     "bTrCP1",
+     "BTRCP",
+     "FBW1A",
+     "BETA-TRCP",
+     "FBXW1",
+     "FWD1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the F-box protein family which is characterized by an approximately 40 amino acid motif, the F-box. The F-box proteins constitute one of the four subunits of ubiquitin protein ligase complex called SCFs (SKP1-cullin-F-box), which function in phosphorylation-dependent ubiquitination. The F-box proteins are divided into 3 classes: Fbws containing WD-40 domains, Fbls containing leucine-rich repeats, and Fbxs containing either different protein-protein interaction modules or no recognizable motifs. The protein encoded by this gene belongs to the Fbws class; in addition to an F-box, this protein contains multiple WD-40 repeats. The encoded protein mediates degradation of CD4 via its interaction with HIV-1 Vpu. It has also been shown to ubiquitinate phosphorylated NFKBIA (nuclear factor of kappa light polypeptide gene enhancer in B-cells inhibitor, alpha), targeting it for degradation and thus activating nuclear factor kappa-B. Alternatively spliced transcript variants have been described. A related pseudogene exists in chromosome 6. [provided by RefSeq, Mar 2012]",
+    "location": "10q24.32",
+    "chromosome": "10",
+    "strand": "+",
+    "entrezGeneId": "8945",
+    "hgncId": "HGNC:1144",
+    "uniprotIds": [
+     "Q9Y297"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "362",
+      "name": "WD repeat domain containing"
+     },
+     {
+      "id": "559",
+      "name": "F-box and WD repeat domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000370187.8",
+     "NM_033637.4"
+    ],
+    "omimId": [
+     "603482"
+    ],
+    "orphanet": "360504",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 255,
+      "expected": 263.29,
+      "oe": 0.9685,
+      "oeLower": 0.8746,
+      "oeUpper": 1.0744,
+      "constraintZ": 0.3049
+     },
+     "missense": {
+      "observed": 594,
+      "expected": 743.52,
+      "oe": 0.7989,
+      "oeLower": 0.7471,
+      "oeUpper": 0.855,
+      "constraintZ": 2.3386
+     },
+     "lossOfFunction": {
+      "observed": 42,
+      "expected": 85.507,
+      "oe": 0.4912,
+      "oeLower": 0.3837,
+      "oeUpper": 0.6353,
+      "loeuf": 0.6353,
+      "pli": 0.0001,
+      "loeufDecile": 2,
+      "loeufRank": 5070
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 18,
+     "meanGeneEffect": -0.1165,
+     "medianGeneEffect": -0.1162,
+     "minGeneEffect": -0.6511,
+     "topDependencies": [
+      {
+       "cellLineName": "CML-T1",
+       "depmapId": "ACH-000920",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -0.6511,
+       "expression": 3.2226
+      },
+      {
+       "cellLineName": "NCI-H226",
+       "depmapId": "ACH-000367",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -0.636,
+       "expression": 3.8217
+      },
+      {
+       "cellLineName": "TGBC1TKB",
+       "depmapId": "ACH-001861",
+       "tissue": "bile duct",
+       "disease": "Intracholecystic Papillary Neoplasm",
+       "geneEffect": -0.6264,
+       "expression": 2.822
+      },
+      {
+       "cellLineName": "A-673",
+       "depmapId": "ACH-000052",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.6139,
+       "expression": 3.4836
+      },
+      {
+       "cellLineName": "OC 314",
+       "depmapId": "ACH-000962",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5748,
+       "expression": 3.6885
+      },
+      {
+       "cellLineName": "DB",
+       "depmapId": "ACH-000334",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5658,
+       "expression": 4.6535
+      },
+      {
+       "cellLineName": "1273/99",
+       "depmapId": "ACH-001270",
+       "tissue": "external soft tissue zone",
+       "disease": "Synovial Sarcoma",
+       "geneEffect": -0.5641,
+       "expression": 3.4422
+      },
+      {
+       "cellLineName": "SK-MEL-30",
+       "depmapId": "ACH-000810",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.5589,
+       "expression": 3.2587
+      },
+      {
+       "cellLineName": "DOK",
+       "depmapId": "ACH-002234",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Carcinoma, Other",
+       "geneEffect": -0.5546,
+       "expression": null
+      },
+      {
+       "cellLineName": "DIFI",
+       "depmapId": "ACH-002233",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5495,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

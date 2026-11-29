@@ -1,0 +1,266 @@
+{
+ "core": "biomedcore",
+ "query": "SMURF1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_81UnpQdmscVQPlKXXdeMGuJOzmQ",
+    "pmid": "29805305",
+    "pmcid": "PMC5968846",
+    "doi": "10.7150/ijbs.24303",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29805305/",
+    "title": "Generation of Smurf2 Conditional Knockout Mice",
+    "abstract": "Smad ubiquitin regulatory factor 2 (Smurf2) is a HECT domain-containing E3 ubiquitin ligase. Together with its closely related homolog Smurf1, Smurf2 was initially recognized as a negative regulator of transforming growth factor-\u03b2 (TGF-\u03b2) and bone morphogenetic protein (BMP) signaling, but subsequent studies have expanded its function to regulate many different signaling pathways and play important roles in genomic stability, cell polarity, tissue homeostasis and carcinogenesis. Mice with conventional knockout of Smurf1 or Smurf2 alleles are viable, but conventional Smurf1 and Smurf2 double knockout mice were early embryonic lethal. In order to study the physiological function of Smurfs during late stage of embryonic development or in adult animals, we generated Smurf2flox/flox mice carrying a targeted mutation for conditional Smurf2 gene inactivation. We demonstrated that Cre-mediated recombination using Alb-Cre, a Cre line expressed in hepatocyte, results in specific deletion of the gene in liver tissue. We also showed that Cre-mediated recombination in mouse embryonic fibroblasts (MEFs) with Smurf2flox/flox genotype resulted in generation of Smurf2 knockout MEFs, and Smurf2 deficiency affects multiple signaling pathways. Therefore, this animal model will be useful to study the distinct roles of Smurf2 in different tissues at different ages.",
+    "authors": [
+     "Yi Tang",
+     "Liu-Ya Tang",
+     "Xuan Xu",
+     "Cuiling Li",
+     "Chuxia Deng",
+     "Ying E. Zhang"
+    ],
+    "journal": "International journal of biological sciences",
+    "issn": "1449-2288",
+    "volumeIssue": "14(5)",
+    "language": "eng",
+    "publicationDate": "2018-04-05",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Intramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 7,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Alleles",
+     "Animals",
+     "Bone Morphogenetic Proteins",
+     "Female",
+     "Fibroblasts",
+     "Genotype",
+     "Heterozygote",
+     "Liver",
+     "Male",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Models, Genetic",
+     "Recombination, Genetic",
+     "Signal Transduction",
+     "Tissue Distribution",
+     "Transforming Growth Factor beta",
+     "Ubiquitin-Protein Ligases"
+    ],
+    "keywords": [
+     "Knockout",
+     "Liver",
+     "LoxP",
+     "Mice",
+     "Smurf2"
+    ],
+    "substances": [
+     "Bone Morphogenetic Proteins",
+     "Transforming Growth Factor beta",
+     "Smurf2 protein, mouse",
+     "Ubiquitin-Protein Ligases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_I1tWZjz5jxugf9sSiMEaSUzJL8o",
+    "pmid": "23007848",
+    "pmcid": "PMC11113965",
+    "doi": "10.1007/s00018-012-1170-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23007848/",
+    "title": "A Smurf1 tale: function and regulation of an ubiquitin ligase in multiple cellular networks",
+    "abstract": "Since being discovered and intensively studied for over a decade, Smad ubiquitylation regulatory factor-1 (Smurf1) has been linked with several important biological pathways, including the bone morphogenetic protein pathway, the non-canonical Wnt pathway, and the mitogen-activated protein kinase pathway. Multiple functions of this ubiquitin ligase have been discovered in cell growth and morphogenesis, cell migration, cell polarity, and autophagy. Smurf1 is related to physiological manifestations in terms of age-dependent deficiency in bone formation and invasion of tumor cells. Smurf1-knockout mice have a significant phenotype in the skeletal system and considerable manifestations during embryonic development and neural outgrowth. In depth studying of Smurf1 will help us to understand the etiopathological mechanisms of related disorders. Here, we will summarize historical and recent studies on Smurf1, and discuss the E3 ligase-dependent and -independent functions of Smurf1. Moreover, intracellular regulations of Smurf1 and related physiological phenotypes will be described in this review.",
+    "authors": [
+     "Yu Cao",
+     "Lingqiang Zhang"
+    ],
+    "journal": "Cellular and molecular life sciences : CMLS",
+    "issn": "1420-682X",
+    "volumeIssue": "70(13)",
+    "language": "eng",
+    "publicationDate": "2012-09-25",
+    "lastUpdateDate": "2026-04-06",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 101,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Bone Diseases",
+     "Cell Physiological Phenomena",
+     "Embryonic Development",
+     "Epithelial-Mesenchymal Transition",
+     "Humans",
+     "Models, Biological",
+     "Neoplasms",
+     "Osteogenesis",
+     "Phenotype",
+     "Protein Structure, Tertiary",
+     "Proteolysis",
+     "Ubiquitin-Protein Ligases",
+     "Ubiquitination"
+    ],
+    "keywords": [],
+    "substances": [
+     "SMURF1 protein, human",
+     "Ubiquitin-Protein Ligases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_554LI7S0Pc3xnkFwNbCZOtjdlzt",
+    "pmid": "39331402",
+    "pmcid": "PMC11891133",
+    "doi": "10.1093/procel/pwae053",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39331402/",
+    "title": "SMURF1: a promising target for colon cancer therapy",
+    "abstract": "",
+    "authors": [
+     "Xiufang Xiong",
+     "Yongchao Zhao",
+     "Yi Sun"
+    ],
+    "journal": "Protein & cell",
+    "issn": "1674-800X",
+    "volumeIssue": "16(3)",
+    "language": "eng",
+    "publicationDate": "2025-03-08",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 4,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_YS9OSO7mUAq6LdUM6ltgQVtsmCY",
+    "pmid": "28408404",
+    "pmcid": "PMC5412569",
+    "doi": "10.1083/jcb.201609073",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28408404/",
+    "title": "Smurf1 inhibits integrin activation by controlling Kindlin-2 ubiquitination and degradation",
+    "abstract": "Integrin activation is an indispensable step for various integrin-mediated biological functions. Kindlin-2 is known to coactivate integrins with Talin; however, molecules that restrict integrin activation are elusive. Here, we demonstrate that the E3 ubiquitin ligase Smurf1 controls the amount of Kindlin-2 protein in cells and hinders integrin activation. Smurf1 interacts with and promotes Kindlin-2 ubiquitination and degradation. Smurf1 selectively mediates degradation of Kindlin-2 but not Talin, leading to inhibition of \u03b1IIb\u03b23 integrin activation in Chinese hamster ovary cells and \u03b21 integrin activation in fibroblasts. Enhanced activation of \u03b21 integrin was found in Smurf1-knockout mouse embryonic fibroblasts, which correlates with an increase in Kindlin-2 protein levels. Similarly, a reciprocal relationship between Smurf1 and Kindlin-2 protein levels is found in tissues from colon cancer patients, suggesting that Smurf1 mediates Kindlin-2 degradation in vivo. Collectively, we demonstrate that Smurf1 acts as a brake for integrin activation by controlling Kindlin-2 protein levels, a new mechanism that permits precise modulation of integrin-mediated cellular functions.",
+    "authors": [
+     "Xiaofan Wei",
+     "Xiang Wang",
+     "Jun Zhan",
+     "Yuhan Chen",
+     "Weigang Fang",
+     "Lingqiang Zhang",
+     "Hongquan Zhang"
+    ],
+    "journal": "The Journal of cell biology",
+    "issn": "0021-9525",
+    "volumeIssue": "216(5)",
+    "language": "eng",
+    "publicationDate": "2017-04-13",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-04",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 58,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "CHO Cells",
+     "Cells, Cultured",
+     "Cricetulus",
+     "HEK293 Cells",
+     "HeLa Cells",
+     "Humans",
+     "Integrins",
+     "Membrane Proteins",
+     "Neoplasm Proteins",
+     "Proteolysis",
+     "Ubiquitin-Protein Ligases",
+     "Ubiquitination"
+    ],
+    "keywords": [],
+    "substances": [
+     "FERMT3 protein, human",
+     "Integrins",
+     "Membrane Proteins",
+     "Neoplasm Proteins",
+     "SMURF1 protein, human",
+     "Ubiquitin-Protein Ligases"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

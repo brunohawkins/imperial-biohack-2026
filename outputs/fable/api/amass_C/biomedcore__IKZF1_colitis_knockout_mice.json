@@ -1,0 +1,290 @@
+{
+ "core": "biomedcore",
+ "query": "IKZF1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_5TJCe3dQgd1FgxWzP03NkAhjRZX",
+    "pmid": "34354970",
+    "pmcid": "PMC8330404",
+    "doi": "10.3389/fped.2021.705497",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34354970/",
+    "title": "Ikaros-Associated Diseases: From Mice to Humans and Back Again",
+    "abstract": "The normal expression of Ikaros (IKZF1) is important for the proper functioning of both the human and murine immune systems. Whilst our understanding of IKZF1 in the immune system has been greatly enhanced by the study of mice carrying mutations in Ikzf1, analyses of human patients carrying germline IKZF1 mutations have been instrumental in understanding its biological role within the human immune system and its effect on human disease. A myriad of different mutations in IKZF1 have been identified, spanning across the entire gene causing differential clinical outcomes in patients including immunodeficiency, immune dysregulation, and cancer. The majority of mutations in humans leading to IKAROS-associated diseases are single amino acid heterozygous substitutions that affect the overall function of the protein. The majority of mutations studied in mice however, affect the expression of the protein rather than its function. Murine studies would suggest that the complete absence of IKZF1 expression leads to severe and sometimes catastrophic outcomes, yet these extreme phenotypes are not commonly observed in patients carrying IKZF1 heterozygous mutations. It is unknown whether this discrepancy is simply due to differences in zygosity, the role and regulation of IKZF1 in the murine and human immune systems, or simply due to a lack of similar controls across both groups. This review will focus its analysis on the current literature surrounding what is known about germline IKZF1 defects in both the human and the murine immune systems, and whether existing mice models are indeed accurate tools to study the effects of IKZF1-associated diseases.",
+    "authors": [
+     "Brigette Boast",
+     "Cristiane N. Santos",
+     "Hye Sun Kuehn",
+     "Sergio D. Rosenzweig"
+    ],
+    "journal": "Frontiers in pediatrics",
+    "issn": "2296-2360",
+    "volumeIssue": "9",
+    "language": "eng",
+    "publicationDate": "2021-07-16",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "B cell",
+     "T cell",
+     "cytopenia",
+     "hypogammaglobulinemia",
+     "inborn errors of immunity",
+     "infection",
+     "primary immunodeficiency",
+     "transcription factors"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_DY3a5hXGvrzdePyCGYjwV3UNanu",
+    "pmid": "33658297",
+    "pmcid": "PMC7987828",
+    "doi": "10.4049/jimmunol.1901464",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33658297/",
+    "title": "A Point Mutation in IKAROS ZF1 Causes a B Cell Deficiency in Mice",
+    "abstract": "IKZF1 (IKAROS) is essential for normal lymphopoiesis in both humans and mice. Previous Ikzf1 mouse models have demonstrated the dual role for IKZF1 in both B and T cell development and have indicated differential requirements of each zinc finger. Furthermore, mutations in IKZF1 are known to cause common variable immunodeficiency in patients characterized by a loss of B cells and reduced Ab production. Through N-ethyl-N-nitrosourea mutagenesis, we have discovered a novel Ikzf1 mutant mouse with a missense mutation (L132P) in zinc finger 1 (ZF1) located in the DNA binding domain. Unlike other previously reported murine Ikzf1 mutations, this L132P point mutation (Ikzf1L132P ) conserves overall protein expression and has a B cell-specific phenotype with no effect on T cell development, indicating that ZF1 is not required for T cells. Mice have reduced Ab responses to immunization and show a progressive loss of serum Igs compared with wild-type littermates. IKZF1L132P overexpressed in NIH3T3 or HEK293T cells failed to localize to pericentromeric heterochromatin and bind target DNA sequences. Coexpression of wild-type and mutant IKZF1, however, allows for localization to pericentromeric heterochromatin and binding to DNA indicating a haploinsufficient mechanism of action for IKZF1L132P Furthermore, Ikzf1+/L132P mice have late onset defective Ig production, similar to what is observed in common variable immunodeficiency patients. RNA sequencing revealed a total loss of Hsf1 expression in follicular B cells, suggesting a possible functional link for the humoral immune response defects observed in Ikzf1L132P/L132P mice.",
+    "authors": [
+     "Brigette Boast",
+     "Lisa A. Miosge",
+     "Hye Sun Kuehn",
+     "Vicky Cho",
+     "Vicki Athanasopoulos",
+     "Hayley A. McNamara",
+     "Yovina Sontani",
+     "Yan Mei",
+     "Debbie Howard",
+     "Henry J. Sutton",
+     "Sofia A. Omari",
+     "Zhijia Yu",
+     "Mariam Nasreen",
+     "T. Daniel Andrews",
+     "Ian A. Cockburn",
+     "Christopher C. Goodnow",
+     "Sergio D. Rosenzweig",
+     "Anselm Enders"
+    ],
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "issn": "0022-1767",
+    "volumeIssue": "206(7)",
+    "language": "eng",
+    "publicationDate": "2021-03-03",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 3,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Antibody Formation",
+     "B-Lymphocytes",
+     "Common Variable Immunodeficiency",
+     "HEK293 Cells",
+     "Haploinsufficiency",
+     "Heat Shock Transcription Factors",
+     "Humans",
+     "Ikaros Transcription Factor",
+     "Immunoglobulins",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Mutant Strains",
+     "NIH 3T3 Cells",
+     "Point Mutation"
+    ],
+    "keywords": [],
+    "substances": [
+     "Heat Shock Transcription Factors",
+     "Hsf1 protein, mouse",
+     "Immunoglobulins",
+     "Ikaros Transcription Factor"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_K1v2K7aopeFW9sVEBSIefP7KbVb",
+    "pmid": "36702234",
+    "pmcid": null,
+    "doi": "10.1016/j.bbi.2023.01.016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36702234/",
+    "title": "Ikzf1 as a novel regulator of microglial homeostasis in inflammation and neurodegeneration",
+    "abstract": "In the last two decades, microglia have emerged as key contributors to disease progression in many neurological disorders, not only by exerting their classical immunological functions but also as extremely dynamic cells with the ability to modulate synaptic and neural activity. This dynamic behavior, together with their heterogeneous roles and response to diverse perturbations in the brain parenchyma has raised the idea that microglia activation is more diverse than anticipated and that understanding the molecular mechanisms underlying microglial states is essential to unravel their role in health and disease from development to aging. The Ikzf1 (a.k.a. Ikaros) gene plays crucial roles in modulating the function and maturation of circulating monocytes and lymphocytes, but whether it regulates microglial functions and states is unknown. Using genetic tools, here we describe that Ikzf1 is specifically expressed in the adult microglia in brain regions such as cortex and hippocampus. By characterizing the Ikzf1 deficient mice, we observed that these mice displayed spatial learning deficits, impaired hippocampal CA3-CA1 long-term potentiation, and decreased spine density in pyramidal neurons of the CA1, which correlates with an increased expression of synaptic markers within microglia. Additionally, these Ikzf1 deficient microglia exhibited a severe abnormal morphology in the hippocampus, which is accompanied by astrogliosis, an aberrant composition of the inflammasome, and an altered expression of disease-associated microglia molecules. Interestingly, the lack of Ikzf1 induced changes on histone 3 acetylation and methylation levels in the hippocampus. Since the lack of Ikzf1 in mice appears to induce the internalization of synaptic markers within microglia, and severe gliosis we then analyzed hippocampal Ikzf1 levels in several models of neurological disorders. Ikzf1 levels were increased in the hippocampus of these neurological models, as well as in postmortem hippocampal samples from Alzheimer's disease patients. Finally, over-expressing Ikzf1 in cultured microglia made these cells hyporeactive upon treatment with lipopolysaccharide, and less phagocytic compared to control microglia. Altogether, these results suggest that altered Ikzf1 levels in the adult hippocampus are sufficient to induce synaptic plasticity and memory deficits via altering microglial state and function.",
+    "authors": [
+     "Iv\u00e1n Ballasch",
+     "Esther Garc\u00eda-Garc\u00eda",
+     "Cristina Vila",
+     "Anna P\u00e9rez-Gonz\u00e1lez",
+     "Anna Sancho\u2010Balsells",
+     "J. Abu\u00edn Fern\u00e1ndez",
+     "David Soto",
+     "Mar Puigdell\u00edvol",
+     "Xavier Gasull",
+     "Jordi Alberch",
+     "Manuel J. Rodr\u0131\u0301guez",
+     "Josep M. Canals",
+     "Albert Giralt"
+    ],
+    "journal": "Brain, behavior, and immunity",
+    "issn": "0889-1591",
+    "volumeIssue": "109",
+    "language": "eng",
+    "publicationDate": "2023-01-23",
+    "lastUpdateDate": "2026-03-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 31,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Mice",
+     "Animals",
+     "Microglia",
+     "Hippocampus",
+     "Neuronal Plasticity",
+     "Long-Term Potentiation",
+     "Inflammation"
+    ],
+    "keywords": [
+     "Astrogliosis",
+     "Learning",
+     "Long-term potentiation",
+     "Memory",
+     "Synaptic engulfment",
+     "Synaptic plasticity"
+    ],
+    "substances": [],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_WpSUo8VvtemqPQemxIBaznfqvE4",
+    "pmid": "37889983",
+    "pmcid": "PMC11433069",
+    "doi": "10.1126/sciimmunol.abq3109",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37889983/",
+    "title": "Ikaros is a principal regulator of Aire+ mTEC homeostasis, thymic mimetic cell diversity, and central tolerance",
+    "abstract": "Mutations in the gene encoding the zinc-finger transcription factor Ikaros (IKZF1) are found in patients with immunodeficiency, leukemia, and autoimmunity. Although Ikaros has a well-established function in modulating gene expression programs important for hematopoietic development, its role in other cell types is less well defined. Here, we uncover functions for Ikaros in thymic epithelial lineage development in mice and show that Ikzf1 expression in medullary thymic epithelial cells (mTECs) is required for both autoimmune regulator-positive (Aire+) mTEC development and tissue-specific antigen (TSA) gene expression. Accordingly, TEC-specific deletion of Ikzf1 in mice results in a profound decrease in Aire+ mTECs, a global loss of TSA gene expression, and the development of autoimmunity. Moreover, Ikaros shapes thymic mimetic cell diversity, and its deletion results in a marked expansion of thymic tuft cells and muscle-like mTECs and a loss of other Aire-dependent mimetic populations. Single-cell analysis reveals that Ikaros modulates core transcriptional programs in TECs that correlate with the observed cellular changes. Our findings highlight a previously undescribed role for Ikaros in regulating epithelial lineage development and function and suggest that failed thymic central tolerance could contribute to the autoimmunity seen in humans with IKZF1 mutations.",
+    "authors": [
+     "Jun Hyung Sin",
+     "Juliana Sucharov",
+     "Sujit Kashyap",
+     "Yi Wang",
+     "Irina Proekt",
+     "Xian Liu",
+     "Audrey V. Parent",
+     "Alexander R. Gupta",
+     "Philippe Kastner",
+     "Susan Chan",
+     "James M. Gardner",
+     "Vasilis Ntranos",
+     "Corey N. Miller",
+     "Mark S. Anderson",
+     "Hilde Schjerven",
+     "Michael Waterfield"
+    ],
+    "journal": "Science immunology",
+    "issn": "2470-9468",
+    "volumeIssue": "8(88)",
+    "language": "eng",
+    "publicationDate": "2023-10-27",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 10,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Humans",
+     "Mice",
+     "Animals",
+     "Central Tolerance",
+     "Cell Differentiation",
+     "Thymus Gland",
+     "Transcription Factors",
+     "Gene Expression Regulation"
+    ],
+    "keywords": [],
+    "substances": [
+     "Transcription Factors"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

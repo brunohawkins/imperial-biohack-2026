@@ -1,0 +1,147 @@
+{
+ "core": "genecore",
+ "query": "GPR35",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_aRz2BagEf7CUUcLD57JzSSLzY5y",
+    "ensemblGeneId": "ENSG00000178623",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4492",
+    "symbol": "GPR35",
+    "name": "G protein-coupled receptor 35",
+    "synonyms": [
+     "KYNA receptor"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Enables C-X-C chemokine receptor activity. Involved in several processes, including leukocyte chemotaxis; negative regulation of cardiac muscle cell apoptotic process; and response to ischemia. Acts upstream of or within chemokine-mediated signaling pathway. Located in mitochondrial outer membrane and plasma membrane. [provided by Alliance of Genome Resources, Oct 2026]",
+    "location": "2q37.3",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "2859",
+    "hgncId": "HGNC:4492",
+    "uniprotIds": [
+     "Q9HC97"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "262",
+      "name": "G protein-coupled receptors, Class A orphans"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000407714.2",
+     "NM_005301.5"
+    ],
+    "omimId": [
+     "602646"
+    ],
+    "orphanet": "367100",
+    "iuphar": "HGNC:4492",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor",
+      "Family A G protein-coupled receptor",
+      "Small molecule receptor (family A GPCR)",
+      "Carboxylic acid receptor",
+      "Kynurenic acid receptor"
+     ],
+     "leafChemblClassId": 604
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 207,
+      "expected": 198.4,
+      "oe": 1.0433,
+      "oeLower": 0.9317,
+      "oeUpper": 1.1707,
+      "constraintZ": -0.3641
+     },
+     "missense": {
+      "observed": 372,
+      "expected": 422.49,
+      "oe": 0.8805,
+      "oeLower": 0.809,
+      "oeUpper": 0.9594,
+      "constraintZ": 1.0476
+     },
+     "lossOfFunction": {
+      "observed": null,
+      "expected": null,
+      "oe": null,
+      "oeLower": null,
+      "oeUpper": null,
+      "loeuf": null,
+      "pli": null,
+      "loeufDecile": null,
+      "loeufRank": null
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0387,
+     "medianGeneEffect": -0.0306,
+     "minGeneEffect": -0.6982,
+     "topDependencies": [
+      {
+       "cellLineName": "NCI-H1573",
+       "depmapId": "ACH-000916",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.6982,
+       "expression": 4.8185
+      },
+      {
+       "cellLineName": "JVE-187",
+       "depmapId": "ACH-002660",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.6358,
+       "expression": 5.8816
+      },
+      {
+       "cellLineName": "C10",
+       "depmapId": "ACH-001454",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.528,
+       "expression": 0.5064
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

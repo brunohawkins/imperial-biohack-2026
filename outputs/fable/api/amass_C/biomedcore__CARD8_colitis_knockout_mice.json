@@ -1,0 +1,306 @@
+{
+ "core": "biomedcore",
+ "query": "CARD8 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Rj54nRwFczLVoXha0FoiS4C1Dro",
+    "pmid": "28561062",
+    "pmcid": "PMC5460016",
+    "doi": "10.1038/ncomms15384",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28561062/",
+    "title": "Inhibition of gelatinase B/MMP-9 does not attenuate colitis in murine models of inflammatory bowel disease",
+    "abstract": "One third of patients with inflammatory bowel disease (IBD) inadequately respond to anti-TNF treatment and preclinical data suggest that matrix metalloproteinase-9 (MMP-9) is a novel therapeutic target. Here we show that IBD clinical and histopathological parameters found in wild type mice challenged with three different models of colitis, acute and chronic dextran sodium sulphate (DSS), and acute 2,4,6-trinitrobenzenesulfonic acid-induced colitis are not attenuated in MMP-9 knockout mice. We find similar colonic gene expression profiles in wild type and MMP-9 knockout mice in control and acute DSS conditions with the exception of eleven genes involved in antimicrobial response during colitis. Parameters of chronic colitis are similar in wild type and MMP-9 knockout mice. Pharmacological inhibition of MMP-9 with bio-active peptides does not improve DSS colitis. We suggest that MMP-9 upregulation is a consequence rather than a cause of intestinal inflammation and we question whether MMP-9 represents a disease target in IBD.",
+    "authors": [
+     "Magali de Bruyn",
+     "Christine Breynaert",
+     "Ingrid Arijs",
+     "Gert De Hertogh",
+     "Karel Geboes",
+     "Greet Thijs",
+     "Gianluca Matteoli",
+     "Jialiang Hu",
+     "Jo Van Damme",
+     "Bernd Arnold",
+     "Marc Ferrante",
+     "S\u00e9verine Vermeire",
+     "Gert Van Assche",
+     "Ghislain Opdenakker"
+    ],
+    "journal": "Nature communications",
+    "issn": "2041-1723",
+    "volumeIssue": "8",
+    "language": "eng",
+    "publicationDate": "2017-05-31",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 52,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Colon",
+     "Crohn Disease",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Female",
+     "Gastrointestinal Agents",
+     "Humans",
+     "Male",
+     "Matrix Metalloproteinase 9",
+     "Matrix Metalloproteinase Inhibitors",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Treatment Outcome",
+     "Trinitrobenzenesulfonic Acid",
+     "Tumor Necrosis Factor-alpha",
+     "Up-Regulation"
+    ],
+    "keywords": [],
+    "substances": [
+     "Gastrointestinal Agents",
+     "Matrix Metalloproteinase Inhibitors",
+     "Tumor Necrosis Factor-alpha",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate",
+     "Matrix Metalloproteinase 9",
+     "Mmp9 protein, mouse"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_ZAYSjvtSMkAmVZh87U9b2JxwWsA",
+    "pmid": "17484911",
+    "pmcid": null,
+    "doi": "10.1053/j.gastro.2007.03.086",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17484911/",
+    "title": "Combined evidence from three large British Association studies rejects TUCAN/CARD8 as an IBD susceptibility gene",
+    "abstract": "",
+    "authors": [
+     "Sheila Fisher",
+     "Muddassar M. Mirza",
+     "Clive M. Onnie",
+     "Dianne Soars",
+     "Cathryn M. Lewis",
+     "Natalie J. Prescott",
+     "Christopher G. Mathew",
+     "Jeremy Sanderson",
+     "Alastair Forbes",
+     "Catherine E Todhunter",
+     "Peter T. Donaldson",
+     "John Mansfield"
+    ],
+    "journal": "Gastroenterology",
+    "issn": "0016-5085",
+    "volumeIssue": "132(5)",
+    "language": "eng",
+    "publicationDate": "2007-05-01",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Comment",
+     "Letter"
+    ],
+    "isRetracted": false,
+    "citationCount": 31,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "CARD Signaling Adaptor Proteins",
+     "Cohort Studies",
+     "England",
+     "Frameshift Mutation",
+     "Genetic Predisposition to Disease",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Neoplasm Proteins"
+    ],
+    "keywords": [],
+    "substances": [
+     "CARD Signaling Adaptor Proteins",
+     "CARD8 protein, human",
+     "Neoplasm Proteins"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_NbjUv0h5lL45luBMAeQnuBT0wkA",
+    "pmid": "23285227",
+    "pmcid": "PMC3532169",
+    "doi": "10.1371/journal.pone.0052924",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23285227/",
+    "title": "Opposite role of tumor necrosis factor receptors in dextran sulfate sodium-induced colitis in mice",
+    "abstract": "Tumor necrosis factor-\u03b1 (TNF-\u03b1) is a key factor for the pathogenesis of inflammatory bowel diseases (IBD), whose function is known to be mediated by TNF receptor 1 (TNFR1) or 2. However, the precise role of the two receptors in IBD remains poorly understood. Herein, acute colitis was induced by dextran sulfate sodium (DSS) instillation in TNFR1 or 2-/- mice. TNFR1 ablation led to exacerbation of signs of colitis, including more weight loss, increased mortality, colon shortening and oedema, severe intestinal damage, and higher levels of myeloperoxidase compared to wild-type counterparts. While, TNFR2 deficiency had opposite effects. This discrepancy was reflected by alteration of proinflammatory cytokine and chemokine production in the colons. Importantly, TNFR1 ablation rendered enhanced apoptosis of colonic epithelial cells and TNFR2 deficiency conferred pro-apoptotic effects of lamina propria (LP)-immune cells, as shown by the decreased ratio of Bcl-2/Bax and enhanced nuclear factor (NF)-\u03baB activity.",
+    "authors": [
+     "Ke Wang",
+     "Gencheng Han",
+     "Yan Dou",
+     "Yi Wang",
+     "Guijun Liu",
+     "Renxi Wang",
+     "Xiao He",
+     "Xinying Li",
+     "Chunmei Hou",
+     "Beifen Shen",
+     "Renfeng Guo",
+     "Yan Li",
+     "Yanchun Shi",
+     "Guojiang Chen"
+    ],
+    "journal": "PloS one",
+    "issn": "1932-6203",
+    "volumeIssue": "7(12)",
+    "language": "eng",
+    "publicationDate": "2012-12-28",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 36,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Apoptosis",
+     "Cells, Cultured",
+     "Dextran Sulfate",
+     "Inflammatory Bowel Diseases",
+     "Intestinal Mucosa",
+     "Mice",
+     "Mice, Inbred BALB C",
+     "Mice, Knockout",
+     "Receptors, Tumor Necrosis Factor, Type I",
+     "Receptors, Tumor Necrosis Factor, Type II",
+     "Survival Analysis",
+     "Tumor Necrosis Factor-alpha",
+     "Weight Loss"
+    ],
+    "keywords": [],
+    "substances": [
+     "Receptors, Tumor Necrosis Factor, Type I",
+     "Receptors, Tumor Necrosis Factor, Type II",
+     "Tumor Necrosis Factor-alpha",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

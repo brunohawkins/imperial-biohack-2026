@@ -1,0 +1,583 @@
+{
+ "core": "drugcore",
+ "query": "MUC1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_KpZ690wdEiulbsfki2tk7JzinYm",
+    "chemblId": "CHEMBL2108341",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108341",
+    "name": "SONTUZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "AS-1402",
+     "HUHMFG-1",
+     "Sontuzumab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "OTHER",
+      "mechanismOfAction": "Mucin-1 other",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_LyF75j9UpoGoxAqQ3dnVeli9Hxd",
+    "chemblId": "CHEMBL2109637",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109637",
+    "name": "HUHMFG1",
+    "description": "Unknown drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "AS1402",
+     "HUHMFG1",
+     "Huhmfg1",
+     "Humanized human milk fat globule-1 monoclonal antibody",
+     "Humanized igg1 monoclonal antibody hmfg-1",
+     "Moab huhmfg1",
+     "R1550"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "OTHER",
+      "mechanismOfAction": "Mucin-1 other",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_NnwoKqWS7dQ2V3CzdbG8Tww5SoU",
+    "chemblId": "CHEMBL4297560",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297560",
+    "name": "GATIPOTUZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2 (across all indications), with 7 investigational indications.",
+    "synonyms": [
+     "Gatipotuzumab",
+     "pankomab-gex"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Mucin-1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_WqX6PQZGJznZI3MTlwCBonLf7uR",
+    "chemblId": "CHEMBL2109364",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109364",
+    "name": "AR-20.5",
+    "description": "Unknown drug with a maximum clinical stage of Phase 1 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "AR-20.5"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE1/PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "OTHER",
+      "mechanismOfAction": "Mucin-1 other",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Bnn6renAiINHNvbgnJV93skhmjy",
+    "chemblId": "CHEMBL2109360",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109360",
+    "name": "AS-1403",
+    "description": "Unknown drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+    "synonyms": [
+     "AS-1403"
+    ],
+    "tradeNames": [
+     "Therafab"
+    ],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE1",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Mucin-1 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_UuL8gffrY49KM8f4XIM0O8HSnn1",
+    "chemblId": "CHEMBL2109361",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109361",
+    "name": "PEMTUMOMAB",
+    "description": "Antibody drug.",
+    "synonyms": [
+     "Pemtumomab",
+     "RG-1549"
+    ],
+    "tradeNames": [
+     "Theragyn"
+    ],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "UNKNOWN",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Mucin-1 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_5bViULYoznpKWU40vnuNCLo67qb",
+    "chemblId": "CHEMBL2108592",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108592",
+    "name": "EPITUMOMAB CITUXETAN",
+    "description": "Antibody drug.",
+    "synonyms": [
+     "Epitumomab cituxetan",
+     "Hmfg 1"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "UNKNOWN",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Mucin-1 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_QnM8mF6dv8cw2oL7HFdC72g1aYq",
+    "chemblId": "CHEMBL2108151",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108151",
+    "name": "NACOLOMAB TAFENATOX",
+    "description": "Antibody drug conjugate drug with a maximum clinical stage of Unknown, with 1 investigational indication.",
+    "synonyms": [
+     "Nacolomab tafenatox"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY_DRUG_CONJUGATE",
+    "maxClinicalStage": "UNKNOWN",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Mucin-1 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_KfPFNhnQeqEqicLPs3LRT4Vkgu0",
+    "chemblId": "CHEMBL2108403",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108403",
+    "name": "EPITUMOMAB",
+    "description": "Antibody drug.",
+    "synonyms": [
+     "Epitumomab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "UNKNOWN",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Mucin-1 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_aQSbsrZVSxELJHra4ISF6GlG4GE",
+    "chemblId": "CHEMBL2109365",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109365",
+    "name": "HUPAM4",
+    "description": "Unknown drug.",
+    "synonyms": [
+     "HUPAM4"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "UNKNOWN",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Mucin-1 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000185499",
+        "symbol": "MUC1",
+        "name": "mucin 1, cell surface associated",
+        "synonyms": [
+         "CD227",
+         "PEM",
+         "ADMCKD",
+         "ADMCKD1",
+         "MCKD",
+         "MCD",
+         "KL-6",
+         "EMA",
+         "Ca15-3",
+         "PUM",
+         "MCKD1",
+         "MUC-1",
+         "CA 15-3",
+         "MUC1-NT",
+         "MUC1-alpha",
+         "MUC1-beta",
+         "ADTKD2",
+         "H23AG",
+         "MAM6",
+         "MUC-1/SEC",
+         "MUC-1/X",
+         "MUC1/ZD",
+         "PEMT"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

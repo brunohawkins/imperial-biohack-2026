@@ -1,0 +1,249 @@
+{
+ "core": "genecore",
+ "query": "CDKAL1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_ObnOScFn5FhWdSV6qa2u8oEy5f1",
+    "ensemblGeneId": "ENSG00000145996",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21050",
+    "symbol": "CDKAL1",
+    "name": "CDKAL1 threonylcarbamoyladenosine tRNA methylthiotransferase",
+    "synonyms": [
+     "FLJ20342"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the methylthiotransferase family. The function of this gene is not known. Genome-wide association studies have linked single nucleotide polymorphisms in an intron of this gene with susceptibilty to type 2 diabetes. [provided by RefSeq, May 2010]",
+    "location": "6p22.3",
+    "chromosome": "6",
+    "strand": "+",
+    "entrezGeneId": "54901",
+    "hgncId": "HGNC:21050",
+    "uniprotIds": [
+     "Q5VV42"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2036",
+      "name": "Radical S-adenosylmethionine domain containing"
+     },
+     {
+      "id": "3371",
+      "name": "DNA/RNA methyltransferases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000274695.8",
+     "NM_017774.3"
+    ],
+    "omimId": [
+     "611259"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Transferase"
+     ],
+     "leafChemblClassId": 643
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 234,
+      "expected": 244.28,
+      "oe": 0.9579,
+      "oeLower": 0.8612,
+      "oeUpper": 1.0675,
+      "constraintZ": 0.3925
+     },
+     "missense": {
+      "observed": 606,
+      "expected": 696.67,
+      "oe": 0.8699,
+      "oeLower": 0.814,
+      "oeUpper": 0.9303,
+      "constraintZ": 1.465
+     },
+     "lossOfFunction": {
+      "observed": 32,
+      "expected": 68.203,
+      "oe": 0.4692,
+      "oeLower": 0.3541,
+      "oeUpper": 0.6302,
+      "loeuf": 0.6302,
+      "pli": 0.0028,
+      "loeufDecile": 2,
+      "loeufRank": 5002
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 8,
+     "meanGeneEffect": -0.0736,
+     "medianGeneEffect": -0.0664,
+     "minGeneEffect": -0.9195,
+     "topDependencies": [
+      {
+       "cellLineName": "5637",
+       "depmapId": "ACH-000905",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.9195,
+       "expression": 6.5281
+      },
+      {
+       "cellLineName": "D425",
+       "depmapId": "ACH-001053",
+       "tissue": "other",
+       "disease": "Embryonal Tumor",
+       "geneEffect": -0.7281,
+       "expression": 5.4061
+      },
+      {
+       "cellLineName": "U-BLC1",
+       "depmapId": "ACH-000741",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.7092,
+       "expression": 6.1432
+      },
+      {
+       "cellLineName": "JMSU-1",
+       "depmapId": "ACH-000753",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.5815,
+       "expression": 5.9708
+      },
+      {
+       "cellLineName": "NZOV9",
+       "depmapId": "ACH-001991",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5644,
+       "expression": 3.1955
+      },
+      {
+       "cellLineName": "KYAE-1",
+       "depmapId": "ACH-001544",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5269,
+       "expression": null
+      },
+      {
+       "cellLineName": "UM-UC-13",
+       "depmapId": "ACH-001407",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.5188,
+       "expression": 5.6067
+      },
+      {
+       "cellLineName": "TC-32",
+       "depmapId": "ACH-001205",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.5126,
+       "expression": 3.3014
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Pha1nNEdzBnySAOJRzO5Gr16iRp",
+    "ensemblGeneId": "ENSG00000287404",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:59372",
+    "symbol": "CDKAL1-AS3",
+    "name": "CDKAL1 antisense RNA 3",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "6p22.3",
+    "chromosome": "6",
+    "strand": "-",
+    "entrezGeneId": "107986578",
+    "hgncId": "HGNC:59372",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-10-09",
+    "createDate": "2026-10-09"
+   },
+   {
+    "amassId": "AMGC_8bsjvg4hMv4lGkjRqekVWQu9QSS",
+    "ensemblGeneId": "ENSG00000233848",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40951",
+    "symbol": "CDKAL1-AS1",
+    "name": "CDKAL1 antisense RNA 1",
+    "synonyms": [],
+    "geneType": null,
+    "summary": null,
+    "location": "6p22.3",
+    "chromosome": "6",
+    "strand": "-",
+    "entrezGeneId": null,
+    "hgncId": "HGNC:40951",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-10-09",
+    "createDate": "2026-10-09"
+   }
+  ]
+ }
+}

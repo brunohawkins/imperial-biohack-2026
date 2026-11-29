@@ -1,0 +1,109 @@
+candidate	hits_of_first_submission	shared_with_crohn_overall	error	in_window
+OT crohn / harmonic sum, no literature	48	94	0	True
+OT blend / min overall, Crohn + IBD	49	100	1	True
+OT crohn / harmonic sum, equal datatype weights	49	89	1	True
+OT crohn / overall	49	100	1	True
+OT crohn / overall, no HLA genes	49	100	1	True
+OT crohn / overall, protein-coding only	49	100	1	True
+OT ibd / overall, genes with genetic evidence	49	55	1	True
+OT live crohn (direct) / overall	49	99	1	True
+OT live crohn (indirect) / overall	49	100	1	True
+OT crohn / overall, small-molecule or antibody tractable	50	75	2	True
+OT crohn / overall, small-molecule tractable	46	55	2	True
+OT ibd / harmonic sum, no literature	50	52	2	True
+OT ibd / overall, antibody tractable	50	54	2	True
+OT ibd / overall, clinical-stage tractable	46	38	2	True
+OT crohn / overall, antibody tractable	45	60	3	False
+OT ibd / overall, small-molecule tractable	51	54	3	False
+OT uc / overall, small-molecule tractable	45	36	3	False
+OT ibd / genetic_association	44	57	4	False
+OT live ibd (indirect) / datatype:genetic_association	44	57	4	False
+OT uc / overall, antibody tractable	44	35	4	False
+OT blend / min overall, Crohn + IBD + UC	53	60	5	False
+OT blend / min overall, Crohn + UC	53	60	5	False
+OT ibd / harmonic sum, equal datatype weights	43	39	5	False
+OT live ibd (indirect) / datasource:gwas_credible_sets	43	62	5	False
+OT uc / harmonic sum, equal datatype weights	43	35	5	False
+OT uc / harmonic sum, no literature	53	43	5	False
+OT crohn / overall, clinical-stage tractable	42	38	6	False
+OT blend / mean overall, Crohn + IBD	55	89	7	False
+OT blend / mean overall, Crohn + UC	55	70	7	False
+OT live uc (direct) / overall	55	44	7	False
+OT live uc (indirect) / overall	55	44	7	False
+OT uc / overall	55	44	7	False
+OT uc / overall, clinical-stage tractable	41	29	7	False
+OT uc / overall, no HLA genes	55	44	7	False
+OT uc / overall, protein-coding only	55	44	7	False
+OT uc / overall, small-molecule or antibody tractable	55	42	7	False
+OT blend / max overall, Crohn + UC	56	82	8	False
+OT ibd / clinical	40	23	8	False
+OT ibd / overall, small-molecule or antibody tractable	56	57	8	False
+OT live ibd (direct) / overall	40	44	8	False
+OT live ibd (indirect) / datasource:clinical_precedence	40	23	8	False
+OT live ibd (indirect) / datatype:clinical	40	23	8	False
+OT uc / overall, genes with genetic evidence	39	37	9	False
+OT crohn / overall, genes with genetic evidence	38	83	10	False
+OT crohn / clinical	37	23	11	False
+OT crohn / genetic_association	37	81	11	False
+OT live crohn (direct) / datasource:clinical_precedence	37	23	11	False
+OT live crohn (direct) / datasource:gwas_credible_sets	37	80	11	False
+OT live crohn (direct) / datatype:clinical	37	23	11	False
+OT live crohn (direct) / datatype:genetic_association	37	81	11	False
+OT live crohn (indirect) / datasource:clinical_precedence	37	23	11	False
+OT live crohn (indirect) / datasource:gwas_credible_sets	37	80	11	False
+OT live crohn (indirect) / datatype:clinical	37	23	11	False
+OT live crohn (indirect) / datatype:genetic_association	37	81	11	False
+OT live uc (direct) / datasource:gwas_credible_sets	37	37	11	False
+OT live uc (direct) / datatype:genetic_association	37	37	11	False
+OT live uc (indirect) / datasource:gwas_credible_sets	37	37	11	False
+OT live uc (indirect) / datatype:genetic_association	37	37	11	False
+OT uc / genetic_association	37	37	11	False
+OT blend / mean overall, Crohn + IBD + UC	60	72	12	False
+OT blend / max overall, Crohn + IBD	61	65	13	False
+OT blend / max overall, Crohn + IBD + UC	61	65	13	False
+OT ibd / overall	61	65	13	False
+OT ibd / overall, no HLA genes	61	65	13	False
+OT ibd / overall, protein-coding only	61	65	13	False
+OT live ibd (direct) / datasource:gwas_credible_sets	35	41	13	False
+OT live ibd (direct) / datatype:genetic_association	35	41	13	False
+OT live ibd (indirect) / overall	61	65	13	False
+OT live uc (direct) / datasource:clinical_precedence	32	19	16	False
+OT live uc (direct) / datatype:clinical	32	19	16	False
+OT live uc (indirect) / datasource:clinical_precedence	32	19	16	False
+OT live uc (indirect) / datatype:clinical	32	19	16	False
+OT uc / clinical	32	19	16	False
+OT live ibd (indirect) / datasource:expression_atlas	21	14	27	False
+OT live ibd (indirect) / datatype:rna_expression	21	14	27	False
+OT crohn / literature	18	12	30	False
+OT live crohn (direct) / datasource:europepmc	18	13	30	False
+OT live crohn (direct) / datatype:literature	18	13	30	False
+OT live crohn (indirect) / datasource:europepmc	18	12	30	False
+OT live crohn (indirect) / datatype:literature	18	12	30	False
+DISEASES textmining / Inflammatory bowel disease	17	13	31	False
+OT ibd / literature	16	15	32	False
+OT live ibd (direct) / datasource:europepmc	16	15	32	False
+OT live ibd (direct) / datatype:literature	16	15	32	False
+OT live ibd (indirect) / datasource:europepmc	16	15	32	False
+OT live ibd (indirect) / datatype:literature	16	15	32	False
+DISEASES textmining / Crohn's disease	15	10	33	False
+OT live ibd (direct) / datasource:expression_atlas	15	7	33	False
+OT live ibd (direct) / datatype:rna_expression	15	7	33	False
+OT live uc (direct) / datasource:europepmc	15	11	33	False
+OT live uc (direct) / datatype:literature	15	11	33	False
+OT live uc (indirect) / datasource:europepmc	15	11	33	False
+OT live uc (indirect) / datatype:literature	15	11	33	False
+OT uc / literature	15	11	33	False
+OT live ibd (indirect) / datasource:impc	14	12	34	False
+OT live ibd (indirect) / datatype:animal_model	14	12	34	False
+OT live uc (direct) / datasource:expression_atlas	13	5	35	False
+OT live uc (direct) / datatype:rna_expression	13	5	35	False
+OT live uc (indirect) / datasource:expression_atlas	13	5	35	False
+OT live uc (indirect) / datatype:rna_expression	13	5	35	False
+OT ibd / animal_model	10	10	38	False
+OT crohn / rna_expression	7	1	41	False
+OT live crohn (direct) / datasource:expression_atlas	7	1	41	False
+OT live crohn (direct) / datatype:rna_expression	7	1	41	False
+OT live crohn (indirect) / datasource:expression_atlas	7	1	41	False
+OT live crohn (indirect) / datatype:rna_expression	7	1	41	False
+OT ibd / rna_expression	5	2	43	False
+OT uc / rna_expression	5	0	43	False

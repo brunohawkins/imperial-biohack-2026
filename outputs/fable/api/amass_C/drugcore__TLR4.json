@@ -1,0 +1,156 @@
+{
+ "core": "drugcore",
+ "query": "TLR4",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_2V0WI83jKd9voGbLs5qr2BQfZXt",
+    "chemblId": "CHEMBL225157",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL225157",
+    "name": "RESATORVID",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 4 investigational indications.",
+    "synonyms": [
+     "Cli-095",
+     "Resatorvid",
+     "Tak-242"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "LEEIJTHMHDMWLJ-CQSZACIVSA-N",
+    "canonicalSmiles": "CCOC(=O)C1=CCCC[C@H]1S(=O)(=O)Nc1ccc(F)cc1Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Toll-like receptor 4 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000136869",
+        "symbol": "TLR4",
+        "name": "toll like receptor 4",
+        "synonyms": [
+         "hToll",
+         "CD284",
+         "TLR-4",
+         "ARMD10",
+         "TOLL"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_417CFCZC2p4Du9nC24YM81oNQsh",
+    "chemblId": "CHEMBL3301672",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301672",
+    "name": "ERITORAN TETRASODIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3, with 1 investigational indication.",
+    "synonyms": [
+     "B-1287",
+     "B1287",
+     "E-5564",
+     "E5564",
+     "Eritoran sodium",
+     "Eritoran tetrasodium",
+     "Eritoran tetrasodium salt"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "FEMINZOAAWPBPP-RHMAUSBNSA-J",
+    "canonicalSmiles": "CCCCCC/C=C\\CCCCCCCCCC(=O)N[C@H]1[C@H](OC[C@H]2O[C@H](OP(=O)([O-])[O-])[C@H](NC(=O)CC(=O)CCCCCCCCCCC)[C@@H](OCCCCCCCCCC)[C@@H]2O)O[C@H](COC)[C@@H](OP(=O)([O-])[O-])[C@@H]1OCC[C@@H](CCCCCCC)OC.[Na+].[Na+].[Na+].[Na+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Toll-like receptor 4/MD-2 antagonist",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000136869",
+        "symbol": "TLR4",
+        "name": "toll like receptor 4",
+        "synonyms": [
+         "hToll",
+         "CD284",
+         "TLR-4",
+         "ARMD10",
+         "TOLL"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000154589",
+        "symbol": "LY96",
+        "name": "lymphocyte antigen 96",
+        "synonyms": [
+         "MD-2",
+         "Ly-96",
+         "ESOP1",
+         "MD2",
+         "ESOP-1",
+         "ly-96"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_3iBbx0FTUWhwYYrXQLTiL6diK63",
+    "chemblId": "CHEMBL501259",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL501259",
+    "name": "ERITORAN",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 4 investigational indications.",
+    "synonyms": [
+     "Eritoran"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "BPSMYQFMCXXNPC-MFCPCZTFSA-N",
+    "canonicalSmiles": "CCCCCC/C=C\\CCCCCCCCCC(=O)N[C@H]1[C@H](OC[C@H]2O[C@H](OP(=O)(O)O)[C@H](NC(=O)CC(=O)CCCCCCCCCCC)[C@@H](OCCCCCCCCCC)[C@@H]2O)O[C@H](COC)[C@@H](OP(=O)(O)O)[C@@H]1OCC[C@@H](CCCCCCC)OC",
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Toll-like receptor 4/MD-2 antagonist",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000136869",
+        "symbol": "TLR4",
+        "name": "toll like receptor 4",
+        "synonyms": [
+         "hToll",
+         "CD284",
+         "TLR-4",
+         "ARMD10",
+         "TOLL"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000154589",
+        "symbol": "LY96",
+        "name": "lymphocyte antigen 96",
+        "synonyms": [
+         "MD-2",
+         "Ly-96",
+         "ESOP1",
+         "MD2",
+         "ESOP-1",
+         "ly-96"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

@@ -1,0 +1,942 @@
+{
+ "core": "trialcore",
+ "query": "tocilizumab inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_HPnClhWTMxrmBBkeuC29Y5cWKZ",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000028089",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "briefTitle": "Prospective cohort study of medication for inflammatory bowel disease",
+    "officialTitle": "Prospective cohort study of medication for inflammatory bowel disease - Prospective cohort study of medication for inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 600,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The rate of clinical efficacy at 8 weeks after initiation of treatment"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_XCT8VQnqqD0qUPNGmLHFXbYeHBv",
+    "nctId": null,
+    "registryId": "NL-OMON44555",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "url": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "briefTitle": "Immunological profiles in Inflammatory Bowel Disease",
+    "officialTitle": "Immunological profiles in Inflammatory Bowel Disease - Immunological profiles in IBD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-11-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rijnstate Ziekenhuis",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rijnstate Ziekenhuis",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_T19klSXzr6tNiFvKo0qrkKRfHSB",
+      "name": "Rijnstate Hospital",
+      "rorId": "0561z8p38",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "IBD",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn's Disease",
+     "Gutmucosa",
+     "Immunology",
+     "Ulcerative Colitis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62103.091.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The description of the different mucosal T-cell and serological biomarker immunological profiles at baseline and follow up in newly diagnosed IBD patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The correlation between these different immunologic profiles and clinical indicators of disease activity, disease course and response to the received therapy. To assess clinical disease activity in case of Crohn*s disease (CD) the Harvey-Bradshaw severity Index and in case of Ulcerative Colitis (UC) the simple clinical activity index will be used. To assess endoscopic activity in case of CD the simple endoscopic score Crohn*s disease (SES-CD) and in case of UC the MAYO score will be used."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_7I8dxxbCgZJ7NRGnBSdFBdE8XSx",
+    "nctId": null,
+    "registryId": "ACTRN12613001292763",
+    "sourceRegistry": "anzctr",
+    "sourceUrl": "https://anzctr.org.au/ACTRN12613001292763.aspx",
+    "url": "https://anzctr.org.au/ACTRN12613001292763.aspx",
+    "briefTitle": "Predicting response to biologics in inflammatory bowel disease",
+    "officialTitle": "Predicting response to biologics in inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2013-10-01",
+    "primaryCompletionDate": null,
+    "completionDate": "2014-12-16",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 160,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Otago Christchurch",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Otago Christchurch",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Pk7yPhfbWB3u2BS5Jxj4SGt3O9L",
+      "name": "University of Otago",
+      "rorId": "01jmxt844",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease",
+     "Oral and Gastrointestinal - Inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "This is an observational study. Patients receiving biologic therapy for treatment of inflammatory bowel disease will be recruited. Disease activity will be recorded prior to therapy and during therapy. Blood samples will be collected just prior to a dose to measure concentrations of biologic drug and anti-drug antibodies, and both will be correlated with disease activity. This includes CDAI, HBI and SCCAI. Patients will be seen for blood samples and to record disease activity on between 1 or 3 occasions after starting therapy, after at least 12 weeks of therapy, when they are failing therapy and again if they change to a second biologic drug, after at least 12 weeks."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NZ"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Nil"
+    ],
+    "primaryOutcomeMeasures": [
+     "Response to biologic as determined by disease activity index is correlated with biologic trough concentration.[ During treatment, at least 12 weeks after commencing treatment, compared to baseline.]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Response to biologic as determined by disease activity index, correlated with anti-drug antibody concentration[ At least 12 weeks after commencing treatment, compared to baseline]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_G2CoI1GskuDGrV6KYGGlMCZ5J8I",
+    "nctId": null,
+    "registryId": "ChiCTR2500110099",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=289988",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=289988",
+    "briefTitle": "Shanghai Clinical Cohort \u2013 Inflammatory Bowel Disease (Demonstration)",
+    "officialTitle": "Shanghai Clinical Cohort \u2013 Inflammatory Bowel Disease (Demonstration)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2025-09-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 700,
+    "enrollmentType": null,
+    "sponsorName": "Shanghai Jiaotong University School of Medicine, Renjl Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shanghai Jiaotong University School of Medicine, Renjl Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5DtAEg2DNhBgKjZ8vA2mV3K6Kcq",
+      "name": "Shanghai Jiao Tong University",
+      "rorId": "0220qvk04",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "HBI score",
+     "SCCDAI score"
+    ],
+    "secondaryOutcomeMeasures": [
+     "IBDQ",
+     "MAYO score",
+     "SES-CD score"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_TvLY6vJqFTI0camIfnKMtf89qP6",
+    "nctId": "NCT00642460",
+    "registryId": "NCT00642460",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00642460",
+    "url": "https://clinicaltrials.gov/study/NCT00642460",
+    "briefTitle": "A Study of RoActemra/Actemra (Tocilizumab) in Patients With Active Systemic Juvenile Idiopathic Arthritis (JIA)",
+    "officialTitle": "A Randomized, Placebo-controlled Study to Evaluate the Effect of Tocilizumab on Disease Response in Patients With Active Systemic Juvenile Idiopathic Arthritis (JIA), With an Open-label Extension to Examine the Long Term Use of Tocilizumab",
+    "briefSummary": "This study will evaluate the efficacy and safety of RoActemra/Actemra (tocilizumab) in patients with active systemic juvenile idiopathic arthritis (sJIA) who have an inadequate clinical response to NSAIDs and corticosteroids. In Part I of the study patients will be randomized 2:1 to receive iv infusions of RoActemra/Actemra (8mg/kg iv for patients \\>=30kg, or 12mg/kg for patients \\<30kg) or placebo, every 2 weeks. Stable NSAIDs and methotrexate will be continued throughout. After 12 weeks of double-blind treatment, all patients will have the option to enter Part II of the study to receive open-label treatment with RoActemra/Actemra for a further 92 weeks, followed by a 3-year continuation of the study in Part III in which, for patients who meet specific criteria, an optional alternative dosing schedule decreasing the study drug administration frequency will be introduced. Anticipated time on study treatment is up to 5 years.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-05-31",
+    "primaryCompletionDate": "2009-09-30",
+    "completionDate": "2014-08-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 112,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Juvenile Idiopathic Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Juvenile"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "tocilizumab [RoActemra/Actemra]",
+     "Non-steroidal anti-inflammatory drugs (NSAIDs)",
+     "methotrexate",
+     "Placebo",
+     "corticosteroids"
+    ],
+    "interventionMeshTerms": [
+     "Adrenal Cortex Hormones",
+     "Anti-Inflammatory Agents, Non-Steroidal",
+     "Methotrexate",
+     "tocilizumab"
+    ],
+    "facilityCountries": [
+     "GR",
+     "US",
+     "ES",
+     "DE",
+     "AR",
+     "DK",
+     "IT",
+     "BE",
+     "SE",
+     "CA",
+     "PL",
+     "GB",
+     "MX",
+     "NO",
+     "AU",
+     "SK",
+     "BR",
+     "CZ",
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "WA18221",
+    "secondaryIds": [
+     "2007-000872-18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Part I: Percentage of Participants With \u226530% Improvement in Juvenile Idiopathic Arthritis (JIA) American College of Rheumatology (ACR) Core Set and Absence of Fever",
+     "Part II: Percentage of Participants With Decreases in Oral Corticosteroid Dose at Week 104"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Part I: Change From Baseline in the Pain Visual Analog Scale (VAS) at Week 12",
+     "Part I: Percentage Change From Baseline in JIA Core Set ACR Score Component: Childhood Health Assessment Questionnaire Disability Index (CHAQ-DI)",
+     "Part I: Percentage Change From Baseline in JIA Core Set ACR Score Component: Erythrocyte Sedimentation Rate",
+     "Part I: Percentage Change From Baseline in JIA Core Set ACR Score Component: Maximum Number of Joints With Active Arthritis",
+     "Part I: Percentage Change From Baseline in JIA Core Set ACR Score Component: Number of Joints With Limitation of Movement",
+     "Part I: Percentage Change From Baseline in JIA Core Set ACR Score Component: Parent/Patient Global Assessment of Overall Well-being",
+     "Part I: Percentage Change From Baseline in JIA Core Set ACR Score Component: Physician's Global Assessment of Disease Activity",
+     "Part I: Percentage of Participants With Changes in Laboratory Indicators: High-sensitivity C-Reactive Protein(hsCRP), Hemoglobin (Hb), Platelets and Leukocytes From Abnormal at Baseline to Normal at Week 12",
+     "Part I: Percentage of Participants With Concomitant Corticosteroid Reduction",
+     "Part I: Percentage of Participants With Fever Due to Systemic Juvenile Idiopathic Arthritis (sJIA) at Baseline Who Are Free of Fever at Week 12",
+     "Part I: Percentage of Participants With JIA Core Set ACR 30/50/70/90 Response at Week 12",
+     "Part I: Percentage of Patients With Anemia at Baseline With a \u226510 g/L Increase in Hemoglobin at Week 6 and Week 12",
+     "Part I: Percentage of Patients With Minimally Important Improvement in CHAQ-DI Score at Week 12",
+     "Part I: Percentage of Patients With Rash at Baseline Who Are Free From Rash at Week 12",
+     "Part II: Childhood Health Assessment Questionnaire-Disability Index (CHAQ-DI) Score at Week 104",
+     "Part II: Number of Active Joints at Week 104",
+     "Part II: Percentage of Participants With Inactive Disease at Week 104",
+     "Part II: Percentage of Participants With JIA ACR70 and JIA ACR90 Responses Week 104",
+     "Part II: Percentage of Participants With Oral Corticosteroid Cessation at Week 104",
+     "Part II: Percentage of Participants With no Active Joints at Week 104",
+     "Part II: Rate of Serious Adverse Events (SAEs), Serious Infection Adverse Events (AEs), Related SAEs, Macrophage Activation Syndrome, AEs Leading to Withdrawal and Deaths Per 100 Patient Years to Week 104",
+     "Part III: Doses of Oral Corticosteroids",
+     "Part III: Percentage of Participants Who Developed Anti-TCZ Antibodies Associated With The Occurrence of Drug Hypersensitivity Reactions.",
+     "Part III: Percentage of Participants Who Developed Antibodies To Tocilizumab During Weeks 104 to 260",
+     "Part III: Percentage of Participants Who Maintain JIA ACR30, JIA ACR50, JIA ACR70, JIA ACR90 Response for 6 Months Previous to the Specified Week",
+     "Part III: Percentage of Participants With Inactive Disease",
+     "Part III: Percentage of Participants With a >=20/50/75/90% Decrease From Baseline in Oral Corticosteroid Dose at Visits",
+     "Part III: Percentage of Participants With at Least 30%, 50%, 70%, and 90% Improvement in JIA Core Set According to ACR",
+     "Part III: Percentage of Participants in Clinical Remission Off All Arthritis Medications Except Tocilizumab for 6 Months Prior to Specified Visits",
+     "Part III: Percentage of Participants in Clinical Remission",
+     "Part III: Percentage of Participants on Corticosteroids at Baseline Able to Discontinue Corticosteroids by Weeks 104,116, 128, 140, 152, 164, 176, 188, 200, 212, 224, 236, 248, and 260",
+     "Part III: Percentage of Participants on Corticosteroids at Baseline in Clinical Remission Off All Oral Corticosteroids for 6 Months Prior to Specified Visits",
+     "Part III: Percentage of Participants on Methotrexate At Baseline in Clinical Remission Off Corticosteroids and Methotrexate for 6 Months Prior to Specified Visits"
+    ],
+    "minAgeYears": 2,
+    "maxAgeYears": 17,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2011-10-26",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "1",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_3pTCrMfCfMNc19N54u0WtwmBmSD",
+    "nctId": null,
+    "registryId": "DRKS00032771",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00032771",
+    "url": "http://drks.de/search/en/trial/DRKS00032771",
+    "briefTitle": "A cross-sectional study in patients with inflammatory bowel disease (IBD) and healthy controls to analyze the relationship between dietary behavior and the intestinal microbiome-metabolome axis",
+    "officialTitle": "A cross-sectional study in patients with inflammatory bowel disease (IBD) and healthy controls to analyze the relationship between dietary behavior and the intestinal microbiome-metabolome axis - NOURISHED",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-10-04",
+    "primaryCompletionDate": null,
+    "completionDate": "2024-12-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 350,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Medizinische Hochschule Hannover",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Medizinische Hochschule Hannover",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_Vj4jIYBuKaHIVKwZNOjsp6hJ6gk",
+      "name": "Medizinische Hochschule Hannover",
+      "rorId": "00f2yqf98",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Patients with inflammatory bowel disease (IBD)",
+     "Healthy controls"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "10847_BO_S_2023"
+    ],
+    "primaryOutcomeMeasures": [
+     "Characterization of nutritional behavior, intestinal microbiome, and metabolite profiles of IBD patients and healthy controls."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Characterization of nutritional behavior and the intestinal microbiome Composition and metabolite profiles of IBD patients in remission and in moderately high activity of their disease. Analysis and characterization of individual quality of life, Nutrition-related quality of life and fatigue symptoms in IBD patients in correlation with nutritional behavior, the intestinal microbiome composition and the metabolome."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_SMJ99kkNt46Xls5nTyhnSnkshwm",
+    "nctId": null,
+    "registryId": "ChiCTR2100052542",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=135540",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=135540",
+    "briefTitle": "Establishment and validation of predictive ability model of biological agent treatment response in patients with inflammatory bowel disease",
+    "officialTitle": "Establishment and validation of predictive ability model of biological agent treatment response in patients with inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": null,
+    "startDate": "2021-11-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 80,
+    "enrollmentType": null,
+    "sponsorName": "Qilu Hospital of Shandong University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Qilu Hospital of Shandong University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_QST4NGwjTUEbIE7tSbK32dQzFVD",
+      "name": "Qilu Hospital of Shandong University",
+      "rorId": "056ef9489",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Clinical outcomes",
+     "Predictive model of biological agent treatment response in patients with inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Expression level of candidate genes",
+     "Accuracy, specificity, sensitivity"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_OI7FTcEQdvhNqKnjlKnI0LZFJ1P",
+    "nctId": "NCT03241992",
+    "registryId": "NCT03241992",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03241992",
+    "url": "https://clinicaltrials.gov/study/NCT03241992",
+    "briefTitle": "MyChart in Patients With Inflammatory Bowel Disease.",
+    "officialTitle": "Utility of MyChart for Improving Quality of Life and Patient Satisfaction in Patients With Inflammatory Bowel Disease.",
+    "briefSummary": "This study will be the first to assess the use of an electronic health records patient portal for patients with Inflammatory Bowel Disease. Patients with Inflammatory Bowel Disease (IBD), have reduced quality of life, high rates of depression and anxiety, do not receive routine preventative health maintenance (such as vaccines) at the same rate as the general public, and have low adherence to medications. The investigators are seeking to understand whether an electronic health record patient portal (EPIC's MyChart), can be utilized to improve quality of life in this patient population.",
+    "acronym": "MyIBD",
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-11-15",
+    "primaryCompletionDate": "2019-01-20",
+    "completionDate": "2019-01-20",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 128,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Boston Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Boston Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_fVsacwQbh4iZdaBqWMnpoiFczT",
+      "name": "Boston Medical Center",
+      "rorId": "010b9wj87",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "BEHAVIORAL"
+    ],
+    "interventionNames": [
+     "MyChart Disease Specific"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Electronic Health Record",
+     "IBD",
+     "Inflammatory Bowel Disease",
+     "Patient Portal",
+     "Quality of Life"
+    ],
+    "orgStudyId": "H-35695",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Quality of life based on the SIBDQ"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Influenza vaccine uptake",
+     "Pneumococcal pneumonia (PCV13, PPSV23) vaccine uptake",
+     "Satisfaction with MyChart",
+     "Time to Referral for Behavioral Health"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MyChart Intervention",
+      "description": "Subjects in the control arm will be enrolled in MyChart during the consent process and receive MyChart Disease Specific targeted IBD information and reminders as well as mood questionnaires. At week 2 subjects will receive reminders to get vaccinated with another reminder sent at 3 months. At month 1, subjects will receive the Promis Adult Short Form questionnaires for depression and anxiety through MyChart. If a subject is identified as having mild, moderate or a severe mood disorder a message will be sent to their gastroenterologist with a recommendation to discuss the results with the patient and to consider a referral to mental health services. Subjects will also receive educational information about IBD every 6 weeks along with reminders to take their medications."
+     },
+     {
+      "type": "NO_INTERVENTION",
+      "title": "Usual Care",
+      "description": "Subjects in the control arm will be enrolled in MyChart during the consent process if they are not previously enrolled. Enrollment in MyChart will provide them with access to their medical record and the ability to send or receive messages with their gastroenterologist or any other providers they see at our institution. For patients with IBD it is standard practice to discuss medication adherence, vaccinations, and their mood at each appointment. Subjects will receive generic, non-IBD related messages through MyChart."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_7m9oo8Q4TrnkNvJXYfG5ZjctfkR",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000005032",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000005987",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000005987",
+    "briefTitle": "Investigation of biomarkers for predicting effectiveness of treatments for inflammatory bowel diseases",
+    "officialTitle": "Investigation of biomarkers for predicting effectiveness of treatments for inflammatory bowel diseases - Investigation of biomarkers for predicting effectiveness of treatments for inflammatory bowel diseases",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2018-03-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 200,
+    "enrollmentType": null,
+    "sponsorName": "Saitama medical Center, Saitama medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Saitama medical Center, Saitama medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_ZzEHnQE8bIFbXaX92ynYCybytos",
+      "name": "Saitama Medical Center, Saitama Medical University",
+      "rorId": "00ma6wk53",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "to measure several inflammatory substances before and after the leukocyteapheresis, anti-TNF alpha antibody and tacrolimus for patients with inflammatory bowel diseases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To investigate the several inflammatory substances to find out the usefullness biomarkers to predict the efficacy and prognosis of treatments in inflammatory bowel diseases"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "core": "genecore",
+ "query": "IRF1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_QZAAisIBFy5GbH7Q42TTRo8r82g",
+    "ensemblGeneId": "ENSG00000125347",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6116",
+    "symbol": "IRF1",
+    "name": "interferon regulatory factor 1",
+    "synonyms": [
+     "MAR",
+     "IRF-1",
+     "IMD117"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a transcriptional regulator and tumor suppressor, serving as an activator of genes involved in both innate and acquired immune responses. The encoded protein activates the transcription of genes involved in the body's response to viruses and bacteria, playing a role in cell proliferation, apoptosis, the immune response, and DNA damage response. This protein represses the transcription of several other genes. As a tumor suppressor, it both suppresses tumor cell growth and stimulates an immune response against tumor cells. Defects in this gene have been associated with gastric cancer, myelogenous leukemia, and lung cancer. [provided by RefSeq, Aug 2017]",
+    "location": "5q31.1",
+    "chromosome": "5",
+    "strand": "-",
+    "entrezGeneId": "3659",
+    "hgncId": "HGNC:6116",
+    "uniprotIds": [
+     "P10914"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1743",
+      "name": "Interferon regulatory factors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000245414.9",
+     "NM_002198.3"
+    ],
+    "omimId": [
+     "147575"
+    ],
+    "orphanet": "470512",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of transcription factor activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HepG2"
+      ],
+      "sources": [
+       {
+        "name": "ATG_ISRE_CIS_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "ATG_ISRE_CIS_up",
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 138,
+      "expected": 146.8,
+      "oe": 0.9401,
+      "oeLower": 0.8188,
+      "oeUpper": 1.0827,
+      "constraintZ": 0.4332
+     },
+     "missense": {
+      "observed": 236,
+      "expected": 408.93,
+      "oe": 0.5771,
+      "oeLower": 0.5191,
+      "oeUpper": 0.6428,
+      "constraintZ": 3.6472
+     },
+     "lossOfFunction": {
+      "observed": 13,
+      "expected": 43.732,
+      "oe": 0.2973,
+      "oeLower": 0.1935,
+      "oeUpper": 0.4726,
+      "loeuf": 0.4726,
+      "pli": 0.9946,
+      "loeufDecile": 1,
+      "loeufRank": 3052
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 5,
+     "meanGeneEffect": -0.0497,
+     "medianGeneEffect": -0.0501,
+     "minGeneEffect": -0.6306,
+     "topDependencies": [
+      {
+       "cellLineName": "MM1-S",
+       "depmapId": "ACH-000763",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6306,
+       "expression": 6.1455
+      },
+      {
+       "cellLineName": "KMS-20",
+       "depmapId": "ACH-000426",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5651,
+       "expression": null
+      },
+      {
+       "cellLineName": "SKN",
+       "depmapId": "ACH-001655",
+       "tissue": "uterus",
+       "disease": "Uterine Sarcoma/Mesenchymal",
+       "geneEffect": -0.557,
+       "expression": 4.5534
+      },
+      {
+       "cellLineName": "SF-295",
+       "depmapId": "ACH-000376",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.5054,
+       "expression": 5.9303
+      },
+      {
+       "cellLineName": "UM-UC-11",
+       "depmapId": "ACH-001413",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.5014,
+       "expression": 5.9301
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_YxkbOFh29TXKFZMVF874L5DW7FX",
+    "ensemblGeneId": "ENSG00000197536",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:33838",
+    "symbol": "CARINH",
+    "name": "colitis associated IRF1 antisense regulator of intestinal homeostasis",
+    "synonyms": [
+     "C5orf56",
+     "IRF1-AS1"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "5q31.1",
+    "chromosome": "5",
+    "strand": "+",
+    "entrezGeneId": "441108",
+    "hgncId": "HGNC:33838",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1992",
+      "name": "Long non-coding RNAs with non-systematic symbols"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_28SeWXaGl5d2QKtfGm9rEAPaTTy",
+    "ensemblGeneId": "ENSG00000168310",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6117",
+    "symbol": "IRF2",
+    "name": "interferon regulatory factor 2",
+    "synonyms": [
+     "IRF-2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "IRF2 encodes interferon regulatory factor 2, a member of the interferon regulatory transcription factor (IRF) family. IRF2 competitively inhibits the IRF1-mediated transcriptional activation of interferons alpha and beta, and presumably other genes that employ IRF1 for transcription activation. However, IRF2 also functions as a transcriptional activator of histone H4. [provided by RefSeq, Jul 2008]",
+    "location": "4q35.1",
+    "chromosome": "4",
+    "strand": "-",
+    "entrezGeneId": "3660",
+    "hgncId": "HGNC:6117",
+    "uniprotIds": [
+     "P14316"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1743",
+      "name": "Interferon regulatory factors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000393593.8",
+     "NM_002199.4"
+    ],
+    "omimId": [
+     "147576"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 151,
+      "expected": 165.48,
+      "oe": 0.9125,
+      "oeLower": 0.7995,
+      "oeUpper": 1.0444,
+      "constraintZ": 0.6717
+     },
+     "missense": {
+      "observed": 317,
+      "expected": 455.66,
+      "oe": 0.6957,
+      "oeLower": 0.6348,
+      "oeUpper": 0.7635,
+      "constraintZ": 2.7703
+     },
+     "lossOfFunction": {
+      "observed": 15,
+      "expected": 40.561,
+      "oe": 0.3698,
+      "oeLower": 0.2474,
+      "oeUpper": 0.5694,
+      "loeuf": 0.5694,
+      "pli": 0.7653,
+      "loeufDecile": 2,
+      "loeufRank": 4193
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 49,
+     "meanGeneEffect": -0.007,
+     "medianGeneEffect": 0.0254,
+     "minGeneEffect": -1.7785,
+     "topDependencies": [
+      {
+       "cellLineName": "LP-1",
+       "depmapId": "ACH-000204",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.7785,
+       "expression": 5.5914
+      },
+      {
+       "cellLineName": "TYK-nu",
+       "depmapId": "ACH-000430",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.5675,
+       "expression": 3.687
+      },
+      {
+       "cellLineName": "BICR 22",
+       "depmapId": "ACH-000794",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -1.3785,
+       "expression": 4.0631
+      },
+      {
+       "cellLineName": "KMS-11",
+       "depmapId": "ACH-000714",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.2821,
+       "expression": 5.8177
+      },
+      {
+       "cellLineName": "KARPAS 1718",
+       "depmapId": "ACH-001533",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.118,
+       "expression": 4.79
+      },
+      {
+       "cellLineName": "RI-1",
+       "depmapId": "ACH-000398",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.0452,
+       "expression": 4.9983
+      },
+      {
+       "cellLineName": "OE21",
+       "depmapId": "ACH-000544",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -1.0228,
+       "expression": 2.6771
+      },
+      {
+       "cellLineName": "Mero-14",
+       "depmapId": "ACH-001555",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -1.0219,
+       "expression": 4.9301
+      },
+      {
+       "cellLineName": "KMS-27",
+       "depmapId": "ACH-000576",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9633,
+       "expression": 4.7698
+      },
+      {
+       "cellLineName": "EW-7",
+       "depmapId": "ACH-002119",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.8895,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

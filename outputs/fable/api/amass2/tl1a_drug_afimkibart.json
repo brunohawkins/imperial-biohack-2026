@@ -1,0 +1,27 @@
+{
+ "core": "drugcore",
+ "query": "afimkibart",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_FdKKcpPpnibIL5sgmU9l9xjs1Q2",
+    "chemblId": "CHEMBL6068198",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6068198",
+    "name": "AFIMKIBART",
+    "description": "Antibody drug with a maximum clinical stage of Phase 3 (across all indications), with 5 investigational indications.",
+    "synonyms": [
+     "Afimkibart",
+     "ro7790121"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

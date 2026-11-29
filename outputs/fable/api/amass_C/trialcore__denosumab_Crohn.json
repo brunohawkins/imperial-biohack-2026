@@ -1,0 +1,965 @@
+{
+ "core": "trialcore",
+ "query": "denosumab Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_BShDg9yPdX2YuqomglZ1uQCdNVL",
+    "nctId": "NCT02321280",
+    "registryId": "NCT02321280",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02321280",
+    "url": "https://clinicaltrials.gov/study/NCT02321280",
+    "briefTitle": "The Efficacy of Denosumab in Active Crohn's Disease",
+    "officialTitle": "Denosumab (A Monoclonal Antibody to Receptor Activator of Nuclear Factor-Kappa B Ligand (RANKL) in Crohn's Disease",
+    "briefSummary": "Denosumab, a fully human monoclonal antibody to RANKL was approved for the treatment of postmenopausal osteoporosis in June 2010. It is administered subcutaneously once every 6 months and is highly effective in reducing the risk of vertebral, non-vertebral, and hip fracture risk. There are 3 main concepts underpinning the rationale for using Denosumab to treat CD.\n1. CD is associated with an increased risk for osteoporosis and the biology of osteoporosis and T cell mediated inflammation, thought to be integral in CD, involve the RANKL paradigm\n2. Animal models of bone loss and colitis treated with RANKL inhibitors improve both bone mass and colitis. A dinitrofluorobenzene sulfonic acid (DNBS) model of colitis in our lab showed significant improvement with Denosumab treatment compared to vehicle (saline) treatment.\n3. CD is associated with an increase in mutations at the locus that encodes for RANKL The investigators are conducting an open label pilot study of single dose Denosumab 120 mg s.c. to patients with active Crohn's disease, with assessment of clinical response and remission at 12 weeks.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-02-28",
+    "primaryCompletionDate": "2018-04-20",
+    "completionDate": "2018-04-20",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Manitoba",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "McMaster University",
+     "University of Toronto"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of Manitoba",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_7iOSMAk1F530vnqbxS17QCxIj6S",
+      "name": "University of Manitoba",
+      "rorId": "02gfys938",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "McMaster University",
+      "organization": {
+       "amassId": "AMOC_Os2AkdshVXVXiG2tVHJxiwUs0ua",
+       "name": "McMaster University",
+       "rorId": "02fa3aq29",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "University of Toronto",
+      "organization": {
+       "amassId": "AMOC_3z9R7PUSyPl6y88ZBMPdlEyG8lX",
+       "name": "University of Toronto",
+       "rorId": "03dbr7087",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Denosumab"
+    ],
+    "interventionMeshTerms": [
+     "Denosumab"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "DIC 2014",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Disease Response"
+    ],
+    "secondaryOutcomeMeasures": [
+     "CRP decrease",
+     "Disease Remission",
+     "Endoscopy score decrease",
+     "MRI improvement",
+     "Safety will be assessed for any unforeseen adverse events at each study visit",
+     "fecal calprotectin decrease"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Single arm single dose of denosumab",
+      "description": "Open label = Single dose administration of single dose Denosumab 120 mg subcutaneously"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_3xp5JQLJEr4HaiBZivLnWH283rR",
+    "nctId": null,
+    "registryId": "IRCT20150303021315N21",
+    "sourceRegistry": "irct",
+    "sourceUrl": "http://en.irct.ir/trial/48838",
+    "url": "http://en.irct.ir/trial/48838",
+    "briefTitle": "Evaluation of efficacy and safety of Denosumab (produced by AryoGen Pharmed Co.) versus Denosumab (Xgeva\u00ae, produced by Amgen Co.)",
+    "officialTitle": "A Phase III, randomized, two armed, double-blind, parallel, active controlled, non-inferiority clinical trial to compare efficacy and safety of Denosumab (produced by AryoGen Pharmed Co.) versus Denosumab (Xgeva\u00ae, produced by Amgen Company) in breast cancer patients with bone metastasis",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-02-03",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 272,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "AryoGen Pharmed Co.",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AryoGen Pharmed Co.",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Breast cancer",
+     "Malignant neoplasm of unspecified site of unspecified female breast"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Denosumab (produced by AryoGen Pharmed Co.), Subcutaneous, 120 mg once every 4 weeks for 80 weeks (21 doses)",
+     "Xgeva\u00ae(produced by Amgen Co.), Subcutaneous, 120 mg once every 4 weeks for 80 weeks (21 doses)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Time to first on-study Skeletal-Related Event (SRE). (Timepoint: During a 21 months period (with monthly physician visits and imaging every 3 months). Method of measurement: The time from the date of randomization to first SRE including date of pathologic fracture, radiation or surgery to bone, or spinal cord compression.)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Time to first and subsequent (multiple) Skeletal Related Event (SRE). (Timepoint: During a 21-month period (with monthly physician visits and imaging every 3 months). Method of measurement: The time from the date of randomization to first and subsequent SRE.)",
+     "Safety Outcomes. (Timepoint: During a 21-month period. Method of measurement: Safety will be assessed based on clinical examinations and laboratory test results.)",
+     "Immunogenicity. (Timepoint: Weeks 0, 24, 52, 84. Method of measurement: Blood test and antidrug antibody (ADA) presence evaluation.)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "FEMALE",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_1UaRjrNotDQDxvttoZ6Ly1hat2H",
+    "nctId": "NCT00091832",
+    "registryId": "NCT00091832",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00091832",
+    "url": "https://clinicaltrials.gov/study/NCT00091832",
+    "briefTitle": "Denosumab (AMG 162) in Bisphosphonate Naive Metastatic Breast Cancer",
+    "officialTitle": "A Randomized Active-controlled Study of AMG 162 in Breast Cancer Subjects With Bone Metastasis Who Have Not Previously Been Treated With Bisphosphonate Therapy.",
+    "briefSummary": "This study is to evaluate various doses and schedules for denosumab administration and characterize the safety profile in this indication.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2004-09-30",
+    "primaryCompletionDate": "2005-11-30",
+    "completionDate": "2006-10-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 255,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Amgen",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Bone Metastases in Subjects With Advanced Breast Cancer",
+     "Breast Cancer",
+     "Metastases"
+    ],
+    "conditionMeshTerms": [
+     "Breast Neoplasms",
+     "Neoplasm Metastasis",
+     "Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "IV Bisphosphonates",
+     "Denosumab"
+    ],
+    "interventionMeshTerms": [
+     "Denosumab",
+     "Diphosphonates"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "Breast Cancer",
+     "Cancer"
+    ],
+    "orgStudyId": "20040113",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Percent Change From Baseline to Week 13 in Creatinine-adjusted Urinary N-telopeptide (uNTx/Cr)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Participants Achieving 65% or More Reduction in Urinary N-telopeptide (uNTx) From Baseline at Week 13",
+     "Number of Participants Achieving 65% or More Reduction in uNTX From Baseline at Week 25",
+     "Number of Participants With Hypercalcemia",
+     "Number of Participants With Skeletal Related Events",
+     "Percent Change From Baseline to Week 13 in Bone Specific Alkaline Phosphatase (BSAP)",
+     "Percent Change From Baseline to Week 13 in Osteocalcin",
+     "Percent Change From Baseline to Week 13 in Procollagen I N-terminal Peptide (P1NP)",
+     "Percent Change From Baseline to Week 13 in Serum C-Telopeptide (CTX)",
+     "Percent Change From Baseline to Week 13 in Tartrate-resistant Acid Phosphatase 5b (TRAP5b)",
+     "Percent Change From Baseline to Week 25 in Bone Specific Alkaline Phosphatase (BSAP)",
+     "Percent Change From Baseline to Week 25 in Osteocalcin",
+     "Percent Change From Baseline to Week 25 in P1NP",
+     "Percent Change From Baseline to Week 25 in Serum C-telopeptide (CTX)",
+     "Percent Change From Baseline to Week 25 in Tartrate-resistant Acid Phosphatase 5b (TRAP5b)",
+     "Percent Change From Baseline to Week 25 in Urinary N-telopeptide (uNTx)",
+     "Time to 65% or More Reduction in Urinary N-telopeptide (uNTX) From Baseline",
+     "Time to First Skeletal Related Event"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "FEMALE",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "SUPPORTIVE_CARE",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2011-01-07",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Denosumab 120 mg every 4 weeks",
+      "description": "Denosumab 120 mg by subcutaneous injection once every 4 weeks (Q4W) for 25 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Denosumab 180 mg every 12 weeks",
+      "description": "Denosumab 180 mg by subcutaneous injection once every 12 weeks (Q12W) for 25 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Denosumab 180 mg every 4 weeks",
+      "description": "Denosumab 180 mg by subcutaneous injection once every 4 weeks (Q4W) for 25 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Denosumab 30 mg every 4 weeks",
+      "description": "Denosumab 30 mg by subcutaneous injection once every 4 weeks (Q4W) for 25 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Denosumab 60 mg every 12 weeks",
+      "description": "Denosumab 60 mg by subcutaneous injection once every 12 weeks (Q12W) for 25 weeks."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "IV bisphosphonates every 4 weeks",
+      "description": "Open label bisphosphonate every 4 weeks (Q4W) by intravenous infusion for 25 weeks."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_QeaQx37wrTLUto1mzCyjwyz7gAF",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2080221624",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080221624",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080221624",
+    "briefTitle": "An Open-label, Multi-center, Phase 2 Study of AMG 162 (denosumab) in Subjects with Giant Cell Tumor of Bone",
+    "officialTitle": "An Open-label, Multi-center, Phase 2 Study of AMG 162 (denosumab) in Subjects with Giant Cell Tumor of Bone",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": null,
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-10-18",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "DAIICHISANKYO Co.,Ltd.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "DAIICHISANKYO Co.,Ltd.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Giant Cell Tumor of Bone"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : AMG 162 INN of investigational material : denosumab Therapeutic category code : 429 Other antitumor agents Dosage and Administration for Investigational material : AMG 162 120 mg administered subcutaneously every 4 week with a loading dose on study days 8 and 15"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-111665"
+    ],
+    "primaryOutcomeMeasures": [
+     "tumor response rate Radiographic assessment"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Durability of response Time to response Radiographic assessment"
+    ],
+    "minAgeYears": 12,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_D3rC1l6Ea8YcWuPfx0VFYnM9TnF",
+    "nctId": null,
+    "registryId": "EUCTR2007-001041-17-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-001041-17",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-001041-17",
+    "briefTitle": "An open label, single arm, extension study to evaluate the long term safety and sustained efficacy of Denosumab (AMG 162) in the treatment of postmenopausal osteoporosis. - AMG 162 - Denosumab - 20060289",
+    "officialTitle": "An open label, single arm, extension study to evaluate the long term safety and sustained efficacy of Denosumab (AMG 162) in the treatment of postmenopausal osteoporosis. - AMG 162 - Denosumab - 20060289",
+    "briefSummary": "Main Objective: To describe the safety and tolerability of up to 5 years denosumab administration as measured by adverse event monitoring, immunogenicity, and safety laboratory parameters in subjects who previously received denosumab\n\nSecondary Objective: To describe the effect of denosumab administration on changes in lumbar spine, total hip and distal radius Bone Mineral Density (BMD) in subjects who previously received denosumab and in subjects who previously received placebo To describe the incidence of vertebral and non vertebral fractures following denosumab administration in subjects who previously received denosumab and in subjects who previously received placebo To describe the effect of denosumab administration on markers of bone turnover in subjects who previously received denosumab and in subjects who previously received placebo To describe the change in serum calcium values between the Baseline and Day 10 visit in subjects who previously received denosumab and in subjects who previously received placebo To describe the effect of up to 5 years denosumab administration on bone histology in subjects who previously received denosumab To describe the safety and tolerability of up to 2 years denosu",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-11-19",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 5600,
+    "enrollmentType": null,
+    "sponsorName": "AMGEN S.P.A.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AMGEN S.P.A.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Treatment of Postmenopausal Osteoporosis",
+     "Osteoporosis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "denosumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "EE",
+     "GR",
+     "FI",
+     "ES",
+     "LT",
+     "AT",
+     "MT",
+     "IT",
+     "GB",
+     "FR",
+     "CZ",
+     "HU",
+     "BE",
+     "DK",
+     "BG",
+     "DE",
+     "LV",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "20060289",
+     "2007-001041-17-DK"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Safety monitoring, including adverse event incidence, serious adverse event incidence, changes in safety laboratory analytes (serum chemistry, hematology) and subject incidence of anti-denosumab antibody formation in subjects previously treated with denosumab who receive up to 5 years of denosumab administration"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "FEMALE",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_21GHcVx95RvwOLSMmomkiP9OT5c",
+    "nctId": null,
+    "registryId": "EUCTR2011-002114-36-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-002114-36",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-002114-36",
+    "briefTitle": "Open-Label Access Protocol of Denosumab for Subjects with Advanced Cancer.",
+    "officialTitle": "Open-Label Access Protocol of Denosumab for Subjects with Advanced Cancer.",
+    "briefSummary": "Main Objective: To facilitate the access of denosumab for subjects with advanced cancer who have participated in a denosumab phase 3 study until denosumab is approved and available for sale.\n\nSecondary Objective: Safety Objective: To further assess the safety of denosumab for subjects who have participated in open label extensions of a denosumab advanced cancer phase 3 study",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-11-26",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 225,
+    "enrollmentType": null,
+    "sponsorName": "AMGEN INC.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AMGEN INC.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Bone Metastases in Subjects with Advanced Breast Cancer and BoneMetastases in Men with Hormone-Refractory Prostate Cancer",
+     "Hormone-refractory prostate cancer",
+     "Metastatic breast cancer",
+     "Bone metastases",
+     "Cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "XGEVA",
+     "DENOSUMAB"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PA",
+     "ES",
+     "UA",
+     "LT",
+     "AT",
+     "RU",
+     "CL",
+     "IL",
+     "IT",
+     "IN",
+     "FR",
+     "CZ",
+     "HU",
+     "European Union",
+     "AR",
+     "BE",
+     "PL",
+     "BR",
+     "PE",
+     "ZA",
+     "LV",
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "20110113",
+     "2011-002114-36-HU"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Subject incidence of treatment-emergent adverse events and antidenosumab antibodies",
+     "Timepoint(s) of evaluation of this end point: End of study (i.e. the time when the last subject is assessed or receives an intervention for evaluation in the study)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): Not applicable",
+     "Timepoint(s) of evaluation of this end point: Not applicable"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_UtJyurgGvQIJ81gMwLRMvYgrhnW",
+    "nctId": null,
+    "registryId": "CTRI/2015/07/006065",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=10880",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=10880",
+    "briefTitle": "Multicentric, Randomized, Comparative study of denosumab",
+    "officialTitle": "A Multi Centric, Randomized, Assessor Blind, Parallel, Phase III Study to Evaluate Clinical Efficacy, Safety and Pharmacokinetics of Intas Denosumab (60 mg Single Use Vial) in Comparison to The Reference Listed Drug Prolia\u00ae (Denosumab, 60 mg Single Use Vial) in Women With Postmenopausal Osteoporosis. - NA",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-08-20",
+    "primaryCompletionDate": null,
+    "completionDate": "2017-01-13",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 114,
+    "enrollmentType": null,
+    "sponsorName": "Intas Pharmaceuticals Ltd",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Intas Pharmaceuticals Ltd",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_PbkJdl1TYqXzXKubfQefV49v0qW",
+      "name": "Intas Pharmaceuticals (India)",
+      "rorId": "034gkfh25",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Age-related osteoporosis without current pathological fracture"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Denosumab",
+     "Prolia"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "051-14, Version: 3.0, Date: 02/03/2015"
+    ],
+    "primaryOutcomeMeasures": [
+     "Evaluation of efficacy of denosumab of Intas Pharmaceuticals Ltd. in comparison with Prolia in women with postmenopausal steoporosis. (Timepoint: Visit 1 to Visit 15)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Safety and Pharmacokinetic profile of Investigational Medicinal Product (Timepoint: Visit 1 to Visit 15)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Mss5sg2F1kMxrg9Beu1JlPo7yY3",
+    "nctId": "NCT01419717",
+    "registryId": "NCT01419717",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01419717",
+    "url": "https://clinicaltrials.gov/study/NCT01419717",
+    "briefTitle": "Open-Label Access Protocol of Denosumab for Subjects With Advanced Cancer",
+    "officialTitle": "Open-Label Access Protocol of Denosumab for Subjects With Advanced Cancer",
+    "briefSummary": "This trial will facilitate access to denosumab for adults with advanced cancer who have participated in a denosumab phase 3 study until denosumab is approved and available for sale.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-11-22",
+    "primaryCompletionDate": "2018-08-10",
+    "completionDate": "2018-08-10",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 129,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Amgen",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Bone Metastases in Men With Hormone-Refractory Prostate Cancer",
+     "Bone Metastases in Subjects With Advanced Breast Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Breast Neoplasms",
+     "Neoplasms",
+     "Prostatic Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Denosumab"
+    ],
+    "interventionMeshTerms": [
+     "Denosumab"
+    ],
+    "facilityCountries": [
+     "RU",
+     "PL",
+     "AR",
+     "JP",
+     "LV",
+     "HU",
+     "IL",
+     "LT",
+     "CZ",
+     "PE",
+     "UA",
+     "ES",
+     "IT",
+     "BE",
+     "PA",
+     "BR",
+     "ZA",
+     "FR",
+     "AT"
+    ],
+    "keywords": [
+     "bone metastases",
+     "breast cancer",
+     "cancer",
+     "prostate cancer"
+    ],
+    "orgStudyId": "20110113",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Adverse Events"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Participants With Anti-denosumab Binding Antibodies"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2019-09-09",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Denosumab",
+      "description": "Participants received 120 milligrams of denosumab injected subcutaneously every 4 weeks until denosumab was approved and available for sale."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_VsJrlSFAy4lskmrb0uN2FTO7GdM",
+    "nctId": null,
+    "registryId": "EUCTR2008-001606-16-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-001606-16",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-001606-16",
+    "briefTitle": "An Open-label, Multi-center, Phase 2 Study of Denosumab in Subjects with Giant Cell Tumor of Bone - Denosumab 20062004",
+    "officialTitle": "An Open-label, Multi-center, Phase 2 Study of Denosumab in Subjects with Giant Cell Tumor of Bone - Denosumab 20062004",
+    "briefSummary": "Main Objective: To evaluate the safety profile of denosumab in subjects with GCT of bone\n\nSecondary Objective: - evaluation of time to disease progression in subjects with unsalvageable GCT treated with denosumab - evaluation of the proportion of subjects able to undergo limb or joint sparing (eg, curettage) surgical procedures in denosumab treated subjects with salvageable GCT who would have otherwise required en bloc excision",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-10-31",
+    "primaryCompletionDate": null,
+    "completionDate": "2018-05-17",
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "Amgen Inc",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen Inc",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Treatment of Giant Cell Tumor (GCT) of Bone",
+     "Bone giant cell tumour benign"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Denosumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "PL",
+     "ES",
+     "AT",
+     "DE",
+     "NL",
+     "GB",
+     "IT",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Denosumab 20062004",
+     "2008-001606-16-NL"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Safety profile of denosumab characterized in terms of the type, frequency, and severity of adverse events and laboratory abnormalities for each cohort."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

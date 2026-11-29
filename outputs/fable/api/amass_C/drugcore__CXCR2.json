@@ -1,0 +1,483 @@
+{
+ "core": "drugcore",
+ "query": "CXCR2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_Oe0sl7HWnHgvnDVFmDxh3gMT2RR",
+    "chemblId": "CHEMBL4297480",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297480",
+    "name": "SX-682",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 10 investigational indications.",
+    "synonyms": [
+     "SX-682",
+     "SX682",
+     "Sx-682"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "SDUDZBCEHIZMFZ-UHFFFAOYSA-N",
+    "canonicalSmiles": "O=C(Nc1ccc(F)cc1)c1cnc(SCc2cc(OC(F)(F)F)ccc2B(O)O)nc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Interleukin-8 receptors, CXCR1/CXCR2 inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180871",
+        "symbol": "CXCR2",
+        "name": "C-X-C motif chemokine receptor 2",
+        "synonyms": [
+         "CMKAR2",
+         "CD182",
+         "IL8RB",
+         "CXC-R2",
+         "CXCR-2",
+         "IL-8R B",
+         "CDw128b",
+         "IL8R2",
+         "IL8RA",
+         "SCN13",
+         "WHIMS2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163464",
+        "symbol": "CXCR1",
+        "name": "C-X-C motif chemokine receptor 1",
+        "synonyms": [
+         "CKR-1",
+         "CDw128a",
+         "CD181",
+         "CMKAR1",
+         "IL8RA",
+         "CXC-R1",
+         "CXCR-1",
+         "IL-8R A",
+         "C-C",
+         "C-C-CKR-1",
+         "CD128",
+         "IL8R1",
+         "IL8RBA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_HtEpo1A3oc2hdM4E0jQIpG0ZVqk",
+    "chemblId": "CHEMBL2178579",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2178579",
+    "name": "ELUBRIXIN",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 4 investigational indications.",
+    "synonyms": [
+     "Elubrixin",
+     "Elubrixina",
+     "Elubrixine",
+     "SB-656933",
+     "SB-656933-AAF",
+     "SB656933",
+     "Sb-656933"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "YQYFEGTYCUQBEI-UHFFFAOYSA-N",
+    "canonicalSmiles": "O=C(Nc1ccc(Cl)c(S(=O)(=O)N2CCNCC2)c1O)Nc1cccc(F)c1Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-8 receptor B antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180871",
+        "symbol": "CXCR2",
+        "name": "C-X-C motif chemokine receptor 2",
+        "synonyms": [
+         "CMKAR2",
+         "CD182",
+         "IL8RB",
+         "CXC-R2",
+         "CXCR-2",
+         "IL-8R B",
+         "CDw128b",
+         "IL8R2",
+         "IL8RA",
+         "SCN13",
+         "WHIMS2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_6BrDLEVOH9h1t7dt3mEzYrkR5bo",
+    "chemblId": "CHEMBL3039531",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3039531",
+    "name": "DANIRIXIN",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "Danirixin",
+     "Danirixina",
+     "Danirixine",
+     "GSK-1325756B",
+     "GSK1325756",
+     "GSK1325756B",
+     "Gsk1325756",
+     "danirixin hydrobromide",
+     "dnx"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "NGYNBSHYFOFVLS-LBPRGKRZSA-N",
+    "canonicalSmiles": "Cc1c(F)cccc1NC(=O)Nc1ccc(Cl)c(S(=O)(=O)[C@H]2CCCNC2)c1O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-8 receptor B antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180871",
+        "symbol": "CXCR2",
+        "name": "C-X-C motif chemokine receptor 2",
+        "synonyms": [
+         "CMKAR2",
+         "CD182",
+         "IL8RB",
+         "CXC-R2",
+         "CXCR-2",
+         "IL-8R B",
+         "CDw128b",
+         "IL8R2",
+         "IL8RA",
+         "SCN13",
+         "WHIMS2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_4CpQGF2p3dgeJDcbtHGsG4CzBU4",
+    "chemblId": "CHEMBL191413",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL191413",
+    "name": "REPARIXIN",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 9 investigational indications.",
+    "synonyms": [
+     "DF 1681Y",
+     "DF-1681Y",
+     "DF1681Y",
+     "Df-1681y",
+     "Reparixin",
+     "Reparixina",
+     "Reparixine",
+     "Repertaxin"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "KQDRVXQXKZXMHP-LLVKDONJSA-N",
+    "canonicalSmiles": "CC(C)Cc1ccc([C@@H](C)C(=O)NS(C)(=O)=O)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Interleukin-8 receptor A modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000163464",
+        "symbol": "CXCR1",
+        "name": "C-X-C motif chemokine receptor 1",
+        "synonyms": [
+         "CKR-1",
+         "CDw128a",
+         "CD181",
+         "CMKAR1",
+         "IL8RA",
+         "CXC-R1",
+         "CXCR-1",
+         "IL-8R A",
+         "C-C",
+         "C-C-CKR-1",
+         "CD128",
+         "IL8R1",
+         "IL8RBA"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Interleukin-8 receptor B modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180871",
+        "symbol": "CXCR2",
+        "name": "C-X-C motif chemokine receptor 2",
+        "synonyms": [
+         "CMKAR2",
+         "CD182",
+         "IL8RB",
+         "CXC-R2",
+         "CXCR-2",
+         "IL-8R B",
+         "CDw128b",
+         "IL8R2",
+         "IL8RA",
+         "SCN13",
+         "WHIMS2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_CnAAp8nghftH8TDjZ7oUJykpitr",
+    "chemblId": "CHEMBL189475",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL189475",
+    "name": "LADARIXIN",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "Df2156a",
+     "Ladarixin",
+     "Ladarixina",
+     "Ladarixine"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "DDLPYOCJHQSVSZ-SSDOTTSWSA-N",
+    "canonicalSmiles": "C[C@@H](C(=O)NS(C)(=O)=O)c1ccc(OS(=O)(=O)C(F)(F)F)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Interleukin-8 receptor A modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000163464",
+        "symbol": "CXCR1",
+        "name": "C-X-C motif chemokine receptor 1",
+        "synonyms": [
+         "CKR-1",
+         "CDw128a",
+         "CD181",
+         "CMKAR1",
+         "IL8RA",
+         "CXC-R1",
+         "CXCR-1",
+         "IL-8R A",
+         "C-C",
+         "C-C-CKR-1",
+         "CD128",
+         "IL8R1",
+         "IL8RBA"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Interleukin-8 receptor B modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180871",
+        "symbol": "CXCR2",
+        "name": "C-X-C motif chemokine receptor 2",
+        "synonyms": [
+         "CMKAR2",
+         "CD182",
+         "IL8RB",
+         "CXC-R2",
+         "CXCR-2",
+         "IL-8R B",
+         "CDw128b",
+         "IL8R2",
+         "IL8RA",
+         "SCN13",
+         "WHIMS2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-30",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_CGHb5f4HQZFlHYHeOPiaeubp6op",
+    "chemblId": "CHEMBL216981",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL216981",
+    "name": "NAVARIXIN ANHYDROUS",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "MK-7123",
+     "MK7123",
+     "Navarixin (anhydrous)",
+     "Navarixin anhydrous",
+     "Navarixina",
+     "Navarixine",
+     "SCH-527123",
+     "SCH527123"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "RXIUEIPPLAFSDF-CYBMUJFWSA-N",
+    "canonicalSmiles": "CC[C@@H](Nc1c(Nc2cccc(C(=O)N(C)C)c2O)c(=O)c1=O)c1ccc(C)o1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-8 receptor B antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180871",
+        "symbol": "CXCR2",
+        "name": "C-X-C motif chemokine receptor 2",
+        "synonyms": [
+         "CMKAR2",
+         "CD182",
+         "IL8RB",
+         "CXC-R2",
+         "CXCR-2",
+         "IL-8R B",
+         "CDw128b",
+         "IL8R2",
+         "IL8RA",
+         "SCN13",
+         "WHIMS2"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-8 receptor A antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000163464",
+        "symbol": "CXCR1",
+        "name": "C-X-C motif chemokine receptor 1",
+        "synonyms": [
+         "CKR-1",
+         "CDw128a",
+         "CD181",
+         "CMKAR1",
+         "IL8RA",
+         "CXC-R1",
+         "CXCR-1",
+         "IL-8R A",
+         "C-C",
+         "C-C-CKR-1",
+         "CD128",
+         "IL8R1",
+         "IL8RBA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_B3KdC0tkWiPJi4yo8JYG1KWdfoP",
+    "chemblId": "CHEMBL2103864",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103864",
+    "name": "NAVARIXIN",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 8 investigational indications.",
+    "synonyms": [
+     "MK-7123 MONOHYDRATE",
+     "Navarixin",
+     "Navarixin monohydrate",
+     "PS-291822",
+     "PS291822",
+     "SCH 527123",
+     "SCH-527123 MONOHYDRATE"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "AFTCWZSEWTXWTL-BTQNPOSSSA-N",
+    "canonicalSmiles": "CC[C@@H](Nc1c(Nc2cccc(C(=O)N(C)C)c2O)c(=O)c1=O)c1ccc(C)o1.O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-8 receptor B antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180871",
+        "symbol": "CXCR2",
+        "name": "C-X-C motif chemokine receptor 2",
+        "synonyms": [
+         "CMKAR2",
+         "CD182",
+         "IL8RB",
+         "CXC-R2",
+         "CXCR-2",
+         "IL-8R B",
+         "CDw128b",
+         "IL8R2",
+         "IL8RA",
+         "SCN13",
+         "WHIMS2"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-8 receptor A antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000163464",
+        "symbol": "CXCR1",
+        "name": "C-X-C motif chemokine receptor 1",
+        "synonyms": [
+         "CKR-1",
+         "CDw128a",
+         "CD181",
+         "CMKAR1",
+         "IL8RA",
+         "CXC-R1",
+         "CXCR-1",
+         "IL-8R A",
+         "C-C",
+         "C-C-CKR-1",
+         "CD128",
+         "IL8R1",
+         "IL8RBA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

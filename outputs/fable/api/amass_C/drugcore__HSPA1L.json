@@ -1,0 +1,7 @@
+{
+ "core": "drugcore",
+ "query": "HSPA1L",
+ "response": {
+  "data": []
+ }
+}

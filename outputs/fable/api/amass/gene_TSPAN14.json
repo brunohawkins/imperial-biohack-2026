@@ -1,0 +1,154 @@
+{
+ "core": "genecore",
+ "query": "TSPAN14",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Z5ARIsJYHHmNwlS4o3xsrR3ERnv",
+    "ensemblGeneId": "ENSG00000108219",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:23303",
+    "symbol": "TSPAN14",
+    "name": "tetraspanin 14",
+    "synonyms": [
+     "DC-TM4F2",
+     "MGC11352",
+     "TM4SF14",
+     "Tspan-14",
+     "tspan-14"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Enables enzyme binding activity. Involved in positive regulation of Notch signaling pathway; protein localization to plasma membrane; and protein maturation. Located in plasma membrane. [provided by Alliance of Genome Resources, Jul 2025]",
+    "location": "10q23.1",
+    "chromosome": "10",
+    "strand": "+",
+    "entrezGeneId": "81619",
+    "hgncId": "HGNC:23303",
+    "uniprotIds": [
+     "Q8NG11"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "768",
+      "name": "Tetraspanin family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000429989.8",
+     "NM_030927.4"
+    ],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 139,
+      "expected": 143.85,
+      "oe": 0.9663,
+      "oeLower": 0.842,
+      "oeUpper": 1.1124,
+      "constraintZ": 0.2413
+     },
+     "missense": {
+      "observed": 231,
+      "expected": 355.15,
+      "oe": 0.6504,
+      "oeLower": 0.5843,
+      "oeUpper": 0.7253,
+      "constraintZ": 2.8097
+     },
+     "lossOfFunction": {
+      "observed": 16,
+      "expected": 36.588,
+      "oe": 0.4373,
+      "oeLower": 0.2961,
+      "oeUpper": 0.6642,
+      "loeuf": 0.6642,
+      "pli": 0.1163,
+      "loeufDecile": 2,
+      "loeufRank": 5439
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": -0.0477,
+     "medianGeneEffect": -0.0432,
+     "minGeneEffect": -0.6414,
+     "topDependencies": [
+      {
+       "cellLineName": "CCLF_UPGI_0005_T",
+       "depmapId": "ACH-002446",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.6414,
+       "expression": 5.0007
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_ZpbcTo7mhreonZlARY0vz7ow0Nf",
+    "ensemblGeneId": "ENSG00000226659",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:55833",
+    "symbol": "TSPAN14-AS1",
+    "name": "TSPAN14 antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "10q23.1",
+    "chromosome": "10",
+    "strand": "-",
+    "entrezGeneId": "101929574",
+    "hgncId": "HGNC:55833",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

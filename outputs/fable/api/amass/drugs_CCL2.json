@@ -1,0 +1,52 @@
+{
+ "core": "drugcore",
+ "query": "CCL2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_9eRcINHmtXD5MCDeOxJmOGy25qI",
+    "chemblId": "CHEMBL1742999",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1742999",
+    "name": "CARLUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "CNTO 888",
+     "CNTO-888",
+     "Carlumab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "C-C motif chemokine 2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000108691",
+        "symbol": "CCL2",
+        "name": "C-C motif chemokine ligand 2",
+        "synonyms": [
+         "MCP1",
+         "MCP-1",
+         "MCAF",
+         "SMC-CF",
+         "GDCF-2",
+         "HC11",
+         "MGC9434",
+         "SCYA2",
+         "HSMCR30"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

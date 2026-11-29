@@ -1,0 +1,8 @@
+analysis,rho,p,n
+CD (a) all donors,0.43838147955966394,3.4940368228689007e-10,187
+CD (b) CD_inflamed only,0.6775235520958793,1.2302957398892332e-07,48
+CD (c) all CD (inflamed+uninflamed),0.6571931381777694,1.5001872638252242e-11,83
+"UC score vs infl-mono frac, all samples",0.48818688222800316,0.0004992660514937754,47
+"UC score vs infl-mono frac, Inflamed only",0.5530350518324086,0.021299802514841,17
+"UC InflFib cluster frac vs infl-mono frac, all samples",0.5888333317368466,1.3384498332702585e-05,47
+"UC InflFib cluster frac vs infl-mono frac, Inflamed only",0.7933496740648435,0.00014451735768487403,17

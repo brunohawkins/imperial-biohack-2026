@@ -1,0 +1,159 @@
+{
+ "core": "genecore",
+ "query": "PLAU",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_LBU36O5r7KyWeBu52lqTS9CUUzm",
+    "ensemblGeneId": "ENSG00000122861",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9052",
+    "symbol": "PLAU",
+    "name": "plasminogen activator, urokinase",
+    "synonyms": [
+     "URK",
+     "UPA",
+     "U-plasminogen activator",
+     "Urokinase",
+     "uPA",
+     "ATF",
+     "BDPLT5",
+     "QPD",
+     "u-PA"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a secreted serine protease that converts plasminogen to plasmin. The encoded preproprotein is proteolytically processed to generate A and B polypeptide chains. These chains associate via a single disulfide bond to form the catalytically inactive high molecular weight urokinase-type plasminogen activator (HMW-uPA). HMW-uPA can be further processed into the catalytically active low molecular weight urokinase-type plasminogen activator (LMW-uPA). This low molecular weight form does not bind to the urokinase-type plasminogen activator receptor. Mutations in this gene may be associated with Quebec platelet disorder and late-onset Alzheimer's disease. Alternative splicing results in multiple transcript variants, at least one of which encodes an isoform that is proteolytically processed. [provided by RefSeq, Jan 2016]",
+    "location": "10q22.2",
+    "chromosome": "10",
+    "strand": "+",
+    "entrezGeneId": "5328",
+    "hgncId": "HGNC:9052",
+    "uniprotIds": [
+     "P00749"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "738",
+      "name": "Serine proteases"
+     },
+     {
+      "id": "3654",
+      "name": "Kringle domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000372764.4",
+     "NM_002658.6"
+    ],
+    "omimId": [
+     "191840"
+    ],
+    "orphanet": "223447",
+    "iuphar": "HGNC:9052",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of gene expression",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "keratinocytes and foreskin fibroblasts",
+       "bronchial epithelial cells"
+      ],
+      "sources": [
+       {
+        "name": "BSK_BE3C_uPA_down",
+        "type": "cell-based"
+       },
+       {
+        "name": "BSK_KF3CT_uPA_down",
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Protease",
+      "Serine protease",
+      "Serine protease PA clan",
+      "Serine protease S1A subfamily"
+     ],
+     "leafChemblClassId": 38
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 199,
+      "expected": 205.65,
+      "oe": 0.9677,
+      "oeLower": 0.8623,
+      "oeUpper": 1.0884,
+      "constraintZ": 0.2765
+     },
+     "missense": {
+      "observed": 455,
+      "expected": 545.22,
+      "oe": 0.8345,
+      "oeLower": 0.773,
+      "oeUpper": 0.9018,
+      "constraintZ": 1.6479
+     },
+     "lossOfFunction": {
+      "observed": 32,
+      "expected": 48.899,
+      "oe": 0.6544,
+      "oeLower": 0.4939,
+      "oeUpper": 0.879,
+      "loeuf": 0.879,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 8569
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 0,
+     "meanGeneEffect": -0.0175,
+     "medianGeneEffect": -0.0138,
+     "minGeneEffect": -0.4634,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

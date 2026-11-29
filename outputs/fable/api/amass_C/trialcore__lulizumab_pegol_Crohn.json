@@ -1,0 +1,1086 @@
+{
+ "core": "trialcore",
+ "query": "lulizumab pegol Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_kQBPIJTLMZbuWzbkQ10h65Jxvm",
+    "nctId": null,
+    "registryId": "EUCTR2007-002716-26-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-002716-26",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-002716-26",
+    "briefTitle": "A phase IIIb, multinational, open-label, follow-on trial to C87085 designed to assess the long-term safety of certolizumab pegol, a pegylated Fab' fragment of a humanized anti TNF alpha monoclonal antibody, administered at weeks 0, 2 and 4, and then every 4 weeks thereafter, in subjects with moderately to severely active Crohn?s disease who have participated in study C87085 - ND",
+    "officialTitle": "A phase IIIb, multinational, open-label, follow-on trial to C87085 designed to assess the long-term safety of certolizumab pegol, a pegylated Fab' fragment of a humanized anti TNF alpha monoclonal antibody, administered at weeks 0, 2 and 4, and then every 4 weeks thereafter, in subjects with moderately to severely active Crohn?s disease who have participated in study C87085 - ND",
+    "briefSummary": "Main Objective: to assess the safety of long term therapy with certolizumab pegol in those subjects participating in study C87085\n\nSecondary Objective: To obtain long term efficacy data on certolizumab pegol To obtain data on the plasma concentrations of certolizumab pegol and antibodies to certolizumab pegol To obtain data on the plasma concentrations of anti-double-stranded (ds)-DNA and antinuclear (ANA) autoantibodies",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-03-04",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": null,
+    "sponsorName": "UCB Celltech",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB Celltech",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_31kO76lAUegiLJwyHchrsnjsvVt",
+      "name": "UCB Pharma (Belgium)",
+      "rorId": "01n029866",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn?s disease",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "certolizumab pegol"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "HU",
+     "FI",
+     "CZ",
+     "BE",
+     "EE",
+     "IT",
+     "LV",
+     "AT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "C87088",
+     "2007-002716-26-BE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): -"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_IDYd2b6pMkBOgoX7jou0ZLZ5r9S",
+    "nctId": "NCT00307931",
+    "registryId": "NCT00307931",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00307931",
+    "url": "https://clinicaltrials.gov/study/NCT00307931",
+    "briefTitle": "Certolizumab Pegol for Treatment of Adult Greek Patients With Moderate to Severe Crohn's Disease Who Failed Infliximab",
+    "officialTitle": "Certolizumab Pegol in the Treatment of Adult Greek Patients With Moderate to Severe Crohn's Disease Who Have Been Previously Treated Successfully With Infliximab But Who Have Subsequently Lost Response or Developed Intolerance to Infliximab",
+    "briefSummary": "An open-label multi-center single-cohort study to assess the safety and efficacy of certolizumab pegol for the treatment of signs and symptoms of active Crohn's disease in Greek patients who have previously responded to infliximab but who no longer have a sustained response or became intolerant to infliximab",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-04-30",
+    "primaryCompletionDate": "2008-08-31",
+    "completionDate": "2008-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 16,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "UCB Pharma",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB Pharma",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_31kO76lAUegiLJwyHchrsnjsvVt",
+      "name": "UCB Pharma (Belgium)",
+      "rorId": "01n029866",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Certolizumab pegol"
+    ],
+    "interventionMeshTerms": [
+     "Certolizumab Pegol"
+    ],
+    "facilityCountries": [
+     "GR"
+    ],
+    "keywords": [
+     "Certolizumab pegol",
+     "Cimzia",
+     "Crohn's disease",
+     "Greek patients"
+    ],
+    "orgStudyId": "C87055",
+    "secondaryIds": [
+     "Eudract n\u00b0 - 2006-002027-16"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Patients With at Least a 100-point Decrease From Baseline in Crohn's Disease Activity Index (CDAI) Score at Week 6"
+    ],
+    "secondaryOutcomeMeasures": [
+     "C-reactive Protein Level at Each of Weeks 1, 2, 4, 6, 8, 12 and 14",
+     "Change From Baseline in Crohn's Disease Activity Index (CDAI) Score at Each of Weeks 1, 2, 4, 6, 8, 12 and 14",
+     "Crohn's Disease Activity Index (CDAI) Score at Each of Weeks 1, 2, 4, 6, 8, 12 and 14",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Bowel Symptoms Domain Score at Baseline, and Weeks 6 and 14",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Emotional Function Domain Score at Baseline, and Weeks 6 and 14",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Social Function Domain Score at Baseline, and Weeks 6 and 14",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Systemic Symptoms Domain Score at Baseline, and Weeks 6 and 14",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Total Score at Baseline, and Weeks 6 and 14",
+     "Number of Patients With a Crohn's Disease Activity Index (CDAI) Score \u2264150 (Remission) at Weeks 1, 6 and 14 or Withdrawal",
+     "Number of Patients With at Least a 100-point Decrease From Baseline in Crohn's Disease Activity Index (CDAI) Score at Weeks 1, and 14 or Withdrawal",
+     "Number of Patients With at Least a 70-point Decrease From Baseline in Crohn's Disease Activity Index (CDAI) Score at Weeks 1, 6 and 14"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2009-10-19",
+    "whyStopped": "Study was terminated early because of slow recruitment",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Certolizumab pegol",
+      "description": "certolizumab pegol 400 mg"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_2N0BJNh7ooat28JKPyyNvumMtOS",
+    "nctId": null,
+    "registryId": "EUCTR2005-004104-37-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2005-004104-37",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2005-004104-37",
+    "briefTitle": "A phase IIIb multicentre, open label induction and double blind comparison of two maintenance schedules evaluating clinical benefit and tolerability of certolizumab pegol, a pegylated Fab fragment of humanized antibody to tumor necrosis factor TNF over 26 weeks in patients suffering from Crohn s disease with prior loss of response or intolerance to infliximab",
+    "officialTitle": "A phase IIIb multicentre, open label induction and double blind comparison of two maintenance schedules evaluating clinical benefit and tolerability of certolizumab pegol, a pegylated Fab fragment of humanized antibody to tumor necrosis factor TNF over 26 weeks in patients suffering from Crohn s disease with prior loss of response or intolerance to infliximab",
+    "briefSummary": "Main Objective: To assess the clinical efficacy of subcutaneous certolizumab pegol 400 mg at week 6, following administration at 0,2 and 4 weeks for the treatment of signs ans symptoms of active Crohn s disease CDAI beetwen 220 and 450 inclusive scored over 7 days before the first administration of the study drug in patients who have previously received and responded to infliximab, but who have a sustained response and/or tolerance to infliximab\n\nSecondary Objective: To assess and compare the clinical efficacy of subcutaneous certolizumab pegol 400mg maintenance therapy administered Q4W or Q2W over 26 weeks in patients with Crohn s disease who responded to certolizumab pegol induction therapy. - To assess the clinical efficacy of subcutaneous certolizumab pegol 400 mg as induction and two regimens of maintenance therapy on patient reported outcome scores. - To evaluate tolerability and safety of certolizumab pegol induction and maintenance therapy in patients who have previously received and responded to infliximab, but who no longer have a sustained response and/ or have tolerance to infliximab. - To evaluate the effect of certolizumab pegol induction and maintenance therapy on plasma CRP levels",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-06-16",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 600,
+    "enrollmentType": null,
+    "sponsorName": "UCB PHARMA",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB PHARMA",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_31kO76lAUegiLJwyHchrsnjsvVt",
+      "name": "UCB Pharma (Belgium)",
+      "rorId": "01n029866",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Patients with Crohn s disease with prior loss of response or intollerance to infliximab"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "certolizumab pegol 200 mg lyophilisate"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE",
+     "GB",
+     "BE",
+     "ES",
+     "IT",
+     "AT",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "RPCE05F1501",
+     "2005-004104-37-BE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Response rate with response defined as at least 100 point decrease of CDAI score from baseline at week 6."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_YZ7DqOYfrNYM5lKYWjjIXWFNJMd",
+    "nctId": "NCT00291668",
+    "registryId": "NCT00291668",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00291668",
+    "url": "https://clinicaltrials.gov/study/NCT00291668",
+    "briefTitle": "Clinical Study of CDP870/Certolizumab Pegol in Patients With Active Crohn's Disease",
+    "officialTitle": "A Phase II, Multi-center, Double-blind, Placebo-controlled, Parallel-group, Dose-response Study to Assess the Safety and Efficacy of CDP870/Certolizumab Pegol, Dosed Subcutaneously in Patients With Active Crohn's Disease",
+    "briefSummary": "This is a multi-centre, randomized, double-blind, dose response clinical study of CDP870 in patients with Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-03-02",
+    "primaryCompletionDate": "2007-11-08",
+    "completionDate": "2007-11-08",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 94,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "UCB Pharma",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB Pharma",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_31kO76lAUegiLJwyHchrsnjsvVt",
+      "name": "UCB Pharma (Belgium)",
+      "rorId": "01n029866",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Certolizumab Pegol",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Certolizumab Pegol"
+    ],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [
+     "CDP870",
+     "Certolizumab pegol",
+     "Crohn's Disease"
+    ],
+    "orgStudyId": "C87037",
+    "secondaryIds": [
+     "2014-004399-42"
+    ],
+    "primaryOutcomeMeasures": [
+     "Crohn's Disease Activity Index (CDAI) Response (Clinical Response or Remission) at Week 6"
+    ],
+    "secondaryOutcomeMeasures": [
+     "C-reactive Protein (CRP) Ratio to Baseline at Week 2",
+     "C-reactive Protein (CRP) Ratio to Baseline at Week 4",
+     "C-reactive Protein (CRP) Ratio to Baseline at Week 6",
+     "Concentration of C-reactive Protein (CRP) Value at Week 2",
+     "Concentration of C-reactive Protein (CRP) Value at Week 4",
+     "Concentration of C-reactive Protein (CRP) Value at Week 6",
+     "Crohn's Disease Activity Index (CDAI) Score at Week 2",
+     "Crohn's Disease Activity Index (CDAI) Score at Week 4",
+     "Crohn's Disease Activity Index (CDAI) Score at Week 6",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Domain Scores at Week 2",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Domain Scores at Week 4",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Domain Scores at Week 6",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score at Week 2",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score at Week 4",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score at Week 6",
+     "Percentage of Subjects Who Achieve CDAI Response at Week 2",
+     "Percentage of Subjects Who Achieve CDAI Response at Week 4",
+     "Percentage of Subjects Who Achieve Clinical Response (Reduction in CDAI Scores of at Least 100 Points) at Week 2",
+     "Percentage of Subjects Who Achieve Clinical Response (Reduction in CDAI Scores of at Least 100 Points) at Week 4",
+     "Percentage of Subjects Who Achieve Clinical Response (Reduction in CDAI Scores of at Least 100 Points) at Week 6",
+     "Percentage of Subjects Who Achieve Remission (CDAI <= 150) at Week 2",
+     "Percentage of Subjects Who Achieve Remission (CDAI <= 150) at Week 4",
+     "Percentage of Subjects Who Achieve Remission (CDAI <= 150) at Week 6",
+     "Percentage of Subjects Who Achieve a Reduction in CDAI Scores of at Least 70 Points at Week 2",
+     "Percentage of Subjects Who Achieve a Reduction in CDAI Scores of at Least 70 Points at Week 4",
+     "Percentage of Subjects Who Achieve a Reduction in CDAI Scores of at Least 70 Points at Week 6"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2020-08-03",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Certolizumab pegol 200 mg",
+      "description": "Subjects received one subcutaneous (sc) injection of 200 mg CZP and one injection of Placebo to maintain the study blind on Weeks 0 (first dose), 2 and 4."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Certolizumab pegol 400 mg",
+      "description": "Subjects received two subcutaneous (sc) injections of 200 mg CZP on Weeks 0 (first dose), 2 and 4."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Subjects received two subcutaneous (sc) injections of Placebo on Weeks 0 (first dose), 2 and 4."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_AnoQvpN5gFJAUfs81lw61qHt9iP",
+    "nctId": "NCT03559660",
+    "registryId": "NCT03559660",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03559660",
+    "url": "https://clinicaltrials.gov/study/NCT03559660",
+    "briefTitle": "CUP Certolizumab Pegol (CDP-870) in Adults Suffering From Crohn's Disease (CD)",
+    "officialTitle": "Compassionate Use Program Certolizumab Pegol (CDP-870) in Adults Suffering From Crohn's Disease (CD)",
+    "briefSummary": "The objective of this program is to allow treating physicians to supply/continue to supply Certolizumab Pegol (CIMZIA\u00ae, CZP) to adults suffering from Crohn's Disease (CD), and who are considered not suitable for treatment, intolerant, have medical contraindications or had insufficient response with an authorized conventional therapy, including other authorized biologics.",
+    "acronym": "COMPAS",
+    "phase": null,
+    "overallStatus": "NO_LONGER_AVAILABLE",
+    "lastKnownStatus": null,
+    "studyType": "EXPANDED_ACCESS",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "UCB Biopharma SRL",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB Biopharma SRL",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_31kO76lAUegiLJwyHchrsnjsvVt",
+      "name": "UCB Pharma (Belgium)",
+      "rorId": "01n029866",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Certolizumab Pegol"
+    ],
+    "interventionMeshTerms": [
+     "Certolizumab Pegol"
+    ],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "C87092",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_KLWJLCIjPa8crSUGm6z0PoHQts4",
+    "nctId": "NCT00552058",
+    "registryId": "NCT00552058",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00552058",
+    "url": "https://clinicaltrials.gov/study/NCT00552058",
+    "briefTitle": "Study to Evaluate Efficacy and Safety of Certolizumab Pegol for Induction of Remission in Patients With Crohn's Disease",
+    "officialTitle": "Phase IIIb, Multinational, Randomized, Double-blind, Placebo-controlled Trial to Assess the Efficacy and Safety of Certolizumab Pegol, a Pegylated Fab' Fragment of a Humanized Anti-Tumor Necrosis Factor(TNF)-Alpha Monoclonal Antibody, Administered in Subjects With Moderately to Severely Active Crohn's Disease.",
+    "briefSummary": "The primary objective of the study is to evaluate efficacy of certolizumab pegol in inducing clinical remission in patients with moderate to severe Crohn's disease as compared with placebo based on Crohn's Disease Activity Index (CDAI) score at Week 6.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-03-31",
+    "primaryCompletionDate": "2009-10-31",
+    "completionDate": "2009-11-30",
+    "lastUpdateDate": "2026-10-30",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 439,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "UCB Pharma",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB Pharma",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_31kO76lAUegiLJwyHchrsnjsvVt",
+      "name": "UCB Pharma (Belgium)",
+      "rorId": "01n029866",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "certolizumab pegol (CDP870, CZP)",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Certolizumab Pegol"
+    ],
+    "facilityCountries": [
+     "AU",
+     "US",
+     "NZ",
+     "IL",
+     "BR",
+     "DE",
+     "IT",
+     "BE",
+     "RO",
+     "HU",
+     "CA",
+     "PL",
+     "UA",
+     "CZ",
+     "RU",
+     "FI",
+     "LV",
+     "CL",
+     "EE",
+     "AT"
+    ],
+    "keywords": [
+     "CDP 870",
+     "Certolizumab Pegol",
+     "CIMZIA \u00ae",
+     "Clinical remission",
+     "Clinical response",
+     "Crohn's disease",
+     "Induction"
+    ],
+    "orgStudyId": "C87085",
+    "secondaryIds": [
+     "2007-001913-41"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Subjects in Clinical Remission at Week 6"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in Harvey Bradshaw Index (HBI) Score From Week 0 to Week 6",
+     "Change in Total Crohn's Disease Activity Index (CDAI) Score From Week 0 to Week 2",
+     "Change in Total Crohn's Disease Activity Index (CDAI) Score From Week 0 to Week 4",
+     "Change in Total Crohn's Disease Activity Index (CDAI) Score From Week 0 to Week 6",
+     "Percentage of Subjects Achieving a Clinical Response at Week 2",
+     "Percentage of Subjects Achieving a Clinical Response at Week 4",
+     "Percentage of Subjects Achieving a Clinical Response at Week 6",
+     "Percentage of Subjects in Clinical Remission at Week 2",
+     "Percentage of Subjects in Clinical Remission at Week 4",
+     "Percentage of Subjects in Inflammatory Bowel Disease Questionnaire (IBDQ) Remission at Week 2",
+     "Percentage of Subjects in Inflammatory Bowel Disease Questionnaire (IBDQ) Remission at Week 4",
+     "Percentage of Subjects in Inflammatory Bowel Disease Questionnaire (IBDQ) Remission at Week 6",
+     "Percentage of Subjects in Subgroup With 10 mg/L or Greater C-reactive Protein (CRP) at Entry Achieving a Clinical Response at Week 6",
+     "Percentage of Subjects in Subgroup With 10 mg/L or Greater C-reactive Protein (CRP) at Entry Who Are in Clinical Remission at Week 6",
+     "Percentage of Subjects in Subgroup With Less Than 10 mg/L C-reactive Protein (CRP) at Entry Achieving a Clinical Response at Week 6",
+     "Percentage of Subjects in Subgroup With Less Than 10 mg/L C-reactive Protein (CRP) at Entry Who Are in Clinical Remission at Week 6"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2010-12-30",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Certolizumab pegol",
+      "description": "Certolizumab pegol 400 mg for subcutaneous (sc) injection"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo, saline solution for sc injection"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_1dcVRzogUFLShhPFLLaCWh1GuYM",
+    "nctId": "NCT00358683",
+    "registryId": "NCT00358683",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00358683",
+    "url": "https://clinicaltrials.gov/study/NCT00358683",
+    "briefTitle": "A Trial Evaluating Safety of Chronic Therapy With Certolizumab Pegol in Crohn's Disease",
+    "officialTitle": "Open Label Long Term Clinical Trial Evaluating Safety of Chronic Therapy With Certolizumab Pegol, a PEGylated Fab Fragment of Humanized Antibody to Tumor Necrosis Factor Alpha (TNF) in Patients Suffering From Crohn's Disease and Having Completed C87055 Study.",
+    "briefSummary": "The primary aim of this study is allow the patients suffering from Crohn's disease , who both completed the therapeutic confirmatory study C87055 of certolizumab pegol and benefited from the treatment, to receive treatment with certolizumab pegol until the drug is available for the Crohn's disease indication in Greece.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-11-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "UCB Pharma",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB Pharma",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_31kO76lAUegiLJwyHchrsnjsvVt",
+      "name": "UCB Pharma (Belgium)",
+      "rorId": "01n029866",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Certolizumab pegol"
+    ],
+    "interventionMeshTerms": [
+     "Certolizumab Pegol"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "certolizunab pegol",
+     "Chrohn's disease",
+     "Greek population",
+     "infliximab failures patients",
+     "long term safety follow-up"
+    ],
+    "orgStudyId": "C87069",
+    "secondaryIds": [
+     "RPCE06G0406"
+    ],
+    "primaryOutcomeMeasures": [
+     "For ethical reasons, provide the opportunity for patients > 18 years suffering from Crohn's disease who both completed the therapeutic confirmatory study C87055 of certolizumab pegol and benefited from the treatment, to receive treatment with certolizum"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Incidence of adverse events reported by the patients during the long-term treatment period of the study."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_CLncvjTCvshxXAO7mhciviRxD1o",
+    "nctId": null,
+    "registryId": "EUCTR2006-003870-88-DE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2006-003870-88",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2006-003870-88",
+    "briefTitle": "A Phase IIIb, multi-center, double-blind, placebo-controlled, randomized trial to examine the corticosteroid-sparing effect of certolizumab pegol in patients with moderate to severe Crohn's disease (COSPAR I). - COSPAR I",
+    "officialTitle": "A Phase IIIb, multi-center, double-blind, placebo-controlled, randomized trial to examine the corticosteroid-sparing effect of certolizumab pegol in patients with moderate to severe Crohn's disease (COSPAR I). - COSPAR I",
+    "briefSummary": "Main Objective: The primary objective is to compare certolizumab pegol and placebo treatments for the proportion of patients who have been successfully withdrawn from corticosteroids (prednisone or prednisolone) according to the tapering schedule of the protocol and have remained off corticosteroids and in disease remission as defined by a Crohn's Disease Activity Index (CDAI) of <=150 at Week 38 of treatment.\n\nSecondary Objective: \u00b7Proportion of patients with remission (CDAI 150 and an increase in CDAI of >=70 points vs. Week 0 \u00b7Time to relapse/treatment failure\u00b7Per-patient median weekly dose and cumulative dose of corticosteroids over the duration of the study, and change from baseline in the median weekly dose\u00b7 CDAI scores at each study visit and changes from Week 0\u00b7 Change from baseline in the health-related quality of life (HRQOL) as assessed by the Inflammatory Bowel Disease Questionnaire (IBDQ) total score at Week 38\u00b7Safety",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-11-27",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 352,
+    "enrollmentType": null,
+    "sponsorName": "UCB Pharma S.A.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB Pharma S.A.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_31kO76lAUegiLJwyHchrsnjsvVt",
+      "name": "UCB Pharma (Belgium)",
+      "rorId": "01n029866",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "In the present study, the corticosteroid-sparing effect of certolizumab pegol will be assessed in patients with moderate to severe Crohn\u2019s disease who have received initial acute corticosteroid therapy (prednisone or prednisolone) for induction of remission",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "certolizumab pegol"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "RPCE06G2013"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary efficacy variable will be the proportion of patients who have been withdrawn from prednisone or prednisolone therapy according to the corticosteroid-tapering schedule and have remained off corticosteroids and in disease remission (CDAI <= 150) at Week 38."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_4g8pElv9LnzrBSEWF4obyusNZH0",
+    "nctId": "NCT00899678",
+    "registryId": "NCT00899678",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00899678",
+    "url": "https://clinicaltrials.gov/study/NCT00899678",
+    "briefTitle": "The Use of Certolizumab Pegol for Treatment of Active Crohn's Disease in Children and Adolescents",
+    "officialTitle": "A Phase 2, Open-label, Multicenter Study to Assess the Safety and Efficacy of Certolizumab Pegol in Children and Adolescents With Active Crohn's Disease (NURTURE Study)",
+    "briefSummary": "The purpose of this study is to evaluate the safety, efficacy, pharmacokinetics, and immunogenicity of certolizumab pegol treatment in pediatric subjects, aged 6 to 17, with moderately to severely active Crohn's disease. The target enrollment is 160 subjects.",
+    "acronym": "NURTURE",
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-04-30",
+    "primaryCompletionDate": "2012-07-31",
+    "completionDate": "2012-07-31",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 99,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "UCB Celltech",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB Celltech",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_UYiXeog8OkOD9nYPoEMJYjDkpct",
+      "name": "UCB Pharma (United Kingdom)",
+      "rorId": "03428qp74",
+      "root": {
+       "amassId": "AMOC_31kO76lAUegiLJwyHchrsnjsvVt",
+       "name": "UCB Pharma (Belgium)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Certolizumab Pegol",
+     "Certolizumab Pegol"
+    ],
+    "interventionMeshTerms": [
+     "Certolizumab Pegol"
+    ],
+    "facilityCountries": [
+     "US",
+     "NZ",
+     "CA",
+     "AU"
+    ],
+    "keywords": [
+     "Certolizumab Pegol",
+     "Cimzia \u00ae",
+     "Crohn's Disease"
+    ],
+    "orgStudyId": "C87035",
+    "secondaryIds": [
+     "2014-004381-24"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Subjects in Clinical Remission at Week 62"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Absolute Pediatric Crohn's Disease Activity Index (PCDAI) Scores at Week 62",
+     "C-Reactive Protein (CRP) Levels at Week 62",
+     "Change in C-Reactive Protein (CRP) Levels From Week 0 to the End of the Study (Week 62)",
+     "Change in Erythrocyte Sedimentation Rate (ESR) From Week 0 to the End of the Study (Week 62)",
+     "Change in Growth Scores (Tanner Stage [Assessing Puberty]) From Week 0 to the End of the Study (Week 62)",
+     "Change in Pediatric Crohn's Disease Activity Index (PCDAI) Scores From Week 0 to the End of the Study (Week 62)",
+     "Erythrocyte Sedimentation Rate (ESR) at Week 62",
+     "Percentage of Subjects Achieving Clinical Response From Week 0 to the End of the Study (Week 62)",
+     "Percentage of Subjects Who Initiated Steroid Tapering",
+     "Percentage of Subjects in Corticosteroid-free Remission at the End of the Study"
+    ],
+    "minAgeYears": 6,
+    "maxAgeYears": 17,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2013-11-21",
+    "whyStopped": "higher than projected discontinuation rate during Maintenance Phase",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Maintenance High-Dose",
+      "description": "Maintenance High-Dose group: 400 mg Certolizumab Pegol for subjects \u2265 40 kg or 200 mg Certolizumab Pegol for subjects 20 to \\< 40 kg"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Maintenance Low-Dose",
+      "description": "Maintenance Low-Dose group: 200 mg Certolizumab Pegol for subjects \u2265 40 kg or 100 mg Certolizumab Pegol for subjects 20 to \\< 40 kg"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_ZLABMlNRMb7ASP5Cw3ua7DWIVwG",
+    "nctId": "NCT00329550",
+    "registryId": "NCT00329550",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00329550",
+    "url": "https://clinicaltrials.gov/study/NCT00329550",
+    "briefTitle": "Maintenance Study of Certolizumab Pegol (CZP) in Crohn's Disease",
+    "officialTitle": "A 26-week, Multi-center, Open-label Study to Investigate the Efficacy and Safety of CDP870 in Active Crohn's Disease Patients, Who Showed Clinical Efficacy in a Remission Induction Study (Study C87037 [NCT00291668]), at Week 26 After Subcutaneous Administration of CDP870 400 mg From Week 8 Until Week 24 at 4-week Intervals",
+    "briefSummary": "This is a multi-centre, open-label extension study in subjects who showed clinical response to induction therapy in the treatment of subjects with active Crohn's disease in the double-blind main study C87037 (NCT00291668).",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-05-31",
+    "primaryCompletionDate": "2008-04-30",
+    "completionDate": "2008-04-30",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 40,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "UCB Japan Co. Ltd.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UCB Japan Co. Ltd.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Certolizumab pegol (CZP)",
+     "Certolizumab pegol (CZP)",
+     "Certolizumab pegol (CZP)"
+    ],
+    "interventionMeshTerms": [
+     "Certolizumab Pegol"
+    ],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [
+     "Certolizumab pegol",
+     "Cimzia",
+     "CZP"
+    ],
+    "orgStudyId": "C87047",
+    "secondaryIds": [
+     "2014-004354-34"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Crohn's Disease Activity Index (CDAI) Responders at Week 26"
+    ],
+    "secondaryOutcomeMeasures": [
+     "C-Reactive Protein (CRP) Level at Last Visit (Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals)",
+     "C-Reactive Protein (CRP) Level at Week 0",
+     "C-Reactive Protein (CRP) Level at Week 12",
+     "C-Reactive Protein (CRP) Level at Week 16",
+     "C-Reactive Protein (CRP) Level at Week 20",
+     "C-Reactive Protein (CRP) Level at Week 24",
+     "C-Reactive Protein (CRP) Level at Week 26",
+     "C-Reactive Protein (CRP) Level at Week 8",
+     "Change From Week 0 in Crohn's Disease Activity Index (CDAI) Score at Last Visit [Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals]",
+     "Change From Week 0 in Crohn's Disease Activity Index (CDAI) Score at Week 12",
+     "Change From Week 0 in Crohn's Disease Activity Index (CDAI) Score at Week 16",
+     "Change From Week 0 in Crohn's Disease Activity Index (CDAI) Score at Week 20",
+     "Change From Week 0 in Crohn's Disease Activity Index (CDAI) Score at Week 24",
+     "Change From Week 0 in Crohn's Disease Activity Index (CDAI) Score at Week 26",
+     "Change From Week 0 in Crohn's Disease Activity Index (CDAI) Score at Week 8",
+     "Change From Week 0 to Last Visit (Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals) in Inflammatory Bowel Disease Questionnaire (IBDQ) Bowel Domain Sub-Score",
+     "Change From Week 0 to Last Visit (Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals) in Inflammatory Bowel Disease Questionnaire (IBDQ) Emotional Domain Sub-Score",
+     "Change From Week 0 to Last Visit (Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals) in Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score",
+     "Change From Week 0 to Last Visit (Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals) in Inflammatory Bowel Disease Questionnaire (IBDQ) Social Domain Sub-Score",
+     "Change From Week 0 to Last Visit (Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals) in Inflammatory Bowel Disease Questionnaire (IBDQ) Systemic Domain Sub-Score",
+     "Change From Week 0 to Week 12 in Inflammatory Bowel Disease Questionnaire (IBDQ) Bowel Domain Sub-Score",
+     "Change From Week 0 to Week 12 in Inflammatory Bowel Disease Questionnaire (IBDQ) Emotional Domain Sub-Score",
+     "Change From Week 0 to Week 12 in Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score",
+     "Change From Week 0 to Week 12 in Inflammatory Bowel Disease Questionnaire (IBDQ) Social Domain Sub-Score",
+     "Change From Week 0 to Week 12 in Inflammatory Bowel Disease Questionnaire (IBDQ) Systemic Domain Sub-Score",
+     "Change From Week 0 to Week 16 in Inflammatory Bowel Disease Questionnaire (IBDQ) Bowel Domain Sub-Score",
+     "Change From Week 0 to Week 16 in Inflammatory Bowel Disease Questionnaire (IBDQ) Emotional Domain Sub-Score",
+     "Change From Week 0 to Week 16 in Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score",
+     "Change From Week 0 to Week 16 in Inflammatory Bowel Disease Questionnaire (IBDQ) Social Domain Sub-Score",
+     "Change From Week 0 to Week 16 in Inflammatory Bowel Disease Questionnaire (IBDQ) Systemic Domain Sub-Score",
+     "Change From Week 0 to Week 20 in Inflammatory Bowel Disease Questionnaire (IBDQ) Bowel Domain Sub-Score",
+     "Change From Week 0 to Week 20 in Inflammatory Bowel Disease Questionnaire (IBDQ) Emotional Domain Sub-Score",
+     "Change From Week 0 to Week 20 in Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score",
+     "Change From Week 0 to Week 20 in Inflammatory Bowel Disease Questionnaire (IBDQ) Social Domain Sub-Score",
+     "Change From Week 0 to Week 20 in Inflammatory Bowel Disease Questionnaire (IBDQ) Systemic Domain Sub-Score",
+     "Change From Week 0 to Week 24 in Inflammatory Bowel Disease Questionnaire (IBDQ) Bowel Domain Sub-Score",
+     "Change From Week 0 to Week 24 in Inflammatory Bowel Disease Questionnaire (IBDQ) Emotional Domain Sub-Score",
+     "Change From Week 0 to Week 24 in Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score",
+     "Change From Week 0 to Week 24 in Inflammatory Bowel Disease Questionnaire (IBDQ) Social Domain Sub-Score",
+     "Change From Week 0 to Week 24 in Inflammatory Bowel Disease Questionnaire (IBDQ) Systemic Domain Sub-Score",
+     "Change From Week 0 to Week 26 in Inflammatory Bowel Disease Questionnaire (IBDQ) Bowel Domain Sub-Score",
+     "Change From Week 0 to Week 26 in Inflammatory Bowel Disease Questionnaire (IBDQ) Emotional Domain Sub-Score",
+     "Change From Week 0 to Week 26 in Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score",
+     "Change From Week 0 to Week 26 in Inflammatory Bowel Disease Questionnaire (IBDQ) Social Domain Sub-Score",
+     "Change From Week 0 to Week 26 in Inflammatory Bowel Disease Questionnaire (IBDQ) Systemic Domain Sub-Score",
+     "Change From Week 0 to Week 8 in Inflammatory Bowel Disease Questionnaire (IBDQ) Bowel Domain Sub-Score",
+     "Change From Week 0 to Week 8 in Inflammatory Bowel Disease Questionnaire (IBDQ) Emotional Domain Sub-Score",
+     "Change From Week 0 to Week 8 in Inflammatory Bowel Disease Questionnaire (IBDQ) Global Score",
+     "Change From Week 0 to Week 8 in Inflammatory Bowel Disease Questionnaire (IBDQ) Social Domain Sub-Score",
+     "Change From Week 0 to Week 8 in Inflammatory Bowel Disease Questionnaire (IBDQ) Systemic Domain Sub-Score",
+     "Percentage of Crohn's Disease Activity Index (CDAI) Responders at Last Visit [Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals]",
+     "Percentage of Crohn's Disease Activity Index (CDAI) Responders at Week 12",
+     "Percentage of Crohn's Disease Activity Index (CDAI) Responders at Week 16",
+     "Percentage of Crohn's Disease Activity Index (CDAI) Responders at Week 20",
+     "Percentage of Crohn's Disease Activity Index (CDAI) Responders at Week 24",
+     "Percentage of Crohn's Disease Activity Index (CDAI) Responders at Week 8",
+     "Percentage of Subjects Achieving Remission at Last Visit (Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals)",
+     "Percentage of Subjects Achieving Remission at Week 12",
+     "Percentage of Subjects Achieving Remission at Week 16",
+     "Percentage of Subjects Achieving Remission at Week 20",
+     "Percentage of Subjects Achieving Remission at Week 24",
+     "Percentage of Subjects Achieving Remission at Week 26",
+     "Percentage of Subjects Achieving Remission at Week 8",
+     "Percentage of Subjects at Last Visit (Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals) Achieving a Reduction in Crohn's Disease Activity Index (CDAI) Score of \u226570 Points From Week 0",
+     "Percentage of Subjects at Week 12 Achieving a Reduction in Crohn's Disease Activity Index (CDAI) Score of \u226570 Points From Week 0",
+     "Percentage of Subjects at Week 16 Achieving a Reduction in Crohn's Disease Activity Index (CDAI) Score of \u226570 Points From Week 0",
+     "Percentage of Subjects at Week 20 Achieving a Reduction in Crohn's Disease Activity Index (CDAI) Score of \u226570 Points From Week 0",
+     "Percentage of Subjects at Week 24 Achieving a Reduction in Crohn's Disease Activity Index (CDAI) Score of \u226570 Points From Week 0",
+     "Percentage of Subjects at Week 26 Achieving a Reduction in Crohn's Disease Activity Index (CDAI) Score of \u226570 Points From Week 0",
+     "Percentage of Subjects at Week 8 Achieving a Reduction in Crohn's Disease Activity Index (CDAI) Score of \u226570 Points From Week 0",
+     "Ratio of C-Reactive Protein (CRP) Level at Last Visit (Week 26 for Completers or the Withdrawal Visit for Premature Withdrawals) to Week 0",
+     "Ratio of C-Reactive Protein (CRP) Level at Week 12 to Week 0",
+     "Ratio of C-Reactive Protein (CRP) Level at Week 16 to Week 0",
+     "Ratio of C-Reactive Protein (CRP) Level at Week 20 to Week 0",
+     "Ratio of C-Reactive Protein (CRP) Level at Week 24 to Week 0",
+     "Ratio of C-Reactive Protein (CRP) Level at Week 26 to Week 0",
+     "Ratio of C-Reactive Protein (CRP) Level at Week 8 to Week 0",
+     "Time to Disease Progression"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 64,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2009-11-10",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "CZP 400 mg / CZP 200 mg",
+      "description": "Certolizumab pegol (CZP) 400 mg in this extension study / Certolizumab pegol (CZP) 200 mg in double-blind main study (NCT00291668)"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "CZP 400 mg / CZP 400 mg",
+      "description": "Certolizumab pegol (CZP) 400 mg in this extension study / Certolizumab pegol (CZP) 400 mg in double-blind main study (NCT00291668)"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "CZP 400 mg / Placebo",
+      "description": "Certolizumab pegol (CZP) 400 mg in this extension study / Placebo in double-blind main study (NCT00291668)"
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

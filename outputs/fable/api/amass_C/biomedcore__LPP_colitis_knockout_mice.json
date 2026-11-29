@@ -1,0 +1,284 @@
+{
+ "core": "biomedcore",
+ "query": "LPP colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_E8ZEwBaRHt3cv0UFctF2B4te7Hb",
+    "pmid": "33533603",
+    "pmcid": null,
+    "doi": "10.1021/acs.jafc.0c07407",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33533603/",
+    "title": "Lychee (Litchi chinensis Sonn.) Pulp Phenolics Activate the Short-Chain Fatty Acid-Free Fatty Acid Receptor Anti-inflammatory Pathway by Regulating Microbiota and Mitigate Intestinal Barrier Damage in Dextran Sulfate Sodium-Induced Colitis in Mice",
+    "abstract": "The preventive effect of lychee pulp phenolics (LPP) on dextran sulfate sodium (DSS)-induced colitis of mice and its underlying mechanisms were investigated in this research. LPP supplementation mitigated DSS-induced breakage of the gut barrier as evidenced by the increased tight junction proteins and the enhanced integrity of epithelial cells. Both LPP and 5-ASA treatments could downregulate the expressions of toll-like receptor 4 (TLR-4), NOD protein-like receptor 3 (NLRP3), and proinflammatory cytokines to normal levels. Notably, treatment with LPP at a dosage of 500 mg/kg/day effectively upregulated FFAR2 and FFAR3 expression and contents of short-chain fatty acids (SCFAs), suggesting the activation of the SCFA-FFAR (free fatty acid receptor) pathway. Consistently, the abundances of probiotic taxa and microbiota (Akkermansia, Lactobacillus, Coprococcus, and Bacteroides uniformis) associated with SCFA synthesis were elevated, whereas harmful bacteria (Enterococcus and Aggregatibacter) were suppressed. These data indicate that LPP ameliorates gut barrier damage, activates the microbiota-SCFA-FFAR signaling cascade, and suppresses the TLR4/NLRP3-NF-\u03baB pathway, and therefore, LPP supplementation could be a promising way to protect the intestinal tract.",
+    "authors": [
+     "Guitao Huang",
+     "Zhineng Wang",
+     "Guangxu Wu",
+     "Ruifen Zhang",
+     "Lihong Dong",
+     "Fei Huang",
+     "Mingwei Zhang",
+     "Dongxiao Su"
+    ],
+    "journal": "Journal of agricultural and food chemistry",
+    "issn": "0021-8561",
+    "volumeIssue": "69(11)",
+    "language": "eng",
+    "publicationDate": "2021-02-03",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 114,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Anti-Inflammatory Agents",
+     "Bacteroides",
+     "Colitis",
+     "Dextran Sulfate",
+     "Fatty Acids, Nonesterified",
+     "Fatty Acids, Volatile",
+     "Gastrointestinal Microbiome",
+     "Litchi",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Inbred NOD",
+     "Microbiota"
+    ],
+    "keywords": [
+     "Bacteroides uniformis",
+     "dextran sulfate sodium",
+     "gut microbiota",
+     "lychee",
+     "phenolic"
+    ],
+    "substances": [
+     "Anti-Inflammatory Agents",
+     "Fatty Acids, Nonesterified",
+     "Fatty Acids, Volatile",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_PxQyWl2ChH1x4gnns3hKX6RTvYJ",
+    "pmid": "37759537",
+    "pmcid": "PMC10529303",
+    "doi": "10.3390/cells12182315",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37759537/",
+    "title": "Characterisation of Lipoma-Preferred Partner as a Novel Mechanotransducer in Vascular Smooth Muscle Cells",
+    "abstract": "In arteries and arterioles, a chronic increase in blood pressure raises wall tension. This continuous biomechanical strain causes a change in gene expression in vascular smooth muscle cells (VSMCs) that may lead to pathological changes. Here we have characterised the functional properties of lipoma-preferred partner (LPP), a Lin11-Isl1-Mec3 (LIM)-domain protein, which is most closely related to the mechanotransducer zyxin but selectively expressed by smooth muscle cells, including VSMCs in adult mice. VSMCs isolated from the aorta of LPP knockout (LPP-KO) mice displayed a higher rate of proliferation than their wildtype (WT) counterparts, and when cultured as three-dimensional spheroids, they revealed a higher expression of the proliferation marker Ki 67 and showed greater invasion into a collagen gel. Accordingly, the gelatinase activity was increased in LPP-KO but not WT spheroids. The LPP-KO spheroids adhering to the collagen gel responded with decreased contraction to potassium chloride. The relaxation response to caffeine and norepinephrine was also smaller in the LPP-KO spheroids than in their WT counterparts. The overexpression of zyxin in LPP-KO VSMCs resulted in a reversal to a more quiescent differentiated phenotype. In native VSMCs, i.e., in isolated perfused segments of the mesenteric artery (MA), the contractile responses of LPP-KO segments to potassium chloride, phenylephrine or endothelin-1 did not vary from those in isolated perfused WT segments. In contrast, the myogenic response of LPP-KO MA segments was significantly attenuated while zyxin-deficient MA segments displayed a normal myogenic response. We propose that LPP, which we found to be expressed solely in the medial layer of different arteries from adult mice, may play an important role in controlling the quiescent contractile phenotype of VSMCs.",
+    "authors": [
+     "Alexandra Sporkov\u00e1",
+     "Taslima Nahar",
+     "Mingsi Cao",
+     "Subhajit Ghosh",
+     "Carla Sens-Albert",
+     "Prisca Amayi Patricia Friede",
+     "Anika Nagel",
+     "Jaafar Al\u2010Hasani",
+     "Markus Hecker"
+    ],
+    "journal": "Cells",
+    "issn": "2073-4409",
+    "volumeIssue": "12(18)",
+    "language": "eng",
+    "publicationDate": "2023-09-19",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 0,
+    "meshTerms": [
+     "Mice",
+     "Animals",
+     "Zyxin",
+     "Muscle, Smooth, Vascular",
+     "Potassium Chloride",
+     "Collagen",
+     "Transcription Factors",
+     "Myocytes, Smooth Muscle",
+     "Lipoma"
+    ],
+    "keywords": [
+     "LPP",
+     "VSMC",
+     "mechanosensitive genes",
+     "mechanotransduction",
+     "vascular remodelling"
+    ],
+    "substances": [
+     "Zyxin",
+     "Potassium Chloride",
+     "Collagen",
+     "Transcription Factors"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_2MWgQ6R62lKIYrGJhofX1W3VHJl",
+    "pmid": "30962861",
+    "pmcid": "PMC6431382",
+    "doi": "10.1155/2019/2039856",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30962861/",
+    "title": "Protective Role of Nuclear Factor Erythroid-2-Related Factor 2 against Mechanical Trauma-Induced Apoptosis in a Vaginal Distension-Induced Stress Urinary Incontinence Mouse Model",
+    "abstract": "Apoptosis and oxidative damage are involved in the pathogenesis and progression of stress urinary incontinence (SUI). Our previous results indicate that cell apoptosis and oxidative damage increase in a mouse model of mechanical injury-induced SUI and in fibroblasts treated with excessive mechanical strain. Nuclear factor erythroid-2-related factor 2 (Nrf2) is a well-characterized global antioxidant gene inducer that can reduce oxidative damage and apoptosis. Therefore, we predicted that Nrf2 may have a protective role in mechanical trauma-induced SUI. To test this hypothesis, a mouse model of vaginal distension- (VD-) induced SUI was established. Leak point pressure (LPP); levels of apoptosis, apoptosis-related proteins, and peroxidation products; and the activities of antioxidative proteins in the anterior vaginal wall were measured in wild-type (Nfe2l2+/+) C57BL/6 mice and Nrf2-knockout mice (Nfe2l2-/-). The results showed that Nrf2 knockout aggravated VD-induced reduction in LPP, increase in cell apoptosis and peroxidation product levels, decrease in antioxidative protein activities, and alterations in apoptosis-related protein levels in the vaginal walls of mice. To further confirm the role of Nrf2 in mechanical trauma-induced apoptosis and SUI, VD was performed on mice overexpressing Nrf2 via in vivo transfection of LV-Nfe2l2. The results showed that Nrf2 overexpression significantly alleviated VD-induced abnormalities in the anterior vaginal wall. Taken together, our data suggested that Nrf2 is a potential protective factor in mechanical trauma-induced apoptosis in a mouse model of SUI. Antioxidative therapy may be a promising treatment for mechanical trauma-related SUI.",
+    "authors": [
+     "Jianming Tang",
+     "Cheng Liu",
+     "Bingshu Li",
+     "Shasha Hong",
+     "Qiannan Li",
+     "Linlin Wang",
+     "Jie Min",
+     "Ming Hu",
+     "Yang Li",
+     "Songming He",
+     "Li Hong"
+    ],
+    "journal": "Oxidative medicine and cellular longevity",
+    "issn": "1942-0994",
+    "volumeIssue": "2019",
+    "language": "eng",
+    "publicationDate": "2019-03-06",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 22,
+    "journalQualityJufo": 0,
+    "meshTerms": [
+     "Animals",
+     "Apoptosis",
+     "Disease Models, Animal",
+     "Female",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "NF-E2-Related Factor 2",
+     "Oxidative Stress",
+     "Transfection",
+     "Urinary Incontinence, Stress",
+     "Vagina"
+    ],
+    "keywords": [],
+    "substances": [
+     "NF-E2-Related Factor 2"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_LvmxMNXZMF2yXdv9C359K3hSJiY",
+    "pmid": "17555473",
+    "pmcid": null,
+    "doi": "10.1111/j.1464-410X.2007.06929.x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17555473/",
+    "title": "Bladder and urethral function in pelvic organ prolapsed lysyl oxidase like-1 knockout mice",
+    "abstract": "OBJECTIVES: \nTo examine bladder and urethral function in pelvic organ prolapsed lysyl oxidase like-1 (LOXL1) knockout mice.\nMATERIALS AND METHODS: \nFemale parous Loxl1 (-/-) mice in the stable phase of prolapse, and age-matched wild type (WT) mice (six each) had conscious cystometry, leak-point pressure (LPP) testing, and contractile responses assessed of their bladder muscle strips to KCl, electrical-field stimulation, ATP, and carbachol.\nRESULTS: \nLoxl1 (-/-) mice voided more frequently and had lower mean (sem) bladder capacity, at 0.10 (0.01) vs 0.20 (0.01) mL, and voiding pressure, at 25.0 (1.90) vs 36.6 (4.04) cmH(2)O, respectively, during cystometry than had WT mice. The LPP was not significantly different between WT and Loxl1 (-/-) mice, at 7.05 (0.81) vs 5.22 (1.23) cmH(2)O, respectively. There were no significant differences between bladder strips from Loxl1 (-/-) mice and WT mice in their responsiveness to various stimuli.\nCONCLUSIONS: \nLoxl1 (-/-) knockout mice had lower urinary tract dysfunction, most likely due to urethral dysfunction. Loxl1 (-/-) knockout mice can be used as an animal model for pelvic floor disorders. Further studies are needed to characterize the morphological and molecular alterations of the bladder and urethra.",
+    "authors": [
+     "Guiming Liu",
+     "Firouz Daneshgari",
+     "Mei Li",
+     "Danli Lin",
+     "Una Lee",
+     "Tiansen Li",
+     "Margot S. Damaser"
+    ],
+    "journal": "BJU international",
+    "issn": "1464-4096",
+    "volumeIssue": "100(2)",
+    "language": "eng",
+    "publicationDate": "2007-06-06",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 57,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Amino Acid Oxidoreductases",
+     "Animals",
+     "Disease Models, Animal",
+     "Female",
+     "Mice",
+     "Mice, Knockout",
+     "Urethra",
+     "Urinary Bladder",
+     "Urinary Incontinence",
+     "Uterine Prolapse"
+    ],
+    "keywords": [],
+    "substances": [
+     "Amino Acid Oxidoreductases",
+     "Loxl1 protein, mouse"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_5Ln3sToRnyWSshUTqfqeK0ZtcCK",
+    "pmid": "15213144",
+    "pmcid": "PMC427434",
+    "doi": "10.1128/IAI.72.7.3987-4003.2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15213144/",
+    "title": "The two murein lipoproteins of Salmonella enterica serovar Typhimurium contribute to the virulence of the organism",
+    "abstract": "Septic shock due to Salmonella and other gram-negative enteric pathogens is a leading cause of death worldwide. The role of lipopolysaccharide in sepsis is well studied; however, the contribution of other bacterial outer membrane components, such as Braun (murein) lipoprotein (Lpp), is not well defined. The genome of Salmonella enterica serovar Typhimurium harbors two copies of the lipoprotein (lpp) gene. We constructed a serovar Typhimurium strain with deletions in both copies of the lpp gene (lpp1 and lpp2) by marker exchange mutagenesis. The integrity of the cell membrane and the secretion of the effector proteins through the type III secretion system were not affected in the lpp double-knockout mutant. Subsequently, the virulence potential of this mutant was examined in a cell culture system using T84 intestinal epithelial and RAW264.7 macrophage cell lines and a mouse model of salmonellosis. The lpp double-knockout mutant was defective in invading and inducing cytotoxic effects in T84 and RAW264.7 cells, although binding of the mutant to the host cell was not affected when compared to the wild-type (WT) serovar Typhimurium. The motility of the mutant was impaired, despite the finding that the number of flagella was similar in the lpp double knockout mutant and the WT serovar Typhimurium. Deletion in the lpp genes did not affect the intracellular survival and replication of Salmonella in macrophages and T84 cells. Induction of the proinflammatory cytokines tumor necrosis factor alpha and interleukin-8 (IL-8) was significantly reduced in macrophages and T84 cells infected with the lpp double-knockout mutant. The levels of IL-8 remained unaffected in T84 cells when infected with either live or heat-killed WT and lpp mutant, indicating that invasion was not required for IL-8 production and that Toll-like receptor 2 signaling might be affected in the Lpp double-knockout mutant. These effects of the Lpp protein could be restored by complementation of the isogenic mutant. The lpp double-knockout mutant was avirulent in mice, and animals infected with this mutant were protected from a lethal challenge dose of WT serovar Typhimurium. The severe combined immunodeficient mice, on the other hand, were susceptible to infection by the lpp double-knockout mutant. The serovar Typhimurium mutants from which only one of the lpp (lpp1 or lpp2) genes was deleted were also avirulent in mice. Taken together, our data indicated that Lpp specifically contributed to the virulence of the organism.",
+    "authors": [
+     "Jing Sha",
+     "A. A. Fadl",
+     "Gary R. Klimpel",
+     "David W. Niesel",
+     "Vsevolod L. Popov",
+     "Ashok Chopra"
+    ],
+    "journal": "Infection and immunity",
+    "issn": "0019-9567",
+    "volumeIssue": "72(7)",
+    "language": "eng",
+    "publicationDate": "2004-07-01",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, U.S. Gov't, P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 85,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Cloning, Molecular",
+     "Cytokines",
+     "Gene Deletion",
+     "Lipoproteins",
+     "Mice",
+     "Mice, SCID",
+     "Peptidoglycan",
+     "Salmonella typhimurium",
+     "Virulence",
+     "Virulence Factors"
+    ],
+    "keywords": [],
+    "substances": [
+     "Cytokines",
+     "Lipoproteins",
+     "Peptidoglycan",
+     "Virulence Factors"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

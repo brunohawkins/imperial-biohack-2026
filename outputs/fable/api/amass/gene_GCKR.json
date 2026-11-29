@@ -1,0 +1,222 @@
+{
+ "core": "genecore",
+ "query": "GCKR",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_9ll6J7I2bD1ElZ3yTZxznSiqKHk",
+    "ensemblGeneId": "ENSG00000084734",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4196",
+    "symbol": "GCKR",
+    "name": "glucokinase regulator",
+    "synonyms": [
+     "GKRP",
+     "Glucokinase regulator",
+     "FGQTL5"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a protein belonging to the GCKR subfamily of the SIS (Sugar ISomerase) family of proteins. The gene product is a regulatory protein that inhibits glucokinase in liver and pancreatic islet cells by binding non-covalently to form an inactive complex with the enzyme. This gene is considered a susceptibility gene candidate for a form of maturity-onset diabetes of the young (MODY). [provided by RefSeq, Jul 2008]",
+    "location": "2p23.3",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "2646",
+    "hgncId": "HGNC:4196",
+    "uniprotIds": [
+     "Q14397"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000264717.7",
+     "NM_001486.4"
+    ],
+    "omimId": [
+     "600842"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": [
+     {
+      "event": "alcoholism",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000084734",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "ethanol induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme"
+     ],
+     "leafChemblClassId": 1
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 294,
+      "expected": 291.83,
+      "oe": 1.0074,
+      "oeLower": 0.916,
+      "oeUpper": 1.1096,
+      "constraintZ": -0.0758
+     },
+     "missense": {
+      "observed": 784,
+      "expected": 782.15,
+      "oe": 1.0024,
+      "oeLower": 0.9455,
+      "oeUpper": 1.0633,
+      "constraintZ": -0.0283
+     },
+     "lossOfFunction": {
+      "observed": 73,
+      "expected": 82.945,
+      "oe": 0.8801,
+      "oeLower": 0.7287,
+      "oeUpper": 1.0693,
+      "loeuf": 1.0693,
+      "pli": 0,
+      "loeufDecile": 6,
+      "loeufRank": 11810
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1240,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0521,
+     "medianGeneEffect": 0.0511,
+     "minGeneEffect": -0.3852,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_GIQuHvf5LVE77elvzJh3PYFeWHc",
+    "ensemblGeneId": "ENSG00000012983",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6867",
+    "symbol": "MAP4K5",
+    "name": "mitogen-activated protein kinase kinase kinase kinase 5",
+    "synonyms": [
+     "KHS1",
+     "GCKR",
+     "KHS",
+     "MEK kinase kinase 5",
+     "MEKKK 5",
+     "MAPKKKK5"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the serine/threonine protein kinase family, that is highly similar to yeast SPS1/STE20 kinase. Yeast SPS1/STE20 functions near the beginning of the MAP kinase signal cascades that is essential for yeast pheromone response. This kinase was shown to activate Jun kinase in mammalian cells, which suggested a role in stress response. Two alternatively spliced transcript variants encoding the same protein have been described for this gene. [provided by RefSeq, Jul 2008]",
+    "location": "14q22.1",
+    "chromosome": "14",
+    "strand": "-",
+    "entrezGeneId": "11183",
+    "hgncId": "HGNC:6867",
+    "uniprotIds": [
+     "Q9Y4K4"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3776",
+      "name": "MAP4K family (GCK-I subfamily)"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000682126.1",
+     "NM_006575.6"
+    ],
+    "omimId": [
+     "604923"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:6867",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Literature",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Kinase",
+      "Protein Kinase",
+      "STE protein kinase group",
+      "STE protein kinase STE20 family",
+      "STE protein kinase KHS subfamily"
+     ],
+     "leafChemblClassId": 341
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 347,
+      "expected": 335,
+      "oe": 1.0358,
+      "oeLower": 0.9489,
+      "oeUpper": 1.1321,
+      "constraintZ": -0.3911
+     },
+     "missense": {
+      "observed": 907,
+      "expected": 1010.9,
+      "oe": 0.8972,
+      "oeLower": 0.8497,
+      "oeUpper": 0.9478,
+      "constraintZ": 1.3936
+     },
+     "lossOfFunction": {
+      "observed": 82,
+      "expected": 135.6,
+      "oe": 0.6047,
+      "oeLower": 0.5059,
+      "oeUpper": 0.7266,
+      "loeuf": 0.7266,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6250
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 80,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0141,
+     "medianGeneEffect": 0.0213,
+     "minGeneEffect": -0.4112,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

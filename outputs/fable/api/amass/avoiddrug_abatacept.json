@@ -1,0 +1,84 @@
+{
+ "core": "drugcore",
+ "query": "abatacept",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_ScALdiKQnWdqyvt7cZqOjWysGyv",
+    "chemblId": "CHEMBL1201823",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201823",
+    "name": "ABATACEPT",
+    "description": "Protein drug with a maximum clinical stage of Approval (across all indications), with 10 approved and 73 investigational indications.",
+    "synonyms": [
+     "Abatacept",
+     "Abatacept (genetical recombination)",
+     "Abatacept recombinant",
+     "BMS-188667",
+     "CTLA4-IGG4M",
+     "RG-1046",
+     "RG-2077",
+     "aba",
+     "ctla-4 ig",
+     "ctla4-ig",
+     "ctla4ig",
+     "rg2077"
+    ],
+    "tradeNames": [
+     "Orencia",
+     "Orencia clickject"
+    ],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "T-lymphocyte activation antigen CD86 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000114013",
+        "symbol": "CD86",
+        "name": "CD86 molecule",
+        "synonyms": [
+         "B7.2",
+         "B7-2",
+         "CD28LG2",
+         "B70",
+         "BU63",
+         "CD86 v6",
+         "FUN-1",
+         "LAB72"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "T-lymphocyte activation antigen CD80 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000121594",
+        "symbol": "CD80",
+        "name": "CD80 molecule",
+        "synonyms": [
+         "B7.1",
+         "B7-1",
+         "CD28LG",
+         "CD28LG1",
+         "B7",
+         "LAB7",
+         "BB1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

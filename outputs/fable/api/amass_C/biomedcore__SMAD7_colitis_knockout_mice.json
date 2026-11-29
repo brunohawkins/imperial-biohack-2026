@@ -1,0 +1,320 @@
+{
+ "core": "biomedcore",
+ "query": "SMAD7 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_TnkEOGoiR6nsduLPf4AsKhg8Dzt",
+    "pmid": "26520128",
+    "pmcid": null,
+    "doi": "10.1007/978-1-4939-2966-5_14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26520128/",
+    "title": "Generation and Characterization of Smad7 Conditional Knockout Mice",
+    "abstract": "Smad7 is an important negative modulator that regulates the duration and strength of TGF-\u03b2 signaling. Dysregulation of Smad7 is associated with the pathogenesis of many human diseases. Various mouse models are developed to facilitate addressing the physiological functions of Smad7. We have recently demonstrated that loss of Smad7 function by deletion in its MH2 domain leads to multiple cardiac defects and aggravates ethanol-induced liver injury. Here, we describe the procedure to construct and characterize the Smad7 conditional knockout mice.",
+    "authors": [
+     "Yi Pan",
+     "Yan Chen"
+    ],
+    "journal": "Methods in molecular biology (Clifton, N.J.)",
+    "issn": "1064-3745",
+    "volumeIssue": "1344",
+    "language": "eng",
+    "publicationDate": "2016-01-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 2,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Chromosomes, Artificial, Bacterial",
+     "Embryonic Stem Cells",
+     "Gene Knockout Techniques",
+     "Gene Targeting",
+     "Genetic Vectors",
+     "Mice",
+     "Mice, Knockout",
+     "Mutation",
+     "Smad7 Protein"
+    ],
+    "keywords": [
+     "Gene deletion",
+     "Heart development",
+     "Mouse model",
+     "Smad7"
+    ],
+    "substances": [
+     "Smad7 Protein"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_ET3Pj322v5Q0y5Mp2Q3JzyOm2Ye",
+    "pmid": "29668937",
+    "pmcid": null,
+    "doi": "10.1093/ibd/izy062",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29668937/",
+    "title": "Knockdown of Smad7 With a Specific Antisense Oligonucleotide Attenuates Colitis and Colitis-Driven Colonic Fibrosis in Mice",
+    "abstract": "Background: \nIn Crohn's disease (CD), the pathogenic immune response is associated with high Smad7, an inhibitor of TGF-\u03b21 signaling. Smad7 knockdown with Mongersen, a specific antisense oligonucleotide-containing compound, restores TGF-\u03b21 activity leading to inhibition of inflammatory signals and associates with clinical benefit in CD patients. As TGF-\u03b21 is pro-fibrogenic, it remains unclear whether Mongersen-induced Smad7 inhibition increases the risk of intestinal fibrosis. We assessed the impact of Smad7 inhibition on the course of colitis-driven intestinal fibrosis in mice.\nMethods: \nBALB/c mice were rectally treated with increasing doses of trinitrobenzene sulfonic acid (TNBS) for 8 or 12 weeks. The effect of oral Smad7 antisense or control oligonucleotide, administered to mice starting from week 5 or week 8, respectively, on mucosal inflammation and colitis-associated colonic fibrosis was assessed. Mucosal samples were analyzed for Smad7 by immunoblotting and immunohistochemistry, TGF-\u03b21 by enzyme-linked immunosorbent assay, and collagen by immunohistochemistry.\nResults: \nTNBS-induced chronic colitis was associated with colonic deposition of collagen I and fibrosis, which were evident at week 8 and became more pronounced at week 12. TNBS treatment enhanced Smad7 in both colonic epithelial and lamina propria mononuclear cells. Colitic mice treated with Smad7 antisense oligonucleotide exhibited reduced signs of colitis, less collagen deposition, and diminished fibrosis. These findings were associated with diminished synthesis of TGF-\u03b21 and reduced p-Smad3 protein expression.\nConclusion: \nAttenuation of colitis with Smad7 antisense oligonucleotide limits development of colonic fibrosis.",
+    "authors": [
+     "Roberta Izzo",
+     "Gerolamo Bevivino",
+     "Veronica De Simone",
+     "Silvia Sedda",
+     "Ivan Monteleone",
+     "Irene Marafini",
+     "Martina Di Giovangiulio",
+     "Angelamaria Rizzo",
+     "Eleonora Franz\u00e8",
+     "Alfredo Colantoni",
+     "Angela Ortenzi",
+     "Giovanni Monteleone"
+    ],
+    "journal": "Inflammatory bowel diseases",
+    "issn": "1078-0998",
+    "volumeIssue": "24(6)",
+    "language": "eng",
+    "publicationDate": "2018-05-18",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 41,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Collagen Type I",
+     "Colon",
+     "Crohn Disease",
+     "Disease Models, Animal",
+     "Down-Regulation",
+     "Female",
+     "Fibrosis",
+     "Gene Knockdown Techniques",
+     "Mice",
+     "Mice, Inbred BALB C",
+     "Oligonucleotides",
+     "Oligonucleotides, Antisense",
+     "Signal Transduction",
+     "Smad3 Protein",
+     "Smad7 Protein",
+     "Transforming Growth Factor beta1",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [],
+    "substances": [
+     "Collagen Type I",
+     "Oligonucleotides",
+     "Oligonucleotides, Antisense",
+     "Smad3 Protein",
+     "Smad3 protein, mouse",
+     "Smad7 Protein",
+     "Smad7 protein, mouse",
+     "Transforming Growth Factor beta1",
+     "Trinitrobenzenesulfonic Acid",
+     "GED0301"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Z1WQSocxINxBYUa4pRUCqgpvrkq",
+    "pmid": "33920230",
+    "pmcid": "PMC8069188",
+    "doi": "10.3390/ijms22083922",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33920230/",
+    "title": "Involvement of Smad7 in Inflammatory Diseases of the Gut and Colon Cancer",
+    "abstract": "In physiological conditions, the human intestinal mucosa is massively infiltrated with various subsets of immune cells, the activity of which is tightly regulated by several counter-regulatory factors. One of these factors is transforming growth factor-\u03b21 (TGF-\u03b21), a cytokine produced by multiple cell types and targeting virtually all the intestinal mucosal cells. Binding of TGF-\u03b21 to its receptors triggers Smad2/3 signaling, thus culminating in the attenuation/suppression of immune-inflammatory responses. In patients with Crohn's disease and patients with ulcerative colitis, the major human inflammatory bowel diseases (IBD), and in mice with IBD-like colitis, there is defective TGF-\u03b21/Smad signaling due to high levels of the intracellular inhibitor Smad7. Pharmacological inhibition of Smad7 restores TGF-\u03b21 function, thereby reducing inflammatory pathways in patients with IBD and colitic mice. On the other hand, transgenic over-expression of Smad7 in T cells exacerbates colitis in various mouse models of IBD. Smad7 is also over-expressed in other inflammatory disorders of the gut, such as refractory celiac disease, necrotizing enterocolitis and cytomegalovirus-induced colitis, even though evidence is still scarce and mainly descriptive. Furthermore, Smad7 has been involved in colon carcinogenesis through complex and heterogeneous mechanisms, and Smad7 polymorphisms could influence cancer prognosis. In this article, we review the data about the expression and role of Smad7 in intestinal inflammation and cancer.",
+    "authors": [
+     "Edoardo Troncone",
+     "Irene Marafini",
+     "Carmine Stolfi",
+     "Giovanni Monteleone"
+    ],
+    "journal": "International journal of molecular sciences",
+    "issn": "1422-0067",
+    "volumeIssue": "22(8)",
+    "language": "eng",
+    "publicationDate": "2021-04-10",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 20,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colonic Neoplasms",
+     "Disease Models, Animal",
+     "Gastrointestinal Microbiome",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Intestinal Mucosa",
+     "Mice",
+     "Oligonucleotides, Antisense",
+     "Signal Transduction",
+     "Smad7 Protein",
+     "Transforming Growth Factor beta1"
+    ],
+    "keywords": [
+     "Crohn\u2019s disease",
+     "TGF-beta",
+     "inflammatory bowel diseases",
+     "ulcerative colitis"
+    ],
+    "substances": [
+     "Oligonucleotides, Antisense",
+     "SMAD7 protein, human",
+     "Smad7 Protein",
+     "TGFB1 protein, human",
+     "Transforming Growth Factor beta1"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_KHFYfvQDxkpLIwkbY0Sk8uNPjcq",
+    "pmid": "23155305",
+    "pmcid": "PMC3484333",
+    "doi": "10.3748/wjg.v18.i40.5664",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23155305/",
+    "title": "Role of Smad7 in inflammatory bowel diseases",
+    "abstract": "Crohn's disease and ulcerative colitis, the major forms of inflammatory bowel diseases (IBD) in man, are complex diseases in which genetic and environmental factors interact to promote an excessive mucosal immune response directed against normal components of the bacterial microflora. There is also evidence that the pathologic process is due to defects in counter-regulatory mechanisms, such as those involving the immunosuppressive cytokine transforming growth factor (TGF)-\u03b21. Indeed, studies in human IBD tissues and murine models of colitis have documented a disruption of TGF-\u03b21 signalling marked by a block in the phosphorylation of Smad3, a signalling molecule associated with the activated TGF-\u03b2 receptor, due to up-regulation of Smad7, an intracellular inhibitor of Smad3 phosphorylation. Knock-down of Smad7 with a specific antisense oligonucleotide restores TGF-\u03b21/Smad3 signalling, thus resulting in a marked suppression of inflammatory cytokine production and attenuation of murine colitis. These findings together with the demonstration that Smad7 antisense oligonucleotide is not toxic when administered in mice have paved the way for the development of a Smad7 antisense oligonucleotide-based pharmaceutical compound that is now ready to enter the clinics. In this article we review the available data supporting the pathogenic role of Smad7 in IBD and discuss whether and how Smad7 antisense therapy could help dampen the ongoing inflammation in IBD.",
+    "authors": [
+     "Giovanni Monteleone",
+     "Roberta Caruso",
+     "Francesco Pallone"
+    ],
+    "journal": "World journal of gastroenterology",
+    "issn": "1007-9327",
+    "volumeIssue": "18(40)",
+    "language": "eng",
+    "publicationDate": "2012-10-28",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Genetic Therapy",
+     "Humans",
+     "Oligonucleotides, Antisense",
+     "Signal Transduction",
+     "Smad7 Protein",
+     "Transforming Growth Factor beta1"
+    ],
+    "keywords": [
+     "Antisense oligonucleotides",
+     "Gut inflammation",
+     "Inflammatory bowel diseases",
+     "Smad7",
+     "Transforming growth factor-\u03b21"
+    ],
+    "substances": [
+     "Oligonucleotides, Antisense",
+     "SMAD7 protein, human",
+     "Smad7 Protein",
+     "TGFB1 protein, human",
+     "Transforming Growth Factor beta1"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_2Pw3M3rrElH9DyWGbPYWr3SWya1",
+    "pmid": "30315770",
+    "pmcid": null,
+    "doi": "10.1053/j.gastro.2018.10.023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30315770/",
+    "title": "Alternative Splice Forms of CYLD Mediate Ubiquitination of SMAD7 to Prevent TGFB Signaling and Promote Colitis",
+    "abstract": "BACKGROUND & AIMS: \nThe CYLD lysine 63 deubiquitinase gene (CYLD) encodes tumor suppressor protein that is mutated in familial cylindromatosus, and variants have been associated with Crohn disease (CD). Splice forms of CYLD that lack exons 7 and 8 regulate transcription factors and functions of immune cells. We examined the expression of splice forms of CYLD in colon tissues from patients with CD and their effects in mice.\nMETHODS: \nWe performed immunohistochemical analyses of colon tissues from patients with untreated CD and patients without inflammatory bowel diseases (controls). We obtained mice that expressed splice forms of CYLD (sCYLD mice) without or with SMAD7 (sCYLD/SMAD7 mice) from transgenes and CYLD-knockout mice (with or without transgenic expression of SMAD7) and performed endoscopic analyses. Colitis was induced in Rag1-/- mice by transfer of CD4+ CD62L+ T cells from C57/Bl6 or transgenic mice. T cells were isolated from mice and analyzed by flow cytometry and quantitative real-time polymerase chain reaction and intestinal tissues were analyzed by histology and immunohistochemistry. CYLD forms were expressed in mouse embryonic fibroblasts, primary T cells, and HEK293T cells, which were analyzed by immunoblot, mobility shift, and immunoprecipitation assays.\nRESULTS: \nThe colonic lamina propria from patients with CD was infiltrated by T cells and had higher levels of sCYLD (but not full-length CYLD) and SMAD7 than tissues from controls. Incubation of mouse embryonic fibroblasts and T cells with transforming growth factor \u03b2 increased their production of sCYLD and decreased full-length CYLD. Transgenic expression of sCYLD and SMAD7 in T cells prevented the differentiation of regulatory T cells and T-helper type 17 cells and increased the differentiation of T-helper type 1 cells. The same effects were observed in colon tissues from sCYLD/SMAD7 mice but not in those from CYLD-knockout SMAD7 mice. The sCYLD mice had significant increases in the numbers of T-helper type 1 cells and CD44high CD62Llow memory-effector CD4+ T cells in the spleen and mesenteric lymph nodes compared with wild-type mice; sCYLD/SMAD7 mice had even larger increases. The sCYLD/SMAD7 mice spontaneously developed severe colitis, with infiltration of the colon by dendritic cells, neutrophils, macrophages, and CD4+ T cells and increased levels of Ifng, Il6, Il12a, Il23a, and Tnf mRNAs. Co-transfer of regulatory T cells from wild-type, but not from sCYLD/SMAD7, mice prevented the induction of colitis in Rag1-/- mice by CD4+ T cells. We found increased levels of poly-ubiquitinated SMAD7 in sCYLD CD4+ T cells. CYLD formed a nuclear complex with SMAD3, whereas sCYLD recruited SMAD7 to the nucleus, which inhibited the expression of genes regulated by SMAD3 and SMAD4. We found that sCYLD mediated lysine 63-linked ubiquitination of SMAD7. The sCYLD-SMAD7 complex inhibited transforming growth factor \u03b2 signaling in CD4+ T cells.\nCONCLUSIONS: \nLevels of the spliced form of CYLD are increased in colon tissues from patients with CD. sCYLD mediates ubiquitination and nuclear translocation of SMAD7 and thereby decreases transforming growth factor \u03b2 signaling in T cells. This prevents immune regulatory mechanisms and leads to colitis in mice.",
+    "authors": [
+     "Yilang Tang",
+     "Sonja Rei\u00dfig",
+     "Elke Glasmacher",
+     "Tommy Regen",
+     "Florian Wanke",
+     "Alexei Nikolaev",
+     "Katharina Gerlach",
+     "Vanessa Popp",
+     "Khalad Karram",
+     "Massimo Claudio Fantini",
+     "J\u00f6rn M. Schattenberg",
+     "Peter R. Galle",
+     "Markus F. Neurath",
+     "Benno Weigmann",
+     "Florian C. Kurschus",
+     "Nadine H\u00f6velmeyer",
+     "Ari Waisman"
+    ],
+    "journal": "Gastroenterology",
+    "issn": "0016-5085",
+    "volumeIssue": "156(3)",
+    "language": "eng",
+    "publicationDate": "2018-10-10",
+    "lastUpdateDate": "2026-03-11",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Comparative Study",
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 35,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Biopsy, Needle",
+     "Crohn Disease",
+     "Cysteine Endopeptidases",
+     "Deubiquitinating Enzyme CYLD",
+     "Disease Models, Animal",
+     "Flow Cytometry",
+     "Humans",
+     "Immunohistochemistry",
+     "Intestinal Mucosa",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Transgenic",
+     "Random Allocation",
+     "Reference Values",
+     "Signal Transduction",
+     "Smad7 Protein",
+     "Transforming Growth Factor beta1",
+     "Ubiquitination"
+    ],
+    "keywords": [
+     "Cytokine Signaling",
+     "Immune Regulation",
+     "Post-translational Modification",
+     "Transcription Factor"
+    ],
+    "substances": [
+     "SMAD7 protein, human",
+     "Smad7 Protein",
+     "Tgfb1 protein, mouse",
+     "Transforming Growth Factor beta1",
+     "CYLD protein, mouse",
+     "Deubiquitinating Enzyme CYLD",
+     "Cysteine Endopeptidases"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

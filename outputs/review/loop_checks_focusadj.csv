@@ -1,0 +1,10 @@
+,value
+n_inflamed,48.0
+rho_signature_vs_inflmyeloid,0.696
+null_median_rho,0.018
+null_95pct_rho,0.269
+empirical_p,0.0
+rho_focusdepth_vs_inflmyeloid,0.636
+rho_focusdepth_vs_signature,0.625
+partial_rho_given_log10_focus_cells,0.495
+partial_p,0.00034979877398416654

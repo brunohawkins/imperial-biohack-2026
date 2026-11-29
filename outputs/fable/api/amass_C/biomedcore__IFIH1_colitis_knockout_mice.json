@@ -1,0 +1,286 @@
+{
+ "core": "biomedcore",
+ "query": "IFIH1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_O34T4Zg7EFnCCMusCUAAm1SqTUc",
+    "pmid": "25579795",
+    "pmcid": "PMC5084092",
+    "doi": "10.1007/s10096-014-2309-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25579795/",
+    "title": "The RIG-I-like helicase receptor MDA5 (IFIH1) is involved in the host defense against Candida infections",
+    "abstract": "The induction of host defense against Candida species is initiated by recognition of the fungi by pattern recognition receptors and activation of downstream pathways that produce inflammatory mediators essential for infection clearance. In this study, we present complementary evidence based on transcriptome analysis, genetics, and immunological studies in knockout mice and humans that the cytosolic RIG-I-like receptor MDA5 (IFIH1) has an important role in the host defense against C. albicans. Firstly, IFIH1 expression in macrophages is specifically induced by invasive C. albicans hyphae, and patients suffering from chronic mucocutaneous candidiasis (CMC) express lower levels of MDA5 than healthy controls. Secondly, there is a strong association between missense variants in the IFIH1 gene (rs1990760 and rs3747517) and susceptibility to systemic Candida infections. Thirdly, cells from Mda5 knockout mice and human peripheral blood mononuclear cells (PBMCs) with different IFIH1 genotypes display an altered cytokine response to C. albicans. These data strongly suggest that MDA5 is involved in immune responses to Candida infection. As a receptor for viral RNA, MDA5 until now has been linked to antiviral host defense, but these novel studies show unexpected effects in antifungal immunity as well. Future studies are warranted to explore the potential of MDA5 as a novel target for immunotherapeutic strategies. ",
+    "authors": [
+     "Martin Jaeger",
+     "Robin van der Lee",
+     "Shih\u2010Chin Cheng",
+     "Melissa D. Johnson",
+     "Vinod Kumar",
+     "Aylwin Ng",
+     "Theo S. Plantinga",
+     "Sanne P. Smeekens",
+     "Marije Oosting",
+     "X. Wang",
+     "Winfried Barchet",
+     "Katherine A. Fitzgerald",
+     "Leo A. B. Joosten",
+     "John R. Perfect",
+     "Cisca Wijmenga",
+     "Frank L. van de Veerdonk",
+     "Martijn A. Huynen",
+     "Ramnik J. Xavier",
+     "Bart Jan Kullberg",
+     "Mihai G. Netea"
+    ],
+    "journal": "European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology",
+    "issn": "0934-9723",
+    "volumeIssue": "34(5)",
+    "language": "eng",
+    "publicationDate": "2015-01-13",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 86,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adult",
+     "Animals",
+     "Candida",
+     "Candidemia",
+     "Cells, Cultured",
+     "Cohort Studies",
+     "DEAD-box RNA Helicases",
+     "Disease Susceptibility",
+     "Humans",
+     "Interferon-Induced Helicase, IFIH1",
+     "Leukocytes, Mononuclear",
+     "Mice, Knockout",
+     "Polymorphism, Single Nucleotide"
+    ],
+    "keywords": [],
+    "substances": [
+     "IFIH1 protein, human",
+     "DEAD-box RNA Helicases",
+     "Interferon-Induced Helicase, IFIH1"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_CNptCPKIF51RCWgAilRCKj7Bacm",
+    "pmid": "38328221",
+    "pmcid": "PMC10849491",
+    "doi": "10.1101/2024.01.20.576482",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38328221/",
+    "title": "The IFIH1-A946T risk variant promotes diabetes in a sex-dependent manner",
+    "abstract": "Type 1 diabetes (T1D) is an autoimmune disease in which pancreatic islet \u03b2-cells are attacked by the immune system, resulting in insulin deficiency and hyperglycemia. One of the top non-synonymous single-nucleotide polymorphisms (SNP) associated with T1D is in the interferon-induced helicase C domain-containing protein 1 ( IFIH1 ), which encodes an anti-viral cytosolic RNA sensor. This SNP results in an alanine to threonine substitution at amino acid 946 (IFIH1 A946T ) and confers an increased risk for several autoimmune diseases, including T1D. We hypothesized that the IFIH1 A946T risk variant, ( IFIH1 R ) would promote T1D pathogenesis by stimulating type I interferon (IFN I) signaling leading to immune cell alterations. To test this, we developed Ifih1 R knock-in mice on the non-obese diabetic (NOD) mouse background, a spontaneous T1D model. Our results revealed a modest increase in diabetes incidence and insulitis in Ifih1 R compared to non-risk Ifih1 ( Ifih1 NR ) mice and a significant acceleration of diabetes onset in Ifih1 R females. Ifih1 R mice exhibited a significantly enhanced interferon stimulated gene (ISG) signature compared to Ifih1 NR , indicative of increased IFN I signaling. Ifih1 R mice exhibited an increased frequency of plasma cells as well as tissue-dependent changes in the frequency and activation of CD8 + T cells. Our results indicate that IFIH1 R may contribute to T1D pathogenesis by altering the frequency and activation of immune cells. These findings advance our knowledge on the connection between the rs1990760 variant and T1D. Further, these data are the first to demonstrate effects of Ifih1 R in NOD mice, which will be important to consider for the development of therapeutics for T1D.",
+    "authors": [
+     "Amanda J. Stock",
+     "Pierina Gonzalez-Paredes",
+     "Luciana Previato de Almeida",
+     "Stanley D. Kosanke",
+     "Srinivaas Chetlur",
+     "Hannah Budde",
+     "Paul Wakenight",
+     "Theresa A. Zwingman",
+     "Aaron B.I. Rosen",
+     "Eric J. Allenspach",
+     "Kathleen J. Millen",
+     "Jane H. Buckner",
+     "David J. Rawlings",
+     "Jacquelyn A. Gorman"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "issn": "2692-8205",
+    "volumeIssue": "",
+    "language": "eng",
+    "publicationDate": "2024-01-23",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Preprint",
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_S3h4b2KbrVuIAcMYtL87MTZVkTn",
+    "pmid": "29261815",
+    "pmcid": "PMC5738114",
+    "doi": "10.1371/journal.pone.0190074",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29261815/",
+    "title": "Knockdown of myeloid cell hypoxia-inducible factor-1\u03b1 ameliorates the acute pathology in DSS-induced colitis",
+    "abstract": "Inflammation and hypoxia are hallmarks of inflammatory bowel disease. Low oxygen levels activate hypoxia-inducible factors as central transcriptional regulators of cellular responses to hypoxia, particularly in myeloid cells where hypoxia-inducible factors control immune cell function and survival. Still, the role of myeloid hypoxia-inducible factor-1 during inflammatory bowel disease remains poorly defined. We therefore investigated the role of hypoxia-inducible factor-1 for myeloid cell function and immune response during colitis. Experimental colitis was induced by administration of 2.5% dextran sulfate sodium to mice with a conditional knockout of hypoxia-inducible factor-1\u03b1 in myeloid cells and their wild type siblings. Murine colon tissue was examined by histologic analysis, immunohistochemistry, and quantitative polymerase chain reaction. Induction of experimental colitis increased levels of hypoxia and accumulation of hypoxia-inducible factor-1\u03b1 positive cells in colon tissue of both treated groups. Myeloid hypoxia-inducible factor-1\u03b1 knockout reduced weight loss and disease activity index when compared to wild type mice. Knockout mice displayed less infiltration of macrophages into intestinal mucosa and reduced mRNA expression of markers for dendritic cells and interleukin-17 secreting T helper cells. Expression of inflammatory and anti-inflammatory cytokines also showed a reduced and delayed induction in myeloid hypoxia-inducible factor-1\u03b1 knockout mice. Our results show a disease promoting role of myeloid hypoxia-inducible factor-1 during intestinal inflammation. This might result from a hypoxia-inducible factor-1 dependent increase in pro-inflammatory interleukin-17 secreting T helper cells in the absence of obvious changes in regulatory T cells. In contrast, knockout mice appear to shift the balance to anti-inflammatory signals and cells resulting in milder intestinal inflammation.",
+    "authors": [
+     "Veronika B\u00e4cker",
+     "Fung-Yi Cheung",
+     "Jens T. Siveke",
+     "Joachim Fandrey",
+     "Sandra Winning"
+    ],
+    "journal": "PloS one",
+    "issn": "1932-6203",
+    "volumeIssue": "12(12)",
+    "language": "eng",
+    "publicationDate": "2017-12-20",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 59,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Cell Hypoxia",
+     "Cell Polarity",
+     "Colitis",
+     "Colon",
+     "Cytokines",
+     "Dextran Sulfate",
+     "Female",
+     "Gene Knockdown Techniques",
+     "Hypoxia",
+     "Hypoxia-Inducible Factor 1, alpha Subunit",
+     "Inflammation",
+     "Macrophages",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Myeloid Cells",
+     "RNA, Messenger",
+     "T-Lymphocytes, Regulatory"
+    ],
+    "keywords": [],
+    "substances": [
+     "Cytokines",
+     "Hypoxia-Inducible Factor 1, alpha Subunit",
+     "RNA, Messenger",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_DWvF0HqZx9jmQ6JkHjXH63n1mIt",
+    "pmid": "34189822",
+    "pmcid": null,
+    "doi": "10.1002/ajmg.a.62397",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34189822/",
+    "title": "Severe diarrhea in a 10-year-old girl with Aicardi-Goutie\u0300res syndrome due to IFIH1 gene mutation",
+    "abstract": "Interferon-induced with helicase C domain 1 (IFIH1) is a cytosolic sensor of dsRNA that induces an anti-viral Type I interferon (IFN) state. A gain-of-function mutation in IFIH1 can cause increased Type I IFN activity and is clinically associated with Aicardi-Goutie\u0300res syndrome (AGS). AGS is a multisystem disease, characterized as an early-onset progressive encephalopathy with basal ganglia calcification and systemic lupus erythematosus-like features. Gastrointestinal manifestation is rare in AGS patients. We described a 10-year-old female patient with a heterozygous IFIH1 gene mutation who presented with gastrointestinal colitis, cystitis and very severe diarrhea as initial major manifestations of AGS. Proteinuria with high titer of antinuclear antibody and anti-double-stranded DNA was found in this patient. She also had growth retardation and a history of seizures (about two episodes each year) but without attacks until 7 years old. Serum cytokines detected by flow cytometry indicated extremely high level of interleukin 6 (1970.1 pg/ml) and IFN-\u03b1 (204.1 pg/ml). A contrast-enhanced CT scan of the whole abdomen and an intestinal hydro-MRI indicated that the walls of her stomach, small bowel, colon, and bladder were in various degrees of edema and thickened states. Whole exome sequencing analysis indicated that she harbors an IFIH1 heterozygous mutation (c.2336G > A (p.R779H)) in both blood and intestinal samples. Abundant inflammatory cells infiltration into the intestinal epithelium was observed by immunohistochemical staining. Positive staining of caspase 4 and caspase 5 suggested that the signaling pathway of pyroptosis was involved in the mechanism of intestinal inflammation in AGS. Diarrhea was significantly improved after steroids and intravenous immunoglobulin treatments. Gastrointestinal colitis and cystitis can be rare manifestations of AGS with IFIH1 mutation. Caspase and its related inflammasome pathway may involve in the pathogenesis of AGS.",
+    "authors": [
+     "Meiping Lu",
+     "Kun Zhu",
+     "Qi Zheng",
+     "Xiaohui Ma",
+     "Lixia Zou"
+    ],
+    "journal": "American journal of medical genetics. Part A",
+    "issn": "1552-4825",
+    "volumeIssue": "185(10)",
+    "language": "eng",
+    "publicationDate": "2021-06-29",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Case Reports",
+     "Research Support, Non-U.S. Gov't",
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 9,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Autoimmune Diseases of the Nervous System",
+     "Child",
+     "Diarrhea",
+     "Female",
+     "Heterozygote",
+     "Humans",
+     "Interferon-Induced Helicase, IFIH1",
+     "Interferons",
+     "Magnetic Resonance Imaging",
+     "Mutation",
+     "Nervous System Malformations"
+    ],
+    "keywords": [
+     "Aicardi-Goutieres syndrome",
+     "IFIH1",
+     "caspase",
+     "diarrhea"
+    ],
+    "substances": [
+     "Interferons",
+     "IFIH1 protein, human",
+     "Interferon-Induced Helicase, IFIH1"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_WVVkAKG4ryhqP01OB91oeVPGFEU",
+    "pmid": "36973184",
+    "pmcid": null,
+    "doi": "10.1111/1756-185X.14668",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36973184/",
+    "title": "IFIH1 was predicted as a key biomarker in primary Sjo\u0308gren's syndrome based on transcriptome analysis and experimental verification in patients and mice",
+    "abstract": "OBJECTIVES: \nTo investigate the novel key genes and biological processes that may lead to primary Sjo\u0308gren' s syndrome (pSS).\nMETHODS: \nWe downloaded datasets about peripheral blood samples of pSS patients and healthy controls (GSE51092, GSE84844, and GSE66795) from Gene Expression Omnibus database. The weighted co-expression network analysis and differential expression analysis first were implemented. After that, protein-protein network interaction and Support Vector Machines were applied in the meantime to take intersection for key genes. Moreover, we conducted immune cell infiltration analysis to explore the relationship between the gene expression and concentration of immune cells in peripheral blood. Lastly, the expression of key genes was verified in pSS patients and murine models by reverse-transcription polymerase chain reaction. Meanwhile, correlation analysis of gene expression and disease activity was also performed.\nRESULTS: \nOnly 1 key gene, interferon induced with helicase c domain 1 (IFIH1), was identified to be both significantly up-regulated and important for the diagnosis of pSS. The increased expression of IFIH1 in peripheral blood was confirmed in data sets, patients and non-obese diabetic (NOD) mice. Its expression was correlated with disease activity in patients as well. In addition, the IFIH1 expression was also increased in spleen and salivary glands infiltrated with lymphocytes in NOD mice. Furthermore, immune cell infiltration analysis showed that the expression of IFIH1 was positively correlated with the proportion of memory B cells and activated dendritic cells, and negatively correlated with the proportion of macrophage M0.\nCONCLUSIONS: \nHere, bioinformatics analyses and experimental assays were performed to provide a new insight for understanding of pSS. IFIH1 may be a new diagnostic marker or therapeutic target for pSS.",
+    "authors": [
+     "Dan Wu",
+     "Liang Chen",
+     "Dandan Wang",
+     "Yuchun Wang",
+     "Genhong Yao",
+     "Lingyun Sun"
+    ],
+    "journal": "International journal of rheumatic diseases",
+    "issn": "1756-1841",
+    "volumeIssue": "26(5)",
+    "language": "eng",
+    "publicationDate": "2023-03-27",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 3,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Mice",
+     "Biomarkers",
+     "Gene Expression Profiling",
+     "Interferon-Induced Helicase, IFIH1",
+     "Interferons",
+     "Mice, Inbred NOD",
+     "Sjogren's Syndrome",
+     "Humans"
+    ],
+    "keywords": [
+     "\nIFIH1\n",
+     "diagnostic biomarker",
+     "key gene",
+     "pathogenesis",
+     "primary Sjo\u0308gren's syndrome"
+    ],
+    "substances": [
+     "Biomarkers",
+     "Interferon-Induced Helicase, IFIH1",
+     "Interferons",
+     "IFIH1 protein, human"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

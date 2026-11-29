@@ -1,0 +1,7 @@
+{
+ "core": "drugcore",
+ "query": "BANK1",
+ "response": {
+  "data": []
+ }
+}

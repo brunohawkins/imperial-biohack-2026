@@ -1,0 +1,4 @@
+list,n,CD_hits,CD_overlap,CD_rq,CD_recovery,IBD_hits,IBD_overlap,IBD_rq,IBD_recovery,IBDgen_hits,IBDgen_overlap,IBDgen_rq,IBDgen_recovery,worst_recovery,fine_mechanisms_24,axes_ge4_of_7
+otfree_gen_clin_data,100,34,11.9,4.7,16.6,41,14.35,5.93,20.28,34,11.9,4.93,16.83,16.6,17,6
+otfree_gen_clin,100,37,12.95,6.48,19.43,40,14.0,7.57,21.57,34,11.9,6.18,18.08,18.08,17,6
+otfree_data_only,100,5,1.75,0.77,2.52,6,2.1,0.98,3.08,5,1.75,0.79,2.54,2.52,11,1

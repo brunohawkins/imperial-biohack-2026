@@ -1,0 +1,217 @@
+{
+ "core": "genecore",
+ "query": "TNRC18",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_SNnRcBdmfZOUard0gH4lDo71H1b",
+    "ensemblGeneId": "ENSG00000182095",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11962",
+    "symbol": "TNRC18",
+    "name": "trinucleotide repeat containing 18",
+    "synonyms": [
+     "CAGL79",
+     "TNRC18A",
+     "KIAA1856"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Enables histone H3K9me2/3 reader activity. Involved in protein localization to chromatin and transposable element silencing by heterochromatin formation. Located in several cellular components, including cytosol; mitochondrion; and nucleus. Is active in chromatin and nucleus. [provided by Alliance of Genome Resources, Oct 2026]",
+    "location": "7p22.1",
+    "chromosome": "7",
+    "strand": "-",
+    "entrezGeneId": "84629",
+    "hgncId": "HGNC:11962",
+    "uniprotIds": [
+     "O15417"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000430969.6",
+     "NM_001080495.3"
+    ],
+    "omimId": [
+     "620902"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 2449,
+      "expected": 1927.6,
+      "oe": 1.2705,
+      "oeLower": 1.2291,
+      "oeUpper": 1.3136,
+      "constraintZ": -7.0861
+     },
+     "missense": {
+      "observed": 4754,
+      "expected": 4256.6001,
+      "oe": 1.1168,
+      "oeLower": 1.0906,
+      "oeUpper": 1.1439,
+      "constraintZ": -3.2512
+     },
+     "lossOfFunction": {
+      "observed": 69,
+      "expected": 226.7,
+      "oe": 0.3044,
+      "oeLower": 0.2507,
+      "oeUpper": 0.3719,
+      "loeuf": 0.3719,
+      "pli": 1,
+      "loeufDecile": 1,
+      "loeufRank": 1950
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 61,
+     "meanGeneEffect": -0.125,
+     "medianGeneEffect": -0.1118,
+     "minGeneEffect": -0.7834,
+     "topDependencies": [
+      {
+       "cellLineName": "HEL 92.1.7",
+       "depmapId": "ACH-000005",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.7834,
+       "expression": 4.2443
+      },
+      {
+       "cellLineName": "PC-3",
+       "depmapId": "ACH-000090",
+       "tissue": "prostate gland",
+       "disease": "Prostate Adenocarcinoma",
+       "geneEffect": -0.7437,
+       "expression": 3.704
+      },
+      {
+       "cellLineName": "HS-Os-1",
+       "depmapId": "ACH-002069",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.7418,
+       "expression": 4.4548
+      },
+      {
+       "cellLineName": "KNS-60",
+       "depmapId": "ACH-000445",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.7279,
+       "expression": 5.3195
+      },
+      {
+       "cellLineName": "MUTZ-8",
+       "depmapId": "ACH-001577",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.727,
+       "expression": 4.7018
+      },
+      {
+       "cellLineName": "NZM7",
+       "depmapId": "ACH-001990",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.7079,
+       "expression": 4.9936
+      },
+      {
+       "cellLineName": "J82",
+       "depmapId": "ACH-000396",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.6936,
+       "expression": 4.9011
+      },
+      {
+       "cellLineName": "J82",
+       "depmapId": "ACH-000396",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.6936,
+       "expression": 4.8865
+      },
+      {
+       "cellLineName": "OS252",
+       "depmapId": "ACH-001814",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.6872,
+       "expression": 5.7912
+      },
+      {
+       "cellLineName": "H3118",
+       "depmapId": "ACH-002239",
+       "tissue": "craniocervical region",
+       "disease": "Salivary Carcinoma",
+       "geneEffect": -0.6779,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_RzFfYrv7VDC5IoccvEnA8jDw0WF",
+    "ensemblGeneId": "ENSG00000188365",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58212",
+    "symbol": "TNRC18-AS1",
+    "name": "TNRC18 antisense RNA 1",
+    "synonyms": [],
+    "geneType": null,
+    "summary": null,
+    "location": "7p22.1",
+    "chromosome": "7",
+    "strand": "+",
+    "entrezGeneId": null,
+    "hgncId": "HGNC:58212",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

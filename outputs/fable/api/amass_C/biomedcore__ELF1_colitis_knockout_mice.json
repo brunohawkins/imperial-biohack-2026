@@ -1,0 +1,279 @@
+{
+ "core": "biomedcore",
+ "query": "ELF1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_CydsoayFcjdjowwY7yLW4mtdFzd",
+    "pmid": "40467575",
+    "pmcid": "PMC12137937",
+    "doi": "10.1038/s41420-025-02515-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40467575/",
+    "title": "ELF1-mediated transactivation of METTL3/YTHDF2 promotes nucleus pulposus cell senescence via m6A-dependent destabilization of E2F3 mRNA in intervertebral disc degeneration",
+    "abstract": "Intervertebral disc degeneration (IVDD) is a common pathology involving various degenerative diseases of the spine, with nucleus pulposus cell (NPC) senescence playing an important role in its pathogenesis. Transcriptional and epigenetic processes have been increasingly implicated in aging and longevity. E74-like factor 1 (ELF1) is a member of the erythroblast transformation specific family of proteins, which induce gene transcription by binding to gene promoters or enhancer sequences. However, the role of ELF1 in age-related diseases is unclear, with no reports of its involvement in NPC senescence or IVDD. ELF1 expression levels were assessed in human NP samples from IVDD patients, IVDD animal models, and naturally aged NP samples. Adeno-associated virus 5 (AAV5) vector-mediated Elf1 overexpressing mice and Elf1 knockout (KO) mice were used to investigate its role in NPC senescence and IVDD in vivo. The m6A methylase METTL3 and reading protein YTHDF2 were identified as downstream effectors of ELF1 using proteomic sequencing, RNA sequencing, ChIP-seq, promoter prediction, and binding analyses. MepRIP-qPCR, RNA pulldown, and double luciferase point mutation experiments revealed that METTL3 and YTHDF2 can recognize the m6A site on E2F3 mRNA, a key cell cycle gene. Finally, virtual screening techniques and various experiments were used to identify small molecule targets for ELF1 inhibition. ELF1 was found to drive m6A modification changes during NPC aging. The small molecule mycophenolate mofetil (MMF) could successfully target and inhibit ELF1 expression. In senescent NPCs, ELF1 can bind to the METTL3 and YTHDF2 gene promoter regions. Overexpressing METTL3 increased the E2F3 mRNA m6A modification abundance, while YTHDF2 was recruited to recognize this m6A site. This can accelerate the E2F3 mRNA degradation rate and ultimately lead to the onset of G1/S cell cycle arrest in NPC. For the first time, the transcription factor ELF1 has been identified as a novel regulator of NPC senescence and IVDD, which involves the ELF1-METTL3/YTHDF2-m6A-E2F3 axis. MMF, a small molecule designed to inhibit ELF1 and delay NPC senescence, was screened for the first time. This can potentially lead to new epigenetic therapeutic strategies for drug discovery and development for the clinical treatment of IVDD.",
+    "authors": [
+     "Xiaowei Liu",
+     "Hao-Wei Xu",
+     "Shu\u2010Bao Zhang",
+     "Yu\u2010Yang Yi",
+     "Sheng-Jie Chang",
+     "Shan\u2010Jin Wang"
+    ],
+    "journal": "Cell death discovery",
+    "issn": "2058-7716",
+    "volumeIssue": "11(1)",
+    "language": "eng",
+    "publicationDate": "2025-06-04",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-05-31",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 5,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_KTSDbgitjb9i2MWzNmZNtcKxfmQ",
+    "pmid": "9720054",
+    "pmcid": null,
+    "doi": "10.1099/00221287-144-8-2311",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9720054/",
+    "title": "Disruption studies of a Candida albicans gene, ELF1: a member of the ATP-binding cassette family",
+    "abstract": "A 3.6 kb gene (ELF1) with homology to the ATP-binding cassette (ABC) gene family has been isolated from genomic libraries of Candida albicans. Members of this gene family include both membrane transport proteins which confer a drug-resistance phenotype, and proteins whose functions are associated with protein translation. ELF1 (Elongation Like Factor) showed greatest homology with a Saccharomyces cerevisiae ORF (YPL226W), whose function is unknown, and lower homology with fungal elongation factor 3 (EF-3) genes. In comparison, homology with a gene conferring a drug-resistant phenotype (CDR1) was low. To understand the function of ELF1 in C. albicans, gene-knockout experiments were conducted using the hisG-URA3-hisG disruption cassette. Both single-copy (heterozygote) and double-disrupted strains in ELF1 were isolated. Phenotypically, the disrupted strains grew more slowly than wild-type and produced a mixture of large, irregular cells and apparently normal cells.",
+    "authors": [
+     "Joy Sturtevant",
+     "R. L. Cihlar",
+     "Richard Calderone"
+    ],
+    "journal": "Microbiology (Reading, England)",
+    "issn": "1350-0872",
+    "volumeIssue": "144 ( Pt 8)",
+    "language": "eng",
+    "publicationDate": "1998-08-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 20,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "ATP-Binding Cassette Transporters",
+     "Adenosine Triphosphate",
+     "Amino Acid Sequence",
+     "Candida albicans",
+     "Fungal Proteins",
+     "Genes, Fungal",
+     "Molecular Sequence Data",
+     "Mutagenesis, Site-Directed",
+     "Peptide Elongation Factors",
+     "Phenotype",
+     "Saccharomyces cerevisiae",
+     "Saccharomyces cerevisiae Proteins",
+     "Schizosaccharomyces pombe Proteins",
+     "Transformation, Genetic"
+    ],
+    "keywords": [],
+    "substances": [
+     "ATP-Binding Cassette Transporters",
+     "Elf1 protein, S pombe",
+     "Fungal Proteins",
+     "Peptide Elongation Factors",
+     "Saccharomyces cerevisiae Proteins",
+     "Schizosaccharomyces pombe Proteins",
+     "YEF3 protein, S cerevisiae",
+     "Adenosine Triphosphate"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_9zukVzErr0xoXv7rYNFUwDSHHW9",
+    "pmid": "39973554",
+    "pmcid": null,
+    "doi": "10.24976/Discov.Med.202537193.25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39973554/",
+    "title": "ELF1's Role in Colorectal Cancer: Up-Regulating DCLK1 Expression to Propel Malignant Progression and Stemness Features",
+    "abstract": "BACKGROUND: \nExploring the pathological mechanism of colorectal cancer (CRC) onset and advancement is critical to clinical diagnosis and treatment. In this context, our study brings a novel perspective by investigating the role and regulatory mechanism of E74 Like ETS Transcription Factor 1 (ELF1) in CRC, a topic that has not been extensively explored.\nMETHODS: \nQuantitative reverse transcription polymerase chain reaction (RT-qPCR) and western blotting (WB) assays were used to detect the expression of ELF1 in CRC cells. Sh-ELF1, ELF1 overexpresses lentivirus (Oe-ELF1), and Oe-Doublecortin Like Kinase 1 (DCLK1) were constructed and transfected into CRC cells. Transfection efficiency and the expression of stemness, as well as epithelial-mesenchymal transition (EMT)-related proteins were detected using RT-qPCR and WB assays. Cell proliferation and sphere-forming ability were detected using Cell Counting Kit-8 (CCK-8) assay, 5-Ethynyl-2'-deoxyuridine (EdU) staining, and sphere formation assay. Cell migration and invasion were detected using wound healing and transwell assay. The tube-forming ability of human umbilical vein endothelial cells (HUVEC) cells was detected using tubular formation experiments. To investigate the regulatory mechanism of ELF1, the crosstalk between ELF1 and downstream DCLK1 was predicated and verified using the JASPAR database, luciferase reporter gene, and Chromatin Immunoprecipitation (ChIP) assay.\nRESULTS: \nResults of the present study demonstrated that ELF1 expression was upregulated in CRC cells (p < 0.001). ELF1 silence significantly inhibited CRC cell proliferation, stemness, invasion, migration, and angiogenesis (p < 0.001). ELF1 silence also suppressed the expressions of Nanog Homeobox (Nanog), SRY-Box Transcription Factor 2 (Sox2), Octamer-Binding Transcription Factor 4 (OCT4), N-cadherin, and Vimentin while increasing the expression of E-cadherin (p < 0.001). Besides, ELF1 could positively regulate DCLK1 expression. However, the results of subsequent experiments revealed that DCLK1 overexpression partially offset the inhibitory effects of ELF1 knockdown on CRC cell proliferation, stemness, invasion, migration, and angiogenesis (p < 0.01).\nCONCLUSION: \nIn summary, our study provides compelling evidence that ELF1 up-regulates DCLK1 expression, thereby promoting the malignant progression and stemness of colorectal cancer. These findings significantly contribute to our understanding of the regulatory mechanisms in CRC and may have implications for future therapeutic strategies.",
+    "authors": [
+     "Dongai Zhou",
+     "Xiaocai Tian",
+     "Hong Yang",
+     "Shengying Xiao",
+     "Yichen Lu",
+     "Furen Zeng"
+    ],
+    "journal": "Discovery medicine",
+    "issn": "1539-6509",
+    "volumeIssue": "37(193)",
+    "language": "eng",
+    "publicationDate": "2025-02-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-05-17",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Colorectal Neoplasms",
+     "Doublecortin-Like Kinases",
+     "Cell Proliferation",
+     "Epithelial-Mesenchymal Transition",
+     "Neoplastic Stem Cells",
+     "Gene Expression Regulation, Neoplastic",
+     "Cell Movement",
+     "Intracellular Signaling Peptides and Proteins",
+     "Protein Serine-Threonine Kinases",
+     "Up-Regulation",
+     "Transcription Factors",
+     "Cell Line, Tumor",
+     "Disease Progression",
+     "DNA-Binding Proteins"
+    ],
+    "keywords": [
+     "DCLK1",
+     "ELF1",
+     "colorectal cancer",
+     "malignant progression",
+     "stemness"
+    ],
+    "substances": [
+     "Doublecortin-Like Kinases",
+     "DCLK1 protein, human",
+     "Intracellular Signaling Peptides and Proteins",
+     "Protein Serine-Threonine Kinases",
+     "Transcription Factors",
+     "DNA-Binding Proteins"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_WoCvLkFRZoLmWPlWzxPKffwT14I",
+    "pmid": "40780499",
+    "pmcid": null,
+    "doi": "10.1016/j.exphem.2025.104864",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40780499/",
+    "title": "The myeloid transcription factor Elf1 regulates genes with function in innate immunity",
+    "abstract": "Transcription factor networks are critical hubs for organ development. Here, we investigated the hematopoietic function of the E-twenty six (Ets)-family transcription factor E74-like factor 1 (Elf1) that is normally predominantly expressed in monocytes. Strikingly, Elf1 was not only a direct downstream target of homeobox A9 (HoxA9) and leukemogenic mixed-lineage leukemia (MLL) fusion proteins but it was also consistently overexpressed in acute myeloid leukemia (AML) regardless of the underlying genotypic alteration. Chromatin immunoprecipitation localized Elf1 to archetypical myeloid enhancers and promoters as defined by colocalization with HoxA9 and Meis1. In perturbation/ectopic expression experiments Elf1 controlled a characteristic transcriptional program dominated by genes with a function in innate immunity. Importantly, in functional assays Elf1 was crucial for the rapid transcriptional response of myeloid cells toward lipopolysaccharide as demonstrated by upregulation of NfkB and RelB. This activity could be assigned to genomic control elements that bound Elf1 in vitro and in vivo and it was confirmed in myelocytes with a genetic knockout of Elf1. These results give insight into the architecture of the common hematopoietic enhancer where redundant binding of transcription factors may be explained by special requirements that appear only under certain conditions.",
+    "authors": [
+     "Prabha Varghese",
+     "Maria-Paz Garcia-Cuellar",
+     "Robert K. Slany"
+    ],
+    "journal": "Experimental hematology",
+    "issn": "0301-472X",
+    "volumeIssue": "151",
+    "language": "eng",
+    "publicationDate": "2025-08-06",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 3,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Transcription Factors",
+     "Immunity, Innate",
+     "DNA-Binding Proteins",
+     "Leukemia, Myeloid, Acute",
+     "Homeodomain Proteins",
+     "Myeloid Cells",
+     "Myeloid Ecotropic Viral Integration Site 1 Protein",
+     "Transcription Factor RelB",
+     "Animals",
+     "Enhancer Elements, Genetic",
+     "NF-kappa B",
+     "Mice",
+     "Gene Expression Regulation",
+     "Neoplasm Proteins",
+     "Lipopolysaccharides",
+     "Nuclear Proteins"
+    ],
+    "keywords": [],
+    "substances": [
+     "Transcription Factors",
+     "DNA-Binding Proteins",
+     "ELF1 protein, human",
+     "Homeodomain Proteins",
+     "homeobox protein HOXA9",
+     "Myeloid Ecotropic Viral Integration Site 1 Protein",
+     "Transcription Factor RelB",
+     "MEIS1 protein, human",
+     "NF-kappa B",
+     "RELB protein, human",
+     "Neoplasm Proteins",
+     "Lipopolysaccharides",
+     "Nuclear Proteins"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_NOc4vw3IAcHnJQSSjnUyYFdtNJn",
+    "pmid": "40141178",
+    "pmcid": "PMC11942252",
+    "doi": "10.3390/ijms26062537",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40141178/",
+    "title": "Elf1 Deficiency Impairs Macrophage Development in Zebrafish Model Organism",
+    "abstract": "The Ets (E-twenty-six) family of transcription factors plays a critical role in hematopoiesis and myeloid differentiation. However, the specific functions of many family members in these processes remain largely underexplored and poorly understood. Here, we identify Elf1 (E74-like factor 1), an Ets family member, as a critical regulator of macrophage development in the zebrafish model organism, with minimal impact on neutrophil differentiation. Through morpholino knockdown screening and CRISPR/Cas9-mediated gene editing, we demonstrate that Elf1 is critical for macrophage development and tissue injury responses. Specific overexpression of dominant-negative Elf1 (DN-Elf1) in macrophages demonstrated a cell-autonomous effect on macrophage infiltration. Furthermore, the overexpression of cxcr4b, a gene downstream of Elf1 regulation and essential for cell migration and injury response, significantly rescued this defect, indicating Elf1 as a key regulator of macrophage function. Our findings shed light on the roles of Elf1 in macrophage development and injury response and also highlight zebrafish as a powerful model for immunity research.",
+    "authors": [
+     "Qianli Tan",
+     "Jing Wang",
+     "Yimei Hao",
+     "Shizeng Yang",
+     "Biao Cao",
+     "Weijun Pan",
+     "Mengye Cao"
+    ],
+    "journal": "International journal of molecular sciences",
+    "issn": "1422-0067",
+    "volumeIssue": "26(6)",
+    "language": "eng",
+    "publicationDate": "2025-03-12",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 4,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Zebrafish",
+     "Macrophages",
+     "Zebrafish Proteins",
+     "Transcription Factors",
+     "Cell Differentiation",
+     "CRISPR-Cas Systems",
+     "Cell Movement",
+     "Receptors, CXCR4"
+    ],
+    "keywords": [
+     "ELF1",
+     "ETS",
+     "macrophage",
+     "zebrafish"
+    ],
+    "substances": [
+     "Zebrafish Proteins",
+     "Transcription Factors",
+     "Receptors, CXCR4"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "core": "drugcore",
+ "query": "secukinumab",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_GmLrNTNa5PIR39K9Nxs6IZiki4r",
+    "chemblId": "CHEMBL1743068",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1743068",
+    "name": "SECUKINUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Approval (across all indications), with 16 approved and 38 investigational indications.",
+    "synonyms": [
+     "AIN-457",
+     "AIN457",
+     "AIN457A",
+     "Cosentyx",
+     "Secukinumab",
+     "anti-il-17",
+     "ct-p55",
+     "sec",
+     "secukinumab 150 mg",
+     "secukinumab 300 mg"
+    ],
+    "tradeNames": [
+     "Cosentyx"
+    ],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Interleukin 17A inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000112115",
+        "symbol": "IL17A",
+        "name": "interleukin 17A",
+        "synonyms": [
+         "IL-17A",
+         "IL-17",
+         "CTLA8",
+         "IL17",
+         "CTLA-8",
+         "ILA17"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

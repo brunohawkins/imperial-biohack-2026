@@ -1,0 +1,202 @@
+gene,cd_rank,ibd_rank,in_ot_crohn_top150,in_ot_ibd_top150,in_submission_v4_v5,in_tamma,n_falls,n_rises,flag_falls_ge2_rises_0,details
+CCDC122,66.0,183,True,False,False,True,4,0,True,falls: CD:Macrophages CD163-hi(-0.72); cd_ileum_z=-4.9; cd_colon_z=-3.3; uc_z=-3.6 | rises: 
+PPARG,97.0,17,True,True,True,True,4,0,True,falls: UC:UC Fibroblasts(-1.15); cd_ileum_z=-4.4; cd_colon_z=-5.1; uc_z=-10.0 | rises: 
+ABCB1,912.0,150,False,True,False,True,3,0,True,falls: cd_ileum_z=-6.1; cd_colon_z=-6.2; uc_z=-8.0 | rises: 
+ABO,63.0,164,True,False,True,True,3,0,True,falls: cd_ileum_z=-5.5; cd_colon_z=-4.7; uc_z=-7.5 | rises: 
+ALPI,807.0,80,False,True,False,True,3,0,True,falls: cd_ileum_z=-3.1; cd_colon_z=-6.8; uc_z=-10.2 | rises: 
+ERGIC1,3268.0,125,False,True,False,True,3,0,True,falls: cd_ileum_z=-3.0; cd_colon_z=-3.2; uc_z=-5.8 | rises: 
+NR5A2,178.0,54,False,True,True,True,3,0,True,falls: cd_ileum_z=-3.7; cd_colon_z=-5.1; uc_z=-7.3 | rises: 
+RORC,432.0,108,False,True,False,True,3,0,True,falls: cd_ileum_z=-5.5; cd_colon_z=-4.6; uc_z=-8.8 | rises: 
+SATB2,948.0,67,False,True,True,True,3,0,True,falls: cd_ileum_z=-3.7; cd_colon_z=-4.2; uc_z=-9.6 | rises: 
+SLC22A4,130.0,126,True,True,False,True,3,0,True,falls: cd_ileum_z=-5.4; cd_colon_z=-4.9; uc_z=-6.3 | rises: 
+SLC26A3,310.0,92,False,True,True,True,3,0,True,falls: cd_ileum_z=-4.4; cd_colon_z=-5.1; uc_z=-10.0 | rises: 
+SMAD7,120.0,158,True,False,False,True,3,0,True,falls: cd_ileum_z=-4.4; cd_colon_z=-3.9; uc_z=-4.9 | rises: 
+SPRED2,93.0,99,True,True,False,True,3,0,True,falls: cd_ileum_z=-5.0; cd_colon_z=-3.5; uc_z=-5.7 | rises: 
+ADAP1,106.0,217,True,False,False,True,2,0,True,falls: cd_colon_z=-3.9; uc_z=-8.6 | rises: 
+CELA3B,78.0,173,True,False,False,True,2,0,True,falls: cd_colon_z=-5.5; uc_z=-6.2 | rises: 
+GPR35,18.0,27,True,True,True,True,2,0,True,falls: cd_colon_z=-7.0; uc_z=-7.6 | rises: 
+INAVA,70.0,13,True,True,True,True,2,0,True,falls: cd_colon_z=-3.8; uc_z=-7.1 | rises: 
+LDLRAP1,114.0,273,True,False,False,True,2,0,True,falls: cd_colon_z=-3.5; uc_z=-7.0 | rises: 
+SLC39A11,186.0,84,False,True,False,True,2,0,True,falls: cd_colon_z=-3.3; uc_z=-6.1 | rises: 
+APOBR,116.0,234,True,False,False,True,2,1,False,falls: cd_colon_z=-4.2; uc_z=-7.6 | rises: cd_ileum_z=3.5
+IL1R2,854.0,131,False,True,True,True,2,1,False,falls: cd_colon_z=-3.4; uc_z=-7.9 | rises: cd_ileum_z=5.2
+SETBP1,75.0,187,True,False,False,True,2,1,False,falls: CD:Macrophages CD163-hi(-0.53); cd_ileum_z=-3.4 | rises: uc_z=4.7
+ANKRD55,118.0,243,True,False,False,True,1,1,False,falls: CD:Macrophages ITGA4+(-1.03) | rises: uc_z=6.0
+BACH2,27.0,20,True,True,True,True,1,0,False,falls: cd_ileum_z=-4.7 | rises: 
+DENND1B,117.0,94,True,True,True,True,1,0,False,falls: cd_ileum_z=-3.8 | rises: 
+DLD,258.0,49,False,True,True,True,1,0,False,falls: uc_z=-5.8 | rises: 
+EGFR,2566.0,12,False,True,True,True,1,0,False,falls: uc_z=-3.7 | rises: 
+ELF1,83.0,189,True,False,False,True,1,0,False,falls: cd_ileum_z=-3.5 | rises: 
+FOXO1,261.0,140,False,True,True,True,1,0,False,falls: cd_ileum_z=-5.5 | rises: 
+GPR12,235.0,113,False,True,False,True,1,0,False,falls: uc_z=-4.5 | rises: 
+HPS1,3590.0,119,False,True,False,True,1,0,False,falls: cd_colon_z=-5.0 | rises: 
+HSPA1L,,52,False,True,False,True,1,0,False,falls: cd_ileum_z=-3.1 | rises: 
+IL1R1,2928.0,132,False,True,False,True,1,1,False,falls: CD:Macrophages ITGA4+(-0.54) | rises: uc_z=7.3
+IL37,983.0,33,False,True,True,True,1,0,False,falls: uc_z=-4.1 | rises: 
+IL6R,122.0,109,True,True,False,True,1,0,False,falls: cd_ileum_z=-3.8 | rises: 
+IMPDH2,50.0,142,True,True,True,True,1,0,False,falls: uc_z=-4.7 | rises: 
+KLF3,64.0,145,True,True,False,True,1,1,False,falls: uc_z=-3.4 | rises: UC:UC Fibroblasts(+0.72)
+NCF4,113.0,162,True,False,True,True,1,2,False,falls: UC:UC Myeloid(-0.84) | rises: cd_ileum_z=3.2; uc_z=6.6
+NR3C1,9.0,19,True,True,True,True,1,0,False,falls: cd_ileum_z=-4.0 | rises: 
+NXPE1,222.0,93,False,True,True,True,1,0,False,falls: uc_z=-4.5 | rises: 
+PDGFB,45.0,69,True,True,True,True,1,3,False,falls: CD:Macrophages ITGA4+(-1.01) | rises: cd_ileum_z=3.9; cd_colon_z=3.7; uc_z=9.7
+PTGER4,65.0,53,True,True,True,True,1,0,False,falls: uc_z=-3.1 | rises: 
+PUS10,73.0,116,True,True,False,True,1,0,False,falls: cd_colon_z=-3.0 | rises: 
+RNASET2,143.0,286,True,False,False,True,1,0,False,falls: UC:UC Myeloid(-1.03) | rises: 
+RNF186,367.0,103,False,True,False,True,1,1,False,falls: uc_z=-4.6 | rises: cd_ileum_z=7.8
+SMAD3,23.0,34,True,True,True,True,1,0,False,falls: cd_ileum_z=-4.1 | rises: 
+SYK,3048.0,82,False,True,False,True,1,0,False,falls: cd_ileum_z=-3.4 | rises: 
+USP34,140.0,306,True,False,False,True,1,0,False,falls: cd_ileum_z=-3.7 | rises: 
+ACOXL,150.0,178,True,False,False,True,0,3,False,falls:  | rises: cd_ileum_z=3.9; cd_colon_z=4.6; uc_z=10.3
+ADAD1,107.0,192,True,False,False,True,0,0,False,falls:  | rises: 
+ADAM17,2833.0,4,False,True,True,True,0,1,False,falls:  | rises: uc_z=4.4
+ADCY3,98.0,160,True,False,False,True,0,1,False,falls:  | rises: uc_z=4.4
+ADCY7,58.0,46,True,True,True,True,0,1,False,falls:  | rises: uc_z=4.4
+ADO,175.0,112,False,True,False,True,0,1,False,falls:  | rises: uc_z=6.5
+AKAP11,139.0,305,True,False,False,True,0,0,False,falls:  | rises: 
+ALOX5,108.0,22,True,True,True,True,0,1,False,falls:  | rises: uc_z=6.5
+APOE,131.0,271,True,False,False,True,0,3,False,falls:  | rises: CD:Macrophages CD163-hi(+1.18); cd_ileum_z=3.9; uc_z=5.7
+ATG16L1,49.0,40,True,True,True,True,0,0,False,falls:  | rises: 
+ATRAID,149.0,284,True,False,False,True,0,1,False,falls:  | rises: cd_ileum_z=4.2
+B3GNT2,137.0,263,True,False,False,True,0,1,False,falls:  | rises: cd_ileum_z=3.3
+BANK1,60.0,95,True,True,False,True,0,1,False,falls:  | rises: uc_z=5.3
+BCL2L11,61.0,136,True,True,False,True,0,1,False,falls:  | rises: CD:Macrophages CD163-hi(+0.61)
+BIRC3,77.0,206,True,False,True,True,0,3,False,falls:  | rises: CD:Fibroblasts(+1.09); cd_colon_z=5.6; uc_z=7.2
+C1orf141,84.0,175,True,False,False,True,0,0,False,falls:  | rises: 
+CARD8,2406.0,66,False,True,True,True,0,1,False,falls:  | rises: uc_z=6.7
+CARD9,76.0,62,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=4.7; cd_colon_z=4.1; uc_z=6.6
+CCL2,52.0,87,True,True,True,True,0,4,False,falls:  | rises: CD:Fibroblasts(+1.70); cd_ileum_z=8.0; cd_colon_z=7.0; uc_z=9.7
+CCL20,102.0,77,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=7.0; uc_z=6.9
+CCRL2,,128,False,True,False,True,0,1,False,falls:  | rises: cd_ileum_z=6.7
+CD226,153.0,144,False,True,False,True,0,1,False,falls:  | rises: uc_z=6.5
+CD28,216.0,134,False,True,False,True,0,2,False,falls:  | rises: cd_colon_z=3.4; uc_z=8.0
+CD40,25.0,32,True,True,True,True,0,4,False,falls:  | rises: CD:Macrophages CD163-hi(+0.94); CD:Macrophages CD163-lo(+0.62); cd_ileum_z=5.1; cd_colon_z=7.1; uc_z=10.1
+CD6,126.0,50,True,True,True,True,0,1,False,falls:  | rises: uc_z=5.0
+CDKAL1,30.0,68,True,True,True,True,0,0,False,falls:  | rises: 
+CIITA,121.0,76,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=4.4; uc_z=6.2
+CR1,2622.0,3518,False,False,True,True,0,3,False,falls:  | rises: CD:Macrophages CD163-hi(+1.24); cd_colon_z=3.7; uc_z=5.6
+CSF2RA,128.0,290,True,False,False,True,0,0,False,falls:  | rises: 
+CSF2RB,43.0,71,True,True,True,True,0,3,False,falls:  | rises: CD:Macrophages CD163-hi(+0.56); cd_colon_z=3.8; uc_z=7.3
+CUL2,104.0,213,True,False,False,True,0,1,False,falls:  | rises: uc_z=6.0
+CXCR2,134.0,35,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=5.6; cd_colon_z=4.5; uc_z=8.5
+CYLD,90.0,147,True,True,False,True,0,1,False,falls:  | rises: uc_z=5.1
+DAP,144.0,218,True,False,False,True,0,2,False,falls:  | rises: cd_colon_z=3.5; uc_z=5.6
+DHFR,119.0,265,True,False,False,True,0,0,False,falls:  | rises: 
+DUSP22,286.0,101,False,True,False,True,0,2,False,falls:  | rises: cd_colon_z=4.1; uc_z=6.9
+ELMO1,69.0,171,True,False,False,True,0,1,False,falls:  | rises: uc_z=7.6
+FCGR2A,135.0,36,True,True,True,True,0,4,False,falls:  | rises: CD:Macrophages CD163-hi(+0.69); CD:Macrophages CD163-lo(+0.89); cd_ileum_z=4.4; cd_colon_z=4.1; uc_z=8.1
+FOS,40.0,65,True,True,True,True,0,2,False,falls:  | rises: CD:Fibroblasts(+2.28); CD:Macrophages CD163-lo(+1.93); cd_ileum_z=4.7
+FOSL2,31.0,56,True,True,True,True,0,1,False,falls:  | rises: CD:Macrophages CD163-hi(+1.35); CD:Macrophages ITGA4+(+0.68)
+FUT2,24.0,55,True,True,True,True,0,0,False,falls:  | rises: 
+GALC,39.0,73,True,True,True,True,0,1,False,falls:  | rises: CD:Macrophages CD163-lo(+0.63)
+GATA3,230.0,138,False,True,False,True,0,1,False,falls:  | rises: uc_z=3.3
+GCKR,74.0,146,True,True,False,True,0,3,False,falls:  | rises: cd_ileum_z=5.7; cd_colon_z=3.4; uc_z=9.3
+GPR65,46.0,59,True,True,True,True,0,4,False,falls:  | rises: CD:Macrophages CD163-lo(+0.53); cd_ileum_z=3.5; cd_colon_z=4.1; uc_z=9.0
+GPSM1,199.0,100,False,True,False,True,0,1,False,falls:  | rises: uc_z=4.7
+HELZ2,1348.0,137,False,True,False,True,0,2,False,falls:  | rises: cd_colon_z=5.1; uc_z=7.2
+HGFAC,125.0,122,True,True,False,True,0,1,False,falls:  | rises: uc_z=3.1
+IAH1,,70,False,True,True,True,0,0,False,falls:  | rises: 
+IFIH1,283.0,97,False,True,False,True,0,3,False,falls:  | rises: CD:Macrophages CD163-hi(+0.51); cd_ileum_z=3.8; uc_z=4.5
+IFNGR2,33.0,75,True,True,True,True,0,0,False,falls:  | rises: 
+IKZF1,110.0,211,True,False,False,True,0,1,False,falls:  | rises: uc_z=5.0
+IL10,6.0,5,True,True,True,True,0,2,False,falls:  | rises: CD:Macrophages CD163-hi(+0.54); uc_z=6.8
+IL10RA,1827.0,2,False,True,True,True,0,1,False,falls:  | rises: uc_z=6.2
+IL10RB,530.0,3,False,True,True,True,0,1,False,falls:  | rises: uc_z=4.0
+IL12A,11.0,25,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=3.2; cd_colon_z=6.0; uc_z=8.0
+IL12B,2.0,6,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=3.8; uc_z=4.8
+IL12RB2,53.0,127,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=6.0; cd_colon_z=5.7; uc_z=8.6
+IL18R1,136.0,105,True,True,True,True,0,4,False,falls:  | rises: CD:Fibroblasts(+0.65); cd_ileum_z=4.4; cd_colon_z=3.9; uc_z=6.3
+IL18RAP,82.0,123,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=4.7; cd_colon_z=4.9; uc_z=6.1
+IL21,88.0,24,True,True,True,True,0,1,False,falls:  | rises: uc_z=8.6
+IL23A,8.0,15,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=5.4; uc_z=9.6
+IL23R,12.0,10,True,True,True,True,0,0,False,falls:  | rises: 
+IL27,42.0,110,True,True,True,True,0,4,False,falls:  | rises: CD:Macrophages CD163-hi(+0.82); CD:Macrophages ITGA4+(+1.18); cd_ileum_z=7.0; cd_colon_z=5.3; uc_z=6.6
+IL2RA,21.0,44,True,True,True,True,0,4,False,falls:  | rises: CD:Macrophages CD163-hi(+1.50); CD:Macrophages CD163-lo(+1.40); CD:Macrophages ITGA4+(+1.86); cd_ileum_z=4.5; cd_colon_z=6.0; uc_z=9.7
+IL7R,111.0,188,True,False,False,True,0,4,False,falls:  | rises: CD:Fibroblasts(+1.89); UC:UC Fibroblasts(+3.22); cd_colon_z=3.2; uc_z=7.4
+IMPDH1,51.0,148,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=4.2; cd_colon_z=5.6; uc_z=9.0
+IRF1,85.0,117,True,True,False,True,0,4,False,falls:  | rises: CD:Fibroblasts(+0.57); CD:Macrophages CD163-lo(+0.70); cd_ileum_z=9.2; cd_colon_z=7.9; uc_z=8.7
+IRF5,41.0,21,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=3.1; uc_z=7.0
+IRF8,390.0,60,False,True,True,True,0,1,False,falls:  | rises: cd_colon_z=3.1
+IRGM,103.0,96,True,True,False,True,0,0,False,falls:  | rises: 
+ITGA4,3.0,8,True,True,True,True,0,1,False,falls:  | rises: uc_z=7.8
+ITGB1,16.0,37,True,True,True,True,0,2,False,falls:  | rises: cd_ileum_z=3.2; uc_z=3.4
+ITGB7,10.0,18,True,True,True,True,0,1,False,falls:  | rises: uc_z=6.5
+JAK1,14.0,28,True,True,True,True,0,1,False,falls:  | rises: uc_z=6.1
+JAK2,5.0,7,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=5.0; cd_colon_z=4.8; uc_z=7.9
+JAK3,17.0,11,True,True,True,True,0,3,False,falls:  | rises: CD:Fibroblasts(+1.61); CD:Macrophages CD163-hi(+1.41); CD:Macrophages ITGA4+(+0.85); cd_colon_z=3.9; uc_z=6.4
+JAZF1,29.0,74,True,True,True,True,0,1,False,falls:  | rises: uc_z=6.3
+KCNH8,129.0,205,True,False,False,True,0,0,False,falls:  | rises: 
+KSR1,57.0,130,True,True,False,True,0,2,False,falls:  | rises: cd_colon_z=3.1; uc_z=6.1
+LACC1,20.0,51,True,True,True,True,0,0,False,falls:  | rises: 
+LILRB3,109.0,239,True,False,False,True,0,4,False,falls:  | rises: CD:Macrophages CD163-hi(+0.76); cd_ileum_z=6.4; cd_colon_z=6.4; uc_z=8.3
+LITAF,145.0,172,True,False,False,True,0,4,False,falls:  | rises: CD:Fibroblasts(+0.68); CD:Macrophages CD163-hi(+0.75); cd_ileum_z=6.1; cd_colon_z=3.6; uc_z=6.9
+LPP,112.0,124,True,True,False,True,0,0,False,falls:  | rises: 
+MADCAM1,105.0,195,True,False,False,True,0,2,False,falls:  | rises: cd_colon_z=4.4; uc_z=7.2
+MAP3K8,54.0,38,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=4.7; cd_colon_z=8.5; uc_z=9.3
+MMP9,56.0,78,True,True,True,True,0,3,False,falls:  | rises: UC:UC Myeloid(+1.89); cd_colon_z=5.3; uc_z=7.7
+MST1,59.0,45,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=5.0; uc_z=7.3
+MUC1,147.0,215,True,False,False,True,0,3,False,falls:  | rises: cd_ileum_z=7.3; cd_colon_z=3.9; uc_z=3.1
+NDFIP1,48.0,88,True,True,True,True,0,0,False,falls:  | rises: 
+NFKB1,96.0,58,True,True,True,True,0,0,False,falls:  | rises: 
+NFKBIA,22.0,39,True,True,True,True,0,4,False,falls:  | rises: CD:Fibroblasts(+0.63); cd_ileum_z=3.5; cd_colon_z=5.4; uc_z=5.7
+NKX2-3,32.0,48,True,True,True,True,0,0,False,falls:  | rises: 
+NOD2,1.0,1,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=4.9; cd_colon_z=5.6; uc_z=8.5
+OSMR,123.0,114,True,True,True,True,0,4,False,falls:  | rises: CD:Fibroblasts(+0.83); cd_ileum_z=3.1; cd_colon_z=5.0; uc_z=10.4
+OTUD3,615.0,115,False,True,False,True,0,1,False,falls:  | rises: uc_z=3.0
+PDE4A,309.0,186,False,False,True,True,0,3,False,falls:  | rises: cd_ileum_z=3.4; cd_colon_z=3.8; uc_z=4.7
+PLAU,406.0,72,False,True,True,True,0,4,False,falls:  | rises: CD:Fibroblasts(+0.67); CD:Macrophages CD163-hi(+1.23); CD:Macrophages CD163-lo(+1.05); cd_ileum_z=7.6; cd_colon_z=5.6; uc_z=10.5
+PLCG2,,85,False,True,False,True,0,1,False,falls:  | rises: uc_z=5.9
+PPAT,13.0,29,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=3.5; uc_z=6.8
+PPP5C,71.0,141,True,True,True,True,0,1,False,falls:  | rises: cd_colon_z=3.5
+PRDM1,80.0,57,True,True,True,True,0,4,False,falls:  | rises: CD:Fibroblasts(+1.12); CD:Macrophages ITGA4+(+0.55); cd_ileum_z=4.4; cd_colon_z=4.9; uc_z=7.8
+PRKCB,179.0,64,False,True,True,True,0,2,False,falls:  | rises: CD:Macrophages CD163-hi(+0.64); uc_z=6.0
+PRKCQ,2559.0,135,False,True,False,True,0,3,False,falls:  | rises: CD:Macrophages ITGA4+(+0.95); cd_colon_z=3.0; uc_z=6.2
+PTGS1,99.0,23,True,True,True,True,0,2,False,falls:  | rises: CD:Fibroblasts(+1.04); uc_z=4.0
+PTGS2,89.0,16,True,True,True,True,0,4,False,falls:  | rises: CD:Macrophages CD163-hi(+0.83); cd_ileum_z=6.8; cd_colon_z=6.2; uc_z=7.8
+PTPN2,26.0,43,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=4.3; uc_z=5.9
+PTPN22,19.0,42,True,True,True,True,0,2,False,falls:  | rises: CD:Macrophages CD163-lo(+0.54); uc_z=5.2
+PTPRC,92.0,166,True,False,True,True,0,1,False,falls:  | rises: uc_z=5.9
+RASGRP1,34.0,91,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=3.1; uc_z=8.4
+RIPK1,2244.0,63,False,True,True,True,0,0,False,falls:  | rises: 
+RIPK2,141.0,254,True,False,False,True,0,3,False,falls:  | rises: cd_ileum_z=6.1; cd_colon_z=7.4; uc_z=8.7
+RSPO3,68.0,177,True,False,True,True,0,2,False,falls:  | rises: cd_colon_z=3.8; uc_z=7.8
+RTEL1,133.0,250,True,False,False,True,0,2,False,falls:  | rises: cd_colon_z=4.6; uc_z=5.6
+RUNX3,36.0,83,True,True,False,True,0,2,False,falls:  | rises: CD:Fibroblasts(+2.18); uc_z=7.4
+S1PR1,95.0,26,True,True,True,True,0,2,False,falls:  | rises: cd_colon_z=4.3; uc_z=9.7
+S1PR4,456.0,41,False,True,True,True,0,1,False,falls:  | rises: uc_z=6.7
+S1PR5,100.0,31,True,True,True,True,0,2,False,falls:  | rises: cd_ileum_z=3.2; uc_z=9.4
+SBNO2,79.0,180,True,False,False,True,0,3,False,falls:  | rises: cd_ileum_z=4.8; cd_colon_z=7.2; uc_z=9.6
+SH2B3,28.0,47,True,True,True,True,0,1,False,falls:  | rises: uc_z=3.9
+SLC39A8,62.0,151,True,False,True,True,0,1,False,falls:  | rises: cd_ileum_z=5.1
+SLC7A10,72.0,139,True,True,False,True,0,2,False,falls:  | rises: cd_ileum_z=3.8; uc_z=4.0
+SMURF1,219.0,104,False,True,True,True,0,2,False,falls:  | rises: cd_colon_z=3.3; uc_z=4.2
+SNAPC4,124.0,163,True,False,False,True,0,0,False,falls:  | rises: 
+SNX20,67.0,106,True,True,False,True,0,2,False,falls:  | rises: cd_colon_z=4.3; uc_z=6.9
+SP140,44.0,129,True,True,False,True,0,2,False,falls:  | rises: cd_colon_z=3.1; uc_z=5.9
+STAT3,38.0,79,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=5.2; cd_colon_z=5.2; uc_z=7.4
+SYNGR1,138.0,227,True,False,False,True,0,0,False,falls:  | rises: 
+TAGAP,35.0,86,True,True,False,True,0,2,False,falls:  | rises: cd_colon_z=4.3; uc_z=6.8
+TET2,5907.0,81,False,True,True,True,0,2,False,falls:  | rises: CD:Macrophages CD163-lo(+0.71); uc_z=3.4
+TGFB1,1473.0,89,False,True,False,True,0,1,False,falls:  | rises: uc_z=7.3
+THEMIS,115.0,220,True,False,False,True,0,1,False,falls:  | rises: uc_z=5.7
+TLR4,148.0,118,True,True,False,True,0,1,False,falls:  | rises: uc_z=6.9
+TMCO4,1288.0,111,False,True,False,True,0,0,False,falls:  | rises: 
+TNF,7.0,14,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=5.4; cd_colon_z=5.2; uc_z=5.7
+TNFAIP3,189.0,143,False,True,False,True,0,3,False,falls:  | rises: CD:Fibroblasts(+1.23); cd_colon_z=5.8; uc_z=6.7
+TNFRSF1A,127.0,107,True,True,False,True,0,0,False,falls:  | rises: 
+TNFRSF6B,146.0,149,True,True,False,True,0,0,False,falls:  | rises: 
+TNFSF11,101.0,248,True,False,False,True,0,1,False,falls:  | rises: uc_z=4.0
+TNFSF15,15.0,30,True,True,True,True,0,2,False,falls:  | rises: UC:UC Myeloid(+1.94); uc_z=5.5
+TNFSF4,87.0,198,True,False,True,True,0,0,False,falls:  | rises: 
+TNFSF8,55.0,121,True,True,False,True,0,2,False,falls:  | rises: cd_colon_z=4.3; uc_z=7.0
+TNRC18,86.0,193,True,False,False,True,0,0,False,falls:  | rises: 
+TPRG1,132.0,203,True,False,False,True,0,2,False,falls:  | rises: cd_colon_z=3.1; uc_z=9.3
+TRIM22,37.0,61,True,True,True,True,0,3,False,falls:  | rises: cd_ileum_z=3.6; cd_colon_z=5.8; uc_z=7.7
+TSPAN14,94.0,120,True,True,False,True,0,0,False,falls:  | rises: 
+TYK2,4.0,9,True,True,True,True,0,1,False,falls:  | rises: uc_z=4.8
+UBASH3A,142.0,98,True,True,False,True,0,1,False,falls:  | rises: uc_z=6.5
+XDH,2374.0,442,False,False,True,True,0,2,False,falls:  | rises: cd_colon_z=4.8; uc_z=4.4
+XIAP,1427.0,102,False,True,False,True,0,0,False,falls:  | rises: 
+ZBTB38,47.0,90,True,True,True,True,0,0,False,falls:  | rises: 
+ZFP36L1,91.0,133,True,True,True,True,0,1,False,falls:  | rises: uc_z=5.4
+ZNF831,81.0,157,True,False,True,True,0,1,False,falls:  | rises: uc_z=5.4

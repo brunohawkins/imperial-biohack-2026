@@ -1,0 +1,200 @@
+{
+ "core": "genecore",
+ "query": "SMAD3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Jdr7I9mqsU5dQ7iVcjvtu82wi0P",
+    "ensemblGeneId": "ENSG00000166949",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6769",
+    "symbol": "SMAD3",
+    "name": "SMAD family member 3",
+    "synonyms": [
+     "JV15-2",
+     "HsT17436",
+     "MADH3",
+     "SMAD 3",
+     "hSMAD3",
+     "MAD homolog 3",
+     "Mad3",
+     "Mothers against DPP homolog 3",
+     "hMAD-3",
+     "HSPC193",
+     "LDS1C",
+     "LDS3",
+     "mad3"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The SMAD family of proteins are a group of intracellular signal transducer proteins similar to the gene products of the Drosophila gene 'mothers against decapentaplegic' (Mad) and the C. elegans gene Sma. The SMAD3 protein functions in the transforming growth factor-beta signaling pathway, and transmits signals from the cell surface to the nucleus, regulating gene activity and cell proliferation. This protein forms a complex with other SMAD proteins and binds DNA, functioning both as a transcription factor and tumor suppressor. Mutations in this gene are associated with aneurysms-osteoarthritis syndrome and Loeys-Dietz Syndrome 3. [provided by RefSeq, May 2022]",
+    "location": "15q22.33",
+    "chromosome": "15",
+    "strand": "+",
+    "entrezGeneId": "4088",
+    "hgncId": "HGNC:6769",
+    "uniprotIds": [
+     "P84022"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "750",
+      "name": "SMAD family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000327367.9",
+     "NM_005902.4"
+    ],
+    "omimId": [
+     "603109"
+    ],
+    "orphanet": "260331",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand",
+       "Med-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Literature",
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Transcription factor"
+     ],
+     "leafChemblClassId": 12
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 238,
+      "expected": 227.66,
+      "oe": 1.0454,
+      "oeLower": 0.9406,
+      "oeUpper": 1.1639,
+      "constraintZ": -0.4087
+     },
+     "missense": {
+      "observed": 294,
+      "expected": 565.58,
+      "oe": 0.5198,
+      "oeLower": 0.4727,
+      "oeUpper": 0.5725,
+      "constraintZ": 4.8703
+     },
+     "lossOfFunction": {
+      "observed": 12,
+      "expected": 51.8,
+      "oe": 0.2317,
+      "oeLower": 0.1485,
+      "oeUpper": 0.3753,
+      "loeuf": 0.3753,
+      "pli": 1,
+      "loeufDecile": 1,
+      "loeufRank": 1981
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 0,
+     "meanGeneEffect": -0.0178,
+     "medianGeneEffect": -0.0179,
+     "minGeneEffect": -0.4611,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_MBc0cT6Dty3i7ITh21RRdkTgqfR",
+    "ensemblGeneId": "ENSG00000259347",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:56759",
+    "symbol": "SMAD3-DT",
+    "name": "SMAD3 divergent transcript",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "15q22.33",
+    "chromosome": "15",
+    "strand": "-",
+    "entrezGeneId": "102723493",
+    "hgncId": "HGNC:56759",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1990",
+      "name": "Divergent transcripts"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Vryi7LT5CTfGgQ7FxprUTivRfM1",
+    "ensemblGeneId": "ENSG00000259202",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:56692",
+    "symbol": "SMAD3-AS1",
+    "name": "SMAD3 antisense RNA 1",
+    "synonyms": [
+     "AC012568.1"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "15q22.33",
+    "chromosome": "15",
+    "strand": "-",
+    "entrezGeneId": "128266842",
+    "hgncId": "HGNC:56692",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "core": "biomedcore",
+ "query": "GPR35 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_4MRYmYuVFLuZqhvXhWAFrBhtSB9",
+    "pmid": "30043283",
+    "pmcid": "PMC6373462",
+    "doi": "10.1007/s10620-018-5216-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30043283/",
+    "title": "Disruption of GPR35 Exacerbates Dextran Sulfate Sodium-Induced Colitis in Mice",
+    "abstract": "BACKGROUND: \nG protein-coupled receptor 35 (GPR35) is an orphan receptor and is vastly expressed in immune cells and gastrointestinal cells, suggesting the potential physiological importance of GPR35 in these cells. Here, we tested the hypothesis that the lack of GPR35 expression in the colon mucosa exacerbates the severity of dextran sulfate sodium (DSS)-induced experimental colitis in mice.\nMETHODS: \nColitis was induced in GPR35 wild-type (GPR35+/+) and GPR35 knockout (GPR35-/-) mice through the administration of DSS in drinking water for 5 days followed by regular facility water for 1 day. Induction of colitis was evaluated by measuring relative body weight loss, clinical illness scores, and morphological changes in the colon. Abolition of Gpr35 gene expression in the colon mucosa of GPR35-/- mice was confirmed by quantitative real-time PCR (qPCR). Gene expressions of inflammatory and tissue remodeling cytokines were detected by qPCR. Human colorectal epithelial Caco cells were transfected with siRNA against GPR35 before treated with 1% DSS in vitro. Protein expressions were measured using Western blot.\nRESULTS: \nGPR35-/- mice receiving DSS showed a significantly worsened colitis disease with profound loss of body weight and a considerable amount of severe clinical illness compared to GPR35+/+ mice that received DSS. The histology of colon sections from GPR35-/- mice showed extensive pathological changes including submucosal edema, diffuse ulcerations, and evidence of complete loss of crypts compared to wild-type mice. The mean histopathological score was significantly higher in GPR35-/- mice as compared to GPR35+/+ mice. The qPCR data revealed significant expression of pro-inflammatory and tissue remodeling cytokines in GPR35-/- colon mucosa, including IL-1\u03b2, CXCL1, CXCL2, CCL2, HMGB1, TGF\u03b21, TGF\u03b23, MMP1/9/12. The protein expressions of Zonula occludens-1, E-cadherin, Claudin1 were decreased upon knocking down GPR35 with or without 1% DSS treatment.\nCONCLUSIONS: \nOur experimental data suggest that lack of GPR35 resulted in worsened disease outcome in DSS-induced experimental colitis, indicating that GPR35 could play a crucial role in protecting from colonic inflammation and serve as a therapeutic target.",
+    "authors": [
+     "Shukkur M. Farooq",
+     "Yuning Hou",
+     "Hainan Li",
+     "Megan M. O\u2019Meara",
+     "Yihan Wang",
+     "Chunying Li",
+     "Jie\u2010Mei Wang"
+    ],
+    "journal": "Digestive diseases and sciences",
+    "issn": "0163-2116",
+    "volumeIssue": "63(11)",
+    "language": "eng",
+    "publicationDate": "2018-07-24",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 71,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Caco-2 Cells",
+     "Colitis",
+     "Colon",
+     "Dextran Sulfate",
+     "Humans",
+     "Intestinal Mucosa",
+     "Male",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Neutrophil Infiltration",
+     "Receptors, G-Protein-Coupled",
+     "Ulcer",
+     "Up-Regulation",
+     "Weight Loss"
+    ],
+    "keywords": [
+     "Colitis",
+     "Colon inflammation",
+     "Dextran sulfate sodium",
+     "G protein-coupled receptor 35",
+     "Inflammatory bowel disease"
+    ],
+    "substances": [
+     "GPR35 protein, mouse",
+     "Receptors, G-Protein-Coupled",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Q8FpMglt0GVmX0ff1jY9DG9CJHp",
+    "pmid": "40983462",
+    "pmcid": null,
+    "doi": "10.1016/j.jphs.2025.08.009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40983462/",
+    "title": "Protective role of orphan G protein-coupled receptor GPR35 in the pathogenesis of colitis through regulating epithelial barrier function and immune responses",
+    "abstract": "BACKGROUND AND OBJECTIVE: \nGPR35 is involved in the pathogenesis of colitis. However, because GPR35 is expressed in colonic epithelial and inflammatory/immune cells, its precise protective mechanisms remain unclear. We investigated the role of GPR35 in colitis, especially its relation to epithelial barrier function and inflammatory/immune responses.\nMETHODS: \nWe performed GPR35 knockout (KO) in a dextran sodium sulfate (DSS)-induced murine colitis model and elucidated the role of GPR35 through various experiments, including histological analysis, intestinal permeability, immunohistochemical staining, RT-qPCR, and western blotting.\nRESULTS: \nGPR35KO mice exhibited significantly exacerbated DSS-induced colitis, accompanied by upregulation of cytokines, compared with wild-type (WT) mice. An investigation using bone marrow (BM)-chimeric mice revealed that GPR35KO, which is expressed in both hematopoietic and non-hematopoietic cells, contributed to this exacerbation. GPR35KO mice showed significantly increased intestinal permeability compared with WT mice under normal conditions. Although no differences were observed in goblet cell number or epithelial proliferation between WT and GPR35KO mice, the expression levels of intercellular junction proteins were significantly lower in the normal colons of GPR35KO mice. Lipopolysaccharide-stimulated cytokine expression was significantly enhanced in BM-derived macrophages obtained from GPR35KO mice compared with WT mice.\nCONCLUSIONS: \nGPR35 contributes to colonic protection by regulating epithelial barrier function and inflammatory/immune responses.",
+    "authors": [
+     "Koga Tokuyama",
+     "Hiroyuki Yasuda",
+     "Michiko Saito",
+     "Shusaku Hayashi",
+     "Shinichi Kato"
+    ],
+    "journal": "Journal of pharmacological sciences",
+    "issn": "1347-8613",
+    "volumeIssue": "159(3)",
+    "language": "eng",
+    "publicationDate": "2025-08-27",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 3,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Receptors, G-Protein-Coupled",
+     "Colitis",
+     "Mice, Knockout",
+     "Intestinal Mucosa",
+     "Mice, Inbred C57BL",
+     "Permeability",
+     "Disease Models, Animal",
+     "Cytokines",
+     "Dextran Sulfate",
+     "Mice",
+     "Male",
+     "Macrophages",
+     "Colon"
+    ],
+    "keywords": [
+     "Colitis",
+     "Epithelial barrier function",
+     "GPR35",
+     "Immune responses",
+     "Inflammatory bowel disease"
+    ],
+    "substances": [
+     "Receptors, G-Protein-Coupled",
+     "GPR35 protein, mouse",
+     "Cytokines",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_9rqFsKE8HjNoZ7jNRBaOlnAlj0X",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1186/s40168-026-02534-2",
+    "url": "https://doi.org/10.1186/s40168-026-02534-2",
+    "title": "GPR35 regulates colitis-associated anxiety susceptibility in a microbiome-gut-brain-axis dependent manner",
+    "abstract": "Ulcerative colitis (UC) exhibits a higher incidence of comorbid anxiety, but the etiology remains unclear. Here, we investigate the intricate role of G-protein-coupled receptor 35 (GPR35) in colitis-related anxiety susceptibility and elucidate the underlying mechanisms. Based on intestinal epithelial cell-specific knockout of GPR35 (GPR35 \u0394IEC ) mice and colitis model induction, GPR35 \u0394IEC colitis mice were predisposed to colitis-associated anxiety as compared with GPR35 flox/flox control mice. Gut GPR35 deficiency triggered intestinal microbiota disturbance and tryptophan metabolism dysregulation, as evidenced by decreased abundance of Limosilactobacillus reuteri ( L. reuteri ) and diminished levels of indole-3-lactic acid (ILA). Moreover, ILA treatment ameliorated anxiety-like behavior in rodents by suppressing hippocampal astrocyte activation via AhR-IL-22 signaling. Furthermore, peripheral ILA concentration and mucosa-associated L. reuteri abundance were consistently decreased in UC patients with comorbid anxiety. Gut GPR35 regulates colitis-associated anxiety susceptibility by suppressing hippocampal astrocyte activation in a gut microbiota-dependent manner. As an intermediate player and messenger along the gut-brain axis, GPR35 may represent a promising target for the prevention and treatment of UC-associated anxiety. Video Abstract",
+    "authors": [
+     "Yaojiang Liu",
+     "Shengjie Huang",
+     "Ying Yang",
+     "Wenqiao Fu",
+     "Can Cai",
+     "Chang Liu",
+     "Mao Li",
+     "Yingxue Yang",
+     "Li Zhong",
+     "Jing Lei",
+     "Feng Xu",
+     "Xingshu Li",
+     "Wenqiang Luo",
+     "Juan Li",
+     "Ruizao Zheng",
+     "Bo Ning",
+     "Song He"
+    ],
+    "journal": "Microbiome",
+    "issn": "2049-2618",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2026-09-11",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": "2026-10-07",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [],
+    "keywords": [
+     "GPR35",
+     "ulcerative colitis",
+     "gut microbiota",
+     "microbiome-gut-brain axis",
+     "Lactobacillus reuteri",
+     "tryptophan metabolism",
+     "indole-3-lactic acid",
+     "intestinal epithelial cells",
+     "anxiety-like behavior"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_6I9IJh26lbWmwfNStEToFh3RvqJ",
+    "pmid": "33990686",
+    "pmcid": "PMC8121840",
+    "doi": "10.1038/s42003-021-02014-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33990686/",
+    "title": "G-protein coupled receptor 35 (GPR35) regulates the colonic epithelial cell response to enterotoxigenic Bacteroides fragilis",
+    "abstract": "G protein-coupled receptor (GPR)35 is highly expressed in the gastro-intestinal tract, predominantly in colon epithelial cells (CEC), and has been associated with inflammatory bowel diseases (IBD), suggesting a role in gastrointestinal inflammation. The enterotoxigenic Bacteroides fragilis (ETBF) toxin (BFT) is an important virulence factor causing gut inflammation in humans and animal models. We identified that BFT signals through GPR35. Blocking GPR35 function in CECs using the GPR35 antagonist ML145, in conjunction with shRNA knock-down and CRISPRcas-mediated knock-out, resulted in reduced CEC-response to BFT as measured by E-cadherin cleavage, beta-arrestin recruitment and IL-8 secretion. Importantly, GPR35 is required for the rapid onset of ETBF-induced colitis in mouse models. GPR35-deficient mice showed reduced death and disease severity compared to wild-type C57Bl6 mice. Our data support a role for GPR35 in the CEC and mucosal response to BFT and underscore the importance of this molecule for sensing ETBF in the colon.",
+    "authors": [
+     "Annemarie Boleij",
+     "Payam Fathi",
+     "W. Brian Dalton",
+     "Ben Park",
+     "Xinqun Wu",
+     "David L. Huso",
+     "Jawara Allen",
+     "Sepideh Besharati",
+     "Robert A. Anders",
+     "Franck Housseau",
+     "Amanda E. Mackenzie",
+     "Laura Jenkins",
+     "Graeme Milligan",
+     "Shaoguang Wu",
+     "Cynthia L. Sears"
+    ],
+    "journal": "Communications biology",
+    "issn": "2399-3642",
+    "volumeIssue": "4(1)",
+    "language": "eng",
+    "publicationDate": "2021-05-14",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 46,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Bacterial Toxins",
+     "Bacteroides fragilis",
+     "Colitis",
+     "Colon",
+     "Epithelial Cells",
+     "Gastrointestinal Tract",
+     "Metalloendopeptidases",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Receptors, G-Protein-Coupled"
+    ],
+    "keywords": [],
+    "substances": [
+     "Bacterial Toxins",
+     "GPR35 protein, mouse",
+     "Receptors, G-Protein-Coupled",
+     "Bacteroides fragilis toxin",
+     "Metalloendopeptidases"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

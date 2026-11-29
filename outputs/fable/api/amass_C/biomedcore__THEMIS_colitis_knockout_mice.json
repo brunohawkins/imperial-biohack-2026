@@ -1,0 +1,262 @@
+{
+ "core": "biomedcore",
+ "query": "THEMIS colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_AJ30lSro1pyG9giUB5VnHYt0JUN",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.4049/jimmunol.202.supp.189.6",
+    "url": "https://doi.org/10.4049/jimmunol.202.supp.189.6",
+    "title": "Themis integrates T cell receptor and cytokine signals in CD8+ T cells",
+    "abstract": "Abstract T cell receptor (TCR) signaling controls T cell development in the thymus and T cell functions in the periphery. Themis is a T-cell lineage-specific protein with a critical role in T cell development, where it regulates TCR signal strength though modulation of Shp1 phosphatase activity. The role of Themis in mature peripheral T cells is unknown. To address this, we generated Themis conditional knockout (cKO) mice, with post-selection Themis deletion mediated by distal Lck-Cre. The cKO mice have reduced CD8+ T cell numbers. Themis-deficient CD8+ T cells on the OT-I TCR transgenic background show normal functional responses to agonistic pMHC ligands of different affinities. However, Themis-deficient OT-I CD8+ T cells have reduced cell surface expression of CD5 and increased cell surface expression of CD8, suggesting decreased signal from self pMHC. Moreover, cKO OTI CD8+ T cells display severe reduction in lymphopenia-induced (homeostatic) proliferation in vivo, as well as reduction in proliferative responses to low affinity pMHC and pro-inflammatory cytokines in vitro. Signals from low affinity pMHC and cytokines synergistically induce phosphorylation of Akt, metabolic changes, and induction of c-Myc in CD8 T cells. This does not occur in the absence of Themis. Themis performs these functions through the phosphatase Shp1, as double deletion of Themis and Shp1 in peripheral T cells rescues the CD8+ T cell maintenance. This work shows a novel role for cytokines and very low affinity pMHC in altering cellular metabolism to drive CD8+ T cell proliferation. It also demonstrates that Themis and Shp1 act in concert to integrate T cell receptor and cytokine signals.",
+    "authors": [
+     "Nicholas R. J. Gascoigne",
+     "Joanna Brzostek",
+     "Xiang Zhao",
+     "Guo Fu",
+     "Elijah W. Chen",
+     "Monika Mehta"
+    ],
+    "journal": "The Journal of Immunology",
+    "issn": "0022-1767",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2019-05-01",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "CD8",
+     "T cell",
+     "Cell biology",
+     "T-cell receptor",
+     "Cytotoxic T cell",
+     "Biology",
+     "Immunology",
+     "Immune system",
+     "In vitro",
+     "Biochemistry"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_OWzEvXcijgHKS3VXVTTwhpb8s9S",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.4049/jimmunol.204.supp.61.5",
+    "url": "https://doi.org/10.4049/jimmunol.204.supp.61.5",
+    "title": "THEMIS functions as a cytoplasmic adaptor and nuclear transcription factor in developing thymocytes and mature T cells",
+    "abstract": "Abstract THEMIS functions in the cytoplasm as an adaptor molecule which dampens TCR signaling. During thymic development, THEMIS sets the affinity threshold for activation, enabling the selection of conventional T cells in response to low affinity antigens. Although these events occur in the cytoplasm, THEMIS possess a nuclear localization signal (NLS) and a significant amount of THEMIS resides in the nucleus. To investigate the importance of THEMIS in the nucleus, we deleted the Themis NLS to force THEMIS in the cytoplasm. Surprisingly, T cell development was impaired similar to the Themis null mice, suggesting that THEMIS may have important roles in the nucleus as well. Alternatively, we established Themis mutant mice, in which THEMIS localized exclusively in the nucleus or where THEMIS was constantly present in both compartments. Normal conventional T cells were absent in both mutant mice. Since lack of THEMIS or the constant presence of THEMIS in the cytoplasm or nucleus or both, all resulted in aberrant T cell development it indicated that the translocation of THEMIS to or/and from the nucleus is essential for its function. To examine the role of THEMIS in T cells in the periphery, we generated mutant mice where THEMIS is expressed normal during thymic development but altered post-thymically. Adoptive transfer of na\u00efve CD4 T cells with altered THEMIS expression into RAG deficient host induced enhanced sever colitis and furthermore, we observed that forced localization of THEMIS in the nucleus redirects the polarization of CD4 T cells toward the pathogenic TH17 helper lineage. These findings identify a dual function for THEMIS as a cytoplasmic adaptor during TCR signaling and a nuclear factor directing gene expression in thymocytes and mature T cells.",
+    "authors": [
+     "Nicolas Thiault",
+     "Kiyokazu Kakugawa",
+     "Ikuo Takazawa",
+     "Greet Verstichel",
+     "Ichiro Taniuchi",
+     "Hilde Cheroutre"
+    ],
+    "journal": "The Journal of Immunology",
+    "issn": "0022-1767",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2020-05-01",
+    "lastUpdateDate": "2026-09-17",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Cytoplasm",
+     "Nucleus",
+     "Nuclear localization sequence",
+     "Cell biology",
+     "Signal transducing adaptor protein",
+     "Biology",
+     "Transcription factor",
+     "Signal transduction",
+     "Gene",
+     "Genetics"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_FvIvseqX0cc8lL7LKuCe85f3T7t",
+    "pmid": "40887931",
+    "pmcid": null,
+    "doi": "10.1093/intimm/dxaf050",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40887931/",
+    "title": "Role of Themis in peripheral CD8 T cells in hapten-induced allergic skin inflammation",
+    "abstract": "Themis (thymocyte-expressed molecule involved in selection) is a T-cell-specific protein that is critically required for positive selection in the thymus. However, its function in T-cell receptor (TCR) responses during allergic skin inflammation remains unclear. To investigate the function of Themis in peripheral T cells, we generated tamoxifen-induced Themis conditional knockout (cKO) mice. The deletion of Themis by tamoxifen treatment significantly reduced ear swelling and CD8 T-cell infiltration induced by hapten 2,4-dinitrofluorobenzene (DNFB) challenge, which activates CD8 T cells. The CD8 T cells in the inflamed skin from Themis cKO mice showed decreased interferon gamma (IFN\u03b3) production and T-bet and Eomes expression. Furthermore, the transgenic overexpression of Themis enhanced DNFB-induced allergic skin responses. However, Themis cKO mice showed unaltered skin inflammation induced by fluorescein isothiocyanate/dibutyl phthalate, which activates CD4 T cells. The TCR-stimulated proliferation and IFN\u03b3 production of Themis cKO nai\u0308ve CD8 T cells were significantly decreased in vitro, whereas the proliferation and cytokine production of CD4 T cells were not altered. As expected, the administration of the SHP-1/2 inhibitor restored the reduced IFN\u03b3 production in Themis cKO CD8 T cells in vitro. Mice harboring mutant Themis lacking the Grb2-binding site showed a similar phenotype to Themis cKO mice, indicating that the function of Themis in peripheral CD8 T cells is dependent on Grb2 binding. Collectively, these results suggest that Themis regulates the threshold of TCR signaling in peripheral CD8 T cells, but not in CD4 T cells.",
+    "authors": [
+     "Masayuki Kitajima",
+     "Toshiyuki Okada",
+     "Kenta Nakano",
+     "Tadashi Okamura",
+     "Harumi Suzuki"
+    ],
+    "journal": "International immunology",
+    "issn": "0953-8178",
+    "volumeIssue": "38(2)",
+    "language": "eng",
+    "publicationDate": "2026-02-09",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-06-24",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "CD8-Positive T-Lymphocytes",
+     "Mice",
+     "Haptens",
+     "Mice, Knockout",
+     "Dinitrofluorobenzene",
+     "Skin",
+     "Inflammation",
+     "Mice, Inbred C57BL",
+     "Interferon-gamma"
+    ],
+    "keywords": [
+     "IFN\u03b3",
+     "Themis",
+     "contact hypersensitivity"
+    ],
+    "substances": [
+     "Haptens",
+     "Dinitrofluorobenzene",
+     "Interferon-gamma"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_2RGaym49A3y5meKpW95zLUehP2Q",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.4049/jimmunol.200.supp.116.18",
+    "url": "https://doi.org/10.4049/jimmunol.200.supp.116.18",
+    "title": "Themis integrates signalling from self pMHC and cytokines in mature CD8+ T cells",
+    "abstract": "Abstract Optimal T cell responses require integration of T cell receptor (TCR) and cytokine signals. We have identified a new role of Themis, a recently discovered LAT signalosome component, in regulation of CD8 T cell responses to self peptide-MHC (pMHC) and cytokines. Themis plays a critical role in modulation of TCR signal strength during thymic development through interaction with the phosphatase Shp1, and we have now demonstrated that Themis affects the phosphatase activity of Shp1 in thymocytes. Germline deletion of Themis leads to severe perturbation in numbers and phenotype of peripheral T cells, but this is a result of the abnormal thymic development. We have now developed a conditional knockout mouse model to investigate the role of Themis in peripheral T cells. Post-selection deletion of Themis reduces the number of CD8+ T cells in the periphery. Unlike thymocytes, Themis-deficient lymphocytes show largely unimpaired functional responses to TCR stimulation in vitro and in vivo. However, Themis deficiency results in reduced Akt phosphorylation after TCR stimulation. Unexpectedly, Themis-deficient CD8+ T cells have reduced homeostatic proliferation in vivo and reduced proliferative responses to self pMHC and pro-inflammatory cytokines in vitro. This reduced responsiveness to self pMHC and cytokines is accompanied by decreased expression of molecules critical for metabolism, such as c-Myc, and nutrient transporters. Our work suggests a novel role for Themis in regulation of signaling from self pMHC and cytokines in mature CD8+ T cells.",
+    "authors": [
+     "Nicholas R. J. Gascoigne",
+     "Xiang Zhao",
+     "Monika Mehta",
+     "Namrata Gautam",
+     "Joanna Brzostek"
+    ],
+    "journal": "The Journal of Immunology",
+    "issn": "0022-1767",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2018-05-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Biology",
+     "Cell biology",
+     "T-cell receptor",
+     "CD8",
+     "T cell",
+     "Cytotoxic T cell",
+     "Immune system",
+     "Immunology",
+     "In vitro",
+     "Genetics"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_TA3f4ND8BQCY0L3BDWQN9h52ocU",
+    "pmid": "25452553",
+    "pmcid": "PMC4294254",
+    "doi": "10.1128/IAI.02586-14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25452553/",
+    "title": "THEMIS is required for pathogenesis of cerebral malaria and protection against pulmonary tuberculosis",
+    "abstract": "We identify an N-ethyl-N-nitrosourea (ENU)-induced I23N mutation in the THEMIS protein that causes protection against experimental cerebral malaria (ECM) caused by infection with Plasmodium berghei ANKA. Themis(I23N) homozygous mice show reduced CD4(+) and CD8(+) T lymphocyte numbers. ECM resistance in P. berghei ANKA-infected Themis(I23N) mice is associated with decreased cerebral cellular infiltration, retention of blood-brain barrier integrity, and reduced proinflammatory cytokine production. THEMIS(I23N) protein expression is absent from mutant mice, concurrent with the decreased THEMIS(I23N) stability observed in vitro. Biochemical studies in vitro and functional complementation in vivo in Themis(I23N/+):Lck(-/+) doubly heterozygous mice demonstrate that functional coupling of THEMIS to LCK tyrosine kinase is required for ECM pathogenesis. Damping of proinflammatory responses in Themis(I23N) mice causes susceptibility to pulmonary tuberculosis. Thus, THEMIS is required for the development and ultimately the function of proinflammatory T cells. Themis(I23N) mice can be used to study the newly discovered association of THEMIS (6p22.33) with inflammatory bowel disease and multiple sclerosis. ",
+    "authors": [
+     "Sabrina Torre",
+     "S\u00e9bastien P. Faucher",
+     "Nassima Fodil",
+     "Silayuv E. Bongfen",
+     "Joanne Berghout",
+     "Jeremy Schwartzentruber",
+     "Jacek Majewski",
+     "Mark Lathrop",
+     "Andrea M. Cooper",
+     "Silvia M. Vidal",
+     "Philippe Gros"
+    ],
+    "journal": "Infection and immunity",
+    "issn": "0019-9567",
+    "volumeIssue": "83(2)",
+    "language": "eng",
+    "publicationDate": "2014-12-01",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 28,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Blood-Brain Barrier",
+     "Brain",
+     "CD4-Positive T-Lymphocytes",
+     "CD8-Positive T-Lymphocytes",
+     "Celiac Disease",
+     "Ethylnitrosourea",
+     "Gene Expression",
+     "Inflammation",
+     "Intercellular Signaling Peptides and Proteins",
+     "Lymphocyte Specific Protein Tyrosine Kinase p56(lck)",
+     "Malaria, Cerebral",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Parasitemia",
+     "Plasmodium berghei",
+     "Proteins",
+     "Tuberculosis, Pulmonary"
+    ],
+    "keywords": [],
+    "substances": [
+     "Intercellular Signaling Peptides and Proteins",
+     "Proteins",
+     "themis protein, mouse",
+     "Lymphocyte Specific Protein Tyrosine Kinase p56(lck)",
+     "Ethylnitrosourea"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

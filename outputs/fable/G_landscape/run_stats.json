@@ -1,0 +1,200 @@
+{
+ "api_calls_this_run": 123,
+ "cached_responses_reused": 30,
+ "trial_queries": {
+  "Crohn's disease phase 3": {
+   "returned": 300,
+   "kept": 36
+  },
+  "ulcerative colitis phase 3": {
+   "returned": 300,
+   "kept": 29
+  },
+  "Crohn's disease phase 2": {
+   "returned": 300,
+   "kept": 43
+  },
+  "ulcerative colitis phase 2": {
+   "returned": 300,
+   "kept": 60
+  },
+  "anti-TL1A": {
+   "returned": 300,
+   "kept": 17
+  },
+  "IL-23": {
+   "returned": 300,
+   "kept": 24
+  },
+  "JAK": {
+   "returned": 300,
+   "kept": 0
+  },
+  "S1P": {
+   "returned": 300,
+   "kept": 6
+  },
+  "integrin": {
+   "returned": 300,
+   "kept": 3
+  },
+  "TREM1": {
+   "returned": 11,
+   "kept": 0
+  },
+  "obefazimod": {
+   "returned": 300,
+   "kept": 5
+  },
+  "RIPK1": {
+   "returned": 16,
+   "kept": 0
+  },
+  "PDE4": {
+   "returned": 300,
+   "kept": 0
+  },
+  "IL-36": {
+   "returned": 300,
+   "kept": 1
+  },
+  "OX40": {
+   "returned": 73,
+   "kept": 0
+  },
+  "IL-6": {
+   "returned": 300,
+   "kept": 0
+  },
+  "anti-fibrotic Crohn": {
+   "returned": 300,
+   "kept": 5
+  },
+  "anti-TL1A inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 9
+  },
+  "IL-23 inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 19
+  },
+  "JAK inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 0
+  },
+  "S1P inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 0
+  },
+  "integrin inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 7
+  },
+  "TREM1 inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 0
+  },
+  "obefazimod inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 2
+  },
+  "RIPK1 inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 0
+  },
+  "PDE4 inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 0
+  },
+  "IL-36 inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 0
+  },
+  "OX40 inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 0
+  },
+  "IL-6 inflammatory bowel disease": {
+   "returned": 300,
+   "kept": 0
+  }
+ },
+ "non_nct_records_dropped": 3660,
+ "unique_trials": 168,
+ "unique_interventions": 122,
+ "interventions_with_moa": 25,
+ "interventions_drugcore_hit_no_moa": 29,
+ "interventions_no_drugcore_match": [
+  "ABBV-668",
+  "ABBV-701",
+  "ABBV-8736",
+  "AC-101",
+  "AGMB-129",
+  "AVT16",
+  "AZD7798",
+  "Aquamin",
+  "BRS201",
+  "Baitouweng Tang",
+  "Butyrate",
+  "CBD, synthetic form",
+  "CDED",
+  "CDED/Modulen\u2122IBD\u00ae + therapy",
+  "CU104",
+  "D-2570",
+  "DB-3Q",
+  "FMT",
+  "FMT enema",
+  "Fecal microbiota transplantation",
+  "Frondanol",
+  "H021 Enteric-coated",
+  "HB-adMSCs - Hope Biosciences Adipose Derived Mesenchymal Stem Cells",
+  "HSK47388",
+  "Human TH-SC01 cell",
+  "IL-23 Therapy",
+  "IPG11406",
+  "ISM5411",
+  "Identical Tacrolimus-free Lipid Suspension for Enema",
+  "Itraconazole and terbinafine administered orally",
+  "JNJ-78934804",
+  "KBL697",
+  "KSP-0243",
+  "LY4268989",
+  "LY4395089",
+  "Live SK08 powder",
+  "MBF-118",
+  "MH002",
+  "MK-8690",
+  "MORF-057",
+  "MT-501",
+  "MTP-101C",
+  "MTP-101S",
+  "NX-13",
+  "OD-07656",
+  "PALI-2108",
+  "PH Gastrilex",
+  "PTT-621",
+  "RO7837195",
+  "RoadMAB",
+  "SAR441566",
+  "SAR442970",
+  "SHR-1139",
+  "SL-325",
+  "SPY001",
+  "SPY002",
+  "SPY003",
+  "Saffron",
+  "Selenium supplementation",
+  "TLL018",
+  "Tacrolimus Lipid Suspension for enema",
+  "VE202",
+  "aCDED + Modulen",
+  "anti-TL1A monoclonal antibody",
+  "anti-TL1A monoclonal antibody, medium",
+  "emvistegrast",
+  "encapsulated faecal microbiota",
+  "encapsulated faecal microbiota filtrate"
+ ],
+ "interventions_skipped_budget": [],
+ "drug_lookup_calls": 124,
+ "n_target_genes": 33
+}

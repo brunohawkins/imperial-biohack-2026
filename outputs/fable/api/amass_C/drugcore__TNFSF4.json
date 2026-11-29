@@ -1,0 +1,110 @@
+{
+ "core": "drugcore",
+ "query": "TNFSF4",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_X2iOHmiRjxcxnAaL4GpuN1Nwv5p",
+    "chemblId": "CHEMBL2108720",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108720",
+    "name": "OXELUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "HUMAB OX-40L",
+     "HUMAB OX40L",
+     "Humab ox 40l",
+     "Oxelumab",
+     "R-4930",
+     "R-4930 HUMAB OX40L",
+     "R-4930 HUMABOX40L",
+     "R4930",
+     "RO-49-89991",
+     "RO-4989991",
+     "RO4989991"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tumor necrosis factor ligand superfamily member 4 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000117586",
+        "symbol": "TNFSF4",
+        "name": "TNF superfamily member 4",
+        "synonyms": [
+         "OX-40L",
+         "gp34",
+         "CD252",
+         "TXGP1",
+         "OX40L",
+         "CD134L",
+         "GP34",
+         "OX4OL",
+         "TNLG2B"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_FYgiPKS5PBPCY6vLTv3ibn2Z0ow",
+    "chemblId": "CHEMBL4594569",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594569",
+    "name": "AMLITELIMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 3 (across all indications), with 10 investigational indications.",
+    "synonyms": [
+     "Amlitelimab",
+     "KY-1005",
+     "KY-1005-2D10",
+     "KY1005",
+     "KY1005-2D10",
+     "Ky-1005",
+     "Ky1005",
+     "SAR-445229",
+     "SAR445229"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tumor necrosis factor ligand superfamily member 4 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000117586",
+        "symbol": "TNFSF4",
+        "name": "TNF superfamily member 4",
+        "synonyms": [
+         "OX-40L",
+         "gp34",
+         "CD252",
+         "TXGP1",
+         "OX40L",
+         "CD134L",
+         "GP34",
+         "OX4OL",
+         "TNLG2B"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

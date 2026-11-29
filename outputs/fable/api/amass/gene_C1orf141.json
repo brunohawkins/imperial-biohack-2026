@@ -1,0 +1,110 @@
+{
+ "core": "genecore",
+ "query": "C1orf141",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_MFgolr1ZKSWw6LFVJrXnPP8P3NC",
+    "ensemblGeneId": "ENSG00000203963",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:32044",
+    "symbol": "C1orf141",
+    "name": "chromosome 1 open reading frame 141",
+    "synonyms": [],
+    "geneType": "PROTEIN_CODING",
+    "summary": null,
+    "location": "1p31.3",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "400757",
+    "hgncId": "HGNC:32044",
+    "uniprotIds": [
+     "Q5JVX7"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000684719.1",
+     "NM_001276351.2"
+    ],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "Adenoma",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000203963",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "celecoxib induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 153,
+      "expected": 154.62,
+      "oe": 0.9895,
+      "oeLower": 0.8678,
+      "oeUpper": 1.1316,
+      "constraintZ": 0.0775
+     },
+     "missense": {
+      "observed": 469,
+      "expected": 455.1,
+      "oe": 1.0306,
+      "oeLower": 0.9557,
+      "oeUpper": 1.1123,
+      "constraintZ": -0.278
+     },
+     "lossOfFunction": {
+      "observed": 19,
+      "expected": 23.226,
+      "oe": 0.8181,
+      "oeLower": 0.5707,
+      "oeUpper": 1.2004,
+      "loeuf": 1.2004,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 13719
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1217,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0462,
+     "medianGeneEffect": 0.0455,
+     "minGeneEffect": -0.3923,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,932 @@
+{
+ "core": "trialcore",
+ "query": "medi-8968 Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CQYlfZe4grNPZLnk4Tr8qvmGW32",
+    "nctId": "NCT01448850",
+    "registryId": "NCT01448850",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01448850",
+    "url": "https://clinicaltrials.gov/study/NCT01448850",
+    "briefTitle": "A Study to Evaluate the Efficacy of MEDI8968 in Chronic Obstructive Pulmonary Disease",
+    "officialTitle": "A Phase 2 Double-blind, Placebo-controlled Study to Evaluate the Efficacy of MEDI8968 in Chronic Obstructive Pulmonary Disease",
+    "briefSummary": "The purpose of this study is to evaluate the effect of MEDI8968 on the rate of moderate or severe acute exacerbations of chronic obstructive pulmonary disease (AECOPD) in adult subjects with symptomatic, moderate to very severe COPD (Global Initiative for Chronic Obstructive Lung Disease - GOLD stage II-IV) receiving standard maintenance therapy for the underlying disease condition.",
+    "acronym": "SPRING",
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-11-30",
+    "primaryCompletionDate": "2014-02-28",
+    "completionDate": "2014-02-28",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 464,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "MedImmune LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MedImmune LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Chronic Obstructive Pulmonary Disease"
+    ],
+    "conditionMeshTerms": [
+     "Pulmonary Disease, Chronic Obstructive"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "MEDI8968 600 mg IV, 300 mg SC",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "HU",
+     "PL",
+     "CZ",
+     "GB",
+     "LV",
+     "PH",
+     "UA",
+     "LT",
+     "BG"
+    ],
+    "keywords": [
+     "Chronic Obstructive Pulmonary Disease (COPD)",
+     "MEDI8968"
+    ],
+    "orgStudyId": "CD-RI-MEDI8968-1103",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Mean Rate of Moderate or Severe Acute Exacerbations of Chronic Obstructive Pulmonary Disease (AECOPD)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Body Mass Index, Airflow Obstruction, Dyspnea, and Exercise Capacity (BODE) Score at Week 53",
+     "Change From Baseline in COPD-Specific Saint George's Respiratory Questionnaire (SGRQ-C) Total and Subscales Scores at Week 53",
+     "Mean Rate of Severe Acute Exacerbations of Chronic Obstructive Pulmonary Disease (AECOPD)",
+     "Number of Participants Exhibiting Anti-Drug Antibodies for MEDI8968 at Any Visit",
+     "Number of Participants Reporting Treatment-Emergent Adverse Events (TEAEs) and Treatment-Emergent Serious Adverse Events (TESAEs)",
+     "Observed Serum Concentrations of MEDI8968",
+     "Percentage of Participants With Improvement in Body Mass Index, Airflow Obstruction, Dyspnea, and Exercise Capacity (BODE) Score",
+     "Percentage of Participants With Improvement in COPD-Specific Saint George's Respiratory Questionnaire (SGRQ-C) Total Score",
+     "Time to First Moderate or Severe Acute Exacerbations of Chronic Obstructive Pulmonary Disease (AECOPD)"
+    ],
+    "minAgeYears": 45,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2017-01-30",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MEDI8968 600 mg IV, 300 mg SC",
+      "description": "MEDI8968 600 milligram (mg) as intravenous (IV) infusion on Day 1 followed by 300 mg injection subcutaneously (SC) every 4 weeks up to Week 53."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo matched to MEDI8968 as IV infusion on Day 1 followed by SC injection every 4 weeks up to Week 53."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_SAyOiDbGBFzRiK7qOqU59oy1DJY",
+    "nctId": "NCT01838499",
+    "registryId": "NCT01838499",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01838499",
+    "url": "https://clinicaltrials.gov/study/NCT01838499",
+    "briefTitle": "Assessment of the Safety, Tolerability and Efficacy of MEDI8968 in Subjects With Moderate to Severe Hidradenitis Suppurativa",
+    "officialTitle": "A Phase IIa Randomized, Double-Blind, Placebo-controlled, Multicenter Study to Assess the Safety, Tolerability and Preliminary Efficacy of MEDI8968 in Subjects With Moderate to Severe Hidradenitis Suppurativa",
+    "briefSummary": "The purpose of this study is to gain initial evidence for the safety, tolerability and efficacy of MEDI8968 for the treatment of subjects with moderate to severe hidradenitis suppurativa",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-05-31",
+    "primaryCompletionDate": "2014-10-31",
+    "completionDate": "2014-10-31",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 224,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AstraZeneca",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Covance",
+     "ICON plc",
+     "PHT Corporation"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "AstraZeneca",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Covance",
+      "organization": {
+       "amassId": "AMOC_4KRr4mboIe7qVvtWQa1BWgkMBAb",
+       "name": "Covance (United States)",
+       "rorId": "02hhsqf45",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ICON plc",
+      "organization": {
+       "amassId": "AMOC_SNlSq883DBZ5O9EWH9vUYY6bHPw",
+       "name": "Icon (United States)",
+       "rorId": "0188v8a70",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "PHT Corporation",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Hidradenitis Suppurativa"
+    ],
+    "conditionMeshTerms": [
+     "Hidradenitis Suppurativa"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "MEDI8968",
+     "Saline"
+    ],
+    "interventionMeshTerms": [
+     "Sodium Chloride"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "D5440C00001",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1) Percentage of Subjects Achieving a Clinically Relevant Response in Physician Global Assessment (PGA), With Score 0,1 or 2 From Baseline to 12 Weeks"
+    ],
+    "secondaryOutcomeMeasures": [
+     "2) Subject's Global Impression of Change Reported on PGIC Scale (1-7 Point Scale Ranging From 1 Very Much Improved to 7 Very Much Worse)",
+     "Change From Baseline to 12 Weeks in Numerical Assessment Scale Numerical Rating Scale for Pain"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2016-09-01",
+    "whyStopped": "At the planned IA for decision making, no evidence was demonstrated of MEDI8968 activity in reducing (HS) severity or pain over that seen with placebo.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MEDI8968",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Saline",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_NSWRX54qnRtDEK5YTsOLKre7uoa",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2080223890",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "briefTitle": "Phase 2a clinical trial for Crohn disease using adrenomedullin",
+    "officialTitle": "Effects of adrenomedullin in biologics-resistant patients with Crohn disease: randomized, double-blind, placebo-controlled phase 2a clinical trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-05-23",
+    "primaryCompletionDate": null,
+    "completionDate": "2019-11-22",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Miyazaki",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Miyazaki",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_3fK1SrPKR7Sd1gA2VyVhlVby56Y",
+      "name": "University of Miyazaki",
+      "rorId": "0447kww10",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : adrenomedullin INN of investigational material : adrenomedullin Therapeutic category code : 249 Other hormone preparations (including antihormone preparations) Dosage and Administration for Investigational material : 8 hours infusion per day control material(s) Generic name etc : placebo INN of investigational material : placebo Therapeutic category code : --- Other Dosage and Administration for Investigational material : 8 hours infusion per day"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-183947"
+    ],
+    "primaryOutcomeMeasures": [
+     "efficacy change of CDAI at week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "safety efficacy change of CDAIat week 4 and 6 effective rate of CDAI at week 8 endoscopic evaluation (SESCD) at week 8 change of CRP at week 4 and 8 fecal immunochemical test and calprotectin at week 1"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HBRmWj7men8Dlz3unbAkois9sM5",
+    "nctId": "NCT01102855",
+    "registryId": "NCT01102855",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01102855",
+    "url": "https://clinicaltrials.gov/study/NCT01102855",
+    "briefTitle": "Endomicroscopy and Crohn\u00b4s Disease",
+    "officialTitle": "Confocal Laser Endomicroscopy in Patients With Crohn\u00b4s Disease",
+    "briefSummary": "Purpose:\nThe main objective of this study is to determine endomicroscopic features of Crohn\u00b4s disease.\nBackground:\nCrohn\u00b4s disease is an inflammatory disease of the intestines that may affect any part of the gastrointestinal tract from anus to mouth, causing a wide variety of symptoms. Diagnosis is based on several histologic features including transmural pattern of inflammation, crypt abscesses and granulomas. Confocal laser endomicroscopy (CLE) is rapidly emerging as a valuable tool for gastrointestinal endoscopic imaging, enabling the endoscopist to obtain an optical biopsy of the gastrointestinal mucosa during the endoscopic procedure.\nScope:\nIn patients with Crohn\u00b4s disease.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2009-10-31",
+    "primaryCompletionDate": "2011-08-31",
+    "completionDate": "2011-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Erlangen-N\u00fcrnberg Medical School",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Erlangen-N\u00fcrnberg Medical School",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_7VDouupGiB2rCEPhElbarNsn6xQ",
+      "name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "rorId": "00f7hpc57",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u00b4s Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "HN-0002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine endomicroscopic features of Crohn\u00b4s disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Comparison of CLE findings with conventional histology."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 85,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_9ff2JdTZVefKliIlQ3mmSevcWhz",
+    "nctId": "NCT00587210",
+    "registryId": "NCT00587210",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00587210",
+    "url": "https://clinicaltrials.gov/study/NCT00587210",
+    "briefTitle": "Evaluation of a New Oral Contrast Agent for MR Enterography in the Assessment of Crohn Disease in the Small Bowel",
+    "officialTitle": "Evaluation of a New Oral Contrast Agent for MR Enterography in the Assessment of Crohn Disease in the Small Bowel",
+    "briefSummary": "The purpose of this study is to assess the exam quality and accuracy of MR using a new oral contrast agent for the evaluation of Crohn Disease in the small bowel.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2004-06-30",
+    "primaryCompletionDate": "2008-12-31",
+    "completionDate": "2008-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 34,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Mayo Clinic",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Mayo Clinic",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_EtVEpVmoT8ALL4JPe9GVPkdTcdm",
+      "name": "Mayo Clinic",
+      "rorId": "02qp3tb03",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Crohn Disease",
+     "Inflammatory Bowel Disease"
+    ],
+    "orgStudyId": "381-04",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "exam quality"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Suspected or known Crohn Disease",
+      "description": "Suspected or known Crohn Disease"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_3jflV3JmRciRga6Lve6AFfhlJpj",
+    "nctId": "NCT05710276",
+    "registryId": "NCT05710276",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05710276",
+    "url": "https://clinicaltrials.gov/study/NCT05710276",
+    "briefTitle": "Assessment of Intestinal Inflammation by Infrared Thermography in Pediatric Crohn Disease",
+    "officialTitle": "Assessment of Intestinal Inflammation by Infrared Thermography in Pediatric Crohn Disease",
+    "briefSummary": "The assessment of digestive inflammation and disease activity in paediatrics Crohn's disease (CD) is currently based on anamnestic, clinical and paraclinical elements such as the paediatric CD activity index (wPCDAI) , faecal calprotectin measuring or digestive endoscopy. Infrared thermal imaging is based on capturing electromagnetic waves, on a specific Wavelength, emitted by the human body surface and representing local thermic-metabolic activity. It concern metabolic activity in digestive inflammations. Infrared imaging is a non-invasive, contactless, stressless technique that assess the variations in skin surface temperature of the patient's entire abdomen or more targeted areas in a single photography. This technique would be useful for determination of Crohn's disease activity, inflammation's degree and partial mapping of inflammatory lesions.\nIn a specific room with a patient lying, the investigators will determine the abdominal infrared radiation with a FLIR\u00ae thermal camera. This will be correlated with the measurement of the faecal calprotectin concentration and the composite CD activity index wPCDAI.\nAll measurements will be performed during the standard follow-up of Crohn disease. No additional follow will be necessary.",
+    "acronym": "THERMO-CROHN",
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-06-09",
+    "primaryCompletionDate": "2023-07-28",
+    "completionDate": "2024-01-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 43,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Centre Hospitalier Universitaire, Amiens",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Centre Hospitalier Universitaire, Amiens",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_EQKGFNfn55sfBCuDuOdQQvQ8OuO",
+      "name": "Centre Hospitalier Universitaire Amiens-Picardie",
+      "rorId": "010567a58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Child",
+     "Crohn Disease",
+     "Infrared Thermography"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "OTHER"
+    ],
+    "interventionNames": [
+     "abdominal infrared radiation"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [
+     "Child",
+     "Crohn Disease",
+     "Faecal Calprotectin",
+     "Infrared thermography",
+     "PCDAI"
+    ],
+    "orgStudyId": "PI2022_843_0001",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "correlation between the quantification of abdominal infrared radiation and faecal calprotectin concentration"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 4,
+    "maxAgeYears": 17,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "SCREENING",
+    "designMasking": "SINGLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_KasM0Iav6GvyBnNdFzFcNtx1Hkl",
+    "nctId": null,
+    "registryId": "NL-OMON31150",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/31150",
+    "url": "https://onderzoekmetmensen.nl/en/trial/31150",
+    "briefTitle": "Bone Marrow Derived Mesenchymal Stem Cells for the Treatment of Refractory Crohn*s Disease",
+    "officialTitle": "Bone Marrow Derived Mesenchymal Stem Cells for the Treatment of Refractory Crohn*s Disease - MSC and CD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-01-28",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Leids Universitair Medisch Centrum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Leids Universitair Medisch Centrum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NKASvLgQosWvZRkIVGbjEtaTmW2",
+      "name": "Leiden University Medical Center",
+      "rorId": "05xvt9f17",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "morbus Crohn"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "MSC infusion: two doses of 2.0 x 106 MSCs per kilogram body weight, intravenously, 7 days apart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2007-001655-18-NL",
+     "NL18873.000.07"
+    ],
+    "primaryOutcomeMeasures": [
+     "1 Safety: rate of (serious) adverse events in the study population 2 Feasibility: determination of the number of expanded MSCs in relation to the amount of bone marrow collected, number of passages required and time to reach study target doses."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 Induction of clinical response (reduction of CDAI > 70) or clinical remission (CDAI below 150) at six weeks. 2 Mucosal healing at six weeks. 3 Biological response (CRP reduction) at six weeks."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PEppzTzGZqzuuhbjIupGQYrFPzV",
+    "nctId": null,
+    "registryId": "DRKS00009351",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00009351",
+    "url": "http://drks.de/search/en/trial/DRKS00009351",
+    "briefTitle": "Prospective controlled multi-center trial for the dilation of crohn stenosis",
+    "officialTitle": "Prospective controlled multi-center trial for the dilation of crohn stenosis - MC_MC-Dilatation",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2015-06-25",
+    "primaryCompletionDate": null,
+    "completionDate": "2019-12-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 150,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Medizinische Klinik mit Schwerpunkt Gastroenterologie, Infektiologie, RheumatologieZentrale Endoskopioe",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Medizinische Klinik mit Schwerpunkt Gastroenterologie, Infektiologie, RheumatologieZentrale Endoskopioe",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease, unspecified"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Group 1: Endoscopic balloon dilatation of crohn stenoses The theurapeutic intervention is not part of the study, the clinical and patients data associated with this routine procedure will be evaluated prospectively in this study."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EA4/013/15"
+    ],
+    "primaryOutcomeMeasures": [
+     "The aim of the study is the evaluation of treatment success of the endoscopic balloon dilation which is defined as surgical-free and re-dilation-free time after first dilation. The follow-up will be 2 years."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end points are the influence of the inflammatory activity, smoking habits, effect of anti-inflammatory treatment on the success or side effect rate and the effect of the stenosis length. It should be evaluated how often patients need surgery or continued endoscopic therapy after the first dilation. Further end points were clinical symptoms and the complication rate of the initial intervention. SAEs and clinical data will be documented intially and 1 and 2 years after inclusion. In case of further interventions within the study period more CRFs will be documented."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "core": "genecore",
+ "query": "PDE4A",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_JN3QJs4Z2UBCLb05otslKP7x2SC",
+    "ensemblGeneId": "ENSG00000065989",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8780",
+    "symbol": "PDE4A",
+    "name": "phosphodiesterase 4A",
+    "synonyms": [
+     "DPDE2",
+     "PDE4",
+     "PDE46"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene belongs to the cyclic nucleotide phosphodiesterase (PDE) family, and PDE4 subfamily. This PDE hydrolyzes the second messenger, cAMP, which is a regulator and mediator of a number of cellular responses to extracellular signals. Thus, by regulating the cellular concentration of cAMP, this protein plays a key role in many important physiological processes. Alternatively spliced transcript variants encoding different isoforms have been described for this gene.[provided by RefSeq, Jul 2011]",
+    "location": "19p13.2",
+    "chromosome": "19",
+    "strand": "+",
+    "entrezGeneId": "5141",
+    "hgncId": "HGNC:8780",
+    "uniprotIds": [
+     "P27815"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "681",
+      "name": "Phosphodiesterases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000380702.7",
+     "NM_001111307.2"
+    ],
+    "omimId": [
+     "600126"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:8780",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Literature",
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of catalytic activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "NVS_ENZ_hPDE4A1",
+        "type": "biochemical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Phosphodiesterase",
+      "Phosphodiesterase 4",
+      "Phosphodiesterase 4A"
+     ],
+     "leafChemblClassId": 100
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 463,
+      "expected": 505.44,
+      "oe": 0.916,
+      "oeLower": 0.849,
+      "oeUpper": 0.9892,
+      "constraintZ": 1.1265
+     },
+     "missense": {
+      "observed": 958,
+      "expected": 1211.4,
+      "oe": 0.7908,
+      "oeLower": 0.7501,
+      "oeUpper": 0.8342,
+      "constraintZ": 3.105
+     },
+     "lossOfFunction": {
+      "observed": 21,
+      "expected": 73.871,
+      "oe": 0.2843,
+      "oeLower": 0.2016,
+      "oeUpper": 0.4094,
+      "loeuf": 0.4094,
+      "pli": 1,
+      "loeufDecile": 1,
+      "loeufRank": 2329
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 5,
+     "meanGeneEffect": -0.1323,
+     "medianGeneEffect": -0.1323,
+     "minGeneEffect": -0.6808,
+     "topDependencies": [
+      {
+       "cellLineName": "NCI-H82",
+       "depmapId": "ACH-000355",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.6808,
+       "expression": 1.6514
+      },
+      {
+       "cellLineName": "ONS-76",
+       "depmapId": "ACH-000776",
+       "tissue": "other",
+       "disease": "Embryonal Tumor",
+       "geneEffect": -0.6158,
+       "expression": 2.1987
+      },
+      {
+       "cellLineName": "NCI-H2052",
+       "depmapId": "ACH-000153",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -0.5323,
+       "expression": 2.6305
+      },
+      {
+       "cellLineName": "OCI-M2",
+       "depmapId": "ACH-001618",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.5241,
+       "expression": 4.7042
+      },
+      {
+       "cellLineName": "WM88",
+       "depmapId": "ACH-000899",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.5124,
+       "expression": 1.197
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

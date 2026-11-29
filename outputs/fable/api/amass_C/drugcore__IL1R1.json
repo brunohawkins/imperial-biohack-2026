@@ -1,0 +1,168 @@
+{
+ "core": "drugcore",
+ "query": "IL1R1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_7UbDnUJ5qMzrpMzVdky8TMBKoGt",
+    "chemblId": "CHEMBL2109607",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109607",
+    "name": "MEDI-8968",
+    "description": "Unknown drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "MEDI-8968",
+     "Medi-8968"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Interleukin-1 receptor inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115594",
+        "symbol": "IL1R1",
+        "name": "interleukin 1 receptor type 1",
+        "synonyms": [
+         "D2S1473",
+         "CD121A",
+         "IL1R",
+         "IL1RA",
+         "IL-1R-1",
+         "IL-1RT-1",
+         "IL-1RT1",
+         "IL-1R-alpha",
+         "CD121a",
+         "mIL-1R1",
+         "mIL-1RI",
+         "sIL-1R1",
+         "sIL-1RI",
+         "IL1RT1",
+         "CRMO3",
+         "P80"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_RjcTsM16Jh90lrOfcUseaiW0Amd",
+    "chemblId": "CHEMBL2109458",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109458",
+    "name": "AMG-108",
+    "description": "Unknown drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "AMG-108",
+     "Amg-108"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-1 receptor antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115594",
+        "symbol": "IL1R1",
+        "name": "interleukin 1 receptor type 1",
+        "synonyms": [
+         "D2S1473",
+         "CD121A",
+         "IL1R",
+         "IL1RA",
+         "IL-1R-1",
+         "IL-1RT-1",
+         "IL-1RT1",
+         "IL-1R-alpha",
+         "CD121a",
+         "mIL-1R1",
+         "mIL-1RI",
+         "sIL-1R1",
+         "sIL-1RI",
+         "IL1RT1",
+         "CRMO3",
+         "P80"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_1Qd41sxk0CP03Z8wKaUaZccrBEu",
+    "chemblId": "CHEMBL1201570",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201570",
+    "name": "ANAKINRA",
+    "description": "Protein drug with a maximum clinical stage of Approval (across all indications), with 9 approved and 90 investigational indications.",
+    "synonyms": [
+     "AMG-719",
+     "Alta-2530",
+     "Alta2530",
+     "Anakinra",
+     "Interleukin-1 receptor antagonist anakinra",
+     "Osp-101",
+     "R-METHUIL-1RA",
+     "ana",
+     "il-1ra"
+    ],
+    "tradeNames": [
+     "Antril",
+     "Kineret"
+    ],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-1 receptor antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115594",
+        "symbol": "IL1R1",
+        "name": "interleukin 1 receptor type 1",
+        "synonyms": [
+         "D2S1473",
+         "CD121A",
+         "IL1R",
+         "IL1RA",
+         "IL-1R-1",
+         "IL-1RT-1",
+         "IL-1RT1",
+         "IL-1R-alpha",
+         "CD121a",
+         "mIL-1R1",
+         "mIL-1RI",
+         "sIL-1R1",
+         "sIL-1RI",
+         "IL1RT1",
+         "CRMO3",
+         "P80"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

@@ -1,0 +1,981 @@
+{
+ "core": "trialcore",
+ "query": "eritoran tetrasodium Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_T7wHBsnzM1YBcnZNHfqZGYsHojG",
+    "nctId": "NCT00334828",
+    "registryId": "NCT00334828",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00334828",
+    "url": "https://clinicaltrials.gov/study/NCT00334828",
+    "briefTitle": "ACCESS: A Controlled Comparison of Eritoran Tetrasodium and Placebo in Patients With Severe Sepsis",
+    "officialTitle": "ACCESS: A Controlled Comparison of Eritoran Tetrasodium and Placebo in Patients With Severe Sepsis",
+    "briefSummary": "The purpose of this study is to compare eritoran tetrasodium and placebo in patients with severe sepsis and to demonstrate a reduction of mortality from all causes.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-06-30",
+    "primaryCompletionDate": "2011-01-31",
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-22",
+    "createDate": null,
+    "hasResults": false,
+    "enrollment": 2000,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Eisai Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Eisai Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_GOmrlwRBLsvxzm5jukneKzMXdTL",
+      "name": "Eisai (Japan)",
+      "rorId": "04vvh7p27",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Severe Sepsis"
+    ],
+    "conditionMeshTerms": [
+     "Sepsis",
+     "Shock, Septic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "eritoran tetrasodium",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE",
+     "AU",
+     "IL",
+     "JP",
+     "ZA",
+     "ES",
+     "PT",
+     "FR",
+     "NL",
+     "US",
+     "IT",
+     "BR",
+     "CH",
+     "PL",
+     "GB",
+     "BE",
+     "CZ",
+     "AR",
+     "CA",
+     "HK",
+     "AT",
+     "CL",
+     "KR",
+     "TW"
+    ],
+    "keywords": [
+     "sepsis",
+     "septic shock",
+     "Severe sepsis"
+    ],
+    "orgStudyId": "E5564-G000-301",
+    "secondaryIds": [
+     "2005-005537-35"
+    ],
+    "primaryOutcomeMeasures": [
+     "All-cause mortality at Day 28."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "1",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Rjac85sRAeUC2lDVfeEaT8HtLKX",
+    "nctId": null,
+    "registryId": "DRKS00000076",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00000076",
+    "url": "http://drks.de/search/en/trial/DRKS00000076",
+    "briefTitle": "Retrospective data analysis of newly diagnosed Crohn's disease patients in gastroenterological surgeries",
+    "officialTitle": "Retrospective data analysis of newly diagnosed Crohn's disease patients in gastroenterological surgeries",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2007-03-15",
+    "primaryCompletionDate": null,
+    "completionDate": "2010-05-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "FERRING Arzneimittel GmbH",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "FERRING Arzneimittel GmbH",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DcmfFwdRK2kWmBJrMmHGm8Vd8jc",
+      "name": "Ferring Pharmaceuticals (Germany)",
+      "rorId": "05hjk6729",
+      "root": {
+       "amassId": "AMOC_G3fTX7X5eofdUAlhM67UybSXLWq",
+       "name": "Ferring Pharmaceuticals (Switzerland)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "MedDRA - 10011401: Crohn's Disease",
+     "Crohn disease [regional enteritis]"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "non-interventional retrospective oberservational study. Documentation of historic medical data of Crohn's disease patients successfully treated with mesalazine"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2007-044-f-S",
+     "Crohn 2"
+    ],
+    "primaryOutcomeMeasures": [
+     "Identification of prognostic parameters correlation with the response to mesalazine in the first flare of Crohn's disease and during the following maintenance therapy. Documentation of historic medical data in questionnaires"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Mp67ide5OVMlCd8Ekj4tdyqpsui",
+    "nctId": "NCT00343642",
+    "registryId": "NCT00343642",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00343642",
+    "url": "https://clinicaltrials.gov/study/NCT00343642",
+    "briefTitle": "Dietary Treatment of Crohn's Disease",
+    "officialTitle": "Dietary Treatment of Crohn's Disease",
+    "briefSummary": "Our objective is to determine whether a specific dietary intervention or a fructooligosaccharide (FOS) supplement has anti-oxidant or prebiotic effects and whether it is beneficial in the treatment of Crohn's Disease (CD.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-09-30",
+    "primaryCompletionDate": "2012-10-31",
+    "completionDate": "2012-10-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 73,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rush University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Center for Complementary and Integrative Health (NCCIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Rush University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_VpC54p9MLolcoTZhhGWYAle3KoD",
+      "name": "Rush University Medical Center",
+      "rorId": "01j7c0b24",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Center for Complementary and Integrative Health (NCCIH)",
+      "organization": {
+       "amassId": "AMOC_VVSuNDDApzXr1JEd32DG2RbclWl",
+       "name": "National Center for Complementary and Integrative Health",
+       "rorId": "00190t495",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "DIETARY_SUPPLEMENT"
+    ],
+    "interventionNames": [
+     "Active fructo-oligosaccharide",
+     "Placebo fructo-oligosaccharide",
+     "Diet"
+    ],
+    "interventionMeshTerms": [
+     "Diet",
+     "Time"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Bacterial flora",
+     "Crohn's disease",
+     "Diet",
+     "Fructooligosaccharide",
+     "Inulin",
+     "Oxidative stress",
+     "Treatment"
+    ],
+    "orgStudyId": "R21AT001628-01A2",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Flare Up of Crohn's Disease Through Month 12",
+     "Quality of Life in Patients Taking Dietary Treatments",
+     "Safety of Dietary Treatments"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Changes in Ileocolonic Flora"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2021-06-09",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo Fructo-oligosaccharide",
+      "description": "Subjects received a placebo fructo-oligosaccharide supplement and a diet following the 2005 Dietary Guidelines for Americans."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Dietary Therapy",
+      "description": "Subjects received a placebo fructo-oligosaccharide supplement and a restrictive anti-inflammatory diet developed by the research team."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Active Fructo-oligosaccharide",
+      "description": "Subjects received an active fructo-oligosaccharide supplement and a diet following the 2005 Dietary Guidelines for Americans.\nThe fructo-oligosaccharide supplement was administered orally in a powder form two teaspoons daily."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_ZDiSk8GOLSEwQqUKDVaI17ue82o",
+    "nctId": "NCT03992469",
+    "registryId": "NCT03992469",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03992469",
+    "url": "https://clinicaltrials.gov/study/NCT03992469",
+    "briefTitle": "Study to Evaluate Safety, Tolerability and Efficacy of Oral E-B-FAHF-2 in Mild-to-Moderate Crohn's Disease",
+    "officialTitle": "Study to Evaluate Safety, Tolerability, and Early Efficacy of Oral E-B-FAHF-2 in Subjects With Mild-To-Moderate Crohn's Disease",
+    "briefSummary": "Crohn's disease (CD) is the major form of inflammatory bowel disease (IBD) affecting adults. It is a life-long disease characterized by chronic and relapsing inflammation of the gastrointestinal tract. CD has multiple clinical phenotypes and disease severities that determine which therapy the study team utilizes. Currently, there are numerous treatment options for subjects with moderate-severe CD, but few that are approved to treat and maintain remission for the one-third of patients who present with mild-to-moderate disease. The study team hypothesizes that Butanol Purified Food Allergy Herbal Formula-2 (B-FAHF-2) will be safe and effective for maintaining remission of mild-to-moderate CD and can fill this therapeutic void. CD affects 241 per 100,000 adults in the United States and the incidence in both adults and children has increased in the past 60 years. One such potential therapy is Food Allergy Herbal Formula-2 (FAHF-2) which was originally developed to treat food allergy and has received FDA investigational new drug approval under the botanical drug title for treating patients with multiple food allergies. A completed phase I study showed that FAHF-2 is safe and well tolerated. A Phase II trial revealed that a high pill burden with FAHF-2 caused poor compliance. A butanol purified form of FAHF-2 (B-FAHF-2) is a more concentrated form of FAHF-2 which has also received an IND (FDA IND#77,468) and reduces the pill burden and improves compliance. Interestingly, the herbal components in B-FAHF-2 have long been used in Traditional Chinese Medicine (TCM) to treat gastrointestinal disorders including colitis. The study team has shown that B-FAHF-2 non-toxically inhibits TNF-#, a major inflammatory cytokine involved in CD, as well as multiple other pro-inflammatory cytokines produced by human peripheral blood mononuclear cells (PBMCs) and intestinal mucosa from subjects with CD. In addition, the study team has shown that FAHF-2 prevents disease progression in a murine model of colitis. The study team hypothesizes that E-B-FAHF-2 will be safe and effective for treating mild-to-moderate CD and can fill this therapeutic void. The study team proposes to investigate the safety and tolerability of B-FAHF-2 in subjects with mild-to-moderate CD. The goal is to establish safety and tolerability and explore efficacy at maintaining remission in this select patient population. Importantly, the study team will also determine the immunotherapeutic effects of E-B-FAHF-2 on PBMCs and intestinal mucosa to determine if there are immunologic alterations that would indicate that controlled efficacy evaluations of E-B-FAHF-2 are warranted. The new IND number is 143453. The FDA has completed their safety review of this protocol and has concluded that the study team's clinical trial may proceed with the proposed clinical investigation for Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-02-15",
+    "primaryCompletionDate": "2026-02-02",
+    "completionDate": "2026-02-02",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 7,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Icahn School of Medicine at Mount Sinai",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Icahn School of Medicine at Mount Sinai",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_EAxqP24hcM5pWsVTTiSMvjJX9f6",
+      "name": "Icahn School of Medicine at Mount Sinai",
+      "rorId": "04a9tmd77",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "EBFAHF-2",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Chinese Herbal Therapy",
+     "double blind, controlled safety/tolerability trial",
+     "Entocort EC induction",
+     "mild-to-moderate crohn's disease",
+     "open label exploratory efficacy trial"
+    ],
+    "orgStudyId": "GCO 19-0125",
+    "secondaryIds": [
+     "0266-3308"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of grades of adverse events"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Fecal Calprotectin",
+     "Immunologic Changes in PBMC cytokine levels",
+     "Number of participants requiring an escalation in therapy.",
+     "PROMIS Profile 29",
+     "Self Efficacy Scale: IBDSES"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 60,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "E-B-FAHF-2",
+      "description": "Low dose EBFAHF-2 (29 mg/kg/d divided two times a day) for 2 weeks followed by a full dose (71mg/kg/d divided two times a day) for 6 weeks"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "capsules are identical in appearance to EBFAHF-2 capsules"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_LfZD2VtKhxhXSWbUxq2Hk4gRcMm",
+    "nctId": null,
+    "registryId": "EUCTR2010-020204-30-GB",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020204-30",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020204-30",
+    "briefTitle": "A Multicenter, Open-label, Sequential, Multiple-dose Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Tolerability, and Efficacy or Eritoran in Descending Age Groups of Pediatric Subjects with Severe Sepsis",
+    "officialTitle": "A Multicenter, Open-label, Sequential, Multiple-dose Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Tolerability, and Efficacy or Eritoran in Descending Age Groups of Pediatric Subjects with Severe Sepsis",
+    "briefSummary": "Secondary Objective: - To evaluate the safety and tolerability of eritoran in pediatric subjects with severe sepsis - To determine the effects of eritoran on the following parameters in pediatric subjects with severe sepsis: - 28-day all cause mortality - duration of intensive care unit (ICU) and total hospital stay within 28 days - time to resolution of organ dysfunction\n\nMain Objective: - To evaluate the pharmacokinetics (PK) and pharmacodynamics (PD) of eritoran in pediatric subjects with severe sepsis.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 45,
+    "enrollmentType": null,
+    "sponsorName": "Eisai Limited",
+    "sponsorType": null,
+    "collaborators": [
+     "Eisai Inc."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Eisai Limited",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_GOmrlwRBLsvxzm5jukneKzMXdTL",
+      "name": "Eisai (Japan)",
+      "rorId": "04vvh7p27",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Eisai Inc.",
+      "organization": {
+       "amassId": "AMOC_GOmrlwRBLsvxzm5jukneKzMXdTL",
+       "name": "Eisai (Japan)",
+       "rorId": "04vvh7p27",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Severe Sepsis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Eritoran"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "E5564-G000-103"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): - PK endpoint is plasma endotoxin levels as measured by HPLC - PD endpoint is ability to block endotoxin activation by LPS in an ex vivo assay"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HBRmWj7men8Dlz3unbAkois9sM5",
+    "nctId": "NCT01102855",
+    "registryId": "NCT01102855",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01102855",
+    "url": "https://clinicaltrials.gov/study/NCT01102855",
+    "briefTitle": "Endomicroscopy and Crohn\u00b4s Disease",
+    "officialTitle": "Confocal Laser Endomicroscopy in Patients With Crohn\u00b4s Disease",
+    "briefSummary": "Purpose:\nThe main objective of this study is to determine endomicroscopic features of Crohn\u00b4s disease.\nBackground:\nCrohn\u00b4s disease is an inflammatory disease of the intestines that may affect any part of the gastrointestinal tract from anus to mouth, causing a wide variety of symptoms. Diagnosis is based on several histologic features including transmural pattern of inflammation, crypt abscesses and granulomas. Confocal laser endomicroscopy (CLE) is rapidly emerging as a valuable tool for gastrointestinal endoscopic imaging, enabling the endoscopist to obtain an optical biopsy of the gastrointestinal mucosa during the endoscopic procedure.\nScope:\nIn patients with Crohn\u00b4s disease.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2009-10-31",
+    "primaryCompletionDate": "2011-08-31",
+    "completionDate": "2011-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Erlangen-N\u00fcrnberg Medical School",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Erlangen-N\u00fcrnberg Medical School",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_7VDouupGiB2rCEPhElbarNsn6xQ",
+      "name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "rorId": "00f7hpc57",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u00b4s Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "HN-0002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine endomicroscopic features of Crohn\u00b4s disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Comparison of CLE findings with conventional histology."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 85,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_9U5hzLbcE0BZsmVA9VzD9qcoF4R",
+    "nctId": null,
+    "registryId": "NL-OMON33880",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/33880",
+    "url": "https://onderzoekmetmensen.nl/en/trial/33880",
+    "briefTitle": "(Patho)Physiological aspects of the bile salt-FXR-FGF19 axis: potential consequences in Crohn's disease.",
+    "officialTitle": "(Patho)Physiological aspects of the bile salt-FXR-FGF19 axis: potential consequences in Crohn's disease. - Bile acid-FXR-FGF19-axis functioning in Crohn's disease.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 24,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Universitair Medisch Centrum Utrecht",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Universitair Medisch Centrum Utrecht",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8KNv9xDz2EAOwXXf65Rw6K3xami",
+      "name": "University Medical Center Utrecht",
+      "rorId": "0575yy874",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Chronic Intestinal Inflammation",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Chenodeoxycholic acid (15 mg/kg) will be administered daily for a period of eight days. The risk associated with chenodeoxycholic acid is considered to be very low. There is extensive experience with chenodeoxycholic acid from dissolution therapy of cholesterol gallstones during decades and with the exception of sligthly increased stool frequency, and minor increases of liver biochemistry, no relevant side effects have been noted."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL24857.041.08"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary study endpoints are: 1. The differences between Crohn*s patients and controls in bile salt-stimulated increases of fasting gallbladder volumes and fasting FGF19 levels",
+     "2. The differences in bile salt-induced expression in ileal and cecal biopsies of FXR and various target genes between both groups."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary study endpoint are the differences in fecal bile salt excretion after CDCA stimulation between CD patients and controls."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_4IDL8gRTGuhofrv9YXin1DG4zzG",
+    "nctId": null,
+    "registryId": "NL-OMON45688",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/45688",
+    "url": "https://onderzoekmetmensen.nl/en/trial/45688",
+    "briefTitle": "Diet as add on therapy for active Crohn*s disease",
+    "officialTitle": "Diet as add on therapy for active Crohn*s disease - Diet and Crohn*s disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-05-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Leids Universitair Medisch Centrum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Leids Universitair Medisch Centrum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NKASvLgQosWvZRkIVGbjEtaTmW2",
+      "name": "Leiden University Medical Center",
+      "rorId": "05xvt9f17",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn",
+     "diet"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL60573.058.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The study period will last for 6 months, and the primary outcome measure will be adherence to the diet and diet related quality of life."
+    ],
+    "secondaryOutcomeMeasures": [
+     "* Symptoms (CDAI) (standard medical care) * Fecal calprotectin at baseline, 3 and 6 months (standard medical care) * C-reactive protein at baseline, 3 and 6 months (standard medical care) * Health related quality of life, as measured using sIBDQ * Nutritional status and anthropometry (body weight, hand grip strength) * Diet quality (MDS-score) and food intake (3-day food diary) * Fibroscan analysis to assess effect of the diet on liver fat content * Waist hip ratio (as a marker for visceral adiposity) * Fitmate analysis to make a personalized metabolic expenditure estimation * BIVA analysis (baseline en 6 maanden) * AGE reader (baseline en 6 maanden)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_QAJktjE1nssoun5N9kwTLv8ssIC",
+    "nctId": null,
+    "registryId": "NL-OMON35367",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/35367",
+    "url": "https://onderzoekmetmensen.nl/en/trial/35367",
+    "briefTitle": "(Patho)Physiological aspects of the bile salt-FXR-FGF19-axis: potential consequences in Crohn's disease.",
+    "officialTitle": "(Patho)Physiological aspects of the bile salt-FXR-FGF19-axis: potential consequences in Crohn's disease. - Bile acid-FXR-FGF19 functioning in Crohn's disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-01-11",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Universitair Medisch Centrum Utrecht",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Universitair Medisch Centrum Utrecht",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8KNv9xDz2EAOwXXf65Rw6K3xami",
+      "name": "University Medical Center Utrecht",
+      "rorId": "0575yy874",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "chronic intestinal inflammation",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Chenodeoxycholic acid (15 mg/kg) will be administered daily for a period of eight days. The risk associated with chenodeoxycholic acid is considered to be very low. There is extensive experience with chenodeoxycholic acid from dissolution therapy of cholesterol gallstones during decades and with the exception of sligthly increased stool frequency, and minor increases of liver biochemistry, no relevant side effects have been noted."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2009-013348-35-NL",
+     "NL27650.041.09"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary study endpoint is the difference between Crohn*s patients and disease controls in increase in fasting plasma FGF19 concentration after 8 days CDCA ingestion."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary study endpoints are the differences between Crohn*s patients and disease controls in: 1. acute increase of fasting plasma FGF19 concentration after CDCA ingestion",
+     "2. increase of fasting gallbladder volumes after acute and 8 days CDCA ingestion",
+     "3. expression in ileal and caecal biopsies of FXR and various target genes after CDCA ingestion",
+     "4. fecal bile salt excretion after CDCA ingestion."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

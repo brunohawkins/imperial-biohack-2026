@@ -1,0 +1,88 @@
+{
+ "core": "drugcore",
+ "query": "NFKB1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_TD1v7gCo9HiUXcrLBpguSjNe5UO",
+    "chemblId": "CHEMBL3786673",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3786673",
+    "name": "EDASALONEXENT",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "CAT 1004",
+     "CAT-1004",
+     "CAT1004",
+     "Cat 1004",
+     "Cat-1004",
+     "Edasalonexent",
+     "Edasalonexento"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "JQLBBYLGWHUHRW-KUBAVDMBSA-N",
+    "canonicalSmiles": "CC/C=C\\C/C=C\\C/C=C\\C/C=C\\C/C=C\\C/C=C\\CCC(=O)NCCNC(=O)c1ccccc1O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Nuclear factor NF-kappa-B complex inhibitor",
+      "targetType": "protein complex group",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000077150",
+        "symbol": "NFKB2",
+        "name": "nuclear factor kappa B subunit 2",
+        "synonyms": [
+         "LYT-10",
+         "p52",
+         "p105",
+         "NF-kB2",
+         "p49/p100",
+         "Lyt10",
+         "LYT10",
+         "CVID10",
+         "H2TF1",
+         "p100"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000109320",
+        "symbol": "NFKB1",
+        "name": "nuclear factor kappa B subunit 1",
+        "synonyms": [
+         "KBF1",
+         "p105",
+         "NFKB-p50",
+         "p50",
+         "NF-kappaB",
+         "NFkappaB",
+         "NF-kB1",
+         "CVID12",
+         "EBP-1",
+         "NF-kB",
+         "NF-kappa-B1",
+         "NF-kappabeta",
+         "NFKB-p105"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000173039",
+        "symbol": "RELA",
+        "name": "RELA proto-oncogene, NF-kB subunit",
+        "synonyms": [
+         "p65",
+         "NFKB3",
+         "AIF3BL3",
+         "CMCU"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

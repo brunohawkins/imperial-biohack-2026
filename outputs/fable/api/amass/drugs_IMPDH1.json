@@ -1,0 +1,616 @@
+{
+ "core": "drugcore",
+ "query": "IMPDH1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_HKn6W4HIWDArdH5V82COE1nzqMx",
+    "chemblId": "CHEMBL304087",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL304087",
+    "name": "MERIMEPODIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for breast cancer and 5 investigational indications.",
+    "synonyms": [
+     "Merimepodib",
+     "VI-21,497",
+     "VI-21497",
+     "VX-497",
+     "mmpd"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "JBPUGFODGPKTDW-SFHVURJKSA-N",
+    "canonicalSmiles": "COc1cc(NC(=O)Nc2cccc(CNC(=O)O[C@H]3CCOC3)c2)ccc1-c1cnco1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Inosine-5'-monophosphate dehydrogenase 1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000106348",
+        "symbol": "IMPDH1",
+        "name": "inosine monophosphate dehydrogenase 1",
+        "synonyms": [
+         "sWSS2608",
+         "LCA11",
+         "RP10",
+         "IMP dehydrogenase 1",
+         "IMPD 1",
+         "IMPDH 1",
+         "IMPD1",
+         "IMPD",
+         "IMPDH-I"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_MUoy9okpN3eyif6WZqKkPwSmiYb",
+    "chemblId": "CHEMBL1643",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1643",
+    "name": "RIBAVIRIN",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 22 approved and 35 investigational indications.",
+    "synonyms": [
+     "Cotronak",
+     "NSC-163039",
+     "Ribavirin",
+     "Ribavirin biopartners",
+     "Ribavirin mylan",
+     "Ribavirin teva",
+     "Ribavirina",
+     "Ribavirine",
+     "SCH 18908",
+     "SCH-18908",
+     "Tribavirin",
+     "low dose ribavirin",
+     "pr",
+     "rbv",
+     "riba",
+     "ribavirin (rbv)",
+     "ribavirin (sch 018908)",
+     "ribavirin (sch 18908)",
+     "ribavirin; sch 18908",
+     "weight-based ribavirin"
+    ],
+    "tradeNames": [
+     "Copegus",
+     "Cotronak",
+     "Rebetol",
+     "Ribapak",
+     "Ribasphere",
+     "Ribavarin",
+     "Ribavirin",
+     "Ribavirin biopartners",
+     "Ribavirin mylan (previously ribavirin three rivers)",
+     "Ribavirin teva",
+     "Ribavirin teva pharma b.v.",
+     "Ribofluranosyl carboxamide",
+     "Viramid",
+     "Virazid",
+     "Virazole"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "IWUCXVSUMQZMFG-AFCXAGJDSA-N",
+    "canonicalSmiles": "NC(=O)c1ncn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)n1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Inosine-5'-monophosphate dehydrogenase 1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000106348",
+        "symbol": "IMPDH1",
+        "name": "inosine monophosphate dehydrogenase 1",
+        "synonyms": [
+         "sWSS2608",
+         "LCA11",
+         "RP10",
+         "IMP dehydrogenase 1",
+         "IMPD 1",
+         "IMPDH 1",
+         "IMPD1",
+         "IMPD",
+         "IMPDH-I"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "RNA-directed RNA polymerase inhibitor",
+      "targetType": "single protein",
+      "targets": []
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_8n1uTQbWZEiv4oA49JYtNO4GykZ",
+    "chemblId": "CHEMBL1200955",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200955",
+    "name": "MYCOPHENOLATE MOFETIL HYDROCHLORIDE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval.",
+    "synonyms": [
+     "Mycophenolate mofetil hcl",
+     "Mycophenolate mofetil hydrochloride",
+     "RS-61443-190"
+    ],
+    "tradeNames": [
+     "Cellcept hydrochloride",
+     "Mycophenolate mofetil hydrochloride"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "OWLCGJBUTJXNOF-HDNKIUSMSA-N",
+    "canonicalSmiles": "COc1c(C)c2c(c(O)c1C/C=C(\\C)CCC(=O)OCCN1CCOCC1)C(=O)OC2.Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000106348",
+        "symbol": "IMPDH1",
+        "name": "inosine monophosphate dehydrogenase 1",
+        "synonyms": [
+         "sWSS2608",
+         "LCA11",
+         "RP10",
+         "IMP dehydrogenase 1",
+         "IMPD 1",
+         "IMPDH 1",
+         "IMPD1",
+         "IMPD",
+         "IMPDH-I"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178035",
+        "symbol": "IMPDH2",
+        "name": "inosine monophosphate dehydrogenase 2",
+        "synonyms": [
+         "IMP dehydrogenase 2",
+         "IMPD 2",
+         "IMPDH 2",
+         "IMP dehydrogenase II",
+         "IMPDH-II",
+         "IMPD2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_QT9mYXw9346yFCFAwEsRkVnf1xG",
+    "chemblId": "CHEMBL3349001",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3349001",
+    "name": "AVN-944",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "AVN 944",
+     "AVN944",
+     "Avn-944",
+     "Avn944"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "GYCPCOJTCINIFZ-OXJNMPFZSA-N",
+    "canonicalSmiles": "CC[C@H](CC#N)OC(=O)N[C@@H](C)c1cccc(NC(=O)Nc2ccc(-c3cnco3)c(OC)c2)c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000106348",
+        "symbol": "IMPDH1",
+        "name": "inosine monophosphate dehydrogenase 1",
+        "synonyms": [
+         "sWSS2608",
+         "LCA11",
+         "RP10",
+         "IMP dehydrogenase 1",
+         "IMPD 1",
+         "IMPDH 1",
+         "IMPD1",
+         "IMPD",
+         "IMPDH-I"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178035",
+        "symbol": "IMPDH2",
+        "name": "inosine monophosphate dehydrogenase 2",
+        "synonyms": [
+         "IMP dehydrogenase 2",
+         "IMPD 2",
+         "IMPDH 2",
+         "IMP dehydrogenase II",
+         "IMPDH-II",
+         "IMPD2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_A4grBgctD9WOOrwvGpG68waCE41",
+    "chemblId": "CHEMBL1456",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1456",
+    "name": "MYCOPHENOLATE MOFETIL",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 43 approved and 148 investigational indications.",
+    "synonyms": [
+     "Myclausen",
+     "Mycophenolate mofetil",
+     "Mycophenolic acid 2-(4-morpholinyl)ethyl ester",
+     "Mycophenylate mofetil",
+     "Myhibbin",
+     "NSC-724229",
+     "NSC-758905",
+     "RS-61443",
+     "ec-mps",
+     "mmf",
+     "mpa",
+     "mpm",
+     "my-rept",
+     "mycophenolate",
+     "mycophenolatmofetile"
+    ],
+    "tradeNames": [
+     "Arzip",
+     "Cellcept",
+     "Myclausen",
+     "Mycophenolate mofetil",
+     "Mycophenolate mofetil teva",
+     "Myfenax",
+     "Myhibbin"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "RTGDFNSFWBGLEC-SYZQJQIISA-N",
+    "canonicalSmiles": "COc1c(C)c2c(c(O)c1C/C=C(\\C)CCC(=O)OCCN1CCOCC1)C(=O)OC2",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000106348",
+        "symbol": "IMPDH1",
+        "name": "inosine monophosphate dehydrogenase 1",
+        "synonyms": [
+         "sWSS2608",
+         "LCA11",
+         "RP10",
+         "IMP dehydrogenase 1",
+         "IMPD 1",
+         "IMPDH 1",
+         "IMPD1",
+         "IMPD",
+         "IMPDH-I"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178035",
+        "symbol": "IMPDH2",
+        "name": "inosine monophosphate dehydrogenase 2",
+        "synonyms": [
+         "IMP dehydrogenase 2",
+         "IMPD 2",
+         "IMPDH 2",
+         "IMP dehydrogenase II",
+         "IMPDH-II",
+         "IMPD2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_NfpB4iuuEDvREdgkwRL5bLH50fw",
+    "chemblId": "CHEMBL727",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL727",
+    "name": "THIOGUANINE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 4 approved and 20 investigational indications.",
+    "synonyms": [
+     "6-thioguanine",
+     "NSC-752",
+     "NSC-76504",
+     "Thioguanine",
+     "Thioguanine anhydrous",
+     "Thioguanine hemihydrate",
+     "Thioguanine, anhydrous",
+     "Tioguanina",
+     "Tioguanine",
+     "Tioguanine hemihydrate",
+     "tg"
+    ],
+    "tradeNames": [
+     "Lanvis",
+     "Tabloid",
+     "Thioguanine"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "WYWHKKSPHMUBEB-UHFFFAOYSA-N",
+    "canonicalSmiles": "Nc1nc2[nH]cnc2c(=S)[nH]1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000106348",
+        "symbol": "IMPDH1",
+        "name": "inosine monophosphate dehydrogenase 1",
+        "synonyms": [
+         "sWSS2608",
+         "LCA11",
+         "RP10",
+         "IMP dehydrogenase 1",
+         "IMPD 1",
+         "IMPDH 1",
+         "IMPD1",
+         "IMPD",
+         "IMPDH-I"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178035",
+        "symbol": "IMPDH2",
+        "name": "inosine monophosphate dehydrogenase 2",
+        "synonyms": [
+         "IMP dehydrogenase 2",
+         "IMPD 2",
+         "IMPDH 2",
+         "IMP dehydrogenase II",
+         "IMPDH-II",
+         "IMPD2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_aRU3GLX0Uh79MoU7mWm6u3jWpsA",
+    "chemblId": "CHEMBL2106643",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2106643",
+    "name": "MYCOPHENOLATE SODIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 11 approved and 8 investigational indications.",
+    "synonyms": [
+     "ERL 080",
+     "ERL-080",
+     "Mycophenolate sodium",
+     "Mycophenolic acid sodium salt",
+     "Mycophenolic sod",
+     "Mycophenolic sodium",
+     "NSC-116072",
+     "Sodium mycophenalate",
+     "Sodium mycophenolate",
+     "ec-mps",
+     "ecmps",
+     "enteric-coated mycophenolate sodium",
+     "mmf",
+     "mpa",
+     "mps",
+     "mycophenolate acid"
+    ],
+    "tradeNames": [
+     "Ceptava",
+     "Myfortic"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "DOZYTHNHLLSNIK-JOKMOOFLSA-M",
+    "canonicalSmiles": "COc1c(C)c2c(c(O)c1C/C=C(\\C)CCC(=O)[O-])C(=O)OC2.[Na+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000106348",
+        "symbol": "IMPDH1",
+        "name": "inosine monophosphate dehydrogenase 1",
+        "synonyms": [
+         "sWSS2608",
+         "LCA11",
+         "RP10",
+         "IMP dehydrogenase 1",
+         "IMPD 1",
+         "IMPDH 1",
+         "IMPD1",
+         "IMPD",
+         "IMPDH-I"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178035",
+        "symbol": "IMPDH2",
+        "name": "inosine monophosphate dehydrogenase 2",
+        "synonyms": [
+         "IMP dehydrogenase 2",
+         "IMPD 2",
+         "IMPDH 2",
+         "IMP dehydrogenase II",
+         "IMPDH-II",
+         "IMPD2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_QZ0k0Gqn5KjxzquhixMGRi4TEve",
+    "chemblId": "CHEMBL866",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL866",
+    "name": "MYCOPHENOLIC ACID",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 19 approved and 12 investigational indications.",
+    "synonyms": [
+     "68618",
+     "Acide mycophenolique",
+     "Acido micofenolico",
+     "Mycophenolate",
+     "Mycophenolate mofetil impurity, mycophenolic acid-",
+     "Mycophenolic acid",
+     "NSC-129185",
+     "RS-61443 [AS MOFETIL]",
+     "ec-mpa",
+     "ec-mps",
+     "enteric-coated mycophenolate sodium",
+     "ma",
+     "mmf",
+     "mpa"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "HPNSFSBZBAHARI-RUDMXATFSA-N",
+    "canonicalSmiles": "COc1c(C)c2c(c(O)c1C/C=C(\\C)CCC(=O)O)C(=O)OC2",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000106348",
+        "symbol": "IMPDH1",
+        "name": "inosine monophosphate dehydrogenase 1",
+        "synonyms": [
+         "sWSS2608",
+         "LCA11",
+         "RP10",
+         "IMP dehydrogenase 1",
+         "IMPD 1",
+         "IMPDH 1",
+         "IMPD1",
+         "IMPD",
+         "IMPDH-I"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178035",
+        "symbol": "IMPDH2",
+        "name": "inosine monophosphate dehydrogenase 2",
+        "synonyms": [
+         "IMP dehydrogenase 2",
+         "IMPD 2",
+         "IMPDH 2",
+         "IMP dehydrogenase II",
+         "IMPDH-II",
+         "IMPD2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Vh7VF71Ve9ngT5FR8xJ37MpGDR8",
+    "chemblId": "CHEMBL245019",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL245019",
+    "name": "MIZORIBINE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 3 approved and 3 investigational indications.",
+    "synonyms": [
+     "Bredinin",
+     "Mizoribina",
+     "Mizoribine",
+     "NSC-289637",
+     "mzr"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "HZQDCMWJEBCWBR-UUOKFMHZSA-N",
+    "canonicalSmiles": "NC(=O)c1ncn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c1O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000106348",
+        "symbol": "IMPDH1",
+        "name": "inosine monophosphate dehydrogenase 1",
+        "synonyms": [
+         "sWSS2608",
+         "LCA11",
+         "RP10",
+         "IMP dehydrogenase 1",
+         "IMPD 1",
+         "IMPDH 1",
+         "IMPD1",
+         "IMPD",
+         "IMPDH-I"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178035",
+        "symbol": "IMPDH2",
+        "name": "inosine monophosphate dehydrogenase 2",
+        "synonyms": [
+         "IMP dehydrogenase 2",
+         "IMPD 2",
+         "IMPDH 2",
+         "IMP dehydrogenase II",
+         "IMPDH-II",
+         "IMPD2"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "GMP synthase [glutamine-hydrolyzing] inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000163655",
+        "symbol": "GMPS",
+        "name": "guanosine monophosphate synthase",
+        "synonyms": [
+         "GATD7"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

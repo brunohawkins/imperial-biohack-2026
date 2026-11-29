@@ -1,0 +1,234 @@
+{
+ "core": "genecore",
+ "query": "BACH2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_JDoXQATieCdzb4FzFrMR3l76wsI",
+    "ensemblGeneId": "ENSG00000112182",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:14078",
+    "symbol": "BACH2",
+    "name": "BACH transcriptional regulator 2",
+    "synonyms": [
+     "BTBD25",
+     "IMD60"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Enables sequence-specific double-stranded DNA binding activity. Involved in primary adaptive immune response involving T cells and B cells. Located in cytosol and nucleoplasm. Part of RNA polymerase II transcription regulator complex. Implicated in immunodeficiency 60. [provided by Alliance of Genome Resources, Oct 2026]",
+    "location": "6q15",
+    "chromosome": "6",
+    "strand": "-",
+    "entrezGeneId": "60468",
+    "hgncId": "HGNC:14078",
+    "uniprotIds": [
+     "Q9BYV9"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "861",
+      "name": "BTB domain containing"
+     },
+     {
+      "id": "3837",
+      "name": "BACH transcriptional regulator family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000257749.9",
+     "NM_021813.4"
+    ],
+    "omimId": [
+     "605394"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Med-Quality Pocket"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Transcription factor"
+     ],
+     "leafChemblClassId": 12
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 446,
+      "expected": 440.08,
+      "oe": 1.0135,
+      "oeLower": 0.938,
+      "oeUpper": 1.096,
+      "constraintZ": -0.1684
+     },
+     "missense": {
+      "observed": 824,
+      "expected": 1091.1,
+      "oe": 0.7552,
+      "oeLower": 0.7134,
+      "oeUpper": 0.8,
+      "constraintZ": 3.4483
+     },
+     "lossOfFunction": {
+      "observed": 5,
+      "expected": 61.836,
+      "oe": 0.0809,
+      "oeLower": 0.0423,
+      "oeUpper": 0.17,
+      "loeuf": 0.17,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 284
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 6,
+     "meanGeneEffect": 0.035,
+     "medianGeneEffect": 0.0407,
+     "minGeneEffect": -0.8998,
+     "topDependencies": [
+      {
+       "cellLineName": "JM1",
+       "depmapId": "ACH-000151",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -0.8998,
+       "expression": 6.0424
+      },
+      {
+       "cellLineName": "KARPAS 1718",
+       "depmapId": "ACH-001533",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.7917,
+       "expression": 3.4755
+      },
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.721,
+       "expression": 2.7056
+      },
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.721,
+       "expression": 2.6709
+      },
+      {
+       "cellLineName": "ST486",
+       "depmapId": "ACH-000567",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5886,
+       "expression": 5.3922
+      },
+      {
+       "cellLineName": "MYLA",
+       "depmapId": "ACH-001134",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.506,
+       "expression": 2.7011
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_KZVSiF0AVcky40bF5lcamGLyiLX",
+    "ensemblGeneId": "ENSG00000226455",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40668",
+    "symbol": "BACH2-AS1",
+    "name": "BACH2 antisense RNA 1",
+    "synonyms": [],
+    "geneType": null,
+    "summary": null,
+    "location": "6q15",
+    "chromosome": "6",
+    "strand": "+",
+    "entrezGeneId": null,
+    "hgncId": "HGNC:40668",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-11-27"
+   },
+   {
+    "amassId": "AMGC_DWWhJtx5peGMZGfDtq5rHtk55ZB",
+    "ensemblGeneId": "ENSG00000294902",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:59628",
+    "symbol": "BACH2-AS3",
+    "name": "BACH2 antisense RNA 3",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "6q15",
+    "chromosome": "6",
+    "strand": "+",
+    "entrezGeneId": "105377890",
+    "hgncId": "HGNC:59628",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-11-27"
+   }
+  ]
+ }
+}

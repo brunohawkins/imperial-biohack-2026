@@ -1,0 +1,326 @@
+{
+ "core": "drugcore",
+ "query": "IL6R",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_VlGwz3XA1oDOXlrc2sTokwSmDyJ",
+    "chemblId": "CHEMBL4650406",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4650406",
+    "name": "LEVILIMAB",
+    "description": "Antibody drug with a maximum clinical stage of Approval (across all indications), with an approval for immune system disorder and 2 investigational indications.",
+    "synonyms": [
+     "BCD-089",
+     "Bcd-089",
+     "Levilimab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Interleukin-6 receptor alpha subunit inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000160712",
+        "symbol": "IL6R",
+        "name": "interleukin 6 receptor",
+        "synonyms": [
+         "CD126",
+         "IL-6R",
+         "IL-1Ra",
+         "IL6RA",
+         "gp80",
+         "IL-6 receptor subunit alpha",
+         "IL-6R subunit alpha",
+         "IL-6R-alpha",
+         "IL-6RA",
+         "sIL6R",
+         "HIES5",
+         "IL-6R-1",
+         "IL6Q",
+         "IL6QTL",
+         "IL6RQ"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_TSwAMXaxNt4i0UuachCmBQdpkT6",
+    "chemblId": "CHEMBL2108730",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108730",
+    "name": "SARILUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Approval (across all indications), with 3 approved and 18 investigational indications.",
+    "synonyms": [
+     "REG-N88",
+     "REGN-88",
+     "REGN88",
+     "SAR-153191",
+     "SAR153191",
+     "Sarilumab"
+    ],
+    "tradeNames": [
+     "Kevzara"
+    ],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-6 receptor alpha subunit antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000160712",
+        "symbol": "IL6R",
+        "name": "interleukin 6 receptor",
+        "synonyms": [
+         "CD126",
+         "IL-6R",
+         "IL-1Ra",
+         "IL6RA",
+         "gp80",
+         "IL-6 receptor subunit alpha",
+         "IL-6R subunit alpha",
+         "IL-6R-alpha",
+         "IL-6RA",
+         "sIL6R",
+         "HIES5",
+         "IL-6R-1",
+         "IL6Q",
+         "IL6QTL",
+         "IL6RQ"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_GJvKbyNT9pOYKKtRtlDI5NwPsC9",
+    "chemblId": "CHEMBL3833343",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3833343",
+    "name": "VOBARILIZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "ALX-0061",
+     "ALX0061",
+     "Vobarilizumab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Interleukin-6 receptor alpha subunit inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000160712",
+        "symbol": "IL6R",
+        "name": "interleukin 6 receptor",
+        "synonyms": [
+         "CD126",
+         "IL-6R",
+         "IL-1Ra",
+         "IL6RA",
+         "gp80",
+         "IL-6 receptor subunit alpha",
+         "IL-6R subunit alpha",
+         "IL-6R-alpha",
+         "IL-6RA",
+         "sIL6R",
+         "HIES5",
+         "IL-6R-1",
+         "IL6Q",
+         "IL6QTL",
+         "IL6RQ"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_1KZ7Qg7BHmkE3SRAxQzTMYtMkPY",
+    "chemblId": "CHEMBL1237022",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237022",
+    "name": "TOCILIZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Approval (across all indications), with 18 approved and 110 investigational indications.",
+    "synonyms": [
+     "ATLIZUMAB",
+     "Actemra",
+     "BAT-1806",
+     "BAT1806",
+     "BIIB-800",
+     "Bat1806",
+     "Biib800",
+     "MRA",
+     "MSB-11456",
+     "MSB11456",
+     "R-1569",
+     "RG-1569",
+     "RGB-19",
+     "RGB19",
+     "RHPM-1",
+     "RO-4877533",
+     "Tocilizumab",
+     "Tocilizumab biosimilar (bat-1806)",
+     "Tocilizumab biosimilar (msb11456)",
+     "Tocilizumab biosimilar (rgb-19)",
+     "Tocilizumab-aazg",
+     "Tocilizumab-bavi",
+     "Tofidence",
+     "Tyenne",
+     "anti-il6r",
+     "complarate",
+     "ct-p47",
+     "eu-approved roactemra",
+     "i.v.-tcz",
+     "il-6ra",
+     "ro4877533",
+     "s.c.-tcz",
+     "tcz",
+     "tcz-sc"
+    ],
+    "tradeNames": [
+     "Actemra roactemra",
+     "Roactemra",
+     "Tofidence",
+     "Tyenne"
+    ],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Interleukin-6 receptor alpha subunit inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000160712",
+        "symbol": "IL6R",
+        "name": "interleukin 6 receptor",
+        "synonyms": [
+         "CD126",
+         "IL-6R",
+         "IL-1Ra",
+         "IL6RA",
+         "gp80",
+         "IL-6 receptor subunit alpha",
+         "IL-6R subunit alpha",
+         "IL-6R-alpha",
+         "IL-6RA",
+         "sIL6R",
+         "HIES5",
+         "IL-6R-1",
+         "IL6Q",
+         "IL6QTL",
+         "IL6RQ"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Gw6jfcvMUpOzE4eBoyRyUEOoTFi",
+    "chemblId": "CHEMBL3833307",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3833307",
+    "name": "SATRALIZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Approval (across all indications), with 3 approved and 7 investigational indications.",
+    "synonyms": [
+     "RG6168",
+     "SA-237",
+     "SA237",
+     "Sapelizumab",
+     "Satralizumab",
+     "Satralizumab mwge",
+     "Satralizumab-mwge"
+    ],
+    "tradeNames": [
+     "Enspryng"
+    ],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "IL6Ralpha/GP130 antagonist",
+      "targetType": "protein-protein interaction",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000160712",
+        "symbol": "IL6R",
+        "name": "interleukin 6 receptor",
+        "synonyms": [
+         "CD126",
+         "IL-6R",
+         "IL-1Ra",
+         "IL6RA",
+         "gp80",
+         "IL-6 receptor subunit alpha",
+         "IL-6R subunit alpha",
+         "IL-6R-alpha",
+         "IL-6RA",
+         "sIL6R",
+         "HIES5",
+         "IL-6R-1",
+         "IL6Q",
+         "IL6QTL",
+         "IL6RQ"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000134352",
+        "symbol": "IL6ST",
+        "name": "interleukin 6 cytokine family signal transducer",
+        "synonyms": [
+         "GP130",
+         "CD130",
+         "sGP130",
+         "IL-6RB",
+         "IL-6 receptor subunit beta",
+         "IL-6R subunit beta",
+         "IL-6R-beta",
+         "gp130",
+         "CDW130",
+         "HIES4",
+         "HIES4A",
+         "HIES4B",
+         "IMD94",
+         "STWS2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

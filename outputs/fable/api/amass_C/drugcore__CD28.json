@@ -1,0 +1,126 @@
+{
+ "core": "drugcore",
+ "query": "CD28",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_7eUorBiYWN68T07pUnQHmuqQb8n",
+    "chemblId": "CHEMBL2109250",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109250",
+    "name": "TGN-1412",
+    "description": "Unknown drug with a maximum clinical stage of Phase 2 (across all indications), with 5 investigational indications.",
+    "synonyms": [
+     "CD28-SUPERMAB",
+     "TAB-08",
+     "TGN-1412",
+     "Tab08",
+     "Tgn-1412",
+     "Tgn1412",
+     "Theralizumab"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "T-cell-specific surface glycoprotein CD28 agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000178562",
+        "symbol": "CD28",
+        "name": "CD28 molecule",
+        "synonyms": [
+         "IMD123",
+         "Tp44"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Uq2gP1PzRvIdEtQSNarLMykG631",
+    "chemblId": "CHEMBL3137354",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3137354",
+    "name": "LULIZUMAB PEGOL",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "BMS-931699",
+     "Lulizumab pegol",
+     "lulizumab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "T-cell-specific surface glycoprotein CD28 antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000178562",
+        "symbol": "CD28",
+        "name": "CD28 molecule",
+        "synonyms": [
+         "IMD123",
+         "Tp44"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_AXXWFUxM7VDXpT4TL4rOVJJRdcm",
+    "chemblId": "CHEMBL4594618",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594618",
+    "name": "BREXUCABTAGENE AUTOLEUCEL",
+    "description": "Gene drug with a maximum clinical stage of Approval (across all indications), with an approval for mantle cell lymphoma and 10 investigational indications.",
+    "synonyms": [
+     "Autologous peripheral blood t cells cd4 and cd8 selected and cd3 and cd28 activated transduced with retroviral vector expressing anti-cd19 cd28/cd3-zeta chimeric antigen receptor and cultured (brexucabtagene autoleucel)",
+     "Brexucabtagene autoleucel",
+     "KTE-X19",
+     "brexu-cel"
+    ],
+    "tradeNames": [
+     "Tecartus"
+    ],
+    "drugType": "GENE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "B-lymphocyte antigen CD19 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000177455",
+        "symbol": "CD19",
+        "name": "CD19 molecule",
+        "synonyms": [
+         "B4",
+         "CVID3"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

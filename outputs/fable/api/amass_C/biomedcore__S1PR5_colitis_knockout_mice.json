@@ -1,0 +1,261 @@
+{
+ "core": "biomedcore",
+ "query": "S1PR5 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_67w7K7zRnZBa8pmD4npGkOGBaLe",
+    "pmid": "27531792",
+    "pmcid": null,
+    "doi": "10.7534/j.issn.1009-2137.2016.04.036",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27531792/",
+    "title": "Application of CRISPR/Cas9 Gene Editing Technique to Establish S1PR5 Gene Knockout Mice",
+    "abstract": "OBJECTIVE: \nTo establish the S1PR5 gene knockout mouse model by using CRISPR/Cas9 gene editing technique so as to provide the tool for studying the regulating role of sphingosine-1-phosphate receptor 5 (S1PR5) in allogeneic hematopoietic stem cell transplantation.\nMETHODS: \nSingle guide RNA (sgRNA) plasmids against the exon 3 of S1PR5 were designed and constructed. Then the sgRNA and hCas9 were transcribed by T7 RNA polymerase in vitro. Cas9 mRNA and sgRNA were mixed and microinjected into fertilized eggs of C57BL/6 mice. T7E1 digestion and gene sequencing were used to detect the mutations of S1PR5. Quantitative PCR (qPCR) and Western blot were used to detect the expression of S1PR5.\nRESULTS: \nFinally 2 kinds of F2 generation of homozygous S1PR5 deficent mice (S1PR5-170/-170 mice and S1PR5-215/-215 mice) were gained, and in these 2 model mice the S1PR5 did not express at mRNA and protein levels.\nCONCLUSION: \nA mouse model with S1PR5 dificiency has been successfully established, which shall lay a foundation for future investigation of S1PR5.",
+    "authors": [
+     "Zhen-Yang Gu",
+     "Xiaoli Zhao",
+     "Nan Yang",
+     "Li Wang",
+     "Feiyan Wang",
+     "Lili Wang",
+     "Chunji Gao"
+    ],
+    "journal": "Zhongguo shi yan xue ye xue za zhi",
+    "issn": "1009-2137",
+    "volumeIssue": "24(4)",
+    "language": "chi",
+    "publicationDate": "2016-08-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 0,
+    "meshTerms": [
+     "Animals",
+     "CRISPR-Cas Systems",
+     "Gene Editing",
+     "Gene Knockout Techniques",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Microinjections",
+     "Mutation",
+     "Plasmids",
+     "RNA, Guide, CRISPR-Cas Systems",
+     "Receptors, Lysosphingolipid",
+     "Zygote"
+    ],
+    "keywords": [],
+    "substances": [
+     "RNA, Guide, CRISPR-Cas Systems",
+     "Receptors, Lysosphingolipid"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_ZV3WT4O7ifnTjk7piFmm65DQ2Hs",
+    "pmid": "32606966",
+    "pmcid": "PMC7311188",
+    "doi": "10.2147/CMAR.S239118",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32606966/",
+    "title": "The Role and Mechanism of S1PR5 in Colon Cancer",
+    "abstract": "PURPOSE: \nTo investigate the role and mechanism of S1PR5 in colon cancer.\nMATERIALS AND METHODS: \nLentiviral infection and drug screening helped to establish colon cancer cell lines with stable overexpression and knockdown of S1PR5. Effects of S1PR5 expression on cell growth, proliferation, migration, and invasion were analyzed using a subcutaneous xenograft model in nude mice. Western blot (WB) was used to detect the effects of S1PR5 expression on p-AKT, STAT3, NF-\u03baB, and p-JNK. The distribution of p65 was evaluated in nuclear and cytoplasmic fractions using WB. CCK-8, Transwell migration, and Transwell invasion assays analyzed cell growth, proliferation, migration, and invasion. qRT-PCR analysis revealed that S1PR5 expression was associated with altered expression levels of NF-\u03baB downstream target genes, such as IL-6, TNF-\u03b1, and indoleamine 2, 3-dioxygenase 1 (IDO1).\nRESULTS: \nqRT-PCR and WB analysis showed that the S1PR5 level in colon cancer cell lines-SW480, SW620, HCT116, and LoVo-was significantly higher than in NCM460, a healthy colonic epithelial cell line. SW620 and SW480, with high and low expression of S1PR5, respectively, were selected as model cell lines. S1PR5 knockdown in SW620 caused the growth rate, proliferation, migration, invasion, and subcutaneous tumor formation rate to decrease in mice, whereas S1PR5 overexpression in SW480 caused all of these parameters to increase. WB analysis showed an increase in phospho-p65 and its nuclear translocation. S1PR5 knockdown caused a decrease in phospho-p65 levels and its nuclear import, thereby inhibiting its activity. In S1PR5 knockdown and overexpressing cells, p65 was overexpressed and knocked down, respectively. qRT-PCR and WB showed that S1PR5 over-expression up-regulates IDO1, and S1PR5 knockdown inhibits IDO1. CCK-8 and Transwell assays showed that p65 and IDO1 overexpression antagonizes the antitumor effect of S1PR5 knockdown, and that p65 and IDO1 knockdown antagonizes the tumorigenic effect of S1PR5 overexpression.\nCONCLUSION: \nS1PR5 overexpression promotes the growth, migration, and invasion of cancer by activating the NF-\u03baB/IDO1 signaling pathway.",
+    "authors": [
+     "Huijun Zhou",
+     "Xianli Yin",
+     "Fei Bai",
+     "Wu Liu",
+     "Shaofeng Jiang",
+     "Jinfeng Zhao"
+    ],
+    "journal": "Cancer management and research",
+    "issn": "1179-1322",
+    "volumeIssue": "12",
+    "language": "eng",
+    "publicationDate": "2020-06-19",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Retracted Publication"
+    ],
+    "isRetracted": true,
+    "citationCount": 6,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "IDO1",
+     "NF-\u03baB",
+     "S1PR5",
+     "colon cancer"
+    ],
+    "substances": [],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_LeOLTBDht6eVgrdE1fhGkp8yCMV",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1096/fasebj.31.1_supplement.1046.2",
+    "url": "https://doi.org/10.1096/fasebj.31.1_supplement.1046.2",
+    "title": "Sphingosine\u20101\u2010phosphate receptor 2 is a negative regulator of epithelial cell proliferation and intestinal tumorigenesis",
+    "abstract": "Sphingosine\u20101\u2010phosphate (S1P) is a bioactive sphingolipid metabolite, involved in several cellular processes through the activation of the five G protein\u2010coupled receptors (S1PR1\u20105). Among these receptors, we have observed that S1PR2 is the highest receptor expressed by human and murine intestinal epithelial cells. S1PR2 regulates several processes such as cell proliferation, migration, but its role on intestinal epithelial cells is not completely known. Emerging evidences have been revealed the involvement of S1P2 in the development and progression of different type of cancers. However, so far no data report the involvement of S1PR2 in the colorectal cancer (CRC). Aim of this study is to explore S1PR2 epithelial function and S1PR2 involvement in the intestinal tumorigenesis. S1PR2 expression was analysed at mRNA and protein levels. Intestinal permeability was measured in WT and S1PR2 knock\u2010out (ko) mice. S1PR2 ko and WT mice were given a single administration of the carcinogenic agent azoxymethane, followed by three cycles of 2.5% dextran sodium sulphate. Mice were daily monitored for weight loss, presence of fecal blood, and diarrhoea, whereas weekly for the presence of tumors by endoscopy. The inflammation score and the tumor number were evaluated by a blinded histological analysis. Apc +/min and Apc +/min /S1PR2 ko mice were characterized for the presence of intestinal and colonic tumor number. In vitro cell proliferation and TEER measurements were performed on Caco\u20102 cells in presence and in absence of JTE013, a specific S1PR2 inhibitor, by BrdU incorporation assay and voltmeter, respectively. S1PR2 is the most highly S1P receptor expressed in intestinal epithelial cells and, interestingly, the immunostaining of S1PR2 performed on murine colonic mucosa evidenced a strong positive signal by epithelial cells located at the top and not at the bottom of the crypts, suggesting that only more differentiated epithelial cells expresses S1PR2. No differences in terms of intestinal permeability and expression of epithelial adhesion molecules have been observed in vivo between WT and S1PR2 ko mice, and in vitro in presence and absence of JTE013. On the contrary, an increased proliferative rate was found both in vitro and in vivo. The colitis\u2010induced and genetic Apc +/min mouse models of colorectal cancer showed higher incidence in size and number of tumors or high\u2010grade dysplasia in S1PR2 ko and Apc +/min /S1P2 ko mice compared to WT controls. Overall these results exclude the role of S1PR2 in regulating epithelial paracellular permeability, but suggest that S1PR2 negatively regulates the proliferation of colonic epithelial cells and plays a role in the development of colorectal cancer. Since S1PR2 is mostly expressed on differentiated epithelial cells and its expression increases in benign adenomas, but significantly decreased in carcinomas, we hypothesize that S1PR2 acts as a tumor suppressor blocking the epithelial cell cycle and the de\u2010differentiation process. Support or Funding Information MFAG 2015 Id.17795 to S.V",
+    "authors": [
+     "Luciana Petti",
+     "Andrea Piontini",
+     "Vincenzo Arena",
+     "Silvio Danese",
+     "Stefania Vetrano"
+    ],
+    "journal": "The FASEB Journal",
+    "issn": "0892-6638",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2017-04-01",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 3,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Azoxymethane",
+     "Cell growth",
+     "Carcinogenesis",
+     "S1PR1",
+     "Receptor",
+     "Biology",
+     "Sphingolipid",
+     "Cancer research",
+     "Cell biology",
+     "Biochemistry"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_GBrEseX0rMh5B77HhJ9GlCO3JQM",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/ecco-jcc/jjad212.0022",
+    "url": "https://doi.org/10.1093/ecco-jcc/jjad212.0022",
+    "title": "OP22 Topical Sphingosine-1-Phosphate (S1P) Receptor 1 Modulation Regulates Gut Angiogenesis in Inflammatory Bowel Diseases",
+    "abstract": "Abstract Background S1P receptor (S1PR)1/5 modulators have been tested successfully in clinical development programs in ulcerative colitis (UC), leading to their FDA approval. They are believed to act through lymphocyte redistribution in peripheral lymphoid tissue and reduced numbers of circulating lymphocytes, but evidence from other organs suggests potential additional mechanisms of action. Methods A post-hoc analysis of the phase 3 trial of the S1PR1/5 modulator Ozanimod in patients with moderately to severely active UC was performed assessing an association of absolute lymphocyte count (ALC) with efficacy. Expression levels of S1PRs were analyzed in human intestinal tissues and primary cells using qPCR and/or immunohistochemistry (IHC). Effects of S1P, S1PR1/5 modulators and S1P1 knockdown on migration, proliferation, cytokine production, downstream signaling (immunoblot), tube formation of human intestinal microvascular endothelial cells (HIMEC) was evaluated. S1P and S1PR1/5 modulators were examined in a murine matrix plug angiogenesis model and with topical and systemic S1PR1/5 modulator therapy in dextrane sodium sulfate (DSS) colitis in vivo. Results Baseline ALC and relative or absolute ALC reductions were neither correlated with nor predictive of clinical or endoscopic outcomes. In murine DSS colitis topical therapy with a S1PR1/5 modulator ameliorated colitis but did not alter peripheral lymphocyte numbers. S1PR1 gene and protein expression was increased in UC and Crohn\u2019s disease (CD) patients and predominantly expressed on HIMEC. S1P promoted HIMEC migration, proliferation, tube formation, IL-8 secretion, indicative of pro-angiogenic responses in vitro. Modulation of S1PR1/5 and knockdown of S1PR1 markedly inhibited these pro-angiogenic functions in the presence of high concentrations of S1P, but enhanced angiogenesis when low S1P concentrations were present. S1PR5 had no effect on angiogenesis. In the murine plug assay, S1PR1 induced angiogenesis. In acute DSS colitis, treatment of S1PR modulator by enema reduced blood vessels, but left lymphatics unaffected. Conclusion We present a novel mechanism of action of S1PR1 modulators in IBD intestinal tissue, potentially explaining a disconnect between ALC and efficacy observed in a post-hoc analysis of the phase 3 Ozanimod UC trial. The data presented suggest that S1P induced angiogenesis is attenuated by S1PR1 modulation in HIMEC from IBD patients when S1P levels comparable to blood were present. In the presence of S1P at concentrations consistent with lymph fluid angiogenesis was increased. Together with reduced numbers of circulating lymphocytes, this may contribute to efficacy of S1PR1 modulators in IBD patients.",
+    "authors": [
+     "J Wang",
+     "G West",
+     "S Lin",
+     "Pranab K. Mukherjee",
+     "Rachel Maddux",
+     "Chun\u2010Ying Wu",
+     "Shaomin Hu",
+     "Q T Nguyen",
+     "D Czarnecki",
+     "H N Le",
+     "R Mao",
+     "Jyotsna Chandra",
+     "Ilyssa O. Gordon",
+     "Andreas Munk Petersen",
+     "Sarah Harris",
+     "Florian Rieder"
+    ],
+    "journal": "Journal of Crohn s and Colitis",
+    "issn": "1873-9946",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2024-01-01",
+    "lastUpdateDate": "2026-09-17",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 1,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Sphingosine-1-phosphate",
+     "Angiogenesis",
+     "Sphingosine-1-phosphate receptor",
+     "Sphingosine",
+     "Inflammatory Bowel Diseases",
+     "S1PR1",
+     "Receptor",
+     "Chemistry",
+     "Cancer research",
+     "Inflammatory bowel disease",
+     "Cell biology",
+     "Medicine",
+     "Internal medicine",
+     "Biology",
+     "VEGF receptors",
+     "Biochemistry",
+     "Vascular endothelial growth factor",
+     "Vascular endothelial growth factor A",
+     "Disease"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "core": "genecore",
+ "query": "PTPRC",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_DXkT56fVwyRQ8lO9ehy9oWV9fRP",
+    "ensemblGeneId": "ENSG00000081237",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9666",
+    "symbol": "PTPRC",
+    "name": "protein tyrosine phosphatase receptor type C",
+    "synonyms": [
+     "LCA",
+     "T200",
+     "GP180",
+     "LY5",
+     "B220",
+     "CD45R",
+     "CD45",
+     "L-CA",
+     "IMD105"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the protein tyrosine phosphatase (PTP) family. PTPs are known to be signaling molecules that regulate a variety of cellular processes including cell growth, differentiation, mitosis, and oncogenic transformation. This PTP contains an extracellular domain, a single transmembrane segment and two tandem intracytoplasmic catalytic domains, and thus is classified as a receptor type PTP. This PTP has been shown to be an essential regulator of T- and B-cell antigen receptor signaling. It functions through either direct interaction with components of the antigen receptor complexes, or by activating various Src family kinases required for the antigen receptor signaling. This PTP also suppresses JAK kinases, and thus functions as a regulator of cytokine receptor signaling. Alternatively spliced transcripts variants of this gene, which encode distinct isoforms, have been reported. [provided by RefSeq, Jun 2012]",
+    "location": "1q31.3-q32.1",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "5788",
+    "hgncId": "HGNC:9666",
+    "uniprotIds": [
+     "P08575"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "555",
+      "name": "Fibronectin type III domain containing"
+     },
+     {
+      "id": "813",
+      "name": "Protein tyrosine phosphatases receptor type"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000442510.8",
+     "NM_002838.5"
+    ],
+    "omimId": [
+     "151460"
+    ],
+    "orphanet": "118151",
+    "iuphar": "HGNC:9666",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand",
+       "Med-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of catalytic activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "NVS_ENZ_hPTPRC",
+        "type": "biochemical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Phosphatase",
+      "Protein Phosphatase",
+      "Tyrosine protein phosphatase"
+     ],
+     "leafChemblClassId": 156
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 525,
+      "expected": 533.06,
+      "oe": 0.9849,
+      "oeLower": 0.9171,
+      "oeUpper": 1.0586,
+      "constraintZ": 0.2083
+     },
+     "missense": {
+      "observed": 1401,
+      "expected": 1564.6,
+      "oe": 0.8954,
+      "oeLower": 0.8571,
+      "oeUpper": 0.9358,
+      "constraintZ": 1.7643
+     },
+     "lossOfFunction": {
+      "observed": 44,
+      "expected": 155.92,
+      "oe": 0.2822,
+      "oeLower": 0.2217,
+      "oeUpper": 0.3628,
+      "loeuf": 0.3628,
+      "pli": 1,
+      "loeufDecile": 1,
+      "loeufRank": 1851
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 393,
+     "dependentCellLines": 10,
+     "meanGeneEffect": -0.1225,
+     "medianGeneEffect": -0.1085,
+     "minGeneEffect": -1.069,
+     "topDependencies": [
+      {
+       "cellLineName": "HNT-34",
+       "depmapId": "ACH-000299",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.069,
+       "expression": 7.9771
+      },
+      {
+       "cellLineName": "KU812",
+       "depmapId": "ACH-000074",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -0.8177,
+       "expression": 7.146
+      },
+      {
+       "cellLineName": "PA-TU-8988S",
+       "depmapId": "ACH-000022",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.7699,
+       "expression": 0.2033
+      },
+      {
+       "cellLineName": "CAL-72",
+       "depmapId": "ACH-001715",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.6652,
+       "expression": 0.0395
+      },
+      {
+       "cellLineName": "YH-13",
+       "depmapId": "ACH-000469",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.6634,
+       "expression": 0.8882
+      },
+      {
+       "cellLineName": "TCC-PAN2",
+       "depmapId": "ACH-000502",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.6313,
+       "expression": 0.7601
+      },
+      {
+       "cellLineName": "KLE",
+       "depmapId": "ACH-000293",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.5911,
+       "expression": 0.5183
+      },
+      {
+       "cellLineName": "PCI-6A",
+       "depmapId": "ACH-002298",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.5511,
+       "expression": null
+      },
+      {
+       "cellLineName": "NMC-G1",
+       "depmapId": "ACH-000200",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.514,
+       "expression": 0.0502
+      },
+      {
+       "cellLineName": "D458",
+       "depmapId": "ACH-001054",
+       "tissue": "other",
+       "disease": "Embryonal Tumor",
+       "geneEffect": -0.5052,
+       "expression": 0.435
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Zgr0lYMlBnowNKhO5Ww5vJ292xb",
+    "ensemblGeneId": "ENSG00000261573",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40483",
+    "symbol": "PTPRC-AS1",
+    "name": "PTPRC antisense RNA 1",
+    "synonyms": [],
+    "geneType": null,
+    "summary": null,
+    "location": "1q31.3",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": null,
+    "hgncId": "HGNC:40483",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_YnwHnXB5kWZTBFd8V0xC62kOFWD",
+    "ensemblGeneId": "ENSG00000213402",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9667",
+    "symbol": "PTPRCAP",
+    "name": "protein tyrosine phosphatase receptor type C associated protein",
+    "synonyms": [
+     "LPAP",
+     "CD45-AP",
+     "PTPRC-associated protein"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene was identified as a transmembrane phosphoprotein specifically associated with tyrosine phosphatase PTPRC/CD45, a key regulator of T- and B-lymphocyte activation. The interaction with PTPRC may be required for the stable expression of this protein. [provided by RefSeq, Jul 2008]",
+    "location": "11q13.2",
+    "chromosome": "11",
+    "strand": "-",
+    "entrezGeneId": "5790",
+    "hgncId": "HGNC:9667",
+    "uniprotIds": [
+     "Q14761"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000326294.4",
+     "NM_005608.3"
+    ],
+    "omimId": [
+     "601577"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Phosphatase",
+      "Protein Phosphatase",
+      "Tyrosine protein phosphatase",
+      "Receptor tyrosine-protein phosphatase"
+     ],
+     "leafChemblClassId": 310
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 136,
+      "expected": 135.77,
+      "oe": 1.0017,
+      "oeLower": 0.8716,
+      "oeUpper": 1.1549,
+      "constraintZ": -0.0117
+     },
+     "missense": {
+      "observed": 294,
+      "expected": 285.46,
+      "oe": 1.0299,
+      "oeLower": 0.9365,
+      "oeUpper": 1.1343,
+      "constraintZ": -0.2156
+     },
+     "lossOfFunction": {
+      "observed": null,
+      "expected": null,
+      "oe": null,
+      "oeLower": null,
+      "oeUpper": null,
+      "loeuf": null,
+      "pli": null,
+      "loeufDecile": null,
+      "loeufRank": null
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1242,
+     "dependentCellLines": 7,
+     "meanGeneEffect": -0.0683,
+     "medianGeneEffect": -0.0664,
+     "minGeneEffect": -0.7621,
+     "topDependencies": [
+      {
+       "cellLineName": "Panc 03.27",
+       "depmapId": "ACH-000139",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.7621,
+       "expression": 0.6062
+      },
+      {
+       "cellLineName": "JM1",
+       "depmapId": "ACH-000151",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -0.5909,
+       "expression": 6.2375
+      },
+      {
+       "cellLineName": "RL",
+       "depmapId": "ACH-000371",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5516,
+       "expression": 8.9279
+      },
+      {
+       "cellLineName": "IA-LM",
+       "depmapId": "ACH-000672",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.532,
+       "expression": 0.199
+      },
+      {
+       "cellLineName": "IA-LM",
+       "depmapId": "ACH-000672",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.532,
+       "expression": 0.1989
+      },
+      {
+       "cellLineName": "IA-LM",
+       "depmapId": "ACH-000672",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.532,
+       "expression": 0.1991
+      },
+      {
+       "cellLineName": "COR-L47",
+       "depmapId": "ACH-000695",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.5152,
+       "expression": 0.4545
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

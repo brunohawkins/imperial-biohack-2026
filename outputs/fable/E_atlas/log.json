@@ -1,0 +1,60 @@
+{
+  "E1_CD": {
+    "n_fib_rows": 187,
+    "sig_present": [
+      "PDPN",
+      "FAP",
+      "THY1",
+      "IL11",
+      "IL13RA2",
+      "IL24",
+      "CXCL5",
+      "CXCL6",
+      "MMP1",
+      "MMP3",
+      "OSMR",
+      "IL1R1",
+      "TWIST1"
+    ],
+    "sig_missing": [],
+    "sig_zero_variance": [],
+    "condition_mismatch_pb_vs_donor_table": 0,
+    "n_by_condition": {
+      "Healthy": 104,
+      "CD_inflamed": 48,
+      "CD_uninflamed": 35
+    }
+  },
+  "E1_UC": {
+    "n_samples": 47,
+    "sig_present": [
+      "PDPN",
+      "FAP",
+      "THY1",
+      "IL11",
+      "IL13RA2",
+      "IL24",
+      "CXCL5",
+      "CXCL6",
+      "MMP1",
+      "MMP3",
+      "OSMR",
+      "IL1R1",
+      "TWIST1"
+    ],
+    "sig_missing": [],
+    "sig_zero_variance": [],
+    "n_by_health": {
+      "Non-inflamed": 18,
+      "Inflamed": 17,
+      "Healthy": 12
+    },
+    "n_myeloid_denominator_zero": 0
+  },
+  "OT_union_n": 198,
+  "E4": {
+    "n_genes": 201,
+    "n_sub_genes": 109,
+    "n_not_in_tamma": 0
+  }
+}

@@ -1,0 +1,896 @@
+{
+ "core": "trialcore",
+ "query": "fontolizumab Crohn's disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_ChVOBAt7x8Kax9ZZSIJEOuJybbH",
+    "nctId": "NCT00072943",
+    "registryId": "NCT00072943",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00072943",
+    "url": "https://clinicaltrials.gov/study/NCT00072943",
+    "briefTitle": "A Humanized Anti-Interferon-\u03b3 Monoclonal Antibody (HuZAF) for Moderate to Severe Crohn's Disease",
+    "officialTitle": "A Phase II, Double-Blind, Placebo-Controlled Study to Determine the Safety and Efficacy of a Humanized Anti-Interferon-\u03b3 Monoclonal Antibody (HuZAF) Administered to Patients With Moderate to Severe Crohn's Disease",
+    "briefSummary": "The purpose of the HARMONY study is to assess the safety and efficacy of an investigational drug called HuZAF, in patients with moderate to severe Crohn's disease (CD). HuZAF is a humanized anti-Interferon-gamma (anti-IFN-\u03b3) monoclonal antibody, which binds and blocks IFN-\u03b3, a protein in the immune system that is involved in inflammation. Antibodies are proteins normally produced by our immune system to help fight off foreign substances. Scientists have been able to make therapeutic humanized monoclonal antibodies, similar to the antibodies in our bodies, to target diseases.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2002-03-31",
+    "primaryCompletionDate": "2004-04-30",
+    "completionDate": "2004-04-30",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 175,
+    "enrollmentType": null,
+    "sponsorName": "Facet Biotech",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Facet Biotech",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_R1yduByWDADlvl22MyojHT42Sdz",
+      "name": "AbbVie Biotherapeutics (United States)",
+      "rorId": "03a0g6939",
+      "root": {
+       "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+       "name": "AbbVie (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis",
+     "Crohn's Disease",
+     "Digestive System Disease",
+     "Gastrointestinal Disease",
+     "Intestinal Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis",
+     "Crohn Disease",
+     "Digestive System Diseases",
+     "Gastrointestinal Diseases",
+     "Intestinal Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "anti-Interferon-gamma monoclonal antibody"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "CA"
+    ],
+    "keywords": [
+     "anti-interferon gamma",
+     "Colitis",
+     "Crohn's Disease",
+     "Monoclonal antibody therapy"
+    ],
+    "orgStudyId": "707",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_CnJaovQe0iMSRqNQN8LAGUzrw0L",
+    "nctId": null,
+    "registryId": "JPRN-jRCT1080225069",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "briefTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "officialTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2020-08-19",
+    "primaryCompletionDate": null,
+    "completionDate": "2022-04-25",
+    "lastUpdateDate": "2026-11-11",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 152,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Takeda Pharmaceutical Company Limited",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "PwC Consulting LCC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Takeda Pharmaceutical Company Limited",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+      "name": "Takeda (Japan)",
+      "rorId": "04hjbmv12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "PwC Consulting LCC",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : Biologics for the treatment of Crohn's disease INN of investigational material : - Therapeutic category code : 239 Other agents affecting digestive organs Dosage and Administration for Investigational material : - control material(s) Generic name etc : - INN of investigational material : - Therapeutic category code : --- Other Dosage and Administration for Investigational material : -"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-205164"
+    ],
+    "primaryOutcomeMeasures": [
+     "other Proportion of patients with a digital twin match in the virtual patients' library Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation other Proportion of correct predictions across biomarkers, clinical outcomes, endoscopic images and treatment sequences dimensions Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "efficacy Changes in CDAI, CDEIS and SES-CD scores from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation CDAI, CDEIS and SES-CD scores are used to assess Crohn's disease activity, with higher scores indicating more severe disease. efficacy Proportion of patients achieving endoscopic mucosal healing at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic mucosal healing is defined as absence of ulceration. efficacy Proportion of patients achieving endoscopic response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic response is defined a >= 50% improvement from the baseline in SES-CD. efficacy Proportion of patients achieving clinical response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical response is defined as a >= 100-point decrease in CDAI score from the initiation of biologics. efficacy Proportion of patients achieving clinical remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical remission is defined as CDAI score of = efficacy Proportion of patients achieving a corticosteroids free remission at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The corticosteroids free remission is defined as the clinical remission with corticosteroid-free, though corticosteroids were used at the initiation of biologics. safety Proportion of patients switching from a biologic treatment to another one Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Proportion of patients demonstrating a complication as bowel stricture, internal penetrating disease or non-perianal surgery, notably bowel resection or stricturoplasty after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Biomarkers as serum CRP, serum albumin and fecal calprotectin: changes in concentration from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation safety Number of Participants who have One or More Adverse Events Timeframe: Up to Week 104 after a biologic treatment initiation Adverse event (AE) is defined as any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have a causal relationship with this treatment. efficacy Proportion of patients achieving endoscopic remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic remission is defined as SES-CD score of <=4."
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K50phY2xaZ1lpUVR97Lc1zNlWhn",
+    "nctId": "NCT00257699",
+    "registryId": "NCT00257699",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00257699",
+    "url": "https://clinicaltrials.gov/study/NCT00257699",
+    "briefTitle": "Study of Antibiotics in the Treatment of Colonic Crohn's Disease",
+    "officialTitle": "Metronidazole and Ciprofloxacin in the Treatment of Colonic Crohn's Disease: The MACINTOCC Trial.",
+    "briefSummary": "Crohn's disease (CD) is a form of inflammatory bowel disease that can affect any part of the digestive system. Symptoms of this chronic illness include abdominal pain, bloating, nausea, vomiting, and diarrhea. CD also causes bowel wall ulcers, strictures (narrowings of a hollow structure due to scar tissue and swelling), and fistulae (abnormal passages from the intestines to another organ or to the skin).\nCD is thought to arise from a combination of inherited (genetic) factors and some undefined environmental factor(s). One environmental factor that has been shown to be intimately involved with the development of CD is the presence of bacteria that normally inhabit the intestines. As a result, some physicians have tried to alter the normal bacterial population as a means of controlling the inflammation (swelling) in the intestines of individuals with CD. Among such strategies is the use of a combination of metronidazole and ciprofloxacin. These broad-spectrum antibiotics control CD symptoms by acting on the intestinal bacteria that can contribute to chronic inflammation. More investigation is needed to firmly establish the usefulness of this therapy because previous clinical trials have given mixed results, although they have suggested that antibiotics can be particularly useful in cases of Crohn's colitis (CD that primarily affects the large intestine). Because these earlier studies have lacked a large enough patient population with colonic involvement, a trial focusing on this CD subgroup with a sufficient number of subjects will help to clarify the value of combining metronidazole and ciprofloxacin.\nThe proposed study will test the hypothesis that combination antibiotic therapy is effective in the treatment of CD involving the colon. The study will compare the use of combination therapy consisting of metronidazole and ciprofloxacin with placebo (dummy tablets) and will examine the results of treatment at the end of 8 weeks of treatment.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-05-31",
+    "primaryCompletionDate": "2008-07-31",
+    "completionDate": "2008-07-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 12,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Mount Sinai Hospital, Canada",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Crohn's and Colitis Foundation"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Mount Sinai Hospital, Canada",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_TN8MfjkyUx0LSudzTH1vJIaHRCY",
+      "name": "Mount Sinai Hospital",
+      "rorId": "05deks119",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Crohn's and Colitis Foundation",
+      "organization": {
+       "amassId": "AMOC_D96y4E0gd3BJJcxJlb3FCtXNPq9",
+       "name": "Crohn's and Colitis Foundation",
+       "rorId": "05f2xbq60",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "metronidazole",
+     "ciprofloxacin",
+     "Metronidazole placebo",
+     "ciprofloxacin placebo"
+    ],
+    "interventionMeshTerms": [
+     "Ciprofloxacin",
+     "Metronidazole"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [
+     "Antibiotic",
+     "Ciprofloxacin",
+     "Crohn's Disease",
+     "Metronidazole",
+     "Randomized"
+    ],
+    "orgStudyId": "MSH REB 04-0257-A",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Complete response to therapy defined as a reduction of the CDAI score to below 150 points with a reduction of at least 70 points from baseline."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Partial response (improvement) will be analyzed as a secondary outcome measure and will be defined as a reduction of the CDAI score by 70 points or more but with a final value of 150 points or greater."
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Inadequate recruitment to meet completion date",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "II",
+      "description": "Ciprofloxacin 500 mg bid po Metronidazole - total daily dose dependent on body weight"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "I",
+      "description": "Ciprofloxacin placebo and Metronidazole placebo"
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_F4cUXBnL1kMk0MoWraqD7MbM8Ez",
+    "nctId": "NCT00271947",
+    "registryId": "NCT00271947",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00271947",
+    "url": "https://clinicaltrials.gov/study/NCT00271947",
+    "briefTitle": "Crohn's Disease Stem Cell Transplantation",
+    "officialTitle": "Crohn's Disease Non-myeloablative Autologous Hematopoietic Stem Cell Transplantation (CDNST) Versus Standard Therapy",
+    "briefSummary": "Crohn's disease (CD) is a chronic illness, immunologically mediated, probably induced by the exposure of the intestine to an antigen or antigens similar to the intestine, to which immunologic tolerance is lost or a dysregulated immunity ensues. The disease has a variable course, from a mild, intermittently active illness requiring only symptomatic therapy to a fulminant illness requiring potentially dangerous immunosuppressive therapy, surgery or both. The molecular defect causing CD has not been characterized, but probably involves aberrant T cell function. Although CD often responds to immunosuppressive medication including corticosteroids, azathioprine and 6-mercaptopurine, to anti inflammatory drugs such as 5 aminosalicylate (5 ASA), or to some antimicrobial agents, including metronidazole, no therapy has been curative. In patients with severe CD, who have been unresponsive to corticosteroids, azathioprine, 5 ASA, metronidazole, and infliximab, we propose to compare the efficacy of Crohn's disease non-myeloablative autologous hematopoietic stem cell transplantation (CDNST) to standard therapy. Subsequent disease activity will be followed by (1) Crohn's disease activity index (CDAI), (2) a more global severity index, the Crohn's Severity Index, (3) type and amount of therapy for CD, and (4) clinical, hematologic and biochemical studies.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2005-04-30",
+    "primaryCompletionDate": "2012-04-30",
+    "completionDate": "2013-04-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 1,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Northwestern University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Northwestern University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_QyWqMdTaumJlO3WYa0k7DImCPKr",
+      "name": "Northwestern University",
+      "rorId": "000e0be47",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Autologous Stem Cell Transplantation"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "CD Randomized",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Remission or Clinical Improvement as Assessed by Crohn's Disease Activity Index (CDAI) Scores"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2014-03-27",
+    "whyStopped": "The PI, who was sponsor got retired",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Autologous Stem Cell Transplantation",
+      "description": "Autologous Stem Cell Transplantation will be performed after the conditioning regimen"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_O0aBV893Z8IRKiv8EwFKODQpOJu",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000028506",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032408",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032408",
+    "briefTitle": "Prospective study for investigating the clinical course of Crohn's disease",
+    "officialTitle": "Prospective study for investigating the clinical course of Crohn's disease - Prospective study for investigating the clinical course of Crohn's disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 180,
+    "enrollmentType": null,
+    "sponsorName": "Nagoya University Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Nagoya University Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_F3Nj0H2MPj5q57oB9yU81EGe05K",
+      "name": "Nagoya University Hospital",
+      "rorId": "008zz8m46",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Cumulative non-operative rate Cumulative non-emergency hospitalization rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical factors on cumulative nonoperative rate,cumulative non-emergency hospitalization rate"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_T6pNTAHnpR7mg889XwD54RAAWCE",
+    "nctId": "NCT02501291",
+    "registryId": "NCT02501291",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02501291",
+    "url": "https://clinicaltrials.gov/study/NCT02501291",
+    "briefTitle": "Thalidomide in Treating Crohn's Disease",
+    "officialTitle": "Thalidomide in Inducing and Maintaining Remission of Crohn's Disease",
+    "briefSummary": "Crohn's disease (CD) is a chronic gastrointestinal inflammatory disease characterized by relapse and progression. The incidence and prevalence of IBD are increasing in different regions around the world, indicating its emergence as a global disease. Though modern medical therapies including immunomodulators and biologic agents have revolutionized treatment of CD, the occurrence of steroids-dependence and resistance or intolerance to medical therapy is quite common. The limitation of present therapeutic management and the high expense of biologic agents leads to the treatment of CD become refractoriness. The occurrence rate of steroids-dependence and resistance or intolerance to thiopurine therapy is quite high during the course of CD. Approximately 38% of cases required surgery within 10 years. Therefore, the management of such refractory CD remains a great therapeutic challenge for clinicians.\nThalidomide is an oral agent that has immunomodulatory, antiangiogenic and TNF(tumor necrosis factor)-a- suppressing effects. The potential role for thalidomide in the treatment of refractory paediatric and adult CD has been investigated in more and more small open-label studies and retrospective case series. Recently, a randomized controlled trial showed thalidomide improved clinical remission at 8 weeks of treatment and longer-term maintenance of remission in pediatric refractory CD. Gerich et al reported in a retrospective study that thalidomide improved long-term outcomes among 37 refractory CD adults followed up for a median of 58 months. However, the dose of thalidomide used in these studies ranged from 50mg/d to 150mg/d, and the occurrence rate of side effects reported variously but all quite high. The side effects related to the dose of thalidomide were the major concerns of using it in CD. Moreover, the effect of thalidomide on endoscopic response including mucosal healing which is a more objective and important outcome in CD was rarely reported. Therefore the aim of this study is to investigate the efficacy on clinical and endoscopic response and the adverse effects of using low-dose thalidomide in active adult CD patients.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-01-31",
+    "primaryCompletionDate": "2015-04-30",
+    "completionDate": "2015-04-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 47,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "First Affiliated Hospital, Sun Yat-Sen University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "First Affiliated Hospital, Sun Yat-Sen University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_HbHjf7CpHPr0VmBfu2uApNj9AVK",
+      "name": "The First Affiliated Hospital, Sun Yat-sen University",
+      "rorId": "037p24858",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Thalidomide"
+    ],
+    "interventionMeshTerms": [
+     "Thalidomide"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "IBD201501",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "clinical response and endoscopic efficacy"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Thalidomide",
+      "description": "Thalidomide was administered at a daily dose of 50 mg to the patients. Dosage adjustment of thalidomide from 25mg daily to 100mg daily was tailored individually according to patients' tolerance to thalidomide. To minimize the sedative effect of thalidomide, the investigators recommended patients take a single dose of the study drug in the evening before bedtime."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_H4EiOr3RWj8k9fGlGRRQKxcds60",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000020335",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000023488",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000023488",
+    "briefTitle": "Improvement of efficacy in Crohn's disease by early use of infliximab",
+    "officialTitle": "Improvement of efficacy in Crohn's disease by early use of infliximab - Early use of infliximab in Crohn's disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2025-12-27",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "IBD Relapse Prevention Team",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "IBD Relapse Prevention Team",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Improvement of long-term relapse-free rate (At 5 years after induction of remission)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Remission rate at 6 weeks after the initiation of treatment"
+    ],
+    "minAgeYears": 10,
+    "maxAgeYears": 85,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Rjac85sRAeUC2lDVfeEaT8HtLKX",
+    "nctId": null,
+    "registryId": "DRKS00000076",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00000076",
+    "url": "http://drks.de/search/en/trial/DRKS00000076",
+    "briefTitle": "Retrospective data analysis of newly diagnosed Crohn's disease patients in gastroenterological surgeries",
+    "officialTitle": "Retrospective data analysis of newly diagnosed Crohn's disease patients in gastroenterological surgeries",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2007-03-15",
+    "primaryCompletionDate": null,
+    "completionDate": "2010-05-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "FERRING Arzneimittel GmbH",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "FERRING Arzneimittel GmbH",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DcmfFwdRK2kWmBJrMmHGm8Vd8jc",
+      "name": "Ferring Pharmaceuticals (Germany)",
+      "rorId": "05hjk6729",
+      "root": {
+       "amassId": "AMOC_G3fTX7X5eofdUAlhM67UybSXLWq",
+       "name": "Ferring Pharmaceuticals (Switzerland)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "MedDRA - 10011401: Crohn's Disease",
+     "Crohn disease [regional enteritis]"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "non-interventional retrospective oberservational study. Documentation of historic medical data of Crohn's disease patients successfully treated with mesalazine"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2007-044-f-S",
+     "Crohn 2"
+    ],
+    "primaryOutcomeMeasures": [
+     "Identification of prognostic parameters correlation with the response to mesalazine in the first flare of Crohn's disease and during the following maintenance therapy. Documentation of historic medical data in questionnaires"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_1YSTGt2aFSJxyULxBvA9xkS7ySq",
+    "nctId": null,
+    "registryId": "ChiCTR2500108355",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=284496",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=284496",
+    "briefTitle": "Post-marketing clinical studies of Anbait\u00ae (infliximab) for ulcerative colitis in adults and children over 6 years old, adult Crohn's disease and Crohn's disease in children over 6 years old, and adult fistulous Crohn's disease",
+    "officialTitle": "Post-marketing clinical studies of Anbait\u00ae (infliximab) for ulcerative colitis in adults and children over 6 years old, adult Crohn's disease and Crohn's disease in children over 6 years old, and adult fistulous Crohn's disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-08-31",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": null,
+    "sponsorName": "The Second Affiliated Hospital of Air Force Medical University of the People's Liberation Army of China",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The Second Affiliated Hospital of Air Force Medical University of the People's Liberation Army of China",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_H0IszzqyiWky7ydwPv69hhoaH5Z",
+      "name": "Air Force Medical University",
+      "rorId": "00ms48f15",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis in adults, Ulcerative colitis in children over 6 years old, Crohn's disease in adults, Fistulizing Crohn's disease in adults, Crohn's disease in children over 6 years old,"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Ulcerative colitis in adults:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Ulcerative colitis in children over 6 years old:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Crohn's disease in adults:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Fistulizing Crohn's disease in adults:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Crohn's disease in children over 6 years old:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical response rate",
+     "Clinical remission rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse events, AE"
+    ],
+    "minAgeYears": 6,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_J9Axkpak2wJBklMuuqifEAJ9Rbc",
+    "nctId": "NCT00546546",
+    "registryId": "NCT00546546",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00546546",
+    "url": "https://clinicaltrials.gov/study/NCT00546546",
+    "briefTitle": "Early Immunosuppressants in Crohn's Disease",
+    "officialTitle": "Effect of Early Prescription of Immunosuppressants on First Three-year Course of Crohn's Disease",
+    "briefSummary": "Pluricentric randomized study comparing two therapeutic strategies at beginning of Crohn's disease: early immunosuppressants (prescription within the six first months following diagnosis) vs. conventional strategy (immunosuppressants given only in case of steroid failure, in a selected group of patients being at high risk of disabling course. The hypothesis is that immunosuppressants given early may improve the disease course during the 3 following years in this subset of patients.",
+    "acronym": "RAPID",
+    "phase": "PHASE4",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2005-07-31",
+    "primaryCompletionDate": "2012-12-31",
+    "completionDate": "2013-06-30",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Soci\u00e9t\u00e9 Nationale Fran\u00e7aise de Gastroent\u00e9rologie"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_2BOVgszY1AEmWiqqILWJORZPTCq",
+      "name": "Groupe d'\u00c9tude Th\u00e9rapeutique des Affections Inflammatoires du Tube Digestif",
+      "rorId": "01bdnnp71",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Soci\u00e9t\u00e9 Nationale Fran\u00e7aise de Gastroent\u00e9rologie",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "early immunosuppressants (azathioprine, methotrexate)"
+    ],
+    "interventionMeshTerms": [
+     "Azathioprine",
+     "Methotrexate"
+    ],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [
+     "Crohn",
+     "immunosuppressants",
+     "natural history",
+     "steroids"
+    ],
+    "orgStudyId": "GETAID 2004-2",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "number of 3-months periods with remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "3-yr cumulative steroid dose",
+     "quality of life questionnaire"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Immunossuppresive treatment",
+      "description": "Switch to different immunosuppresive treatment in case of relapse."
+     },
+     {
+      "type": "NO_INTERVENTION",
+      "title": "control = conventional treatment",
+      "description": "conventional treatment: use of immunosuppressants only if steroid dependency or chronic active disease"
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

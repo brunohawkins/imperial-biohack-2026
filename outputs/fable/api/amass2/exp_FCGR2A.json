@@ -1,0 +1,241 @@
+{
+ "core": "biomedcore",
+ "query": "FCGR2A knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_SVQ10CMGyfUe81Nokl0LnMwoNqv",
+    "pmid": "21831733",
+    "pmcid": null,
+    "doi": "10.1016/j.dld.2011.07.006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21831733/",
+    "title": "Association of FCGR2A, JAK2 or HNF4A variants with ulcerative colitis in Koreans",
+    "abstract": "BACKGROUND: \nRecent genome-wide association studies have identified over 40 candidate genes contributing to ulcerative colitis susceptibility. The goal of this study was to test the reported ulcerative colitis susceptibility genes including FCGR2A, SLC26A3, JAK2 and HNF4A in Korean patients with ulcerative colitis and Crohn's disease.\nMETHODS: \nFive single nucleotide polymorphisms from 4 loci including FCGR2A, SLC26A3, JAK2 and HNF4A were genotyped in 661 patients with ulcerative colitis, 642 patients with Crohn's disease and 601 healthy controls.\nRESULTS: \nStatistically significant associations with ulcerative colitis were found at FCGR2A (rs1801274, p=2.3\u00d710(-4), OR=0.70 (95% CI=0.57-0.84) under the allelic model), the JAK2 locus (rs10975003, p=6.7\u00d710(-4), OR=1.43 (95% CI=1.16-1.77) under the allelic model) and HNF4A (rs6017342, p=0.002, OR=0.66 (95% CI=0.51-0.85) under the allelic model). The association of FCGR2A was much stronger in female patients with ulcerative colitis (p=5.7\u00d710(-6)) than in males (p=0.50). Except rs10975003 from the JAK2 locus, none showed positive association with Crohn's disease.\nCONCLUSIONS: \nOur data suggest that FCGR2A, JAK2 or HNF4A variants play a role in the pathogenesis of ulcerative colitis in Koreans.",
+    "authors": [
+     "Suk\u2010Kyun Yang",
+     "Yusun Jung",
+     "Hyeri Kim",
+     "Myunghee Hong",
+     "Byong Duk Ye",
+     "Kyuyoung Song"
+    ],
+    "journal": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver",
+    "issn": "1590-8658",
+    "volumeIssue": "43(11)",
+    "language": "eng",
+    "publicationDate": "2011-08-09",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 38,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adolescent",
+     "Adult",
+     "Asian People",
+     "Chloride-Bicarbonate Antiporters",
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Female",
+     "Gene Frequency",
+     "Genetic Predisposition to Disease",
+     "Genotype",
+     "Hepatocyte Nuclear Factor 4",
+     "Humans",
+     "Janus Kinase 2",
+     "Male",
+     "Middle Aged",
+     "Polymorphism, Single Nucleotide",
+     "Receptors, IgG",
+     "Republic of Korea",
+     "Sex Factors",
+     "Sulfate Transporters",
+     "Young Adult"
+    ],
+    "keywords": [],
+    "substances": [
+     "Chloride-Bicarbonate Antiporters",
+     "FCGR2A protein, human",
+     "HNF4A protein, human",
+     "Hepatocyte Nuclear Factor 4",
+     "Receptors, IgG",
+     "SLC26A3 protein, human",
+     "Sulfate Transporters",
+     "JAK2 protein, human",
+     "Janus Kinase 2"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_SzA3O4grttc5mhgGdk5nqkbgYTi",
+    "pmid": "27984611",
+    "pmcid": null,
+    "doi": "10.3760/cma.j.issn.1003-9406.2016.06.014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27984611/",
+    "title": "Analysis of single nucleotide polymorphisms and haplotypes of FCGR2A gene among patients with ulcerative colitis",
+    "abstract": "OBJECTIVE: \nTo assess the association of several single nucleotide polymorphisms and haplotypes of the FCGR2A gene with ulcerative colitis (UC) among Chinese patients.\nMETHODS: \nFor 198 UC patients and 356 healthy controls, the alleles and genotypes of the FCGR2A gene (rs1801274, rs10800309 and rs6696854) were detected with a multiplex SNaPshot technique. All subjects were also subjected to linkage disequilibrium and haplotype analyses.\nRESULTS: \nThe mutant homozygote (CC) of the FCGR2A gene rs1801274 polymorphism was less frequent among UC patients compared with the controls (5.56% vs. 11.80%, P=0.017, OR=0.440, 95%CI: 0.221-0.875). However, the allelic and genotypic distributions of other two SNPs did not differ significantly between the two groups (all P>0.05). Furthermore, no association of the three SNPs (rs1801274, rs10800309 and rs6696854) of the FCGR2A gene with the severity and location of the UC was found (all P>0.05). The three SNPs were shown to be in a strong linkage [rs1801274-rs10800309 (D'=0.863, r2=0.634); rs1801274-rs6696854 (D'=0.753, r2=0.546); rs10800309-rs6696854(D'=0.990, r2=0.802)]. Moreover, the frequency of T-A-T haplotype was higher among the UC patients compared with the controls (67.40% vs. 60.93%, P=0.032, OR=1.326, 95%CI: 1.024-1.717).\nCONCLUSION: \nOur findings suggested that the mutant homozygote (CC) of the FCGR2A gene (rs1801274) may have a protective role among Chinese patients with UC. Moreover, the T-A-T haplotype formed by rs1801274, rs10800309 and rs6696854 may confer a higher risk for UC.",
+    "authors": [
+     "Daguan Zhang",
+     "Xiaoyan Min",
+     "Jianzhang Wang",
+     "Yi Jiang"
+    ],
+    "journal": "Zhonghua yi xue yi chuan xue za zhi = Zhonghua yixue yichuanxue zazhi = Chinese journal of medical genetics",
+    "issn": "1003-9406",
+    "volumeIssue": "33(6)",
+    "language": "chi",
+    "publicationDate": "2016-12-10",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 0,
+    "meshTerms": [
+     "Adult",
+     "Asian People",
+     "Colitis, Ulcerative",
+     "Female",
+     "Genetic Predisposition to Disease",
+     "Haplotypes",
+     "Humans",
+     "Polymorphism, Single Nucleotide",
+     "Receptors, IgG"
+    ],
+    "keywords": [],
+    "substances": [
+     "FCGR2A protein, human",
+     "Receptors, IgG"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_R7v7uS4YTjXJ4GZnqWXWk4c8vKf",
+    "pmid": "30260678",
+    "pmcid": null,
+    "doi": "10.1089/gtmb.2018.0042",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30260678/",
+    "title": "A Case-Control Study on Association of Ulcerative Colitis with FCGR2A Gene Polymorphisms in Chinese Patients",
+    "abstract": "BACKGROUND AND AIMS: \nThe Fc gamma receptor IIa (Fc\u03b3RIIa), encoded by FCGR2A gene, has been suggested to play a crucial role in immunity by linking immunoglobulin G antibody-mediated responses with cellular effector and regulatory functions. Polymorphisms in FCGR2A have been shown to affect Fc\u03b3RIIa/antibody interactions and have been potentially implicated in several autoimmune and inflammatory conditions. This study was designed to analyze the association between ulcerative colitis (UC) and FCGR2A polymorphisms in the Chinese population.\nMATERIALS AND METHODS: \nA total of 422 patients with UC and 710 unaffected controls were recruited. Five single nucleotide polymorphisms of FCGR2A (rs1801274, rs10800309, rs4657039, rs511278, and rs6696854) were genotyped by SNaPshot. Analyses for linkage disequilibrium (LD) and haplotype studies of FCGR2A were performed for all study subjects.\nRESULTS: \nThe frequency of the minor homozygote (CC) of the rs1801274 SNP of FCGR2A was shown to be significantly lower in patients with UC than in controls (7.1% vs. 12.1%, p = 0.008). Two haplotype blocks, formed by FCGR2A (rs4657039, rs6696854, and rs10800309) and FCGR2A (rs1801274 and rs511278), respectively, were observed in the subsequent LD analysis. The TC haplotype constructed by the major allele of FCGR2A (rs1801274 and rs511278) was more prevalent in UC patients compared with controls (65.2% vs. 60.2%, p = 0.017).\nCONCLUSIONS: \nThe minor homozygote (CC) of FCGR2A (rs1801274) may contribute to decrease the susceptibility to UC and the TC haplotype formed by FCGR2A (rs1801274 and rs511278) may increase the risk of UC in the Chinese population.",
+    "authors": [
+     "Shenglong Xia",
+     "Daopo Lin",
+     "Qianru Lin",
+     "Liang Sun",
+     "Xiaoqi Wang",
+     "Weijun Hong",
+     "Zijian Lin",
+     "Chong-Chen Du",
+     "Yi Jiang"
+    ],
+    "journal": "Genetic testing and molecular biomarkers",
+    "issn": "1945-0257",
+    "volumeIssue": "22(10)",
+    "language": "eng",
+    "publicationDate": "2018-09-27",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 10,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adult",
+     "Asian People",
+     "Case-Control Studies",
+     "Colitis, Ulcerative",
+     "Female",
+     "Gene Frequency",
+     "Genetic Predisposition to Disease",
+     "Genotype",
+     "Haplotypes",
+     "Humans",
+     "Linkage Disequilibrium",
+     "Male",
+     "Middle Aged",
+     "Polymorphism, Single Nucleotide",
+     "Receptors, IgG",
+     "Risk Factors"
+    ],
+    "keywords": [
+     "FCGR2A",
+     "haplotype",
+     "polymorphism",
+     "ulcerative colitis"
+    ],
+    "substances": [
+     "FCGR2A protein, human",
+     "Receptors, IgG"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_23kKlWJ7VdpBVUhmNeFxtGocs4x",
+    "pmid": "39266529",
+    "pmcid": "PMC11393424",
+    "doi": "10.1038/s41522-024-00563-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39266529/",
+    "title": "Protection against DSS-induced colitis in mice through Fc\u03b5RI\u03b1 deficiency: the role of altered Lactobacillus",
+    "abstract": "The role of mast cells (MCs) in ulcerative colitis (UC) development is controversial. Fc\u03b5RI, the IgE high-affinity receptor, is known to activate MCs. However, its role in UC remains unclear. In our study, Anti-Fc\u03b5RI showed highly diagnostic value for UC. Fc\u03b5RI\u03b1 knockout in mice ameliorated DSS-induced colitis in a gut microbiota-dependent manner. Increased Lactobacillus abundance in Fc\u03b5RI\u03b1 deficient mice showed strongly correlation with the remission of colitis. RNA sequencing indicated activation of the NLRP6 inflammasome pathway in Fc\u03b5RI\u03b1 knockout mice. Additionally, Lactobacillus plantarum supplementation protected against inflammatory injury and goblet cell loss, with activation of the NLRP6 inflammasome during colitis. Notably, this effect was absent when the strain is unable to produce lactic acid. In summary, colitis was mitigated in Fc\u03b5RI\u03b1 deficient mice, which may be attributed to the increased abundance of Lactobacillus. These findings contribute to a better understanding of the relationship between allergic reactions, microbiota, and colitis.",
+    "authors": [
+     "Yue Yin",
+     "Ruilong Wang",
+     "Yanning Li",
+     "Wenfei Qin",
+     "Letian Pan",
+     "Chenyuan Yan",
+     "Yusen Hu",
+     "Guangqiang Wang",
+     "Lianzhong Ai",
+     "Qixiang Mei",
+     "Li Li"
+    ],
+    "journal": "NPJ biofilms and microbiomes",
+    "issn": "2055-5008",
+    "volumeIssue": "10(1)",
+    "language": "eng",
+    "publicationDate": "2024-09-12",
+    "lastUpdateDate": "2026-11-28",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 11,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Mice",
+     "Colitis",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gastrointestinal Microbiome",
+     "Inflammasomes",
+     "Lactobacillus",
+     "Lactiplantibacillus plantarum",
+     "Mast Cells",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Probiotics",
+     "Receptors, IgE"
+    ],
+    "keywords": [],
+    "substances": [
+     "Dextran Sulfate",
+     "Inflammasomes",
+     "Receptors, IgE"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

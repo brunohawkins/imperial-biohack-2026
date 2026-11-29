@@ -1,0 +1,386 @@
+{
+ "core": "genecore",
+ "query": "CR1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_6vy3QBQ3hhIw94MZnafD53JpMEB",
+    "ensemblGeneId": "ENSG00000203710",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2334",
+    "symbol": "CR1",
+    "name": "complement C3b/C4b receptor 1 (Knops blood group)",
+    "synonyms": [
+     "CD35",
+     "KN",
+     "C3BR",
+     "C4BR"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene is a member of the receptors of complement activation (RCA) family and is located in the 'cluster RCA' region of chromosome 1. The genome is polymorphic at this locus with allele-specific splice variants encoding different isoforms, based on the presence/absence of long homologous repeats (LHRs). The gene encodes a monomeric single-pass type I membrane glycoprotein found on erythrocytes, leukocytes, glomerular podocytes, and splenic follicular dendritic cells. The Knops blood group system is a system of antigens located on this protein. The protein mediates cellular binding to particles and immune complexes that have activated complement. Decreases in expression of this protein and/or mutations in this gene have been associated with gallbladder carcinomas, mesangiocapillary glomerulonephritis, systemic lupus erythematosus, sarcoidosis and Alzheimer's disease. Mutations in this gene have also been associated with a reduction in Plasmodium falciparum rosetting, conferring protection against severe malaria. [provided by RefSeq, May 2020]",
+    "location": "1q32.2",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "1378",
+    "hgncId": "HGNC:2334",
+    "uniprotIds": [
+     "P17927"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "454",
+      "name": "Blood group antigens"
+     },
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "1179",
+      "name": "Sushi domain containing"
+     },
+     {
+      "id": "1639",
+      "name": "Complement system regulators and receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000367049.9",
+     "NM_000651.6"
+    ],
+    "omimId": [
+     "120620"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 576,
+      "expected": 747.07,
+      "oe": 0.771,
+      "oeLower": 0.7202,
+      "oeUpper": 0.826,
+      "constraintZ": 3.7344
+     },
+     "missense": {
+      "observed": 1731,
+      "expected": 2110.7,
+      "oe": 0.8201,
+      "oeLower": 0.7884,
+      "oeUpper": 0.8533,
+      "constraintZ": 3.5248
+     },
+     "lossOfFunction": {
+      "observed": 116,
+      "expected": 187.34,
+      "oe": 0.6192,
+      "oeLower": 0.5327,
+      "oeUpper": 0.7224,
+      "loeuf": 0.7224,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6180
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 388,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.2035,
+     "medianGeneEffect": 0.2113,
+     "minGeneEffect": -0.6046,
+     "topDependencies": [
+      {
+       "cellLineName": "ZR-75-1",
+       "depmapId": "ACH-000097",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.6046,
+       "expression": 0.0647
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_A3EImuTWhzqZfzCDWIKbFuFHMXW",
+    "ensemblGeneId": "ENSG00000236911",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40160",
+    "symbol": "CR1-AS1",
+    "name": "CR1 antisense RNA 1",
+    "synonyms": [
+     "AL137789.1"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "1q32.2",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "131840633",
+    "hgncId": "HGNC:40160",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_UfVu3ybZ2k0DbAtmpzMSxKeEGYy",
+    "ensemblGeneId": "ENSG00000241186",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11701",
+    "symbol": "CRIPTO",
+    "name": "cripto, EGF-CFC family member",
+    "synonyms": [
+     "CR",
+     "Cripto-1",
+     "CR-1",
+     "TDGF1",
+     "CRGF",
+     "CRIPTO-1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes an epidermal growth factor-related protein that contains a cripto, FRL-1, and cryptic domain. The encoded protein is an extracellular, membrane-bound signaling protein that plays an essential role in embryonic development and tumor growth. Mutations in this gene are associated with forebrain defects. Pseudogenes of this gene are found on chromosomes 2, 3, 6, 8, 19 and X. Alternate splicing results in multiple transcript variants. [provided by RefSeq, Mar 2010]",
+    "location": "3p21.31",
+    "chromosome": "3",
+    "strand": "+",
+    "entrezGeneId": "6997",
+    "hgncId": "HGNC:11701",
+    "uniprotIds": [
+     "P13385"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3658",
+      "name": "EGF-CFC family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000296145.6",
+     "NM_003212.4"
+    ],
+    "omimId": [
+     "187395"
+    ],
+    "orphanet": "138518",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [
+       "Phase 1 Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "Decrease, Population growth rate",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/334",
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Unclassified protein"
+     ],
+     "leafChemblClassId": 601
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 69,
+      "expected": 86.123,
+      "oe": 0.8012,
+      "oeLower": 0.6599,
+      "oeUpper": 0.9789,
+      "constraintZ": 1.1009
+     },
+     "missense": {
+      "observed": 225,
+      "expected": 248.01,
+      "oe": 0.9072,
+      "oeLower": 0.8139,
+      "oeUpper": 1.0132,
+      "constraintZ": 0.623
+     },
+     "lossOfFunction": {
+      "observed": 20,
+      "expected": 20.634,
+      "oe": 0.9693,
+      "oeLower": 0.682,
+      "oeUpper": 1.4085,
+      "loeuf": 1.4085,
+      "pli": 0,
+      "loeufDecile": 8,
+      "loeufRank": 15771
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": true,
+     "cellLinesTested": 1227,
+     "dependentCellLines": 710,
+     "meanGeneEffect": -0.5611,
+     "medianGeneEffect": -0.5436,
+     "minGeneEffect": -2.9607,
+     "topDependencies": [
+      {
+       "cellLineName": "HMMME",
+       "depmapId": "ACH-002033",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -2.9607,
+       "expression": 0
+      },
+      {
+       "cellLineName": "PANC-1",
+       "depmapId": "ACH-000164",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -1.8057,
+       "expression": 0
+      },
+      {
+       "cellLineName": "HCC-15",
+       "depmapId": "ACH-000878",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.7076,
+       "expression": 0
+      },
+      {
+       "cellLineName": "SNU-840",
+       "depmapId": "ACH-000280",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.5064,
+       "expression": 0
+      },
+      {
+       "cellLineName": "NCI-H526",
+       "depmapId": "ACH-000767",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -1.4664,
+       "expression": 0
+      },
+      {
+       "cellLineName": "Du4475",
+       "depmapId": "ACH-000258",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.4638,
+       "expression": 1.1925
+      },
+      {
+       "cellLineName": "Caov-3",
+       "depmapId": "ACH-000713",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.4245,
+       "expression": 0.0258
+      },
+      {
+       "cellLineName": "SNU-349",
+       "depmapId": "ACH-000907",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -1.3989,
+       "expression": 0.0154
+      },
+      {
+       "cellLineName": "KP-N-YN",
+       "depmapId": "ACH-000227",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -1.3866,
+       "expression": 0
+      },
+      {
+       "cellLineName": "VMRC-RCW",
+       "depmapId": "ACH-000484",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -1.3766,
+       "expression": 0.039
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

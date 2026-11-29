@@ -1,0 +1,187 @@
+{
+ "core": "genecore",
+ "query": "NKX2-3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Y9230tNVgKQBIHIaJi3k6I2NXYv",
+    "ensemblGeneId": "ENSG00000119919",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7836",
+    "symbol": "NKX2-3",
+    "name": "NK2 homeobox 3",
+    "synonyms": [
+     "NKX2.3",
+     "CSX3",
+     "NKX4-3",
+     "NKX2C",
+     "NKX23",
+     "NK2.3"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a homeodomain-containing transcription factor. The encoded protein is a member of the NKX family of homeodomain transcription factors. Studies of similar proteins in mouse and rat have indicated a potential role in cellular differentiation.[provided by RefSeq, Mar 2010]",
+    "location": "10q24.2",
+    "chromosome": "10",
+    "strand": "+",
+    "entrezGeneId": "159296",
+    "hgncId": "HGNC:7836",
+    "uniprotIds": [
+     "Q8TAU0"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "519",
+      "name": "NKL subclass homeoboxes and pseudogenes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000344586.9",
+     "NM_145285.3"
+    ],
+    "omimId": [
+     "606727"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 276,
+      "expected": 234.2,
+      "oe": 1.1785,
+      "oeLower": 1.0684,
+      "oeUpper": 1.302,
+      "constraintZ": -1.6299
+     },
+     "missense": {
+      "observed": 511,
+      "expected": 514.45,
+      "oe": 0.9933,
+      "oeLower": 0.924,
+      "oeUpper": 1.0687,
+      "constraintZ": 0.0648
+     },
+     "lossOfFunction": {
+      "observed": 3,
+      "expected": 14.169,
+      "oe": 0.2117,
+      "oeLower": 0.0964,
+      "oeUpper": 0.5472,
+      "loeuf": 0.5472,
+      "pli": 0.9384,
+      "loeufDecile": 2,
+      "loeufRank": 3893
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1236,
+     "dependentCellLines": 1,
+     "meanGeneEffect": -0.0605,
+     "medianGeneEffect": -0.0542,
+     "minGeneEffect": -0.5303,
+     "topDependencies": [
+      {
+       "cellLineName": "H357",
+       "depmapId": "ACH-001509",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.5303,
+       "expression": 0.0519
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_L8X7UnOIm6BVADcLOySZirNnX2X",
+    "ensemblGeneId": "ENSG00000258197",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:37154",
+    "symbol": "NKX2-2-AS1",
+    "name": "NKX2-2 antisense RNA 1",
+    "synonyms": [
+     "NKX2-2AS"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "20p11.22",
+    "chromosome": "20",
+    "strand": "+",
+    "entrezGeneId": "100874189",
+    "hgncId": "HGNC:37154",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_CqWbgn4rVhIdFlnrxobduFwcJbL",
+    "ensemblGeneId": "ENSG00000253563",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40585",
+    "symbol": "NKX2-1-AS1",
+    "name": "NKX2-1 antisense RNA 1",
+    "synonyms": [
+     "LOC105370453"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "14q13.3",
+    "chromosome": "14",
+    "strand": "+",
+    "entrezGeneId": "100506237",
+    "hgncId": "HGNC:40585",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

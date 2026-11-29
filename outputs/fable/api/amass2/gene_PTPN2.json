@@ -1,0 +1,282 @@
+{
+ "core": "genecore",
+ "query": "PTPN2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_OypEsZg7Y6oUhSlxTtxI1RxDkJt",
+    "ensemblGeneId": "ENSG00000175354",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9650",
+    "symbol": "PTPN2",
+    "name": "protein tyrosine phosphatase non-receptor type 2",
+    "synonyms": [
+     "TCELLPTP",
+     "TC-PTP",
+     "TCPTP",
+     "TC45",
+     "TC48",
+     "PTPT",
+     "PTN2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the protein tyrosine phosphatase (PTP) family. Members of the PTP family share a highly conserved catalytic motif, which is essential for the catalytic activity. PTPs are known to be signaling molecules that regulate a variety of cellular processes including cell growth, differentiation, mitotic cycle, and oncogenic transformation. Epidermal growth factor receptor and the adaptor protein Shc were reported to be substrates of this PTP, which suggested the roles in growth factor mediated cell signaling. Multiple alternatively spliced transcript variants encoding different isoforms have been found. Two highly related but distinctly processed pseudogenes that localize to chromosomes 1 and 13, respectively, have been reported. [provided by RefSeq, May 2011]",
+    "location": "18p11.21",
+    "chromosome": "18",
+    "strand": "-",
+    "entrezGeneId": "5771",
+    "hgncId": "HGNC:9650",
+    "uniprotIds": [
+     "P17706"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "812",
+      "name": "Protein tyrosine phosphatases non-receptor type"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000309660.10",
+     "NM_002828.4"
+    ],
+    "omimId": [
+     "176887"
+    ],
+    "orphanet": "306416",
+    "iuphar": "HGNC:9650",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of catalytic activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "NVS_ENZ_hPTPN2",
+        "type": "biochemical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Phosphatase",
+      "Protein Phosphatase",
+      "Tyrosine protein phosphatase"
+     ],
+     "leafChemblClassId": 156
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 153,
+      "expected": 164.92,
+      "oe": 0.9277,
+      "oeLower": 0.8136,
+      "oeUpper": 1.0609,
+      "constraintZ": 0.5536
+     },
+     "missense": {
+      "observed": 358,
+      "expected": 501.09,
+      "oe": 0.7144,
+      "oeLower": 0.6554,
+      "oeUpper": 0.7797,
+      "constraintZ": 2.7263
+     },
+     "lossOfFunction": {
+      "observed": 19,
+      "expected": 57.336,
+      "oe": 0.3314,
+      "oeLower": 0.2312,
+      "oeUpper": 0.4862,
+      "loeuf": 0.4862,
+      "pli": 0.9905,
+      "loeufDecile": 1,
+      "loeufRank": 3204
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 17,
+     "meanGeneEffect": 0.0668,
+     "medianGeneEffect": 0.0782,
+     "minGeneEffect": -2.1483,
+     "topDependencies": [
+      {
+       "cellLineName": "KARPAS-299",
+       "depmapId": "ACH-000053",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -2.1483,
+       "expression": 6.6775
+      },
+      {
+       "cellLineName": "SU-DHL-1",
+       "depmapId": "ACH-000664",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.7289,
+       "expression": 7.004
+      },
+      {
+       "cellLineName": "U-HO1",
+       "depmapId": "ACH-001685",
+       "tissue": "lymphoid tissue",
+       "disease": "Hodgkin Lymphoma",
+       "geneEffect": -1.5848,
+       "expression": 4.766
+      },
+      {
+       "cellLineName": "MYLA",
+       "depmapId": "ACH-001134",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -1.4731,
+       "expression": 4.647
+      },
+      {
+       "cellLineName": "EOL-1",
+       "depmapId": "ACH-000198",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.3502,
+       "expression": 6.0538
+      },
+      {
+       "cellLineName": "Ki-JK",
+       "depmapId": "ACH-000773",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.3461,
+       "expression": 6.3814
+      },
+      {
+       "cellLineName": "SUP-M2",
+       "depmapId": "ACH-000226",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.1792,
+       "expression": 5.8288
+      },
+      {
+       "cellLineName": "DEL",
+       "depmapId": "ACH-000233",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.1164,
+       "expression": 6.9312
+      },
+      {
+       "cellLineName": "CHRF-288-11",
+       "depmapId": "ACH-003273",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.9896,
+       "expression": 5.9485
+      },
+      {
+       "cellLineName": "L82",
+       "depmapId": "ACH-001111",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -0.7921,
+       "expression": 5.5209
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_YPCOSQuUrkDrThpsoUja5s9KuNZ",
+    "ensemblGeneId": "ENSG00000228196",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9653",
+    "symbol": "PTPN2P1",
+    "name": "PTPN2 pseudogene 1",
+    "synonyms": [
+     "PTPN2P",
+     "PTPTP1"
+    ],
+    "geneType": "PSEUDO",
+    "summary": null,
+    "location": "1q25.2",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "646981",
+    "hgncId": "HGNC:9653",
+    "uniprotIds": [],
+    "hgncGeneGroups": [],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_YOgv3Zl47AqjEG2g8DaNUGxcMt1",
+    "ensemblGeneId": "ENSG00000224117",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9654",
+    "symbol": "PTPN2P2",
+    "name": "PTPN2 pseudogene 2",
+    "synonyms": [],
+    "geneType": "PSEUDO",
+    "summary": null,
+    "location": "13q12.3",
+    "chromosome": "13",
+    "strand": "+",
+    "entrezGeneId": "646758",
+    "hgncId": "HGNC:9654",
+    "uniprotIds": [],
+    "hgncGeneGroups": [],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

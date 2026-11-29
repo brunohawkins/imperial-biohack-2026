@@ -1,0 +1,233 @@
+{
+ "core": "biomedcore",
+ "query": "SMAD3 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_9ZF8623UusRMpqD4S1JCp28UaZL",
+    "pmid": "24244446",
+    "pmcid": "PMC3823566",
+    "doi": "10.1371/journal.pone.0079182",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24244446/",
+    "title": "Characterization of dextran sodium sulfate-induced inflammation and colonic tumorigenesis in Smad3(-/-) mice with dysregulated TGF\u03b2",
+    "abstract": "There are few mouse models that adequately mimic large bowel cancer in humans or the gastrointestinal inflammation which frequently precedes it. Dextran sodium sulphate (DSS)-induces colitis in many animal models and has been used in combination with the carcinogen azoxymethane (AOM) to induce cancer in mice. Smad3(-/-) mice are deficient in the transforming growth factor beta (TGF\u03b2) signaling molecule, SMAD3, resulting in dysregulation of the cellular pathway most commonly affected in human colorectal cancer, and develop inflammation-associated colon cancer. Previous studies have shown a requirement for a bacterial trigger for the colitis and colon cancer phenotype in Smad3(-/-) mice. Studies presented here in Smad3(-/-) mice detail disease induction with DSS, without the use of AOM, and show a) Smad3(-/-) mice develop a spectrum of lesions ranging from acute and chronic colitis, crypt herniation, repair, dysplasia, adenomatous polyps, disseminated peritoneal adenomucinosis, adenocarcinoma, mucinous adenocarcinoma (MAC) and squamous metaplasia; b) the colon lesions have variable galactin-3 (Mac2) staining c) increased DSS concentration and duration of exposure leads to increased severity of colonic lesions; d) heterozygosity of SMAD3 does not confer increased susceptibility to DSS-induced disease and e) disease is partially controlled by the presence of T and B cells as Smad3(-/-) Rag2(-/-) double knock out (DKO) mice develop a more severe disease phenotype. DSS-induced disease in Smad3(-/-) mice may be a useful animal model to study not only inflammation-driven MAC but other human diseases such as colitis cystica profunda (CCP) and pseudomyxomatous peritonei (PMP).",
+    "authors": [
+     "Audrey Seamons",
+     "Piper M. Treuting",
+     "Thea Brabb",
+     "Lillian Maggio\u2010Price"
+    ],
+    "journal": "PloS one",
+    "issn": "1932-6203",
+    "volumeIssue": "8(11)",
+    "language": "eng",
+    "publicationDate": "2013-11-11",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 47,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Colorectal Neoplasms",
+     "DNA-Binding Proteins",
+     "Dextran Sulfate",
+     "Humans",
+     "Inflammation",
+     "Mice",
+     "Mice, Knockout",
+     "Smad3 Protein",
+     "Transforming Growth Factor beta"
+    ],
+    "keywords": [],
+    "substances": [
+     "DNA-Binding Proteins",
+     "Rag2 protein, mouse",
+     "Smad3 Protein",
+     "Smad3 protein, mouse",
+     "Transforming Growth Factor beta",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_6yDyNOT1WKwVoYZ8QcKioBkYR5Q",
+    "pmid": "26758693",
+    "pmcid": null,
+    "doi": "10.1088/0031-9155/61/3/N60",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26758693/",
+    "title": "Imaging colon cancer development in mice: IL-6 deficiency prevents adenoma in azoxymethane-treated Smad3 knockouts",
+    "abstract": "The development of colorectal cancer in the azoxymethane-induced mouse model can be observed by using a miniaturized optical coherence tomography (OCT) imaging system. This system is uniquely capable of tracking disease development over time, allowing for the monitoring of morphological changes in the distal colon due to tumor development and the presence of lymphoid aggregates. By using genetically engineered mouse models deficient in Interleukin 6 (IL-6) and Smad family member 3 (Smad3), the role of inflammation on tumor development and the immune system can be elucidated. Smad3 knockout mice develop inflammatory response, wasting, and colitis associated cancer while deficiency of proinflammatory cytokine IL-6 confers resistance to tumorigenesis. We present pilot data showing that the Smad3 knockout group had the highest tumor burden, highest spleen weight, and lowest thymus weight. The IL-6 deficiency in Smad3 knockout mice prevented tumor development, splenomegaly, and thymic atrophy. This finding suggests that agents that inhibit IL-6 (e.g. anti-IL-6 antibody, non-steroidal anti-inflammatory drugs [NSAIDs], etc.) could be used as novel therapeutic agents to prevent disease progression and increase the efficacy of anti-cancer agents. OCT can also be useful for initiating early therapy and assessing the benefit of combination therapy targeting inflammation. ",
+    "authors": [
+     "Kaitlin Harpel",
+     "Sarah J. Leung",
+     "Photini F. Rice",
+     "Mykella S. Jones",
+     "Jennifer K. Barton",
+     "Ramireddy Bommireddy"
+    ],
+    "journal": "Physics in medicine and biology",
+    "issn": "0031-9155",
+    "volumeIssue": "61(3)",
+    "language": "eng",
+    "publicationDate": "2016-01-13",
+    "lastUpdateDate": "2026-08-16",
+    "createDate": "2026-08-16",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 13,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenoma",
+     "Animals",
+     "Azoxymethane",
+     "Colonic Neoplasms",
+     "Interleukin-6",
+     "Male",
+     "Mice",
+     "Smad3 Protein",
+     "Tomography, Optical Coherence"
+    ],
+    "keywords": [],
+    "substances": [
+     "Interleukin-6",
+     "Smad3 Protein",
+     "Smad3 protein, mouse",
+     "Azoxymethane"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_K3cUHNs7sKFghBi5il1S3enuCHR",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1096/fasebj.24.1_supplement.728.1",
+    "url": "https://doi.org/10.1096/fasebj.24.1_supplement.728.1",
+    "title": "DHA Exacerbates Experimentally Induced Colitis in SMAD3\u2212/\u2212 Mice",
+    "abstract": "Inflammatory bowel disease (IBD) increases the risk of developing colorectal cancer. It is hypothesized that dietary interventions can reduce inflammation and associated cancer risk. The long chain omega\u20103 fatty acid, docosahexaenoic acid (DHA) has potent anti\u2010inflammatory properties. The objective of this study was to determine whether dietary DHA could reduce experimentally induced colitis and subsequent colon cancer risk. We utilized a mouse model of colitis and colon adenocarcinoma formation (SMAD3\u2212/\u2212). When SMAD3\u2212/\u2212 mice are exposed to H. hepaticus, colitis is observed 4 wks post infection. Mice (10 per group) were fed AIN\u201093G powdered diets supplemented with corn oil, safflower oil, or DHA\u2010rich fish oil (doses ranging from 0.75\u20136%) for 8 wks. Mice were then gavaged with H. hepaticus, continued on their diets and sacrificed 4 weeks post\u2010infection. Colon and cecal tissue were collected for histopathology and scored for inflammation and dysplasia. Spleen, peyers patch and mesenteric lymph nodes were collected for CD3+ cell populations. Contrary to expectations, DHA (2.25\u20136%) induced severe colitis and adenocarcinoma formation. Increased severity of colitis in DHA fed mice was associated with a CD8+ driven response to bacterial infection. These results suggest that DHA supplementation in immune\u2010associated diseases like IBD should be approached with caution.",
+    "authors": [
+     "Hillary L. Woodworth",
+     "Sarah McCaskey",
+     "Jonathan F. Clinthorne",
+     "Ingeborg M. Langohr",
+     "David M. Duriancik",
+     "Elizabeth M. Gardner",
+     "Jenifer I. Fenton"
+    ],
+    "journal": "The FASEB Journal",
+    "issn": "0892-6638",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2010-04-01",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Colitis",
+     "Inflammatory bowel disease",
+     "Mesenteric lymph nodes",
+     "Gastroenterology",
+     "Docosahexaenoic acid",
+     "Medicine",
+     "Colorectal cancer",
+     "Internal medicine",
+     "Inflammation",
+     "Spleen",
+     "Histopathology",
+     "Fish oil",
+     "Adenocarcinoma",
+     "Cancer",
+     "Polyunsaturated fatty acid",
+     "Immunology",
+     "Fatty acid",
+     "Pathology",
+     "Disease",
+     "Biology",
+     "Biochemistry"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_LLHf5LfczMaPfoP5x71aGXsCx3W",
+    "pmid": "19119184",
+    "pmcid": "PMC2631344",
+    "doi": "10.2353/ajpath.2009.080485",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19119184/",
+    "title": "Bacterial infection of Smad3/Rag2 double-null mice with transforming growth factor-beta dysregulation as a model for studying inflammation-associated colon cancer",
+    "abstract": "Alterations in genes encoding transforming growth factor-beta-signaling components contribute to colon cancer in humans. Similarly, mice deficient in the transforming growth factor-beta signaling molecule, Smad3, develop colon cancer, but only after a bacterial trigger occurs, resulting in chronic inflammation. To determine whether Smad3-null lymphocytes contribute to increased cancer susceptibility, we crossed Smad3-null mice with mice deficient in both B and T lymphocytes (Rag2(-/-) mice). Helicobacter-infected Smad3/Rag2-double knockout (DKO) mice had more diffuse inflammation and increased incidence of adenocarcinoma compared with Helicobacter-infected Smad3(-/-) or Rag2(-/-) mice alone. Adoptive transfer of WT CD4(+)CD25(+) T-regulatory cells provided significant protection of Smad3/Rag2-DKO from bacterial-induced typhlocolitis, dysplasia, and tumor development, whereas Smad3(-/-) T-regulatory cells provided no protection. Immunohistochemistry, real-time reverse transcriptase-polymerase chain reaction, and Western blot analyses of colonic tissues from Smad3/Rag2-DKO mice 1 week after Helicobacter infection revealed an influx of macrophages, enhanced nuclear factor-kappaB activation, increased Bcl(XL)/Bcl-2 expression, increased c-Myc expression, accentuated epithelial cell proliferation, and up-regulated IFN-gamma, IL-1alpha, TNF-alpha, IL-1beta, and IL-6 transcription levels. These results suggest that the loss of Smad3 increases susceptibility to colon cancer by at least two mechanisms: deficient T-regulatory cell function, which leads to excessive inflammation after a bacterial trigger; and increased expression of proinflammatory cytokines, enhanced nuclear factor-kappaB activation, and increased expression of both pro-oncogenic and anti-apoptotic proteins that result in increased cell proliferation/survival of epithelial cells in colonic tissues.",
+    "authors": [
+     "Lillian Maggio\u2010Price",
+     "Piper M. Treuting",
+     "Helle Bielefeldt\u2010Ohmann",
+     "Audrey Seamons",
+     "Rolf Drivdahl",
+     "Weiping Zeng",
+     "LapHin Lai",
+     "Mark M. Huycke",
+     "Susan Phelps",
+     "Thea Brabb",
+     "Brian M. Iritani"
+    ],
+    "journal": "The American journal of pathology",
+    "issn": "0002-9440",
+    "volumeIssue": "174(1)",
+    "language": "eng",
+    "publicationDate": "2009-01-01",
+    "lastUpdateDate": "2026-03-15",
+    "createDate": "2026-03-08",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 38,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenocarcinoma",
+     "Animals",
+     "Blotting, Western",
+     "Colonic Neoplasms",
+     "DNA-Binding Proteins",
+     "Disease Models, Animal",
+     "Flow Cytometry",
+     "Helicobacter Infections",
+     "Immunohistochemistry",
+     "Inflammation",
+     "Mice",
+     "Mice, Knockout",
+     "Reverse Transcriptase Polymerase Chain Reaction",
+     "Smad3 Protein",
+     "T-Lymphocytes, Regulatory",
+     "Transforming Growth Factor beta"
+    ],
+    "keywords": [],
+    "substances": [
+     "DNA-Binding Proteins",
+     "Rag2 protein, mouse",
+     "Smad3 Protein",
+     "Smad3 protein, mouse",
+     "Transforming Growth Factor beta"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

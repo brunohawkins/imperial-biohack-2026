@@ -1,0 +1,251 @@
+{
+ "core": "biomedcore",
+ "query": "NOD2 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_UNbwZ5jwZpqO0YkwLAPfFSZDhXG",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/jcag/gwz047.234",
+    "url": "https://doi.org/10.1093/jcag/gwz047.234",
+    "title": "A235 THE INFLUENCE OF IL10 ON COLITIS DEVELOPMENT IN NOD2 DEFICIENT MICE",
+    "abstract": "Abstract Background Inflammatory bowel disease (IBD) risk genes include interleukin-10 (IL10) and nucleotide-binding oligomerization domain-containing protein 2 (NOD2). Although their specific roles in intestinal inflammation are unclear, these proteins are involved in modulating host-microbe interactions and intestinal homeostasis. Aims Since IL10 is an anti-inflammatory cytokine that maintains intestinal homeostasis, we hypothesized that mice deficient for both IL10 and NOD2 would be more susceptible to colitis than mice with only the NOD2 deletion. Methods In-house generated NOD2-/- x IL10-/- (double knockout) and NOD2-/- x IL10+/+ littermate mice of varying ages (3\u201320 weeks of age) were weighed and stools samples were collected at weekly intervals. Lipocalin-2 (LCN-2) levels were quantified in stool by ELISA. A subset of mice from each genotype received 3.5% dextran sulfate sodium (DSS) supplemented water for 5 days starting at eight weeks of age. Mice were sacrificed after two days of regular water, on day 8. Results Untreated NOD2-/- x IL10+/+ mice showed higher fecal LCN-2 compared to NOD2-/- x IL10-/- mice at all ages, although this trend was not significant. Within DSS-treated mice, LCN-2 levels in stool collected at sacrifice (on day 8) were significantly higher in NOD2-/- x IL10+/+ mice, compared to NOD2-/- x IL10-/- mice. Moreover, only 50% (2 of 4) of the NOD2-/- x IL10+/+ DSS-treated mice survived to day 8, whereas all four NOD2-/- x IL10-/- DSS-treated mice survived. Conclusions Fecal LCN-2 indicates the extent of neutrophil infiltration, which is reflective of the severity of intestinal inflammation. As such, LCN-2 levels suggest that NOD2-/- x IL10+/+ mice have higher baseline inflammation and are more susceptible to DSS-induced colitis than double knockout NOD2-/- x IL10-/- mice. These results are contrary to our hypothesis that combining IL10 and NOD2 deficiency would increase colitis susceptibility as compared to NOD2 deficiency alone. This suggests that the absence of IL10 may actually reduce the severity of DSS-induced colitis in NOD2 deficient mice. The role of IL10 in modulating the gut microbiome using this model remains to be assessed. Funding Agencies CAG",
+    "authors": [
+     "M D Gryfe",
+     "Kenneth Croitoru",
+     "Ashleigh Goethel",
+     "Andrew A. Luchak"
+    ],
+    "journal": "Journal of the Canadian Association of Gastroenterology",
+    "issn": "2515-2084",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2020-02-01",
+    "lastUpdateDate": "2026-09-21",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "NOD2",
+     "Interleukin 10",
+     "Colitis",
+     "Inflammation",
+     "Feces",
+     "Biology",
+     "Immunology",
+     "Medicine",
+     "Cytokine",
+     "Internal medicine",
+     "Crohn's disease",
+     "Disease",
+     "Microbiology"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_R3tyS6U3KXTXQVzL3k7Mz5o2tDy",
+    "pmid": "16949315",
+    "pmcid": null,
+    "doi": "10.1016/j.immuni.2006.06.018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16949315/",
+    "title": "Nucleotide binding oligomerization domain 2 deficiency leads to dysregulated TLR2 signaling and induction of antigen-specific colitis",
+    "abstract": "In this study, we determined conditions leading to the development of colitis in mice with nucleotide binding oligomerization domain 2 (NOD2) deficiency, a susceptibility factor in Crohn's disease. We found that NOD2-deficient antigen-presenting cells (APCs) produced increased amounts of interleukin (IL)-12 in the presence of ovalbumin (OVA) peptide and peptidoglycan or recombinant E. coli that express OVA peptide (ECOVA). Furthermore, these APCs elicited heightened interferon-gamma (IFN-gamma) responses from cocultured OVA-specific CD4+ T cells. We then demonstrated that NOD2-deficient mice adoptively transferred OVA-specific CD4+ T cells and that administered intrarectal ECOVA developed colitis associated with the expansion of OVA-specific CD4+ T cells producing IFN-gamma. Importantly, this colitis was highly dependent on Toll-like receptor 2 (TLR2) function since it was suppressed in NOD2 and TLR2 double-deficient mice. Thus, NOD2-deficient mice become susceptible to colitis as a result of increased TLR2 responses when they have the capacity to respond to an antigen expressed by mucosal bacteria.",
+    "authors": [
+     "Tomohiro Watanabe",
+     "Atsushi Kitani",
+     "Peter J. Murray",
+     "Yoshio Wakatsuki",
+     "Ivan J. Fuss",
+     "Warren Strober"
+    ],
+    "journal": "Immunity",
+    "issn": "1074-7613",
+    "volumeIssue": "25(3)",
+    "language": "eng",
+    "publicationDate": "2006-08-31",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 213,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Antigen-Presenting Cells",
+     "Antigens, Bacterial",
+     "Cells, Cultured",
+     "Colitis",
+     "Epitopes",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Intestinal Mucosa",
+     "Intracellular Signaling Peptides and Proteins",
+     "Male",
+     "Mice",
+     "Mice, Knockout",
+     "Mice, Transgenic",
+     "Nod2 Signaling Adaptor Protein",
+     "Protein Structure, Tertiary",
+     "Signal Transduction",
+     "Toll-Like Receptor 2"
+    ],
+    "keywords": [],
+    "substances": [
+     "Antigens, Bacterial",
+     "Epitopes",
+     "Intracellular Signaling Peptides and Proteins",
+     "NOD2 protein, human",
+     "Nod2 Signaling Adaptor Protein",
+     "TLR2 protein, human",
+     "Toll-Like Receptor 2"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_TrvIeSlYX3YhQzK6E0wUI51Lm8a",
+    "pmid": "31784737",
+    "pmcid": null,
+    "doi": "10.1093/ecco-jcc/jjz196",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31784737/",
+    "title": "Nod2 Protects the Gut From Experimental Colitis Spreading to Small Intestine",
+    "abstract": "BACKGROUND AND AIMS: \nNucleotide oligomerization domain 2 [NOD2] mutations are key risk factors for Crohn's disease [CD]. NOD2 contributes to intestinal homeostasis by regulating innate and adaptive immunity together with intestinal epithelial function. However, the exact roles of NOD2 in CD and other NOD2-associated disorders remain poorly known.\nMETHODS: \nWe initially observed that NOD2 expression was increased in epithelial cells away from inflamed areas in CD patients. To explore this finding, Nod2 mRNA expression, inflammation, and cytokines expression were examined in the small bowel of wild-type [WT], Nod2 knockout and Nod2 mutant mice after rectal instillation of 2,4,6-trinitrobenzene sulphonic acid [TNBS].\nRESULTS: \nIn WT mice, Nod2 upregulation upstream to rectal injury was associated with pro-inflammatory cytokine expression but no overt histological inflammatory lesions. Conversely, in Nod2-deficient mice the inflammation spread from colitis to ileum and duodenum.\nCONCLUSIONS: \nNod2 protects the gut from colitis spreading to small intestine.",
+    "authors": [
+     "Ziad Al Nabhani",
+     "Dominique Berrebi",
+     "Christine Martinez\u2010Vinson",
+     "Nicolas Montcuquet",
+     "C. Madre",
+     "Maryline Roy",
+     "\u00c9ric Ogier\u2010Denis",
+     "Monique Dussaillant",
+     "Nadine Cerf\u2013Bensussan",
+     "Habib Zouali",
+     "Fanny Daniel",
+     "Fr\u00e9d\u00e9rick Barreau",
+     "Jean\u2010Pierre Hugot"
+    ],
+    "journal": "Journal of Crohn's & colitis",
+    "issn": "1873-9946",
+    "volumeIssue": "14(5)",
+    "language": "eng",
+    "publicationDate": "2020-06-19",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 12,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Cecum",
+     "Colitis",
+     "Crohn Disease",
+     "Duodenitis",
+     "Duodenum",
+     "Gene Expression",
+     "Humans",
+     "Ileitis",
+     "Ileum",
+     "Interferon-gamma",
+     "Interleukin-12",
+     "Intestinal Mucosa",
+     "Mice",
+     "Mice, Knockout",
+     "Nod2 Signaling Adaptor Protein",
+     "RNA, Messenger",
+     "Trinitrobenzenesulfonic Acid",
+     "Tumor Necrosis Factor-alpha"
+    ],
+    "keywords": [
+     "CD4+ T cells",
+     "Crohn\u2019s disease",
+     "Nod2",
+     "gut barrier",
+     "inflammatory cytokines"
+    ],
+    "substances": [
+     "NOD2 protein, human",
+     "Nod2 Signaling Adaptor Protein",
+     "Nod2 protein, mouse",
+     "RNA, Messenger",
+     "Tumor Necrosis Factor-alpha",
+     "Interleukin-12",
+     "Interferon-gamma",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_20SVZ8ZGDRaZjpBQmZzi470p8hg",
+    "pmid": "34186435",
+    "pmcid": null,
+    "doi": "10.1016/j.bbrc.2021.06.068",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34186435/",
+    "title": "NOD2 deficiency protects mice from the development of adoptive transfer colitis through the induction of regulatory T cells expressing forkhead box P3",
+    "abstract": "Nucleotide-binding oligomerization domain 2 (NOD2) is an intracellular receptor for muramyl dipeptide derived from the intestinal microbiota. Loss-of-function mutations in Nod2 are associated with the development of Crohn's disease, suggesting that NOD2 signaling plays critical roles in the maintenance of intestinal immune homeostasis. Although NOD2 activation prevents the development of short-term experimental colitis, it remains unknown whether the sensitivity to long-term experimental colitis is influenced by NOD2. In this study, we explored the roles played by NOD2 in the development of long-term adoptive transfer colitis. Unexpectedly, we found that Rag1-/-Nod2-/- mice were more resistant to adoptive transfer colitis than Rag1-/- mice and had reduced proinflammatory cytokine responses and enhanced accumulation of regulatory T cells (Tregs) expressing forkhead box P3 in the colonic mucosa. Prevention of colitis in Rag1-/-Nod2-/- mice was mediated by TGF-\u03b21 because neutralization of TGF-\u03b21 resulted in the development of more severe colitis due to reduced accumulation of Tregs. Such paradoxical Treg responses in the absence of NOD2 could explain why Nod2 mutations in humans are not sufficient to cause Crohn's disease.",
+    "authors": [
+     "Ryutaro Takada",
+     "Tomohiro Watanabe",
+     "Akane Hara",
+     "Ikue Sekai",
+     "Masayuki Kurimoto",
+     "Yasuo Otsuka",
+     "Yasuhiro Masuta",
+     "Tomoe Yoshikawa",
+     "Ken Kamata",
+     "Kosuke Minaga",
+     "Masatoshi Kudo"
+    ],
+    "journal": "Biochemical and biophysical research communications",
+    "issn": "0006-291X",
+    "volumeIssue": "568",
+    "language": "eng",
+    "publicationDate": "2021-06-26",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 9,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Forkhead Transcription Factors",
+     "Gene Deletion",
+     "Gene Expression",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Nod2 Signaling Adaptor Protein",
+     "T-Lymphocytes, Regulatory"
+    ],
+    "keywords": [
+     "Adoptive transfer colitis",
+     "NOD2",
+     "Regulatory T cell",
+     "TGF-\u03b21"
+    ],
+    "substances": [
+     "Forkhead Transcription Factors",
+     "Foxp3 protein, mouse",
+     "Nod2 Signaling Adaptor Protein",
+     "Nod2 protein, mouse"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

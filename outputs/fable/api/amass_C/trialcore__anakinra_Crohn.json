@@ -1,0 +1,940 @@
+{
+ "core": "trialcore",
+ "query": "anakinra Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_5zFNm0JUJb28sX35zxUdQkX3sYS",
+    "nctId": null,
+    "registryId": "EUCTR2015-002466-22-Outside-EU/EEA",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-002466-22",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-002466-22",
+    "briefTitle": "A Randomized, Multi-center, Blinded, Placebo-controlled Study With an Openlabel Run-in Period to Evaluate the Efficacy, Safety, and Pharmacokinetics of Daily, Single, Subcutaneous Injections of r-metHuiL-1ra (Anakinra) in Polyarticular-Course Juvenile Rheumatoid Arthritis",
+    "officialTitle": "A Randomized, Multi-center, Blinded, Placebo-controlled Study With an Open\u00adlabel Run-in Period to Evaluate the Efficacy, Safety, and Pharmacokinetics of Daily, Single, Subcutaneous Injections of r-metHuiL-1ra (Anakinra) in Polyarticular-Course Juvenile Rheumatoid Arthritis",
+    "briefSummary": "Main Objective: The primary objective of this study was to evaluate the safety of anakinra\n\nSecondary Objective: Not applicable",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": null,
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 90,
+    "enrollmentType": null,
+    "sponsorName": "Amgen Inc",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen Inc",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Juvenile Rheumatoid Arthritis",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "anakinra"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "AU",
+     "CA",
+     "CR",
+     "NZ"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "990758"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Adverse events and laboratory assessment over time",
+     "Timepoint(s) of evaluation of this end point: 12+16 weeks"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): Not applicable",
+     "Timepoint(s) of evaluation of this end point: Not applicable"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_TyDDAkYlJjbcXd1GsALWGjaj4Dm",
+    "nctId": null,
+    "registryId": "EUCTR2015-004292-69-BE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-004292-69",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-004292-69",
+    "briefTitle": "Anakinra (Kineret\u00ae) for a hereditary autoinflammatory disease with MEFV mutation and inflammasome activation.",
+    "officialTitle": "Anakinra (Kineret\u00ae) for a hereditary autoinflammatory disease with MEFV mutation and inflammasome activation.",
+    "briefSummary": "Main Objective: Primary: 1.Control of inflammatory symptoms (cutaneous, articular, muscular) and of systemic inflammation (anemia, acute phase reactants). 2.Proof of concept that the novel MEFV mutation identified in this family, causes inflammasome and caspase-1activation with increased release of IL-1.\n\nSecondary Objective: Demonstration of safety (clinical and laboratory i.e. hematology, blood chemistry) of Anakinra treatment in patients with a novel pyrin-associated auto inflammatory disease.",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-01-12",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "UZ Leuven",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "UZ Leuven",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_1CJcYzaWW86whMn8h9ZnV3gqUfY",
+      "name": "Universitair Ziekenhuis Leuven",
+      "rorId": "0424bsv16",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "hereditary autoinflammatory disease with MEFV mutation and inflammasome activation",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Anakinra"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "BE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "MEFV01"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): 1.A comprehensive and detailed study of clinical features (cutaneous, articular, muscular) and laboratory parameters of inflammation (ESR, CRP, complete blood cell count) will be performed at baseline and each study visit according to a standardized protocol. 2.In vitro testing of inflammasome activation will be performed on patient\u2019s blood samples at baseline, at 2 and 4 weeks, as well as at 12 weeks of Anakinra treatment.",
+     "Timepoint(s) of evaluation of this end point: baseline, week 2, week 4, week 8 and week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): none",
+     "Timepoint(s) of evaluation of this end point: not applicable"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "MALE",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2WTJAMUUlZaz758RTu0hT5CBnTw",
+    "nctId": null,
+    "registryId": "EUCTR2011-005392-16-ES",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005392-16",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005392-16",
+    "briefTitle": "Stydy to evaluate the efficacy and security of anakinra for the treatment of unresponsiveness arthritis to conventional treatment in systemic lupus erythematosus",
+    "officialTitle": "Study to evaluate the efficacy and safety of Anakinra in the treatment of articular manifestations refractory to conventional therapy in Systemic Lupus Erythematosus patients - ANAKINRA AND LUPUS ARTHRITIS",
+    "briefSummary": "Main Objective:\n\nSecondary Objective:",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-05-23",
+    "primaryCompletionDate": null,
+    "completionDate": "2013-01-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 20,
+    "enrollmentType": null,
+    "sponsorName": "Dr Josep Ordi Ros",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Dr Josep Ordi Ros",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Systemic lupus erythematosus",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "KINERET",
+     "ANAKINRA"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "ORDI-03"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s):"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_SLUR2clp7HRbMR6BdlKYNvEa9jf",
+    "nctId": null,
+    "registryId": "EUCTR2011-005145-12-GR",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005145-12",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005145-12",
+    "briefTitle": "TREATMENT OF HIDRADENITIS SUPPURATIVE WITH ANAKINRA",
+    "officialTitle": "A DOUBLE-BLIND, RANDOMISED, PLACEBO-CONTROLLED CLINICAL TRIAL OF THE SAFETY AND EFFICACY OF ANAKINRA IN PATIENTS WITH HIDRADENITIS SUPPURATIVA (PROTOCOL: HIDRA03) - ANAKINRA IN HIDRADENITIS SUPPURATIVA",
+    "briefSummary": "Main Objective: The safety and efficacy of anakinra in patients with HS of Hurley II and III stage disease.\n\nSecondary Objective: The effect of anakinra in the ex vivo function of PBMCs of patients with HS.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-02-08",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "University of Athens, Medical School",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Athens, Medical School",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_CJE9FZYNeHvVCgALVgOetbKhBZz",
+      "name": "National and Kapodistrian University of Athens",
+      "rorId": "04gnjpq42",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Hidradenitis suppurativa",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Anakinra"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "GR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "HIDRA03"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The safety and efficacy of anakinra in patients with HS of Hurley II and III stage disease. This will be defined by the differences of VAS, of severity scores and of DLQI between the two study groups over visits.",
+     "Timepoint(s) of evaluation of this end point: Weeks 0, 4, 8, 12, 16, 20 and 24"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): The effect of anakinra in the ex vivo function of PBMCs of patients with HS. This will be defined by the differences of cytokines produced by PBMCs between the two study groups over visits",
+     "Timepoint(s) of evaluation of this end point: Weeks 0, 12 and 24"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_EHAzmvcLJwbFuG3d6bW83B7Xsxg",
+    "nctId": "NCT00339157",
+    "registryId": "NCT00339157",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00339157",
+    "url": "https://clinicaltrials.gov/study/NCT00339157",
+    "briefTitle": "Interleukin-1 Receptor Antagonist (IL-1RA) (ANAKINRA) IN SEVERE SYSTEMIC-ONSET JUVENILE IDIOPATHIC ARTHRITIS",
+    "officialTitle": "ANAkinra in Severe Juvenile Idiopathic Arthritis of Systemic Onset (ANAJIS)",
+    "briefSummary": "1. Main objective: To test the efficacy of anakinra treatment in children or young adults with corticosteroid-resistant or -dependent Systemic-Onset Juvenile Idiopathic Arthritis (SO-JIA)\n2. Design: Double blind, randomized trial testing the efficacy of one month Anakinra treatment versus placebo (2 groups of 12 patients each). All the patients will be treated with anakinra during the following 11 months and the dose of corticosteroids will be gradually tapered (= descriptive part of the trial to assess the tolerance and efficacy over 12 months).\n3. Hypothesis: 70% significant improvement after 1 month in Anakinra-treated patients versus no more than 10% in the placebo group.\n4. Main inclusion criteria : diagnosis of SO-JIA (Durban consensus conference criteria), age: 2 to 20 years at inclusion, active, corticosteroid-resistant or -dependent disease, no previous IL-1ra treatment.",
+    "acronym": null,
+    "phase": "PHASE2/PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-05-11",
+    "primaryCompletionDate": "2008-06-10",
+    "completionDate": "2008-06-10",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Institut National de la Sant\u00e9 Et de la Recherche M\u00e9dicale, France",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Institut National de la Sant\u00e9 Et de la Recherche M\u00e9dicale, France",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_CfGkR4dRnarclRJ94p6EvIYFHRF",
+      "name": "Inserm",
+      "rorId": "02vjkv261",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Systemic-Onset Juvenile Idiopathic Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Juvenile",
+     "Rare Diseases"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Pneumo23",
+     "Anakinra",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Interleukin 1 Receptor Antagonist Protein",
+     "Pneumococcal Vaccines"
+    ],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [
+     "ANTAGONISTS",
+     "IDIOPATHIC JUVENILE ARTHRITIS",
+     "INTERLEUKIN - 1",
+     "ORPHAN DISEASE",
+     "PEDIATRICS",
+     "RECEPTORS , INTERLEUKINS"
+    ],
+    "orgStudyId": "C05-40",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "30% improvement of JIA activity after 1 month compared to day 1 according to Giannini's core-set criteria, ie 30% improvement of at least 3 of the 6 items and no more than one item worsened by 30% or more.",
+     "Childhood health assessment questionnaire",
+     "First hour ESR)",
+     "Improvement of systemic symptoms between day 1 and month 1 as assessed by the resolution of the fever if present initially, by a 50% decrease or a normalization of the C-reactive protein and of the first hour ES",
+     "Number of active arthritis",
+     "Number of joints with limitation of motion",
+     "Parent or patient's assessment of disease activity",
+     "Physician assessment of disease activity"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Antibody response at month 1 and month 6 to Pneumo 23\u00ae immunization: immunization on day 1 against Streptococcus pneumoniae",
+     "Number, severity and type of adverse events over 12 months",
+     "Pharmacokinetic study at month 2 and month 6",
+     "Proportion of patients in whom the daily dose of corticosteroids can be reduced to less than 0.3 mg/kg (less than 10 mg in patients over 34 kg) at month 6",
+     "Proportion of patients reaching 50%, 70% and 100% improvement of JIA activity according to Giannini's core-set criteria at each visit (day 15, month 1 to 6, month 9 and month 12)",
+     "Proportion of patients with a normalization of the glycosylated ferritin / ferritin ratio (if lower than 1/4 initially) after 1, 2 and 6 months",
+     "Variation of cytokine expression by PBMC between Day 1 and Month 1 and Month 6"
+    ],
+    "minAgeYears": 2,
+    "maxAgeYears": 20,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Teatment with ANAKINRA (2 mg/kg SC daily, maximum 100 mg)",
+      "description": "Anakinra is injected subcutaneously once a day , for a dosage of 2 mg/kg per day with a maximum of 100 mg per day. The dose should be administered at approximately the same time every day. The treatment should be administered with no interruption during the whole study period."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo treatment",
+      "description": "Placebo is injected subcutaneously once a day using the same volume as the anakina treatment (dosage of 2 mg/kg per day of anakinra with a maximum of 100 mg per day). The dose should be administered at approximately the same time every day. The placebo treatment should be administered with no interruption during the whole study period."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_1POnIFaQycLUTErxLgvJqw5KLQj",
+    "nctId": "NCT00117091",
+    "registryId": "NCT00117091",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00117091",
+    "url": "https://clinicaltrials.gov/study/NCT00117091",
+    "briefTitle": "Anakinra (Kineret\u00ae) in Combination With Disease Modifying Anti-Rheumatic Drugs (DMARDS) in Subjects With Active Rheumatoid Arthritis (RA)",
+    "officialTitle": "An Open-Label Multicentre Study of Anakinra (Kineret\u00ae) in Combination With DMARDS in Subjects With Active Rheumatoid Arthritis (RA)",
+    "briefSummary": "The purpose of this study is to evaluate the percentage of subjects in Australian clinical practice continuing treatment with Anakinra (Kineret\u00ae) at the end of study week 48 in subjects with active RA. The continued use of Kineret\u00ae will be based on pre-defined response assessment criteria for subjects with active RA.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-03",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Amgen",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Amgen",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_T3ljTKCKixEMzz7B5VbPDFlmGtj",
+      "name": "Amgen (United States)",
+      "rorId": "03g03ge92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Anakinra (Kineret\u00ae)"
+    ],
+    "interventionMeshTerms": [
+     "Interleukin 1 Receptor Antagonist Protein"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "Anakinra (Kineret\u00ae)",
+     "RA",
+     "Rheumatoid Arthritis"
+    ],
+    "orgStudyId": "20020364",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "% of subjects continuing Kineret\u00ae therapy at the end of the study (I.e., responders according to pre-defined response assessment criteria.)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in Health Related Quality of Life (HRQOL) scores at the end of study weeks 12, 24, 36 and 48.",
+     "Safety of Kineret\u00ae when added to current DMARD therapy.",
+     "feasibility of simpleject device",
+     "treatment response (ACR scores, DAS 28) at the end of study weeks 12, 24, 36 and 48."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_S9vZTTfEY0IfODsxfEk3RqsoaxB",
+    "nctId": "NCT07545317",
+    "registryId": "NCT07545317",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07545317",
+    "url": "https://clinicaltrials.gov/study/NCT07545317",
+    "briefTitle": "Real-World Study of IL-23 Inhibitors in Active Crohn's Disease",
+    "officialTitle": "Efficacy and Safety of IL-23 Inhibitors in Patients With Active Crohn's Disease: A Prospective, Multicenter, Observational Study",
+    "briefSummary": "The goal of this observational study is to learn about the effectiveness and safety of IL-23 inhibitors in adults with active Crohn's disease in real-world clinical practice. The main questions it aims to answer are:\n* What proportion of participants achieve clinical remission at Week 12 after starting treatment with an IL-23 inhibitor?\n* What are the clinical, endoscopic, biomarker, imaging, and safety outcomes during induction and maintenance treatment?\nThis is not a head-to-head randomized study. Treatments are selected by treating physicians as part of routine clinical care. For a nested comparative analysis, bio-naive participants treated with IL-23 inhibitors will be compared with a concurrent prospective cohort of bio-naive participants treated with TNF inhibitors to evaluate comparative effectiveness and safety.\nParticipants will:\n* Receive treatment chosen by their treating physicians as part of routine clinical care, including IL-23 inhibitors or TNF inhibitors\n* Attend study follow-up visits during induction and maintenance, including assessments at baseline, Week 12 and Week 52\n* Undergo routine clinical evaluations, which may include symptom assessment, laboratory tests, endoscopy, and imaging, as available\n* Be monitored for adverse events and treatment changes during the study\n* Optionally provide blood, stool, and other available samples for exploratory biomarker, microbiome, metabolomic, and other multi-omics analyses related to treatment response",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2026-04-16",
+    "primaryCompletionDate": "2027-08-31",
+    "completionDate": "2028-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 665,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Sixth Affiliated Hospital, Sun Yat-sen University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sixth Affiliated Hospital, Sun Yat-sen University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_9VfTXUyWjPfJbanzXhaR2n7cgzv",
+      "name": "Sixth Affiliated Hospital of Sun Yat-sen University",
+      "rorId": "005pe1772",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "TNF inhibitors",
+     "IL-23 inhibitor"
+    ],
+    "interventionMeshTerms": [
+     "Tumor Necrosis Factor Inhibitors"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [
+     "Bio-naive",
+     "Clinical remission",
+     "Crohn's disease",
+     "Endoscopic remission",
+     "IL-23 inhibitor",
+     "Observational cohort",
+     "Real-world study",
+     "TNF inhibitor"
+    ],
+    "orgStudyId": "2026ZSLYEC-203",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical Remission Rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse Events",
+     "Bowel Ultrasound Inflammatory Improvement Rate",
+     "C-Reactive Protein Normalization Rate",
+     "Clinical Response Rate",
+     "Corticosteroid-Free Clinical Remission Rate",
+     "Corticosteroid-Free Endoscopic Remission Rate",
+     "Deep Remission Rate",
+     "Endoscopic Remission Rate",
+     "Endoscopic Response Rate",
+     "Fecal Calprotectin Normalization Rate",
+     "Mucosal Healing Rate",
+     "Serious Adverse Events",
+     "Special Safety Events",
+     "Trough Concentration of IL-23 Inhibitor"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "IL-23 Inhibitor Cohort",
+      "description": "Adults with active Crohn's disease who initiate treatment with an IL-23 inhibitor, including guselkumab or risankizumab, in routine clinical practice. This is the primary prospective cohort of the study and will be used to evaluate the effectiveness and safety of IL-23 inhibitors. A bio-naive subgroup within this cohort will be included in a nested comparative analysis with a concurrent prospective TNF inhibitor cohort."
+     },
+     {
+      "type": null,
+      "title": "TNF Inhibitor Comparative Cohort",
+      "description": "Bio-naive adults with active Crohn's disease who initiate treatment with a TNF inhibitor in routine clinical practice and are prospectively followed during the same study period. This is a concurrent prospective comparative cohort enrolled specifically for the nested comparative analysis with the bio-naive subgroup of the IL-23 inhibitor cohort."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_TrYP3BPbYlidQRqw5h7SA5IDwON",
+    "nctId": "NCT01441076",
+    "registryId": "NCT01441076",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01441076",
+    "url": "https://clinicaltrials.gov/study/NCT01441076",
+    "briefTitle": "Anakinra for Behcet s Disease",
+    "officialTitle": "A Pilot Study of Anakinra in Behcet's Disease (BD)",
+    "briefSummary": "Background:\n\\- Behcet's disease (BD) is an autoimmune disease where the immune system attacks the body. People with BD may develop oral or genital ulcers, skin problems, and eye disease. Most drugs used to treat BD suppress the immune system, but they are not always helpful and may have side effects. A new drug, anakinra, may be able to treat BD with fewer side effects. Because it has not been studied in people with BD, anakinra is considered an experimental treatment.\nObjectives:\n\\- To test whether anakinra can be a safe and effective treatment for Behcet s disease.\nEligibility:\n\\- People who have Behcet's disease with ongoing oral or genital ulcers for at least one month, or three or more flares of eye disease in the past 6 months.\nDesign:\n* Participants will be screened with a physical exam and medical history. They will also have blood and urine tests. They will be divided into two groups: those with oral or genital ulcers and those with eye disease.\n* All participants will keep a diary of symptoms for a month before starting the study drug.\n* Participants with oral or genital ulcers will receive daily injections of anakinra for 3 to 6 months. Treatment will be monitored with frequent blood draws and daily diaries. Those who improve but do not have a full response to the drug may receive a higher dose. Those who improve after 6 months may have an extra 6 months on either anakinra or placebo to study the differences in response.\n* Participants with eye disease will receive anakinra for up to 12 months. Treatment will be monitored with frequent blood draws, daily diaries, and regular eye exams.\n* All participants will have a final study visit 1 month after stopping the study drug.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-09-30",
+    "primaryCompletionDate": "2014-10-31",
+    "completionDate": "2014-11-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 6,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS)",
+    "sponsorType": "NIH",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS)",
+     "type": "NIH",
+     "organization": {
+      "amassId": "AMOC_F80XP8Hc04cehSqS9bFjVjeihZ9",
+      "name": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+      "rorId": "006zn3t30",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Autoimmune Connective Tissue Disorder",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Behcet Syndrome",
+     "Immune System Diseases",
+     "Stomatitis, Aphthous",
+     "Uveitis"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Anakinra"
+    ],
+    "interventionMeshTerms": [
+     "Interleukin 1 Receptor Antagonist Protein"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Aphthous Ulcer",
+     "Autoinflammation",
+     "BD",
+     "Behcet's Disease",
+     "IL-1",
+     "Uveitis"
+    ],
+    "orgStudyId": "110241",
+    "secondaryIds": [
+     "11-AR-0241"
+    ],
+    "primaryOutcomeMeasures": [
+     "Clinical Remission From Months 3-6"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Behcet's Disease Related Quality of Life (BDRQOL) Assessment Score",
+     "Behcet's Disease Related Quality of Life (BDRQOL) Assessment Score",
+     "Behcet's Syndrome Activity Scale (BSAS) Score",
+     "Behcet's Syndrome Activity Scale (BSAS) Score",
+     "Behcets Disease Current Activity Form (BDCAF) Score",
+     "Behcets Disease Current Activity Form (BDCAF) Score",
+     "Number of Genital Ulcers by Physician Evaluation",
+     "Number of Genital Ulcers by Physician Evaluation",
+     "Number of Oral Ulcers by Physician Evaluation",
+     "Number of Oral Ulcers by Physician Evaluation",
+     "Patient Global Score",
+     "Patient Global Score",
+     "Physician Global Score",
+     "Physician Global Score"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2017-05-12",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Anakinra",
+      "description": "Treatment with Anakinra 100mg subcutaneous daily with option to escalate dose up to 300mg subcutaneous daily"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_QjY6Dv4ixK21t3yHdphtg3GigEM",
+    "nctId": "NCT01258205",
+    "registryId": "NCT01258205",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01258205",
+    "url": "https://clinicaltrials.gov/study/NCT01258205",
+    "briefTitle": "Multiple Ascending Doses of AMG 139 in Healthy and Crohn's Disease Subjects",
+    "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Ascending Multiple-Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of AMG 139 in Healthy Subjects and Subjects With Mild to Severe Crohn's Disease, and Pharmacodynamics of AMG 139 in Healthy Subjects and Subjects With Mild to Severe Crohn's Disease",
+    "briefSummary": "The purpose of this study is to assess the safety and tolerability of AMG 139 following multiple intravenous (IV) or subcutaneous (SC) dose administration in healthy subjects and in subjects with mild to severe Crohn's disease (CD).",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-02-28",
+    "primaryCompletionDate": "2015-02-18",
+    "completionDate": "2015-02-18",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 48,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AstraZeneca",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AstraZeneca",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "AMG 139"
+    ],
+    "interventionMeshTerms": [
+     "AMG 139"
+    ],
+    "facilityCountries": [
+     "AU",
+     "US"
+    ],
+    "keywords": [
+     "AMG 139",
+     "Amgen",
+     "Crohn's Disease"
+    ],
+    "orgStudyId": "20090519",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Safety & tolerability: treatment-emergent AEs including clinically significant changes in physical examinations, safety lab tests, ECG, vital signs, or immunogenicity to AMG 139"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Characterization of the pharmacokinetic (PK) parameters (AUCtau, Cmax, tmax) for AMG 139 after multiple IV and SC dose administrations in healthy subjects and subjects with mild to severe CD"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part B",
+      "description": "One dose level of AMG 139 administered as a multiple doses IV in subjects with mild-severe Crohn's disease."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part A",
+      "description": "Three dose levels of AMG 139 administered as a multiple doses IV or SC in healthy subjects."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_OCsYaADszzsMNi9SNribJe41yWc",
+    "nctId": null,
+    "registryId": "EUCTR2018-005046-10-NL",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2018-005046-10",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2018-005046-10",
+    "briefTitle": "Anakinra as prevention of fever and mucositis in patients with a stem cell transplantation",
+    "officialTitle": "Anakinra: Efficacy of interleukin-1 pathway inhibitor anakinra for the management of fever during neutropenia and mucositis in patients with multiple myeloma receiving an autologous hematopoietic stem cell transplantation after high-dose melphalan \u2013 A randomized controlled trial - AFFECT-2",
+    "briefSummary": "Main Objective: The primary objective is to evaluate the efficacy of anakinra in patients with multiple myeloma receiving high-dose melphalan (HDM) in the preparation for an autologous hematopoietic stem cell transplantation (SCT). The primary endpoint is the reduction of the incidence of fever during neutropenia.\n\nSecondary Objective: Secondary objectives are the gathering of blood and microbiota samples for translational research.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-07-23",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 90,
+    "enrollmentType": null,
+    "sponsorName": "Radboud university medical center",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Radboud university medical center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5Qz2AqiuPZFdDVPLG2EIy9554NH",
+      "name": "Radboud University Medical Center",
+      "rorId": "05wg1m734",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Febrile neutropenia and mucositis",
+     "Mucositis",
+     "Febrile neutropenia",
+     "Cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Kineret",
+     "ANAKINRA"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "HEMSC42"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The main study endpoint will be the incidence of fever during neutropenia. This is defined as a tympanic temperature =38.5\u00b0C and an absolute neutrophil count (ANC)",
+     "Timepoint(s) of evaluation of this end point: The primary study endpoint will be evaluated at the end of the study (after study treatment of the last patient is completed)."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): - Reduction in incidence of mucositis-related fever - Maximum CRP level on day +9-10 - Daily mean CRP level - Intestinal mucositis as measured by the area-under-the-curve of reciprocal citrulline levels - Clinical mucositis as determined by the daily mouth and gut scores - Days with fever (= 38.2\u00b0 C) - Days with fever (= 38.5\u00b0 C) - Mean daily morning temperature - Area under the curve of daily morning temperature - Incidence of bloodstream infections i.e. bacteremia - Type of bloodstream infections - Incidence of persistently positive blood cultures on day +4 - Quality of life according to the EORTC QLQ-C30 - Severity of fatigue as the score measured by the validated FACIT-Fatigue scale - Tumor response evaluation (100 days and 1 year) - Short term overall survival (100 days and 1 year) - Length of hospital stay in days - Use of systemic antimicrobial agents (incidence and duration) - Use of analgesic drugs (incidence and duration) - Use of total parenteral nutrition (TPN) (incidence and duration)",
+     "Timepoint(s) of evaluation of this end point: Secondary study endpoints related to hospital admission will be evaluated at the end of the study (after study treatment of the last patient is completed, with 30 days follow-up). Secondary study endpoints related to follow-up (quality of life, severity of fatigue, short term survival and tumor response evaluation after 100 days and 1 years) will be evaluated after follow-up is available of all patients for 100 days and 1 year, respectively."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

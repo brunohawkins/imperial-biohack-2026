@@ -1,0 +1,144 @@
+{
+ "core": "genecore",
+ "query": "SNX20",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_87MElXWuhFzm9l541bBRX7TaIQr",
+    "ensemblGeneId": "ENSG00000167208",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30390",
+    "symbol": "SNX20",
+    "name": "sorting nexin 20",
+    "synonyms": [
+     "SLIC-1",
+     "SLIC1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "SNX20 interacts with the cytoplasmic domain of PSGL1 (SELPLG; MIM 600738) and cycles PSGL1 into endosomes.[supplied by OMIM, Feb 2010]",
+    "location": "16q12.1",
+    "chromosome": "16",
+    "strand": "-",
+    "entrezGeneId": "124460",
+    "hgncId": "HGNC:30390",
+    "uniprotIds": [
+     "Q7Z614"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "754",
+      "name": "Sorting nexins"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000330943.9",
+     "NM_182854.4"
+    ],
+    "omimId": [
+     "613281"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 206,
+      "expected": 192.8,
+      "oe": 1.0685,
+      "oeLower": 0.9539,
+      "oeUpper": 1.1993,
+      "constraintZ": -0.5672
+     },
+     "missense": {
+      "observed": 433,
+      "expected": 430.84,
+      "oe": 1.005,
+      "oeLower": 0.9291,
+      "oeUpper": 1.0882,
+      "constraintZ": -0.0445
+     },
+     "lossOfFunction": {
+      "observed": 21,
+      "expected": 24.539,
+      "oe": 0.8558,
+      "oeLower": 0.6069,
+      "oeUpper": 1.2324,
+      "loeuf": 1.2324,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 14121
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1244,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1293,
+     "medianGeneEffect": 0.1314,
+     "minGeneEffect": -0.2527,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_9EN7JfqfgkrM6cUYx7y2lVAQNZW",
+    "ensemblGeneId": "ENSG00000258168",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58150",
+    "symbol": "PTPRB-AS1",
+    "name": "PTPRB antisense RNA 1",
+    "synonyms": [
+     "SNX20AR"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "12q15",
+    "chromosome": "12",
+    "strand": "+",
+    "entrezGeneId": "105369828",
+    "hgncId": "HGNC:58150",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

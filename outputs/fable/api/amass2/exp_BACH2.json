@@ -1,0 +1,235 @@
+{
+ "core": "biomedcore",
+ "query": "BACH2 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_BqkJXd7pIz4RPBcoK7IkU3ujsFK",
+    "pmid": "42047686",
+    "pmcid": null,
+    "doi": "10.1084/jem.20251918",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42047686/",
+    "title": "BACH2 controls ILC3 function via PPAR\u03b3-dependent mitochondrial metabolism",
+    "abstract": "Group 3 innate lymphoid cells (ILC3s) play an essential role in maintaining intestinal barrier immunity. Dysfunction of ILC3s contributes to the pathogenesis of inflammatory bowel disease (IBD), whereas the mechanisms underlying ILC3 regulation remain incompletely understood. Here, we report that the transcription factor BTB domain and CNC homolog 2 (BACH2) represents an important regulator of intestinal ILC3s. ILC3s from IBD patients exhibited reduced BACH2 expression compared with those from healthy donors. Conditional ablation of BACH2 in ILC3s impaired their function, thereby exacerbating the severity of murine colitis. Mechanistically, BACH2 enhanced mitochondrial oxidative phosphorylation in ILC3s in a peroxisome proliferator-activated receptor \u03b3 (PPAR\u03b3)-dependent manner. PPAR\u03b3 was identified as a direct transcriptional target of BACH2 in ILC3s. Notably, pharmacological activation of PPAR\u03b3 with rosiglitazone restored ILC3 function and ameliorated colitis in BACH2-deficient mice. These observations demonstrate that the presence of BACH2-PPAR\u03b3 signaling in ILC3s protects against colitis.",
+    "authors": [
+     "Yi-Xiang Wang",
+     "Ying Wang",
+     "Gaoyu Liu",
+     "Jie Yang",
+     "H L Hu",
+     "Hailong Cao",
+     "S Y Wang",
+     "Xuanlin Liu",
+     "Jingyi Wu",
+     "Meng Yao",
+     "Xiaolei Pan",
+     "Pan Zhou",
+     "Ying Yu",
+     "Zuoqing Song",
+     "Qiang Liu",
+     "Jie Zhou"
+    ],
+    "journal": "The Journal of experimental medicine",
+    "issn": "0022-1007",
+    "volumeIssue": "223(6)",
+    "language": "eng",
+    "publicationDate": "2026-04-28",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-07-17",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "PPAR gamma",
+     "Basic-Leucine Zipper Transcription Factors",
+     "Humans",
+     "Mitochondria",
+     "Mice",
+     "Colitis",
+     "Lymphocytes",
+     "Mice, Knockout",
+     "Inflammatory Bowel Diseases",
+     "Immunity, Innate",
+     "Mice, Inbred C57BL",
+     "Rosiglitazone",
+     "Signal Transduction"
+    ],
+    "keywords": [],
+    "substances": [
+     "PPAR gamma",
+     "Basic-Leucine Zipper Transcription Factors",
+     "Bach2 protein, mouse",
+     "BACH2 protein, human",
+     "Rosiglitazone"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Ao1j1jZghh3nQNNfDo9BIBp9GJa",
+    "pmid": "41169388",
+    "pmcid": "PMC12568605",
+    "doi": "10.3389/fimmu.2025.1639622",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41169388/",
+    "title": "Bach2-deficient mice are prone to autoimmune pancreatitis but protected from high-fat diet-induced fatty liver disease",
+    "abstract": "Background: \nAutoimmune pancreatitis (AIP) is a multifactorial disease caused by both genetic and environmental factors. Previous studies have implicated Bach2, a key regulator of adaptive immunity, in the pathogenesis of this disease. However, direct experimental evidence is lacking. Here, we used C57BL/6N mice with a targeted deletion of Bach2 (Bach2 knockout mice) to study their susceptibility to AIP under homeostatic conditions and in response to two AIP triggers: a high-fat diet (HFD) and polyinosinic:polycytidylic acid (poly I:C).\nMethods: \nIn this multicenter preclinical study, Bach2 wild type and knockout mice were maintained under homeostatic conditions, challenged with a HFD for 3 months, or treated with poly I:C for 6 weeks. The pancreata were examined histopathologically. Additionally, RNA sequencing and PamGene multiplex kinase activation measurements were performed. To assess the effects of the HFD, the livers were evaluated for the presence of fatty liver disease.\nResults: \nConsistent with the results of previous studies, Bach2 knockout mice showed reduced growth and developed eosinophilic crystalline pneumonia, necessitating humane euthanasia at the age of 18 weeks. At 8 and 18 weeks of age, pancreatic infiltrates with lymphocytes typical of AIP were frequently detected in Bach2 knockout mice but not in wild type animals without additional manipulations. RNA sequencing analyses and kinase activity assays revealed the activation of processes linked to adaptive immunity in the pancreatic tissues of Bach2 knockout mice. Wild type mice treated with poly I:C showed lymphocytic infiltrates similar to those of untreated knockout mice, whereas HFD did not induce AIP. In Bach2 knockout mice, HFD and poly I:C did not further enhance the disease. As expected, HFD-fed wild type mice developed fatty liver disease. Strikingly, the livers of Bach2 knockout mice were almost free of fat and histological changes, such as hepatocyte ballooning and degeneration. The data obtained from the two project sites were highly consistent, indicating strong intersite reproducibility.\nConclusion: \nBach2-deficient C57BL/6N mice were prone to spontaneous AIP development. This could be due to disturbed immune homeostasis with dysregulated activation of adaptive immune system cells. The protective effect of Bach2 deficiency against the development of fatty liver disease warrants further investigation.",
+    "authors": [
+     "Luise Ehlers",
+     "Anika Kasprick",
+     "Ottavia Agrifoglio",
+     "Natalie Gro\u00df",
+     "Nancy Ernst",
+     "Alanis Barbosa Gulde",
+     "Colin Osterloh",
+     "Noa Linn Brauckmann",
+     "Nicole Fischer",
+     "Wendy Bergmann\u2010Ewert",
+     "Ralf J. Ludwig",
+     "Katja Bieber",
+     "Robert Jaster"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "16",
+    "language": "eng",
+    "publicationDate": "2025-10-15",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Diet, High-Fat",
+     "Mice, Knockout",
+     "Mice",
+     "Basic-Leucine Zipper Transcription Factors",
+     "Mice, Inbred C57BL",
+     "Autoimmune Pancreatitis",
+     "Disease Models, Animal",
+     "Male",
+     "Fatty Liver",
+     "Poly I-C"
+    ],
+    "keywords": [
+     "Bach2",
+     "autoimmune pancreatitis",
+     "fatty liver disease",
+     "high-fat diet",
+     "mouse model"
+    ],
+    "substances": [
+     "Basic-Leucine Zipper Transcription Factors",
+     "Bach2 protein, mouse",
+     "Poly I-C"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_2u26q6AV6NA01qaskyjpiZ1dnTG",
+    "pmid": "37148421",
+    "pmcid": null,
+    "doi": "10.1007/s10875-023-01506-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37148421/",
+    "title": "An early-onset SLE patient with a novel paternal inherited BACH2 mutation",
+    "abstract": "BACH2-related immunodeficiency and autoimmunity (BRIDA) is an inborn error of immunity, newly reported in 2017, presenting with symptoms of immunoglobulin deficiency and ongoing colitis. Studies using a mouse model have demonstrated that BACH2 deficiency predisposes individuals to systemic lupus erythematosus (SLE); however, no BACH2 deficiency has been reported in SLE patients. Here we describe a patient with BRIDA presenting with early-onset SLE, juvenile dermatomyositis, and IgA deficiency. Whole exome sequencing analysis of the patient and her parents revealed a novel heterozygous point mutation in BACH2, c.G1727T, resulting in substitution of a highly conserved arginine with leucine (R576L), which is predicted to be deleterious, in the patient and her father. Reduced BACH2 expression and deficient transcriptional repression of the BACH2 target, BLIMP1, were detected in PBMCs or lymphoblastoid cell lines of our patient. Notably, extreme reduction of memory B cells was detected in the patient's father, although he had no obvious symptoms. SLE symptoms and recurrent fever were relieved by treatment with prednisone combined with tofacitinib. Thus, we present the second report of BRIDA and demonstrate that BACH2 may be a monogenic cause of SLE.",
+    "authors": [
+     "Lina Zhou",
+     "Gan Sun",
+     "Ran Chen",
+     "Junjie Chen",
+     "Shuyu Fang",
+     "Qiling Xu",
+     "Wenjing Tang",
+     "Rongxin Dai",
+     "Zhiyong Zhang",
+     "Yunfei An",
+     "Xuemei Tang",
+     "Xiaodong Zhao"
+    ],
+    "journal": "Journal of clinical immunology",
+    "issn": "0271-9142",
+    "volumeIssue": "43(6)",
+    "language": "eng",
+    "publicationDate": "2023-05-06",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Case Reports",
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 11,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Female",
+     "Humans",
+     "Male",
+     "Autoimmunity",
+     "Germ-Line Mutation",
+     "Immunologic Deficiency Syndromes",
+     "Lupus Erythematosus, Systemic",
+     "Basic-Leucine Zipper Transcription Factors"
+    ],
+    "keywords": [
+     "BACH2 deficiency",
+     "inborn error of immunity",
+     "monogenic lupus",
+     "systemic lupus erythematosus"
+    ],
+    "substances": [
+     "BACH2 protein, human",
+     "Basic-Leucine Zipper Transcription Factors"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Onu94LPzgK5TJSVWlveES03TaNV",
+    "pmid": "35313725",
+    "pmcid": "PMC8934237",
+    "doi": "10.1155/2022/2814510",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35313725/",
+    "title": "Bach2: A Key Regulator in Th2-Related Immune Cells and Th2 Immune Response",
+    "abstract": "Th2 immune response is essential for providing protection against pathogens and orchestrating humoral immunity. However, excessive Th2 immune response leads to the pathogenesis of Th2 inflammation diseases, including asthma, allergic rhinitis, and atopic dermatitis. Emerging evidence suggest a critical role of the transcription factor Bach2 in regulating Th2 immune responses. Bach2 serves as a super enhancer and transcriptional repressor to control the differentiation and maturation of Th2-related immune cells such as B cell lineages and T cell lineages. In B cells, Bach2 is required for every stage of B cell development and can delay the class switch recombination and antibody-producing plasma cell differentiation. In T cell lineages, Bach2 suppresses the CD4+ T cell differentiation into Th2 cells, restrains Th2 cytokine production, and promotes the generation and function of regulatory T (Treg) cells to balance the immune activity. Furthermore, studies in various animal models show that Bach2 knockout animals spontaneously develop Th2 inflammation in the airway and gastrointestinal tract. Genome-wide association studies have identified various susceptibility loci of Bach2 which are linked with Th2 inflammatory diseases such as asthma and inflammatory bowel disease. Here, we discuss the critical role of Bach2 involved in the Th2 immune response and associated inflammatory diseases.",
+    "authors": [
+     "Guo Liu",
+     "Feng Liu"
+    ],
+    "journal": "Journal of immunology research",
+    "issn": "2314-7156",
+    "volumeIssue": "2022",
+    "language": "eng",
+    "publicationDate": "2022-03-12",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 39,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Basic-Leucine Zipper Transcription Factors",
+     "Genome-Wide Association Study",
+     "Lymphocyte Activation",
+     "T-Lymphocytes, Regulatory",
+     "Th2 Cells"
+    ],
+    "keywords": [],
+    "substances": [
+     "Basic-Leucine Zipper Transcription Factors"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

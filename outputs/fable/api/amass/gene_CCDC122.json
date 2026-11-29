@@ -1,0 +1,98 @@
+{
+ "core": "genecore",
+ "query": "CCDC122",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_3cBOVkT8FbvXjJ60S0j7dC6UjRt",
+    "ensemblGeneId": "ENSG00000151773",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26478",
+    "symbol": "CCDC122",
+    "name": "coiled-coil domain containing 122",
+    "synonyms": [
+     "FLJ31846"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a protein that contains a coiled-coil domain. Naturally occurring mutations in this gene are associated with leprosy. [provided by RefSeq, Apr 2017]",
+    "location": "13q14.11",
+    "chromosome": "13",
+    "strand": "-",
+    "entrezGeneId": "160857",
+    "hgncId": "HGNC:26478",
+    "uniprotIds": [
+     "Q5T0U0"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000444614.8",
+     "NM_144974.5"
+    ],
+    "omimId": [
+     "613408"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 83,
+      "expected": 95.572,
+      "oe": 0.8685,
+      "oeLower": 0.7273,
+      "oeUpper": 1.0424,
+      "constraintZ": 0.7673
+     },
+     "missense": {
+      "observed": 305,
+      "expected": 310.03,
+      "oe": 0.9838,
+      "oeLower": 0.8961,
+      "oeUpper": 1.0816,
+      "constraintZ": 0.1217
+     },
+     "lossOfFunction": {
+      "observed": 38,
+      "expected": 36.988,
+      "oe": 1.0274,
+      "oeLower": 0.7929,
+      "oeUpper": 1.3466,
+      "loeuf": 1.3466,
+      "pli": 0,
+      "loeufDecile": 8,
+      "loeufRank": 15321
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1339,
+     "medianGeneEffect": 0.133,
+     "minGeneEffect": -0.419,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,935 @@
+{
+ "core": "trialcore",
+ "query": "bc8 131i inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_HAXa52SnmxLJJHRVBfYkUM4GG2B",
+    "nctId": "NCT02139709",
+    "registryId": "NCT02139709",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02139709",
+    "url": "https://clinicaltrials.gov/study/NCT02139709",
+    "briefTitle": "Milk-derived Gangliosides for Inflammatory Bowel Disease",
+    "officialTitle": "Milk-derived Gangliosides as Novel Anti-inflammatory Therapy for Inflammatory Bowel Disease",
+    "briefSummary": "The overall objective of this study is to demonstrate how dietary ganglioside may protect the gut attenuate inflammatory signals in the intestinal mucosa.\nGangliosides are dietary fats found in milk and are important constituents of intestinal cells. Our previous studies have shown that inflamed intestinal mucosal cells have reduced ganglioside content compared to normal mucosal cells. Gangliosides are glycolipids found on the surface of the intestinal mucosa and in lipid rafts in enterocytes and lymphocytes. Gangliosides influence microbial attachment, cell division, differentiation, signaling and mucosal integrity. Preclinical studies show that provision of ganglioside in cell culture and in animal diets increase ganglioside content in mucosal cells and down regulates signals caused by pro-inflammatory stimuli. In subjects with active Crohn's disease, consumption of ganglioside remarkably improved the Crohn's Disease Activity Index. In healthy control subjects, dietary ganglioside improved intestinal permeability and decreased production of pro-inflammatory prostaglandin E2.\nIt is proposed that ganglioside degradation is elevated in the inflamed gut of IBD patients. Provision of ganglioside in the diet replaces ganglioside in the gut, consequently restoring proper structure and function to the diseased intestine and inducing disease remission. Insight into diet-based treatment would allow IBD patients to live healthy and happy lives. The main research objective is to characterize how ganglioside catabolism is associated with increased signaling from pro-inflammatory mediators and how reduction in ganglioside levels can be ameliorated by ganglioside supplementation during active inflammatory disease. This study will assess molecular mechanisms by which ganglioside alters gut permeability, inflammatory mediators and cell signaling.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-01-31",
+    "primaryCompletionDate": "2015-08-31",
+    "completionDate": "2015-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Alberta",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Alberta",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NnF131A8KhPjlWHJVRiwpWcWN1Z",
+      "name": "University of Alberta",
+      "rorId": "0160cpw27",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIETARY_SUPPLEMENT"
+    ],
+    "interventionNames": [
+     "Ganglioside",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Gangliosides"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "Pro00001371",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Percent change in intestinal permeability"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in inflammatory markers"
+    ],
+    "minAgeYears": 17,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "REB Approval expired.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ganglioside",
+      "description": "1.0 gram ZETA dairy lipid powder (Fonterra NZ)"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "1.0 gram milk fat fraction void of ganglioside"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_ChIvSOLhBnsVKoZPP5e3SfV9q71",
+    "nctId": "NCT00833170",
+    "registryId": "NCT00833170",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00833170",
+    "url": "https://clinicaltrials.gov/study/NCT00833170",
+    "briefTitle": "Pediatric Inflammatory Bowel Disease Collaborative Research Group Registry",
+    "officialTitle": "Pediatric Inflammatory Bowel Disease Collaborative Research Group Registry",
+    "briefSummary": "The purpose of the Pediatric Inflammatory Bowel Disease Collaborative Research Group Registry is to study the contemporary natural history of children \\<16 years of age newly diagnosed with inflammatory bowel disease. The project follows these children quarterly from diagnosis examining clinical, laboratory, and humanistic outcomes. Genetic and serologic monitoring is performed on the study population.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2002-01-28",
+    "primaryCompletionDate": "2014-06-01",
+    "completionDate": "2014-06-01",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1600,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Connecticut Children's Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Centocor, Inc."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Connecticut Children's Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_EnYEszLmIYNm3Cuk0hHl4fdhP2l",
+      "name": "Connecticut Children's Medical Center",
+      "rorId": "01a1jjn24",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Centocor, Inc.",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "CA"
+    ],
+    "keywords": [
+     "multiple site study",
+     "pediatric inflammatory bowel disease"
+    ],
+    "orgStudyId": "PIBDCRG1",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical activity following biologic and immunomodulatory therapy"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 0,
+    "maxAgeYears": 16,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_7okrPHGpgSKcJtcHR3gFJ2FOP2W",
+    "nctId": "NCT02255019",
+    "registryId": "NCT02255019",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02255019",
+    "url": "https://clinicaltrials.gov/study/NCT02255019",
+    "briefTitle": "MRI in Patients With Inflammatory Bowel Disease",
+    "officialTitle": "MRI in Patients With Inflammatory Bowel Disease",
+    "briefSummary": "The aim of this study is to find an optimal magnetic resonance imaging (MRI) method to examine patients with inflammatory bowel disease (IBD). Patients should furthermore avoid being exposed to unnecessary X-rays and invasive examination.\nIt is the investigators expectation that this study will benefit to future patients, as they will be offered MRI as the first choice. Hereby, the patients avoid the risks and discomfort associated with x-ray examinations. The aim is that patients with IBD achieve better and earlier treatment and if this is achieved it both benefits patient and public health. An earlier treatment leads to fewer hospitalizations and thereby saving the community money.\nThe investigators hope is that the investigators study will show that MRI is one of the best tool to examine patients with IBD and that this in future leads MRI to be the first choice in contrary to all examinations with x-ray exposer, unless there is any contraindication to MRI.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-05-31",
+    "primaryCompletionDate": "2013-06-30",
+    "completionDate": "2013-06-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 125,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Copenhagen University Hospital at Herlev",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Copenhagen University Hospital at Herlev",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5emJfoxE55fb3kejmCjpauZxtxV",
+      "name": "Herlev Hospital",
+      "rorId": "00wys9y90",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DK"
+    ],
+    "keywords": [],
+    "orgStudyId": "H-2-2010-149",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Inflammation changes in gastrointestinal tract in MRI.",
+     "evaluate MRI using faecal calprotectin (fC) as a reference standard."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "IBD, CD, UC",
+      "description": "All patients should either have a known IBD diagnose or suspect of having IBD."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_D3wKgRd0qzfbL1hju2dY2TKEDRF",
+    "nctId": "NCT03833310",
+    "registryId": "NCT03833310",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03833310",
+    "url": "https://clinicaltrials.gov/study/NCT03833310",
+    "briefTitle": "Novel Biomarkers in Inflammatory Bowel Disease",
+    "officialTitle": "Novel Biomarkers in Diagnosis of Inflammatory Bowel Disease",
+    "briefSummary": "The inflammatory bowel diseases represent a heterogeneous group of chronic , relapsing- inflammatory disorders of the gastrointestinal tract. Crohn's disease and ulcerative colitis are the two major clinical forms. Considerable effort has been devoted to the development of an accurate ,noninvasive biomarkers that have increased diagnostic sensitivity and specificity .\nOsteoprotegerin is a member of the Tumor Necrosis Factor Receptor superfamily of proteins. I is of particular importance in bone metabolism, inflammation , tumorigenesis, and other processes where cell differentiation, survival, and death are controlled.\nSoluble Receptor activator of nuclear factor kappa-\u0392 ligand is known as a type II membrane protein and as a member of tumor necrosis factor superfamily . Soluble Receptor activator of nuclear factor kappa-\u0392 ligand has been identified to affect the immune system and a binding partner of ( Osteoprotegerin ), and controls cell proliferation.\nNF-\u03baB is a transcription factor that activates inhibitor of kappa B kinase in the cytosol upon being stimulated by inflammatory stimuli with subsequent signaling pathways via canonical or non-canonical lead to migration of NF-\u03baB toward the nucleus and hence initiates the targeting gene such as pro-inflammatory cells.\nTFF3 is predominantly expressed in the goblet cells of the small intestine and colon . Trefoil factor 3 has a key role in mucosal defense and restitution in the gastrointestinal mucosa. It has an anti-apoptotic effect on intestinal epithelial cells. Moreover, it contributes to the stabilization and maintenance of the intestinal epithelial barrier function by simulating the recovery of tight junction proteins .",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-11-01",
+    "primaryCompletionDate": "2021-01-01",
+    "completionDate": "2021-04-15",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 70,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assiut University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assiut University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WGLoP564xRmAVOZwdBZkTPbeakL",
+      "name": "Assiut University",
+      "rorId": "01jaj8n65",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIAGNOSTIC_TEST"
+    ],
+    "interventionNames": [
+     "Osteoprotegerin, sRANKL, NfKB and TFF3 markers in serum in inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "EG"
+    ],
+    "keywords": [],
+    "orgStudyId": "vosrd",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "level of Osteoprotegerin, sRANKL, NF kappaB and TFF3 in newly diagnosed patients with inflammatory bowel disease"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_7D7eD9EdYyeZUjkXcvzWFXZSmrr",
+    "nctId": null,
+    "registryId": "ChiCTR-OOC-16009653",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=16496",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=16496",
+    "briefTitle": "Precise diagnosis and treatment of pediatric inflammatory bowel disease",
+    "officialTitle": "Precise diagnosis and treatment of pediatric inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-01-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 105,
+    "enrollmentType": null,
+    "sponsorName": "Children's Hospital of Shanghai",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Children's Hospital of Shanghai",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_4tu1GWro1ATPDvUu47uYvDm1BkF",
+      "name": "Shanghai Children's Hospital",
+      "rorId": "05pea1m70",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "pediatric inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Diagnosis group:Medical history, physical examination, laboratory examination, imaging, endoscopy, histology and cytology, intestinal flora analysis and genetic analysis",
+     "Treatment group:According to the diagnosis and clinical classification, the range of lesions, the severity of the disease, the intestinal flora imbalance status and the pathogenesis of the disease (genetic susceptibility) to develop personalized IBD reasonable treatment options for accurate treatment. Children with mild IBD using 5-aminos"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "PUCAI",
+     "PCDAI"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 0,
+    "maxAgeYears": 18,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JlNUhBcA86Xcojdc58I11kj6p82",
+    "nctId": "NCT04507932",
+    "registryId": "NCT04507932",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04507932",
+    "url": "https://clinicaltrials.gov/study/NCT04507932",
+    "briefTitle": "Characterizing Inflammatory Bowel Disease With 68Ga-FAPI PET/CT",
+    "officialTitle": "Characterizing Inflammatory Bowel Disease With 68Ga-FAPI PET/CT",
+    "briefSummary": "68Ga-FAPI has been developed as a tumor-targeting agent as fibroblast activation protein is overexpressed in cancer-associated fibroblasts and some inflammation,such as inflammatory bowel disease. And it might be more sensitive than FDG in detecting a certain type of inflammations according to our preliminary research. Thus this prospective study is going to investigate whether 68Ga-FAPI PET/CT may be superior for diagnosis, therapy response assessment and follow-up of inflammatory bowel disease than 18F-FDG PET/CT.",
+    "acronym": null,
+    "phase": "EARLY_PHASE1",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-08-01",
+    "primaryCompletionDate": "2022-01-01",
+    "completionDate": "2022-12-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Peking Union Medical College Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Peking Union Medical College Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8nbXN4YFo3DZEjNGmN3m9ILL1AK",
+      "name": "Peking Union Medical College Hospital",
+      "rorId": "04jztag35",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "68Ga-FAPI"
+    ],
+    "interventionMeshTerms": [
+     "68Ga-FAPI"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "PekingUMCHFAPIIBD",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Diagnostic value"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Disease burden assessement",
+     "FAPI expression and SUV",
+     "Metabolic parameters",
+     "therapy response"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "DIAGNOSTIC",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "68Ga-FAPI, PET/CT",
+      "description": "Inject 68Ga-FAPI and then perform PET/CT scan."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_OI7FTcEQdvhNqKnjlKnI0LZFJ1P",
+    "nctId": "NCT03241992",
+    "registryId": "NCT03241992",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03241992",
+    "url": "https://clinicaltrials.gov/study/NCT03241992",
+    "briefTitle": "MyChart in Patients With Inflammatory Bowel Disease.",
+    "officialTitle": "Utility of MyChart for Improving Quality of Life and Patient Satisfaction in Patients With Inflammatory Bowel Disease.",
+    "briefSummary": "This study will be the first to assess the use of an electronic health records patient portal for patients with Inflammatory Bowel Disease. Patients with Inflammatory Bowel Disease (IBD), have reduced quality of life, high rates of depression and anxiety, do not receive routine preventative health maintenance (such as vaccines) at the same rate as the general public, and have low adherence to medications. The investigators are seeking to understand whether an electronic health record patient portal (EPIC's MyChart), can be utilized to improve quality of life in this patient population.",
+    "acronym": "MyIBD",
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-11-15",
+    "primaryCompletionDate": "2019-01-20",
+    "completionDate": "2019-01-20",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 128,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Boston Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Boston Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_fVsacwQbh4iZdaBqWMnpoiFczT",
+      "name": "Boston Medical Center",
+      "rorId": "010b9wj87",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "BEHAVIORAL"
+    ],
+    "interventionNames": [
+     "MyChart Disease Specific"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Electronic Health Record",
+     "IBD",
+     "Inflammatory Bowel Disease",
+     "Patient Portal",
+     "Quality of Life"
+    ],
+    "orgStudyId": "H-35695",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Quality of life based on the SIBDQ"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Influenza vaccine uptake",
+     "Pneumococcal pneumonia (PCV13, PPSV23) vaccine uptake",
+     "Satisfaction with MyChart",
+     "Time to Referral for Behavioral Health"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MyChart Intervention",
+      "description": "Subjects in the control arm will be enrolled in MyChart during the consent process and receive MyChart Disease Specific targeted IBD information and reminders as well as mood questionnaires. At week 2 subjects will receive reminders to get vaccinated with another reminder sent at 3 months. At month 1, subjects will receive the Promis Adult Short Form questionnaires for depression and anxiety through MyChart. If a subject is identified as having mild, moderate or a severe mood disorder a message will be sent to their gastroenterologist with a recommendation to discuss the results with the patient and to consider a referral to mental health services. Subjects will also receive educational information about IBD every 6 weeks along with reminders to take their medications."
+     },
+     {
+      "type": "NO_INTERVENTION",
+      "title": "Usual Care",
+      "description": "Subjects in the control arm will be enrolled in MyChart during the consent process if they are not previously enrolled. Enrollment in MyChart will provide them with access to their medical record and the ability to send or receive messages with their gastroenterologist or any other providers they see at our institution. For patients with IBD it is standard practice to discuss medication adherence, vaccinations, and their mood at each appointment. Subjects will receive generic, non-IBD related messages through MyChart."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Cy8NZF0ij5s3iG1ftbRvlPmTSEp",
+    "nctId": "NCT03162549",
+    "registryId": "NCT03162549",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03162549",
+    "url": "https://clinicaltrials.gov/study/NCT03162549",
+    "briefTitle": "CorEvitas Inflammatory Bowel Disease (IBD) Registry",
+    "officialTitle": "CorEvitas Inflammatory Bowel Disease (IBD) Registry",
+    "briefSummary": "This prospective, non-interventional research registry is designed to study the comparative effectiveness and comparative safety of approved treatments for IBD in a cohort of patients cared for by gastroenterologists across North America. Secondary objectives include analyzing the epidemiology and natural history of the disease, its comorbidities, and current treatment practices.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-03-27",
+    "primaryCompletionDate": "2100-12-31",
+    "completionDate": "2100-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2287,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "CorEvitas",
+    "sponsorType": "NETWORK",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "CorEvitas",
+     "type": "NETWORK",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "CorEvitas-IBD-600",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "IBD epidemiology, presentation, natural history, management, and outcomes"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Disease burden: Disease Location and Behavior",
+     "Disease burden: Fistula History",
+     "Disease burden: Harvey-Bradshaw Index",
+     "Patient reported: PROMIS",
+     "Patient reported: Patient reported: Work productivity and Activity Impairment (WPAI)",
+     "Percentage of patients with history of comorbidities",
+     "Physician reported: IBD related extraintestinal manifestations",
+     "Physician reported: Mayo Severity Index",
+     "Physician reported: Pouchitis",
+     "Physician reported: Simple Clinical Colitis Activity Index (SCCAI)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Inflammatory Bowel Disease",
+      "description": "Pts presenting to enrolling sites across the US are invited to enroll if eligible"
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

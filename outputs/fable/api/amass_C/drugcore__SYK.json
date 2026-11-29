@@ -1,0 +1,407 @@
+{
+ "core": "drugcore",
+ "query": "SYK",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_OL6xg5vnp2f3ndnB5wugvW7jLiL",
+    "chemblId": "CHEMBL5095034",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5095034",
+    "name": "SOVLEPLENIB",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 15 investigational indications.",
+    "synonyms": [
+     "HMPL 523",
+     "HMPL-523",
+     "HMPL523",
+     "Hmpl 523",
+     "Hmpl-523",
+     "Sovleplenib"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "BRCHZKBUGSKTND-FQEVSTJZSA-N",
+    "canonicalSmiles": "CS(=O)(=O)N1CCC(c2ccc(-c3ncc4nccnc4c3NC[C@@H]3CNCCO3)cc2)CC1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_LbjvaGnHvsYE8NZNqWXuJWq93b",
+    "chemblId": "CHEMBL3979920",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3979920",
+    "name": "MIVAVOTINIB",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 10 investigational indications.",
+    "synonyms": [
+     "CB-659",
+     "Mivavotinib",
+     "TAK-659 FREE BASE",
+     "TAK-659F"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "MJHOMTRKVMKCNE-NWDGAFQWSA-N",
+    "canonicalSmiles": "Cn1cc(-c2nc(N[C@@H]3CCCC[C@@H]3N)c(F)c3c2C(=O)NC3)cn1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_VVksIEvh7sO4B7oefh6cLfztKeM",
+    "chemblId": "CHEMBL4594253",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594253",
+    "name": "MIVAVOTINIB CITRATE",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 10 investigational indications.",
+    "synonyms": [
+     "Mivavotinib citrate",
+     "TAK-659",
+     "Tak 659",
+     "Tak-659"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "ZVPYVZMKBQYKQG-ZVWHLABXSA-N",
+    "canonicalSmiles": "Cn1cc(-c2nc(N[C@@H]3CCCC[C@@H]3N)c(F)c3c2C(=O)NC3)cn1.O=C(O)CC(O)(CC(=O)O)C(=O)O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_9QeC3zESw3NvZKgUAa8tfao0Bh6",
+    "chemblId": "CHEMBL3545138",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545138",
+    "name": "PRT-2607",
+    "description": "Unknown drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "BIIB-057",
+     "P505-15",
+     "PRT-062607",
+     "Prt-2607"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_VBiqd8YP66UCbBedTekhlAgc8PT",
+    "chemblId": "CHEMBL475251",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL475251",
+    "name": "R-406",
+    "description": "Small molecule drug with a maximum clinical stage of Unknown.",
+    "synonyms": [
+     "R-406",
+     "R940406",
+     "Tamatinib"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "UNKNOWN",
+    "inchiKey": "NHHQJBCNYHBUSI-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1cc(Nc2ncc(F)c(Nc3ccc4c(n3)NC(=O)C(C)(C)O4)n2)cc(OC)c1OC",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_2i4BzVIAH2nOr0gLm687GFr4u0M",
+    "chemblId": "CHEMBL515271",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL515271",
+    "name": "R-112",
+    "description": "Small molecule drug with a maximum clinical stage of Ind, with 1 investigational indication.",
+    "synonyms": [
+     "R-112",
+     "R-921218",
+     "R112"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "IND",
+    "inchiKey": "TVKGTSHBQZEFEE-UHFFFAOYSA-N",
+    "canonicalSmiles": "Oc1cccc(Nc2ncc(F)c(Nc3cccc(O)c3)n2)c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_KMFysEjuXimmJYG4UNKkt8vQNPa",
+    "chemblId": "CHEMBL2170582",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2170582",
+    "name": "R-343",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "R-343",
+     "R-940343",
+     "R343",
+     "R940343"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "MOXXQFNQDDSJHT-UHFFFAOYSA-N",
+    "canonicalSmiles": "CNC(=O)COc1cccc(Nc2ncc(F)c(Nc3ccc4c(c3)NC(=O)C(F)(F)O4)n2)c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_SnG9TjLGzEW2tr67ybSTGHR3mVi",
+    "chemblId": "CHEMBL2103830",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103830",
+    "name": "FOSTAMATINIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for hemorrhage and thrombocytopenia and 26 investigational indications.",
+    "synonyms": [
+     "Fostamatinib",
+     "R-788",
+     "R-788 FREE ACID",
+     "R-935788",
+     "R-935788 FREE ACID",
+     "R788 FREE ACID",
+     "R935788 FREE ACID",
+     "r406",
+     "r788"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "GKDRMWXFWHEQQT-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1cc(Nc2ncc(F)c(Nc3ccc4c(n3)N(COP(=O)(O)O)C(=O)C(C)(C)O4)n2)cc(OC)c1OC",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_T090XfGvWVZQGtjty83bHz75y5s",
+    "chemblId": "CHEMBL3989516",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989516",
+    "name": "FOSTAMATINIB DISODIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 3 approved and 13 investigational indications.",
+    "synonyms": [
+     "Fostamatinib disodium",
+     "Fostamatinib disodium hexahydrate",
+     "Fostamatinib disodium salt hexahydrate",
+     "Fostamatinib sodium hydrate",
+     "R-788 SODIUM",
+     "R-788 SODIUM HYDRATE",
+     "R-935788 SODIUM",
+     "R-935788 SODIUM HYDRATE",
+     "R788 SODIUM",
+     "R788 SODIUM HYDRATE",
+     "R935788 SODIUM",
+     "R935788 SODIUM HYDRATE",
+     "fosd",
+     "r788",
+     "r935788"
+    ],
+    "tradeNames": [
+     "Tavalisse",
+     "Tavlesse"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "ZQGJCHHKJNSPMS-UHFFFAOYSA-L",
+    "canonicalSmiles": "COc1cc(Nc2ncc(F)c(Nc3ccc4c(n3)N(COP(=O)([O-])[O-])C(=O)C(C)(C)O4)n2)cc(OC)c1OC.O.O.O.O.O.O.[Na+].[Na+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_OanEYkpOTp03DqI8djzCx9TtBzC",
+    "chemblId": "CHEMBL3986824",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3986824",
+    "name": "LANRAPLENIB",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 7 investigational indications.",
+    "synonyms": [
+     "GS-SYK",
+     "Lanraplenib",
+     "gs-9876",
+     "lanra"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "XCIGZBVOUQVIPI-UHFFFAOYSA-N",
+    "canonicalSmiles": "Nc1cncc(-c2cn3ccnc3c(Nc3ccc(N4CCN(C5COC5)CC4)cc3)n2)n1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase SYK inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165025",
+        "symbol": "SYK",
+        "name": "spleen associated tyrosine kinase",
+        "synonyms": [
+         "IMD82",
+         "p72-Syk"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

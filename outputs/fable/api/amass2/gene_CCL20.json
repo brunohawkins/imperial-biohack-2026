@@ -1,0 +1,119 @@
+{
+ "core": "genecore",
+ "query": "CCL20",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_8xkTOZ8hOhphFKkF8fVbYozKYGY",
+    "ensemblGeneId": "ENSG00000115009",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10619",
+    "symbol": "CCL20",
+    "name": "C-C motif chemokine ligand 20",
+    "synonyms": [
+     "LARC",
+     "MIP-3a",
+     "exodus-1",
+     "ST38",
+     "CKb4",
+     "SCYA20",
+     "MIP-3-alpha",
+     "MIP3A",
+     "Exodus"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This antimicrobial gene belongs to the subfamily of small cytokine CC genes. Cytokines are a family of secreted proteins involved in immunoregulatory and inflammatory processes. The CC cytokines are proteins characterized by two adjacent cysteines. The protein encoded by this gene displays chemotactic activity for lymphocytes and can repress proliferation of myeloid progenitors. Two transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Sep 2014]",
+    "location": "2q36.3",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "6364",
+    "hgncId": "HGNC:10619",
+    "uniprotIds": [
+     "P78556"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "483",
+      "name": "Chemokine ligands"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000358813.5",
+     "NM_004591.3"
+    ],
+    "omimId": [
+     "601960"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:10619",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 40,
+      "expected": 39.366,
+      "oe": 1.0161,
+      "oeLower": 0.7891,
+      "oeUpper": 1.3227,
+      "constraintZ": -0.0602
+     },
+     "missense": {
+      "observed": 107,
+      "expected": 117.9,
+      "oe": 0.9075,
+      "oeLower": 0.776,
+      "oeUpper": 1.0656,
+      "constraintZ": 0.4283
+     },
+     "lossOfFunction": {
+      "observed": 8,
+      "expected": 10.751,
+      "oe": 0.7441,
+      "oeLower": 0.4367,
+      "oeUpper": 1.3426,
+      "loeuf": 1.3426,
+      "pli": 0.0051,
+      "loeufDecile": 8,
+      "loeufRank": 15276
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1252,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1616,
+     "medianGeneEffect": 0.1594,
+     "minGeneEffect": -0.1857,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

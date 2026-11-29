@@ -1,0 +1,309 @@
+{
+ "core": "genecore",
+ "query": "CCL2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_I71x7sav0ll0LBj8yI6ijZS3H7e",
+    "ensemblGeneId": "ENSG00000108691",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10618",
+    "symbol": "CCL2",
+    "name": "C-C motif chemokine ligand 2",
+    "synonyms": [
+     "MCP1",
+     "MCP-1",
+     "MCAF",
+     "SMC-CF",
+     "GDCF-2",
+     "HC11",
+     "MGC9434",
+     "SCYA2",
+     "HSMCR30"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene is one of several cytokine genes clustered on the q-arm of chromosome 17. Chemokines are a superfamily of secreted proteins involved in immunoregulatory and inflammatory processes. The superfamily is divided into four subfamilies based on the arrangement of N-terminal cysteine residues of the mature peptide. This chemokine is a member of the CC subfamily which is characterized by two adjacent cysteine residues. This cytokine displays chemotactic activity for monocytes and basophils but not for neutrophils or eosinophils. It has been implicated in the pathogenesis of diseases characterized by monocytic infiltrates, like psoriasis, rheumatoid arthritis and atherosclerosis. It binds to chemokine receptors CCR2 and CCR4. Elevated expression of the encoded protein is associated with severe acute respiratory syndrome coronavirus 2 (SARS&#8208;CoV&#8208;2) infection. [provided by RefSeq, Aug 2020]",
+    "location": "17q12",
+    "chromosome": "17",
+    "strand": "+",
+    "entrezGeneId": "6347",
+    "hgncId": "HGNC:10618",
+    "uniprotIds": [
+     "P13500"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "483",
+      "name": "Chemokine ligands"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000225831.4",
+     "NM_002982.4"
+    ],
+    "omimId": [
+     "158105"
+    ],
+    "orphanet": "470046",
+    "iuphar": "HGNC:10618",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of gene expression",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "keratinocytes and foreskin fibroblasts",
+       "umbilical vein endothelium and peripheral blood mononuclear cells",
+       "coronary artery smooth muscle cells",
+       "umbilical vein endothelium"
+      ],
+      "sources": [
+       {
+        "name": "BSK_3C_MCP1_down",
+        "type": "cell-based"
+       },
+       {
+        "name": "BSK_4H_MCP1_down",
+        "type": "cell-based"
+       },
+       {
+        "name": "BSK_CASM3C_MCP1_down",
+        "type": "cell-based"
+       },
+       {
+        "name": "BSK_KF3CT_MCP1_down",
+        "type": "cell-based"
+       },
+       {
+        "name": "BSK_LPS_MCP1_down",
+        "type": "cell-based"
+       },
+       {
+        "name": "BSK_SAg_MCP1_down",
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 43,
+      "expected": 45.196,
+      "oe": 0.9514,
+      "oeLower": 0.7454,
+      "oeUpper": 1.2269,
+      "constraintZ": 0.1949
+     },
+     "missense": {
+      "observed": 89,
+      "expected": 119.3,
+      "oe": 0.746,
+      "oeLower": 0.6285,
+      "oeUpper": 0.8898,
+      "constraintZ": 1.1833
+     },
+     "lossOfFunction": {
+      "observed": 2,
+      "expected": 6.6709,
+      "oe": 0.2998,
+      "oeLower": 0.1226,
+      "oeUpper": 0.9438,
+      "loeuf": 0.9438,
+      "pli": 0.5368,
+      "loeufDecile": 5,
+      "loeufRank": 9638
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0982,
+     "medianGeneEffect": 0.095,
+     "minGeneEffect": -0.383,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_EdJeCkqEOeorl3bKRT9BRiv9IOO",
+    "ensemblGeneId": "ENSG00000163874",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26259",
+    "symbol": "ZC3H12A",
+    "name": "zinc finger CCCH-type containing 12A",
+    "synonyms": [
+     "FLJ23231",
+     "MCPIP1",
+     "Regnase-1",
+     "MCP-induced protein 1",
+     "MCPIP-1",
+     "Reg1",
+     "MCPIP",
+     "dJ423B22.1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "ZC3H12A is an MCP1 (CCL2; MIM 158105)-induced protein that acts as a transcriptional activator and causes cell death of cardiomyocytes, possibly via induction of genes associated with apoptosis.[supplied by OMIM, Mar 2008]",
+    "location": "1p34.3",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "80149",
+    "hgncId": "HGNC:26259",
+    "uniprotIds": [
+     "Q5D1E8"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "73",
+      "name": "Zinc fingers CCCH-type"
+     },
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000373087.7",
+     "NM_025079.3"
+    ],
+    "omimId": [
+     "610562"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 323,
+      "expected": 338.09,
+      "oe": 0.9554,
+      "oeLower": 0.8725,
+      "oeUpper": 1.0475,
+      "constraintZ": 0.4896
+     },
+     "missense": {
+      "observed": 617,
+      "expected": 799.04,
+      "oe": 0.7722,
+      "oeLower": 0.723,
+      "oeUpper": 0.8253,
+      "constraintZ": 2.7466
+     },
+     "lossOfFunction": {
+      "observed": 9,
+      "expected": 29.867,
+      "oe": 0.3013,
+      "oeLower": 0.1816,
+      "oeUpper": 0.5258,
+      "loeuf": 0.5258,
+      "pli": 0.9611,
+      "loeufDecile": 1,
+      "loeufRank": 3644
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 4,
+     "meanGeneEffect": -0.0053,
+     "medianGeneEffect": -0.0058,
+     "minGeneEffect": -0.6541,
+     "topDependencies": [
+      {
+       "cellLineName": "HuNS1",
+       "depmapId": "ACH-000829",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6541,
+       "expression": 3.6806
+      },
+      {
+       "cellLineName": "RMG-I",
+       "depmapId": "ACH-000719",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.6202,
+       "expression": 1.9115
+      },
+      {
+       "cellLineName": "HCA-1",
+       "depmapId": "ACH-001513",
+       "tissue": "uterine cervix",
+       "disease": "Cervical Adenocarcinoma",
+       "geneEffect": -0.5088,
+       "expression": 2.5504
+      },
+      {
+       "cellLineName": "HuO9",
+       "depmapId": "ACH-001526",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.5008,
+       "expression": 1.7892
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

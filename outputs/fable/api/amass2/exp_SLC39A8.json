@@ -1,0 +1,251 @@
+{
+ "core": "biomedcore",
+ "query": "SLC39A8 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_KRTRUVZogQE8tzXW6dNEmhdVqJT",
+    "pmid": "38839750",
+    "pmcid": "PMC11153611",
+    "doi": "10.1038/s41467-024-49049-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38839750/",
+    "title": "The manganese transporter SLC39A8 links alkaline ceramidase 1 to inflammatory bowel disease",
+    "abstract": "The metal ion transporter SLC39A8 is associated with physiological traits and diseases, including blood manganese (Mn) levels and inflammatory bowel diseases (IBD). The mechanisms by which SLC39A8 controls Mn homeostasis and epithelial integrity remain elusive. Here, we generate Slc39a8 intestinal epithelial cell-specific-knockout (Slc39a8-IEC KO) mice, which display markedly decreased Mn levels in blood and most organs. Radiotracer studies reveal impaired intestinal absorption of dietary Mn in Slc39a8-IEC KO mice. SLC39A8 is localized to the apical membrane and mediates 54Mn uptake in intestinal organoid monolayer cultures. Unbiased transcriptomic analysis identifies alkaline ceramidase 1 (ACER1), a key enzyme in sphingolipid metabolism, as a potential therapeutic target for SLC39A8-associated IBDs. Importantly, treatment with an ACER1 inhibitor attenuates colitis in Slc39a8-IEC KO mice by remedying barrier dysfunction. Our results highlight the essential roles of SLC39A8 in intestinal Mn absorption and epithelial integrity and offer a therapeutic target for IBD associated with impaired Mn homeostasis.",
+    "authors": [
+     "Eun\u2010Kyung Choi",
+     "Thekkelnaycke M. Rajendiran",
+     "Tanu Soni",
+     "Jin-Ho Park",
+     "Luisa Aring",
+     "Chithra K. Muraleedharan",
+     "Vicky Garc\u00eda\u2010Hern\u00e1ndez",
+     "Nobuhiko Kamada",
+     "Linda C. Samuelson",
+     "Asma Nusrat",
+     "Shigeki Iwase",
+     "Young Ah Seo"
+    ],
+    "journal": "Nature communications",
+    "issn": "2041-1723",
+    "volumeIssue": "15(1)",
+    "language": "eng",
+    "publicationDate": "2024-06-05",
+    "lastUpdateDate": "2026-10-24",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 37,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Mice, Knockout",
+     "Cation Transport Proteins",
+     "Inflammatory Bowel Diseases",
+     "Manganese",
+     "Mice",
+     "Intestinal Mucosa",
+     "Alkaline Ceramidase",
+     "Humans",
+     "Mice, Inbred C57BL",
+     "Homeostasis",
+     "Male",
+     "Colitis",
+     "Intestinal Absorption",
+     "Epithelial Cells"
+    ],
+    "keywords": [],
+    "substances": [
+     "Cation Transport Proteins",
+     "Manganese",
+     "Alkaline Ceramidase",
+     "Slc39a8 protein, mouse"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_NwG3fVyBPzV7nB3jzDD5QBE75iT",
+    "pmid": "31521203",
+    "pmcid": "PMC6744627",
+    "doi": "10.1186/s40246-019-0233-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31521203/",
+    "title": "SLC39A8 gene encoding a metal ion transporter: discovery and bench to bedside",
+    "abstract": "SLC39A8 is an evolutionarily highly conserved gene that encodes the ZIP8 metal cation transporter in all vertebrates. SLC39A8 is ubiquitously expressed, including pluripotent embryonic stem cells; SLC39A8 expression occurs in every cell type examined. Uptake of ZIP8-mediated Mn2+, Zn2+, Fe2+, Se4+, and Co2+ represents endogenous functions-moving these cations into the cell. By way of mouse genetic differences, the phenotype of \"subcutaneous cadmium-induced testicular necrosis\" was assigned to the Cdm locus in the 1970s. This led to identification of the mouse Slc39a8 gene, its most closely related Slc39a14 gene, and creation of Slc39a8-overexpressing, Slc39a8(neo/neo) knockdown, and cell type-specific conditional knockout mouse lines; the Slc39a8(-/-) global knockout mouse is early-embryolethal. Slc39a8(neo/neo) hypomorphs die between gestational day 16.5 and postnatal day 1-exhibiting severe anemia, dysregulated hematopoiesis, hypoplastic spleen, dysorganogenesis, stunted growth, and hypomorphic limbs. Not surprisingly, genome-wide association studies subsequently revealed human SLC39A8-deficiency variants exhibiting striking pleiotropy-defects correlated with clinical disorders in virtually every organ, tissue, and cell-type: numerous developmental and congenital disorders, the immune system, cardiovascular system, kidney, lung, liver, coagulation system, central nervous system, musculoskeletal system, eye, and gastrointestinal tract. Traits with which SLC39A8-deficiency variants are currently associated include Mn2+-deficient hypoglycosylation; numerous birth defects; Leigh syndrome-like mitochondrial redox deficiency; decreased serum high-density lipoprotein-cholesterol levels; increased body mass index; greater risk of coronary artery disease, hypotension, cardiovascular death, allergy, ischemic stroke, schizophrenia, Parkinson disease, inflammatory bowel disease, Crohn disease, myopia, and adolescent idiopathic scoliosis; systemic lupus erythematosus with primary Sjo\u0308gren syndrome; decreased height; and inadvertent participation in the inflammatory progression of osteoarthritis.",
+    "authors": [
+     "Daniel W. Nebert",
+     "Zijuan Liu"
+    ],
+    "journal": "Human genomics",
+    "issn": "1473-9542",
+    "volumeIssue": "13(Suppl 1)",
+    "language": "eng",
+    "publicationDate": "2019-09-14",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 137,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Cation Transport Proteins",
+     "Evolution, Molecular",
+     "Glycosylation",
+     "Humans",
+     "Ions",
+     "Metals",
+     "Organ Specificity",
+     "Translational Research, Biomedical"
+    ],
+    "keywords": [
+     "Cardiovascular disease",
+     "Crohn disease",
+     "Genome-wide association studies",
+     "Iron uptake",
+     "Leigh syndrome-like mitochondrial redox deficiency",
+     "Manganese uptake",
+     "Parkinson disease",
+     "Pleiotropy",
+     "SLC39A8 gene",
+     "Schizophrenia",
+     "Selenium uptake",
+     "Type II congenital disorder of glycosylation",
+     "ZIP8 transporter",
+     "Zinc uptake"
+    ],
+    "substances": [
+     "Cation Transport Proteins",
+     "Ions",
+     "Metals"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_AlqRPMJToSRK2f51cZ5cw06l1Bf",
+    "pmid": "33139556",
+    "pmcid": "PMC7682327",
+    "doi": "10.1073/pnas.2014742117",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33139556/",
+    "title": "A missense variant in SLC39A8 confers risk for Crohn's disease by disrupting manganese homeostasis and intestinal barrier integrity",
+    "abstract": "Common genetic variants interact with environmental factors to impact risk of heritable diseases. A notable example of this is a single-nucleotide variant in the Solute Carrier Family 39 Member 8 (SLC39A8) gene encoding the missense variant A391T, which is associated with a variety of traits ranging from Parkinson's disease and neuropsychiatric disease to cardiovascular and metabolic diseases and Crohn's disease. The remarkable extent of pleiotropy exhibited by SLC39A8 A391T raises key questions regarding how a single coding variant can contribute to this diversity of clinical outcomes and what is the mechanistic basis for this pleiotropy. Here, we generate a murine model for the Slc39a8 A391T allele and demonstrate that these mice exhibit Mn deficiency in the colon associated with impaired intestinal barrier function and epithelial glycocalyx disruption. Consequently, Slc39a8 A391T mice exhibit increased sensitivity to epithelial injury and pathological inflammation in the colon. Taken together, our results link a genetic variant with a dietary trace element to shed light on a tissue-specific mechanism of disease risk based on impaired intestinal barrier integrity.",
+    "authors": [
+     "Toru Nakata",
+     "Elizabeth A. Creasey",
+     "Motohiko Kadoki",
+     "Helen Lin",
+     "Martin K. Selig",
+     "Junmei Yao",
+     "Ariel Lefkovith",
+     "Mark J. Daly",
+     "Daniel B. Graham",
+     "Ramnik J. Xavier"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issn": "0027-8424",
+    "volumeIssue": "117(46)",
+    "language": "eng",
+    "publicationDate": "2020-11-02",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 54,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Alleles",
+     "Animals",
+     "Cation Transport Proteins",
+     "Crohn Disease",
+     "Gene Knock-In Techniques",
+     "Homeostasis",
+     "Humans",
+     "Inflammation",
+     "Intestinal Mucosa",
+     "Intestines",
+     "Manganese",
+     "Mice",
+     "Mutation, Missense",
+     "Phenotype",
+     "Risk Factors"
+    ],
+    "keywords": [
+     "Crohn\u2019s disease",
+     "barrier function",
+     "glycocalyx",
+     "inflammatory bowel disease",
+     "manganese"
+    ],
+    "substances": [
+     "Cation Transport Proteins",
+     "Slc39a8 protein, mouse",
+     "Manganese"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_3sU70db5Op3neEMT83l6io7e2xn",
+    "pmid": "42277207",
+    "pmcid": null,
+    "doi": "10.1038/s41401-026-01840-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42277207/",
+    "title": "METTL3 loss exacerbates colitis via m6A-dependent Slc39a8 regulation and epithelial lineage depletion",
+    "abstract": "The intestinal epithelium maintains host-microbiota homeostasis, while inflammatory conditions, such as inflammatory bowel disease (IBD), induce pathological shifts in intestinal epithelial cell (IEC) subtypes. We unveil METTL3, an RNA m6A methyltransferase, as a pivotal regulator of this balance. METTL3 is enriched in intestinal stem cells and transit-amplifying cells (TACs), and upregulated in patients with IBD and a mouse model of IBD. DSS-challenged, intestine-specific Mettl3 knockout mice exhibited exacerbated colitis as exemplified by more weight loss, elevated disease activity index (DAI), and higher extent of colon shortening. Single-cell transcriptomics of colonic tissues from DSS-challenged intestine-specific Mettl3 knockout mice revealed that Mettl3 ablation depleted epithelial lineages (TACs, goblet cells, enterocytes) but amplified immune infiltration (macrophages, neutrophils, T cells) within the intestinal mucosa. Crucially, METTL3 loss impaired TAC multipotency and increased epithelial-neutrophil crosstalk mediated by the TNF pathway. Mechanistically, METTL3-mediated m6A modification increases Slc39a8 expression, whose knockdown in colon organoids phenocopied METTL3 deficiency in impairing self-renewal. Our work establishes METTL3 as a dual guardian of intestinal homeostasis-preserving epithelial regeneration and restraining inflammation by calibrating epithelial-immune dialogue. The former is mediated at least in part by regulating Slc39a8 expression through m6A modification.",
+    "authors": [
+     "Hao Su",
+     "De-hua Liu",
+     "Hai-yun Shang",
+     "Dan Huang",
+     "Cong Liang",
+     "Zhan-huai Wang",
+     "Jian-ning Zhai",
+     "Xiao-ting Zhang",
+     "Hai-lang Jiang",
+     "Fai Yiu Shum",
+     "Hong\u2010Yan Chen",
+     "Na Qin",
+     "Zi-he Xu",
+     "Xiao-dong Liu",
+     "Li-kai Tan",
+     "Lin Zhang (8926)",
+     "Kwok M. Ho",
+     "Matthew T.V. Chan",
+     "William Ka Kei Wu",
+     "Hua-rong Chen"
+    ],
+    "journal": "Acta pharmacologica Sinica",
+    "issn": "1671-4083",
+    "volumeIssue": "",
+    "language": "eng",
+    "publicationDate": "2026-06-11",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-06-13",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "METTL3",
+     "epithelial-immune crosstalk",
+     "intestinal homeostasis",
+     "m6A"
+    ],
+    "substances": [],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

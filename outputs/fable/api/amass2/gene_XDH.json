@@ -1,0 +1,372 @@
+{
+ "core": "genecore",
+ "query": "XDH",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_URIEa4X0NSgtvDS6cSc9x7AR1jc",
+    "ensemblGeneId": "ENSG00000158125",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12805",
+    "symbol": "XDH",
+    "name": "xanthine dehydrogenase",
+    "synonyms": [
+     "XOR",
+     "XO",
+     "XDH/XO",
+     "XD",
+     "XDHA",
+     "XAN1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Xanthine dehydrogenase belongs to the group of molybdenum-containing hydroxylases involved in the oxidative metabolism of purines. The encoded protein has been identified as a moonlighting protein based on its ability to perform mechanistically distinct functions. Xanthine dehydrogenase can be converted to xanthine oxidase by reversible sulfhydryl oxidation or by irreversible proteolytic modification. Defects in xanthine dehydrogenase cause xanthinuria, may contribute to adult respiratory stress syndrome, and may potentiate influenza infection through an oxygen metabolite-dependent mechanism. [provided by RefSeq, Jan 2014]",
+    "location": "2p23.1",
+    "chromosome": "2",
+    "strand": "-",
+    "entrezGeneId": "7498",
+    "hgncId": "HGNC:12805",
+    "uniprotIds": [
+     "P47989"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2258",
+      "name": "Flavoproteins"
+     },
+     {
+      "id": "3505",
+      "name": "Xanthine dehydrogenase/aldehyde oxidase family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000379416.4",
+     "NM_000379.4"
+    ],
+    "omimId": [
+     "607633"
+    ],
+    "orphanet": "120558",
+    "iuphar": "HGNC:12805",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc med conf",
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "noncirrhotic portal hypertension",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000158125",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "didanosine induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Oxidoreductase"
+     ],
+     "leafChemblClassId": 10
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 669,
+      "expected": 625.73,
+      "oe": 1.0691,
+      "oeLower": 1.0036,
+      "oeUpper": 1.1397,
+      "constraintZ": -1.032
+     },
+     "missense": {
+      "observed": 1849,
+      "expected": 1684.9,
+      "oe": 1.0974,
+      "oeLower": 1.0564,
+      "oeUpper": 1.1403,
+      "constraintZ": -1.7052
+     },
+     "lossOfFunction": {
+      "observed": 138,
+      "expected": 156.09,
+      "oe": 0.8841,
+      "oeLower": 0.77,
+      "oeUpper": 1.0183,
+      "loeuf": 1.0183,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 10931
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1252,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0385,
+     "medianGeneEffect": 0.037,
+     "minGeneEffect": -0.4307,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_3HOwsOFltUooEodbCXYxWSTsBt9",
+    "ensemblGeneId": "ENSG00000140263",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11184",
+    "symbol": "SORD",
+    "name": "sorbitol dehydrogenase",
+    "synonyms": [
+     "SDH",
+     "XDH",
+     "RDH",
+     "HEL-S-95n",
+     "HMNR8",
+     "SORD1",
+     "SORDD"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Sorbitol dehydrogenase (SORD; EC 1.1.1.14) catalyzes the interconversion of polyols and their corresponding ketoses, and together with aldose reductase (ALDR1; MIM 103880), makes up the sorbitol pathway that is believed to play an important role in the development of diabetic complications (summarized by Carr and Markham, 1995 [PubMed 8535074]). The first reaction of the pathway (also called the polyol pathway) is the reduction of glucose to sorbitol by ALDR1 with NADPH as the cofactor. SORD then oxidizes the sorbitol to fructose using NAD(+) cofactor.[supplied by OMIM, Jul 2010]",
+    "location": "15q21.1",
+    "chromosome": "15",
+    "strand": "+",
+    "entrezGeneId": "6652",
+    "hgncId": "HGNC:11184",
+    "uniprotIds": [
+     "Q00796"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "4070",
+      "name": "Oxidoreductases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000267814.14",
+     "NM_003104.6"
+    ],
+    "omimId": [
+     "182500"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Oxidoreductase"
+     ],
+     "leafChemblClassId": 10
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 106,
+      "expected": 152.91,
+      "oe": 0.6932,
+      "oeLower": 0.5923,
+      "oeUpper": 0.8146,
+      "constraintZ": 2.2637
+     },
+     "missense": {
+      "observed": 250,
+      "expected": 390.24,
+      "oe": 0.6406,
+      "oeLower": 0.5779,
+      "oeUpper": 0.7114,
+      "constraintZ": 3.0278
+     },
+     "lossOfFunction": {
+      "observed": 18,
+      "expected": 35.595,
+      "oe": 0.5057,
+      "oeLower": 0.3496,
+      "oeUpper": 0.7499,
+      "loeuf": 0.7499,
+      "pli": 0.0068,
+      "loeufDecile": 3,
+      "loeufRank": 6583
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.0101,
+     "medianGeneEffect": 0.0089,
+     "minGeneEffect": -0.5761,
+     "topDependencies": [
+      {
+       "cellLineName": "PACADD-135",
+       "depmapId": "ACH-001376",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.5761,
+       "expression": 3.9368
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_VEFZI4mUU1FNRlT3MaJckVhlVlw",
+    "ensemblGeneId": "ENSG00000075643",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18234",
+    "symbol": "MOCOS",
+    "name": "molybdenum cofactor sulfurase",
+    "synonyms": [
+     "HMCS",
+     "FLJ20733",
+     "MOS",
+     "MCS",
+     "MoCo sulfurase",
+     "hMCS"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes an enzyme that sulfurates the molybdenum cofactor which is required for activation of the xanthine dehydrogenase (XDH) and aldehyde oxidase (AO) enzymes. XDH catalyzes the conversion of hypoxanthine to uric acid via xanthine, as well as the conversion of allopurinol to oxypurinol, and pyrazinamide to 5-hydroxy pyrazinamide. Mutations in this gene cause the metabolic disorder classical xanthinuria type II which is characterized by the loss of XDH/XO and AO enzyme activity, decreased levels of uric acid in the urine, increased levels of xanthine and hypoxanthine in the serum and urine, formation of xanthine stones in the urinary tract, and myositis due to tissue deposition of xanthine. [provided by RefSeq, Apr 2017]",
+    "location": "18q12.2",
+    "chromosome": "18",
+    "strand": "+",
+    "entrezGeneId": "55034",
+    "hgncId": "HGNC:18234",
+    "uniprotIds": [
+     "Q96EN8"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2266",
+      "name": "Molybdenum cofactor synthesis proteins"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000261326.6",
+     "NM_017947.4"
+    ],
+    "omimId": [
+     "613274"
+    ],
+    "orphanet": "123447",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 445,
+      "expected": 434.7,
+      "oe": 1.0237,
+      "oeLower": 0.9474,
+      "oeUpper": 1.1072,
+      "constraintZ": -0.2948
+     },
+     "missense": {
+      "observed": 1120,
+      "expected": 1126.9,
+      "oe": 0.9938,
+      "oeLower": 0.9464,
+      "oeUpper": 1.0441,
+      "constraintZ": 0.088
+     },
+     "lossOfFunction": {
+      "observed": 86,
+      "expected": 83.595,
+      "oe": 1.0288,
+      "oeLower": 0.8643,
+      "oeUpper": 1.2308,
+      "loeuf": 1.2308,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 14099
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0828,
+     "medianGeneEffect": 0.08,
+     "minGeneEffect": -0.4226,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

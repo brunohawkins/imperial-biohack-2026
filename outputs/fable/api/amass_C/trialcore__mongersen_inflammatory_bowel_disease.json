@@ -1,0 +1,1159 @@
+{
+ "core": "trialcore",
+ "query": "mongersen inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_Q2UGRnlQPjpAlEC3R5sUsffmtEc",
+    "nctId": null,
+    "registryId": "NL-OMON46186",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/46186",
+    "url": "https://onderzoekmetmensen.nl/en/trial/46186",
+    "briefTitle": "A Phase 3, long-term active treatment extension study of mongersen (GED-0301) in subjects with Crohn*s disease",
+    "officialTitle": "A Phase 3, long-term active treatment extension study of mongersen (GED-0301) in subjects with Crohn*s disease - GED-0301-CD-004",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-02-21",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 42,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene Corporation",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene Corporation",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "chronic bowel inflammation",
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Subjects will receive blinded-active GED-0301 treatment during the 208-week Long-term Active Treatment Period. GED-0301 will be provided as 40-mg film-coated tablets or matching placebo tablets in blister cards."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2015-001963-37-NL",
+     "NL55745.000.16"
+    ],
+    "primaryOutcomeMeasures": [
+     "Safety of GED-0301, assessed by type, frequency and severity of adverse events, and its relationship to investigational product, discontinuation due to adverse events, and clinically significant changes in electrocardiograms (ECGs), vital signs, and/or laboratory findings Through Week 208 and 4 weeks postdose."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary endpoints are not included for adult subjects in this study. Secondary endpoints for Adolescents subjects from GED-0301-CD-003: - The proportion of subjects with clinical remissiona at Week 40. - The proportion of subjects with endoscopic remission defined as SESCD Week 40 - The proportion of subjects who have clinical remissiona, defined as a PCDAI 10 points at Week 40. - The change from baseline (GED-0301-CD-003) in weight, height, body mass index (BMI), and height velocity z-scores (adjusted for chronological age) at Week 40"
+    ],
+    "minAgeYears": 12,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_TdJ6TsR5bUTapUQGn6j6aVRAUhK",
+    "nctId": null,
+    "registryId": "NL-OMON45444",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/45444",
+    "url": "https://onderzoekmetmensen.nl/en/trial/45444",
+    "briefTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study To Investigate The Efficacy And Safety Of Mongersen (GED-0301) For The Treatment Of Adult and Adolescent Subjects With Active Crohn*s Disease",
+    "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study To Investigate The Efficacy And Safety Of Mongersen (GED-0301) For The Treatment Of Adult and Adolescent Subjects With Active Crohn*s Disease - DEFINE - GED-0301-CD-003",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 42,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Celgene Corporation",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene Corporation",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "chronic bowel inflammation",
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Subjects will receive double-blind treatment with oral GED-0301 160 mg or placebo QD for 12 weeks as follows: * GED-0301 (1 x 160 mg gastro-resistant, delayed release, pH-dependent tablet) and 4 placebo tablets (identical in appearance to GED-0301 40 mg tablet)",
+     "* GED-0301 (4 x 40 mg gastro-resistant, delayed release, pH-dependent tablets) and 1 placebo tablet (identical in appearance to GED-0301 160 mg tablet)",
+     "* Placebo (4 placebo tablets identical in appearance to GED-0301 40 mg tablet and 1 placebo tablet identical in appearance to GED-0301 160 mg tablet).",
+     "Crohn's disease",
+     "Inflammatory bowel disease",
+     "Mongersen"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "AU",
+     "AT",
+     "BE",
+     "BA",
+     "BR",
+     "CA",
+     "CL",
+     "CO",
+     "HR",
+     "CZ",
+     "DK",
+     "FI",
+     "FR",
+     "DE",
+     "GR",
+     "HU",
+     "IL",
+     "IT",
+     "KR",
+     "LV",
+     "MY",
+     "MX",
+     "NL",
+     "NO",
+     "PL",
+     "PT",
+     "RO",
+     "RU",
+     "RS",
+     "SK",
+     "ES",
+     "SE",
+     "CH",
+     "TW",
+     "TR",
+     "UA",
+     "GB",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2015-001924-40",
+     "NL60150.000.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The proportion of subjects achieving clinical remission, defined as a CDAI score"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The proportion of subjects who have a clinical response, defined as a decrease from baseline in CDAI score * 100 points, at Week 12 The proportion of subjects with endoscopic response-25 (ER-25), defined as a reduction of at least 25% from baseline in SES-CD, at Week 12 The proportion of subjects who have a clinical response, defined as a decrease from baseline in CDAI * 100 points, at Week 4 The proportion of subjects achieving clinical remission, defined as a CDAI score The proportion of subjects with endoscopic response*50 (ER-50), defined as a reduction of at least 50% in SES-CD compared with baseline, at Week 12 The proportion of subjects achieving clinical remission, defined as a PCDAI score * 10 at Week 12 (adolescent subjects only) The plasma concentration of GED-0301 at Week 4 and Week 8 Type, frequency, severity, seriousness, and relationship of AEs to IP Number of subjects who discontinue IP due to any AE Clinically significant changes in vital signs, ECG, and/or laboratory findings Type, frequency, severity, seriousness, and relationship of AEs to IP Number of subjects who discontinue IP due to any AE through Week 12 Clinically significant changes in vital signs, ECG, and/or laboratory findings through Week 12 and 4-week Follow-up"
+    ],
+    "minAgeYears": 12,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_OB26yAXKxJ7Oks5ADKI7OVMrqbF",
+    "nctId": null,
+    "registryId": "EUCTR2015-001925-18-HU",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-001925-18",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-001925-18",
+    "briefTitle": "A study to evaluate the drug Mongersen (GED-0301) for the treatment of Crohn\u2019s disease",
+    "officialTitle": "A Phase 3, randomized, double-blind, placebo-controlled, multicenter study to investigate the efficacy and safety of mongersen (GED-0301) for the treatment of subjects with active Crohn\u2019s disease. - A randomized, double-blind, study to explore the efficacy and safety of GED-0301 in Crohn's disease",
+    "briefSummary": "Main Objective: To evaluate the efficacy of GED-0301 compared with placebo on clinical activity at Week12 in subjects with active Crohn\u2019s disease (CD).\n\nSecondary Objective: To evaluate the efficacy of GED-0301 compared with placebo on endoscopic outcomes in subjects with active CD; To evaluate the long-term efficacy of GED-0301 compared with placebo on clinical activity in subjects with active CD. To evaluate the efficacy of GED-0301 compared with placebo on corticosteroid-free clinical remission in subjects with active CD; To evaluate the safety and tolerability of GED-0301 in subjects with active CD.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-02-15",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1064,
+    "enrollmentType": null,
+    "sponsorName": "Celgene Corporation",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene Corporation",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Active Crohn's disease",
+     "Ileitis terminal",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Mongersen"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "RS",
+     "PT",
+     "US",
+     "EE",
+     "SK",
+     "GR",
+     "ES",
+     "UA",
+     "RU",
+     "IL",
+     "CH",
+     "IT",
+     "FR",
+     "AU",
+     "DK",
+     "ZA",
+     "NL",
+     "LV",
+     "KR",
+     "FI",
+     "TR",
+     "AT",
+     "GB",
+     "HU",
+     "CZ",
+     "CA",
+     "PL",
+     "BE",
+     "RO",
+     "HR",
+     "BG",
+     "NO",
+     "DE",
+     "NZ",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "GED-0301-CD-002",
+     "2015-001925-18-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Efficacy as clinical remision: the proportion of subjects achieving clinical remission defined as a CDAI score < 150 at Week 12",
+     "Timepoint(s) of evaluation of this end point: Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: As given above.",
+     "Secondary end point(s): The proportion of subjects with endoscopic remission, defined as SES-CD = 2 at Week 52. The proportion of subjects achieving clinical remission defined as a CDAI score The proportion of subjects who achieve clinical response as a decrease from baseline in CDAI = 100 points at week 12. The proportion of subjects with endoscopic response-50 (ED-50), defined as a reduction of at least 50% in the SES-CD compared with baseline, at Week 52. The proportion of subjects achieving sustained clinical remission, defined as a CDAI score The proportion of subjects who achieve corticosteroid-free clinical remission (CDAI The proportion of subjects with endoscopic response-25 (ER-25), defined as a reduction of at least 25% from baseline in SES-CD, at Week 12. The proportion of subjects who have a clinical response, defined as a decrease from baseline in CDAI = 100 points, at Week 4."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_N6NYOzpNRc9d0Xqx5guADOxe3hT",
+    "nctId": "NCT02685683",
+    "registryId": "NCT02685683",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02685683",
+    "url": "https://clinicaltrials.gov/study/NCT02685683",
+    "briefTitle": "Pharmacodynamic and Clinical Outcome Study of Mongersen in Patients With Crohn's Disease",
+    "officialTitle": "A Phase 2, Open-label Study to Explore the Pharmacodynamic and Clinical Effects of Mongersen (GED-0301) in Subjects With Active Crohn's Disease",
+    "briefSummary": "This study is designed to explore mechanism of action of mongersen (GED-0301) 160 mg once daily in patients with active Crohn's Disease",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-04-04",
+    "primaryCompletionDate": "2017-09-25",
+    "completionDate": "2017-11-09",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 18,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GED-0301"
+    ],
+    "interventionMeshTerms": [
+     "GED0301"
+    ],
+    "facilityCountries": [
+     "IT"
+    ],
+    "keywords": [
+     "Crohn's Disease",
+     "GED-0301",
+     "Mongersen",
+     "Open-label",
+     "Pharmacodynamic"
+    ],
+    "orgStudyId": "GED-0301-CD-005",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change from baseline of Smad7 (Mothers Against Decapentaplegic homolog 7) expression in the intestinal mucosa"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change from baseline in messenger ribonucleic acid (mRNA) expression of inflammatory cytokines",
+     "Change from baseline in the Simple Endoscopic Score for Crohn's Disease (SES-CD) at Week 12 and 52",
+     "Number of Adverse Events",
+     "The proportion of subjects achieving clinical remission, defined as a Crohn's Disease Activity Index (CDAI) score < 150, at Weeks 4, 8, and 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Study terminated by Sponsor following a recommendation from external DMC to terminate the ongoing Phase 3 CD studies; there were no new emergent safety findings",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GED-0301 Induction (160mg) followed by intermittent 160 mg",
+      "description": "GED-0301 160 mg by mouth (PO) daily (QD) for 12 weeks, followed by alternating GED 0301 160 mg QD for 4 weeks and no IP for 4 week, up to Week 100"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_FjiSO0LqExeM3E568ieTW3p4Bdc",
+    "nctId": "NCT02974322",
+    "registryId": "NCT02974322",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02974322",
+    "url": "https://clinicaltrials.gov/study/NCT02974322",
+    "briefTitle": "A Study of Efficacy and Safety of Mongersen (GED-0301) for the Treatment of Adult and Adolescent Subjects With Active Crohn's Disease",
+    "officialTitle": "A Phase 3, Randomized, Double-blind, Placebo-controlled Study of the Efficacy and Safety of Mongersen (GED-0301) for the Treatment of Adult and Adolescent Subjects With Active Crohn's Disease",
+    "briefSummary": "The purpose of study is to test the effect of an experimental medication GED-0301(mongersen) and evaluate its safety in patients (\u2265 12 years of age) with active Crohn's disease. The study will test GED-0301 compare to placebo for 12 weeks. The study treatment is blinded which means that patients and the study doctor will not know which treatment has been assigned. Patients in this study will be allowed treatment with stable doses of oral aminosalicylates, oral corticosteroids, immunosupressants and antibiotics for the treatment of Crohn's disease. Adolescent patients will also be allowed treatment with stable doses of exclusive enteral nutrition and growth hormone.\nAll patients who complete the study will have the option to enter a long term active treatment study.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-12-01",
+    "primaryCompletionDate": "2018-11-17",
+    "completionDate": "2018-12-24",
+    "lastUpdateDate": "2026-10-29",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GED-0301",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "GED0301"
+    ],
+    "facilityCountries": [
+     "DK",
+     "AU",
+     "US",
+     "ES",
+     "FR",
+     "TR",
+     "GR",
+     "CA",
+     "GB",
+     "RS",
+     "DE",
+     "CH",
+     "PL",
+     "IT",
+     "PT",
+     "NL",
+     "BE",
+     "HU",
+     "KR",
+     "FI",
+     "CZ",
+     "UA",
+     "AT",
+     "RU",
+     "RO",
+     "HR",
+     "IL",
+     "SK",
+     "LV",
+     "SE"
+    ],
+    "keywords": [
+     "Adolescent",
+     "Children",
+     "Crohn's Disease",
+     "GED-0301",
+     "Mongersen",
+     "Pediatric"
+    ],
+    "orgStudyId": "GED-0301-CD-003",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical remission defined by an average daily liquid or soft stool frequency and abdominal pain score (US) and Crohn's Disease Activity Index (CDAI) (Rest of World)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse Events (AEs)",
+     "Clinical remission defined by PCDAI",
+     "Clinical remission defined by an average daily liquid or soft stool frequency and abdominal pain score (US) and CDAI",
+     "Clinical response defined by CDAI",
+     "Endoscopic improvement by the Simple Endoscopic Score for Crohn's Disease (SES-CD)",
+     "Pharmacokinetics (PK)- plasma concentration of GED-0301"
+    ],
+    "minAgeYears": 12,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Sponsor decision not to start trial",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GED-0301 1 x 160 mg once daily",
+      "description": "GED-0301 1 x 160 mg tablet once daily (QD)"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GED-0301 - 4 x 40 mg once daily",
+      "description": "GED-0301 4 x 40 mg tablets once daily (QD)"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo once daily",
+      "description": "Placebo once daily (QD)"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_VoZ5Hnyk8vXCtCeBg6PxEbAcbxK",
+    "nctId": "NCT02596893",
+    "registryId": "NCT02596893",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02596893",
+    "url": "https://clinicaltrials.gov/study/NCT02596893",
+    "briefTitle": "Efficacy and Safety Study of Mongersen (GED-0301) for the Treatment of Subjects With Active Crohn's Disease",
+    "officialTitle": "A Phase 3, Randomized, Double-blind, Placebo-controlled, Multicenter Study to Investigate the Efficacy and Safety of Mongersen (GED-0301) for the Treatment of Subjects With Active Crohn's Disease",
+    "briefSummary": "The purpose of study is to test the effects of an experimental medication GED-0301 (mongersen) in patients who have active Crohn's disease. The study will test GED-0301 compared to placebo for 52 weeks. The study treatment is blinded which means that patients and the study doctor will not know which treatment has been assigned. Patients in this study will be allowed treatment with stable doses of oral aminosalicylates, oral corticosteroids, immunosupressants and antibiotics for the treatment of Crohn's disease.\nAfter 12 weeks in the study until the end of the study, patients who do not have an improvement in their Crohns disease symptoms will have the option to enter a long term active treatment study. Participants who discontinued the study anytime or completed the study at Week 52 were then observed for an additional 4 weeks.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-12-08",
+    "primaryCompletionDate": "2018-01-05",
+    "completionDate": "2018-01-05",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 701,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GED-0301",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "GED0301"
+    ],
+    "facilityCountries": [
+     "DK",
+     "AU",
+     "IL",
+     "US",
+     "GR",
+     "MY",
+     "FR",
+     "NL",
+     "TR",
+     "ES",
+     "HU",
+     "SK",
+     "IT",
+     "CA",
+     "CH",
+     "RS",
+     "DE",
+     "PL",
+     "GB",
+     "PT",
+     "CZ",
+     "BE",
+     "RO",
+     "KR",
+     "UA",
+     "NO",
+     "AT",
+     "NZ",
+     "RU",
+     "BG",
+     "HR",
+     "LV",
+     "SE",
+     "EE",
+     "FI"
+    ],
+    "keywords": [
+     "Crohn's Disease",
+     "Efficacy",
+     "GED-0301",
+     "IBD",
+     "Mongersen",
+     "Safety"
+    ],
+    "orgStudyId": "GED-0301-CD-002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The Percentage of Participants Who Achieved a Clinical Remission at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants Who Achieved Clinical Remission at Week 52",
+     "Percentage of Participants Who Achieved a Sustained Clinical Remission at Both Week 12 and 52",
+     "Percentage of Participants With Endoscopic Remission Centrally Read at Week 52",
+     "Percentage of Participants With Endoscopic Response-25 Centrally Read at Week 12",
+     "Percentage of Participants With Endoscopic Response-50 Centrally Read at Week 52",
+     "The Number of Participants Who Discontinued IP Due to an Treatment Emergent Adverse Events",
+     "The Number of Participants Who Experienced Treatment Emergent Adverse Events (TEAE) From Week 0 to Week 52",
+     "The Percentage of Participants Who Achieved a Clinical Remission at Week 4",
+     "The Percentage of Participants Who Achieved a Clinical Response at Week 12",
+     "The Percentage of Participants Who Achieved a Clinical Response at Week 4",
+     "The Percentage of Participants Who Achieved a Corticosteroid-Free Clinical Remission at Week 52"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2019-01-23",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GED0301 160mg x 12 weeks followed by continuous GED0301 40mg",
+      "description": "GED-0301 160 mg once daily (QD) for 12 weeks; followed by continuous GED-0301 40 mg QD, until the Week 52 Visit"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GED0301 160mg x 12 weeks followed by periodic 160 mg GED0301",
+      "description": "GED-0301 160 mg once daily (QD) for 12 weeks; followed by placebo QD for 4 weeks; followed by alternating GED-0301 160 mg QD for 4 weeks and placebo QD for 4 weeks, until the the Week 52 Visit"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GED0301 160mg x 12 weeks followed by periodic GED0301 40mg",
+      "description": "GED-0301 160 mg once daily (QD) for 12 weeks; followed by placebo QD for 4 weeks; followed by alternating GED-0301 40 mg QD for 4 weeks and placebo QD for 4 weeks, until the Week 52 Visit"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo once daily (QD) until the Week 52 Visit"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_7rxUKzVoYFC7ko35PWotvyX4euG",
+    "nctId": "NCT02641392",
+    "registryId": "NCT02641392",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02641392",
+    "url": "https://clinicaltrials.gov/study/NCT02641392",
+    "briefTitle": "A Long-term Active Treatment Study of Mongersen (GED-0301) in Subjects With Crohn's Disease",
+    "officialTitle": "A Phase 3, Long-term Active Treatment Extension Study of Mongersen (GED-0301) in Subjects With Crohn's Disease",
+    "briefSummary": "The purpose of this study is to assess long-term safety data of GED-0301 for a period of up to 208 weeks in adult subjects (i.e., \u2265 18 years of age) who participated in the core Phase 3 GED-0301-CD-002 and GED-0301-CD-003 studies and adolescent subjects (i.e., 12 to 17 years of age) who participated in the core Phase 3 GED-0301-CD-003 study. Although all subjects will receive active treatment, this study is double-blinded for the entire 208 weeks for the purpose of preserving the blind of the subject's treatment allocation in the initial, core Phase 3 GED-0301 study.\nThe GED-0301-CD-003 trial was not initiated; see detailed description.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-07-25",
+    "primaryCompletionDate": "2018-01-04",
+    "completionDate": "2018-01-04",
+    "lastUpdateDate": "2026-10-29",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 310,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Irritable Bowel Syndrome"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "GED-0301",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "GED0301"
+    ],
+    "facilityCountries": [
+     "DK",
+     "AU",
+     "IL",
+     "GR",
+     "FR",
+     "NL",
+     "TR",
+     "US",
+     "HU",
+     "SK",
+     "ES",
+     "RS",
+     "DE",
+     "CH",
+     "IT",
+     "PT",
+     "CA",
+     "CZ",
+     "BE",
+     "RO",
+     "KR",
+     "UA",
+     "GB",
+     "AT",
+     "PL",
+     "RU",
+     "NO",
+     "HR",
+     "BG",
+     "LV",
+     "SE"
+    ],
+    "keywords": [
+     "Crohn's Disease",
+     "GED 0301",
+     "Irritable Bowel Disease",
+     "Mongersen",
+     "Safety"
+    ],
+    "orgStudyId": "GED-0301-CD-004",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Treatment Emergent Adverse Events From Week 0 to Week 208"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 12,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2019-01-29",
+    "whyStopped": "Study terminated by Sponsor following a recommendation from external DMC based on lack of emerging benefit; there were no new emergent safety findings",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Intermittent GED-0301 160 mg and placebo",
+      "description": "Alternating GED-0301 160 mg once daily (QD) for 4 weeks with placebo (PBO) QD for 4 weeks, up to 208 weeks, depending on previous response in the prior GED-0301 study"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Intermittent placebo and GED-0301 160 mg",
+      "description": "Alternating PBO QD for 4 weeks with GED-0301 160 mg QD for 4 weeks, through Week 208"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Intermittent placebo and GED-0301 40 mg",
+      "description": "Alternating PBO once daily (QD) for 4 weeks with GED-0301 40 mg QD for 4 weeks with, up to 208 weeks, depending on previous response in the prior GED-0301 study"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GED-0301 (160 mg) followed by Placebo intermittent 160 mg",
+      "description": "GED-0301 160 mg once daily (QD) for 12 weeks, followed by alternating Placebo (PBO) QD for 4 weeks with GED 0301 160 mg QD for 4 weeks, up to 208 weeks, if the subject previously received Placebo in the prior GED-0301 Study"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Continuous GED-0301 40 mg",
+      "description": "GED-0301 40 mg once daily (QD) for up to 208 weeks"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_98NdOebeNtc2aytgvUIyJQFcu4W",
+    "nctId": null,
+    "registryId": "EUCTR2015-003364-36-BG",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-003364-36",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-003364-36",
+    "briefTitle": "A study using a new drug (GED-0301) to investigate if the new drug works and is safe in subjects suffering ulcerative colitis.",
+    "officialTitle": "A Phase 2, Open-label, Multicenter Study to Explore the Efficacy and Safety of Mongersen (GED-0301) in Subjects with Active Ulcerative Colitis.",
+    "briefSummary": "Main Objective: To explore the effect of GED-0301 on clinical activity, as measured by the MMS in subjects with active UC.\n\nSecondary Objective: 1. To explore the effect of GED-0301 on endoscopic outcome, as measured by the Mayo endoscopic subscore, in subjects with active UC. 2. To evaluate the safety and tolerability of GED-0301 in subjects with active UC.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-02-09",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": null,
+    "sponsorName": "Celgene Corporation",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene Corporation",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Mongersen",
+     "GED-0301"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "HU",
+     "SK",
+     "CA",
+     "PL",
+     "BG"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "GED-0301-UC-002",
+     "2015-003364-36-HU"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Efficacy: The proportion of subjects achieving clinical remission in the MMS, defined as a MMS of = 2, with no individual subscore > 1.",
+     "Timepoint(s) of evaluation of this end point: Week 8."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): Efficacy: 1. The proportion of subjects achieving a MMS of = 2, with rectal bleeding subscore of 0 and stool frequency subscore and Mayo endoscopic subscore = 1. 2. The proportion of subjects achieving a Mayo endoscopic subscore = 1. 3. The proportion of subjects achieving a Mayo endoscopic subscore by individual segment (rectum, sigmoid, descending colon, transverse colon, ascending colon/cecum) = 1. 4. The proportion of subjects achieving clinical response in the MMS, defined as a decrease from baseline of at least 2 points and at least 25%, along with a reduction in the RBS of at least 1 point or an absolute RBS = 1. 5. The proportion of subjects achieving endoscopic response, defined as a decrease from baseline of at least 1 point in the Mayo endoscopic subscore. 6. The proportion of subjects achieving clinical remission in the TMS, defined as a TMS of = 2, with no individual subscore > 1. 7. The proportion of subjects achieving clinical response in the TMS, defined as a decrease from baseline in the TMS of at least 3 points and at least 30%, along with a reduction in the RBS of at least 1 point or an absolute RBS of = 1. Safety: The evaluation of safety and tolerability of GED-0301, assessed by the type, frequency and severity of adverse events, and its relationship to IP, discontinuation due to adverse events, and clinically significant changes in vital signs, ECGs, and/or laboratory findings.",
+     "Timepoint(s) of evaluation of this end point: Efficacy: Week 8. Safety: Through Week 52."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PiCFds9ntbKoNrvKRuh6GIdHGcP",
+    "nctId": "NCT02601300",
+    "registryId": "NCT02601300",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02601300",
+    "url": "https://clinicaltrials.gov/study/NCT02601300",
+    "briefTitle": "An Efficacy and Safety Study of Mongersen (GED-0301) in Subjects With Active Ulcerative Colitis",
+    "officialTitle": "A Phase 2, Open-Label, Multicenter Study to Explore the Efficacy and Safety of MONGERSON (GED-0301) in Subjects With Active Ulcerative Colitis.",
+    "briefSummary": "This is a phase 2, open-label, multicenter study to explore the efficacy and safety of oral GED- 0301 in subjects with active UC, defined as a modified Mayo score (MMS) \u2265 4 and \u2264 9 and a Mayo endoscopic subscore\u2265 2.\nApproximately 40 subjects will be enrolled using an Interactive Voice Response System (IVRS) or an Interactive Web Response System (IWRS) to receive open-label, oral GED-0301 160 mg for duration of 52 week treatment. Enrollment of subjects with previous exposure to TNF-\u03b1 blockers will be limited to approximately 15 subjects. The number of subjects with extensive colitis is targeted to comprise approximately 50% of the entire study population.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-12-14",
+    "primaryCompletionDate": "2016-09-06",
+    "completionDate": "2017-08-08",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 41,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GED-0301"
+    ],
+    "interventionMeshTerms": [
+     "GED0301"
+    ],
+    "facilityCountries": [
+     "SK",
+     "US",
+     "PL",
+     "BG",
+     "CA",
+     "HU"
+    ],
+    "keywords": [
+     "Efficacy",
+     "GED-0301",
+     "Mongersen",
+     "Safety",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "GED-0301-UC-002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Who Achieved Clinical Remission in the Modified Mayo Score (MMS) at Week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants Who Achieved a Clinical Remission in the Total Mayo Score (TMS) at Week 8",
+     "Percentage of Participants Who Achieved a Clinical Response in the Modified Mayo Score at Week 8",
+     "Percentage of Participants Who Achieved a Clinical Response in the Total Mayo Score at Week 8",
+     "Percentage of Participants Who Achieved a Mayo Endoscopic Response at Week 8",
+     "Percentage of Participants Who Achieved a Mayo Endoscopic Subscore of \u2264 1 at Week 8",
+     "Percentage of Participants Who Achieved a Mayo Endoscopic Subscore of \u2264 1 by Individual Segment at Week 8",
+     "Percentage of Participants Who Achieved a Modified Mayo Score of \u2264 2, With Rectal Bleeding Subscore (RBS) of 0 and Stool Frequency Subscore (SFS) and Mayo Endoscopic Subscore \u2264 1 at Week 8",
+     "The Number of Participants Who Experienced Treatment Emergent Adverse Events (TEAE)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2018-09-12",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GED-0301 160 mg once daily (QD)",
+      "description": "Patients will receive oral GED-0301 160 mg once daily (QD)for duration of 52 week treatment."
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

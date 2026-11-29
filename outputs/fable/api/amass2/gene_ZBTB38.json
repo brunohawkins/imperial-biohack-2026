@@ -1,0 +1,194 @@
+{
+ "core": "genecore",
+ "query": "ZBTB38",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_PYcYyuXDWyNwePHkyZjZ8BjdJkf",
+    "ensemblGeneId": "ENSG00000177311",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26636",
+    "symbol": "ZBTB38",
+    "name": "zinc finger and BTB domain containing 38",
+    "synonyms": [
+     "FLJ35036",
+     "CIBZ",
+     "ZNF921",
+     "PPP1R171"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a zinc finger transcriptional activator that binds methylated DNA. The encoded protein can form homodimers or heterodimers through the zinc finger domains. In mouse, inhibition of this protein has been associated with apoptosis in some cell types. [provided by RefSeq, Jun 2010]",
+    "location": "3q23",
+    "chromosome": "3",
+    "strand": "+",
+    "entrezGeneId": "253461",
+    "hgncId": "HGNC:26636",
+    "uniprotIds": [
+     "Q8NAP3"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "28",
+      "name": "Zinc fingers C2H2-type"
+     },
+     {
+      "id": "861",
+      "name": "BTB domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000321464.7",
+     "NM_001376113.1"
+    ],
+    "omimId": [
+     "612218"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 504,
+      "expected": 544.21,
+      "oe": 0.9261,
+      "oeLower": 0.8611,
+      "oeUpper": 0.9969,
+      "constraintZ": 1.0285
+     },
+     "missense": {
+      "observed": 1082,
+      "expected": 1482.3,
+      "oe": 0.73,
+      "oeLower": 0.6945,
+      "oeUpper": 0.7675,
+      "constraintZ": 4.434
+     },
+     "lossOfFunction": {
+      "observed": 20,
+      "expected": 76.833,
+      "oe": 0.2603,
+      "oeLower": 0.1831,
+      "oeUpper": 0.3783,
+      "loeuf": 0.3783,
+      "pli": 1,
+      "loeufDecile": 1,
+      "loeufRank": 2019
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 12,
+     "meanGeneEffect": -0.0005,
+     "medianGeneEffect": 0.0094,
+     "minGeneEffect": -1.5107,
+     "topDependencies": [
+      {
+       "cellLineName": "MM1-S",
+       "depmapId": "ACH-000763",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.5107,
+       "expression": 8.2734
+      },
+      {
+       "cellLineName": "LP-1",
+       "depmapId": "ACH-000204",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.4367,
+       "expression": 9.1884
+      },
+      {
+       "cellLineName": "OPM-2",
+       "depmapId": "ACH-000024",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9144,
+       "expression": 7.5954
+      },
+      {
+       "cellLineName": "Mel290",
+       "depmapId": "ACH-002016",
+       "tissue": "eye",
+       "disease": "Ocular Melanoma",
+       "geneEffect": -0.8992,
+       "expression": 7.0186
+      },
+      {
+       "cellLineName": "Mel290",
+       "depmapId": "ACH-002016",
+       "tissue": "eye",
+       "disease": "Ocular Melanoma",
+       "geneEffect": -0.8992,
+       "expression": 6.8726
+      },
+      {
+       "cellLineName": "Mel285",
+       "depmapId": "ACH-002015",
+       "tissue": "eye",
+       "disease": "Ocular Melanoma",
+       "geneEffect": -0.7082,
+       "expression": 7.6024
+      },
+      {
+       "cellLineName": "SNU-685",
+       "depmapId": "ACH-000407",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.5687,
+       "expression": 4.8326
+      },
+      {
+       "cellLineName": "KMS-11",
+       "depmapId": "ACH-000714",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5651,
+       "expression": 7.8963
+      },
+      {
+       "cellLineName": "SLR 24",
+       "depmapId": "ACH-000272",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.5257,
+       "expression": 5.8862
+      },
+      {
+       "cellLineName": "SW 626",
+       "depmapId": "ACH-001399",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5212,
+       "expression": 6.2567
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

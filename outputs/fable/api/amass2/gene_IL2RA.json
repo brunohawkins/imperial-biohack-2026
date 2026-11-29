@@ -1,0 +1,233 @@
+{
+ "core": "genecore",
+ "query": "IL2RA",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_7N74O7qHislm9A4WWE86lJTAq4Q",
+    "ensemblGeneId": "ENSG00000134460",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6008",
+    "symbol": "IL2RA",
+    "name": "interleukin 2 receptor subunit alpha",
+    "synonyms": [
+     "CD25",
+     "IL2R",
+     "IDDM10",
+     "IL-2 receptor subunit alpha",
+     "IL-2-RA",
+     "IL-2R subunit alpha",
+     "IL2-RA",
+     "IMD41",
+     "TCGFR",
+     "p55"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The interleukin 2 (IL2) receptor alpha (IL2RA) and beta (IL2RB) chains, together with the common gamma chain (IL2RG), constitute the high-affinity IL2 receptor. Homodimeric alpha chains (IL2RA) result in low-affinity receptor, while homodimeric beta (IL2RB) chains produce a medium-affinity receptor. Normally an integral-membrane protein, soluble IL2RA has been isolated and determined to result from extracellular proteolyisis. Alternately-spliced IL2RA mRNAs have been isolated, but the significance of each is presently unknown. Mutations in this gene are associated with interleukin 2 receptor alpha deficiency. Patients with severe Coronavirus Disease 2019 (COVID-19), the disease caused by the novel severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), have significantly elevated levels of IL2R in their plasma. Similarly, serum IL-2R levels are found to be elevated in patients with different types of carcinomas. Certain IL2RA and IL2RB gene polymorphisms have been associated with lung cancer risk. [provided by RefSeq, Jul 2020]",
+    "location": "10p15.1",
+    "chromosome": "10",
+    "strand": "-",
+    "entrezGeneId": "3559",
+    "hgncId": "HGNC:6008",
+    "uniprotIds": [
+     "P01589"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     },
+     {
+      "id": "1179",
+      "name": "Sushi domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000379959.8",
+     "NM_000417.3"
+    ],
+    "omimId": [
+     "147730"
+    ],
+    "orphanet": "160265",
+    "iuphar": "HGNC:6008",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 125,
+      "expected": 114.59,
+      "oe": 1.0908,
+      "oeLower": 0.9435,
+      "oeUpper": 1.2655,
+      "constraintZ": -0.58
+     },
+     "missense": {
+      "observed": 319,
+      "expected": 348.6,
+      "oe": 0.9151,
+      "oeLower": 0.8352,
+      "oeUpper": 1.004,
+      "constraintZ": 0.6761
+     },
+     "lossOfFunction": {
+      "observed": 24,
+      "expected": 37.833,
+      "oe": 0.6344,
+      "oeLower": 0.4594,
+      "oeUpper": 0.8921,
+      "loeuf": 0.8921,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 8796
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1239,
+     "dependentCellLines": 4,
+     "meanGeneEffect": 0.0381,
+     "medianGeneEffect": 0.034,
+     "minGeneEffect": -0.8533,
+     "topDependencies": [
+      {
+       "cellLineName": "MYLA",
+       "depmapId": "ACH-001134",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.8533,
+       "expression": 8.5178
+      },
+      {
+       "cellLineName": "NCI-H1355",
+       "depmapId": "ACH-000666",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.6148,
+       "expression": 0.055
+      },
+      {
+       "cellLineName": "TMK-1",
+       "depmapId": "ACH-002202",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5138,
+       "expression": null
+      },
+      {
+       "cellLineName": "KYAE-1",
+       "depmapId": "ACH-001544",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5013,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_YmZJgye7vVzVptO5u4MIVTShTqI",
+    "ensemblGeneId": "ENSG00000229664",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:58167",
+    "symbol": "IL2RA-AS1",
+    "name": "IL2RA antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "10p15.1",
+    "chromosome": "10",
+    "strand": "+",
+    "entrezGeneId": "107984201",
+    "hgncId": "HGNC:58167",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_KuVIBhEljpbTwDlwghZmIJPcOvJ",
+    "ensemblGeneId": "ENSG00000285578",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:56638",
+    "symbol": "LIRIL2R",
+    "name": "lincRNA regulator of IL2RA",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "6p25.3",
+    "chromosome": "6",
+    "strand": "+",
+    "entrezGeneId": "105374869",
+    "hgncId": "HGNC:56638",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1992",
+      "name": "Long non-coding RNAs with non-systematic symbols"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

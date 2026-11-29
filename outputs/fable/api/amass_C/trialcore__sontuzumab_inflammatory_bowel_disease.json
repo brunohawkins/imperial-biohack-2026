@@ -1,0 +1,927 @@
+{
+ "core": "trialcore",
+ "query": "sontuzumab inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_GEqZ2rZsBNuQL9aHnlaXIJHmDgC",
+    "nctId": null,
+    "registryId": "ChiCTR2300074686",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=197950",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=197950",
+    "briefTitle": "Study of extra-intestinal manifestations of inflammatory bowel disease",
+    "officialTitle": "Study of extra-intestinal manifestations of inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-08-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 2000,
+    "enrollmentType": null,
+    "sponsorName": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WYwxCL3DEUOmd9c9JTn92hht0B6",
+      "name": "Sir Run Run Shaw Hospital",
+      "rorId": "00ka6rp58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Prevalence and type of extraintestinal manifestations in inflammatory bowel disease populations"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Gender",
+     "Age at diagnosis",
+     "Duration of disease in years",
+     "Disease characteristics of inflammatory bowel disease (subtype, location, behavior)",
+     "Family history of inflammatory bowel disease",
+     "Surgery history of inflammatory bowel disease",
+     "Medication of patients with inflammatory bowel disease"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_3pTCrMfCfMNc19N54u0WtwmBmSD",
+    "nctId": null,
+    "registryId": "DRKS00032771",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00032771",
+    "url": "http://drks.de/search/en/trial/DRKS00032771",
+    "briefTitle": "A cross-sectional study in patients with inflammatory bowel disease (IBD) and healthy controls to analyze the relationship between dietary behavior and the intestinal microbiome-metabolome axis",
+    "officialTitle": "A cross-sectional study in patients with inflammatory bowel disease (IBD) and healthy controls to analyze the relationship between dietary behavior and the intestinal microbiome-metabolome axis - NOURISHED",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-10-04",
+    "primaryCompletionDate": null,
+    "completionDate": "2024-12-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 350,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Medizinische Hochschule Hannover",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Medizinische Hochschule Hannover",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_Vj4jIYBuKaHIVKwZNOjsp6hJ6gk",
+      "name": "Medizinische Hochschule Hannover",
+      "rorId": "00f2yqf98",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Patients with inflammatory bowel disease (IBD)",
+     "Healthy controls"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "10847_BO_S_2023"
+    ],
+    "primaryOutcomeMeasures": [
+     "Characterization of nutritional behavior, intestinal microbiome, and metabolite profiles of IBD patients and healthy controls."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Characterization of nutritional behavior and the intestinal microbiome Composition and metabolite profiles of IBD patients in remission and in moderately high activity of their disease. Analysis and characterization of individual quality of life, Nutrition-related quality of life and fatigue symptoms in IBD patients in correlation with nutritional behavior, the intestinal microbiome composition and the metabolome."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_XCT8VQnqqD0qUPNGmLHFXbYeHBv",
+    "nctId": null,
+    "registryId": "NL-OMON44555",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "url": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "briefTitle": "Immunological profiles in Inflammatory Bowel Disease",
+    "officialTitle": "Immunological profiles in Inflammatory Bowel Disease - Immunological profiles in IBD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-11-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rijnstate Ziekenhuis",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rijnstate Ziekenhuis",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_T19klSXzr6tNiFvKo0qrkKRfHSB",
+      "name": "Rijnstate Hospital",
+      "rorId": "0561z8p38",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "IBD",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn's Disease",
+     "Gutmucosa",
+     "Immunology",
+     "Ulcerative Colitis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62103.091.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The description of the different mucosal T-cell and serological biomarker immunological profiles at baseline and follow up in newly diagnosed IBD patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The correlation between these different immunologic profiles and clinical indicators of disease activity, disease course and response to the received therapy. To assess clinical disease activity in case of Crohn*s disease (CD) the Harvey-Bradshaw severity Index and in case of Ulcerative Colitis (UC) the simple clinical activity index will be used. To assess endoscopic activity in case of CD the simple endoscopic score Crohn*s disease (SES-CD) and in case of UC the MAYO score will be used."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HPnClhWTMxrmBBkeuC29Y5cWKZ",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000028089",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "briefTitle": "Prospective cohort study of medication for inflammatory bowel disease",
+    "officialTitle": "Prospective cohort study of medication for inflammatory bowel disease - Prospective cohort study of medication for inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 600,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The rate of clinical efficacy at 8 weeks after initiation of treatment"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_1zk5CxkuC7qC3LnY9MHFtH3ahFw",
+    "nctId": null,
+    "registryId": "ChiCTR1900027511",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=41875",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=41875",
+    "briefTitle": "Ang II, ACE2 and Ang (1-7) on the expression and significance of inflammatory bowel disease",
+    "officialTitle": "Ang II, ACE2 and Ang (1-7) on the expression and significance of inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": null,
+    "startDate": "2017-10-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 104,
+    "enrollmentType": null,
+    "sponsorName": "the First Affiliated Hospital of Zhejiang Chinese Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "the First Affiliated Hospital of Zhejiang Chinese Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_3LkUU4RCN8NmKSQUa3TOi08U1YX",
+      "name": "Zhejiang Chinese Medical University",
+      "rorId": "04epb4p87",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Ni"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "ACE2",
+     "Ang II",
+     "Ang 1-7"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 60,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_6fQ5QboQv5gnzq0Q2AKD1IaHirY",
+    "nctId": "NCT07143188",
+    "registryId": "NCT07143188",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07143188",
+    "url": "https://clinicaltrials.gov/study/NCT07143188",
+    "briefTitle": "The EDICT Trial - Therapy for Inflammatory Bowel Disease Flares",
+    "officialTitle": "Elemental Diet as an Adjunctive Therapy for Inflammatory Bowel Disease Flares The EDICT Trial",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), are chronic inflammatory conditions of the gastrointestinal tract that affect millions of people in the United States of America. Among patients with IBD, symptomatic flares are quite common; up to 40-50% of patients in some populations report having a flare at least once per month. For most patients with IBD flares, the typical outpatient treatment consists of corticosteroids and, in some instances, initiation of or switching between 5-aminosalicylic acid-acid preparations, immunomodulators, or biologics. These treatments, while often effective, can have harmful side effects, especially when used for long durations of time. Therefore, alternative treatments are highly sought after by both patients and providers.",
+    "acronym": "EDICT",
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-12-31",
+    "primaryCompletionDate": "2027-07-31",
+    "completionDate": "2027-07-31",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 42,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Wake Forest University Health Sciences",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "mBIOTA"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Wake Forest University Health Sciences",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_RitSL45TMoUgX6VxcS6tpk0NxdH",
+      "name": "Wake Forest University Health Sciences",
+      "rorId": "046r1r105",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "mBIOTA",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIETARY_SUPPLEMENT"
+    ],
+    "interventionNames": [
+     "elemental diet (ED)"
+    ],
+    "interventionMeshTerms": [
+     "Food, Formulated"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "chronic gastrointestinal tract inflammation",
+     "crohn's disease",
+     "ulcerative colitis"
+    ],
+    "orgStudyId": "IRB00126650",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "change of symptom burden scores"
+    ],
+    "secondaryOutcomeMeasures": [
+     "changes in inflammatory markers - C-reactive protein (CRP)",
+     "changes in inflammatory markers - Erythrocyte Sedimentation Rate (ESR)",
+     "changes in inflammatory markers - fecal calprotectin",
+     "changes in nutritional status - Bioelectrical Impedance Analysis score",
+     "changes in nutritional status - Prealbumin",
+     "number of Emergency Department visits or hospitalization visits",
+     "number of prednisone equivalents"
+    ],
+    "minAgeYears": 21,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "SUPPORTIVE_CARE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "NO_INTERVENTION",
+      "title": "control group",
+      "description": "Patients randomized to the control group will undergo counseling with a registered dietician for general dietary advice but will be instructed to continue their usual diet, as tolerated, without any restrictions."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "elemental diet (ED)",
+      "description": "The intervention in this study will be an elemental diet (ED) formulation produced by mBIOTA. All patients randomized to the ED arm will receive a two-week supply (84 servings + additional packets as needed) of the original flavor mBIOTA elemental diet."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_G2CoI1GskuDGrV6KYGGlMCZ5J8I",
+    "nctId": null,
+    "registryId": "ChiCTR2500110099",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=289988",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=289988",
+    "briefTitle": "Shanghai Clinical Cohort \u2013 Inflammatory Bowel Disease (Demonstration)",
+    "officialTitle": "Shanghai Clinical Cohort \u2013 Inflammatory Bowel Disease (Demonstration)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2025-09-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 700,
+    "enrollmentType": null,
+    "sponsorName": "Shanghai Jiaotong University School of Medicine, Renjl Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shanghai Jiaotong University School of Medicine, Renjl Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5DtAEg2DNhBgKjZ8vA2mV3K6Kcq",
+      "name": "Shanghai Jiao Tong University",
+      "rorId": "0220qvk04",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "HBI score",
+     "SCCDAI score"
+    ],
+    "secondaryOutcomeMeasures": [
+     "IBDQ",
+     "MAYO score",
+     "SES-CD score"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ES98WRPm7czx2D91dLAvkp1HDVb",
+    "nctId": "NCT03757533",
+    "registryId": "NCT03757533",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03757533",
+    "url": "https://clinicaltrials.gov/study/NCT03757533",
+    "briefTitle": "Health Coaching as a Tool for Improving Medication Adherence in Adult Patients With Inflammatory Bowel Disease",
+    "officialTitle": "Health Coaching as a Tool for Improving Medication Adherence in Adult Patients With Inflammatory Bowel Disease: A Prospective Randomized Study",
+    "briefSummary": "Inflammatory bowel disease (IBD) including Crohn's disease (CD) and Ulcerative colitis (UC) is a chronic idiopathic intestinal disorder involving the interplay of environmental, immunomodulatory and genetic causative factors. Treatment for IBD is multimodal and includes lifestyle modification, chronic pharmacotherapy and surgery. Given the need for chronic pharmacotherapy, medication adherence is a crucial therapeutic goal in the management of IBD. In fact, medication non-adherence has been associated with greater risk of relapse and increased healthcare costs.\nIn a previous study, the investigators found clinically identifiable risk factors for non-adherence for self-injectable biologic medications in a population with moderate to severe CD. These risk factors included smoking, prior biologic use, psychiatric history, and current narcotic use. The primary objective of this study is to use a multidisciplinary team approach that implements a targeted coaching intervention to promote behavioral change and improve medication adherence in adult patients with IBD who are at high risk of non-adherence.",
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-06-11",
+    "primaryCompletionDate": "2023-07-21",
+    "completionDate": "2023-07-21",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 43,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Vanderbilt University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "AbbVie"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Vanderbilt University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N3rJI6ZAVQALBileUE8fn1cTvup",
+      "name": "Vanderbilt University Medical Center",
+      "rorId": "05dq2gs74",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "AbbVie",
+      "organization": {
+       "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+       "name": "AbbVie (United States)",
+       "rorId": "02g5p4n58",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "BEHAVIORAL",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Health Coaching",
+     "Surveys"
+    ],
+    "interventionMeshTerms": [
+     "Surveys and Questionnaires"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "182030",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Medication Adherence MPR",
+     "Medication Adherence PDC"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "CROSSOVER",
+    "designPrimaryPurpose": "SUPPORTIVE_CARE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Health Coaching",
+      "description": "Participants in the Health Coaching (HC) arm will be assigned to a health coach for a period of 5 months along with receiving usual care (UC). An initial telephone call with the coach will include a discussion about the participant's self-assessment of health perceptions and goals. This self-assessment creates the foundation for the personalization of the behavioral intervention. From this point, the participant schedules the remaining 9 biweekly sessions (30-45 minute in length), for a total of 10 coaching calls over 5 months. Sociodemographic, behavioral, and psychosocial data will be collected over a period of 24 months by surveys and from the medical record."
+     },
+     {
+      "type": "OTHER",
+      "title": "Control",
+      "description": "Participants in the control arm will receive usual care (UC). Sociodemographic, behavioral, and psychosocial data will be collected over a period of 24 months by surveys and from the medical record. To enhance recruitment, those subjects randomized to the usual care control group will be offered to participate in the health coaching arm of the study as well after a period of 6 months. If they refuse, they will continue in the usual care control group."
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

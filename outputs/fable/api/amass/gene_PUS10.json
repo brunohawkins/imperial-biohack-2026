@@ -1,0 +1,136 @@
+{
+ "core": "genecore",
+ "query": "PUS10",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_HZO5n2FHqSBYJfJaImgKGp8Y59Q",
+    "ensemblGeneId": "ENSG00000162927",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26505",
+    "symbol": "PUS10",
+    "name": "pseudouridine synthase 10",
+    "synonyms": [
+     "FLJ32312",
+     "CCDC139",
+     "Hup10",
+     "Psi55 synthase",
+     "DOBI"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Pseudouridination, the isomerization of uridine to pseudouridine, is the most common posttranscriptional nucleotide modification found in RNA and is essential for biologic functions such as spliceosome biogenesis. Pseudouridylate synthases, such as PUS10, catalyze pseudouridination of structural RNAs, including transfer, ribosomal, and splicing RNAs. These enzymes also act as RNA chaperones, facilitating the correct folding and assembly of tRNAs (McCleverty et al., 2007 [PubMed 17900615]).[supplied by OMIM, May 2009]",
+    "location": "2p16.1-p15",
+    "chromosome": "2",
+    "strand": "-",
+    "entrezGeneId": "150962",
+    "hgncId": "HGNC:26505",
+    "uniprotIds": [
+     "Q3MIT2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1665",
+      "name": "Pseudouridine synthases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000316752.11",
+     "NM_144709.4"
+    ],
+    "omimId": [
+     "612787"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Med-Quality Pocket"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 219,
+      "expected": 211.61,
+      "oe": 1.0349,
+      "oeLower": 0.9271,
+      "oeUpper": 1.1576,
+      "constraintZ": -0.3031
+     },
+     "missense": {
+      "observed": 650,
+      "expected": 614.37,
+      "oe": 1.058,
+      "oeLower": 0.9923,
+      "oeUpper": 1.1288,
+      "constraintZ": -0.613
+     },
+     "lossOfFunction": {
+      "observed": 59,
+      "expected": 75.037,
+      "oe": 0.7863,
+      "oeLower": 0.6377,
+      "oeUpper": 0.9766,
+      "loeuf": 0.9766,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 10223
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0283,
+     "medianGeneEffect": -0.0278,
+     "minGeneEffect": -0.7222,
+     "topDependencies": [
+      {
+       "cellLineName": "MM576",
+       "depmapId": "ACH-001975",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.7222,
+       "expression": 2.0269
+      },
+      {
+       "cellLineName": "LS123",
+       "depmapId": "ACH-000501",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.6384,
+       "expression": 1.293
+      },
+      {
+       "cellLineName": "WA-OSEL",
+       "depmapId": "ACH-001707",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5014,
+       "expression": 3.9932
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

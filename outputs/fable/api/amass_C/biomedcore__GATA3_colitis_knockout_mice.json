@@ -1,0 +1,322 @@
+{
+ "core": "biomedcore",
+ "query": "GATA3 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_LkgPfP7C65DfIeJXftZPw9SBGKC",
+    "pmid": "27639807",
+    "pmcid": null,
+    "doi": "10.1053/j.gastro.2016.09.005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27639807/",
+    "title": "Rectal Delivery of a DNAzyme That Specifically Blocks the Transcription Factor GATA3 and Reduces Colitis in Mice",
+    "abstract": "BACKGROUND & AIMS: \nGATA3 is a transcription factor that regulates T-cell production of cytokines. We investigated the role of GATA3 in development of colitis in mice.\nMETHODS: \nWe performed quantitative polymerase chain reaction and immunofluorescence analyses of colon tissues from patients with Crohn's disease (n = 61) or ulcerative colitis (UC, n = 74) or from patients without inflammatory bowel diseases (n = 22), to measure levels of GATA3. Colitis was induced by administration of oxazolone or 2,4,6-trinitrobenzenesulfonic acid to control mice, mice with T-cell-specific deletion of GATA3, and mice with deletion of tumor necrosis factor receptor (TNFR) 1 and TNFR2 (TNFR double knockouts); some mice were given a GATA3-specific DNAzyme (hgd40) or a control DNAzyme via intrarectal administration, or systemic injections of an antibody to TNF before or during sensitization and challenge phase of colitis induction. Colon tissues were collected and immunofluorescence and histochemical analyses were performed. Lamina propria mononuclear cells and T cells were isolated and analyzed by flow cytometry or cytokine assays. Colonic distribution of labeled DNAzyme and inflammation were monitored by in vivo imaging (endoscopy) of mice.\nRESULTS: \nLevels of GATA3 messenger RNA were higher in colon tissues from patients with UC, but not ileal Crohn's disease, than control tissues; levels of GATA3 correlated with levels of inflammatory cytokines (interleukin [IL] 9, IL17A, IL6, IL5, IL4, IL13, and TNF). We observed increased expression of GATA3 by lamina propria T cells from mice with colitis compared with controls. Mice with T-cell-specific deletion of GATA3 did not develop colitis and their colonic tissues did not produce inflammatory cytokines (IL6, IL9, or IL13). The DNAzyme hgd40 inhibited expression of GATA3 messenger RNA by unstimulated and stimulated T cells, and distributed throughout the inflamed colons of mice with colitis. Colon tissues from mice given hgd40 had reduced expression of GATA3 messenger RNA, compared with mice given a control DNAzyme. Mice given hgd40 did not develop colitis after administration of oxazolone or 2,4,6-trinitrobenzenesulfonic acid; lamina propria cells from these mice expressed lower levels of IL6, IL9, and IL13 than cells from mice given the control DNAzyme. Mini-endoscopic images revealed that hgd40 and anti-TNF reduced colon inflammation over 3 days; hgd40 reduced colitis in TNFR double-knockout mice.\nCONCLUSIONS: \nLevels of GATA3 are increased in patients with UC and correlate with production of inflammatory cytokines in mice and humans. A DNAzyme that prevents expression of GATA3 reduces colitis in mice, independently of TNF, and reduces levels of cytokines in the colon. This DNAzyme might be developed for treatment of patients with UC.",
+    "authors": [
+     "Vanessa Popp",
+     "Katharina Gerlach",
+     "Stefanie Mott",
+     "Agnieszka Turowska",
+     "Holger Garn",
+     "Raja Atreya",
+     "Hans\u2010Anton Lehr",
+     "I\u2010Cheng Ho",
+     "Harald Renz",
+     "Benno Weigmann",
+     "Markus F. Neurath"
+    ],
+    "journal": "Gastroenterology",
+    "issn": "0016-5085",
+    "volumeIssue": "152(1)",
+    "language": "eng",
+    "publicationDate": "2016-09-14",
+    "lastUpdateDate": "2026-03-11",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 66,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Administration, Rectal",
+     "Adolescent",
+     "Adult",
+     "Aged",
+     "Animals",
+     "Case-Control Studies",
+     "Child",
+     "Colitis",
+     "Colitis, Ulcerative",
+     "Colon",
+     "Crohn Disease",
+     "Cytokines",
+     "DNA, Catalytic",
+     "Disease Models, Animal",
+     "Female",
+     "GATA3 Transcription Factor",
+     "Humans",
+     "Intestinal Mucosa",
+     "Male",
+     "Mice",
+     "Mice, Knockout",
+     "Middle Aged",
+     "Oxazolone",
+     "RNA, Messenger",
+     "Receptors, Tumor Necrosis Factor, Type I",
+     "Receptors, Tumor Necrosis Factor, Type II",
+     "T-Lymphocytes",
+     "Trinitrobenzenesulfonic Acid",
+     "Young Adult"
+    ],
+    "keywords": [
+     "DNA Cleavage",
+     "Gene Regulation",
+     "Immune Response",
+     "Mouse Model"
+    ],
+    "substances": [
+     "Cytokines",
+     "DNA, Catalytic",
+     "GATA3 Transcription Factor",
+     "GATA3 protein, human",
+     "Gata3 protein, mouse",
+     "Hgd40 DNAzyme",
+     "RNA, Messenger",
+     "Receptors, Tumor Necrosis Factor, Type I",
+     "Receptors, Tumor Necrosis Factor, Type II",
+     "Oxazolone",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_41Yt7DEjavPWuy3bFoahnQGjgaV",
+    "pmid": "27374105",
+    "pmcid": "PMC5216986",
+    "doi": "10.18632/oncotarget.10294",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27374105/",
+    "title": "The essential role of GATA transcription factors in adult murine prostate",
+    "abstract": "GATA transcription factors are essential in mammalian cell lineage determination and have a critical role in cancer development. In cultured prostate cancer cells, GATA2 coordinates with androgen receptor (AR) to regulate gene transcription. In the murine prostate, among six GATA members, GATA2 and GATA3 are expressed. Immunofluorescence staining revealed that both GATA factors predominantly localize in the nuclei of luminal epithelial cells. The pioneer factor FoxA1 is exclusively detected in the luminal cells, whereas AR is detected in both luminal and basal cells. Using genetic engineering, we generated prostate-specific GATA2 and GATA3 knockout (KO) mice. Ablation of single GATA gene had marginal effect on prostate morphology and AR target gene expression, likely due to their genetic compensation. Double KO mice exhibited PIN III to IV lesions, but decreased prostate to body weight ratio, altered AR target gene expression, and expansion of p63-positive basal cells. However, deletion of GATA2 and GATA3 did not reduce the mRNA or protein levels of AR or FoxA1, indicating that GATA factors are not required for AR or FoxA1 expression in adult prostate. Surprisingly, GATA2 and GATA3 exhibit minimal expression in the ventral prostatic (VP) lobe. In contrast, FoxA1 and AR expression levels in VP are at least as high as those in anterior prostatic (AP) and dorsal-lateral prostatic (DLP) lobes. Together, our results indicate that GATA2 and GATA3 are essential for adult murine prostate function and in vivo AR signaling, and the lack of the GATA factor expression in the VP suggests a fundamental difference between VP and other prostatic lobes.",
+    "authors": [
+     "Lijuan Xiao",
+     "Qin Feng",
+     "Zheng Zhang",
+     "Fen Wang",
+     "John P Lydon",
+     "Michael M. Ittmann",
+     "Li Xin",
+     "Nicholas Mitsiades",
+     "Bin He"
+    ],
+    "journal": "Oncotarget",
+    "issn": "1949-2553",
+    "volumeIssue": "7(30)",
+    "language": "eng",
+    "publicationDate": "2016-07-26",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 22,
+    "journalQualityJufo": 0,
+    "meshTerms": [
+     "Animals",
+     "GATA Transcription Factors",
+     "Genetic Engineering",
+     "Hepatocyte Nuclear Factor 3-alpha",
+     "Humans",
+     "Male",
+     "Mice",
+     "Mice, Knockout",
+     "Prostate",
+     "Receptors, Androgen"
+    ],
+    "keywords": [
+     "FoxA1",
+     "GATA2",
+     "GATA3",
+     "androgen receptor",
+     "prostate cancer"
+    ],
+    "substances": [
+     "Foxa1 protein, mouse",
+     "GATA Transcription Factors",
+     "Hepatocyte Nuclear Factor 3-alpha",
+     "Receptors, Androgen"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_AUTXatNMT5c2CHhsOdJVQAXZfdG",
+    "pmid": "35793807",
+    "pmcid": "PMC10197880",
+    "doi": "10.1093/ecco-jcc/jjac097",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35793807/",
+    "title": "PU.1-driven Th9 Cells Promote Colorectal Cancer in Experimental Colitis Models Through Il-6 Effects in Intestinal Epithelial Cells",
+    "abstract": "BACKGROUND AND AIMS: \nColorectal cancer [CRC] is one of the most frequent malignancies, but the molecular mechanisms driving cancer growth are incompletely understood. We characterised the roles of the cytokine IL-9 and Th9 cells in regulating CRC development.\nMETHODS: \nCRC patient samples and samples from AOM/DSS treated mice were analysed for expression of IL-9, CD3, and PU.1 by FACS analysis and immunohistochemistry. IL-9 citrine reporter mice, IL-9 knockout mice, and PU.1 and GATA3 CD4-Cre conditional knockout mice were studied in the AOM/DSS model. DNA minicircles or hyper-IL-6 were used for overexpression of cytokines in vivo. Effects of IL-6 and IL-9 were determined in organoid and T cell cultures. Claudin2/3 expression was studied by western blotting and bacterial translocation by FISH.\nRESULTS: \nWe uncovered a significant expansion of IL-9- and PU.1-expressing mucosal Th9 cells in CRC patients, with particularly high levels in patients with colitis-associated neoplasias. PU.1+ Th9 cells accumulated in experimental colorectal neoplasias. Deficiency of IL-9 or inactivation of PU.1 in T cells led to impaired tumour growth in vivo, suggesting a protumoral role of Th9 cells. In contrast, GATA3 inactivation did not affect Th9-mediated tumour growth. Mechanistically, IL-9 controls claudin2/3 expression and T cell-derived IL-6 production in colorectal tumours. IL-6 abrogated the anti-proliferative effects of IL-9 in epithelial organoids in vivo. IL-9-producing Th9 cells expand in CRC and control IL-6 production by T cells.\nCONCLUSIONS: \nIL-9 is a crucial regulator of tumour growth in colitis-associated neoplasias and emerges as potential target for therapy.",
+    "authors": [
+     "Katharina Gerlach",
+     "Vanessa Popp",
+     "Stefan Wirtz",
+     "Ragheed Al-Saifi",
+     "Miguel Gonzalez Acera",
+     "Raja Atreya",
+     "Theresa Dregelies",
+     "Michael Vieth",
+     "Stefan Fichtner\u2010Feigl",
+     "Andrew N. J. McKenzie",
+     "Frank Rosenbauer",
+     "Benno Weigmann",
+     "Markus F. Neurath"
+    ],
+    "journal": "Journal of Crohn's & colitis",
+    "issn": "1873-9946",
+    "volumeIssue": "16(12)",
+    "language": "eng",
+    "publicationDate": "2022-12-05",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 24,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Mice",
+     "Animals",
+     "Interleukin-9",
+     "Interleukin-6",
+     "T-Lymphocytes, Helper-Inducer",
+     "Colitis",
+     "Epithelial Cells",
+     "Cytokines",
+     "Colorectal Neoplasms",
+     "Mice, Knockout",
+     "Mice, Inbred C57BL"
+    ],
+    "keywords": [
+     "IL-9",
+     "T cells",
+     "colorectal cancer"
+    ],
+    "substances": [
+     "Interleukin-9",
+     "Interleukin-6",
+     "Cytokines"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Xh130SPNGcdW4UCCFFBcC6FUUdU",
+    "pmid": "36466899",
+    "pmcid": "PMC9709206",
+    "doi": "10.3389/fimmu.2022.975958",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36466899/",
+    "title": "Gata3 ZsG and Gata3 ZsG-fl: Novel murine Gata3 reporter alleles for identifying and studying Th2 cells and ILC2s in vivo",
+    "abstract": "T helper-2 (Th2) cells and type 2 innate lymphoid cells (ILC2s) play crucial roles during type 2 immune responses; the transcription factor GATA3 is essential for the differentiation and functions of these cell types. It has been demonstrated that GATA3 is critical for maintaining Th2 and ILC2 phenotype in vitro; GATA3 not only positively regulates type 2 lymphocyte-associated genes, it also negatively regulates many genes associated with other lineages. However, such functions cannot be easily verified in vivo because the expression of the markers for identifying Th2 and ILC2s depends on GATA3. Thus, whether Th2 cells and ILC2s disappear after Gata3 deletion or these Gata3-deleted \"Th2 cells\" or \"ILC2s\" acquire an alternative lineage fate is unknown. In this study, we generated novel GATA3 reporter mouse strains carrying the Gata3 ZsG or Gata3 ZsG-fl allele. This was achieved by inserting a ZsGreen-T2A cassette at the translation initiation site of either the wild type Gata3 allele or the modified Gata3 allele which carries two loxP sites flanking the exon 4. ZsGreen faithfully reflected the endogenous GATA3 protein expression in Th2 cells and ILC2s both in vitro and in vivo. These reporter mice also allowed us to visualize Th2 cells and ILC2s in vivo. An inducible Gata3 deletion system was created by crossing Gata3 ZsG-fl/fl mice with a tamoxifen-inducible Cre. Continuous expression of ZsGreen even after the Gata3 exon 4 deletion was noted, which allows us to isolate and monitor GATA3-deficient \"Th2\" cells and \"ILC2s\" during in vivo immune responses. Our results not only indicated that functional GATA3 is dispensable for regulating its own expression in mature type 2 lymphocytes, but also revealed that GATA3-deficient \"ILC2s\" might be much more stable in vivo than in vitro. Overall, the generation of these novel GATA3 reporters will provide valuable research tools to the scientific community in investigating type 2 immune responses in vivo.",
+    "authors": [
+     "Rama Krishna Gurram",
+     "Danping Wei",
+     "Qiao Yu",
+     "Olena Kamenyeva",
+     "Hyunwoo Chung",
+     "Mingzhu Zheng",
+     "Matthew J Butcher",
+     "Juraj Kab\u00e1t",
+     "Chengyu Liu",
+     "Jaspal Singh Khillan",
+     "Jinfang Zhu"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "13",
+    "language": "eng",
+    "publicationDate": "2022-11-16",
+    "lastUpdateDate": "2026-11-28",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Intramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 12,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Mice",
+     "Animals",
+     "Alleles",
+     "GATA3 Transcription Factor",
+     "Immunity, Innate",
+     "Lymphocytes",
+     "Th2 Cells"
+    ],
+    "keywords": [
+     "GATA3",
+     "T helper cell 2",
+     "allergic responses",
+     "gene regulation",
+     "in vivo",
+     "reporter mouse model",
+     "type 2 innate lymphoid cells"
+    ],
+    "substances": [
+     "GATA3 Transcription Factor",
+     "Gata3 protein, mouse"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_VRrYXINYHBM1ntPFxwlJifwllN",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/ndt/gfv149.02",
+    "url": "https://doi.org/10.1093/ndt/gfv149.02",
+    "title": "SaO021A NOVEL ROLE FOR GATA3 IN MESANGIAL CELLS IN GLOMERULAR DEVELOPMENT AND INJURY",
+    "abstract": "Introduction and Aims: GATA3 is a dual-zinc finger transcription factor that regulates developmental gene expression in a variety of tissues. In the kidney, GATA3 is essential for ureteric bud branching and its deficiency in mice causes renal agenesis. In man, autosomal dominant GATA3 mutations can cause renal aplasia as part of the hypoparathyroidism, renal dysplasia, deafness (HDR) syndrome that also includes mesangioproliferative glomerulonephritis. This suggests that GATA3 may have a previously unrecognized role in glomerular development or injury and the aim of our study was to determine whether this was the case. Methods: Expression pattern of GATA3 was assessed in normal and injured human and rodent kidneys, as well as kidneys from Gata3 heterozygous (+/\u2212) knockout mice using optimized anti-GATA3 and glomerular marker antibodies by immunohistochemical and immunofluorescence methods. Results: Immunohistochemical analysis revealed strong, cell-specific expression of GATA3 in glomeruli of healthy human and mouse kidneys. Double staining with cell-specific antibodies showed absence of GATA3 in podocytes, parietal epithelial cells and glomerular endothelial cells, but revealed strong, nuclear expression in the intra- and extra-glomerular mesangial cells identified by co-expression of platelet-derived growth factor receptor beta (Pdgfr-\u03b2) and alpha-smooth muscle actin (\u03b1-sma). During development, GATA3 was expressed in mouse kidneys from embryonic day (E) 13.5 in a subset of stromal cells migrating into the vascular cleft of the S-shaped body and within the capillary loop stage glomeruli. It co-localised with Pdgfr-\u03b2 and \u03b1-sma in the core of the capillary tuft, thus identifying GATA3 as a novel early marker for mesangial cell precursors. Moreover, we show that GATA3 contributes to mesangial development because E13.5-15.5 embryonic kidneys from Gata3+/\u2212 mice have significantly fewer GATA3-positive cells within the developing renal corpuscles than wild-type mice (P<0.03). Glomeruli from adult Gata3+/\u2212 mice also have fewer mesangial cells than age-matched wild-type littermates (mean 8.25 versus 11.3, P<0.002), and less intense GATA3 staining. Thus, mesangial cell GATA3 expression is maintained into adult life raising the question whether it influences glomerular injury and repair. Kidney biopsies from patients with mesangioproliferative glomerulonephritis and IgA nephropathy had significantly (P<0.01) more GATA3-positive cells in glomeruli (56.4\u00b128.7 and 28.2\u00b113.3 cells, respectively) than healthy kidneys (21.1\u00b16.87) or those from patients with membranous nephropathy (20.7\u00b16.70). Similarly, there was a striking increase in GATA3-positive cell number and intensity of staining in glomeruli from rats with Thy1.1 mesangioproliferative nephritis and mice with nephrotoxic nephritis suggesting that GATA3 may have a role in mesangial cell recovery and proliferation after injury.",
+    "authors": [
+     "I. V. Grigorieva",
+     "Elena Grigorieva",
+     "Barbara Neudert",
+     "Rajesh V. Thakker",
+     "Renate Kain",
+     "Andrew J. Rees"
+    ],
+    "journal": "Nephrology Dialysis Transplantation",
+    "issn": "0931-0509",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2015-05-01",
+    "lastUpdateDate": "2026-09-21",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 1,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Medicine",
+     "Renal injury",
+     "Mesangial cell",
+     "GATA3",
+     "Kidney Glomerulus",
+     "Urology",
+     "Internal medicine",
+     "Glomerulonephritis",
+     "Renal function",
+     "Kidney",
+     "Transcription factor",
+     "Biochemistry",
+     "Gene"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,360 @@
+{
+ "core": "drugcore",
+ "query": "TGFB1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_6Z0EXJdZzhAa7uXh7ZBjzfeAqLC",
+    "chemblId": "CHEMBL2109585",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109585",
+    "name": "LY-2382770",
+    "description": "Unknown drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "LY-2382770",
+     "LY2382770",
+     "Ly-2382770"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Transforming growth factor beta-1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000105329",
+        "symbol": "TGFB1",
+        "name": "transforming growth factor beta 1",
+        "synonyms": [
+         "CED",
+         "TGFbeta",
+         "TGFB",
+         "DPD1",
+         "LAP",
+         "TGF-beta-1",
+         "CAEND1",
+         "IBDIMDE",
+         "TGF-beta1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_aHspqTwEALavCPnovJ8Wq4THPlv",
+    "chemblId": "CHEMBL2108431",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108431",
+    "name": "METELIMUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 1 2, with 1 investigational indication.",
+    "synonyms": [
+     "CAT-192",
+     "Metelimumab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE1/PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Transforming growth factor beta-1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000105329",
+        "symbol": "TGFB1",
+        "name": "transforming growth factor beta 1",
+        "synonyms": [
+         "CED",
+         "TGFbeta",
+         "TGFB",
+         "DPD1",
+         "LAP",
+         "TGF-beta-1",
+         "CAEND1",
+         "IBDIMDE",
+         "TGF-beta1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_5a6D1hUm9rGBVzkqKK5kh9k0tPQ",
+    "chemblId": "CHEMBL3039545",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3039545",
+    "name": "LUSPATERCEPT",
+    "description": "Protein drug with a maximum clinical stage of Approval (across all indications), with 7 approved and 10 investigational indications.",
+    "synonyms": [
+     "ACE-536",
+     "Luspatercept",
+     "Luspatercept aamt",
+     "Luspatercept-aamt",
+     "bms-986346",
+     "mk-6143"
+    ],
+    "tradeNames": [
+     "Reblozyl"
+    ],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Transforming growth factor beta inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000105329",
+        "symbol": "TGFB1",
+        "name": "transforming growth factor beta 1",
+        "synonyms": [
+         "CED",
+         "TGFbeta",
+         "TGFB",
+         "DPD1",
+         "LAP",
+         "TGF-beta-1",
+         "CAEND1",
+         "IBDIMDE",
+         "TGF-beta1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000092969",
+        "symbol": "TGFB2",
+        "name": "transforming growth factor beta 2",
+        "synonyms": [
+         "G-TSF",
+         "LAP",
+         "TGF-beta-2",
+         "CAEND2",
+         "LDS4",
+         "TGF-beta2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000119699",
+        "symbol": "TGFB3",
+        "name": "transforming growth factor beta 3",
+        "synonyms": [
+         "ARVD1",
+         "ARVD",
+         "LAP",
+         "TGF-beta-3",
+         "LDS5",
+         "RNHF",
+         "TGF-beta3"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_5a5KAkBJpSqZkCZyrVfgRM3RpDF",
+    "chemblId": "CHEMBL1743022",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1743022",
+    "name": "FRESOLIMUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2 (across all indications), with 15 investigational indications.",
+    "synonyms": [
+     "Fresolimumab",
+     "GC-1008",
+     "GC1008",
+     "GZ-402669",
+     "GZ402669"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Transforming growth factor beta-1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000105329",
+        "symbol": "TGFB1",
+        "name": "transforming growth factor beta 1",
+        "synonyms": [
+         "CED",
+         "TGFbeta",
+         "TGFB",
+         "DPD1",
+         "LAP",
+         "TGF-beta-1",
+         "CAEND1",
+         "IBDIMDE",
+         "TGF-beta1"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Transforming growth factor beta-2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000092969",
+        "symbol": "TGFB2",
+        "name": "transforming growth factor beta 2",
+        "synonyms": [
+         "G-TSF",
+         "LAP",
+         "TGF-beta-2",
+         "CAEND2",
+         "LDS4",
+         "TGF-beta2"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Transforming growth factor beta-3 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000119699",
+        "symbol": "TGFB3",
+        "name": "transforming growth factor beta 3",
+        "synonyms": [
+         "ARVD1",
+         "ARVD",
+         "LAP",
+         "TGF-beta-3",
+         "LDS5",
+         "RNHF",
+         "TGF-beta3"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_3CEArKfiJLsxpJ3pmQjwZOwULx8",
+    "chemblId": "CHEMBL4298024",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4298024",
+    "name": "BINTRAFUSP ALFA",
+    "description": "Protein drug with a maximum clinical stage of Phase 3 (across all indications), with 40 investigational indications.",
+    "synonyms": [
+     "8L9YQ2N6PA",
+     "Bintrafusp alfa",
+     "M-7824",
+     "M7824",
+     "MSB-0011359C",
+     "MSB0011359C",
+     "Msb0011359c",
+     "anti-pd-l1/tgfbetarii fusion protein m7824",
+     "ba"
+    ],
+    "tradeNames": [],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Programmed cell death 1 ligand 1 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000120217",
+        "symbol": "CD274",
+        "name": "CD274 molecule",
+        "synonyms": [
+         "B7-H",
+         "B7H1",
+         "PD-L1",
+         "PDL1",
+         "B7-H1",
+         "PDCD1LG1",
+         "PDCD1 ligand 1",
+         "Programmed death ligand 1",
+         "hPD-L1",
+         "PDCD1L1",
+         "ADMIO5"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Transforming growth factor beta binding agent",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000105329",
+        "symbol": "TGFB1",
+        "name": "transforming growth factor beta 1",
+        "synonyms": [
+         "CED",
+         "TGFbeta",
+         "TGFB",
+         "DPD1",
+         "LAP",
+         "TGF-beta-1",
+         "CAEND1",
+         "IBDIMDE",
+         "TGF-beta1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000092969",
+        "symbol": "TGFB2",
+        "name": "transforming growth factor beta 2",
+        "synonyms": [
+         "G-TSF",
+         "LAP",
+         "TGF-beta-2",
+         "CAEND2",
+         "LDS4",
+         "TGF-beta2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000119699",
+        "symbol": "TGFB3",
+        "name": "transforming growth factor beta 3",
+        "synonyms": [
+         "ARVD1",
+         "ARVD",
+         "LAP",
+         "TGF-beta-3",
+         "LDS5",
+         "RNHF",
+         "TGF-beta3"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

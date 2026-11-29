@@ -1,0 +1,114 @@
+{
+ "core": "genecore",
+ "query": "TNFSF8",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Eqx5dpuWOXAhEsqvmOwXGwQV617",
+    "ensemblGeneId": "ENSG00000106952",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11938",
+    "symbol": "TNFSF8",
+    "name": "TNF superfamily member 8",
+    "synonyms": [
+     "CD153",
+     "CD30LG",
+     "CD30-L",
+     "CD30L",
+     "TNLG3A"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytokine that belongs to the tumor necrosis factor (TNF) ligand family. This cytokine is a ligand for TNFRSF8/CD30, which is a cell surface antigen and a marker for Hodgkin lymphoma and related hematologic malignancies. The engagement of this cytokine expressed on B cell surface plays an inhibitory role in modulating Ig class switch. This cytokine was shown to enhance cell proliferation of some lymphoma cell lines, while to induce cell death and reduce cell proliferation of other lymphoma cell lines. The pleiotropic biologic activities of this cytokine on different CD30+ lymphoma cell lines may play a pathophysiologic role in Hodgkin's and some non-Hodgkin's lymphomas. Two transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Nov 2011]",
+    "location": "9q32-q33.1",
+    "chromosome": "9",
+    "strand": "-",
+    "entrezGeneId": "944",
+    "hgncId": "HGNC:11938",
+    "uniprotIds": [
+     "P32971"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "781",
+      "name": "Tumor necrosis factor superfamily"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000223795.3",
+     "NM_001244.4"
+    ],
+    "omimId": [
+     "603875"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:11938",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 106,
+      "expected": 112.53,
+      "oe": 0.942,
+      "oeLower": 0.8049,
+      "oeUpper": 1.1069,
+      "constraintZ": 0.3673
+     },
+     "missense": {
+      "observed": 233,
+      "expected": 281.79,
+      "oe": 0.8268,
+      "oeLower": 0.7432,
+      "oeUpper": 0.9217,
+      "constraintZ": 1.2396
+     },
+     "lossOfFunction": {
+      "observed": 4,
+      "expected": 22.021,
+      "oe": 0.1816,
+      "oeLower": 0.0895,
+      "oeUpper": 0.4157,
+      "loeuf": 0.4157,
+      "pli": 0.9956,
+      "loeufDecile": 1,
+      "loeufRank": 2405
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1238,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0237,
+     "medianGeneEffect": 0.0223,
+     "minGeneEffect": -0.4023,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

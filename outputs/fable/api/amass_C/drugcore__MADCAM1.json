@@ -1,0 +1,48 @@
+{
+ "core": "drugcore",
+ "query": "MADCAM1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_F1TC02b7awmZuumlDoyad44NTAt",
+    "chemblId": "CHEMBL2109511",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109511",
+    "name": "ONTAMALIMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 3 (across all indications), with 4 investigational indications.",
+    "synonyms": [
+     "Ontamalimab",
+     "PF-00547659",
+     "SHP-647",
+     "SHP647",
+     "Shp647"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Mucosal addressin cell adhesion molecule-1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000099866",
+        "symbol": "MADCAM1",
+        "name": "mucosal vascular addressin cell adhesion molecule 1",
+        "synonyms": [
+         "MACAM1",
+         "MAdCAM-1",
+         "hMAdCAM-1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

@@ -1,0 +1,891 @@
+{
+ "core": "trialcore",
+ "query": "huhmfg1 inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_D3wKgRd0qzfbL1hju2dY2TKEDRF",
+    "nctId": "NCT03833310",
+    "registryId": "NCT03833310",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03833310",
+    "url": "https://clinicaltrials.gov/study/NCT03833310",
+    "briefTitle": "Novel Biomarkers in Inflammatory Bowel Disease",
+    "officialTitle": "Novel Biomarkers in Diagnosis of Inflammatory Bowel Disease",
+    "briefSummary": "The inflammatory bowel diseases represent a heterogeneous group of chronic , relapsing- inflammatory disorders of the gastrointestinal tract. Crohn's disease and ulcerative colitis are the two major clinical forms. Considerable effort has been devoted to the development of an accurate ,noninvasive biomarkers that have increased diagnostic sensitivity and specificity .\nOsteoprotegerin is a member of the Tumor Necrosis Factor Receptor superfamily of proteins. I is of particular importance in bone metabolism, inflammation , tumorigenesis, and other processes where cell differentiation, survival, and death are controlled.\nSoluble Receptor activator of nuclear factor kappa-\u0392 ligand is known as a type II membrane protein and as a member of tumor necrosis factor superfamily . Soluble Receptor activator of nuclear factor kappa-\u0392 ligand has been identified to affect the immune system and a binding partner of ( Osteoprotegerin ), and controls cell proliferation.\nNF-\u03baB is a transcription factor that activates inhibitor of kappa B kinase in the cytosol upon being stimulated by inflammatory stimuli with subsequent signaling pathways via canonical or non-canonical lead to migration of NF-\u03baB toward the nucleus and hence initiates the targeting gene such as pro-inflammatory cells.\nTFF3 is predominantly expressed in the goblet cells of the small intestine and colon . Trefoil factor 3 has a key role in mucosal defense and restitution in the gastrointestinal mucosa. It has an anti-apoptotic effect on intestinal epithelial cells. Moreover, it contributes to the stabilization and maintenance of the intestinal epithelial barrier function by simulating the recovery of tight junction proteins .",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-11-01",
+    "primaryCompletionDate": "2021-01-01",
+    "completionDate": "2021-04-15",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 70,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assiut University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assiut University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WGLoP564xRmAVOZwdBZkTPbeakL",
+      "name": "Assiut University",
+      "rorId": "01jaj8n65",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIAGNOSTIC_TEST"
+    ],
+    "interventionNames": [
+     "Osteoprotegerin, sRANKL, NfKB and TFF3 markers in serum in inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "EG"
+    ],
+    "keywords": [],
+    "orgStudyId": "vosrd",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "level of Osteoprotegerin, sRANKL, NF kappaB and TFF3 in newly diagnosed patients with inflammatory bowel disease"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2UYqmnFxnAznMQHKR9q1F91hrjt",
+    "nctId": null,
+    "registryId": "NL-OMON46657",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "url": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "briefTitle": "Inflammatory Bowel Disease Tracker",
+    "officialTitle": "Inflammatory Bowel Disease Tracker - IBD Tracker",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-06-19",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_RVmFfHd1TUgCVoAkWlrg62I7tlK",
+      "name": "Massachusetts Institute of Technology",
+      "rorId": "042nb2s44",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease - Crohn's disease or ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62559.042.18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Changes in the gut microbiome, metabolome (in stool, in blood, and in urine), and physiological biomarkers in correlation with patients* health or disease state over the 12-month study period. At the end of the 12-month study period, in all patients, we will have profiled numerous biomarkers, as well as tracked their general well-being and disease activity using the clinical disease activity scores (the Simple Clinical Colitis Activity Index for ulcerative colitis, or the Harvey Bradshaw Index for Crohn*s Disease)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_3pTCrMfCfMNc19N54u0WtwmBmSD",
+    "nctId": null,
+    "registryId": "DRKS00032771",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00032771",
+    "url": "http://drks.de/search/en/trial/DRKS00032771",
+    "briefTitle": "A cross-sectional study in patients with inflammatory bowel disease (IBD) and healthy controls to analyze the relationship between dietary behavior and the intestinal microbiome-metabolome axis",
+    "officialTitle": "A cross-sectional study in patients with inflammatory bowel disease (IBD) and healthy controls to analyze the relationship between dietary behavior and the intestinal microbiome-metabolome axis - NOURISHED",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-10-04",
+    "primaryCompletionDate": null,
+    "completionDate": "2024-12-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 350,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Medizinische Hochschule Hannover",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Medizinische Hochschule Hannover",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_Vj4jIYBuKaHIVKwZNOjsp6hJ6gk",
+      "name": "Medizinische Hochschule Hannover",
+      "rorId": "00f2yqf98",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Patients with inflammatory bowel disease (IBD)",
+     "Healthy controls"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "10847_BO_S_2023"
+    ],
+    "primaryOutcomeMeasures": [
+     "Characterization of nutritional behavior, intestinal microbiome, and metabolite profiles of IBD patients and healthy controls."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Characterization of nutritional behavior and the intestinal microbiome Composition and metabolite profiles of IBD patients in remission and in moderately high activity of their disease. Analysis and characterization of individual quality of life, Nutrition-related quality of life and fatigue symptoms in IBD patients in correlation with nutritional behavior, the intestinal microbiome composition and the metabolome."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_BtHRb6cIdWRRSzBmb7axt3N9EIG",
+    "nctId": "NCT00340444",
+    "registryId": "NCT00340444",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00340444",
+    "url": "https://clinicaltrials.gov/study/NCT00340444",
+    "briefTitle": "Genetic Studies of Inflammatory Bowel Disease",
+    "officialTitle": "Genetic Study of Inflammatory Bowel Disease",
+    "briefSummary": "This study will examine the existence of genetic regions that are believed to bring about a risk for inflammatory bowel disease (IBD), with its subtypes of Crohn's disease and ulcerative colitis. It will identify the locations of chromosomes responsible for hereditary IBD through linkage analysis, a technique in genetic research in which the occurrence of a disorder in a family is evaluated alongside a known genetic disorder. The project will also do fine mapping of genes and examine possible genes associated with IBD.\nIBD is a chronic and often disabling disorder of the gastrointestinal tract, affecting about 500,000 Americans. Both Crohn's disease and ulcerative colitis share many characteristics, such as abdominal pain, bloody diarrhea, fever, fatigue, and malnutrition. But the main factors that distinguish these subtypes depend on the location and depth of inflammation. Tests and analyses can generally pinpoint some of the differences between the two, but sometimes there are major overlaps in characteristics, and the diagnosis is known as indeterminate IBD. The exact cause of IBD is not known, but genetic and environmental factors are known to contribute to risk for the disease. The single most important environmental risk factor has been smoking exposure at the time the diagnosis is made. Also, several genetic risk factors are ethnicity, family history, and polymorphisms-abilities to take on different forms-in the NOD2 gene.\nPatients who have a diagnosis of IBD and their family members 5 years of age and older who have or do not have that diagnosis may be eligible for this study.\nParticipants will be asked to complete a questionnaire on their health, ethnic background, religion, habits, family medical history, and medications. Information will also be sought on the diagnosis, course, complications, and treatment of IBD, as well as risk factors. In addition, there will be collection of blood to be used for DNA preparation, storage of lymphocytes, and information on immunology.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2003-11-06",
+    "primaryCompletionDate": null,
+    "completionDate": "2007-09-19",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10000,
+    "enrollmentType": null,
+    "sponsorName": "National Human Genome Research Institute (NHGRI)",
+    "sponsorType": "NIH",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "National Human Genome Research Institute (NHGRI)",
+     "type": "NIH",
+     "organization": {
+      "amassId": "AMOC_MATO6Bu6t2gdpsvsCXo5JKbJNoe",
+      "name": "National Human Genome Research Institute",
+      "rorId": "00baak391",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Association",
+     "Covariates",
+     "Crohn's Disease",
+     "Fine Mapping",
+     "Inflammatory Bowel Disease",
+     "Linkage",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "999904045",
+    "secondaryIds": [
+     "04-HG-N045"
+    ],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ES98WRPm7czx2D91dLAvkp1HDVb",
+    "nctId": "NCT03757533",
+    "registryId": "NCT03757533",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03757533",
+    "url": "https://clinicaltrials.gov/study/NCT03757533",
+    "briefTitle": "Health Coaching as a Tool for Improving Medication Adherence in Adult Patients With Inflammatory Bowel Disease",
+    "officialTitle": "Health Coaching as a Tool for Improving Medication Adherence in Adult Patients With Inflammatory Bowel Disease: A Prospective Randomized Study",
+    "briefSummary": "Inflammatory bowel disease (IBD) including Crohn's disease (CD) and Ulcerative colitis (UC) is a chronic idiopathic intestinal disorder involving the interplay of environmental, immunomodulatory and genetic causative factors. Treatment for IBD is multimodal and includes lifestyle modification, chronic pharmacotherapy and surgery. Given the need for chronic pharmacotherapy, medication adherence is a crucial therapeutic goal in the management of IBD. In fact, medication non-adherence has been associated with greater risk of relapse and increased healthcare costs.\nIn a previous study, the investigators found clinically identifiable risk factors for non-adherence for self-injectable biologic medications in a population with moderate to severe CD. These risk factors included smoking, prior biologic use, psychiatric history, and current narcotic use. The primary objective of this study is to use a multidisciplinary team approach that implements a targeted coaching intervention to promote behavioral change and improve medication adherence in adult patients with IBD who are at high risk of non-adherence.",
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-06-11",
+    "primaryCompletionDate": "2023-07-21",
+    "completionDate": "2023-07-21",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 43,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Vanderbilt University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "AbbVie"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Vanderbilt University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N3rJI6ZAVQALBileUE8fn1cTvup",
+      "name": "Vanderbilt University Medical Center",
+      "rorId": "05dq2gs74",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "AbbVie",
+      "organization": {
+       "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+       "name": "AbbVie (United States)",
+       "rorId": "02g5p4n58",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "BEHAVIORAL",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Health Coaching",
+     "Surveys"
+    ],
+    "interventionMeshTerms": [
+     "Surveys and Questionnaires"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "182030",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Medication Adherence MPR",
+     "Medication Adherence PDC"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "CROSSOVER",
+    "designPrimaryPurpose": "SUPPORTIVE_CARE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Health Coaching",
+      "description": "Participants in the Health Coaching (HC) arm will be assigned to a health coach for a period of 5 months along with receiving usual care (UC). An initial telephone call with the coach will include a discussion about the participant's self-assessment of health perceptions and goals. This self-assessment creates the foundation for the personalization of the behavioral intervention. From this point, the participant schedules the remaining 9 biweekly sessions (30-45 minute in length), for a total of 10 coaching calls over 5 months. Sociodemographic, behavioral, and psychosocial data will be collected over a period of 24 months by surveys and from the medical record."
+     },
+     {
+      "type": "OTHER",
+      "title": "Control",
+      "description": "Participants in the control arm will receive usual care (UC). Sociodemographic, behavioral, and psychosocial data will be collected over a period of 24 months by surveys and from the medical record. To enhance recruitment, those subjects randomized to the usual care control group will be offered to participate in the health coaching arm of the study as well after a period of 6 months. If they refuse, they will continue in the usual care control group."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_SPLVBwstWTxZijynzEbd1GJoB3S",
+    "nctId": null,
+    "registryId": "ChiCTR2400083148",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=227444",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=227444",
+    "briefTitle": "The mechanism of Akkermansia muciniphila in inflammatory bowel disease",
+    "officialTitle": "The mechanism of Akkermansia muciniphila in inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2024-06-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "West China Hospital of Sichuan University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "West China Hospital of Sichuan University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_QsfUJ69eZjFTKtdxORWd79RtfgV",
+      "name": "West China Hospital of Sichuan University",
+      "rorId": "007mrxy13",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "the GPR15 levels in peripheral blood",
+     "the GPR15 levels in colonic specimens",
+     "the levels of A.muciniphila in feces"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Crohn's Disease Activity Index",
+     "ulcerative colitis Myao score"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_TWgJXTrr8gKTnWFVeQysTGkLk1q",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000042399",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000048399",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000048399",
+    "briefTitle": "The analysis of intestinal mucosal barrier of the inflammatory bowel disease.",
+    "officialTitle": "The analysis of intestinal mucosal barrier of the inflammatory bowel disease. - The analysis of intestinal mucosal barrier of the inflammatory bowel disease.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2024-03-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "kyushu university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "kyushu university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_86ch8QweIrsH3hIrr9NrW4tWvyV",
+      "name": "Kyushu University",
+      "rorId": "00p4k0j84",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine if there is any change in mucosal impedance values during IBD remission compared to control patients."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_3MXhMTjZk5dEcIXGv15iC5kpFfP",
+    "nctId": null,
+    "registryId": "ChiCTR-OCS-14004519",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=5053",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=5053",
+    "briefTitle": "The genome study on inflammatory bowel disease",
+    "officialTitle": "The genome study on inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2014-04-20",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 125,
+    "enrollmentType": null,
+    "sponsorName": "Nanfang Hospital, Southern medical university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Nanfang Hospital, Southern medical university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_ZTbRO8GWFhN4VcmnU684bxuaf3E",
+      "name": "Southern Medical University",
+      "rorId": "01vjw4z39",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Nanfang Hospital, Southern medical university"
+    ],
+    "primaryOutcomeMeasures": [
+     "gene expression profile"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 10,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

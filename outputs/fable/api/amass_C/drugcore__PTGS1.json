@@ -1,0 +1,644 @@
+{
+ "core": "drugcore",
+ "query": "PTGS1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_JZiMfuaC4S6264B0ZRpEn1c5DWn",
+    "chemblId": "CHEMBL259972",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL259972",
+    "name": "MOFEZOLAC",
+    "description": "Small molecule drug.",
+    "synonyms": [
+     "Mofezolac",
+     "Mofezolaco"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "UNKNOWN",
+    "inchiKey": "DJEIHHYCDCTAAH-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1ccc(-c2noc(CC(=O)O)c2-c2ccc(OC)cc2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_8vzqAmn0j90KOPgBTIUzVGhp3IP",
+    "chemblId": "CHEMBL94081",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL94081",
+    "name": "ALCLOFENAC",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for rheumatic disorder and rheumatoid arthritis.",
+    "synonyms": [
+     "Alclofenac",
+     "Alclofenaco",
+     "MY-101",
+     "W 7320",
+     "W-7320"
+    ],
+    "tradeNames": [
+     "Allopydin",
+     "Epinal",
+     "Medifenac",
+     "Mervan",
+     "Neosten",
+     "Neoston",
+     "Prinalgin",
+     "Reufenac",
+     "Zumaril"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "ARHWPKZXBHOEEE-UHFFFAOYSA-N",
+    "canonicalSmiles": "C=CCOc1ccc(CC(=O)O)cc1Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_BjtOvlFV7B9kTSRIKP0evjw6QR2",
+    "chemblId": "CHEMBL277474",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL277474",
+    "name": "ANTIPYRINE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for fever and pain and 2 investigational indications.",
+    "synonyms": [
+     "Antipyrine",
+     "Antipyrinum",
+     "Fenazona",
+     "NSC-7945",
+     "Phenazone"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "VEQOALNAAJBPNY-UHFFFAOYSA-N",
+    "canonicalSmiles": "Cc1cc(=O)n(-c2ccccc2)n1C",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase-1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_NI0GATuz85RLl5lWqFhBrKRLoHU",
+    "chemblId": "CHEMBL2103831",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103831",
+    "name": "NAPROXCINOD",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for rheumatic disorder and 4 investigational indications.",
+    "synonyms": [
+     "AR-P900758XX",
+     "AZD-3582",
+     "AZD3582",
+     "HCT 3012",
+     "HCT-3012",
+     "HCT3012",
+     "Naproxcinod",
+     "Naproxen-n-butyl nitrate",
+     "Nitronaproxen"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "AKFJWRDCWYYTIG-ZDUSSCGKSA-N",
+    "canonicalSmiles": "COc1ccc2cc([C@H](C)C(=O)OCCCCO[N+](=O)[O-])ccc2c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_GjnZE4WdHiJDbKqM3vfatgFU9NK",
+    "chemblId": "CHEMBL2105683",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2105683",
+    "name": "NAPROXEN ETEMESIL",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 3, with 1 investigational indication.",
+    "synonyms": [
+     "LT-NS001",
+     "MX-1094",
+     "Naproxen etemesil"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2/PHASE3",
+    "inchiKey": "JGBUBSOKFSVXKS-LBPRGKRZSA-N",
+    "canonicalSmiles": "COc1ccc2cc([C@H](C)C(=O)OCCS(C)(=O)=O)ccc2c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_BHpKrZTUXEKbmzSw47htT5hRNpg",
+    "chemblId": "CHEMBL189171",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL189171",
+    "name": "ACEMETACIN",
+    "description": "Small molecule drug with a maximum clinical stage of Approval, with an approval for rheumatic disorder.",
+    "synonyms": [
+     "Acemetacin",
+     "Acemetacina",
+     "Acemetacine",
+     "NSC-757413",
+     "Rantudil"
+    ],
+    "tradeNames": [
+     "Emflex"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "FSQKKOOTNAMONP-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1ccc2c(c1)c(CC(=O)OCC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Xy9vrR0wV2G4MWCSyEuSITaSAiG",
+    "chemblId": "CHEMBL188952",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL188952",
+    "name": "PIRPROFEN",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for dysmenorrhea and rheumatic disorder.",
+    "synonyms": [
+     "Pirprofen",
+     "Pirprofene",
+     "Pirprofeno",
+     "Racemic pirprofen",
+     "Rangasil 400",
+     "Rengasil",
+     "SU 21524",
+     "SU-21524",
+     "Seflenyl"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "PIDSZXPFGCURGN-UHFFFAOYSA-N",
+    "canonicalSmiles": "CC(C(=O)O)c1ccc(N2CC=CC2)c(Cl)c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_9qXzDkn1Orp9qpcu1vW58WLSqlW",
+    "chemblId": "CHEMBL3989676",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989676",
+    "name": "OXYPHENBUTAZONE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for 5 indications.",
+    "synonyms": [
+     "NSC-757261",
+     "Oxifenbutazona",
+     "Oxyphenbutazone",
+     "Oxyphenbutazone hydrate",
+     "Oxyphenbutazone monohydrate",
+     "Phlogase",
+     "Phlogistol",
+     "Phlogont"
+    ],
+    "tradeNames": [
+     "Oxyphenbutazone",
+     "Tandearil",
+     "Tanderil",
+     "Tanderil chloramphen"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "CNDQSXOVEQXJOE-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCCCC1C(=O)N(c2ccccc2)N(c2ccc(O)cc2)C1=O.O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_230TWpmtYvuSs9yZn9wKPiHtX6n",
+    "chemblId": "CHEMBL1200613",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200613",
+    "name": "TOLMETIN SODIUM",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for osteoarthritis and rheumatoid arthritis.",
+    "synonyms": [
+     "MCN-2559-21-98",
+     "NSC-757341",
+     "Sodium tolmetin",
+     "Tolmetin sodium",
+     "Tolmetin sodium anhydrous",
+     "Tolmetin sodium dihydrate",
+     "Tolmetin sodium salt dihydrate"
+    ],
+    "tradeNames": [
+     "Tolectin",
+     "Tolectin 600",
+     "Tolectin ds",
+     "Tolmetin sodium"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "QGUALMNFRILWRA-UHFFFAOYSA-M",
+    "canonicalSmiles": "Cc1ccc(C(=O)c2ccc(CC(=O)[O-])n2C)cc1.[Na+]",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_WuDa65BvfNn6YfSiinXpGsNv65q",
+    "chemblId": "CHEMBL956",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL956",
+    "name": "SUPROFEN",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for miosis and rheumatic disorder.",
+    "synonyms": [
+     "NSC-303611",
+     "P-(2-thenoyl)hydratropic acid",
+     "P-2-thenoylhydratropic acid",
+     "R-25,061",
+     "R-25061",
+     "Racemic suprofen",
+     "Srendam",
+     "Sulproltin",
+     "Suprofen",
+     "Suprofene",
+     "Suprofeno",
+     "Sutoprofen",
+     "TN-762",
+     "Topalgic"
+    ],
+    "tradeNames": [
+     "Profenal"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "MDKGKXOCJGEUJW-UHFFFAOYSA-N",
+    "canonicalSmiles": "CC(C(=O)O)c1ccc(C(=O)c2cccs2)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclooxygenase inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000073756",
+        "symbol": "PTGS2",
+        "name": "prostaglandin-endoperoxide synthase 2",
+        "synonyms": [
+         "COX2",
+         "COX-2",
+         "PGH synthase 2",
+         "PGHS-2",
+         "GRIPGHS",
+         "PGG/HS",
+         "PHS-2",
+         "hCox-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000095303",
+        "symbol": "PTGS1",
+        "name": "prostaglandin-endoperoxide synthase 1",
+        "synonyms": [
+         "COX1",
+         "PGHS-1",
+         "PTGHS",
+         "COX-1",
+         "PGH synthase 1",
+         "PHS 1",
+         "COX3",
+         "PCOX1",
+         "PES-1",
+         "PGG/HS",
+         "PGHS1",
+         "PHS1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

@@ -1,0 +1,803 @@
+{
+ "core": "trialcore",
+ "query": "reparixin Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_5uFCnuCM1S6PMMblMKBnQOjVnAo",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000005970",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000007049",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000007049",
+    "briefTitle": "Investigation on the remission maintaining effect of Polaprezinc in patients with Crohn's disease in remission phase.",
+    "officialTitle": "Investigation on the remission maintaining effect of Polaprezinc in patients with Crohn's disease in remission phase. - The Efficacy of Polaprezinc",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "Kawasaki Medical School",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kawasaki Medical School",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_YdsMVpfmY24VANDLCP419oIhEDV",
+      "name": "Kawasaki Medical School",
+      "rorId": "059z11218",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Patients with Crohn's disease in remission phase"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Polaprezinc administration group: patients has Polaprezinc 150mg/day for xxx months with Crohn's disease maintenance therapy. Polaprezinc non administration group: patients treated with Crohn's disease maintenance therapy only."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Crohn's disease activity index at 0,1,3,6,12 months after treatment and 1 month after end point."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Recurrence rate Evaluation of subjective symptoms QOL(F-8) safty change of labolatory data"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Rjac85sRAeUC2lDVfeEaT8HtLKX",
+    "nctId": null,
+    "registryId": "DRKS00000076",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00000076",
+    "url": "http://drks.de/search/en/trial/DRKS00000076",
+    "briefTitle": "Retrospective data analysis of newly diagnosed Crohn's disease patients in gastroenterological surgeries",
+    "officialTitle": "Retrospective data analysis of newly diagnosed Crohn's disease patients in gastroenterological surgeries",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2007-03-15",
+    "primaryCompletionDate": null,
+    "completionDate": "2010-05-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "FERRING Arzneimittel GmbH",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "FERRING Arzneimittel GmbH",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DcmfFwdRK2kWmBJrMmHGm8Vd8jc",
+      "name": "Ferring Pharmaceuticals (Germany)",
+      "rorId": "05hjk6729",
+      "root": {
+       "amassId": "AMOC_G3fTX7X5eofdUAlhM67UybSXLWq",
+       "name": "Ferring Pharmaceuticals (Switzerland)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "MedDRA - 10011401: Crohn's Disease",
+     "Crohn disease [regional enteritis]"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "non-interventional retrospective oberservational study. Documentation of historic medical data of Crohn's disease patients successfully treated with mesalazine"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2007-044-f-S",
+     "Crohn 2"
+    ],
+    "primaryOutcomeMeasures": [
+     "Identification of prognostic parameters correlation with the response to mesalazine in the first flare of Crohn's disease and during the following maintenance therapy. Documentation of historic medical data in questionnaires"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Jh7DgQBaQvr4GrXsjWLaFt5PLG9",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000015770",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000018353",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000018353",
+    "briefTitle": "Randomized double-blind multicenter study for anti-inflammatory effects of highly bioavailable curcumin on Crohn's disease.",
+    "officialTitle": "Randomized double-blind multicenter study for anti-inflammatory effects of highly bioavailable curcumin on Crohn's disease. - Exploratory study for effects of highly bioavailable curcumin on Crohn's disease.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2017-12-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Hamamatsu South Hospital, Centre for Gastroenterology and Inflammatory Bowel Disease Research",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hamamatsu South Hospital, Centre for Gastroenterology and Inflammatory Bowel Disease Research",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease (180 <= CDAI < 450) CDAI: Crohn's disease Activity Index"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Standard therapy for Crohn's disease (Pentasa 3 g/day) Patients take curcumin or placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Crohn's disease Activity Index"
+    ],
+    "secondaryOutcomeMeasures": [
+     "> Decrease in dosage of steroid > Improvement of endoscopic score"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_NSWRX54qnRtDEK5YTsOLKre7uoa",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2080223890",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "briefTitle": "Phase 2a clinical trial for Crohn disease using adrenomedullin",
+    "officialTitle": "Effects of adrenomedullin in biologics-resistant patients with Crohn disease: randomized, double-blind, placebo-controlled phase 2a clinical trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-05-23",
+    "primaryCompletionDate": null,
+    "completionDate": "2019-11-22",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Miyazaki",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Miyazaki",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_3fK1SrPKR7Sd1gA2VyVhlVby56Y",
+      "name": "University of Miyazaki",
+      "rorId": "0447kww10",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : adrenomedullin INN of investigational material : adrenomedullin Therapeutic category code : 249 Other hormone preparations (including antihormone preparations) Dosage and Administration for Investigational material : 8 hours infusion per day control material(s) Generic name etc : placebo INN of investigational material : placebo Therapeutic category code : --- Other Dosage and Administration for Investigational material : 8 hours infusion per day"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-183947"
+    ],
+    "primaryOutcomeMeasures": [
+     "efficacy change of CDAI at week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "safety efficacy change of CDAIat week 4 and 6 effective rate of CDAI at week 8 endoscopic evaluation (SESCD) at week 8 change of CRP at week 4 and 8 fecal immunochemical test and calprotectin at week 1"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_UFssChdequqnUiUFZyI4Hc9L20w",
+    "nctId": "NCT02520843",
+    "registryId": "NCT02520843",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02520843",
+    "url": "https://clinicaltrials.gov/study/NCT02520843",
+    "briefTitle": "An Innovative Treatment for Fistula-in-ano in Crohn Disease : Local Micro Reinjection of Autologous Fat and SVF",
+    "officialTitle": "An Innovative Treatment for Fistula-in-ano in Crohn Disease : Local Micro Reinjection of Autologous Fat and Stromal Vascular Fraction",
+    "briefSummary": "Crohn's disease is a chronic inflammation of all or part of the digestive tract,  from the mouth to the anus . .\nCell therapy is a new and promising approach for the treatment of inflammatory disease including Crohn's disease and fistulas.\nAdipose tissue seems to be an ideal source for cell therapy. This is a prospective, open, non-comparative, single center, phase I-II clinical trial. It will involve 10 patients and will be conducted over a period of 28 month.\nThis protocol is designed to evaluate, in patients with Crohn's disease and fistula-in-ano refractory to conventional medical and surgical treatment, the safety and efficacy of local microinjection of autologous adipose tissue and SVF from microaspirate .\nThe main objective is to assess tolerance and security. The secondary objective is to evaluate the effectiveness of this technique",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-10-31",
+    "primaryCompletionDate": "2018-02-28",
+    "completionDate": "2018-02-28",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assistance Publique Hopitaux De Marseille",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assistance Publique Hopitaux De Marseille",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_SExgMbykFesNfgT9fDYBVH9m8WD",
+      "name": "Assistance Publique H\u00f4pitaux de Marseille",
+      "rorId": "002cp4060",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "stromal vascular fraction (SVF)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": "2013-002602-31",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "efficacy (measured as an absence of purulent collections superior to 2 cms concerning the fistula measured clinically and by MRI)",
+     "safety (measured by an absence of fever and local inflammatories symptoms)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "improvement of quality of life (assessed by questionnaire)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Crohn's disease treated by SVF",
+      "description": "Patients with Crohn's disease and fistula-in-ano refractory to conventional medical and surgical treatment, treated by Stromal Vascular Fraction ( SVF) reinjection"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_QcKgYNk6hhcx8TpkGaLzHCkVXaH",
+    "nctId": null,
+    "registryId": "DRKS00010935",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00010935",
+    "url": "http://drks.de/search/en/trial/DRKS00010935",
+    "briefTitle": "Early Predictive parameters of Immunosuppressivetherapy in Crohn's disease (EPIC)",
+    "officialTitle": "Early Predictive parameters of Immunosuppressivetherapy in Crohn's disease (EPIC)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2010-05-01",
+    "primaryCompletionDate": null,
+    "completionDate": "2015-06-30",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 300,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AbbVie Deutschland GmbH & Co. KG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AbbVie Deutschland GmbH & Co. KG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_B4uKUWDX8VstxtKZHC5ujSLdXIc",
+      "name": "AbbVie (Germany)",
+      "rorId": "03538jp08",
+      "root": {
+       "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+       "name": "AbbVie (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease [regional enteritis]"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Group 1: Patients with a new diagnosis of active Crohn's disease: documentation of demographic data, history of Crohn's disease, previous extraintestinal manifestations, treatment with Case Report Forms for 24 months"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Proportion of patients (in %) who need immunosuppressive therapy within 24 months from enrollment with at least one of the defined major predictive parameters: - age at onset - ileocolonic disease - joint manifestations - cutaneous manifestations - steroids at first flare - no response to steroids at any flare"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Proportion of patients (in %) who are hospitalized because of their Crohn\u2019s disease within 24 months from enrollment with at least one of the above stated major predictive parameters"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JkvUDw78jMCZQBS1bJBAfoCqvER",
+    "nctId": null,
+    "registryId": "EUCTR2008-007329-38-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-007329-38",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-007329-38",
+    "briefTitle": "Multicenter, randomized, double-blind, parallel-group study of intra-erythrocyte dexamethasone versus placebo in patients with steroid-dependent Crohn?s disease - Intra-erythrocyte dexamethasone in patients with steroid-dependent Crohn?s Disease",
+    "officialTitle": "Multicenter, randomized, double-blind, parallel-group study of intra-erythrocyte dexamethasone versus placebo in patients with steroid-dependent Crohn?s disease - Intra-erythrocyte dexamethasone in patients with steroid-dependent Crohn?s Disease",
+    "briefSummary": "Main Objective: Assessment of the efficacy of ERY-DEX vs placebo in maintaining patients with steroid-dependent Crohn?s disease in clinical remission throughout 12 months without oral steroids.\n\nSecondary Objective: 1.safety of ERY-DEX; 2. emergence of new adverse effects from steroids or disappearance of those possibly pre-existing in the various subgroups of patients; 3. duration of the period of remission; 4. evaluation of the hypophysis-adrenal function; 5. study of plasma concentrations of dexamethasone; 6. effect of therapy on the metabolism of calcium and on indexes of inflammation; 7. assessing the quality of life; 8. rate of surgical resection; 9. indirect costs of care.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-02-06",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 184,
+    "enrollmentType": null,
+    "sponsorName": "ERYDEL S.P.A.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "ERYDEL S.P.A.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_JDt7iLEjrueIcD94LO8pknKW9xO",
+      "name": "Erydel (Italy)",
+      "rorId": "014tc2d37",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Patients with steroid-dependent Crohn?s Disease",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "dexamethasone sodium phosphate 250 mg/ 10 ml",
+     "dexamethasone sodium phosphate"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CRODEX01"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Proportion of patients maintaining steroid-free clinical remission (CDAI < 150) without surgery throughout 12 months."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_8lefSty0Saw3M9Y5rAZwLHVfr2Q",
+    "nctId": null,
+    "registryId": "EUCTR2008-003167-39-BE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-003167-39",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-003167-39",
+    "briefTitle": "Effet du fluconazole sur le taux d'anticorps anti-Saccharomyces cerevisiae (ASCSA) apr\u00e8s r\u00e9section chirurgicale pour maladie de Crohn.",
+    "officialTitle": "Effet du fluconazole sur le taux d'anticorps anti-Saccharomyces cerevisiae (ASCSA) apr\u00e8s r\u00e9section chirurgicale pour maladie de Crohn.",
+    "briefSummary": "Main Objective: L\u2019objectif principal de l\u2019\u00e9tude est d\u2019\u00e9valuer les effets d\u2019un traitement antifongique par fluconazole, administr\u00e9 \u00e0 la dose de 200 mg/jour par voie orale pendant six mois, sur le taux des ASCA \u00e0 6 mois chez des malades ayant \u00e9t\u00e9 op\u00e9r\u00e9s d\u2019une r\u00e9section il\u00e9ale, il\u00e9o-colique pour MC\n\nSecondary Objective: identifier la r\u00e9cidive endoscopique et clinique apr\u00e8s un traitement antifongique par fluconazole, administr\u00e9 \u00e0 la dose de 200 mg/jour par voie orale pendant six mois chez des malades ayant \u00e9t\u00e9 op\u00e9r\u00e9s d\u2019une r\u00e9section il\u00e9ale, il\u00e9o-colique pour MC",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-09-17",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "Cliniques Universitaires Saint Luc",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Cliniques Universitaires Saint Luc",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_PhyBgKQSbx6SSr3h9KBFsnmBQfV",
+      "name": "Cliniques Universitaires Saint-Luc",
+      "rorId": "03s4khd80",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn' disease",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "diflucan",
+     "FLUCONAZOLE"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "BE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "ASCA1"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Le crit\u00e8re principal visant \u00e0 d\u00e9montrer l\u2019implication potentielle de C. albicans concernera l\u2019\u00e9volution du taux des ASCA. En effet, non seulement ces anticorps semblent pr\u00e9exister \u00e0 la MC mais encore leur stabilit\u00e9 a \u00e9t\u00e9 rapport\u00e9e dans de tr\u00e8s nombreuses publications, y compris apr\u00e8s intervention chirurgicale. Une telle stabilit\u00e9 ne se con\u00e7oit qu\u2019en regard d\u2019une stimulation antig\u00e9nique continue. Dans l\u2019hypoth\u00e8se o\u00f9 cette stimulation \u00e9manerait de C. albicans, un traitement antifongique devrait la r\u00e9duire, permettant ainsi d\u2019\u00e9tablir pour la premi\u00e8re fois un lien causal entre cette levure endog\u00e8ne et un marqueur de la MC. Dans cet objectif, le crit\u00e8re principal de jugement vise \u00e0 \u00e9valuer la diminution \u00e0 6 mois des taux des ASCA d\u2019au moins 7 unit\u00e9s arbitraires par rapport aux taux mesur\u00e9s \u00e0 la visite de pr\u00e9-inclusion"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HBRmWj7men8Dlz3unbAkois9sM5",
+    "nctId": "NCT01102855",
+    "registryId": "NCT01102855",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01102855",
+    "url": "https://clinicaltrials.gov/study/NCT01102855",
+    "briefTitle": "Endomicroscopy and Crohn\u00b4s Disease",
+    "officialTitle": "Confocal Laser Endomicroscopy in Patients With Crohn\u00b4s Disease",
+    "briefSummary": "Purpose:\nThe main objective of this study is to determine endomicroscopic features of Crohn\u00b4s disease.\nBackground:\nCrohn\u00b4s disease is an inflammatory disease of the intestines that may affect any part of the gastrointestinal tract from anus to mouth, causing a wide variety of symptoms. Diagnosis is based on several histologic features including transmural pattern of inflammation, crypt abscesses and granulomas. Confocal laser endomicroscopy (CLE) is rapidly emerging as a valuable tool for gastrointestinal endoscopic imaging, enabling the endoscopist to obtain an optical biopsy of the gastrointestinal mucosa during the endoscopic procedure.\nScope:\nIn patients with Crohn\u00b4s disease.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2009-10-31",
+    "primaryCompletionDate": "2011-08-31",
+    "completionDate": "2011-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Erlangen-N\u00fcrnberg Medical School",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Erlangen-N\u00fcrnberg Medical School",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_7VDouupGiB2rCEPhElbarNsn6xQ",
+      "name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "rorId": "00f7hpc57",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u00b4s Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "HN-0002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine endomicroscopic features of Crohn\u00b4s disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Comparison of CLE findings with conventional histology."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 85,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

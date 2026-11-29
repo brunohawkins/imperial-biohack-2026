@@ -1,0 +1,106 @@
+{
+ "core": "genecore",
+ "query": "CELA3B",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_dw0TZyvwwYPcPQ2uDeDpvR4Za0",
+    "ensemblGeneId": "ENSG00000219073",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15945",
+    "symbol": "CELA3B",
+    "name": "chymotrypsin like elastase 3B",
+    "synonyms": [
+     "CBPP",
+     "ELA3B"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Elastases form a subfamily of serine proteases that hydrolyze many proteins in addition to elastin. Humans have six elastase genes which encode the structurally similar proteins elastase 1, 2, 2A, 2B, 3A, and 3B. Unlike other elastases, elastase 3B has little elastolytic activity. Like most of the human elastases, elastase 3B is secreted from the pancreas as a zymogen and, like other serine proteases such as trypsin, chymotrypsin and kallikrein, it has a digestive function in the intestine. Elastase 3B preferentially cleaves proteins after alanine residues. Elastase 3B may also function in the intestinal transport and metabolism of cholesterol. Both elastase 3A and elastase 3B have been referred to as protease E and as elastase 1, and excretion of this protein in fecal material is frequently used as a measure of pancreatic function in clinical assays. [provided by RefSeq, May 2009]",
+    "location": "1p36.12",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "23436",
+    "hgncId": "HGNC:15945",
+    "uniprotIds": [
+     "P08861"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1837",
+      "name": "Chymotrypsin like elastases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000337107.11",
+     "NM_007352.4"
+    ],
+    "omimId": [
+     "618694"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 127,
+      "expected": 143.46,
+      "oe": 0.8852,
+      "oeLower": 0.7666,
+      "oeUpper": 1.0258,
+      "constraintZ": 0.8201
+     },
+     "missense": {
+      "observed": 340,
+      "expected": 363.1,
+      "oe": 0.9364,
+      "oeLower": 0.8571,
+      "oeUpper": 1.0243,
+      "constraintZ": 0.517
+     },
+     "lossOfFunction": {
+      "observed": 34,
+      "expected": 37.163,
+      "oe": 0.9149,
+      "oeLower": 0.6961,
+      "oeUpper": 1.218,
+      "loeuf": 1.218,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 13943
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1216,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0891,
+     "medianGeneEffect": 0.0834,
+     "minGeneEffect": -0.4649,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

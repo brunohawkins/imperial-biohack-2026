@@ -1,0 +1,149 @@
+{
+ "core": "genecore",
+ "query": "IRF5",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_YjfjXq7MnITfftnNmIxRjroHI65",
+    "ensemblGeneId": "ENSG00000128604",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6120",
+    "symbol": "IRF5",
+    "name": "interferon regulatory factor 5",
+    "synonyms": [
+     "IRF-5",
+     "SLEB10"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the interferon regulatory factor (IRF) family, a group of transcription factors with diverse roles, including virus-mediated activation of interferon, and modulation of cell growth, differentiation, apoptosis, and immune system activity. Members of the IRF family are characterized by a conserved N-terminal DNA-binding domain containing tryptophan (W) repeats. Alternative promoter use and alternative splicing result in multiple transcript variants, and a 30-nt indel polymorphism (SNP rs60344245) can result in loss of a 10-aa segment. [provided by RefSeq, Dec 2016]",
+    "location": "7q32.1",
+    "chromosome": "7",
+    "strand": "+",
+    "entrezGeneId": "3663",
+    "hgncId": "HGNC:6120",
+    "uniprotIds": [
+     "Q13568"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1743",
+      "name": "Interferon regulatory factors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000357234.10",
+     "NM_001098629.3"
+    ],
+    "omimId": [
+     "607218"
+    ],
+    "orphanet": "239872",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 258,
+      "expected": 260.16,
+      "oe": 0.9917,
+      "oeLower": 0.896,
+      "oeUpper": 1.0994,
+      "constraintZ": 0.0799
+     },
+     "missense": {
+      "observed": 499,
+      "expected": 658.45,
+      "oe": 0.7578,
+      "oeLower": 0.7044,
+      "oeUpper": 0.8161,
+      "constraintZ": 2.6502
+     },
+     "lossOfFunction": {
+      "observed": 24,
+      "expected": 55.073,
+      "oe": 0.4358,
+      "oeLower": 0.3156,
+      "oeUpper": 0.6129,
+      "loeuf": 0.6129,
+      "pli": 0.068,
+      "loeufDecile": 2,
+      "loeufRank": 4785
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 5,
+     "meanGeneEffect": -0.0231,
+     "medianGeneEffect": -0.0175,
+     "minGeneEffect": -0.5915,
+     "topDependencies": [
+      {
+       "cellLineName": "KYM-1",
+       "depmapId": "ACH-000607",
+       "tissue": "kidney",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -0.5915,
+       "expression": 0.0827
+      },
+      {
+       "cellLineName": "COLO-800",
+       "depmapId": "ACH-000401",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.5724,
+       "expression": 1.5098
+      },
+      {
+       "cellLineName": "NMB",
+       "depmapId": "ACH-001367",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.5559,
+       "expression": 2.1713
+      },
+      {
+       "cellLineName": "IST-MES1",
+       "depmapId": "ACH-000569",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -0.5536,
+       "expression": 3.0153
+      },
+      {
+       "cellLineName": "PA-1 [PA1]",
+       "depmapId": "ACH-001374",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Germ Cell Tumor",
+       "geneEffect": -0.5128,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

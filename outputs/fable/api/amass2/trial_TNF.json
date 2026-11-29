@@ -1,0 +1,463 @@
+{
+ "core": "trialcore",
+ "query": "TNF inhibitor Crohn's disease OR ulcerative colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_ZNeI6sp5cybOBZyUgoIaKGGjabI",
+    "nctId": null,
+    "registryId": "DRKS00004240",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00004240",
+    "url": "http://drks.de/search/en/trial/DRKS00004240",
+    "briefTitle": "Do cutaneous adverse events significantly affect monoclonal antibody based anti-TNF therapies in inflammatory bowel disease patients? A national experience throughout all care levels through the German Inflammatory Bowel Disease Study Group.",
+    "officialTitle": "Do cutaneous adverse events significantly affect monoclonal antibody based anti-TNF therapies in inflammatory bowel disease patients? A national experience throughout all care levels through the German Inflammatory Bowel Disease Study Group. - GISG SKIN",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2012-12-01",
+    "primaryCompletionDate": null,
+    "completionDate": "2016-12-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 220,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Charit\u00e9 Campus Virchow-Klinikum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Charit\u00e9 Campus Virchow-Klinikum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_J7jutvTaQMLbIdxKogsJbDrTGjx",
+      "name": "Charit\u00e9 \u2013 Universit\u00e4tsmedizin Berlin",
+      "rorId": "001w7jn25",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease, unspecified",
+     "Ulcerative colitis, unspecified"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "All patients who begin a new anti-TNF therapy for Crohn's disease or ulcerative colitis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Primary Endpoint: Impact of a skin reaction during the preceeding month on the anti-TNF therapy in the ongoing month. Primary statistical analysis: comparison of the likelyhood of a therapy modification in a particular month if during the preceeding month (a) no skin reaction occured versus (b) a skin reaction occured"
+    ],
+    "secondaryOutcomeMeasures": [
+     "\u2022How common are skin reactions are anti-TNF related skin reactions in Crohn's disease and ulcerative colitis? \u2022which skin reactions do occur? \u2022When do they occur? \u2022Do skin reactions correlate with the disease phenotype? \u2022Does the inflammatory activity correlate with skin reactions? \u2022Do patient demographics correlate with skin reactions?? \u2022Do skin reactions correlate with concomitant mdeications?"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_G5j6VcrIQaLz0ar1QFFj4BIzTzr",
+    "nctId": "NCT03884439",
+    "registryId": "NCT03884439",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03884439",
+    "url": "https://clinicaltrials.gov/study/NCT03884439",
+    "briefTitle": "Infliximab Biosimilar Pfizer Drug Use Investigation (Crohn's Disease or Ulcerative Colitis)",
+    "officialTitle": "Infliximab BS for Intravenous Drip Infusion 100 mg Pfizer General Investigation (Crohn's Disease or Ulcerative Colitis)",
+    "briefSummary": "To collect information on the safety and effectiveness of Infliximab BS for Intravenous Drip Infusion 100 mg Pfizer against Crohn's disease or ulcerative colitis under actual status of use.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-03-18",
+    "primaryCompletionDate": "2024-02-02",
+    "completionDate": "2024-02-02",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 428,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Pfizer",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Pfizer",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+      "name": "Pfizer (United States)",
+      "rorId": "01xdqrp08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Infliximab [infliximab biosimilar 3]"
+    ],
+    "interventionMeshTerms": [
+     "Infliximab"
+    ],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [
+     "biosimilar",
+     "Crohn's Disease",
+     "Infliximab",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "B5371008",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Adverse Drug Reactions"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change of Mayo Score From Baseline to Study Completion Date for Ulcerative Colitis",
+     "Percentage of Participants With Improvement (Partial Mayo) Score for Ulcerative Colitis",
+     "Percentage of Participants With Improvement the Crohn's Disease Activity Index for Crohn's Disease",
+     "Percentage of Participants With Remission (Crohn's Disease Activity Index [CDAI]) for Crohn's Disease",
+     "Percentage of Participants With Remission (Partial Mayo) Score for Ulcerative Colitis"
+    ],
+    "minAgeYears": 0,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": "2025-03-21",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Infliximab [infliximab biosimilar 3]",
+      "description": "Patients with Crohn's Disease or Ulcerative Colitis treated by Infliximab BS"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_QEYUKYLYVeo4CElwaDZwUTcSFRL",
+    "nctId": "NCT06896305",
+    "registryId": "NCT06896305",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06896305",
+    "url": "https://clinicaltrials.gov/study/NCT06896305",
+    "briefTitle": "Impact of Exclusion Diet in Addition to Anti-TNF Therapy in Crohn's Disease and Ulcerative Colitis: a Prospective, Randomized, Double-arm, Open-label Study",
+    "officialTitle": "Impact of Diet on the Effectiveness of Anti-TNF Therapy in Inflammatory Bowel Disease: a Prospective, Randomized, Double Arm, Open-label Study",
+    "briefSummary": "This clinical study protocol aims to prospectively compare the efficacy of standard therapy with anti-TNF agents combined with the Crohn's Disease Exclusion Diet (CDED) versus anti-TNF therapy alone in adult patients with active Crohn's disease or ulcerative colitis.\nThe study will involve patients starting therapy with anti-TNF agents due to active Crohn's disease or ulcerative colitis as per standard clinical practice and in accordance with European (ECCO) guidelines.\nOne group will receive standard medical therapy only, the other will additionally receive dietary advice on how to adhere on a specific exclusion diet, the CDED.\nBy prospectively evaluating the impact of this combined approach, the study seeks to provide evidence on whether CDED can improve response to treatment and therefore improve quality of life for patients with Crohn's disease and ulcerative colitis.",
+    "acronym": "IDEA-TNF",
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-05-22",
+    "primaryCompletionDate": "2027-04-01",
+    "completionDate": "2027-10-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 80,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "IRCCS Ospedale San Raffaele",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "IRCCS Ospedale San Raffaele",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8FcNizZhjifUqpK8tHN3MykFhnr",
+      "name": "IRCCS Ospedale San Raffaele",
+      "rorId": "039zxt351",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease (CD)",
+     "Ulcerative Colitis (UC)"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "COMBINATION_PRODUCT",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "CDED (Crohn's Disease Exclusion Diet) in addition to anti-TNF therapy",
+     "Anti-TNF Therapy"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IT"
+    ],
+    "keywords": [
+     "Anti-TNF",
+     "Crohn",
+     "Crohn's Disease Exclusion Diet",
+     "Inflammatory Bowel Disease",
+     "Ulcerative colitis"
+    ],
+    "orgStudyId": "IDEA-TNF",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Efficacy of CDED in addition to anti-TNF therapy in active CD and UC versus anti-TNF therapy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Biochemical response",
+     "Early and late efficacy and persistence of benefits",
+     "Endoscopic response and endoscopic remission",
+     "Quality of life assessed using the Short-IBD-Q questionnaire",
+     "Safety of the combination of biological therapy and CDED",
+     "Sonographic improvement",
+     "Tolerability and compliance to the Crohn's Disease Exclusion Diet (CDED)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Intervention group",
+      "description": "Patients who accept participation and are randomized to receive dietary advice on the CDED diet will be included in the intervention group."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Control group",
+      "description": "The control group will receive only anti-TNF therapy as per the standard of care and guidelines recommendation"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_EKuQsl7sEqoZnROLbQNTOFL05aF",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000019958",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000023044",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000023044",
+    "briefTitle": "Research for biomarkers of inflammatory bowel disease. - Investigation of the usefulness of LRG for evaluation of disease condition after adalimumab treatments",
+    "officialTitle": "Research for biomarkers of inflammatory bowel disease. - Investigation of the usefulness of LRG for evaluation of disease condition after adalimumab treatments - Investigation of the usefulness of LRG for evaluation of disease condition after adalimumab treatments",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2018-11-20",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "Iwate Medical University Kochi Medical School Hospital Keio University School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Iwate Medical University Kochi Medical School Hospital Keio University School of Medicine",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease, ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Patients with Crohn's disease or ulcerative colitis Adalimumab administration subcutaneously for 52 weeks using the recommended dosing regimens."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "-Correlation between biomarkers and disease activity/endoscopic findings"
+    ],
+    "secondaryOutcomeMeasures": [
+     "- Change of biomarkers (LRG, fCal, CRP) and disease activity - Correlations between several biomarkers. - Cutoff value, sensitivity and specificity of biomarkers in the stage of disease activity (remission)/endscopic findings(healing) - Usefulness of biomarkers for predicting prognosis of IBD - Effects on adalimumab concentration and anti-drug antibody titer for disease activity/endoscopic findings and biomarker."
+    ],
+    "minAgeYears": 15,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_UYX0F8J3BXXha3Sc7cv5xjEY9dN",
+    "nctId": "NCT07529236",
+    "registryId": "NCT07529236",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07529236",
+    "url": "https://clinicaltrials.gov/study/NCT07529236",
+    "briefTitle": "Digestive Evolution of Children With Crohn's Disease or Ulcerative Colitis Whose Anti-TNF\u03b1 Treatment Was Switched to Ustekinumab Due to Paradoxical Psoriasis,",
+    "officialTitle": "Digestive Evolution of Children With Crohn's Disease or Ulcerative Colitis Whose Anti-TNF\u03b1 Was Switched to Ustekinumab Due to Paradoxical Psoriasis: Real Life Data",
+    "briefSummary": "Inflammatory bowel diseases (IBD) include Crohn's disease (CD) and ulcerative colitis (UC). They cause abdominal pain and chronic diarrhea and/or rectal bleeding, which can lead to weight loss and malnutrition. IBD affects people of all ages but usually appears before the age of 30, most often between the ages of 14 and 24. Childhood IBD is generally considered to be more progressive than adult IBD. Although there is no cure for IBD, many medications can help reduce inflammation and relieve IBD symptoms. Anti-TNF drugs (infliximab and adalimumab) are used early in high-risk patients or when standard treatments have failed. Cutaneous side effects are common in pediatrics (\\>10%), primarily psoriasiform eruptions (41%), often exudative, affecting skin folds and scalp, recurrent skin infections (20%), and eczematous eruptions (10%). Only 5% of patients need to discontinue treatment due to these side effects. In such cases, the recommended treatment is ustekinumab (European guidelines). While this treatment has been described as effective in patients who have failed anti-TNF\u03b1 therapy, little data is available on the gastrointestinal and dermatological outcomes of patients on anti-TNF\u03b1 therapy who switch to ustekinumab for dermatological reasons.",
+    "acronym": "INFLISWITCH",
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-04-20",
+    "primaryCompletionDate": "2027-10-01",
+    "completionDate": "2027-10-01",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Centre Hospitalier Universitaire de Nice",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Centre Hospitalier Universitaire de Nice",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5aHDcYAfe7swtS743ZYKnAa7Hmo",
+      "name": "Centre Hospitalier Universitaire de Nice",
+      "rorId": "05qsjq305",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Chronic Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "switch of anti TNF for ustekinumab for paradoxical psoriasis."
+    ],
+    "interventionMeshTerms": [
+     "Ustekinumab"
+    ],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": "25-PP-16",
+    "secondaryIds": [
+     "IDRCB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Proportion of patients maintaining UC or CD control between anti-TNF-\u03b1 discontinuation (M0) and 3-6 months of ustekinumab treatment (M3-M6)",
+     "Proportion of patients maintaining UC or CD control between anti-TNF-\u03b1 discontinuation (M0) and 3-6 months of ustekinumab treatment (M3-M6)",
+     "Proportion of patients maintaining UC or CD control between anti-TNF-\u03b1 discontinuation (M0) and 3-6 months of ustekinumab treatment (M3-M6)",
+     "Proportion of patients maintaining UC or CD control between anti-TNF-\u03b1 discontinuation (M0) and 3-6 months of ustekinumab treatment (M3-M6)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Specify the dermatological evolution of patients with IBD after stopping anti-TNF\u03b1 and introduction of ustekinumab for paradoxical psoriasis resistant to usual treatments.",
+     "Specify the dermatological evolution of patients with IBD after stopping anti-TNF\u03b1 and introduction of ustekinumab for paradoxical psoriasis resistant to usual treatments.",
+     "Specify the dermatological evolution of patients with IBD after stopping anti-TNF\u03b1 and introduction of ustekinumab for paradoxical psoriasis resistant to usual treatments.",
+     "Specify the dermatological evolution of patients with IBD after stopping anti-TNF\u03b1 and introduction of ustekinumab for paradoxical psoriasis resistant to usual treatments."
+    ],
+    "minAgeYears": 6,
+    "maxAgeYears": 17,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "OTHER",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "OTHER",
+      "title": "ustekinumab",
+      "description": "switch of anti TNF for ustekinumab for paradoxical psoriasis."
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

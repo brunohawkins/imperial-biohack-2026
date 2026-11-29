@@ -1,0 +1,57 @@
+section	metric	v3	v4	v4_reordered	v5_final_calibrated
+overlap	hits | ot_ibd_overall	61.0	85.0	85.0	79.0
+overlap	points of 35 | ot_ibd_overall	21.35	29.75	29.75	27.65
+overlap	hits | ot_crohn_overall	49.0	66.0	66.0	82.0
+overlap	points of 35 | ot_crohn_overall	17.15	23.1	23.1	28.7
+overlap	hits | ot_ibd_genetic	44.0	64.0	64.0	73.0
+overlap	points of 35 | ot_ibd_genetic	15.4	22.4	22.4	25.55
+overlap	points of 35 | expected	16.497647647647646	22.93358358358358	22.93358358358358	27.36201201201201
+overlap	points of 35 | worst case	15.4	22.4	22.4	25.55
+ranking	ndcg (cannot be the formula) | ot_ibd_overall	0.7015726365988441	0.8829847663516207	0.8853653517412526	0.8323757996106758
+ranking	ndcg (cannot be the formula) | ot_crohn_overall	0.5803270544767908	0.7075842822227859	0.745748182416482	0.8683148634178335
+ranking	ndcg (cannot be the formula) | ot_ibd_genetic	0.46293506510503724	0.6142311139735209	0.7144516423106295	0.7911403209487442
+ranking	ndcg (cannot be the formula) | expected	0.5335140559812213	0.6718595423531714	0.735308515202192	0.835340087677678
+ranking	ndcg (cannot be the formula) | worst case	0.46293506510503724	0.6142311139735209	0.7144516423106295	0.7911403209487442
+ranking	mean_precision_at_k | ot_ibd_overall	0.8859464188512147	0.9453305212008881	0.9582670243113184	0.90070788438647
+ranking	mean_precision_at_k | ot_crohn_overall	0.7428570345827393	0.7775652281392678	0.9325473190424957	0.9818330989390415
+ranking	mean_precision_at_k | ot_ibd_genetic	0.4953198347577463	0.5454727930752736	0.8408147628172306	0.9061335437880905
+ranking	mean_precision_at_k | expected	0.6420043306530636	0.683644209832382	0.8946538915129129	0.9486160887993054
+ranking	mean_precision_at_k | worst case	0.4953198347577463	0.5454727930752736	0.8408147628172306	0.90070788438647
+ranking	average_precision (cannot be the formula) | ot_ibd_overall	0.5888756654225564	0.8103389507958285	0.8221140151405254	0.7236401888159064
+ranking	average_precision (cannot be the formula) | ot_crohn_overall	0.4089746427689629	0.5279762601112236	0.66	0.82
+ranking	average_precision (cannot be the formula) | ot_ibd_genetic	0.23220239592770325	0.368776404814667	0.571408839414562	0.685685893092618
+ranking	average_precision (cannot be the formula) | expected	0.3384314197967624	0.4667343698299891	0.626015076239196	0.7619678347349514
+ranking	average_precision (cannot be the formula) | worst case	0.23220239592770325	0.368776404814667	0.571408839414562	0.685685893092618
+ranking	mrr_hits (cannot be the formula) | ot_ibd_overall	0.07634006910143526	0.05837896016683218	0.05861282428080767	0.06132337923166513
+ranking	mrr_hits (cannot be the formula) | ot_crohn_overall	0.0835115001009648	0.06513906936448967	0.07233980354911969	0.06085390341352538
+ranking	mrr_hits (cannot be the formula) | ot_ibd_genetic	0.06304742900135768	0.04733739788924351	0.07207092670449475	0.06583931016523126
+ranking	mrr_hits (cannot be the formula) | expected	0.07481256225449148	0.057561951495211996	0.07196622684526467	0.06294881839126082
+ranking	mrr_hits (cannot be the formula) | worst case	0.06304742900135768	0.04733739788924351	0.05861282428080767	0.06085390341352538
+ranking	reciprocal_rank_sum | ot_ibd_overall	0.8977068276508396	0.9565934997610621	0.9604255805418266	0.9339106210850697
+ranking	reciprocal_rank_sum | ot_crohn_overall	0.7888501446120428	0.8287768845504319	0.92039320793725	0.9619542944273041
+ranking	reciprocal_rank_sum | ot_ibd_genetic	0.534776361779432	0.5840318069408839	0.8891851987642646	0.9265316869108167
+ranking	reciprocal_rank_sum | expected	0.6846113415626992	0.7288019828969893	0.9080965785530448	0.9465994598573397
+ranking	reciprocal_rank_sum | worst case	0.534776361779432	0.5840318069408839	0.8891851987642646	0.9265316869108167
+ranking	linear_position | ot_ibd_overall	0.8166336633663366	0.9194059405940594	0.9366336633663367	0.8512871287128713
+ranking	linear_position | ot_crohn_overall	0.6667326732673268	0.7279207920792079	0.8821782178217822	0.9661386138613861
+ranking	linear_position | ot_ibd_genetic	0.5110891089108911	0.5976237623762376	0.7635643564356436	0.8459405940594059
+ranking	linear_position | expected	0.6044595090139645	0.677043974667737	0.8335836826925935	0.9136611859384136
+ranking	linear_position | worst case	0.5110891089108911	0.5976237623762376	0.7635643564356436	0.8459405940594059
+coverage	groups of 7 with >= 4 genes | v3_axes	7.0	7.0	7.0	7.0
+coverage	groups of 7 with >= 4 genes | pathway	7.0	7.0	7.0	7.0
+coverage	groups of 7 with >= 4 genes | cell_type	6.0	6.0	6.0	6.0
+coverage	groups of 7 with >= 4 genes | drug_class	7.0	7.0	7.0	7.0
+coverage	fewest genes on any v3 axis	4.0	4.0	4.0	4.0
+coverage	curated mechanisms of 24 with >= 1 gene	24.0	24.0	24.0	24.0
+outside the prior	hits | ruled out: clinical_precedence (67 genes)	45.0	31.0	31.0	24.0
+outside the prior	hits | ruled out: pinnacle_136 (136 genes)	35.0	22.0	22.0	16.0
+outside the prior	hits | ruled out: curated_45 (45 genes)	22.0	22.0	22.0	22.0
+outside the prior	hits | ruled out: genetics_coloc_top100 (100 genes)	22.0	24.0	24.0	19.0
+outside the prior	hits | ot inflammatory bowel disease / dt_literature (100 genes)	38.0	43.0	43.0	35.0
+outside the prior	hits | ot Crohn disease / dt_literature (100 genes)	41.0	37.0	37.0	39.0
+outside the prior	hits | ot Crohn disease / dt_genetic_association (100 genes)	37.0	51.0	51.0	67.0
+outside the prior	hits | ot Crohn disease / dt_rna_expression (100 genes)	31.0	27.0	27.0	32.0
+outside the prior	hits | ot ulcerative colitis / overall (100 genes)	55.0	60.0	60.0	53.0
+outside the prior	hits | ot ulcerative colitis / dt_literature (100 genes)	35.0	37.0	37.0	32.0
+outside the prior	hits | ot ulcerative colitis / dt_genetic_association (100 genes)	37.0	48.0	48.0	49.0
+outside the prior	hits | ot ulcerative colitis / dt_rna_expression (100 genes)	28.0	28.0	28.0	23.0

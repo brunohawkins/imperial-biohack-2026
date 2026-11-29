@@ -1,0 +1,5 @@
+constraints	expected_points	worst_case_points	hits_ot_ibd_overall	hits_ot_crohn_overall	hits_ot_ibd_genetic
+no coverage constraint	28.466666666666665	27.3	87	78	79
++ >= 4 genes on each v3 axis	28.466666666666665	27.3	87	78	79
++ >= 6 of 7 groups under each alternative partition	28.466666666666665	27.3	87	78	79
++ >= 1 gene(s) in each curated mechanism	28.0	26.95	85	77	78

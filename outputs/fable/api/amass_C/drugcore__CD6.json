@@ -1,0 +1,83 @@
+{
+ "core": "drugcore",
+ "query": "CD6",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_Ri4bh03wEQEI6tDBuGzW9NeGPRx",
+    "chemblId": "CHEMBL2109485",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109485",
+    "name": "ONCOLYSIN CD6",
+    "description": "Unknown drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+    "synonyms": [
+     "ONCOLYSIN CD6"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE1",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "T-cell differentiation antigen CD6 binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000013725",
+        "symbol": "CD6",
+        "name": "CD6 molecule",
+        "synonyms": [
+         "Tp120",
+         "TP120"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_MwjjXnNY3cAkCaOczVe5vK1HQ12",
+    "chemblId": "CHEMBL1743033",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1743033",
+    "name": "ITOLIZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 3 (across all indications), with 11 investigational indications.",
+    "synonyms": [
+     "BMAB-600",
+     "Bmab 600",
+     "EQ-001",
+     "EQ001",
+     "Itolizumab",
+     "T1h"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "T-cell differentiation antigen CD6 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000013725",
+        "symbol": "CD6",
+        "name": "CD6 molecule",
+        "synonyms": [
+         "Tp120",
+         "TP120"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

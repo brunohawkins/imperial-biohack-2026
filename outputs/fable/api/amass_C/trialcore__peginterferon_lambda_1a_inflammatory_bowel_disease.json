@@ -1,0 +1,1027 @@
+{
+ "core": "trialcore",
+ "query": "peginterferon lambda-1a inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_V3dXFykejUVE9sTnqaNzGuJs8pz",
+    "nctId": "NCT04388709",
+    "registryId": "NCT04388709",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04388709",
+    "url": "https://clinicaltrials.gov/study/NCT04388709",
+    "briefTitle": "Interferon Lambda Therapy for COVID-19",
+    "officialTitle": "A Randomized Phase 2 Trial of Peginterferon Lambda-1a (Lambda) for the Treatment of Hospitalized Patients Infected With SARS-CoV-2 With Non-critical Illness",
+    "briefSummary": "The main purpose of this research study is to test the safety and effectiveness of an investigational drug peginterferon lambda-1a in treating COVID-19.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-09-30",
+    "primaryCompletionDate": "2021-02-05",
+    "completionDate": "2021-02-05",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Icahn School of Medicine at Mount Sinai",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Eiger BioPharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Icahn School of Medicine at Mount Sinai",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_EAxqP24hcM5pWsVTTiSMvjJX9f6",
+      "name": "Icahn School of Medicine at Mount Sinai",
+      "rorId": "04a9tmd77",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Eiger BioPharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_VH3hultBctABVR692XjOfMpd821",
+       "name": "Eiger Biopharmaceuticals (United States)",
+       "rorId": "039945b55",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "SARS-CoV-2"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Peginterferon Lambda-1A"
+    ],
+    "interventionMeshTerms": [
+     "Interferon Lambda",
+     "peginterferon lambda-1a"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "Lambda",
+     "Peginterferon lambda-1a",
+     "SARS-CoV-2"
+    ],
+    "orgStudyId": "GCO 20-0820",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of participants with resolution of hypoxia"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Days with fever",
+     "Number of adverse events.",
+     "Overall survival",
+     "Rate of progression to requiring critical care",
+     "Time to discharge",
+     "Time to resolution of fever"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Due to the number of competing trials at their site, the study team has closed enrollment and withdrawn this trial.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "NO_INTERVENTION",
+      "title": "Best supportive care",
+      "description": "Best supportive care"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Peginterferon lambda-1a",
+      "description": "Peginterferon lambda-1a (Lambda) 180mcg subcutaneous injection once"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Rv4sS9oQGIoNVXw4ERQp7YRMhO9",
+    "nctId": "NCT05070364",
+    "registryId": "NCT05070364",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05070364",
+    "url": "https://clinicaltrials.gov/study/NCT05070364",
+    "briefTitle": "Phase 3 Study to Evaluate the Efficacy and Safety of Peginterferon Lambda for 48 Weeks in Patients With Chronic HDV",
+    "officialTitle": "Phase 3, Randomized, Open-Label, Parallel Arm Study to Evaluate the Efficacy and Safety of 180 mcg Peginterferon Lambda-1a (Lambda) Subcutaneous Injection for 48 Weeks in Patients With Chronic Hepatitis Delta Virus (HDV) Infection (LIMT-2)",
+    "briefSummary": "The Phase 3 LIMT-2 study will evaluate the safety and efficacy of Peginterferon Lambda treatment for 48 weeks with 24 weeks follow-up compared to no treatment for 12 weeks in patients chronically infected with HDV. The primary analysis will compare the proportion of patients with HDV RNA \\< LLOQ at the 24-week post-treatment visit in the Peginterferon Lambda treatment group vs the proportion of patients with HDV RNA \\< LLOQ at the Week 12 visit in the no-treatment comparator group.",
+    "acronym": "LIMT-2",
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "ACTIVE_NOT_RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-12-21",
+    "primaryCompletionDate": "2024-06-15",
+    "completionDate": "2025-01-15",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 150,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Eiger BioPharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Eiger BioPharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VH3hultBctABVR692XjOfMpd821",
+      "name": "Eiger Biopharmaceuticals (United States)",
+      "rorId": "039945b55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Hepatitis Delta Virus"
+    ],
+    "conditionMeshTerms": [
+     "Hepatitis D"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Peginterferon Lambda-1a"
+    ],
+    "interventionMeshTerms": [
+     "peginterferon lambda-1a"
+    ],
+    "facilityCountries": [
+     "IL",
+     "TR",
+     "ES",
+     "FR",
+     "BE",
+     "RO",
+     "US",
+     "MD",
+     "IT",
+     "DE",
+     "BG",
+     "GE"
+    ],
+    "keywords": [
+     "HDV",
+     "Hepatitis D",
+     "Viral Hepatitis"
+    ],
+    "orgStudyId": "EIG-LMD-002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Durable Virologic Response"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "NO_INTERVENTION",
+      "title": "No treatment for 12 weeks",
+      "description": "No treatment for 12 weeks followed by Peginterferon Lambda 180 mcg once weekly for 48 weeks and 24 weeks follow-up"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Peginterferon Lambda for 48 weeks",
+      "description": "Peginterferon Lambda 180 mcg once weekly for 48 weeks with 24 weeks follow-up"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_J7N3sKEU83Ai4fG6aS8X0GsGDFP",
+    "nctId": "NCT04354259",
+    "registryId": "NCT04354259",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04354259",
+    "url": "https://clinicaltrials.gov/study/NCT04354259",
+    "briefTitle": "Interferon Lambda for Immediate Antiviral Therapy at Diagnosis in COVID-19",
+    "officialTitle": "Interferon Lambda for Immediate Antiviral Therapy at Diagnosis (ILIAD): A Phase II Randomized, Double-blind, Placebo-controlled, Multicenter Trial to Evaluate the Effect of Peginterferon Lambda for the Treatment of COVID-19",
+    "briefSummary": "Interferon lambda is one of the main arms of the innate antiviral immune response and is critical for controlling respiratory viral infections in mice. Interferon lambda has a better side effect profile than other interferons because of the limited tissue distribution of its receptor. Peginterferon lambda is a long-acting form that has been studied extensively in human trials in viral hepatitis, confirming its safety. We propose to evaluate peginterferon-lambda in ambulatory and hospitalized patients with mild to moderate COVID-19.",
+    "acronym": "ILIAD",
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-05-13",
+    "primaryCompletionDate": "2022-08-19",
+    "completionDate": "2022-12-08",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 157,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University Health Network, Toronto",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Michael Garron Hospital"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University Health Network, Toronto",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_PtPoy0tiRonAbaoj47oH08ZQDr0",
+      "name": "University Health Network",
+      "rorId": "042xt5161",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Michael Garron Hospital",
+      "organization": {
+       "amassId": "AMOC_5jM3up0Xj0KRRElMwfk68ROxWRa",
+       "name": "Toronto East General Hospital",
+       "rorId": "03sm16s30",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Covid-19",
+     "Sars-CoV2"
+    ],
+    "conditionMeshTerms": [
+     "COVID-19"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Peginterferon Lambda-1A",
+     "placebo"
+    ],
+    "interventionMeshTerms": [
+     "peginterferon lambda-1a"
+    ],
+    "facilityCountries": [
+     "BR",
+     "CA"
+    ],
+    "keywords": [
+     "peginterferon lambda"
+    ],
+    "orgStudyId": "20-5334",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Cohort A (Ambulatory) - Proportion swab negative at day 7 (Primary efficacy endpoint)",
+     "Cohort A (Ambulatory) - Treatment-emergent and treatment related serious adverse events (Primary Safety Endpoint)",
+     "Cohort B (Hospitalized) - Ordinal Scale (Primary Efficacy Endpoint)",
+     "Cohort B (Hospitalized) - treatment-emergent and treatment-related serious adverse events (Primary Safety Endpoint)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Cohort A (Ambulatory) - Adverse and serious adverse events (Clinical Outcome #4)",
+     "Cohort A (Ambulatory) - COVID-19 in household contacts (Transmission Outcome #2)",
+     "Cohort A (Ambulatory) - Correlation with interferon lambda 4 genotype (Virologic/Immunological Outcome #5)",
+     "Cohort A (Ambulatory) - Hospitalization (Clinical Outcome #3)",
+     "Cohort A (Ambulatory) - Proportion viremic (Virologic/Immunological Outcome #3)",
+     "Cohort A (Ambulatory) - Proportion with antibodies (Virologic/Immunological Outcome #4)",
+     "Cohort A (Ambulatory) - Swab negative at day 3 (Virologic/Immunological Outcome #1)",
+     "Cohort A (Ambulatory) - Symptom Resolution (Clinical Outcome #1)",
+     "Cohort A (Ambulatory) - Symptom severity scores (Clinical Outcome #2)",
+     "Cohort A (Ambulatory) - Symptoms in household contacts (Transmission Outcome #1)",
+     "Cohort A (Ambulatory) - Time RNA negativity (Virologic/Immunological Outcome #2)",
+     "Cohort B (Hospitalized) - Adverse (AEs) and Serious Adverse Events (SAEs) (Clinical Outcome #9)",
+     "Cohort B (Hospitalized) - All-cause mortality (Clinical Outcome #6)",
+     "Cohort B (Hospitalized) - COVID-19-related mortality (Clinical Outcome #8)",
+     "Cohort B (Hospitalized) - Change in respiratory symptom score (Clinical Outcome #5)",
+     "Cohort B (Hospitalized) - Correlation with interferon lambda 4 (IFNL4) genotype (Virologic/Immunological Outcome #4)",
+     "Cohort B (Hospitalized) - Dose reduction or dose omission (Clinical Outcome #10)",
+     "Cohort B (Hospitalized) - ICU admission (Clinical Outcome #2)",
+     "Cohort B (Hospitalized) - Inflammatory Markers (Virologic/Immunological Outcome #14)",
+     "Cohort B (Hospitalized) - Inflammatory Markers (Virologic/Immunological Outcome #15)",
+     "Cohort B (Hospitalized) - Inflammatory Markers (Virologic/Immunological Outcome #16)",
+     "Cohort B (Hospitalized) - Inflammatory Markers (Virologic/Immunological Outcome #17)",
+     "Cohort B (Hospitalized) - Inflammatory Markers (Virologic/Immunological Outcome #18)",
+     "Cohort B (Hospitalized) - Inflammatory Markers (Virologic/Immunological Outcome #19)",
+     "Cohort B (Hospitalized) - Length of hospital stay (Clinical Outcome #4)",
+     "Cohort B (Hospitalized) - Need for intubation (Clinical Outcome #3)",
+     "Cohort B (Hospitalized) - Ordinal scale (Clinical Outcome #1)",
+     "Cohort B (Hospitalized) - Proportion negative swab. (Virologic/Immunological Outcome #2)",
+     "Cohort B (Hospitalized) - Proportion with Antibody (Virologic/Immunological) Outcome #20)",
+     "Cohort B (Hospitalized) - Proportion with viremia (Virologic/Immunological Outcome #21)",
+     "Cohort B (Hospitalized) - Quantitative viral load by nasal swab (Virologic/Immunological Outcome #3)",
+     "Cohort B (Hospitalized) - Readmission to hospital (Clinical Outcome #7)",
+     "Cohort B (Hospitalized) - Safety Markers (Virologic/Immunological Outcome #10)",
+     "Cohort B (Hospitalized) - Safety Markers (Virologic/Immunological Outcome #11)",
+     "Cohort B (Hospitalized) - Safety Markers (Virologic/Immunological Outcome #12)",
+     "Cohort B (Hospitalized) - Safety Markers (Virologic/Immunological Outcome #13)",
+     "Cohort B (Hospitalized) - Safety Markers (Virologic/Immunological Outcome #5)",
+     "Cohort B (Hospitalized) - Safety Markers (Virologic/Immunological Outcome #6)",
+     "Cohort B (Hospitalized) - Safety Markers (Virologic/Immunological Outcome #7)",
+     "Cohort B (Hospitalized) - Safety Markers (Virologic/Immunological Outcome #8)",
+     "Cohort B (Hospitalized) - Safety Markers (Virologic/Immunological Outcome #9)",
+     "Cohort B (Hospitalized) - Time to viral negativity (Virologic/Immunological Outcome #1)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Ambulatory Cohort - placebo",
+      "description": "Patients in the arm will be given a single injection of 0.9% sodium chloride (normal saline) solution at baseline (day 0). A plastic 1 mL syringe will be prefilled by the study pharmacy. Each syringe will contain 0.5 mL (0.45 mL to match the volume of the Interferon plus 0.05 mL overfill) to allow for needle priming by the unblinded study nurse."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Hospitalized Cohort - placebo",
+      "description": "Patients in the arm will be given an injection of 0.9% sodium chloride (normal saline) solution at baseline (day 0). A plastic 1 mL syringe will be prefilled by the study pharmacy. Each syringe will contain 0.5 mL (0.45 mL to match the volume of the Interferon plus 0.05 mL overfill) to allow for needle priming by the unblinded study nurse. Patients will be administered a second dose of placebo on day 5."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Hospitalized Cohort - Treatment",
+      "description": "To receive a dose of peginterferon lambda 180\u00b5g SC at baseline and a second dose on day 5."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ambulatory Cohort - Treatment",
+      "description": "to receive a single dose of peginterferon lambda 180\u00b5g SC at baseline (day 0)."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_TzXkLMy7riLVxHE5qx61bcAe2S8",
+    "nctId": null,
+    "registryId": "EUCTR2021-003665-35-DE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2021-003665-35",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2021-003665-35",
+    "briefTitle": "A Phase 3, Randomized, Open-Label, Parallel Arm Study to Evaluate the Efficacy and Safety of 180 mcg Peginterferon Lambda-1a (Lambda) Subcutaneous Injection for 48 Weeks in Patients with Chronic Hepatitis Delta Virus (HDV) Infection",
+    "officialTitle": "A Phase 3, Randomized, Open-Label, Parallel Arm Study to Evaluate the Efficacy and Safety of 180 mcg Peginterferon Lambda-1a (Lambda) Subcutaneous Injection for 48 Weeks in Patients with Chronic Hepatitis Delta Virus (HDV) Infection - LIMT-2",
+    "briefSummary": "Main Objective: To compare the proportion of patients with HDV RNA < LLOQ (target detected [TD] or target not detected [TND]) at 24 weeks post-treatment (Week 72) following 48 weeks of treatment in Arm 1 to the proportion of patients with no treatment achieving HDV RNA level < LLOQ (TD or TND) at Week 12 in Arm 2.\n\nSecondary Objective: 1.To compare the proportion of patients with HDV RNA 2.To compare the composite virologic and biochemical response rate at 24 weeks post-treatment (Week 72) in Arm 1 and at Week 12 in Arm 2. Composite virologic and biochemical response is defined by both of the following bullets: o = 2 log10 reduction in HDV RNA relative to baseline or HDV RNA < LLOQ (TD or TND); and o ALT normalization",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-05-03",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 150,
+    "enrollmentType": null,
+    "sponsorName": "Eiger BioPharmaceuticals, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Eiger BioPharmaceuticals, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VH3hultBctABVR692XjOfMpd821",
+      "name": "Eiger Biopharmaceuticals (United States)",
+      "rorId": "039945b55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Chronic Hepatitis Delta Virus (HDV) Infection",
+     "Hepatitis D",
+     "Virus Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Pegylated Interferon Lambda-1a",
+     "Peginterferon lambda-1A"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "ES",
+     "UA",
+     "TR",
+     "IL",
+     "RU",
+     "IT",
+     "FR",
+     "BE",
+     "RO",
+     "BG",
+     "DE",
+     "MD"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EIG-LMD-002",
+     "133 743"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): \u00b7 The primary endpoint is the proportion of patients with HDV RNA o Lambda arm (Arm 1): the proportion of patients with HDV RNA o No treatment arm (Arm 2): the proportion of patients with HDV RNA Note: All efficacy analyses will be performed in patients who have received at least 1 dose of study drug.",
+     "Timepoint(s) of evaluation of this end point: HDV RNA < LLOQ (TD or TND) at 24 weeks Post-TRx (Arm1) versus 12 weeks Post-No TRx (Arm 2)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): 1. The proportion of patients with HDV RNA o Lambda arm (Arm 1): the proportion of patients with HDV RNA o No treatment arm (Arm 2): the proportion of patients with HDV RNA 2. Composite virologic and biochemical response rate, defined as follows for each treatment arm: o Lambda arm (Arm 1): the proportion of patients with both (a) = 2 log10 reduction in HDV RNA relative to baseline or HDV RNA < LLOQ (TD or TND)]",
+     "and (b) ALT normalization at 24 weeks post-treatment (Week 72) o No-treatment arm (Arm 2): the proportion of patients with both (a) = 2 log10 reduction in HDV RNA relative to baseline or HDV RNA < LLOQ (TD or TND)]",
+     "and (b) ALT normalization at Week 12.",
+     "Timepoint(s) of evaluation of this end point: 1. The proportion of patients with HDV RNA o Lambda arm(Arm 1): the proportion of patients with HDV RNA o No treatment arm(Arm 2): the proportion of patients with HDV RNA 2.Composite virologic and biochemical response rate, defined as follows for each treatment arm:o Lambda arm(Arm 1): the proportion of patients with both(a) = 2 log10 reduction in HDV RNA relative to baseline or HDV RNA<LLOQ(TD or TND)]",
+     "and(b)ALT normalization at 24 weeks posttreatment(Week 72) o No-treatment arm(Arm 2):the proportion of patients with both(a)=2log10 reduction in HDV RNA relative to baseline or HDV RNA< LLOQ(TD or TND)]",
+     "and (b)ALT normalization at Week 12."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_XCT8VQnqqD0qUPNGmLHFXbYeHBv",
+    "nctId": null,
+    "registryId": "NL-OMON44555",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "url": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "briefTitle": "Immunological profiles in Inflammatory Bowel Disease",
+    "officialTitle": "Immunological profiles in Inflammatory Bowel Disease - Immunological profiles in IBD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-11-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rijnstate Ziekenhuis",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rijnstate Ziekenhuis",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_T19klSXzr6tNiFvKo0qrkKRfHSB",
+      "name": "Rijnstate Hospital",
+      "rorId": "0561z8p38",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "IBD",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn's Disease",
+     "Gutmucosa",
+     "Immunology",
+     "Ulcerative Colitis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62103.091.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The description of the different mucosal T-cell and serological biomarker immunological profiles at baseline and follow up in newly diagnosed IBD patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The correlation between these different immunologic profiles and clinical indicators of disease activity, disease course and response to the received therapy. To assess clinical disease activity in case of Crohn*s disease (CD) the Harvey-Bradshaw severity Index and in case of Ulcerative Colitis (UC) the simple clinical activity index will be used. To assess endoscopic activity in case of CD the simple endoscopic score Crohn*s disease (SES-CD) and in case of UC the MAYO score will be used."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_7I8dxxbCgZJ7NRGnBSdFBdE8XSx",
+    "nctId": null,
+    "registryId": "ACTRN12613001292763",
+    "sourceRegistry": "anzctr",
+    "sourceUrl": "https://anzctr.org.au/ACTRN12613001292763.aspx",
+    "url": "https://anzctr.org.au/ACTRN12613001292763.aspx",
+    "briefTitle": "Predicting response to biologics in inflammatory bowel disease",
+    "officialTitle": "Predicting response to biologics in inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2013-10-01",
+    "primaryCompletionDate": null,
+    "completionDate": "2014-12-16",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 160,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Otago Christchurch",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Otago Christchurch",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Pk7yPhfbWB3u2BS5Jxj4SGt3O9L",
+      "name": "University of Otago",
+      "rorId": "01jmxt844",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease",
+     "Oral and Gastrointestinal - Inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "This is an observational study. Patients receiving biologic therapy for treatment of inflammatory bowel disease will be recruited. Disease activity will be recorded prior to therapy and during therapy. Blood samples will be collected just prior to a dose to measure concentrations of biologic drug and anti-drug antibodies, and both will be correlated with disease activity. This includes CDAI, HBI and SCCAI. Patients will be seen for blood samples and to record disease activity on between 1 or 3 occasions after starting therapy, after at least 12 weeks of therapy, when they are failing therapy and again if they change to a second biologic drug, after at least 12 weeks."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NZ"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Nil"
+    ],
+    "primaryOutcomeMeasures": [
+     "Response to biologic as determined by disease activity index is correlated with biologic trough concentration.[ During treatment, at least 12 weeks after commencing treatment, compared to baseline.]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Response to biologic as determined by disease activity index, correlated with anti-drug antibody concentration[ At least 12 weeks after commencing treatment, compared to baseline]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_QnptSBS0Dh5s2N2Cff6WManTpAo",
+    "nctId": "NCT01525810",
+    "registryId": "NCT01525810",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01525810",
+    "url": "https://clinicaltrials.gov/study/NCT01525810",
+    "briefTitle": "Three-year Follow-up Study of Subjects Who Participated in a Previous Lambda (BMS-914143) Chronic Hepatitis C Clinical Trial",
+    "officialTitle": "A Long-Term Follow-Up Study of Subjects Who Participated in a Clinical Trial in Which Peginterferon Lambda-1a (BMS-914143) Was Administered for the Treatment of Chronic Hepatitis C",
+    "briefSummary": "The primary purpose of this study is to determine whether the hepatitis C virus continues to remain unable to be detected in subjects who were previously treated with BMS-914143 and achieved sustained virologic response",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2012-03-31",
+    "primaryCompletionDate": "2014-11-30",
+    "completionDate": "2014-11-30",
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 218,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Bristol-Myers Squibb",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Hepatitis C"
+    ],
+    "conditionMeshTerms": [
+     "Hepatitis C"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Peginterferon Lambda-1a (BMS-914143)"
+    ],
+    "interventionMeshTerms": [
+     "peginterferon lambda-1a"
+    ],
+    "facilityCountries": [
+     "AU",
+     "NL",
+     "US",
+     "GR",
+     "NZ",
+     "ES",
+     "PL",
+     "RO",
+     "AR",
+     "KR",
+     "IT",
+     "FR",
+     "MX",
+     "DE",
+     "FI",
+     "BE",
+     "PR",
+     "CA",
+     "AT"
+    ],
+    "keywords": [],
+    "orgStudyId": "AI452-016",
+    "secondaryIds": [
+     "2011-005293-31"
+    ],
+    "primaryOutcomeMeasures": [
+     "Durability of virologic response (time to loss of virologic response)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Duration of persistence of anti-Lambda antibodies in subjects who are positive for anti-Lambda antibodies at end of treatment in the parent study",
+     "Long-term progression of liver disease"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Subjects treated with Peginterferon Lambda-1a (BMS-914143)",
+      "description": "Subjects who participated in a clinical trial in which Peginterferon Lambda-1a (BMS-914143) was administered for the treatment of chronic hepatitis C"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_4rJPB3ycFRzkoxdmyEK6xmmtBam",
+    "nctId": "NCT04344600",
+    "registryId": "NCT04344600",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04344600",
+    "url": "https://clinicaltrials.gov/study/NCT04344600",
+    "briefTitle": "Peginterferon Lambda-1a for the Prevention and Treatment of SARS-CoV-2 (COVID-19) Infection",
+    "officialTitle": "Peginterferon Lambda-1a for the Prevention and Treatment of SARS-CoV-2 Infection",
+    "briefSummary": "This is a phase 2b prospective, randomized, single-blind, controlled trial of a single subcutaneous injection of peginterferon lambda-1a versus placebo for prevention of SARS-CoV-2 infection in non-hospitalized participants at high risk for infection due to household exposure to an individual with coronavirus disease (COVID-19). The study will also evaluate the regimens participants with asymptomatic SARS-CoV-2 infection detected at study entry. All participants will be followed for up to 12 weeks.",
+    "acronym": "PROTECT",
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-06-29",
+    "primaryCompletionDate": "2021-09-24",
+    "completionDate": "2021-09-24",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 6,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Eiger BioPharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Eiger BioPharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_VH3hultBctABVR692XjOfMpd821",
+       "name": "Eiger Biopharmaceuticals (United States)",
+       "rorId": "039945b55",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Sars-CoV-2 Infection"
+    ],
+    "conditionMeshTerms": [
+     "COVID-19"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Peginterferon lambda alfa-1a subcutaneous injection",
+     "Saline"
+    ],
+    "interventionMeshTerms": [
+     "Sodium Chloride"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "COVID-19",
+     "Lambda interferon",
+     "SARS-CoV-2"
+    ],
+    "orgStudyId": "IRB00248163",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With no Evidence of SARS-CoV-2 Infection"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Time to no Detection of SARS-CoV-2"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "PREVENTION",
+    "designMasking": "SINGLE",
+    "resultsFirstPostDate": "2022-07-14",
+    "whyStopped": "Single center study with low enrollment",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo (saline) by subcutaneous injection for participants who are not infected with SARS-CoV-2"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Peginterferon lambda alfa-1a",
+      "description": "peginterferon lambda-1a (Lambda) 180 micrograms by subcutaneous injection for participants who are not infected with SARS-CoV-2"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_G2CoI1GskuDGrV6KYGGlMCZ5J8I",
+    "nctId": null,
+    "registryId": "ChiCTR2500110099",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=289988",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=289988",
+    "briefTitle": "Shanghai Clinical Cohort \u2013 Inflammatory Bowel Disease (Demonstration)",
+    "officialTitle": "Shanghai Clinical Cohort \u2013 Inflammatory Bowel Disease (Demonstration)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2025-09-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 700,
+    "enrollmentType": null,
+    "sponsorName": "Shanghai Jiaotong University School of Medicine, Renjl Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shanghai Jiaotong University School of Medicine, Renjl Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5DtAEg2DNhBgKjZ8vA2mV3K6Kcq",
+      "name": "Shanghai Jiao Tong University",
+      "rorId": "0220qvk04",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "HBI score",
+     "SCCDAI score"
+    ],
+    "secondaryOutcomeMeasures": [
+     "IBDQ",
+     "MAYO score",
+     "SES-CD score"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_GWOEuKVACBc5nj4xwFEpb8CBs4k",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2080221960",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080221960",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080221960",
+    "briefTitle": "Safety and Efficacy Study of Peginterferon Lambda-1a With and Without Daclatasvir, Compared to Peginterferon Alfa-2, Plus Ribavirin in Subjects With Hepatitis C Genotype 2 and 3",
+    "officialTitle": "A Phase 3, Randomized, Double-Blind, Controlled Study Evaluating the Efficacy and Safety of Peginterferon Lambda-1a, with and without Daclatasvir, Compared to Peginterferon Alfa-2a, Each in Combination with Ribavirin, in the Treatment of Naive Genotype 2 and 3 Chronic Hepatitis C Subjects",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": null,
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-11-12",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 875,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Bristol-Myers K.K.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers K.K.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Chronic HCV GT-2 and -3"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : Lambda/RBV/Placebo INN of investigational material : Therapeutic category code : 639 Other biological preparations Dosage and Administration for Investigational material : Lambda: 180 mcg (subcutaneously) once weekly, RBV: 600-1,000 mg daily, Placebo: 1 tablet daily Generic name etc : Lambda/RBV/DCV INN of investigational material : Therapeutic category code : 639 Other biological preparations Dosage and Administration for Investigational material : Lambda: 180 mcg (subcutaneously) once weekly, RBV: 600-1,000 mg daily, DCV: 60 mg daily control material(s) Generic name etc : Alfa-2a/RBV INN of investigational material : Therapeutic category code : 639 Other biological preparations Dosage and Administration for Investigational material : Alfa-2a: 180 mcg (subcutaneously) once weekly, RBV: 600-1,000 mg daily, Placebo: 1 tablet daily"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-122006"
+    ],
+    "primaryOutcomeMeasures": [
+     "SVR12 HCV RNA < 25 IU/mL (detected or not detected) at Week 12 of post-treatment follow-up"
+    ],
+    "secondaryOutcomeMeasures": [
+     "- RVR - Treatment emergent cytopenic abnormalities - Interferon-associated flu-like symptoms - On-treatment musculoskeletal symptoms - SVR24 - On-treatment SAEs - Dose reductions through end of treatment - Discontinue due to AEs through end of treatment - SVR12 in subjects with GT-3 chronic HCV infection - On-treatment constitutional symptoms - RVR: undetectable HCV RNA at on-treatment Week 4 - Cytopenic abnormalities: Anemia, neutropenia or thrombocytopenia - Flu-like symptoms: Pyrexia or Chills or Pain - Musculoskeletal symptoms: Arthralgia or Myalgia or Back pain - SVR24: HCV RNA - Constitutional symptoms: Fatigue or Asthenia"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

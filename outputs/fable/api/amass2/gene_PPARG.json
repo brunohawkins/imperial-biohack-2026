@@ -1,0 +1,976 @@
+{
+ "core": "genecore",
+ "query": "PPARG",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_9cNxx4jzkamLjSud6tqakzxWhTm",
+    "ensemblGeneId": "ENSG00000132170",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9236",
+    "symbol": "PPARG",
+    "name": "peroxisome proliferator activated receptor gamma",
+    "synonyms": [
+     "PPARG1",
+     "PPARG2",
+     "NR1C3",
+     "PPARgamma",
+     "PPAR-gamma",
+     "CIMT1",
+     "FPLD3",
+     "GLM1",
+     "PPARG5"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the peroxisome proliferator-activated receptor (PPAR) subfamily of nuclear receptors. PPARs form heterodimers with retinoid X receptors (RXRs) and these heterodimers regulate transcription of various genes. Three subtypes of PPARs are known: PPAR-alpha, PPAR-delta, and PPAR-gamma. The protein encoded by this gene is PPAR-gamma and is a regulator of adipocyte differentiation. Additionally, PPAR-gamma has been implicated in the pathology of numerous diseases including obesity, diabetes, atherosclerosis and cancer. Alternatively spliced transcript variants that encode different isoforms have been described. [provided by RefSeq, Jul 2008]",
+    "location": "3p25.2",
+    "chromosome": "3",
+    "strand": "+",
+    "entrezGeneId": "5468",
+    "hgncId": "HGNC:9236",
+    "uniprotIds": [
+     "P37231"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2071",
+      "name": "Peroxisome proliferator activated receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000651735.1",
+     "NM_138711.6"
+    ],
+    "omimId": [
+     "601487"
+    ],
+    "orphanet": "117964",
+    "iuphar": "HGNC:9236",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of transcription factor activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HEK293",
+       "HEK293T",
+       "HepG2"
+      ],
+      "sources": [
+       {
+        "name": "ATG_PPARg_TRANS_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "ATG_PPRE_CIS_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "ATG_PPRE_CIS_up",
+        "type": "cell-based"
+       },
+       {
+        "name": "TOX21_PPARg_BLA_Agonist_ratio",
+        "type": "cell-based"
+       },
+       {
+        "name": "TOX21_PPARg_BLA_antagonist_ratio",
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "protein stabilization",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HEK293T"
+      ],
+      "sources": [
+       {
+        "name": "OT_PPARg_PPARgSRC1_0480",
+        "type": "cell-based"
+       },
+       {
+        "name": "OT_PPARg_PPARgSRC1_1440",
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "receptor binding",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "NVS_NR_hPPARg",
+        "type": "biochemical"
+       }
+      ]
+     },
+     {
+      "event": "decreased blood glucose",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "HP_0001943",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased inflammation",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "GO_0050728",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased platelet aggregation",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "GO_0090331",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased urinary sodium excretion",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "GO_0035814",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "decreased urine excretion",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "HP_0011037",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "heart failure",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "MONDO_0005252",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased body weight",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "EFO_0004566",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased heart weight",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "EFO_0009871",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased plasma volume",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "HP_0011105",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased water retention",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "GO_0003092",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "increased inflammation",
+      "datasource": "Lynch et al. (2017)",
+      "url": null,
+      "effects": [
+       {
+        "direction": "Inhibition/Decrease/Downregulation",
+        "dosing": "acute"
+       }
+      ],
+      "biosamples": [
+       "renal",
+       "immune",
+       "cardiovascular"
+      ],
+      "sources": [
+       {
+        "name": "GO_0050729",
+        "type": "preclinical"
+       }
+      ]
+     },
+     {
+      "event": "obesity",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/72",
+      "effects": [
+       {
+        "direction": "Activation/Increase/Upregulation",
+        "dosing": null
+       }
+      ],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Increased, Liver Steatosis",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/36",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "Increased, Liver Steatosis",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/58",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "N/A, Liver Steatosis",
+      "datasource": "AOP-Wiki",
+      "url": "https://aopwiki.org/aops/34",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": null,
+        "type": "cell-based"
+       }
+      ]
+     },
+     {
+      "event": "aspirin hypersensitivity",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000132170",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "aspirin induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "weight gain",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000132170",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "olanzapine induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Transcription factor",
+      "Nuclear receptor",
+      "Nuclear hormone receptor subfamily 1",
+      "Nuclear hormone receptor subfamily 1 group C",
+      "Nuclear hormone receptor subfamily 1 group C member 3"
+     ],
+     "leafChemblClassId": 359
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 223,
+      "expected": 215.72,
+      "oe": 1.0337,
+      "oeLower": 0.927,
+      "oeUpper": 1.1551,
+      "constraintZ": -0.2957
+     },
+     "missense": {
+      "observed": 406,
+      "expected": 585.85,
+      "oe": 0.693,
+      "oeLower": 0.6391,
+      "oeUpper": 0.7523,
+      "constraintZ": 3.169
+     },
+     "lossOfFunction": {
+      "observed": 17,
+      "expected": 39.218,
+      "oe": 0.4335,
+      "oeLower": 0.2967,
+      "oeUpper": 0.6502,
+      "loeuf": 0.6502,
+      "pli": 0.1254,
+      "loeufDecile": 2,
+      "loeufRank": 5265
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1256,
+     "dependentCellLines": 31,
+     "meanGeneEffect": 0.0063,
+     "medianGeneEffect": 0.0315,
+     "minGeneEffect": -1.0679,
+     "topDependencies": [
+      {
+       "cellLineName": "JVE-207",
+       "depmapId": "ACH-002662",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.0679,
+       "expression": 7.1265
+      },
+      {
+       "cellLineName": "CCC-5",
+       "depmapId": "ACH-002647",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -0.9944,
+       "expression": 7.557
+      },
+      {
+       "cellLineName": "KYSE-410",
+       "depmapId": "ACH-000809",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.9925,
+       "expression": 6.811
+      },
+      {
+       "cellLineName": "PACADD-119",
+       "depmapId": "ACH-001375",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.9803,
+       "expression": 7.226
+      },
+      {
+       "cellLineName": "HT-1197",
+       "depmapId": "ACH-000547",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.9658,
+       "expression": 5.8864
+      },
+      {
+       "cellLineName": "KMBC-2",
+       "depmapId": "ACH-000862",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.9295,
+       "expression": 7.1849
+      },
+      {
+       "cellLineName": "HT-1376",
+       "depmapId": "ACH-000724",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.9,
+       "expression": 4.7627
+      },
+      {
+       "cellLineName": "5637",
+       "depmapId": "ACH-000905",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.8924,
+       "expression": 6.8484
+      },
+      {
+       "cellLineName": "EGI-1",
+       "depmapId": "ACH-001494",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -0.8877,
+       "expression": 6.9174
+      },
+      {
+       "cellLineName": "NCI-H1993",
+       "depmapId": "ACH-001137",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.8474,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_7ZjC0fJk2jOJ2wxuY6A5ZgaczSv",
+    "ensemblGeneId": "ENSG00000155846",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30022",
+    "symbol": "PPARGC1B",
+    "name": "PPARG coactivator 1 beta",
+    "synonyms": [
+     "PERC",
+     "PGC1B",
+     "PPARAGCI\u03b2",
+     "PGC-1-beta",
+     "PPAR-gamma coactivator 1-beta",
+     "PPARGC-1-beta",
+     "PGC1",
+     "PPARGC1",
+     "ERRL1",
+     "PGC-1(beta)"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene stimulates the activity of several transcription factors and nuclear receptors, including estrogen receptor alpha, nuclear respiratory factor 1, and glucocorticoid receptor. The encoded protein may be involved in fat oxidation, non-oxidative glucose metabolism, and the regulation of energy expenditure. This protein is downregulated in prediabetic and type 2 diabetes mellitus patients. Certain allelic variations in this gene increase the risk of the development of obesity. Three transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Mar 2010]",
+    "location": "5q32",
+    "chromosome": "5",
+    "strand": "+",
+    "entrezGeneId": "133522",
+    "hgncId": "HGNC:30022",
+    "uniprotIds": [
+     "Q86YN6"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "725",
+      "name": "RNA binding motif containing"
+     },
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000309241.10",
+     "NM_133263.4"
+    ],
+    "omimId": [
+     "608886"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 548,
+      "expected": 539.34,
+      "oe": 1.0161,
+      "oeLower": 0.9475,
+      "oeUpper": 1.0904,
+      "constraintZ": -0.2226
+     },
+     "missense": {
+      "observed": 1234,
+      "expected": 1317.6,
+      "oe": 0.9366,
+      "oeLower": 0.8939,
+      "oeUpper": 0.9816,
+      "constraintZ": 0.9817
+     },
+     "lossOfFunction": {
+      "observed": 34,
+      "expected": 101.62,
+      "oe": 0.3346,
+      "oeLower": 0.2546,
+      "oeUpper": 0.4454,
+      "loeuf": 0.4454,
+      "pli": 0.9998,
+      "loeufDecile": 1,
+      "loeufRank": 2724
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 403,
+     "meanGeneEffect": -0.4063,
+     "medianGeneEffect": -0.4162,
+     "minGeneEffect": -1.386,
+     "topDependencies": [
+      {
+       "cellLineName": "JHUEM-1",
+       "depmapId": "ACH-000928",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -1.386,
+       "expression": 2.3092
+      },
+      {
+       "cellLineName": "Du4475",
+       "depmapId": "ACH-000258",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.267,
+       "expression": 0.3942
+      },
+      {
+       "cellLineName": "T3M-3",
+       "depmapId": "ACH-002021",
+       "tissue": "uterus",
+       "disease": "Gestational Trophoblastic Disease",
+       "geneEffect": -1.2569,
+       "expression": 3.7329
+      },
+      {
+       "cellLineName": "KD",
+       "depmapId": "ACH-001099",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -1.2257,
+       "expression": 2.5813
+      },
+      {
+       "cellLineName": "COV644",
+       "depmapId": "ACH-000608",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.216,
+       "expression": 0.2491
+      },
+      {
+       "cellLineName": "SNU-2372",
+       "depmapId": "ACH-001662",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.1892,
+       "expression": 0.7492
+      },
+      {
+       "cellLineName": "MDA-MB-415",
+       "depmapId": "ACH-000876",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.1586,
+       "expression": 0.8642
+      },
+      {
+       "cellLineName": "SNU-1544",
+       "depmapId": "ACH-001786",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.1302,
+       "expression": 1.8322
+      },
+      {
+       "cellLineName": "WPE1-NA22",
+       "depmapId": "ACH-001422",
+       "tissue": "prostate gland",
+       "disease": "Non-Cancerous",
+       "geneEffect": -1.1291,
+       "expression": 1.0779
+      },
+      {
+       "cellLineName": "TUHR14TKB",
+       "depmapId": "ACH-000317",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -1.0773,
+       "expression": 1.5861
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_VeDdd4xfE7MKTa6O5fs3kBVioIe",
+    "ensemblGeneId": "ENSG00000148840",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:30025",
+    "symbol": "PPRC1",
+    "name": "PPARG related coactivator 1",
+    "synonyms": [
+     "PRC",
+     "KIAA0595",
+     "MGC74642"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is similar to PPAR-gamma coactivator 1 (PPARGC1/PGC-1), a protein that can activate mitochondrial biogenesis in part through a direct interaction with nuclear respiratory factor 1 (NRF1). This protein has been shown to interact with NRF1. It is thought to be a functional relative of PPAR-gamma coactivator 1 that activates mitochondrial biogenesis through NRF1 in response to proliferative signals. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Dec 2013]",
+    "location": "10q24.32",
+    "chromosome": "10",
+    "strand": "+",
+    "entrezGeneId": "23082",
+    "hgncId": "HGNC:30025",
+    "uniprotIds": [
+     "Q5VV67"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "725",
+      "name": "RNA binding motif containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000278070.7",
+     "NM_015062.5"
+    ],
+    "omimId": [
+     "617462"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 872,
+      "expected": 833.45,
+      "oe": 1.0463,
+      "oeLower": 0.9898,
+      "oeUpper": 1.1064,
+      "constraintZ": -0.7967
+     },
+     "missense": {
+      "observed": 2006,
+      "expected": 2089.1001,
+      "oe": 0.9602,
+      "oeLower": 0.9257,
+      "oeUpper": 0.9962,
+      "constraintZ": 0.7758
+     },
+     "lossOfFunction": {
+      "observed": 23,
+      "expected": 132.47,
+      "oe": 0.1736,
+      "oeLower": 0.1249,
+      "oeUpper": 0.246,
+      "loeuf": 0.246,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 779
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": true,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 608,
+     "meanGeneEffect": -0.4898,
+     "medianGeneEffect": -0.4919,
+     "minGeneEffect": -1.5447,
+     "topDependencies": [
+      {
+       "cellLineName": "RPE1-ss6",
+       "depmapId": "ACH-002464",
+       "tissue": "eye",
+       "disease": "Non-Cancerous",
+       "geneEffect": -1.5447,
+       "expression": 4.6472
+      },
+      {
+       "cellLineName": "SNU-1750",
+       "depmapId": "ACH-002544",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.3341,
+       "expression": 4.2947
+      },
+      {
+       "cellLineName": "Yamato",
+       "depmapId": "ACH-001277",
+       "tissue": "external soft tissue zone",
+       "disease": "Synovial Sarcoma",
+       "geneEffect": -1.2533,
+       "expression": 4.4615
+      },
+      {
+       "cellLineName": "SNU-475",
+       "depmapId": "ACH-000422",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -1.2239,
+       "expression": 4.1545
+      },
+      {
+       "cellLineName": "ETCC-016",
+       "depmapId": "ACH-002650",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.2204,
+       "expression": 4.6661
+      },
+      {
+       "cellLineName": "CAL-78",
+       "depmapId": "ACH-000516",
+       "tissue": "bone tissue",
+       "disease": "Chondrosarcoma",
+       "geneEffect": -1.2103,
+       "expression": 4.4746
+      },
+      {
+       "cellLineName": "SNU-739",
+       "depmapId": "ACH-002523",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -1.1763,
+       "expression": 5.231
+      },
+      {
+       "cellLineName": "RERF-LC-Sq1",
+       "depmapId": "ACH-000442",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.1483,
+       "expression": 4.3888
+      },
+      {
+       "cellLineName": "OCI-LY-19",
+       "depmapId": "ACH-000124",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.1359,
+       "expression": 5.0875
+      },
+      {
+       "cellLineName": "T3M-4",
+       "depmapId": "ACH-000085",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -1.1135,
+       "expression": 4.8586
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

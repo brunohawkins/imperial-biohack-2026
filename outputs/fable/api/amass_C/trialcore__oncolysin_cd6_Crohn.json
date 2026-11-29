@@ -1,0 +1,886 @@
+{
+ "core": "trialcore",
+ "query": "oncolysin cd6 Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_5fBtUeOQhZfsu4TFRQDnnH1mIO0",
+    "nctId": null,
+    "registryId": "RPCEC00000444",
+    "sourceRegistry": "rpcec",
+    "sourceUrl": "https://rpcec.sld.cu/en/trials/RPCEC00000444-En",
+    "url": "https://rpcec.sld.cu/en/trials/RPCEC00000444-En",
+    "briefTitle": "Exploratory, open and multicenter study of the use of the humanized monoclonal antibody itolizumab (antiCD6) in patients with solid tumors.",
+    "officialTitle": "Exploratory, open and multicenter study of the use of the humanized monoclonal antibody itolizumab (antiCD6) in patients with solid tumors.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-11-07",
+    "primaryCompletionDate": null,
+    "completionDate": "2024-10-03",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 40,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Center of Molecular Immunology (CIM)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Center of Molecular Immunology (CIM)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_MnxmzZlljXiBUeREKNmaWy2cvDc",
+      "name": "Center of Molecular Immunology (Cuba)",
+      "rorId": "01gh7yb82",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Solid tumors CD 318+, Breast cancer, Colon cancer, Ovarian cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Group A (Experimental): Itolizumab in two stages, Induction (stage I) and Maintenance (stage II). In stage I, the patient will receive a dosage of 100 mg, by endovenous route, every 7 days duringfor 8 weeks with a total of 9 doses. After 21 days of stage I completed, the patient will begin the stage II. In this stage the patient will receive 100 mg, by endovenous route, every 21 days until complete 6 administrations. Group B (Experimental): Itolizumab in two stages, Induction (stage I) and Maintenance (stage II). In stage I, the patient will receive a dosage of 200 mg, by endovenous route, every 14 days for 8 weeks with a total of 5 doses. After 21 days of stage I completed, the patient will begin the stage II. In this stage the patient will receive 100 mg,by endovenous route, every 21 days until complete 6 administrations."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CU"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "FL-EC-0029"
+    ],
+    "primaryOutcomeMeasures": [
+     "1. Serious adverse event of intensity grade 3/4 that threatens/incapacitates or that produces death (From the total number of patients who will receive treatment, the percentage that developed serious AEs will be calculated, according to the (CTCAE v5) classification). Measurement time: During the treatment until month 12. 2.Objective response rate (Complete Response o Partial Response according to the Response Evaluation Criteria in Solid Tumors (RECIST version 1.1). It will be classified as Complete Response (CR), Partial Response (PR), Stable Disease (SD) or Progressive Disease (PD)). Measurement time: Week 30."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1. Overall Survival (Time elapsed from randomization until the patient's death will be measured, regardless of the cause or until the date of the latest news by clinical history). Measurement time: 12 months. 2. Immunological evaluation (The expansion of the populations of effector T lymphocytes, natural killer cells (NK) and Treg lymphocytes will be evaluated. In these populations, the memory subpopulations and the activation parameters will also be estimated. The ROC curves will be evaluated to study possible predictive thresholds of OR, SV and PFS. Thresholds will be evaluated as those that maximize the Sensitivity (probability of detecting a positive result if the objective response is positive) and Specificity (probability of detecting a negative result if there is no objective response) of the Area under the ROC curve. If such thresholds are obtained, the immunological variables will be categorized and the positive predictive values (VP+), the negative predictive values (VP-) and the % of classifications will be estimated, correctly evaluated with their respective 95% confidence intervals). Measurement time: Day 0 and weeks 8,11,26,30 and 48. 3. Response duration (Time, in days, elapsed from the date the patient achieves a response with study treatment (CR/PR) to objective disease progression or death). Measurement time: 12 months"
+    ],
+    "minAgeYears": 19,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_UFssChdequqnUiUFZyI4Hc9L20w",
+    "nctId": "NCT02520843",
+    "registryId": "NCT02520843",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02520843",
+    "url": "https://clinicaltrials.gov/study/NCT02520843",
+    "briefTitle": "An Innovative Treatment for Fistula-in-ano in Crohn Disease : Local Micro Reinjection of Autologous Fat and SVF",
+    "officialTitle": "An Innovative Treatment for Fistula-in-ano in Crohn Disease : Local Micro Reinjection of Autologous Fat and Stromal Vascular Fraction",
+    "briefSummary": "Crohn's disease is a chronic inflammation of all or part of the digestive tract,  from the mouth to the anus . .\nCell therapy is a new and promising approach for the treatment of inflammatory disease including Crohn's disease and fistulas.\nAdipose tissue seems to be an ideal source for cell therapy. This is a prospective, open, non-comparative, single center, phase I-II clinical trial. It will involve 10 patients and will be conducted over a period of 28 month.\nThis protocol is designed to evaluate, in patients with Crohn's disease and fistula-in-ano refractory to conventional medical and surgical treatment, the safety and efficacy of local microinjection of autologous adipose tissue and SVF from microaspirate .\nThe main objective is to assess tolerance and security. The secondary objective is to evaluate the effectiveness of this technique",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-10-31",
+    "primaryCompletionDate": "2018-02-28",
+    "completionDate": "2018-02-28",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assistance Publique Hopitaux De Marseille",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assistance Publique Hopitaux De Marseille",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_SExgMbykFesNfgT9fDYBVH9m8WD",
+      "name": "Assistance Publique H\u00f4pitaux de Marseille",
+      "rorId": "002cp4060",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "stromal vascular fraction (SVF)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": "2013-002602-31",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "efficacy (measured as an absence of purulent collections superior to 2 cms concerning the fistula measured clinically and by MRI)",
+     "safety (measured by an absence of fever and local inflammatories symptoms)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "improvement of quality of life (assessed by questionnaire)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Crohn's disease treated by SVF",
+      "description": "Patients with Crohn's disease and fistula-in-ano refractory to conventional medical and surgical treatment, treated by Stromal Vascular Fraction ( SVF) reinjection"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_PHOTeSbnYGIGf43Vn4aq6O0ocra",
+    "nctId": null,
+    "registryId": "NL-OMON48615",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/48615",
+    "url": "https://onderzoekmetmensen.nl/en/trial/48615",
+    "briefTitle": "Validation of biomarkers for Crohn*s disease using peripheral blood cells of patients",
+    "officialTitle": "Validation of biomarkers for Crohn*s disease using peripheral blood cells of patients - Validation of biomarkers for Crohn*s disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-10-28",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Vrije Universiteit Medisch Centrum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Vrije Universiteit Medisch Centrum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_VpNtJn6uRJxsTozwPotRlAKXnfb",
+      "name": "Amsterdam UMC Location Vrije Universiteit Amsterdam",
+      "rorId": "00q6h8f30",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "crohn's disease",
+     "Inflammatory bowel disease",
+     "ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL65801.029.18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Definition of final staining panel which can allow for early inflammation dectection as well as distinguish between various forms of IBD , using peripheral blood samples."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1. Whether with this peripheral blood test a flare can be predicted 2. Whether this peripheral blood test can distinguish CD from UC patients. 3. To see how the medication of IBD patients can affect immune cell activation markers within peripheral blood."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_aLLLdEYcY5MkzY3q4DtR8lMccPa",
+    "nctId": "NCT00561548",
+    "registryId": "NCT00561548",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00561548",
+    "url": "https://clinicaltrials.gov/study/NCT00561548",
+    "briefTitle": "Impact of Anti-Tumor Necrosis Factor (TNF) Antibodies on the T-lymphocyte and Macrophage Cooperation in Crohn Disease",
+    "officialTitle": "Impact of Anti-TNF Antibodies on the T-lymphocyte and Macrophage Cooperation in the Crohn Disease",
+    "briefSummary": "The aim of this research is to study Crohn disease patients before and after anti-TNF, the cooperation between lamina propria T-lymphocytes and macrophages, through the expression of co-signalisation molecules and their ligands, the production of cytokines participating in this cooperation, and the potential role of regulatory T lymphocytes.",
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-05-31",
+    "primaryCompletionDate": "2008-05-31",
+    "completionDate": "2009-04-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 20,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Centre Hospitalier Universitaire de Nice",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Centre Hospitalier Universitaire de Nice",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5aHDcYAfe7swtS743ZYKnAa7Hmo",
+      "name": "Centre Hospitalier Universitaire de Nice",
+      "rorId": "05qsjq305",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "rectosigmo\u00efdal biopsies"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": "06 - PP - 2006",
+    "secondaryIds": [
+     "2006-006877-26"
+    ],
+    "primaryOutcomeMeasures": [
+     "Relative variation (%) in apoptotic cells calculated according to the formula: (% of induced apoptotic cells) - (% of spontaneous apoptotic cells)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Lymphocyte activation markers and macrophage activation markers"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "OTHER",
+      "title": "B",
+      "description": "Patient with active crohn disease and without azathioprine disease"
+     },
+     {
+      "type": "OTHER",
+      "title": "A",
+      "description": "Patients with active Crohn disease and with azathioprine treatment"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_HBRmWj7men8Dlz3unbAkois9sM5",
+    "nctId": "NCT01102855",
+    "registryId": "NCT01102855",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01102855",
+    "url": "https://clinicaltrials.gov/study/NCT01102855",
+    "briefTitle": "Endomicroscopy and Crohn\u00b4s Disease",
+    "officialTitle": "Confocal Laser Endomicroscopy in Patients With Crohn\u00b4s Disease",
+    "briefSummary": "Purpose:\nThe main objective of this study is to determine endomicroscopic features of Crohn\u00b4s disease.\nBackground:\nCrohn\u00b4s disease is an inflammatory disease of the intestines that may affect any part of the gastrointestinal tract from anus to mouth, causing a wide variety of symptoms. Diagnosis is based on several histologic features including transmural pattern of inflammation, crypt abscesses and granulomas. Confocal laser endomicroscopy (CLE) is rapidly emerging as a valuable tool for gastrointestinal endoscopic imaging, enabling the endoscopist to obtain an optical biopsy of the gastrointestinal mucosa during the endoscopic procedure.\nScope:\nIn patients with Crohn\u00b4s disease.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2009-10-31",
+    "primaryCompletionDate": "2011-08-31",
+    "completionDate": "2011-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Erlangen-N\u00fcrnberg Medical School",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Erlangen-N\u00fcrnberg Medical School",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_7VDouupGiB2rCEPhElbarNsn6xQ",
+      "name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "rorId": "00f7hpc57",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u00b4s Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "HN-0002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine endomicroscopic features of Crohn\u00b4s disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Comparison of CLE findings with conventional histology."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 85,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_5AnoBb7AfIJcy2pv83H055YLkOf",
+    "nctId": null,
+    "registryId": "EUCTR2016-003179-23-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2016-003179-23",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2016-003179-23",
+    "briefTitle": "This trial will test the drug filgotinib for the treatment of small bowel Crohn\u00bfs disease.",
+    "officialTitle": "A Phase 2, Double-Blind, Randomized, Placebo-Controlled Study Evaluating the Efficacy and Safety of Filgotinib in the Treatment of Small Bowel Crohn\u00bfs Disease (SBCD) - na",
+    "briefSummary": "Main Objective: The primary objective of this study is to evaluate the efficacy of filgotinib, when compared to placebo, in establishing clinical remission, defined as CDAI < 150, at Week 24\n\nSecondary Objective: The secondary objectives of this study are: -To evaluate the impact of filgotinib, when compared to placebo, on change in segmental MaRIA score for all assessed small bowel segments at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing segment level MaRIA remission at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing segment level MaRIA response at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing subject level small bowel MaRIA remission at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing subject level small bowel MaRIA response at Week 24 -To evaluate the efficacy of filgotinib, when compared to placebo, in establishing clinical remission, defined as CDAI -To evaluate the impact of filgotinib, when compared to placebo, on change in CDAI scores -To evaluate the safety and tolerability of filgotinib",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-11-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "GILEAD SCIENCES INCORPORATED",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GILEAD SCIENCES INCORPORATED",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_UOsXhPXd4p6mzCV6FpbLi4WxnDQ",
+      "name": "Gilead Sciences (United States)",
+      "rorId": "056546b03",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Small Bowel Crohn\u00bfs Disease",
+     "Crohn's disease",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Filgotinib"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "CZ",
+     "ES",
+     "UA",
+     "AT",
+     "IL",
+     "IT",
+     "GB",
+     "FR",
+     "HU",
+     "CA",
+     "BE",
+     "PL",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "GS-US-419-4015",
+     "2016-003179-23-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary endpoint is the proportion of subjects achieving clinical remission by CDAI < 150 at Week 24.",
+     "Timepoint(s) of evaluation of this end point: Week 24."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: Settimana 24",
+     "Secondary end point(s): The secondary efficacy endpoints are: - Change from baseline in terminal ileum segmental MaRIA score at Week 24 - Change from baseline in distal ileum segmental MaRIA score at Week 24 - Change from baseline in jejunum segmental MaRIA score at Week 24 - Proportion of subjects achieving MaRIA remission in terminal ileum segment at Week 24 - Proportion of subjects achieving MaRIA remission in distal ileum segment at Week 24 - Proportion of subjects achieving MaRIA remission in jejunum segment at Week 24 - Proportion of subjects achieving MaRIA response in terminal ileum segment at Week 24 - Proportion of subjects achieving MaRIA response in distal ileum segment at Week 24 - Proportion of subjects achieving MaRIA response in jejunum segment at Week 24 - Proportion of subjects achieving subject level small bowel MaRIA remission at Week 24 - Proportion of subjects achieving subject level small bowel MaRIA response at Week 24 - Proportion of subjects achieving early clinical remission by CDAI at Week 10 - Change from baseline in CDAI scores at Week 10 - Change from baseline in CDAI scores at Week 24"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_VSvTkkAinj7Ldf4IP41PQUTvU1g",
+    "nctId": null,
+    "registryId": "DRKS00011766",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00011766",
+    "url": "http://drks.de/search/en/trial/DRKS00011766",
+    "briefTitle": "Registry: Fistula-associated Carcinoma in Crohn\u00b4s Disease",
+    "officialTitle": "Registry: Fistula-associated Carcinoma in Crohn\u00b4s Disease - FAC",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-07-07",
+    "primaryCompletionDate": null,
+    "completionDate": "2022-11-02",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "German IBD Study Group (GISG)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "German IBD Study Group (GISG)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_8NeD0vmfiD4LYscLtFBTBooM9ls",
+      "name": "German Inflammatory Bowel Diseases Study Group",
+      "rorId": "01j811c15",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Fistula-associated Carinoma in Crohn\u00b4s Disease",
+     "Crohn disease [regional enteritis]",
+     "Malignant neoplasms of digestive organs"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Group 1: The aim of this research project is the establishment of a Germany-wide study registry for the collection of Crohn's disease patients with FACs and subsequent follow-up to characterize the disease with regard to prevalence, incidence, risk factors, prognostic factors and therapeutic responses based on the medical history, morphological, histological and molecular biology characteristics."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EA2/155/16"
+    ],
+    "primaryOutcomeMeasures": [
+     "Characterization of fistula-associated carcinomas"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Regarding the presence of an FAC: 1. Analysis of image morphological parameters 2. Analysis of histological parameters 3. Analysis of molecular biology parameters"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_NSWRX54qnRtDEK5YTsOLKre7uoa",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2080223890",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "briefTitle": "Phase 2a clinical trial for Crohn disease using adrenomedullin",
+    "officialTitle": "Effects of adrenomedullin in biologics-resistant patients with Crohn disease: randomized, double-blind, placebo-controlled phase 2a clinical trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-05-23",
+    "primaryCompletionDate": null,
+    "completionDate": "2019-11-22",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Miyazaki",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Miyazaki",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_3fK1SrPKR7Sd1gA2VyVhlVby56Y",
+      "name": "University of Miyazaki",
+      "rorId": "0447kww10",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : adrenomedullin INN of investigational material : adrenomedullin Therapeutic category code : 249 Other hormone preparations (including antihormone preparations) Dosage and Administration for Investigational material : 8 hours infusion per day control material(s) Generic name etc : placebo INN of investigational material : placebo Therapeutic category code : --- Other Dosage and Administration for Investigational material : 8 hours infusion per day"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-183947"
+    ],
+    "primaryOutcomeMeasures": [
+     "efficacy change of CDAI at week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "safety efficacy change of CDAIat week 4 and 6 effective rate of CDAI at week 8 endoscopic evaluation (SESCD) at week 8 change of CRP at week 4 and 8 fecal immunochemical test and calprotectin at week 1"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

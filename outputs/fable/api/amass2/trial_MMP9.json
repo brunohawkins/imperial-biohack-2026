@@ -1,0 +1,747 @@
+{
+ "core": "trialcore",
+ "query": "MMP9 inhibitor Crohn's disease OR ulcerative colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_QlG9utFpqF0yx8av5JapQI8zpCZ",
+    "nctId": "NCT01831427",
+    "registryId": "NCT01831427",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01831427",
+    "url": "https://clinicaltrials.gov/study/NCT01831427",
+    "briefTitle": "Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Efficacy of GS-5745 (Andecaliximab) in Adults With Moderate to Severe Active Ulcerative Colitis",
+    "officialTitle": "A Phase 1 Double-blind, Randomized, Placebo-Controlled, Staggered, Single and Multiple Ascending Dose, Multicenter Study Evaluating the Safety, Tolerability, Pharmacokinetics and Efficacy of GS-5745 in Subjects With Moderate to Severe Ulcerative Colitis",
+    "briefSummary": "The primary objectives of this study are as follows:\n* To assess the safety and tolerability of escalating single and multiple doses of GS-5745 (andecaliximab) in participants with moderate to severe ulcerative colitis (UC) as assessed by adverse events (AEs) and laboratory abnormalities\n* To assess the pharmacokinetics (PK) of GS-5745 (andecaliximab) in participants with moderate to severe UC.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-03-28",
+    "primaryCompletionDate": "2015-01-05",
+    "completionDate": "2015-02-06",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 74,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Gilead Sciences",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Gilead Sciences",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_UOsXhPXd4p6mzCV6FpbLi4WxnDQ",
+      "name": "Gilead Sciences (United States)",
+      "rorId": "056546b03",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Andecaliximab",
+     "Placebo to match Andecaliximab"
+    ],
+    "interventionMeshTerms": [
+     "andecaliximab"
+    ],
+    "facilityCountries": [
+     "NL",
+     "HU",
+     "US",
+     "RO",
+     "MD",
+     "BE",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "GS-US-326-0101",
+    "secondaryIds": [
+     "2013-000305-23"
+    ],
+    "primaryOutcomeMeasures": [
+     "PK Parameter: AUCinf (SAD)",
+     "PK Parameter: AUClast (SAD)",
+     "PK Parameter: AUCtau (MAD)",
+     "PK Parameter: Cmax (MAD)",
+     "PK Parameter: Ctau (MAD)",
+     "Percentage of Participants Who Experienced Any Treatment-Emergent Adverse Events (TEAEs) (SAD/MAD)",
+     "Pharmacokinetic (PK) Parameter: Cmax (SAD)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2021-02-01",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 0.3 mg/kg IV multiple ascending doses (MAD)",
+      "description": "Participants will receive andecaliximab 0.3 mg/kg on Days 1, 15, and 29."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 0.3 mg/kg IV single ascending dose (SAD)",
+      "description": "Participants will receive andecaliximab 0.3 milligrams per kilogram (mg/kg) on Day 1."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 1.0 mg/kg IV (SAD)",
+      "description": "Participants will receive andecaliximab 1.0 mg/kg on Day 1."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 1.0 mg/kg IV (MAD)",
+      "description": "Participants will receive andecaliximab 1.0 mg/kg on Days 1, 15, and 29."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 150 mg SC (Adaptive MAD)",
+      "description": "Participants will receive andecaliximab 150 mg on Days 1, 8, 15, 22, and 29."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 2.5 mg/kg IV (SAD)",
+      "description": "Participants will receive andecaliximab 2.5 mg/kg on Day 1."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 2.5 mg/kg IV (MAD)",
+      "description": "Participants will receive andecaliximab 2.5 mg/kg on Days 1, 15, and 29."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 5.0 mg/kg IV (SAD)",
+      "description": "Participants will receive andecaliximab 5.0 mg/kg on Day 1."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 5.0 mg/kg IV (MAD)",
+      "description": "Participants will receive andecaliximab 5.0 mg/kg on Days 1, 15, and 29."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo Pooled (SAD)",
+      "description": "Participants will receive placebo on Day 1."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo Pooled (MAD)",
+      "description": "Participants will receive placebo on Days 1, 15, and 29."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_9vripArokns4z9gE1qGSHXRZ6ZK",
+    "nctId": "NCT02405442",
+    "registryId": "NCT02405442",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02405442",
+    "url": "https://clinicaltrials.gov/study/NCT02405442",
+    "briefTitle": "Safety and Efficacy of Andecaliximab in Participants With Moderately to Severely Active Crohn's Disease",
+    "officialTitle": "A Phase 2, Double-blind, Randomized, Placebo-Controlled, Multicenter Study Evaluating the Safety and Efficacy of GS-5745 in Subjects With Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "This study will primarily evaluate the safety and efficacy of andecaliximab in adults with active Crohn's disease. The study will consist of a Double-Blind Phase of 8 weeks followed by an Open-Label Extension. Participants who complete the Double-Blind Phase will be eligible to enroll in the optional Open-Label Extension for an additional 44 weeks. Participants who complete Week 52 assessments will be eligible to enter the Extended Treatment Phase to continue treatment with andecaliximab for an additional 156 weeks.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-04-30",
+    "primaryCompletionDate": "2016-11-30",
+    "completionDate": "2016-12-22",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 187,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Gilead Sciences",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Gilead Sciences",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_UOsXhPXd4p6mzCV6FpbLi4WxnDQ",
+      "name": "Gilead Sciences (United States)",
+      "rorId": "056546b03",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Andecaliximab",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "andecaliximab"
+    ],
+    "facilityCountries": [
+     "AU",
+     "US",
+     "HU",
+     "ES",
+     "PL",
+     "GB",
+     "NZ",
+     "FR",
+     "ZA",
+     "CZ",
+     "DE",
+     "IT",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "GS-US-395-1663",
+    "secondaryIds": [
+     "2015-001249-10"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Achieving Clinical Response (PRO2 Score \u2264 8) at Week 8 of the Double-Blind Phase",
+     "Percentage of Participants Achieving Endoscopic Response (\u2265 50% Reduction From Baseline SES-CD) at Week 8 of the Double-Blind Phase"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants Achieving CDAI Remission (CDAI \u2264 150) at Week 8 of the Double-Blind Phase",
+     "Percentage of Participants Achieving Mucosal Healing (SES-CD Size-of-Ulcer Subscore = 0) at Week 8 of the Double-Blind Phase"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2019-03-28",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 150 mg Weekly",
+      "description": "Double-Blind Phase: Participants will receive 1 single-use PFS of andecaliximab 150 mg and matching placebo coadministered weekly for 8 weeks. Open-Label Phase: Participants will be eligible to enroll in the Open-Label Phase to receive andecaliximab 150 mg weekly for an additional 44 weeks. Extended Treatment Phase: Participants who complete Week 52 assessments will be eligible to enter into the Extended Treatment Phase to continue treatment with andecaliximab 150 mg for an additional 156 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 150 mg Every 2 Weeks",
+      "description": "Double-Blind Phase: Participants will receive 1 single-use prefilled syringe (PFS) of andecaliximab 150 mg and matching placebo coadministered at Weeks 0, 2, 4, and 6 and 2 single-use PFS of placebo coadministered at Weeks 1, 3, 5, and 7. Open-Label Phase: Participants will be eligible to enroll in the Open-Label Phase to receive andecaliximab 150 mg weekly for an additional 44 weeks. Extended Treatment Phase: Participants who complete Week 52 assessments will be eligible to enter into the Extended Treatment Phase to continue treatment with andecaliximab 150 mg for an additional 156 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab 300 mg Weekly",
+      "description": "Double-Blind Phase: Participants will receive 2 single-use PFS of andecaliximab 150 mg coadministered weekly for 8 weeks. Open-Label Phase: Participants will be eligible to enroll in the Open-Label Phase to receive andecaliximab 150 mg weekly for an additional 44 weeks. Extended Treatment Phase: Participants who complete Week 52 assessments will be eligible to enter into the Extended Treatment Phase to continue treatment with andecaliximab 150 mg for an additional 156 weeks."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Double-Blind Phase: Participants will receive 2 single-use PFS of placebo coadministered weekly for 8 weeks. Open-Label Phase: Participants will be eligible to enroll in the Open-Label Phase to receive andecaliximab 150 mg weekly for 44 weeks. Extended Treatment Phase: Participants who complete Week 52 assessments will be eligible to enter into the Extended Treatment Phase to continue treatment with andecaliximab 150 mg for an additional 156 weeks."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_DUATJE9yFvx8BHXHKvVG6qmk9y8",
+    "nctId": "NCT07697456",
+    "registryId": "NCT07697456",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07697456",
+    "url": "https://clinicaltrials.gov/study/NCT07697456",
+    "briefTitle": "Study of Advanced Therapies for the Treatment of Adult Participants With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+    "officialTitle": "A Phase 2 Platform Basket Study Evaluating Advanced Therapies in Subjects With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+    "briefSummary": "Crohn's disease (CD) and Ulcerative colitis (UC) are 2 types of inflammatory bowel diseases which cause long-lasting, severe inflammation (redness, swelling) in the digestive tract. CD can affect any part of the digestive tract causing many different symptoms including belly pain, diarrhea, tiredness, and weight loss. UC affects the lining of the rectum and colon (large intestine) and can cause bleeding, belly pain, and diarrhea. This platform basket study will evaluate how safe and effective advanced therapies are in adults with moderately to severely active Crohn's Disease (CD) or Ulcerative Colitis (UC).\nThis study currently includes 2 substudies evaluating different treatments in participants with CD or UC. Substudy 1 will evaluate the combination of risankizumab and trosunilimab (ABBV-466) and Substudy 2 will evaluate the combination of risankizumab and ABBV-701 (ABBV-7066). When adult participants with moderately to severely active CD or UC join the study, they will undergo a 2-step randomization within CD and UC substudies, respectively. The first unblinded randomization will assign participants into a substudy, and the second blinded randomization will assign participants to a treatment arm within the assigned substudy. Approximately 100 adult participants will be enrolled per treatment arm across both substudies at approximately 400 sites worldwide.\nThere may be higher treatment burden for participants in this trial compared to their standard of care treatment without participating in this study. Participants will attend regular visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, stool tests, endoscopies, checking for side effects and completing questionnaires and a daily diary.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-07-31",
+    "primaryCompletionDate": "2031-10-31",
+    "completionDate": "2031-10-31",
+    "lastUpdateDate": "2026-10-29",
+    "createDate": null,
+    "hasResults": false,
+    "enrollment": 2000,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "AbbVie",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AbbVie",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+      "name": "AbbVie (United States)",
+      "rorId": "02g5p4n58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "ABBV-701",
+     "Risankizumab",
+     "Trosunilimab"
+    ],
+    "interventionMeshTerms": [
+     "risankizumab"
+    ],
+    "facilityCountries": [
+     "US",
+     "IL",
+     "TW",
+     "JP",
+     "CA"
+    ],
+    "keywords": [
+     "ABBV-466",
+     "ABBV-701",
+     "ABBV-7066",
+     "Crohn's disease",
+     "Risankizumab",
+     "Trosunilimab",
+     "Ulcerative colitis"
+    ],
+    "orgStudyId": "M26-266",
+    "secondaryIds": [
+     "2026-525959-86-00",
+     "2026-525960-16-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Crohn's Disease Specific: Percentage of Participants Achieving Endoscopic Remission",
+     "Number of Participants with Adverse Events (AEs)",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Endoscopic Remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Crohn's Disease Specific: Percentage of Participants Achieving CDAI Clinical Remission",
+     "Crohn's Disease Specific: Percentage of Participants Achieving CDAI Clinical Remission",
+     "Crohn's Disease Specific: Percentage of Participants With Clinical Remission Per Stool Frequency/Abdominal Pain Score (SF/APS)",
+     "Crohn's Disease Specific: Percentage of Participants With Clinical Remission Per Stool Frequency/Abdominal Pain Score (SF/APS)",
+     "Crohn's Disease Specific: Percentage of Participants who Achieve Endoscopic Remission",
+     "Crohn's Disease Specific: Percentage of Participants who Achieve Endoscopic Response",
+     "Crohn's Disease Specific: Percentage of Participants who Achieve Endoscopic Response",
+     "Ulcerative Colitis Specific: Percentage of Participants Achieving Endoscopic Improvement",
+     "Ulcerative Colitis Specific: Percentage of Participants Achieving Endoscopic Improvement",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Clinical Response Per mMS",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Clinical Response Per mMS",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Endoscopic Remission",
+     "Ulcerative Colitis Specific: Percentage of Participants with Clinical Remission per mMS",
+     "Ulcerative Colitis Specific: Percentage of Participants with Clinical Remission per modified Mayo Score (mMS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 2 ABBV-701 monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive ABBV-701 Dose B as induction treatment and Dose D maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 3 ABBV-701 monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive ABBV-701 Dose F as induction treatment and Dose H maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 1 Risankizumab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Risankizumab Dose B as induction treatment followed by Risankizumab Dose D as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 1 Risankizumab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Risankizumab Dose B as induction treatment followed by Risankizumab Dose D as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 2 Trosunilimab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Trosunilimab Dose B as induction treatment followed by Trosunilimab Dose D as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 3 Trosunilimab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Trosunilimab Dose F as induction treatment followed by Trosunilimab Dose H as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 4 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Crohn's Disease (CD) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose B followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose D"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 5 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Crohn's Disease (CD) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose F followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose H"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 6 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Crohn's Disease (CD) participants will receive induction treatment of ABBV-7066 (Risankizumab/ ABBV-701) combination Dose K followed by maintenance treatment of ABBV-7066 (Risankizumab/ ABBV-701) combination Dose L"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 4 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Crohn's Disease (CD) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose B followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose D."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 5 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Crohn's Disease (CD) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose F followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose H."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 2 ABBV-701 monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive ABBV-701 Dose A as induction treatment and Dose C maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 3 ABBV-701 monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive ABBV-701 Dose E as induction treatment and Dose G maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 1 Risankizumab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Risankizumab Dose A as induction treatment followed by Risankizumab Dose C as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 1 Risankizumab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Risankizumab Dose A as induction treatment followed by Risankizumab Dose C as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 2 Trosunilimab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Trosunilimab Dose A as induction treatment followed by Trosunilimab Dose C as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 3 Trosunilimab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Trosunilimab Dose E as induction treatment followed by Trosunilimab Dose G as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 4 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Ulcerative Colitis (UC) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose A followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose C"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 5 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Ulcerative Colitis (UC) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose E followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose G"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 4 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Ulcerative Colitis (UC) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose A followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose C."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 5 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Ulcerative Colitis (UC) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose E followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose G."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 6 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Ulcerative Colitis (UC) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose I followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose J"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_8X1owGeBE6cBGIgzSlgIFu4a4KT",
+    "nctId": "NCT07483073",
+    "registryId": "NCT07483073",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07483073",
+    "url": "https://clinicaltrials.gov/study/NCT07483073",
+    "briefTitle": "A Master Protocol (IIBD): A Study of Multiple Drugs in Adults With Ulcerative Colitis or Crohn's Disease",
+    "officialTitle": "A Master Protocol for Phase 2, Randomized, Controlled Studies of Multiple Interventions for the Treatment of Adults With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease",
+    "briefSummary": "Study IIBD is a master protocol that will support a collection of individual sub studies that share key design components. Participants will be assigned to the appropriate study prior to randomization to a treatment group. The studies aim to evaluate the efficacy and safety of new treatments in adults with moderately to severely active ulcerative colitis or Crohn's disease and will last at least 62 weeks.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-05-04",
+    "primaryCompletionDate": "2027-06-30",
+    "completionDate": "2028-03-31",
+    "lastUpdateDate": "2026-11-26",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Eli Lilly and Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Eli Lilly and Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Mirikizumab - Intravenous (IV)",
+     "Mirikizumab - Subcutaneous (SC)",
+     "LY4395089"
+    ],
+    "interventionMeshTerms": [
+     "mirikizumab"
+    ],
+    "facilityCountries": [
+     "IL",
+     "US",
+     "DE",
+     "HU",
+     "BR",
+     "CN",
+     "IT",
+     "BE",
+     "CA",
+     "PL"
+    ],
+    "keywords": [],
+    "orgStudyId": "27807",
+    "secondaryIds": [
+     "2025-524112-11-00",
+     "J6Z-MC-CD01",
+     "J6Z-MC-IIBD"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants Allocated to Each of the Intervention-Specific Appendices (ISA)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "LY4395089 and Mirikizumab Co-Administration",
+      "description": "Study Period 1: Co-administration of LY4395089 administered orally and mirikizumab administered IV. Study Period 2: Responders will stop LY4395089 and receive mirikizumab SC."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Mirikizumab",
+      "description": "Study Period 1: mirikizumab administered via IV. Study Period 2: Responders will receive mirikizumab SC."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_G48uJoJyf9ApYYPKl5VEHeg72Nd",
+    "nctId": "NCT02520284",
+    "registryId": "NCT02520284",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02520284",
+    "url": "https://clinicaltrials.gov/study/NCT02520284",
+    "briefTitle": "Safety and Efficacy of Andecaliximab (GS-5745) in Adults With Moderately to Severely Active Ulcerative Colitis",
+    "officialTitle": "A Combined Phase 2/3, Double-Blind, Randomized, Placebo-Controlled, Induction and Maintenance Study Evaluating the Safety and Efficacy of GS-5745 in Subjects With Moderately to Severely Active Ulcerative Colitis",
+    "briefSummary": "The primary objectives of this study are as follows: 1) To evaluate the efficacy of andecaliximab to induce endoscopy, rectal bleeding, and stool frequency (EBS) clinical remission at Week 8 (Cohort 1); 2) To evaluate the efficacy of andecaliximab to maintain EBS clinical remission at Week 52 (Cohort 2); and 3) To evaluate the safety and tolerability of andecaliximab. The study will consist of 3 parts: Induction Phase (Cohort 1), Maintenance Phase (Cohort 2), and an optional Extended Treatment Phase.",
+    "acronym": null,
+    "phase": "PHASE2/PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-09-30",
+    "primaryCompletionDate": "2016-09-30",
+    "completionDate": "2016-11-30",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 165,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Gilead Sciences",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Gilead Sciences",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_UOsXhPXd4p6mzCV6FpbLi4WxnDQ",
+      "name": "Gilead Sciences (United States)",
+      "rorId": "056546b03",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Andecaliximab",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "andecaliximab"
+    ],
+    "facilityCountries": [
+     "NL",
+     "US",
+     "NZ",
+     "HU",
+     "CH",
+     "PL",
+     "RO",
+     "GB",
+     "ZA",
+     "LV",
+     "IE",
+     "AU",
+     "BE",
+     "CZ",
+     "UA",
+     "RU",
+     "FR",
+     "BG",
+     "IT",
+     "KR",
+     "TW",
+     "SK",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "GS-US-326-1100",
+    "secondaryIds": [
+     "2014-005217-24"
+    ],
+    "primaryOutcomeMeasures": [
+     "For Cohort 1, Percentage of Participants With EBS Clinical Remission at Week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "For Cohort 1, Percentage of Participants With Endoscopic Remission at Week 8",
+     "For Cohort 1, Percentage of Participants With Endoscopic Response at Week 8",
+     "For Cohort 1, Percentage of Participants With MCS Remission (Alternative Definition) at Week 8",
+     "For Cohort 1, Percentage of Participants With MCS Remission at Week 8",
+     "For Cohort 1, Percentage of Participants With MCS Response at Week 8",
+     "For Cohort 1, Percentage of Participants With Mucosal Healing as Determined by the Geboes Histologic Scoring System at Week 8"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2019-04-10",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab Weekly",
+      "description": "Participants will receive andecaliximab 150 mg administered via SC injection once weekly for a total of 8 doses. Based on Week 8 assessment results, participants will either continue in Blinded Maintenance Treatment phase or will be offered Open-Label andecaliximab 150 mg administered via SC injection weekly for up to Week 51."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Andecaliximab Every 2 Weeks",
+      "description": "Participants will receive andecaliximab 150 mg administered via subcutaneous (SC) injection alternating with matching placebo weekly for a total of 4 doses of andecaliximab. Based on Week 8 assessment results, participants will either continue in Blinded Maintenance Treatment phase or will be offered Open-Label andecaliximab 150 mg administered via SC injection weekly for up to Week 51."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants will receive placebo matched to andecaliximab administered via SC injection once weekly for a total of 8 doses. Based on Week 8 assessment results, participants will either continue in Blinded Maintenance Treatment phase or will be offered Open-Label andecaliximab 150 mg administered via SC injection weekly for up to Week 51."
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

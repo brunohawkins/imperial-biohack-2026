@@ -1,0 +1,390 @@
+{
+ "core": "genecore",
+ "query": "IL12RB2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_yQ7IG47LMloe18oi0HCxTVLo6k",
+    "ensemblGeneId": "ENSG00000081985",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5972",
+    "symbol": "IL12RB2",
+    "name": "interleukin 12 receptor subunit beta 2",
+    "synonyms": [
+     "IL-12 receptor subunit beta-2",
+     "IL-12R subunit beta-2",
+     "IL-12R-beta-2",
+     "IL-12RB2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a type I transmembrane protein identified as a subunit of the interleukin 12 receptor complex. The coexpression of this and IL12RB1 proteins was shown to lead to the formation of high-affinity IL12 binding sites and reconstitution of IL12 dependent signaling. The expression of this gene is up-regulated by interferon gamma in Th1 cells, and plays a role in Th1 cell differentiation. The up-regulation of this gene is found to be associated with a number of infectious diseases, such as Crohn's disease and leprosy, which is thought to contribute to the inflammatory response and host defense. Several transcript variants encoding different isoforms and non-protein coding transcripts have been found for this gene. [provided by RefSeq, Apr 2012]",
+    "location": "1p31.3",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "3595",
+    "hgncId": "HGNC:5972",
+    "uniprotIds": [
+     "Q99665"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "555",
+      "name": "Fibronectin type III domain containing"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000674203.2",
+     "NM_001374259.2"
+    ],
+    "omimId": [
+     "601642"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:5972",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 368,
+      "expected": 370.1,
+      "oe": 0.9943,
+      "oeLower": 0.9132,
+      "oeUpper": 1.0839,
+      "constraintZ": 0.0651
+     },
+     "missense": {
+      "observed": 963,
+      "expected": 1031.9,
+      "oe": 0.9332,
+      "oeLower": 0.8852,
+      "oeUpper": 0.9842,
+      "constraintZ": 0.9151
+     },
+     "lossOfFunction": {
+      "observed": 82,
+      "expected": 89.362,
+      "oe": 0.9176,
+      "oeLower": 0.7677,
+      "oeUpper": 1.1026,
+      "loeuf": 1.1026,
+      "pli": 0,
+      "loeufDecile": 6,
+      "loeufRank": 12383
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 67,
+     "meanGeneEffect": -0.2008,
+     "medianGeneEffect": -0.189,
+     "minGeneEffect": -0.987,
+     "topDependencies": [
+      {
+       "cellLineName": "TUHR10TKB",
+       "depmapId": "ACH-000459",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.987,
+       "expression": 0.0245
+      },
+      {
+       "cellLineName": "MONO-MAC-1",
+       "depmapId": "ACH-001129",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.7868,
+       "expression": 4.2785
+      },
+      {
+       "cellLineName": "IMR-32",
+       "depmapId": "ACH-000310",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.7853,
+       "expression": 0.625
+      },
+      {
+       "cellLineName": "MCC26",
+       "depmapId": "ACH-001552",
+       "tissue": "skin of body",
+       "disease": "Merkel Cell Carcinoma",
+       "geneEffect": -0.7246,
+       "expression": 1.144
+      },
+      {
+       "cellLineName": "COLO-679",
+       "depmapId": "ACH-000805",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.7002,
+       "expression": 4.1669
+      },
+      {
+       "cellLineName": "LS",
+       "depmapId": "ACH-001548",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.6956,
+       "expression": 0.2398
+      },
+      {
+       "cellLineName": "OCUB-M",
+       "depmapId": "ACH-002179",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.6912,
+       "expression": null
+      },
+      {
+       "cellLineName": "PACADD-188",
+       "depmapId": "ACH-001382",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.6758,
+       "expression": 0.0781
+      },
+      {
+       "cellLineName": "NMB",
+       "depmapId": "ACH-001367",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.6723,
+       "expression": 1.4988
+      },
+      {
+       "cellLineName": "IA-LM",
+       "depmapId": "ACH-000672",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.6686,
+       "expression": 0.1367
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_JBCl7fHgLveponsOgMTRo4JmbDi",
+    "ensemblGeneId": "ENSG00000096996",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5971",
+    "symbol": "IL12RB1",
+    "name": "interleukin 12 receptor subunit beta 1",
+    "synonyms": [
+     "CD212",
+     "IL12RB",
+     "IL-12 receptor subunit beta-1",
+     "IL-12R subunit beta-1",
+     "IL-12R-beta-1",
+     "IL-12RB1",
+     "IL12R",
+     "IL-12R-BETA1",
+     "IMD30"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a type I transmembrane protein that belongs to the hemopoietin receptor superfamily. This protein binds to interleukine 12 (IL12) with a low affinity, and is thought to be a part of IL12 receptor complex. This protein forms a disulfide-linked oligomer, which is required for its IL12 binding activity. The coexpression of this and IL12RB2 proteins was shown to lead to the formation of high-affinity IL12 binding sites and reconstitution of IL12 dependent signaling. Mutations in this gene impair the development of interleukin-17-producing T lymphocytes and result in increased susceptibility to mycobacterial and Salmonella infections. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Feb 2014]",
+    "location": "19p13.11",
+    "chromosome": "19",
+    "strand": "-",
+    "entrezGeneId": "3594",
+    "hgncId": "HGNC:5971",
+    "uniprotIds": [
+     "P42701"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "555",
+      "name": "Fibronectin type III domain containing"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000593993.7",
+     "NM_005535.3"
+    ],
+    "omimId": [
+     "601604"
+    ],
+    "orphanet": "122634",
+    "iuphar": "HGNC:5971",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 362,
+      "expected": 355.48,
+      "oe": 1.0184,
+      "oeLower": 0.9346,
+      "oeUpper": 1.1109,
+      "constraintZ": -0.2065
+     },
+     "missense": {
+      "observed": 814,
+      "expected": 855.64,
+      "oe": 0.9513,
+      "oeLower": 0.8983,
+      "oeUpper": 1.008,
+      "constraintZ": 0.6071
+     },
+     "lossOfFunction": {
+      "observed": 64,
+      "expected": 94.407,
+      "oe": 0.6779,
+      "oeLower": 0.5543,
+      "oeUpper": 0.8347,
+      "loeuf": 0.8347,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 7855
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1243,
+     "dependentCellLines": 9,
+     "meanGeneEffect": -0.1104,
+     "medianGeneEffect": -0.1085,
+     "minGeneEffect": -0.6488,
+     "topDependencies": [
+      {
+       "cellLineName": "NB13",
+       "depmapId": "ACH-002280",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -0.6488,
+       "expression": null
+      },
+      {
+       "cellLineName": "MCF-7",
+       "depmapId": "ACH-000019",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.6275,
+       "expression": 0.0088
+      },
+      {
+       "cellLineName": "MCF-7",
+       "depmapId": "ACH-000019",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.6275,
+       "expression": 0.0088
+      },
+      {
+       "cellLineName": "JHUEM-1",
+       "depmapId": "ACH-000928",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.6175,
+       "expression": 0.018
+      },
+      {
+       "cellLineName": "EBC-1",
+       "depmapId": "ACH-000563",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5944,
+       "expression": 0.3649
+      },
+      {
+       "cellLineName": "NCI-H1650",
+       "depmapId": "ACH-000035",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.557,
+       "expression": 0
+      },
+      {
+       "cellLineName": "NCI-H441",
+       "depmapId": "ACH-000638",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5235,
+       "expression": 0.0889
+      },
+      {
+       "cellLineName": "NCI-H1993",
+       "depmapId": "ACH-001137",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5209,
+       "expression": null
+      },
+      {
+       "cellLineName": "RERF-GC-1B",
+       "depmapId": "ACH-000144",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5144,
+       "expression": 0.0151
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

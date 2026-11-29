@@ -1,0 +1,118 @@
+{
+ "core": "genecore",
+ "query": "CIITA",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_AAtqKYtYw6jP6faaYohGrOxKBzD",
+    "ensemblGeneId": "ENSG00000179583",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7067",
+    "symbol": "CIITA",
+    "name": "class II major histocompatibility complex transactivator",
+    "synonyms": [
+     "C2TA",
+     "NLRA",
+     "MHC2TA",
+     "CIITAIV",
+     "MHC2D1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a protein with an acidic transcriptional activation domain, 4 LRRs (leucine-rich repeats) and a GTP binding domain. The protein is located in the nucleus and acts as a positive regulator of class II major histocompatibility complex gene transcription, and is referred to as the \"master control factor\" for the expression of these genes. The protein also binds GTP and uses GTP binding to facilitate its own transport into the nucleus. Once in the nucleus it does not bind DNA but rather uses an intrinsic acetyltransferase (AT) activity to act in a coactivator-like fashion. Mutations in this gene have been associated with bare lymphocyte syndrome type II (also known as hereditary MHC class II deficiency or HLA class II-deficient combined immunodeficiency), increased susceptibility to rheumatoid arthritis, multiple sclerosis, and possibly myocardial infarction. Several transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Nov 2013]",
+    "location": "16p13.13",
+    "chromosome": "16",
+    "strand": "+",
+    "entrezGeneId": "4261",
+    "hgncId": "HGNC:7067",
+    "uniprotIds": [
+     "P33076"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "666",
+      "name": "NLR family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000324288.14",
+     "NM_000246.4"
+    ],
+    "omimId": [
+     "600005"
+    ],
+    "orphanet": "119442",
+    "iuphar": "HGNC:7067",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 763,
+      "expected": 635.58,
+      "oe": 1.2005,
+      "oeLower": 1.1314,
+      "oeUpper": 1.2745,
+      "constraintZ": -3.0156
+     },
+     "missense": {
+      "observed": 1617,
+      "expected": 1463.8,
+      "oe": 1.1047,
+      "oeLower": 1.0606,
+      "oeUpper": 1.151,
+      "constraintZ": -1.7083
+     },
+     "lossOfFunction": {
+      "observed": 72,
+      "expected": 115.13,
+      "oe": 0.6254,
+      "oeLower": 0.5171,
+      "oeUpper": 0.7609,
+      "loeuf": 0.7609,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6734
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.0415,
+     "medianGeneEffect": 0.049,
+     "minGeneEffect": -0.5452,
+     "topDependencies": [
+      {
+       "cellLineName": "JJN-3",
+       "depmapId": "ACH-000653",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5452,
+       "expression": 4.0866
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

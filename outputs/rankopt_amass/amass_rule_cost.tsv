@@ -1,0 +1,5 @@
+rules	expected_points	worst_case_points	hits_ot_ibd_overall	hits_ot_crohn_overall	hits_ot_ibd_genetic	n_nodrug_kept	nodrug_kept
+rankopt baseline	28.0	26.95	85	77	78	7	BANK1;BCL2L11;KLF3;PUS10;RUNX3;SP140;TAGAP
++ avoid	27.88333333333333	26.95	84	77	78	7	BANK1;BCL2L11;KLF3;PUS10;RUNX3;SP140;TAGAP
++ avoid + nodrug penalty 0.5	27.766666666666666	25.9	87	74	77	3	BANK1;RUNX3;TAGAP
++ avoid + penalty + drug bonus 0.1	27.65	26.25	86	75	76	3	BANK1;RUNX3;TAGAP

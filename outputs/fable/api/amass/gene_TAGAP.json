@@ -1,0 +1,140 @@
+{
+ "core": "genecore",
+ "query": "TAGAP",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_Sui5XYY2wfd7KaFTAnfaa44JWIS",
+    "ensemblGeneId": "ENSG00000164691",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15669",
+    "symbol": "TAGAP",
+    "name": "T cell activation RhoGTPase activating protein",
+    "synonyms": [
+     "FLJ32631",
+     "IDDM21",
+     "ARHGAP47",
+     "TAGAP1",
+     "FKSG15"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the Rho GTPase-activator protein superfamily. The encoded protein may function as a Rho GTPase-activating protein. Alterations in this gene may be associated with several diseases, including rheumatoid arthritis, celiac disease, and multiple sclerosis. Alternate splicing results in multiple transcript variants encoding distinct isoforms. [provided by RefSeq, Jul 2013]",
+    "location": "6q25.3",
+    "chromosome": "6",
+    "strand": "-",
+    "entrezGeneId": "117289",
+    "hgncId": "HGNC:15669",
+    "uniprotIds": [
+     "Q8N103"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "721",
+      "name": "Rho GTPase activating proteins"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000367066.8",
+     "NM_054114.5"
+    ],
+    "omimId": [
+     "609667"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 372,
+      "expected": 377.4,
+      "oe": 0.9857,
+      "oeLower": 0.9057,
+      "oeUpper": 1.074,
+      "constraintZ": 0.1658
+     },
+     "missense": {
+      "observed": 794,
+      "expected": 921.52,
+      "oe": 0.8616,
+      "oeLower": 0.813,
+      "oeUpper": 0.9136,
+      "constraintZ": 1.7915
+     },
+     "lossOfFunction": {
+      "observed": 16,
+      "expected": 35.976,
+      "oe": 0.4447,
+      "oeLower": 0.3011,
+      "oeUpper": 0.6755,
+      "loeuf": 0.6755,
+      "pli": 0.0884,
+      "loeufDecile": 3,
+      "loeufRank": 5598
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1250,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1323,
+     "medianGeneEffect": 0.1313,
+     "minGeneEffect": -0.2651,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_MG5049hwuWeedflpGy4Ca5xsFjA",
+    "ensemblGeneId": "ENSG00000271913",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:55239",
+    "symbol": "TAGAP-AS1",
+    "name": "TAGAP antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "6q25.3",
+    "chromosome": "6",
+    "strand": "+",
+    "entrezGeneId": "105378083",
+    "hgncId": "HGNC:55239",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

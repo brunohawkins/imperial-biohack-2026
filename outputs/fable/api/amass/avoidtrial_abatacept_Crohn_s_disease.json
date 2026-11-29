@@ -1,0 +1,964 @@
+{
+ "core": "trialcore",
+ "query": "abatacept Crohn's disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_Xynn7daqBV17DPoVFUjvzAY5pQv",
+    "nctId": "NCT00406653",
+    "registryId": "NCT00406653",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00406653",
+    "url": "https://clinicaltrials.gov/study/NCT00406653",
+    "briefTitle": "A Study of Abatacept in Patients With Active Crohn's Disease",
+    "officialTitle": "A Phase 3, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate the Clinical Efficacy and Safety of Induction and Maintenance Therapy With Abatacept in Subjects With Active Crohn's Disease (CD) Who Have Had an Inadequate Clinical Response and/or Intolerance to Medical Therapy",
+    "briefSummary": "The purpose of this clinical research study is to learn if abatacept can improve signs and symptoms of active Crohn's Disease in patients who have not had an adequate response to other therapies. The safety of this treatment will also be studied.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-12-31",
+    "primaryCompletionDate": "2009-11-30",
+    "completionDate": "2009-11-30",
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 451,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Bristol-Myers Squibb",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "abatacept",
+     "placebo",
+     "abatacept"
+    ],
+    "interventionMeshTerms": [
+     "Abatacept"
+    ],
+    "facilityCountries": [
+     "DK",
+     "FR",
+     "NL",
+     "US",
+     "AU",
+     "ZA",
+     "CH",
+     "BE",
+     "CA",
+     "BR",
+     "IN",
+     "PL",
+     "DE",
+     "MX",
+     "IT",
+     "PR",
+     "CZ"
+    ],
+    "keywords": [],
+    "orgStudyId": "IM101-084",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Induction Period (IP); Number of Participants With Crohn's Disease Activity Index (CDAI)-Defined Clinical Response at Both Day IP-57 and Day IP-85",
+     "Maintenance Period (MP); Number of Participants In CDAI-Defined Clinical Remission (CDAI <150) at Day MP-365 (12 Months)",
+     "OL; Number of Participants With Adverse Events (AEs) of Special Interest",
+     "Open-Label Extension Period (OL); Number of Participants With Adverse Events (AEs), Related AEs, Deaths, Serious AEs (SAEs), Related SAEs, and Discontinuation Due to AEs"
+    ],
+    "secondaryOutcomeMeasures": [
+     "IP; Change From Baseline to Day IP-85 In Inflammatory Bowel Disease Questionnaire (IBDQ)",
+     "IP; Number of Participants Who Are Anti-TNF-Inadequate Responders/Anti-TNF Intolerant With CDAI-Defined Clinical Response at Both Day IP-57 and Day IP-85 Analyzed by Cochran-Armitage Trend Test for Dose-Response Relationship",
+     "IP; Number of Participants With Adverse Events (AEs) of Special Interest",
+     "IP; Number of Participants With Adverse Events (AEs), Related AEs, Deaths, Serious AEs (SAEs), Related SAEs, and Discontinuation Due to AEs",
+     "IP; Number of Participants With CDAI-Defined Clinical Response at Both Day IP-57 and Day IP-85 Among Participants With Inadequate Response and/or Intolerance to Anti-Tumor Necrosis Factor (TNF)",
+     "IP; Number of Participants With CDAI-Defined Clinical Response at Both Day IP-57 and Day IP-85 Analyzed by Cochran-Armitage Trend Test for Dose-Response Relationship",
+     "IP; Number of Participants With Positive Antibody Response to Abatacept (ABA)",
+     "IP; Number of Participants in CDAI-Defined Clinical Remission at Both Day IP-57 and Day IP-85 Among Participants With Inadequate Response and/or Intolerance to Anti-TNF",
+     "IP; Number of Participants in CDAI-defined Clinical Remission at Both Day IP-57 and Day IP-85 (Key Secondary Outcome)",
+     "MP; Change From Baseline to Day MP-365 in Inflammatory Bowel Disease Questionnaire (IBDQ)",
+     "MP; Change From Baseline to Day MP-365 in Short Form-36 (SF-36)",
+     "MP; Number of Participants Who Were Not On Background Corticosteroid Therapy at Day MP-365 Among All Participants Who Received Baseline Corticosteroid Therapy",
+     "MP; Number of Participants Who Were Not On Background Corticosteroid Therapy at Day MP-365 Among Participants Who Received Baseline Corticosteroid Therapy and Who Achieved CDAI-Defined Clinical Remission",
+     "MP; Number of Participants With Adverse Events (AEs) of Special Interest:",
+     "MP; Number of Participants With Adverse Events (AEs), Related AEs, Deaths, Serious AEs (SAEs), Related SAEs, and Discontinuation Due To AEs",
+     "MP; Number of Participants With CDAI-Defined Clinical Response Among Participants With Inadequate Response and/or Intolerance to Anti-Tumor Necrosis Factor (TNF)",
+     "MP; Number of Participants With CDAI-defined Clinical Response at Day MP-365.",
+     "MP; Number of Participants With Positive Antibody Response to Abatacept",
+     "MP; Number of Participants in CDAI-Defined Clinical Remission Among Participants With Inadequate Response and/or Intolerance to Anti-TNF",
+     "MP; Number of Participants in CDAI-defined Clinical Remission at Both Day MP-169 and Day MP-365",
+     "OL; Number of Participants Who Were Not On Background Corticosteroid Therapy Among All Participants Who Received Baseline Corticosteroid Therapy",
+     "OL; Number of Participants With CDAI-defined Clinical Response or Clinical Remission at Day OL-169",
+     "OL; Number of Participants With CDAI-defined Clinical Response or Clinical Remission at Day OL-365",
+     "OL; Number of Participants With Pharmacogenomic Marker Activity",
+     "OL; Number of Participants With Positive Antibody Response to Abatacept"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "CROSSOVER",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2010-08-31",
+    "whyStopped": "Sponsor Decision",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "OTHER",
+      "title": "abatacept",
+      "description": "1 arm for open-label extension phase"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "1",
+      "description": "4 arms for induction period\n2 arms for maintenance period"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "2",
+      "description": "4 arms for induction period\n2 arms for maintenance period"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_FrqvgDKulUdOyIR7TxFqWPkmF34",
+    "nctId": null,
+    "registryId": "EUCTR2006-003371-13-PL",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2006-003371-13",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2006-003371-13",
+    "briefTitle": "A Phase 3, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate the Clinical Efficacy and Safety of Induction and Maintenance Therapy with Abatacept in Subjects with Active Crohn\u2019s Disease (CD) who have had an Inadequate Clinical Response and/or Intolerance to Medical Therapy.Revised Protocol 03 incorporating Amendments 02, 03 & 08 + administrative letters 01 & 02.",
+    "officialTitle": "A Phase 3, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate the Clinical Efficacy and Safety of Induction and Maintenance Therapy with Abatacept in Subjects with Active Crohn\u2019s Disease (CD) who have had an Inadequate Clinical Response and/or Intolerance to Medical Therapy.Revised Protocol 03 incorporating Amendments 02, 03 & 08 + administrative letters 01 & 02.",
+    "briefSummary": "Main Objective: * Placebo-Controlled Induction Period: Compare the proportion of subjects who have a clinical response (as defined by a reduction in Crohn\u2019s Disease Activity Index [CDAI] >= 100 or an absolute CDAI score * Maintenance Period: Assess the proportion of subjects who are in clinical remission (CDAI * Open-label Extension Phase: Assess the long-term clinical safety and tolerability of abatacept treatment.\n\nSecondary Objective: Induction Period (IP): -Compare proportion of subjects in clinical remission at both Day IP-57 & IP-85 between abatacept & placebo treatment regimens -Evaluate dose-response relationship by comparing proportions of subjects with a clinical response at both Day IP-57 & IP-85 induced by placebo & abatacept in increasing doses -Assess improvements in quality of life at Day IP-85 using the IBD Questionnaire in abatacept vs. placebo treated subjects Maintenance Period (MP): -Assess proportion of subjects between abatacept & placebo treatment regimens: \u2022who have a clinical response at Day MP-365 \u2022in clinical remission at both Day MP-169 & MP-365 -Assess in abatacept vs. placebo treated subjects improvements in quality of life using the SF-36 & IBD Questionnaire *IP+MP: Assess tolerability & safety of abatacept in subjects with CD Assess immunogenicity of abatacept in subjects with CD See Protocol Sections 2.1.2, 2.2.2, 2.3.2 for additional secondary objectives",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-02-27",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 709,
+    "enrollmentType": null,
+    "sponsorName": "Bristol-Myers Squibb International Corporation",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb International Corporation",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease, NOS",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Orencia",
+     "Abatacept",
+     "CTLA4Ig"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CZ",
+     "GB",
+     "DE",
+     "NL",
+     "DK",
+     "BE",
+     "FR",
+     "IE",
+     "IT",
+     "PL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "IM101084",
+     "2006-003371-13-DE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): * The Induction Period\u2019s primary efficacy assessment will test for differences in the proportion of subjects in the Induction Period abatacept 30/~10mg/kg treatment regimen versus placebo and abatacept ~10mg/kg treatment regimen versus placebo who are in clinical response on Days IP-57 and IP-85. The Induction Period\u2019s two primary comparisons will be tested using the Cochran-Mantel-Haenszel (CMH) Chi-square test at the 5% level of significance with stratification according to the Induction Period stratification factors: 1) disease severity, and 2) concomitant use of immunosuppressants. * The Maintenance Period is not sized based on power considerations, and, thus, no formal statistical hypothesis testing will be performed. Efficacy analyses of the Maintenance Period will consist of descriptive summaries of endpoints only, with no formal hypothesis testing. The primary efficacy assessment of the Maintenance Period will evaluate the proportion of subjects who are in clinical remission at Day MP-365 between the abatacept and placebo treatment regimens, utilizing the relative risk adjusted for Maintenance Period stratification factors (disease activity following induction therapy and concomitant use of immunosuppressants). * Safety Analysis: Significant physical examination findings, and clinical and laboratory test results will be listed. Summary statistics will be tabulated. Frequency distributions and individual listings of all adverse events will be generated. Changes from baseline in clinical laboratory test results will be listed. * PK Analysis: Summary statistics will be tabulated for PK parameters by dose groups. Geometric means and coefficients of variation will be presented for Cmax, Cmin and AUC (TAU). Medians and ranges (minimum and maximum) will be presented for Tmax."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JzcmjCVLXKjMVAtgzcsGpV1qr2P",
+    "nctId": null,
+    "registryId": "ACTRN12607000002482",
+    "sourceRegistry": "anzctr",
+    "sourceUrl": "https://anzctr.org.au/ACTRN12607000002482.aspx",
+    "url": "https://anzctr.org.au/ACTRN12607000002482.aspx",
+    "briefTitle": "A Phase 3 Study of Abatacept in Patients With Active Crohn's Disease",
+    "officialTitle": "Phase 3, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate the Clinical Efficacy and Safety of Induction and Maintenance Therapy With Abatacept in Subjects With Active Crohn's Disease (CD) Who Have Had an Inadequate Clinical Response and/or Intolerance to Medical Therapy",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-02-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 689,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Bristol-Myers Squibb",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohns Disease",
+     "Oral and Gastrointestinal - Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Drug: Intravenous Abatacept 10mg/kg once a fortnight for the first month and then once a month from then on. Some subjects will recieve 30mg/kg for the first two doses. Participants will be randsomised to be dosed with either Abatacept or placebo for the first 12 weeks. All participants who respond to treatment as per the protocol definition will then be randomised again to either placebo or abatacept for 12 months of treatment. All non responders will be offered open label abtacept for 1 year. All subjects who disease is not controlled will be considered for either discontinuation or open label treatment if not already being dosed with this."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Bristol Myers Squibb (BMS): IM101-084"
+    ],
+    "primaryOutcomeMeasures": [
+     "Reduction in Crohn's Disease Activity Index to meet clinical response criteria[At 8 weeks and 12 weeks during induction and at 12 months during maintenance]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Reduction in Crohn's Disease Activity Index to meet clinical remission criteria.[At 8 weeks and 12 weeks during induction and at 12 months during maintenance.]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_XOs98dXGICVr7gDjmo0I9udKovG",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000009284",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000010904",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000010904",
+    "briefTitle": "The Study for Efficacy of Adalimumab Maintenance Therapy Initiated Following Resection of Active Lesions in Crohn's Disease Patients",
+    "officialTitle": "The Study for Efficacy of Adalimumab Maintenance Therapy Initiated Following Resection of Active Lesions in Crohn's Disease Patients - The Efficacy of Adalimumab Maintenance Therapy for Post-Operative Crohn's Disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2014-11-19",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 20,
+    "enrollmentType": null,
+    "sponsorName": "Sakura Medical Center,Toho university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sakura Medical Center,Toho university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_L6C6V4Lb63KVA6HBzdl9b5y4d2V",
+      "name": "Toho University",
+      "rorId": "02hcx7n63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease Patients who has been treated with following surgical removal of active lesions(intestinal resection)"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "adalimumab injected immediately(within 3months) after surgical removal Crohn's disease lesions(intestinal resection). Inject SC 160mg,80mg,40mg in every other week."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "remission maintenance rate of adalimumab maintenance therapy ,evaluated by CDAI score 12months after intestinal resection."
+    ],
+    "secondaryOutcomeMeasures": [
+     "remission maintenance rate 6months and 12months after intestinal resection, evaluated by CDAI score and C-reactive protein. remission maintenae rate 6months and 12months after intestinal resection, evaluated by endoscopic score(Rutgeerts score)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_3Kva5303mA1H63tGDXadvUo2cod",
+    "nctId": "NCT01954979",
+    "registryId": "NCT01954979",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01954979",
+    "url": "https://clinicaltrials.gov/study/NCT01954979",
+    "briefTitle": "Abatacept to Treat Steroid Refractory Chronic Graft Versus Host Disease (cGVHD)",
+    "officialTitle": "A Phase I/II Study of Abatacept in the Treatment of Patients With Steroid Refractory Chronic Graft Versus Host Disease (cGVHD)",
+    "briefSummary": "The participant is invited to take part in this study because they have chronic Graft versus Host Disease (cGVHD) that is not responding to standard treatment with steroids. This research study is a way of gaining new knowledge about the treatment of patients with cGVHD. This research study is evaluating a drug called abatacept.\nAbatacept is a drug that alters and suppresses the immune system. Abatacept is approved by the Food and Drug Administration (FDA) for the treatment of moderate to severe active rheumatoid arthritis in adults and of severe juvenile idiopathic arthritis (JIA) in patients who have failed prior therapy with disease-modifying anti-rheumatic drugs (DMARDs). These are autoimmune conditions, ie caused by an overactive immune system that attacks normal tissues and organs. It is currently being tested in a variety of other autoimmune conditions. In this case it is considered experimental.\ncGVHD is caused by the donor cells attacking various organs of the recipient. The investigators try to minimize this immune attack by using corticosteroids such as prednisone. In severe cases prednisone is not sufficient and other immunosuppressive medications are used in addition in order to more efficiently control cGVHD and to limit the dose and consequently the multiple side-effects of corticosteroids. This study is being done to determine if the use of abatacept is safe in patients with cGVHD and if it can facilitate a better control of cGVHD.\nDuring this study the participants will be evaluated for side effects from the treatment with abatacept, and for response of the cGVHD to the treatment. There will be two groups of participants in the study. The first group will be treated at a relatively low dose of abatacept. If this is found to be safe then the second group will be treated at a higher dose. Three to four tablespoons of blood will be drawn at every 2 week visit in order to determine your blood counts, kidney and liver function. Some of the blood will be used in a research lab in order to study measures of your immune system and how they might be affected by the treatment.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2014-03-27",
+    "primaryCompletionDate": "2023-06-01",
+    "completionDate": "2024-01-16",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 56,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Beth Israel Deaconess Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Bristol-Myers Squibb",
+     "Dana-Farber Cancer Institute"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Beth Israel Deaconess Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WXbT8AJgnY2u164WeZ5366MBuBd",
+      "name": "Beth Israel Deaconess Medical Center",
+      "rorId": "04drvxt59",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Bristol-Myers Squibb",
+      "organization": {
+       "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+       "name": "Bristol-Myers Squibb (United States)",
+       "rorId": "00gtmwv55",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Dana-Farber Cancer Institute",
+      "organization": {
+       "amassId": "AMOC_6Sl8JCIJ80gcwOncT9zXL71oK8C",
+       "name": "Dana-Farber Cancer Institute",
+       "rorId": "02jzgtq86",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Chronic Graft Versus Host Disease"
+    ],
+    "conditionMeshTerms": [
+     "Bronchiolitis Obliterans Syndrome",
+     "Graft vs Host Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Abatacept"
+    ],
+    "interventionMeshTerms": [
+     "Abatacept"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "ABATACEPT",
+     "Graft versus Host Disease"
+    ],
+    "orgStudyId": "13-358",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Dose-Limiting Toxicities (DLTs)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Determination of the Efficacy of a 141 Day/6 Dose Course of Abatacept in Patients With Steroid Refractory cGVHD (Phase 2 Cohort Only)",
+     "Examination of the Immunologic Effects (Changes in % of Cells Expressing CD4 and PD1) Associated With the Administration of Abatacept in Patients With Steroid Refractory cGVHD (Phase 2 Cohort Only)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2026-05-29",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Abatacept",
+      "description": "Abatacept will be administered for a total of 6 doses. Doses 1-3 will be administered at two week intervals (+/-2 days). One month following Dose 3, abatacept will be administered, and given at four-week intervals (+/-2 days) for three doses (Doses 4-6.) Patients will be followed for toxicity for 28 days following last dose of Abatacept. Patients will then be seen monthly for six months."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_CnJaovQe0iMSRqNQN8LAGUzrw0L",
+    "nctId": null,
+    "registryId": "JPRN-jRCT1080225069",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "briefTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "officialTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2020-08-19",
+    "primaryCompletionDate": null,
+    "completionDate": "2022-04-25",
+    "lastUpdateDate": "2026-11-11",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 152,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Takeda Pharmaceutical Company Limited",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "PwC Consulting LCC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Takeda Pharmaceutical Company Limited",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+      "name": "Takeda (Japan)",
+      "rorId": "04hjbmv12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "PwC Consulting LCC",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : Biologics for the treatment of Crohn's disease INN of investigational material : - Therapeutic category code : 239 Other agents affecting digestive organs Dosage and Administration for Investigational material : - control material(s) Generic name etc : - INN of investigational material : - Therapeutic category code : --- Other Dosage and Administration for Investigational material : -"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-205164"
+    ],
+    "primaryOutcomeMeasures": [
+     "other Proportion of patients with a digital twin match in the virtual patients' library Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation other Proportion of correct predictions across biomarkers, clinical outcomes, endoscopic images and treatment sequences dimensions Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "efficacy Changes in CDAI, CDEIS and SES-CD scores from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation CDAI, CDEIS and SES-CD scores are used to assess Crohn's disease activity, with higher scores indicating more severe disease. efficacy Proportion of patients achieving endoscopic mucosal healing at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic mucosal healing is defined as absence of ulceration. efficacy Proportion of patients achieving endoscopic response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic response is defined a >= 50% improvement from the baseline in SES-CD. efficacy Proportion of patients achieving clinical response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical response is defined as a >= 100-point decrease in CDAI score from the initiation of biologics. efficacy Proportion of patients achieving clinical remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical remission is defined as CDAI score of = efficacy Proportion of patients achieving a corticosteroids free remission at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The corticosteroids free remission is defined as the clinical remission with corticosteroid-free, though corticosteroids were used at the initiation of biologics. safety Proportion of patients switching from a biologic treatment to another one Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Proportion of patients demonstrating a complication as bowel stricture, internal penetrating disease or non-perianal surgery, notably bowel resection or stricturoplasty after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Biomarkers as serum CRP, serum albumin and fecal calprotectin: changes in concentration from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation safety Number of Participants who have One or More Adverse Events Timeframe: Up to Week 104 after a biologic treatment initiation Adverse event (AE) is defined as any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have a causal relationship with this treatment. efficacy Proportion of patients achieving endoscopic remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic remission is defined as SES-CD score of <=4."
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_G2bC6o2H0pON4Jlnw3rbSxVIBis",
+    "nctId": null,
+    "registryId": "EUCTR2015-005285-38-GB",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-005285-38",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-005285-38",
+    "briefTitle": "ARCADIA: Phase II proof of concept study of Abatacept (Orencia) in individuals who aRe Considered At risk of Developing Inflammatory Arthritis",
+    "officialTitle": "Phase II proof of concept study of Abatacept (Orencia) in individuals who aRe Considered At risk of Developing Inflammatory Arthritis - ARCADIA",
+    "briefSummary": "Main Objective: To obtain preliminary evidence of the clinical efficacy of abatacept in reducing the incidence of inflammatory arthritis in individuals who are at-risk.\n\nSecondary Objective: To evaluate the ability of abatacept to influence immune, clinical and imaging biomarkers in anti-CCP positive individuals at risk of progressing to IA. To determine whether T-cell subset biomarkers are valid surrogate markers for progression to IA, and to determine if there is a response to treatment in these biomarkers.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-01-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 58,
+    "enrollmentType": null,
+    "sponsorName": "The University of Leeds",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The University of Leeds",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_BRCwlou6BOL31A1UJXVkJ5TVBLr",
+      "name": "University of Leeds",
+      "rorId": "024mrxd33",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory arthritis",
+     "Arthritis",
+     "Musculoskeletal Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Orencia",
+     "abatacept"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "IM101-591"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The percentage of individuals that have developed IA at 48 weeks.",
+     "Timepoint(s) of evaluation of this end point: 48 weeks"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): - Joint swelling and tenderness - Acute phase reactant levels - Physician assessment of global disease activity - Ultrasound synovitis and erosions - X-ray scan measurements - Patient-reported measures: Early morning stiffness, Joint pain, Functional impairment, Quality of life, General health assessment, Pain, Disease activity & Fatigue - T-cell subset levels - Toxicity",
+     "Timepoint(s) of evaluation of this end point: - Joint swelling and tenderness, acute phase reactant levels and physician assessment of global disease activity at weeks 12, 24, 36, 48, 60, 72, 84 and 96 - Ultrasound synovitis and erosions at weeks 24, 48, 72 and 96. - X-ray scan measurements at weeks 48 and 96 - Patient-reported measures (Early morning stiffness, Joint pain, Functional impairment, Quality of life, General health assessment, Pain, Disease activity, Fatigue and Toxicity) at weeks 12, 24, 36, 48, 60, 72, 84 and 96."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_aJCappNFAGCzaEf4UuNLqH8UmNk",
+    "nctId": null,
+    "registryId": "EUCTR2007-004241-15-FR",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-004241-15",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-004241-15",
+    "briefTitle": "A Phase IIB, Multi-Dose, Multi-Center, Randomized, Double-Blind, Placebo-ControlledStudy to Evaluate the Efficacy and Safety of Abatacept Versus Placebo in the Treatment of Psoriatic Arthritis.And Pharmacogenetics Blood sample Amendment - Site Specific",
+    "officialTitle": "A Phase IIB, Multi-Dose, Multi-Center, Randomized, Double-Blind, Placebo-ControlledStudy to Evaluate the Efficacy and Safety of Abatacept Versus Placebo in the Treatment of Psoriatic Arthritis.And Pharmacogenetics Blood sample Amendment - Site Specific",
+    "briefSummary": "Main Objective: Double-Blind: To compare the efficacy of 3 regimens of abatacept vs. placebo in a 6-month double-blind study of psoriatic arthritis, as measured by the proportion of subjects achieving an ACR20 response (American College of Rheumatology 20% response) at Day 169. Open-label: To assess the safety and tolerability of abatacept treatment during the open-label extension phase (18 months after the initial 6-month, double-blind period).\n\nSecondary Objective: 1. To estimate the difference in proportion of subjects achieving an Investigator Global Assessment (IGA) score of clear or almost clear in each of the 3 abatacept arms compared to placebo at Day 169. 2. To estimate the difference in mean percentage change from baseline in each of the 3 abatacept arms compared to placebo in target lesion scores at Day 169. 3. To estimate the difference in mean changes from baseline in physical and mental functions as measured by SF-36 in each of the 3 abatacept arms compared to placebo at Day 169 4. To estimate the difference in proportion of subjects with a diminution in disabilities as measured by HAQ scores between the 3 abatacept arms placebo at Day 169. 5. To describe the safety, tolerability, immunogenicity, and to predict the pharmacokinetics of each of the 3 abatacept arms using population pharmacokinetics (POPPK) methodology. Open-label: see section 2.3.2 of the protocol",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-12-21",
+    "primaryCompletionDate": null,
+    "completionDate": "2011-01-18",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 220,
+    "enrollmentType": null,
+    "sponsorName": "Bristol Myers Squibb International Corporation",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol Myers Squibb International Corporation",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Psoriatic Arthritis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Orencia",
+     "Abatacept",
+     "CTLA4Ig"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "BE",
+     "ES",
+     "NL",
+     "DE",
+     "IT",
+     "GB"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "IM101-158"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Safety outcomes include adverse events, clinically significant changes in vital signs, laboratory test abnormalities, and clinical tolerability of the drug. Efficacy: The primary efficacy outcome measure for this study is an ACR20 response at study Day 169. A secondary objective of this study is to estimate the difference in proportion of subjects who achieve an IGA sc ore of clear or almost clear in each of the 3 abatacept arms compared to placebo at Day 169."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_3bjTgDT6KCrzRwhDQceRR0ADCoH",
+    "nctId": "NCT02429934",
+    "registryId": "NCT02429934",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02429934",
+    "url": "https://clinicaltrials.gov/study/NCT02429934",
+    "briefTitle": "Abatacept for SLE Arthritis (IM101-330)",
+    "officialTitle": "Efficacy of Abatacept in Inflammatory Polyarthritis of Systemic Lupus Erythematosus (SLE)",
+    "briefSummary": "This research trial is for patients who have been diagnosed with systemic lupus erythematosus (SLE) with swollen, tender joints (which is called inflammatory polyarthritis) because of the SLE.\nThe purpose of this clinical research study is to evaluate the safety and effectiveness of treatment with abatacept (Abatacept) 125mg injected subcutaneously (under the skin) weekly for 16 weeks versus placebo injections(a substance with no active ingredients and therefore may have no treatment benefit) in subjects with SLE and inflammatory polyarthritis. The effectiveness will be assessed primarily by the number of swollen, tender joints (called a joint count) at each of study visits.\nStudy Medication Abatacept is approved in the U.S. for treating rheumatoid arthritis by prescription and has not been approved by the U.S. Food and Drug Administration for treating SLE yet.\nIn this study, subjects will receive treatment with either abatacept or placebo once a week for 16 weeks (a total of 16 injections).",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-10-31",
+    "primaryCompletionDate": "2019-09-01",
+    "completionDate": "2019-09-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 28,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of California, Los Angeles",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Bristol-Myers Squibb"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of California, Los Angeles",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_ILjvTGJjO0zIe5V01OQRfvPPMq1",
+      "name": "University of California, Los Angeles",
+      "rorId": "046rm7j60",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Bristol-Myers Squibb",
+      "organization": {
+       "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+       "name": "Bristol-Myers Squibb (United States)",
+       "rorId": "00gtmwv55",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Systemic Lupus Erythematosus Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis",
+     "Lupus Erythematosus, Systemic"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "abatacept also known as Orencia also known as CTLA4-Ig",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Abatacept"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Abatacept (Orencia)",
+     "Arthritis",
+     "Systemic Lupus Erythematosus (SLE)"
+    ],
+    "orgStudyId": "IM101-330 SLE Arthritis",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With at Least a 20% Improvement From Baseline in Tender and Swollen 28 Joint Count"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in SLEDAI 2K",
+     "Change in the PGA Score",
+     "Change in the Total Sum of Tender and Swollen Joints",
+     "Clinical Disease Activity Index (CDAI) Index Score",
+     "Mean Prednisone Dose (mg/Day)",
+     "Number of AEs and SAEs",
+     "Number of Patients Who Tapered Prednisone to <10mg/Day",
+     "Number of Tender and Swollen Joints",
+     "Synovitis, Tenosynovitis and Erosions Scores (GSUS and PDUS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2021-05-13",
+    "whyStopped": "Response rate in placebo group for primary outcome was 100% on interim analysis.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Abatacept also known as Orencia also known as CTLA4Ig",
+      "description": "32 SLE patients to be treated with subcutaneous abatacept 125mg sq once a week for 16 weeks."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "32 SLE patients to be treated with subcutaneous placebo once a week for 16 weeks. Injection will be vehicle injected subcutaneously once a week for 16 weeks"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_I4mFBJCgdTJX1DwDTpHeok0PhPQ",
+    "nctId": null,
+    "registryId": "NL-OMON22398",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/22398",
+    "url": "https://onderzoekmetmensen.nl/en/trial/22398",
+    "briefTitle": "Effects of abatacept (Orencia\u00ae) on biomarkers in synovial tissue in patients with rheumatoid arthritis.",
+    "officialTitle": "Effects of abatacept (Orencia\u00ae) on biomarkers in synovial tissue in patients with rheumatoid arthritis.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2010-11-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 16,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "AMC Amsterdam",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AMC Amsterdam",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_9MT8ODpNB8M7RyDkrKhn0P1B59f",
+      "name": "University of Amsterdam",
+      "rorId": "04dkp9463",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "RAReumatoide ArtritisRheumatoid ArthritisReuma"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "To study changes in synovial inflammation in serial biopsy samples following the administration of abatacept in patients with active rheumatoid arthritis. Synovial biopsies from an actively inflamed joint (knee, ankle or wrist) will be obtained by mini-arthroscopy or ultrasound guided biopsy before administration of abatacept and at week 16 of treatment."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL2512",
+     "NTR2630",
+     "METC AMC : 10/173",
+     "ISRCTN wordt niet meer aangevraagd."
+    ],
+    "primaryOutcomeMeasures": [
+     "To study changes in synovial inflammation in serial biopsy samples following administration of abatacept therapy to subjects with active rheumatoid arthritis."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1. Assess clinical response",
+     "2. Assess cellular responses of synovial explants to inflammatory stimuli, and/or antagonists, before and after treatment with abatacept",
+     "3. Identify synovial biomarkers predictive of the clinical response to abatacept treatment",
+     "4. Investigate the changes in phenotypes of peripheral blood mononuclear cells (PBMCs)."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

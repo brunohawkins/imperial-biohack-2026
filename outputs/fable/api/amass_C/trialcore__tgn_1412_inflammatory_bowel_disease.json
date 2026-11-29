@@ -1,0 +1,909 @@
+{
+ "core": "trialcore",
+ "query": "tgn-1412 inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_VslyqJdLyCBtVszhwFJ410PaoX0",
+    "nctId": "NCT03006029",
+    "registryId": "NCT03006029",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03006029",
+    "url": "https://clinicaltrials.gov/study/NCT03006029",
+    "briefTitle": "Dose Escalation Study of TAB08 in Patients With Advanced Solid Neoplasms",
+    "officialTitle": "A Phase 1b Multiple Dose Escalation Study of TAB08 in Patients With Advanced Solid Neoplasms",
+    "briefSummary": "The purpose of this study is to determine the maximum tolerated dose (MTD) and recommended Phase 2 dose of TAB08 when administered intravenously (i.v.) to patients with advanced solid malignancies.",
+    "acronym": "TAB08",
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-02-08",
+    "primaryCompletionDate": "2019-05-14",
+    "completionDate": "2019-08-13",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 12,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Solid Tumors"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "TAB08"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "TAB08-ONC-01",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of cases of the Dose-limiting toxicity (DLT)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse events (including local reactions) frequency, seriousness and severity",
+     "Change of T-lymphocytes subsets in absolute count (number of cells per mL) in peripheral blood at designated timepoints comparing to Baseline.",
+     "Change of T-lymphocytes subsets in percent in peripheral blood at designated timepoints comparing to Baseline.",
+     "Change of cytokines concentrations (in micrograms/mL) in peripheral blood at designated timepoints comparing to Baseline.",
+     "TAB08 concentrations in peripheral blood",
+     "Tumor response to TAB08 according to immune-related Response Criteria in Solid Tumors (irRECIST)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "OTHER",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08( Theralizumab)",
+      "description": "TAB08 will be administered i.v. over 1 hour weekly for 3 weeks followed by 3 weeks of no treatment; with 6 weeks interval between start of each treatment cycle."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_G35a8JSInNkPn6PaejfDBN9Xr8Y",
+    "nctId": "NCT01885624",
+    "registryId": "NCT01885624",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01885624",
+    "url": "https://clinicaltrials.gov/study/NCT01885624",
+    "briefTitle": "Open Label Phase 1 Pharmacokinetics and Tolerability Study of Single TAB08 Administration in Healthy Volunteers",
+    "officialTitle": "Open Label Phase 1 Pharmacokinetics and Tolerability Study of Single TAB08 Administration in Healthy Volunteers",
+    "briefSummary": "The purpose of this study is to assess safety and tolerability of ascending dosed of TAB08 after single i.v. infusion to the adult healthy volunteers. Additionally were assessed infusion speed tolerability, pharmacokinetics and pharmacodynamics of TAB08 after single i.v. infusion and to explore TAB mechanism-of-action biomarkers.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-11-30",
+    "primaryCompletionDate": "2013-05-31",
+    "completionDate": "2013-06-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 31,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Adult Healthy Volunteers"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "TAB08"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [
+     "healthy volunteers",
+     "TAB08"
+    ],
+    "orgStudyId": "TAB08/HS/R1",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Incidence of dose-limiting toxicity in every dose cohort"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 40,
+    "sex": "MALE",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "OTHER",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08",
+      "description": "Single TAB08 i.v. infusion"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_8l4e4fczR7Xirgo06BiT4LfkRwZ",
+    "nctId": "NCT01990157",
+    "registryId": "NCT01990157",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01990157",
+    "url": "https://clinicaltrials.gov/study/NCT01990157",
+    "briefTitle": "Safety, Tolerability, Pharmacodynamics and Efficacy Study of TAB08 in Patients With Rheumatoid Arthritis",
+    "officialTitle": "Safety, Tolerability, Pharmacodynamics and Efficacy Study of TAB08 in Patients With Rheumatoid Arthritis in Which Methotrexate (MTX) Treatment is Not Effective",
+    "briefSummary": "This study is in two stages:\nStage 1 purpose is to assess safety, tolerability, and efficacy of multiple TAB08 doses in patients with active Rheumatoid Arthritis in which methotrexate (MTX) treatment is not enough effective.\nStage 2 purpose is to assess efficacy parameters (ACR criteria) of at least one selected TAB08 dose in extended patient population with active Rheumatoid Arthritis in which methotrexate (MTX) treatment with at least 10 mg/week is not enough effective.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-11-30",
+    "primaryCompletionDate": "2015-12-31",
+    "completionDate": "2017-02-28",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 18,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "TAB08"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "TAB08_RA01",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Incidence of dose-limiting toxicity in every dose cohort"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of adverse events"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08",
+      "description": "Multiple TAB08 administrations as intravenous infusions."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_9h3aA8i2yDISfiCKmCGp9brVfFG",
+    "nctId": "NCT02796053",
+    "registryId": "NCT02796053",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02796053",
+    "url": "https://clinicaltrials.gov/study/NCT02796053",
+    "briefTitle": "TAB08 in Patients With Psoriasis Vulgaris, Not Adequately Controlled With Current Treatment",
+    "officialTitle": "Study to Assess Pharmacodynamics, Clinical Effects, Safety and Pharmacokinetics of TAB08 in Patients With Psoriasis Vulgaris, Not Adequately Controlled With Current Concomitant Therapy",
+    "briefSummary": "Study to assess Pharmacodynamics, Safety, Pharmacokinetics and clinical effects of TAB08 during 12 weeks of treatment in patients with Psoriasis Vulgaris, not adequately controlled with current therapy.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-04-30",
+    "primaryCompletionDate": "2016-12-31",
+    "completionDate": "2016-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 9,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Psoriasis Vulgaris"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "OTHER",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "TAB08"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "TAB08-PSO-01",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change of T-lymphocytes subsets (in percent) in peripheral blood at Weeks 2, 3, 4, 8 and 12 comparing to Baseline.",
+     "Change of T-lymphocytes subsets in absolute count (number of cells per mL) in peripheral blood at Weeks 2, 3, 4, 8 and 12 comparing to Baseline.",
+     "Change of cytokines concentrations (in micrograms/mL) in peripheral blood at Weeks 2, 3, 4, 8 and 12 comparing to Baseline.",
+     "Change of cytokines concentrations (in percent) in peripheral blood at Weeks 2, 3, 4, 8 and 12 comparing to Baseline."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse events frequency, seriousness and severity",
+     "Investigator Global Assessment (IGA)",
+     "Patient-reported health outcome assessed by Short Form - Dermatology Quality of Life Index (DLQI)",
+     "Psoriasis Area Severity Index (PASI)",
+     "TAB08 concentrations in peripheral blood"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08 Dose 1",
+      "description": "Drug: TAB08 biologic"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo to TAB08"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_4JUfyVoYEOuvvePykfMfEQbzXaC",
+    "nctId": "NCT02711813",
+    "registryId": "NCT02711813",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02711813",
+    "url": "https://clinicaltrials.gov/study/NCT02711813",
+    "briefTitle": "TAB08 in Patients With Systemic Lupus Erythematosus (SLE), Not Adequately Controlled With Current Treatment",
+    "officialTitle": "Study to Assess Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of TAB08 in Patients With Systemic Lupus Erythematosus, Not Adequately Controlled With Current Concomitant Therapy",
+    "briefSummary": "The purpose of this study is to assess whether TAB08 may be beneficial compared to placebo in patients with active Systemic Lupus Erythematosus, not adequately controlled with current concomitant treatment. Secondary purpose is to assess efficacy, safety, pharmacokinetic and pharmacodynamic parameters in this study population.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-03-31",
+    "primaryCompletionDate": "2018-05-31",
+    "completionDate": "2018-05-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Lupus Erythematosus, Systemic"
+    ],
+    "conditionMeshTerms": [
+     "Lupus Erythematosus, Systemic"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "TAB08",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "TAB08-SLE-01",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse Events",
+     "Number and proportion of treatment responders per SLE Responder Index (SRI)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Area and severity of SLE skin damage by Cutaneous Lupus Erythematosus Disease Area and Severity Index (CLASI)",
+     "Patient-reportet health outcome assessed by Short Form - 36 questionnaire (SF-36)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 60,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Administrative reasons",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo to TAB08"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08 Dose 1",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08 Dose 2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_WOStlpOTcZqDfpqQ9HacF3c3ZCa",
+    "nctId": null,
+    "registryId": "DRKS00013246",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00013246",
+    "url": "http://drks.de/search/en/trial/DRKS00013246",
+    "briefTitle": "6-TGN levels (azathioprine drug monitoring) and markers of mucosal healing in patients with inflammatory bowel disease",
+    "officialTitle": "6-TGN levels (azathioprine drug monitoring) and markers of mucosal healing in patients with inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-11-10",
+    "primaryCompletionDate": null,
+    "completionDate": "2018-02-01",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 300,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "MHH OE6810",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MHH OE6810",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease [regional enteritis]",
+     "Ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Group 1: Patients with IBD and azathioprine monotherapy Retrospective data analysis (6-TGN, Calprotectin, lab values, Montreal Classification, clinical disease activity)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "3664-2017"
+    ],
+    "primaryOutcomeMeasures": [
+     "Correlation between 6-TGN (6-Thioguanin-Nucleotide) and fecal calprotectin",
+     "retrospective data analysis"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Subgroup analysis of patients in clinical remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 100,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_2UYqmnFxnAznMQHKR9q1F91hrjt",
+    "nctId": null,
+    "registryId": "NL-OMON46657",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "url": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "briefTitle": "Inflammatory Bowel Disease Tracker",
+    "officialTitle": "Inflammatory Bowel Disease Tracker - IBD Tracker",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-06-19",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_RVmFfHd1TUgCVoAkWlrg62I7tlK",
+      "name": "Massachusetts Institute of Technology",
+      "rorId": "042nb2s44",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease - Crohn's disease or ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62559.042.18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Changes in the gut microbiome, metabolome (in stool, in blood, and in urine), and physiological biomarkers in correlation with patients* health or disease state over the 12-month study period. At the end of the 12-month study period, in all patients, we will have profiled numerous biomarkers, as well as tracked their general well-being and disease activity using the clinical disease activity scores (the Simple Clinical Colitis Activity Index for ulcerative colitis, or the Harvey Bradshaw Index for Crohn*s Disease)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_TWgJXTrr8gKTnWFVeQysTGkLk1q",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000042399",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000048399",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000048399",
+    "briefTitle": "The analysis of intestinal mucosal barrier of the inflammatory bowel disease.",
+    "officialTitle": "The analysis of intestinal mucosal barrier of the inflammatory bowel disease. - The analysis of intestinal mucosal barrier of the inflammatory bowel disease.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2024-03-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "kyushu university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "kyushu university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_86ch8QweIrsH3hIrr9NrW4tWvyV",
+      "name": "Kyushu University",
+      "rorId": "00p4k0j84",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine if there is any change in mucosal impedance values during IBD remission compared to control patients."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

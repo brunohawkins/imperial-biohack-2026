@@ -1,0 +1,56 @@
+{
+ "core": "drugcore",
+ "query": "brodalumab",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_6J2uZxg1bikepSpZjeBeHljz8Oq",
+    "chemblId": "CHEMBL1742996",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1742996",
+    "name": "BRODALUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Approval (across all indications), with 5 approved and 7 investigational indications.",
+    "synonyms": [
+     "AMG 827",
+     "AMG-827",
+     "Brodalumab",
+     "KHK-4827",
+     "KHK4827"
+    ],
+    "tradeNames": [
+     "Kyntheum",
+     "Siliq"
+    ],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Interleukin-17 receptor A antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000177663",
+        "symbol": "IL17RA",
+        "name": "interleukin 17 receptor A",
+        "synonyms": [
+         "hIL-17R",
+         "IL-17RA",
+         "CDw217",
+         "CD217",
+         "IL17R",
+         "IL-17 receptor A",
+         "CANDF5",
+         "IMD51"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

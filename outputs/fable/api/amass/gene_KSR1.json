@@ -1,0 +1,153 @@
+{
+ "core": "genecore",
+ "query": "KSR1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_5IRUod5jf3Po9frkmrGLfibyFBU",
+    "ensemblGeneId": "ENSG00000141068",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6465",
+    "symbol": "KSR1",
+    "name": "kinase suppressor of ras 1",
+    "synonyms": [
+     "RSU2",
+     "KSR"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Enables 14-3-3 protein binding activity and ATP binding activity. Involved in positive regulation of MAPK cascade. Located in cytosol and endoplasmic reticulum membrane. Part of protein-containing complex. Implicated in breast adenocarcinoma. Biomarker of breast cancer. [provided by Alliance of Genome Resources, Oct 2026]",
+    "location": "17q11.2",
+    "chromosome": "17",
+    "strand": "+",
+    "entrezGeneId": "8844",
+    "hgncId": "HGNC:6465",
+    "uniprotIds": [
+     "Q8IVT5"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1157",
+      "name": "RAF family"
+     },
+     {
+      "id": "1678",
+      "name": "Pseudokinases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000644974.2",
+     "NM_001394583.1"
+    ],
+    "omimId": [
+     "601132"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:6465",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "UniProt loc med conf",
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Kinase",
+      "Protein Kinase",
+      "TKL protein kinase group"
+     ],
+     "leafChemblClassId": 1334
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 467,
+      "expected": 472.59,
+      "oe": 0.9882,
+      "oeLower": 0.9162,
+      "oeUpper": 1.0668,
+      "constraintZ": 0.1533
+     },
+     "missense": {
+      "observed": 972,
+      "expected": 1158.5,
+      "oe": 0.839,
+      "oeLower": 0.7961,
+      "oeUpper": 0.8847,
+      "constraintZ": 2.3368
+     },
+     "lossOfFunction": {
+      "observed": 35,
+      "expected": 92.873,
+      "oe": 0.3769,
+      "oeLower": 0.2878,
+      "oeUpper": 0.4997,
+      "loeuf": 0.4997,
+      "pli": 0.9398,
+      "loeufDecile": 1,
+      "loeufRank": 3349
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0139,
+     "medianGeneEffect": -0.0085,
+     "minGeneEffect": -0.6771,
+     "topDependencies": [
+      {
+       "cellLineName": "OCUB-M",
+       "depmapId": "ACH-002179",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.6771,
+       "expression": null
+      },
+      {
+       "cellLineName": "PA-TU-8988S",
+       "depmapId": "ACH-000022",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.5243,
+       "expression": 1.237
+      },
+      {
+       "cellLineName": "NRH-GCT1",
+       "depmapId": "ACH-003176",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.507,
+       "expression": 1.4311
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

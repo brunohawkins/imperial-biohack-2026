@@ -1,0 +1,258 @@
+{
+ "core": "biomedcore",
+ "query": "PRDM1 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_WR4A9Q5NYChFeV2cszTO4oYXxQa",
+    "pmid": "38609547",
+    "pmcid": "PMC11065689",
+    "doi": "10.1038/s41590-024-01814-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38609547/",
+    "title": "Blimp-1 and c-Maf regulate immune gene networks to protect against distinct pathways of pathobiont-induced colitis",
+    "abstract": "Intestinal immune responses to microbes are controlled by the cytokine IL-10 to avoid immune pathology. Here, we use single-cell RNA sequencing of colon lamina propria leukocytes (LPLs) along with RNA-seq and ATAC-seq of purified CD4+ T cells to show that the transcription factors Blimp-1 (encoded by Prdm1) and c-Maf co-dominantly regulate Il10 while negatively regulating proinflammatory cytokines in effector T cells. Double-deficient Prdm1fl/flMaffl/flCd4Cre mice infected with Helicobacter hepaticus developed severe colitis with an increase in TH1/NK/ILC1 effector genes in LPLs, while Prdm1fl/flCd4Cre and Maffl/flCd4Cre mice exhibited moderate pathology and a less-marked type 1 effector response. LPLs from infected Maffl/flCd4Cre mice had increased type 17 responses with increased Il17a and Il22 expression and an increase in granulocytes and myeloid cell numbers, resulting in increased T cell-myeloid-neutrophil interactions. Genes over-expressed in human inflammatory bowel disease showed differential expression in LPLs from infected mice in the absence of Prdm1 or Maf, revealing potential mechanisms of human disease.",
+    "authors": [
+     "Marisol Alvarez-Martinez",
+     "Luke S. Cox",
+     "Claire F. Pearson",
+     "William J. Branchett",
+     "Probir Chakravarty",
+     "Xuemei Wu",
+     "Hubert Slawinski",
+     "Alaa Al\u2010Dibouni",
+     "Vasileios A. Samelis",
+     "Leona Gabry\u0161ov\u00e1",
+     "Simon Lawrence Priestnall",
+     "Alejandro Su\u00e1rez\u2010Bonnet",
+     "Anna Mikolajczak",
+     "James Briscoe",
+     "Fiona M. Powrie",
+     "Anne O\u2019Garra"
+    ],
+    "journal": "Nature immunology",
+    "issn": "1529-2908",
+    "volumeIssue": "25(5)",
+    "language": "eng",
+    "publicationDate": "2024-04-12",
+    "lastUpdateDate": "2026-11-28",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 17,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Positive Regulatory Domain I-Binding Factor 1",
+     "Mice",
+     "Proto-Oncogene Proteins c-maf",
+     "Colitis",
+     "Mice, Knockout",
+     "Humans",
+     "Helicobacter hepaticus",
+     "Helicobacter Infections",
+     "Mice, Inbred C57BL",
+     "Intestinal Mucosa",
+     "Inflammatory Bowel Diseases",
+     "Gene Expression Regulation",
+     "Disease Models, Animal"
+    ],
+    "keywords": [],
+    "substances": [
+     "Positive Regulatory Domain I-Binding Factor 1",
+     "Proto-Oncogene Proteins c-maf",
+     "Prdm1 protein, mouse",
+     "Maf protein, mouse"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_YEnYz8gYLE1vLRuVTdl5NA8BhZq",
+    "pmid": "22931669",
+    "pmcid": null,
+    "doi": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22931669/",
+    "title": "Propagation of prdm1 gene knockout mouse and its genotype identification",
+    "abstract": "This study was aimed to propagate and identify the prdm1 gene-knockout mice, so as to lay the foundation for studying Blimp-1 protein. Two kinds of transgenic homozygous mice with B6.prdm1(flox/flox) and B6.Lck-Cre were feed and propagated; after successful propagating, the first passage mice were obtained; after the first passage mice were copulated once again, the genotypes were obtained as follows: B6. prdm1(wild/wild). Lck-Cre, B6. prdm1(wild/wild), B6.prdm1(flox/flox). Lck-Cre, B6.prdm1(flox/wild). Lck-Cre, B6.prdm1(flox/flox), B6. prdm1(flox/wild). The genomic DNA of second passage mice was extracted, the Cre and loxp gene fragments were amplified by PCR, then the size of Cre and loxp genomic DNA were detected by agarose gel electrophoresis. The mice with B6.prdm1(flow/flox). Lek-Cre were used as conditionally prdm1-knockout mice, B6.prdm1(flox/wild). Lck-Cre mice, B6.prdm1(flox/flox) and B6 mice were used as controls. The spleen T lymphocytes and B lymphocytes were sorted by using magnetic beads, the blimp-1 target protein was identified by Western blot. The results showed that the two transgenic homozygous mice had the ability to reproduce, and the separation ratio of second passage mice generated from propagation of their offspring cach other meet Mendelian laws, and the prdm1 gene-knockout mice also could successfully obtained. It is concluded that the application of Cre-loxp system may successfully obtain plentiful prdm1 gene-knockout mice.",
+    "authors": [
+     "Xiao-Yun Lu",
+     "Chong Chen",
+     "Xiu-Ying Pan",
+     "Ling-Yu Zeng",
+     "Zhen-Yu Li",
+     "Xu-Guang Song",
+     "Kai-Lin Xu"
+    ],
+    "journal": "Zhongguo shi yan xue ye xue za zhi",
+    "issn": "1009-2137",
+    "volumeIssue": "20(4)",
+    "language": "chi",
+    "publicationDate": "2012-08-01",
+    "lastUpdateDate": "2026-03-03",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "English Abstract",
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 0,
+    "meshTerms": [
+     "Animals",
+     "Genotype",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Reproduction",
+     "Transcription Factors"
+    ],
+    "keywords": [],
+    "substances": [
+     "Transcription Factors"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_BZCDIlibX6leHkvWiPvX5X9Fvz7",
+    "pmid": "35503415",
+    "pmcid": "PMC9220827",
+    "doi": "10.1172/jci.insight.151614",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35503415/",
+    "title": "Blimp-1 molds the epigenetic architecture of IL-21-mediated autoimmune diseases through an autoregulatory circuit",
+    "abstract": "Positive regulatory domain 1 (PRDM1) encodes B lymphocyte-induced maturation protein 1 (BLIMP1), also known as a master regulator of T cell homeostasis. We observed a negative relationship between Blimp-1 and IL-21 based on our previous data that Blimp-1 overexpression in T cells suppresses autoimmune diabetes while Blimp-1-deficient T cells contribute to colitis in NOD mice. Reanalysis of published data sets also revealed an inverse correlation between PRDM1 and IL21 in Crohn's disease. Here, we illustrate that Blimp-1 repressed IL-21 by reducing chromatin accessibility and evicting an IL-21 activator, c-Maf, from the Il21 promoter. Moreover, Blimp-1 overexpression-mediated reduction in permissive chromatin structures at the Il21 promoter could override IL-21-accelerated autoimmune diabetogenesis in small ubiquitin-like modifier-defective c-Maf-transgenic mice. An autoregulatory feedback loop to harness IL-21 expression was unveiled by the evidence that IL-21 addition induced time-dependent Blimp-1 expression and subsequently enriched its binding to the Il21 promoter to suppress IL-21 overproduction. Furthermore, intervention of this feedback loop by IL-21 blockade, with IL-21R.Fc administration or IL-21 receptor deletion, attenuated Blimp-1 deficiency-mediated colitis and reinforced the circuit between Blimp-1 and IL-21 in the regulation of autoimmunity. We highlight the translation of Blimp-1-based epigenetic and transcriptomic profiles applicable to a personalized medicine approach in autoimmune diseases.",
+    "authors": [
+     "Yu-Wen Liu",
+     "Shin\u2010Huei Fu",
+     "Ming\u2010Wei Chien",
+     "Chao-Yuan Hsu",
+     "Ming\u2010Hong Lin",
+     "Jia-Ling Dong",
+     "Rita Jui-Hsien Lu",
+     "Yi-Jing Lee",
+     "Pao\u2010Yang Chen",
+     "Chih\u2010Hung Wang",
+     "Huey-Kang Sytwu"
+    ],
+    "journal": "JCI insight",
+    "issn": "2379-3708",
+    "volumeIssue": "7(11)",
+    "language": "eng",
+    "publicationDate": "2022-06-08",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 13,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Autoimmune Diseases",
+     "Chromatin",
+     "Colitis",
+     "Epigenesis, Genetic",
+     "Homeostasis",
+     "Mice",
+     "Mice, Inbred NOD",
+     "Positive Regulatory Domain I-Binding Factor 1",
+     "Interleukin-21"
+    ],
+    "keywords": [
+     "Autoimmune diseases",
+     "Autoimmunity",
+     "Cell Biology",
+     "Diabetes",
+     "Inflammatory bowel disease"
+    ],
+    "substances": [
+     "Chromatin",
+     "Prdm1 protein, mouse",
+     "Positive Regulatory Domain I-Binding Factor 1",
+     "Interleukin-21"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_6uxGnya2IpaYBHCpK4r15nWRgFq",
+    "pmid": "33238123",
+    "pmcid": "PMC7771052",
+    "doi": "10.1016/j.celrep.2020.108433",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33238123/",
+    "title": "An IL-27-Driven Transcriptional Network Identifies Regulators of IL-10 Expression across T Helper Cell Subsets",
+    "abstract": "Interleukin-27 (IL-27) is an immunoregulatory cytokine that suppresses inflammation through multiple mechanisms, including induction of IL-10, but the transcriptional network mediating its diverse functions remains unclear. Combining temporal RNA profiling with computational algorithms, we predict 79 transcription factors induced by IL-27 in T cells. We validate 11 known and discover 5 positive (Cebpb, Fosl2, Tbx21, Hlx, and Atf3) and 2 negative (Irf9 and Irf8) Il10 regulators, generating an experimentally refined regulatory network for Il10. We report two central regulators, Prdm1 and Maf, that cooperatively drive the expression of signature genes induced by IL-27 in type 1 regulatory T cells, mediate IL-10 expression in all T helper cells, and determine the regulatory phenotype of colonic Foxp3+ regulatory T cells. Prdm1/Maf double-knockout mice develop spontaneous colitis, phenocopying ll10-deficient mice. Our work provides insights into IL-27-driven transcriptional networks and identifies two shared Il10 regulators that orchestrate immunoregulatory programs across T helper cell subsets.",
+    "authors": [
+     "Huiyuan Zhang",
+     "Asaf Madi",
+     "Nir Yosef",
+     "Norio Chihara",
+     "Amit Awasthi",
+     "Caroline Pot",
+     "Conner Lambden",
+     "Amitabh Srivastava",
+     "Patrick R. Burkett",
+     "Jackson Nyman",
+     "Elena Christian",
+     "Yasaman Etminan",
+     "Annika Lee",
+     "Helene Stroh",
+     "Junrong Xia",
+     "Katarzyna Karwacz",
+     "Pratiksha I. Thakore",
+     "Nandini Acharya",
+     "Alexandra Schnell",
+     "Chao Wang",
+     "Lionel Ap\u00e9toh",
+     "Orit Rozenblatt\u2013Rosen",
+     "Ana C. Anderson",
+     "Aviv Regev",
+     "Vijay K. Kuchroo"
+    ],
+    "journal": "Cell reports",
+    "issn": null,
+    "volumeIssue": "33(8)",
+    "language": "eng",
+    "publicationDate": "2020-11-24",
+    "lastUpdateDate": "2026-03-12",
+    "createDate": "2026-03-08",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 85,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Gene Regulatory Networks",
+     "Humans",
+     "Interleukin-10",
+     "Interleukin-27",
+     "Mice",
+     "Mice, Knockout",
+     "Th1 Cells"
+    ],
+    "keywords": [
+     "IL-10",
+     "IL-27",
+     "Maf",
+     "Prdm1",
+     "T helper cells",
+     "Tr1",
+     "Treg",
+     "colitis",
+     "transcriptional network"
+    ],
+    "substances": [
+     "Interleukin-27",
+     "Interleukin-10"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

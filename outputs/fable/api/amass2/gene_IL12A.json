@@ -1,0 +1,320 @@
+{
+ "core": "genecore",
+ "query": "IL12A",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_2IBnOF8yS3Lo3ch99qNZzY18dLO",
+    "ensemblGeneId": "ENSG00000168811",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5969",
+    "symbol": "IL12A",
+    "name": "interleukin 12A",
+    "synonyms": [
+     "CLMF",
+     "IL-12A",
+     "p35",
+     "NFSK",
+     "NKSF1",
+     "CLMF p35",
+     "P35"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a subunit of a cytokine that acts on T and natural killer cells, and has a broad array of biological activities. The cytokine is a disulfide-linked heterodimer composed of the 35-kD subunit encoded by this gene, and a 40-kD subunit that is a member of the cytokine receptor family. This cytokine is required for the T-cell-independent induction of interferon (IFN)-gamma, and is important for the differentiation of both Th1 and Th2 cells. The responses of lymphocytes to this cytokine are mediated by the activator of transcription protein STAT4. Nitric oxide synthase 2A (NOS2A/NOS2) is found to be required for the signaling process of this cytokine in innate immunity. [provided by RefSeq, Jul 2008]",
+    "location": "3q25.33",
+    "chromosome": "3",
+    "strand": "+",
+    "entrezGeneId": "3592",
+    "hgncId": "HGNC:5969",
+    "uniprotIds": [
+     "P29459"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3905",
+      "name": "Interleukin 12 type subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000699704.1",
+     "NM_001397992.1"
+    ],
+    "omimId": [
+     "161560"
+    ],
+    "orphanet": "239865",
+    "iuphar": "HGNC:5969",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "anemia",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000168811",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "mycophenolate mofetil induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 106,
+      "expected": 111.52,
+      "oe": 0.9505,
+      "oeLower": 0.8121,
+      "oeUpper": 1.1169,
+      "constraintZ": 0.3121
+     },
+     "missense": {
+      "observed": 275,
+      "expected": 307.03,
+      "oe": 0.8957,
+      "oeLower": 0.8118,
+      "oeUpper": 0.9897,
+      "constraintZ": 0.7797
+     },
+     "lossOfFunction": {
+      "observed": 16,
+      "expected": 23.505,
+      "oe": 0.6807,
+      "oeLower": 0.4608,
+      "oeUpper": 1.0339,
+      "loeuf": 1.0339,
+      "pli": 0.0002,
+      "loeufDecile": 6,
+      "loeufRank": 11190
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1255,
+     "dependentCellLines": 2,
+     "meanGeneEffect": -0.0217,
+     "medianGeneEffect": -0.0166,
+     "minGeneEffect": -0.6131,
+     "topDependencies": [
+      {
+       "cellLineName": "KYSE-270",
+       "depmapId": "ACH-000873",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.6131,
+       "expression": 1.6564
+      },
+      {
+       "cellLineName": "Mac-2A",
+       "depmapId": "ACH-001119",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -0.5105,
+       "expression": 1.6964
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Hej0wkTmJrGb4mMPjvSXMOX4i7y",
+    "ensemblGeneId": "ENSG00000244040",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:49094",
+    "symbol": "IL12A-AS1",
+    "name": "IL12A antisense RNA 1",
+    "synonyms": [
+     "ILAS1-AS1"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "3q25.33",
+    "chromosome": "3",
+    "strand": "-",
+    "entrezGeneId": "101928376",
+    "hgncId": "HGNC:49094",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": "449090",
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_XQWhiaYOmu7YqC3trNTptOH8ZNL",
+    "ensemblGeneId": "ENSG00000197272",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19157",
+    "symbol": "IL27",
+    "name": "interleukin 27",
+    "synonyms": [
+     "IL-27",
+     "p28",
+     "IL27p28",
+     "IL-27A",
+     "IL27A",
+     "MGC71873",
+     "IL30",
+     "IL-27 subunit alpha",
+     "IL-27-A",
+     "IL27-A"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is one of the subunits of a heterodimeric cytokine complex. This protein is related to interleukin 12A (IL12A). It interacts with Epstein-Barr virus induced gene 3 (EBI3), a protein similar to interleukin 12B (IL12B), and forms a complex that has been shown to drive rapid expansion of naive but not memory CD4(+) T cells. The complex is also found to synergize strongly with interleukin 12 to trigger interferon gamma (IFNG) production of naive CD4(+) T cells. The biological effects of this cytokine are mediated by the class I cytokine receptor (WSX1/TCRR). [provided by RefSeq, Jul 2008]",
+    "location": "16p12.1-p11.2",
+    "chromosome": "16",
+    "strand": "-",
+    "entrezGeneId": "246778",
+    "hgncId": "HGNC:19157",
+    "uniprotIds": [
+     "Q8NEV9"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3905",
+      "name": "Interleukin 12 type subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000356897.1",
+     "NM_145659.3"
+    ],
+    "omimId": [
+     "608273"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:19157",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 134,
+      "expected": 140.63,
+      "oe": 0.9529,
+      "oeLower": 0.8282,
+      "oeUpper": 1.0998,
+      "constraintZ": 0.3335
+     },
+     "missense": {
+      "observed": 299,
+      "expected": 310.39,
+      "oe": 0.9633,
+      "oeLower": 0.8766,
+      "oeUpper": 1.0601,
+      "constraintZ": 0.2756
+     },
+     "lossOfFunction": {
+      "observed": 11,
+      "expected": 27.047,
+      "oe": 0.4067,
+      "oeLower": 0.256,
+      "oeUpper": 0.6732,
+      "loeuf": 0.6732,
+      "pli": 0.3413,
+      "loeufDecile": 3,
+      "loeufRank": 5558
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1217,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0298,
+     "medianGeneEffect": -0.024,
+     "minGeneEffect": -0.6735,
+     "topDependencies": [
+      {
+       "cellLineName": "KYSE-520",
+       "depmapId": "ACH-000637",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.6735,
+       "expression": 0
+      },
+      {
+       "cellLineName": "HCE-4",
+       "depmapId": "ACH-002243",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.5994,
+       "expression": null
+      },
+      {
+       "cellLineName": "LS123",
+       "depmapId": "ACH-000501",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5666,
+       "expression": 0.2434
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

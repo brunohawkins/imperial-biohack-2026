@@ -1,0 +1,311 @@
+{
+ "core": "genecore",
+ "query": "IL23R",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_TA676fcAfFxm9eDIaolWyBazomr",
+    "ensemblGeneId": "ENSG00000162594",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19100",
+    "symbol": "IL23R",
+    "name": "interleukin 23 receptor",
+    "synonyms": [
+     "IL-23R",
+     "IL-23 receptor",
+     "PSORS7"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a subunit of the receptor for IL23A/IL23. This protein pairs with the receptor molecule IL12RB1/IL12Rbeta1, and both are required for IL23A signaling. This protein associates constitutively with Janus kinase 2 (JAK2), and also binds to transcription activator STAT3 in a ligand-dependent manner. [provided by RefSeq, Jul 2008]",
+    "location": "1p31.3",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "149233",
+    "hgncId": "HGNC:19100",
+    "uniprotIds": [
+     "Q5VWK5"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000347310.10",
+     "NM_144701.3"
+    ],
+    "omimId": [
+     "607562"
+    ],
+    "orphanet": "122638",
+    "iuphar": "HGNC:19100",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "Adenoma",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000162594",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "celecoxib induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "paradoxical psoriasiform reactions",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000162594",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "tumor necrosis factor alpha (tnf-alpha) inhibitors induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 230,
+      "expected": 249.22,
+      "oe": 0.9229,
+      "oeLower": 0.8289,
+      "oeUpper": 1.0294,
+      "constraintZ": 0.7265
+     },
+     "missense": {
+      "observed": 635,
+      "expected": 730.02,
+      "oe": 0.8698,
+      "oeLower": 0.8152,
+      "oeUpper": 0.9288,
+      "constraintZ": 1.4999
+     },
+     "lossOfFunction": {
+      "observed": 34,
+      "expected": 56.875,
+      "oe": 0.5978,
+      "oeLower": 0.4548,
+      "oeUpper": 0.7959,
+      "loeuf": 0.7959,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 7229
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1231,
+     "dependentCellLines": 4,
+     "meanGeneEffect": 0.045,
+     "medianGeneEffect": 0.0453,
+     "minGeneEffect": -0.6435,
+     "topDependencies": [
+      {
+       "cellLineName": "CADO-ES1",
+       "depmapId": "ACH-000210",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.6435,
+       "expression": 0
+      },
+      {
+       "cellLineName": "OC 314",
+       "depmapId": "ACH-000962",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5458,
+       "expression": 0
+      },
+      {
+       "cellLineName": "MY",
+       "depmapId": "ACH-002060",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Leukemias of Ambiguous Lineage",
+       "geneEffect": -0.5285,
+       "expression": 0
+      },
+      {
+       "cellLineName": "UPCI-SCC-090",
+       "depmapId": "ACH-001227",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.5245,
+       "expression": 0.0332
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_WElPyh9oPFubjhotvgEyryGses2",
+    "ensemblGeneId": "ENSG00000110944",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15488",
+    "symbol": "IL23A",
+    "name": "interleukin 23 subunit alpha",
+    "synonyms": [
+     "SGRF",
+     "IL23P19",
+     "IL-23",
+     "IL-23A",
+     "P19",
+     "IL-23 subunit alpha",
+     "IL-23-A",
+     "IL-23p19",
+     "UNQ2498/PRO5798"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a subunit of the heterodimeric cytokine interleukin 23 (IL23). IL23 is composed of this protein and the p40 subunit of interleukin 12 (IL12B). The receptor of IL23 is formed by the beta 1 subunit of IL12 (IL12RB1) and an IL23 specific subunit, IL23R. Both IL23 and IL12 can activate the transcription activator STAT4, and stimulate the production of interferon-gamma (IFNG). In contrast to IL12, which acts mainly on naive CD4(+) T cells, IL23 preferentially acts on memory CD4(+) T cells. [provided by RefSeq, Jul 2008]",
+    "location": "12q13.3",
+    "chromosome": "12",
+    "strand": "+",
+    "entrezGeneId": "51561",
+    "hgncId": "HGNC:15488",
+    "uniprotIds": [
+     "Q9NPF7"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3905",
+      "name": "Interleukin 12 type subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000228534.6",
+     "NM_016584.3"
+    ],
+    "omimId": [
+     "605580"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:15488",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 80,
+      "expected": 88.713,
+      "oe": 0.9018,
+      "oeLower": 0.7528,
+      "oeUpper": 1.0861,
+      "constraintZ": 0.5519
+     },
+     "missense": {
+      "observed": 175,
+      "expected": 229.51,
+      "oe": 0.7625,
+      "oeLower": 0.6743,
+      "oeUpper": 0.8643,
+      "constraintZ": 1.5346
+     },
+     "lossOfFunction": {
+      "observed": 16,
+      "expected": 20.743,
+      "oe": 0.7714,
+      "oeLower": 0.5222,
+      "oeUpper": 1.1716,
+      "loeuf": 1.1716,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 13354
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0264,
+     "medianGeneEffect": -0.0258,
+     "minGeneEffect": -0.5784,
+     "topDependencies": [
+      {
+       "cellLineName": "HCE-4",
+       "depmapId": "ACH-002243",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.5784,
+       "expression": null
+      },
+      {
+       "cellLineName": "KYAE-1",
+       "depmapId": "ACH-001544",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5232,
+       "expression": null
+      },
+      {
+       "cellLineName": "IGROV1",
+       "depmapId": "ACH-000966",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.5,
+       "expression": 0.5986
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

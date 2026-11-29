@@ -1,0 +1,3954 @@
+{
+ "core": "drugcore",
+ "query": "KCNH8",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_LP6AXI0iy28QeYfN8VzGbictdLa",
+    "chemblId": "CHEMBL113461",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL113461",
+    "name": "TEDISAMIL",
+    "description": "Small molecule drug with a maximum clinical stage of Approval, with an approval for cardiac arrhythmia.",
+    "synonyms": [
+     "KC-8857",
+     "KC8857",
+     "Tedisamil"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "CTIRHWCPXYGDGF-UHFFFAOYSA-N",
+    "canonicalSmiles": "C1CCC2(C1)C1CN(CC3CC3)CC2CN(CC2CC2)C1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "BLOCKER",
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000053918",
+        "symbol": "KCNQ1",
+        "name": "potassium voltage-gated channel subfamily Q member 1",
+        "synonyms": [
+         "Kv7.1",
+         "KCNA8",
+         "KVLQT1",
+         "JLNS1",
+         "LQT1",
+         "LQT",
+         "KCNA9",
+         "ATFB1",
+         "ATFB3",
+         "Kv1.9",
+         "RWS",
+         "SQT2",
+         "WRS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171385",
+        "symbol": "KCND3",
+        "name": "potassium voltage-gated channel subfamily D member 3",
+        "synonyms": [
+         "Kv4.3",
+         "KSHIVB",
+         "SCA22",
+         "SCA19",
+         "BRGDA9",
+         "KCND3L",
+         "KCND3S",
+         "KV4.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000055118",
+        "symbol": "KCNH2",
+        "name": "potassium voltage-gated channel subfamily H member 2",
+        "synonyms": [
+         "Kv11.1",
+         "HERG",
+         "erg1",
+         "LQT2",
+         "ERG-1",
+         "Eag-related protein 1",
+         "Ether-a-go-go-related protein 1",
+         "H-ERG",
+         "hERG-1",
+         "hERG1",
+         "ERG",
+         "ERG1",
+         "HERG1",
+         "SQT1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177301",
+        "symbol": "KCNA2",
+        "name": "potassium voltage-gated channel subfamily A member 2",
+        "synonyms": [
+         "Kv1.2",
+         "HK4",
+         "DEE32",
+         "EIEE32",
+         "HBK5",
+         "HUKIV",
+         "KV1.2",
+         "MK2",
+         "NGK1",
+         "RBK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000111262",
+        "symbol": "KCNA1",
+        "name": "potassium voltage-gated channel subfamily A member 1",
+        "synonyms": [
+         "Kv1.1",
+         "RBK1",
+         "HUK1",
+         "MBK1",
+         "AEMK",
+         "EA1",
+         "HBK1",
+         "KV1.1",
+         "MK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000075043",
+        "symbol": "KCNQ2",
+        "name": "potassium voltage-gated channel subfamily Q member 2",
+        "synonyms": [
+         "Kv7.2",
+         "ENB1",
+         "BFNC",
+         "KCNA11",
+         "HNSPC",
+         "EBN",
+         "EBN1",
+         "DEE7",
+         "KV7.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184156",
+        "symbol": "KCNQ3",
+        "name": "potassium voltage-gated channel subfamily Q member 3",
+        "synonyms": [
+         "Kv7.3",
+         "EBN2",
+         "BFNC2",
+         "KV7.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000104848",
+        "symbol": "KCNA7",
+        "name": "potassium voltage-gated channel subfamily A member 7",
+        "synonyms": [
+         "Kv1.7",
+         "HAK6",
+         "KV1.7"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000185760",
+        "symbol": "KCNQ5",
+        "name": "potassium voltage-gated channel subfamily Q member 5",
+        "synonyms": [
+         "Kv7.5",
+         "MRD46"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000117013",
+        "symbol": "KCNQ4",
+        "name": "potassium voltage-gated channel subfamily Q member 4",
+        "synonyms": [
+         "Kv7.4",
+         "DFNA2",
+         "DFNA2A",
+         "KV7.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143473",
+        "symbol": "KCNH1",
+        "name": "potassium voltage-gated channel subfamily H member 1",
+        "synonyms": [
+         "Kv10.1",
+         "eag",
+         "h-eag",
+         "eag1",
+         "hEAG",
+         "K(V)10.1",
+         "EAG channel 1",
+         "hEAG1",
+         "EAG",
+         "EAG1",
+         "TMBTS",
+         "ZLS1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182255",
+        "symbol": "KCNA4",
+        "name": "potassium voltage-gated channel subfamily A member 4",
+        "synonyms": [
+         "Kv1.4",
+         "HK1",
+         "HPCN2",
+         "PCN2",
+         "KCNA4L",
+         "HBK4",
+         "HUKII",
+         "KCNA8",
+         "KV1.4",
+         "MCIDDS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000130037",
+        "symbol": "KCNA5",
+        "name": "potassium voltage-gated channel subfamily A member 5",
+        "synonyms": [
+         "Kv1.5",
+         "HK2",
+         "HPCN1",
+         "ATFB7",
+         "HCK1",
+         "KV1.5",
+         "PCN1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177272",
+        "symbol": "KCNA3",
+        "name": "potassium voltage-gated channel subfamily A member 3",
+        "synonyms": [
+         "Kv1.3",
+         "MK3",
+         "HLK3",
+         "HPCN3",
+         "RP11-284N8.3",
+         "HGK5",
+         "HUKIII",
+         "KV1.3",
+         "PCN3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000151079",
+        "symbol": "KCNA6",
+        "name": "potassium voltage-gated channel subfamily A member 6",
+        "synonyms": [
+         "Kv1.6",
+         "HBK2",
+         "PPP1R96",
+         "KV1.6"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000129159",
+        "symbol": "KCNC1",
+        "name": "potassium voltage-gated channel subfamily C member 1",
+        "synonyms": [
+         "Kv3.1",
+         "EPM7",
+         "KV3.1",
+         "KV4",
+         "NGK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184408",
+        "symbol": "KCND2",
+        "name": "potassium voltage-gated channel subfamily D member 2",
+        "synonyms": [
+         "Kv4.2",
+         "RK5",
+         "KIAA1044",
+         "KV4.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182674",
+        "symbol": "KCNB2",
+        "name": "potassium voltage-gated channel subfamily B member 2",
+        "synonyms": [
+         "Kv2.2",
+         "KV2.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000116396",
+        "symbol": "KCNC4",
+        "name": "potassium voltage-gated channel subfamily C member 4",
+        "synonyms": [
+         "Kv3.4",
+         "HKSHIIIC",
+         "C1orf30",
+         "KSHIIIC",
+         "KV3.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000131398",
+        "symbol": "KCNC3",
+        "name": "potassium voltage-gated channel subfamily C member 3",
+        "synonyms": [
+         "Kv3.3",
+         "SCA13",
+         "KSHIIID",
+         "KV3.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000158445",
+        "symbol": "KCNB1",
+        "name": "potassium voltage-gated channel subfamily B member 1",
+        "synonyms": [
+         "Kv2.1",
+         "DRK1",
+         "h-DRK1",
+         "DEE26"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143105",
+        "symbol": "KCNA10",
+        "name": "potassium voltage-gated channel subfamily A member 10",
+        "synonyms": [
+         "Kv1.8",
+         "Kcn1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000164794",
+        "symbol": "KCNV1",
+        "name": "potassium voltage-gated channel modifier subfamily V member 1",
+        "synonyms": [
+         "Kv8.1",
+         "HNKA",
+         "KCNB3",
+         "KV2.3",
+         "KV8.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000140015",
+        "symbol": "KCNH5",
+        "name": "potassium voltage-gated channel subfamily H member 5",
+        "synonyms": [
+         "Kv10.2",
+         "H-EAG2",
+         "eag2",
+         "hEAG2",
+         "EAG2",
+         "DEE112"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171126",
+        "symbol": "KCNG3",
+        "name": "potassium voltage-gated channel modifier subfamily G member 3",
+        "synonyms": [
+         "Kv6.3",
+         "KV10.1",
+         "KV6.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168418",
+        "symbol": "KCNG4",
+        "name": "potassium voltage-gated channel modifier subfamily G member 4",
+        "synonyms": [
+         "Kv6.4",
+         "KCNG3",
+         "KV6.3",
+         "KV6.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168263",
+        "symbol": "KCNV2",
+        "name": "potassium voltage-gated channel modifier subfamily V member 2",
+        "synonyms": [
+         "Kv8.2",
+         "CDSRR",
+         "KV11.1",
+         "RCD3B"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000124134",
+        "symbol": "KCNS1",
+        "name": "potassium voltage-gated channel modifier subfamily S member 1",
+        "synonyms": [
+         "Kv9.1",
+         "hKv9.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000183960",
+        "symbol": "KCNH8",
+        "name": "potassium voltage-gated channel subfamily H member 8",
+        "synonyms": [
+         "Kv12.1",
+         "elk3",
+         "hElk-1",
+         "ELK channel 3",
+         "ELK3",
+         "ELK",
+         "ELK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166006",
+        "symbol": "KCNC2",
+        "name": "potassium voltage-gated channel subfamily C member 2",
+        "synonyms": [
+         "Kv3.2",
+         "DEE103",
+         "KV3.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170745",
+        "symbol": "KCNS3",
+        "name": "potassium voltage-gated channel modifier subfamily S member 3",
+        "synonyms": [
+         "Kv9.3",
+         "KV9.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000173826",
+        "symbol": "KCNH6",
+        "name": "potassium voltage-gated channel subfamily H member 6",
+        "synonyms": [
+         "Kv11.2",
+         "erg2",
+         "HERG2",
+         "ERG-2",
+         "Eag-related protein 2",
+         "Ether-a-go-go-related protein 2",
+         "hERG-2",
+         "hERG2",
+         "ERG2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000162975",
+        "symbol": "KCNF1",
+        "name": "potassium voltage-gated channel modifier subfamily F member 1",
+        "synonyms": [
+         "Kv5.1",
+         "kH1",
+         "IK8",
+         "KCNF",
+         "KV5.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184611",
+        "symbol": "KCNH7",
+        "name": "potassium voltage-gated channel subfamily H member 7",
+        "synonyms": [
+         "Kv11.3",
+         "HERG3",
+         "erg3",
+         "ERG-3",
+         "Eag-related protein 3",
+         "Ether-a-go-go-related protein 3",
+         "hERG-3",
+         "ERG3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000102057",
+        "symbol": "KCND1",
+        "name": "potassium voltage-gated channel subfamily D member 1",
+        "synonyms": [
+         "Kv4.1",
+         "KV4.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000026559",
+        "symbol": "KCNG1",
+        "name": "potassium voltage-gated channel modifier subfamily G member 1",
+        "synonyms": [
+         "Kv6.1",
+         "kH2",
+         "K13",
+         "KCNG",
+         "KV6.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178342",
+        "symbol": "KCNG2",
+        "name": "potassium voltage-gated channel modifier subfamily G member 2",
+        "synonyms": [
+         "Kv6.2",
+         "KCNF2",
+         "KV6.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000135519",
+        "symbol": "KCNH3",
+        "name": "potassium voltage-gated channel subfamily H member 3",
+        "synonyms": [
+         "Kv12.2",
+         "BEC1",
+         "elk2",
+         "ELK channel 2",
+         "ELK2",
+         "KIAA1282"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000156486",
+        "symbol": "KCNS2",
+        "name": "potassium voltage-gated channel modifier subfamily S member 2",
+        "synonyms": [
+         "Kv9.2",
+         "KIAA1144",
+         "KV9.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000089558",
+        "symbol": "KCNH4",
+        "name": "potassium voltage-gated channel subfamily H member 4",
+        "synonyms": [
+         "Kv12.3",
+         "elk1",
+         "BEC2",
+         "ELK channel 1",
+         "ELK1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_7hM8jXyiRcWHZD8iHob4ae7hw44",
+    "chemblId": "CHEMBL3301611",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301611",
+    "name": "AMIFAMPRIDINE PHOSPHATE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 4 approved and 1 investigational indication.",
+    "synonyms": [
+     "3,4-DAPP",
+     "Amifampridine phosphate",
+     "DAPP",
+     "Zenas"
+    ],
+    "tradeNames": [
+     "Amifampridine serb",
+     "Firdapse",
+     "Firdapse (previously zenas)"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "KAICRBBQCRKMPO-UHFFFAOYSA-N",
+    "canonicalSmiles": "Nc1ccncc1N.O=P(O)(O)O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "BLOCKER",
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000053918",
+        "symbol": "KCNQ1",
+        "name": "potassium voltage-gated channel subfamily Q member 1",
+        "synonyms": [
+         "Kv7.1",
+         "KCNA8",
+         "KVLQT1",
+         "JLNS1",
+         "LQT1",
+         "LQT",
+         "KCNA9",
+         "ATFB1",
+         "ATFB3",
+         "Kv1.9",
+         "RWS",
+         "SQT2",
+         "WRS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171385",
+        "symbol": "KCND3",
+        "name": "potassium voltage-gated channel subfamily D member 3",
+        "synonyms": [
+         "Kv4.3",
+         "KSHIVB",
+         "SCA22",
+         "SCA19",
+         "BRGDA9",
+         "KCND3L",
+         "KCND3S",
+         "KV4.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000055118",
+        "symbol": "KCNH2",
+        "name": "potassium voltage-gated channel subfamily H member 2",
+        "synonyms": [
+         "Kv11.1",
+         "HERG",
+         "erg1",
+         "LQT2",
+         "ERG-1",
+         "Eag-related protein 1",
+         "Ether-a-go-go-related protein 1",
+         "H-ERG",
+         "hERG-1",
+         "hERG1",
+         "ERG",
+         "ERG1",
+         "HERG1",
+         "SQT1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177301",
+        "symbol": "KCNA2",
+        "name": "potassium voltage-gated channel subfamily A member 2",
+        "synonyms": [
+         "Kv1.2",
+         "HK4",
+         "DEE32",
+         "EIEE32",
+         "HBK5",
+         "HUKIV",
+         "KV1.2",
+         "MK2",
+         "NGK1",
+         "RBK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000111262",
+        "symbol": "KCNA1",
+        "name": "potassium voltage-gated channel subfamily A member 1",
+        "synonyms": [
+         "Kv1.1",
+         "RBK1",
+         "HUK1",
+         "MBK1",
+         "AEMK",
+         "EA1",
+         "HBK1",
+         "KV1.1",
+         "MK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000075043",
+        "symbol": "KCNQ2",
+        "name": "potassium voltage-gated channel subfamily Q member 2",
+        "synonyms": [
+         "Kv7.2",
+         "ENB1",
+         "BFNC",
+         "KCNA11",
+         "HNSPC",
+         "EBN",
+         "EBN1",
+         "DEE7",
+         "KV7.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184156",
+        "symbol": "KCNQ3",
+        "name": "potassium voltage-gated channel subfamily Q member 3",
+        "synonyms": [
+         "Kv7.3",
+         "EBN2",
+         "BFNC2",
+         "KV7.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000104848",
+        "symbol": "KCNA7",
+        "name": "potassium voltage-gated channel subfamily A member 7",
+        "synonyms": [
+         "Kv1.7",
+         "HAK6",
+         "KV1.7"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000185760",
+        "symbol": "KCNQ5",
+        "name": "potassium voltage-gated channel subfamily Q member 5",
+        "synonyms": [
+         "Kv7.5",
+         "MRD46"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000117013",
+        "symbol": "KCNQ4",
+        "name": "potassium voltage-gated channel subfamily Q member 4",
+        "synonyms": [
+         "Kv7.4",
+         "DFNA2",
+         "DFNA2A",
+         "KV7.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143473",
+        "symbol": "KCNH1",
+        "name": "potassium voltage-gated channel subfamily H member 1",
+        "synonyms": [
+         "Kv10.1",
+         "eag",
+         "h-eag",
+         "eag1",
+         "hEAG",
+         "K(V)10.1",
+         "EAG channel 1",
+         "hEAG1",
+         "EAG",
+         "EAG1",
+         "TMBTS",
+         "ZLS1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182255",
+        "symbol": "KCNA4",
+        "name": "potassium voltage-gated channel subfamily A member 4",
+        "synonyms": [
+         "Kv1.4",
+         "HK1",
+         "HPCN2",
+         "PCN2",
+         "KCNA4L",
+         "HBK4",
+         "HUKII",
+         "KCNA8",
+         "KV1.4",
+         "MCIDDS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000130037",
+        "symbol": "KCNA5",
+        "name": "potassium voltage-gated channel subfamily A member 5",
+        "synonyms": [
+         "Kv1.5",
+         "HK2",
+         "HPCN1",
+         "ATFB7",
+         "HCK1",
+         "KV1.5",
+         "PCN1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177272",
+        "symbol": "KCNA3",
+        "name": "potassium voltage-gated channel subfamily A member 3",
+        "synonyms": [
+         "Kv1.3",
+         "MK3",
+         "HLK3",
+         "HPCN3",
+         "RP11-284N8.3",
+         "HGK5",
+         "HUKIII",
+         "KV1.3",
+         "PCN3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000151079",
+        "symbol": "KCNA6",
+        "name": "potassium voltage-gated channel subfamily A member 6",
+        "synonyms": [
+         "Kv1.6",
+         "HBK2",
+         "PPP1R96",
+         "KV1.6"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000129159",
+        "symbol": "KCNC1",
+        "name": "potassium voltage-gated channel subfamily C member 1",
+        "synonyms": [
+         "Kv3.1",
+         "EPM7",
+         "KV3.1",
+         "KV4",
+         "NGK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184408",
+        "symbol": "KCND2",
+        "name": "potassium voltage-gated channel subfamily D member 2",
+        "synonyms": [
+         "Kv4.2",
+         "RK5",
+         "KIAA1044",
+         "KV4.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182674",
+        "symbol": "KCNB2",
+        "name": "potassium voltage-gated channel subfamily B member 2",
+        "synonyms": [
+         "Kv2.2",
+         "KV2.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000116396",
+        "symbol": "KCNC4",
+        "name": "potassium voltage-gated channel subfamily C member 4",
+        "synonyms": [
+         "Kv3.4",
+         "HKSHIIIC",
+         "C1orf30",
+         "KSHIIIC",
+         "KV3.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000131398",
+        "symbol": "KCNC3",
+        "name": "potassium voltage-gated channel subfamily C member 3",
+        "synonyms": [
+         "Kv3.3",
+         "SCA13",
+         "KSHIIID",
+         "KV3.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000158445",
+        "symbol": "KCNB1",
+        "name": "potassium voltage-gated channel subfamily B member 1",
+        "synonyms": [
+         "Kv2.1",
+         "DRK1",
+         "h-DRK1",
+         "DEE26"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143105",
+        "symbol": "KCNA10",
+        "name": "potassium voltage-gated channel subfamily A member 10",
+        "synonyms": [
+         "Kv1.8",
+         "Kcn1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000164794",
+        "symbol": "KCNV1",
+        "name": "potassium voltage-gated channel modifier subfamily V member 1",
+        "synonyms": [
+         "Kv8.1",
+         "HNKA",
+         "KCNB3",
+         "KV2.3",
+         "KV8.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000140015",
+        "symbol": "KCNH5",
+        "name": "potassium voltage-gated channel subfamily H member 5",
+        "synonyms": [
+         "Kv10.2",
+         "H-EAG2",
+         "eag2",
+         "hEAG2",
+         "EAG2",
+         "DEE112"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171126",
+        "symbol": "KCNG3",
+        "name": "potassium voltage-gated channel modifier subfamily G member 3",
+        "synonyms": [
+         "Kv6.3",
+         "KV10.1",
+         "KV6.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168418",
+        "symbol": "KCNG4",
+        "name": "potassium voltage-gated channel modifier subfamily G member 4",
+        "synonyms": [
+         "Kv6.4",
+         "KCNG3",
+         "KV6.3",
+         "KV6.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168263",
+        "symbol": "KCNV2",
+        "name": "potassium voltage-gated channel modifier subfamily V member 2",
+        "synonyms": [
+         "Kv8.2",
+         "CDSRR",
+         "KV11.1",
+         "RCD3B"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000124134",
+        "symbol": "KCNS1",
+        "name": "potassium voltage-gated channel modifier subfamily S member 1",
+        "synonyms": [
+         "Kv9.1",
+         "hKv9.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000183960",
+        "symbol": "KCNH8",
+        "name": "potassium voltage-gated channel subfamily H member 8",
+        "synonyms": [
+         "Kv12.1",
+         "elk3",
+         "hElk-1",
+         "ELK channel 3",
+         "ELK3",
+         "ELK",
+         "ELK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166006",
+        "symbol": "KCNC2",
+        "name": "potassium voltage-gated channel subfamily C member 2",
+        "synonyms": [
+         "Kv3.2",
+         "DEE103",
+         "KV3.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170745",
+        "symbol": "KCNS3",
+        "name": "potassium voltage-gated channel modifier subfamily S member 3",
+        "synonyms": [
+         "Kv9.3",
+         "KV9.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000173826",
+        "symbol": "KCNH6",
+        "name": "potassium voltage-gated channel subfamily H member 6",
+        "synonyms": [
+         "Kv11.2",
+         "erg2",
+         "HERG2",
+         "ERG-2",
+         "Eag-related protein 2",
+         "Ether-a-go-go-related protein 2",
+         "hERG-2",
+         "hERG2",
+         "ERG2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000162975",
+        "symbol": "KCNF1",
+        "name": "potassium voltage-gated channel modifier subfamily F member 1",
+        "synonyms": [
+         "Kv5.1",
+         "kH1",
+         "IK8",
+         "KCNF",
+         "KV5.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184611",
+        "symbol": "KCNH7",
+        "name": "potassium voltage-gated channel subfamily H member 7",
+        "synonyms": [
+         "Kv11.3",
+         "HERG3",
+         "erg3",
+         "ERG-3",
+         "Eag-related protein 3",
+         "Ether-a-go-go-related protein 3",
+         "hERG-3",
+         "ERG3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000102057",
+        "symbol": "KCND1",
+        "name": "potassium voltage-gated channel subfamily D member 1",
+        "synonyms": [
+         "Kv4.1",
+         "KV4.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000026559",
+        "symbol": "KCNG1",
+        "name": "potassium voltage-gated channel modifier subfamily G member 1",
+        "synonyms": [
+         "Kv6.1",
+         "kH2",
+         "K13",
+         "KCNG",
+         "KV6.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178342",
+        "symbol": "KCNG2",
+        "name": "potassium voltage-gated channel modifier subfamily G member 2",
+        "synonyms": [
+         "Kv6.2",
+         "KCNF2",
+         "KV6.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000135519",
+        "symbol": "KCNH3",
+        "name": "potassium voltage-gated channel subfamily H member 3",
+        "synonyms": [
+         "Kv12.2",
+         "BEC1",
+         "elk2",
+         "ELK channel 2",
+         "ELK2",
+         "KIAA1282"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000156486",
+        "symbol": "KCNS2",
+        "name": "potassium voltage-gated channel modifier subfamily S member 2",
+        "synonyms": [
+         "Kv9.2",
+         "KIAA1144",
+         "KV9.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000089558",
+        "symbol": "KCNH4",
+        "name": "potassium voltage-gated channel subfamily H member 4",
+        "synonyms": [
+         "Kv12.3",
+         "elk1",
+         "BEC2",
+         "ELK channel 1",
+         "ELK1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_PxEJ86GAlAlzPJTseNr2OWgvpz8",
+    "chemblId": "CHEMBL821",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL821",
+    "name": "GUANIDINE",
+    "description": "Small molecule drug.",
+    "synonyms": [
+     "Guanidine"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "ZRALSGWEFCBTJO-UHFFFAOYSA-N",
+    "canonicalSmiles": "N=C(N)N",
+    "mechanismsOfAction": [
+     {
+      "actionType": "BLOCKER",
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000053918",
+        "symbol": "KCNQ1",
+        "name": "potassium voltage-gated channel subfamily Q member 1",
+        "synonyms": [
+         "Kv7.1",
+         "KCNA8",
+         "KVLQT1",
+         "JLNS1",
+         "LQT1",
+         "LQT",
+         "KCNA9",
+         "ATFB1",
+         "ATFB3",
+         "Kv1.9",
+         "RWS",
+         "SQT2",
+         "WRS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171385",
+        "symbol": "KCND3",
+        "name": "potassium voltage-gated channel subfamily D member 3",
+        "synonyms": [
+         "Kv4.3",
+         "KSHIVB",
+         "SCA22",
+         "SCA19",
+         "BRGDA9",
+         "KCND3L",
+         "KCND3S",
+         "KV4.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000055118",
+        "symbol": "KCNH2",
+        "name": "potassium voltage-gated channel subfamily H member 2",
+        "synonyms": [
+         "Kv11.1",
+         "HERG",
+         "erg1",
+         "LQT2",
+         "ERG-1",
+         "Eag-related protein 1",
+         "Ether-a-go-go-related protein 1",
+         "H-ERG",
+         "hERG-1",
+         "hERG1",
+         "ERG",
+         "ERG1",
+         "HERG1",
+         "SQT1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177301",
+        "symbol": "KCNA2",
+        "name": "potassium voltage-gated channel subfamily A member 2",
+        "synonyms": [
+         "Kv1.2",
+         "HK4",
+         "DEE32",
+         "EIEE32",
+         "HBK5",
+         "HUKIV",
+         "KV1.2",
+         "MK2",
+         "NGK1",
+         "RBK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000111262",
+        "symbol": "KCNA1",
+        "name": "potassium voltage-gated channel subfamily A member 1",
+        "synonyms": [
+         "Kv1.1",
+         "RBK1",
+         "HUK1",
+         "MBK1",
+         "AEMK",
+         "EA1",
+         "HBK1",
+         "KV1.1",
+         "MK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000075043",
+        "symbol": "KCNQ2",
+        "name": "potassium voltage-gated channel subfamily Q member 2",
+        "synonyms": [
+         "Kv7.2",
+         "ENB1",
+         "BFNC",
+         "KCNA11",
+         "HNSPC",
+         "EBN",
+         "EBN1",
+         "DEE7",
+         "KV7.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184156",
+        "symbol": "KCNQ3",
+        "name": "potassium voltage-gated channel subfamily Q member 3",
+        "synonyms": [
+         "Kv7.3",
+         "EBN2",
+         "BFNC2",
+         "KV7.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000104848",
+        "symbol": "KCNA7",
+        "name": "potassium voltage-gated channel subfamily A member 7",
+        "synonyms": [
+         "Kv1.7",
+         "HAK6",
+         "KV1.7"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000185760",
+        "symbol": "KCNQ5",
+        "name": "potassium voltage-gated channel subfamily Q member 5",
+        "synonyms": [
+         "Kv7.5",
+         "MRD46"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000117013",
+        "symbol": "KCNQ4",
+        "name": "potassium voltage-gated channel subfamily Q member 4",
+        "synonyms": [
+         "Kv7.4",
+         "DFNA2",
+         "DFNA2A",
+         "KV7.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143473",
+        "symbol": "KCNH1",
+        "name": "potassium voltage-gated channel subfamily H member 1",
+        "synonyms": [
+         "Kv10.1",
+         "eag",
+         "h-eag",
+         "eag1",
+         "hEAG",
+         "K(V)10.1",
+         "EAG channel 1",
+         "hEAG1",
+         "EAG",
+         "EAG1",
+         "TMBTS",
+         "ZLS1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182255",
+        "symbol": "KCNA4",
+        "name": "potassium voltage-gated channel subfamily A member 4",
+        "synonyms": [
+         "Kv1.4",
+         "HK1",
+         "HPCN2",
+         "PCN2",
+         "KCNA4L",
+         "HBK4",
+         "HUKII",
+         "KCNA8",
+         "KV1.4",
+         "MCIDDS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000130037",
+        "symbol": "KCNA5",
+        "name": "potassium voltage-gated channel subfamily A member 5",
+        "synonyms": [
+         "Kv1.5",
+         "HK2",
+         "HPCN1",
+         "ATFB7",
+         "HCK1",
+         "KV1.5",
+         "PCN1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177272",
+        "symbol": "KCNA3",
+        "name": "potassium voltage-gated channel subfamily A member 3",
+        "synonyms": [
+         "Kv1.3",
+         "MK3",
+         "HLK3",
+         "HPCN3",
+         "RP11-284N8.3",
+         "HGK5",
+         "HUKIII",
+         "KV1.3",
+         "PCN3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000151079",
+        "symbol": "KCNA6",
+        "name": "potassium voltage-gated channel subfamily A member 6",
+        "synonyms": [
+         "Kv1.6",
+         "HBK2",
+         "PPP1R96",
+         "KV1.6"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000129159",
+        "symbol": "KCNC1",
+        "name": "potassium voltage-gated channel subfamily C member 1",
+        "synonyms": [
+         "Kv3.1",
+         "EPM7",
+         "KV3.1",
+         "KV4",
+         "NGK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184408",
+        "symbol": "KCND2",
+        "name": "potassium voltage-gated channel subfamily D member 2",
+        "synonyms": [
+         "Kv4.2",
+         "RK5",
+         "KIAA1044",
+         "KV4.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182674",
+        "symbol": "KCNB2",
+        "name": "potassium voltage-gated channel subfamily B member 2",
+        "synonyms": [
+         "Kv2.2",
+         "KV2.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000116396",
+        "symbol": "KCNC4",
+        "name": "potassium voltage-gated channel subfamily C member 4",
+        "synonyms": [
+         "Kv3.4",
+         "HKSHIIIC",
+         "C1orf30",
+         "KSHIIIC",
+         "KV3.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000131398",
+        "symbol": "KCNC3",
+        "name": "potassium voltage-gated channel subfamily C member 3",
+        "synonyms": [
+         "Kv3.3",
+         "SCA13",
+         "KSHIIID",
+         "KV3.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000158445",
+        "symbol": "KCNB1",
+        "name": "potassium voltage-gated channel subfamily B member 1",
+        "synonyms": [
+         "Kv2.1",
+         "DRK1",
+         "h-DRK1",
+         "DEE26"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143105",
+        "symbol": "KCNA10",
+        "name": "potassium voltage-gated channel subfamily A member 10",
+        "synonyms": [
+         "Kv1.8",
+         "Kcn1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000164794",
+        "symbol": "KCNV1",
+        "name": "potassium voltage-gated channel modifier subfamily V member 1",
+        "synonyms": [
+         "Kv8.1",
+         "HNKA",
+         "KCNB3",
+         "KV2.3",
+         "KV8.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000140015",
+        "symbol": "KCNH5",
+        "name": "potassium voltage-gated channel subfamily H member 5",
+        "synonyms": [
+         "Kv10.2",
+         "H-EAG2",
+         "eag2",
+         "hEAG2",
+         "EAG2",
+         "DEE112"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171126",
+        "symbol": "KCNG3",
+        "name": "potassium voltage-gated channel modifier subfamily G member 3",
+        "synonyms": [
+         "Kv6.3",
+         "KV10.1",
+         "KV6.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168418",
+        "symbol": "KCNG4",
+        "name": "potassium voltage-gated channel modifier subfamily G member 4",
+        "synonyms": [
+         "Kv6.4",
+         "KCNG3",
+         "KV6.3",
+         "KV6.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168263",
+        "symbol": "KCNV2",
+        "name": "potassium voltage-gated channel modifier subfamily V member 2",
+        "synonyms": [
+         "Kv8.2",
+         "CDSRR",
+         "KV11.1",
+         "RCD3B"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000124134",
+        "symbol": "KCNS1",
+        "name": "potassium voltage-gated channel modifier subfamily S member 1",
+        "synonyms": [
+         "Kv9.1",
+         "hKv9.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000183960",
+        "symbol": "KCNH8",
+        "name": "potassium voltage-gated channel subfamily H member 8",
+        "synonyms": [
+         "Kv12.1",
+         "elk3",
+         "hElk-1",
+         "ELK channel 3",
+         "ELK3",
+         "ELK",
+         "ELK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166006",
+        "symbol": "KCNC2",
+        "name": "potassium voltage-gated channel subfamily C member 2",
+        "synonyms": [
+         "Kv3.2",
+         "DEE103",
+         "KV3.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170745",
+        "symbol": "KCNS3",
+        "name": "potassium voltage-gated channel modifier subfamily S member 3",
+        "synonyms": [
+         "Kv9.3",
+         "KV9.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000173826",
+        "symbol": "KCNH6",
+        "name": "potassium voltage-gated channel subfamily H member 6",
+        "synonyms": [
+         "Kv11.2",
+         "erg2",
+         "HERG2",
+         "ERG-2",
+         "Eag-related protein 2",
+         "Ether-a-go-go-related protein 2",
+         "hERG-2",
+         "hERG2",
+         "ERG2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000162975",
+        "symbol": "KCNF1",
+        "name": "potassium voltage-gated channel modifier subfamily F member 1",
+        "synonyms": [
+         "Kv5.1",
+         "kH1",
+         "IK8",
+         "KCNF",
+         "KV5.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184611",
+        "symbol": "KCNH7",
+        "name": "potassium voltage-gated channel subfamily H member 7",
+        "synonyms": [
+         "Kv11.3",
+         "HERG3",
+         "erg3",
+         "ERG-3",
+         "Eag-related protein 3",
+         "Ether-a-go-go-related protein 3",
+         "hERG-3",
+         "ERG3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000102057",
+        "symbol": "KCND1",
+        "name": "potassium voltage-gated channel subfamily D member 1",
+        "synonyms": [
+         "Kv4.1",
+         "KV4.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000026559",
+        "symbol": "KCNG1",
+        "name": "potassium voltage-gated channel modifier subfamily G member 1",
+        "synonyms": [
+         "Kv6.1",
+         "kH2",
+         "K13",
+         "KCNG",
+         "KV6.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178342",
+        "symbol": "KCNG2",
+        "name": "potassium voltage-gated channel modifier subfamily G member 2",
+        "synonyms": [
+         "Kv6.2",
+         "KCNF2",
+         "KV6.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000135519",
+        "symbol": "KCNH3",
+        "name": "potassium voltage-gated channel subfamily H member 3",
+        "synonyms": [
+         "Kv12.2",
+         "BEC1",
+         "elk2",
+         "ELK channel 2",
+         "ELK2",
+         "KIAA1282"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000156486",
+        "symbol": "KCNS2",
+        "name": "potassium voltage-gated channel modifier subfamily S member 2",
+        "synonyms": [
+         "Kv9.2",
+         "KIAA1144",
+         "KV9.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000089558",
+        "symbol": "KCNH4",
+        "name": "potassium voltage-gated channel subfamily H member 4",
+        "synonyms": [
+         "Kv12.3",
+         "elk1",
+         "BEC2",
+         "ELK channel 1",
+         "ELK1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_FTuPTBHe9JE1dtsateWCzjNCHGM",
+    "chemblId": "CHEMBL1200728",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200728",
+    "name": "GUANIDINE HYDROCHLORIDE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for 4 indications.",
+    "synonyms": [
+     "Guanidine hydrochloride",
+     "NSC-755884"
+    ],
+    "tradeNames": [
+     "Guanidine hydrochloride"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "PJJJBBJSCAKJQF-UHFFFAOYSA-N",
+    "canonicalSmiles": "Cl.N=C(N)N",
+    "mechanismsOfAction": [
+     {
+      "actionType": "BLOCKER",
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000053918",
+        "symbol": "KCNQ1",
+        "name": "potassium voltage-gated channel subfamily Q member 1",
+        "synonyms": [
+         "Kv7.1",
+         "KCNA8",
+         "KVLQT1",
+         "JLNS1",
+         "LQT1",
+         "LQT",
+         "KCNA9",
+         "ATFB1",
+         "ATFB3",
+         "Kv1.9",
+         "RWS",
+         "SQT2",
+         "WRS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171385",
+        "symbol": "KCND3",
+        "name": "potassium voltage-gated channel subfamily D member 3",
+        "synonyms": [
+         "Kv4.3",
+         "KSHIVB",
+         "SCA22",
+         "SCA19",
+         "BRGDA9",
+         "KCND3L",
+         "KCND3S",
+         "KV4.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000055118",
+        "symbol": "KCNH2",
+        "name": "potassium voltage-gated channel subfamily H member 2",
+        "synonyms": [
+         "Kv11.1",
+         "HERG",
+         "erg1",
+         "LQT2",
+         "ERG-1",
+         "Eag-related protein 1",
+         "Ether-a-go-go-related protein 1",
+         "H-ERG",
+         "hERG-1",
+         "hERG1",
+         "ERG",
+         "ERG1",
+         "HERG1",
+         "SQT1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177301",
+        "symbol": "KCNA2",
+        "name": "potassium voltage-gated channel subfamily A member 2",
+        "synonyms": [
+         "Kv1.2",
+         "HK4",
+         "DEE32",
+         "EIEE32",
+         "HBK5",
+         "HUKIV",
+         "KV1.2",
+         "MK2",
+         "NGK1",
+         "RBK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000111262",
+        "symbol": "KCNA1",
+        "name": "potassium voltage-gated channel subfamily A member 1",
+        "synonyms": [
+         "Kv1.1",
+         "RBK1",
+         "HUK1",
+         "MBK1",
+         "AEMK",
+         "EA1",
+         "HBK1",
+         "KV1.1",
+         "MK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000075043",
+        "symbol": "KCNQ2",
+        "name": "potassium voltage-gated channel subfamily Q member 2",
+        "synonyms": [
+         "Kv7.2",
+         "ENB1",
+         "BFNC",
+         "KCNA11",
+         "HNSPC",
+         "EBN",
+         "EBN1",
+         "DEE7",
+         "KV7.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184156",
+        "symbol": "KCNQ3",
+        "name": "potassium voltage-gated channel subfamily Q member 3",
+        "synonyms": [
+         "Kv7.3",
+         "EBN2",
+         "BFNC2",
+         "KV7.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000104848",
+        "symbol": "KCNA7",
+        "name": "potassium voltage-gated channel subfamily A member 7",
+        "synonyms": [
+         "Kv1.7",
+         "HAK6",
+         "KV1.7"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000185760",
+        "symbol": "KCNQ5",
+        "name": "potassium voltage-gated channel subfamily Q member 5",
+        "synonyms": [
+         "Kv7.5",
+         "MRD46"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000117013",
+        "symbol": "KCNQ4",
+        "name": "potassium voltage-gated channel subfamily Q member 4",
+        "synonyms": [
+         "Kv7.4",
+         "DFNA2",
+         "DFNA2A",
+         "KV7.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143473",
+        "symbol": "KCNH1",
+        "name": "potassium voltage-gated channel subfamily H member 1",
+        "synonyms": [
+         "Kv10.1",
+         "eag",
+         "h-eag",
+         "eag1",
+         "hEAG",
+         "K(V)10.1",
+         "EAG channel 1",
+         "hEAG1",
+         "EAG",
+         "EAG1",
+         "TMBTS",
+         "ZLS1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182255",
+        "symbol": "KCNA4",
+        "name": "potassium voltage-gated channel subfamily A member 4",
+        "synonyms": [
+         "Kv1.4",
+         "HK1",
+         "HPCN2",
+         "PCN2",
+         "KCNA4L",
+         "HBK4",
+         "HUKII",
+         "KCNA8",
+         "KV1.4",
+         "MCIDDS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000130037",
+        "symbol": "KCNA5",
+        "name": "potassium voltage-gated channel subfamily A member 5",
+        "synonyms": [
+         "Kv1.5",
+         "HK2",
+         "HPCN1",
+         "ATFB7",
+         "HCK1",
+         "KV1.5",
+         "PCN1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177272",
+        "symbol": "KCNA3",
+        "name": "potassium voltage-gated channel subfamily A member 3",
+        "synonyms": [
+         "Kv1.3",
+         "MK3",
+         "HLK3",
+         "HPCN3",
+         "RP11-284N8.3",
+         "HGK5",
+         "HUKIII",
+         "KV1.3",
+         "PCN3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000151079",
+        "symbol": "KCNA6",
+        "name": "potassium voltage-gated channel subfamily A member 6",
+        "synonyms": [
+         "Kv1.6",
+         "HBK2",
+         "PPP1R96",
+         "KV1.6"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000129159",
+        "symbol": "KCNC1",
+        "name": "potassium voltage-gated channel subfamily C member 1",
+        "synonyms": [
+         "Kv3.1",
+         "EPM7",
+         "KV3.1",
+         "KV4",
+         "NGK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184408",
+        "symbol": "KCND2",
+        "name": "potassium voltage-gated channel subfamily D member 2",
+        "synonyms": [
+         "Kv4.2",
+         "RK5",
+         "KIAA1044",
+         "KV4.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182674",
+        "symbol": "KCNB2",
+        "name": "potassium voltage-gated channel subfamily B member 2",
+        "synonyms": [
+         "Kv2.2",
+         "KV2.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000116396",
+        "symbol": "KCNC4",
+        "name": "potassium voltage-gated channel subfamily C member 4",
+        "synonyms": [
+         "Kv3.4",
+         "HKSHIIIC",
+         "C1orf30",
+         "KSHIIIC",
+         "KV3.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000131398",
+        "symbol": "KCNC3",
+        "name": "potassium voltage-gated channel subfamily C member 3",
+        "synonyms": [
+         "Kv3.3",
+         "SCA13",
+         "KSHIIID",
+         "KV3.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000158445",
+        "symbol": "KCNB1",
+        "name": "potassium voltage-gated channel subfamily B member 1",
+        "synonyms": [
+         "Kv2.1",
+         "DRK1",
+         "h-DRK1",
+         "DEE26"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143105",
+        "symbol": "KCNA10",
+        "name": "potassium voltage-gated channel subfamily A member 10",
+        "synonyms": [
+         "Kv1.8",
+         "Kcn1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000164794",
+        "symbol": "KCNV1",
+        "name": "potassium voltage-gated channel modifier subfamily V member 1",
+        "synonyms": [
+         "Kv8.1",
+         "HNKA",
+         "KCNB3",
+         "KV2.3",
+         "KV8.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000140015",
+        "symbol": "KCNH5",
+        "name": "potassium voltage-gated channel subfamily H member 5",
+        "synonyms": [
+         "Kv10.2",
+         "H-EAG2",
+         "eag2",
+         "hEAG2",
+         "EAG2",
+         "DEE112"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171126",
+        "symbol": "KCNG3",
+        "name": "potassium voltage-gated channel modifier subfamily G member 3",
+        "synonyms": [
+         "Kv6.3",
+         "KV10.1",
+         "KV6.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168418",
+        "symbol": "KCNG4",
+        "name": "potassium voltage-gated channel modifier subfamily G member 4",
+        "synonyms": [
+         "Kv6.4",
+         "KCNG3",
+         "KV6.3",
+         "KV6.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168263",
+        "symbol": "KCNV2",
+        "name": "potassium voltage-gated channel modifier subfamily V member 2",
+        "synonyms": [
+         "Kv8.2",
+         "CDSRR",
+         "KV11.1",
+         "RCD3B"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000124134",
+        "symbol": "KCNS1",
+        "name": "potassium voltage-gated channel modifier subfamily S member 1",
+        "synonyms": [
+         "Kv9.1",
+         "hKv9.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000183960",
+        "symbol": "KCNH8",
+        "name": "potassium voltage-gated channel subfamily H member 8",
+        "synonyms": [
+         "Kv12.1",
+         "elk3",
+         "hElk-1",
+         "ELK channel 3",
+         "ELK3",
+         "ELK",
+         "ELK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166006",
+        "symbol": "KCNC2",
+        "name": "potassium voltage-gated channel subfamily C member 2",
+        "synonyms": [
+         "Kv3.2",
+         "DEE103",
+         "KV3.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170745",
+        "symbol": "KCNS3",
+        "name": "potassium voltage-gated channel modifier subfamily S member 3",
+        "synonyms": [
+         "Kv9.3",
+         "KV9.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000173826",
+        "symbol": "KCNH6",
+        "name": "potassium voltage-gated channel subfamily H member 6",
+        "synonyms": [
+         "Kv11.2",
+         "erg2",
+         "HERG2",
+         "ERG-2",
+         "Eag-related protein 2",
+         "Ether-a-go-go-related protein 2",
+         "hERG-2",
+         "hERG2",
+         "ERG2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000162975",
+        "symbol": "KCNF1",
+        "name": "potassium voltage-gated channel modifier subfamily F member 1",
+        "synonyms": [
+         "Kv5.1",
+         "kH1",
+         "IK8",
+         "KCNF",
+         "KV5.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184611",
+        "symbol": "KCNH7",
+        "name": "potassium voltage-gated channel subfamily H member 7",
+        "synonyms": [
+         "Kv11.3",
+         "HERG3",
+         "erg3",
+         "ERG-3",
+         "Eag-related protein 3",
+         "Ether-a-go-go-related protein 3",
+         "hERG-3",
+         "ERG3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000102057",
+        "symbol": "KCND1",
+        "name": "potassium voltage-gated channel subfamily D member 1",
+        "synonyms": [
+         "Kv4.1",
+         "KV4.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000026559",
+        "symbol": "KCNG1",
+        "name": "potassium voltage-gated channel modifier subfamily G member 1",
+        "synonyms": [
+         "Kv6.1",
+         "kH2",
+         "K13",
+         "KCNG",
+         "KV6.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178342",
+        "symbol": "KCNG2",
+        "name": "potassium voltage-gated channel modifier subfamily G member 2",
+        "synonyms": [
+         "Kv6.2",
+         "KCNF2",
+         "KV6.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000135519",
+        "symbol": "KCNH3",
+        "name": "potassium voltage-gated channel subfamily H member 3",
+        "synonyms": [
+         "Kv12.2",
+         "BEC1",
+         "elk2",
+         "ELK channel 2",
+         "ELK2",
+         "KIAA1282"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000156486",
+        "symbol": "KCNS2",
+        "name": "potassium voltage-gated channel modifier subfamily S member 2",
+        "synonyms": [
+         "Kv9.2",
+         "KIAA1144",
+         "KV9.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000089558",
+        "symbol": "KCNH4",
+        "name": "potassium voltage-gated channel subfamily H member 4",
+        "synonyms": [
+         "Kv12.3",
+         "elk1",
+         "BEC2",
+         "ELK channel 1",
+         "ELK1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_3d0NyqWwli6RTW1czr0juqX9Irc",
+    "chemblId": "CHEMBL354077",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL354077",
+    "name": "AMIFAMPRIDINE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 14 approved and 6 investigational indications.",
+    "synonyms": [
+     "3,4-DAP",
+     "3,4-diaminopyridine",
+     "3,4-diammoniopyridinium",
+     "4-DAP",
+     "Amifampridina",
+     "Amifampridine",
+     "DAP",
+     "Dynamine",
+     "NSC-521760",
+     "Pyridine-3,4-diamine"
+    ],
+    "tradeNames": [
+     "Ruzurgi"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "OYTKINVCDFNREN-UHFFFAOYSA-N",
+    "canonicalSmiles": "Nc1ccncc1N",
+    "mechanismsOfAction": [
+     {
+      "actionType": "BLOCKER",
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000053918",
+        "symbol": "KCNQ1",
+        "name": "potassium voltage-gated channel subfamily Q member 1",
+        "synonyms": [
+         "Kv7.1",
+         "KCNA8",
+         "KVLQT1",
+         "JLNS1",
+         "LQT1",
+         "LQT",
+         "KCNA9",
+         "ATFB1",
+         "ATFB3",
+         "Kv1.9",
+         "RWS",
+         "SQT2",
+         "WRS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171385",
+        "symbol": "KCND3",
+        "name": "potassium voltage-gated channel subfamily D member 3",
+        "synonyms": [
+         "Kv4.3",
+         "KSHIVB",
+         "SCA22",
+         "SCA19",
+         "BRGDA9",
+         "KCND3L",
+         "KCND3S",
+         "KV4.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000055118",
+        "symbol": "KCNH2",
+        "name": "potassium voltage-gated channel subfamily H member 2",
+        "synonyms": [
+         "Kv11.1",
+         "HERG",
+         "erg1",
+         "LQT2",
+         "ERG-1",
+         "Eag-related protein 1",
+         "Ether-a-go-go-related protein 1",
+         "H-ERG",
+         "hERG-1",
+         "hERG1",
+         "ERG",
+         "ERG1",
+         "HERG1",
+         "SQT1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177301",
+        "symbol": "KCNA2",
+        "name": "potassium voltage-gated channel subfamily A member 2",
+        "synonyms": [
+         "Kv1.2",
+         "HK4",
+         "DEE32",
+         "EIEE32",
+         "HBK5",
+         "HUKIV",
+         "KV1.2",
+         "MK2",
+         "NGK1",
+         "RBK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000111262",
+        "symbol": "KCNA1",
+        "name": "potassium voltage-gated channel subfamily A member 1",
+        "synonyms": [
+         "Kv1.1",
+         "RBK1",
+         "HUK1",
+         "MBK1",
+         "AEMK",
+         "EA1",
+         "HBK1",
+         "KV1.1",
+         "MK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000075043",
+        "symbol": "KCNQ2",
+        "name": "potassium voltage-gated channel subfamily Q member 2",
+        "synonyms": [
+         "Kv7.2",
+         "ENB1",
+         "BFNC",
+         "KCNA11",
+         "HNSPC",
+         "EBN",
+         "EBN1",
+         "DEE7",
+         "KV7.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184156",
+        "symbol": "KCNQ3",
+        "name": "potassium voltage-gated channel subfamily Q member 3",
+        "synonyms": [
+         "Kv7.3",
+         "EBN2",
+         "BFNC2",
+         "KV7.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000104848",
+        "symbol": "KCNA7",
+        "name": "potassium voltage-gated channel subfamily A member 7",
+        "synonyms": [
+         "Kv1.7",
+         "HAK6",
+         "KV1.7"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000185760",
+        "symbol": "KCNQ5",
+        "name": "potassium voltage-gated channel subfamily Q member 5",
+        "synonyms": [
+         "Kv7.5",
+         "MRD46"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000117013",
+        "symbol": "KCNQ4",
+        "name": "potassium voltage-gated channel subfamily Q member 4",
+        "synonyms": [
+         "Kv7.4",
+         "DFNA2",
+         "DFNA2A",
+         "KV7.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143473",
+        "symbol": "KCNH1",
+        "name": "potassium voltage-gated channel subfamily H member 1",
+        "synonyms": [
+         "Kv10.1",
+         "eag",
+         "h-eag",
+         "eag1",
+         "hEAG",
+         "K(V)10.1",
+         "EAG channel 1",
+         "hEAG1",
+         "EAG",
+         "EAG1",
+         "TMBTS",
+         "ZLS1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182255",
+        "symbol": "KCNA4",
+        "name": "potassium voltage-gated channel subfamily A member 4",
+        "synonyms": [
+         "Kv1.4",
+         "HK1",
+         "HPCN2",
+         "PCN2",
+         "KCNA4L",
+         "HBK4",
+         "HUKII",
+         "KCNA8",
+         "KV1.4",
+         "MCIDDS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000130037",
+        "symbol": "KCNA5",
+        "name": "potassium voltage-gated channel subfamily A member 5",
+        "synonyms": [
+         "Kv1.5",
+         "HK2",
+         "HPCN1",
+         "ATFB7",
+         "HCK1",
+         "KV1.5",
+         "PCN1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177272",
+        "symbol": "KCNA3",
+        "name": "potassium voltage-gated channel subfamily A member 3",
+        "synonyms": [
+         "Kv1.3",
+         "MK3",
+         "HLK3",
+         "HPCN3",
+         "RP11-284N8.3",
+         "HGK5",
+         "HUKIII",
+         "KV1.3",
+         "PCN3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000151079",
+        "symbol": "KCNA6",
+        "name": "potassium voltage-gated channel subfamily A member 6",
+        "synonyms": [
+         "Kv1.6",
+         "HBK2",
+         "PPP1R96",
+         "KV1.6"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000129159",
+        "symbol": "KCNC1",
+        "name": "potassium voltage-gated channel subfamily C member 1",
+        "synonyms": [
+         "Kv3.1",
+         "EPM7",
+         "KV3.1",
+         "KV4",
+         "NGK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184408",
+        "symbol": "KCND2",
+        "name": "potassium voltage-gated channel subfamily D member 2",
+        "synonyms": [
+         "Kv4.2",
+         "RK5",
+         "KIAA1044",
+         "KV4.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182674",
+        "symbol": "KCNB2",
+        "name": "potassium voltage-gated channel subfamily B member 2",
+        "synonyms": [
+         "Kv2.2",
+         "KV2.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000116396",
+        "symbol": "KCNC4",
+        "name": "potassium voltage-gated channel subfamily C member 4",
+        "synonyms": [
+         "Kv3.4",
+         "HKSHIIIC",
+         "C1orf30",
+         "KSHIIIC",
+         "KV3.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000131398",
+        "symbol": "KCNC3",
+        "name": "potassium voltage-gated channel subfamily C member 3",
+        "synonyms": [
+         "Kv3.3",
+         "SCA13",
+         "KSHIIID",
+         "KV3.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000158445",
+        "symbol": "KCNB1",
+        "name": "potassium voltage-gated channel subfamily B member 1",
+        "synonyms": [
+         "Kv2.1",
+         "DRK1",
+         "h-DRK1",
+         "DEE26"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143105",
+        "symbol": "KCNA10",
+        "name": "potassium voltage-gated channel subfamily A member 10",
+        "synonyms": [
+         "Kv1.8",
+         "Kcn1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000164794",
+        "symbol": "KCNV1",
+        "name": "potassium voltage-gated channel modifier subfamily V member 1",
+        "synonyms": [
+         "Kv8.1",
+         "HNKA",
+         "KCNB3",
+         "KV2.3",
+         "KV8.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000140015",
+        "symbol": "KCNH5",
+        "name": "potassium voltage-gated channel subfamily H member 5",
+        "synonyms": [
+         "Kv10.2",
+         "H-EAG2",
+         "eag2",
+         "hEAG2",
+         "EAG2",
+         "DEE112"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171126",
+        "symbol": "KCNG3",
+        "name": "potassium voltage-gated channel modifier subfamily G member 3",
+        "synonyms": [
+         "Kv6.3",
+         "KV10.1",
+         "KV6.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168418",
+        "symbol": "KCNG4",
+        "name": "potassium voltage-gated channel modifier subfamily G member 4",
+        "synonyms": [
+         "Kv6.4",
+         "KCNG3",
+         "KV6.3",
+         "KV6.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168263",
+        "symbol": "KCNV2",
+        "name": "potassium voltage-gated channel modifier subfamily V member 2",
+        "synonyms": [
+         "Kv8.2",
+         "CDSRR",
+         "KV11.1",
+         "RCD3B"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000124134",
+        "symbol": "KCNS1",
+        "name": "potassium voltage-gated channel modifier subfamily S member 1",
+        "synonyms": [
+         "Kv9.1",
+         "hKv9.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000183960",
+        "symbol": "KCNH8",
+        "name": "potassium voltage-gated channel subfamily H member 8",
+        "synonyms": [
+         "Kv12.1",
+         "elk3",
+         "hElk-1",
+         "ELK channel 3",
+         "ELK3",
+         "ELK",
+         "ELK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166006",
+        "symbol": "KCNC2",
+        "name": "potassium voltage-gated channel subfamily C member 2",
+        "synonyms": [
+         "Kv3.2",
+         "DEE103",
+         "KV3.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170745",
+        "symbol": "KCNS3",
+        "name": "potassium voltage-gated channel modifier subfamily S member 3",
+        "synonyms": [
+         "Kv9.3",
+         "KV9.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000173826",
+        "symbol": "KCNH6",
+        "name": "potassium voltage-gated channel subfamily H member 6",
+        "synonyms": [
+         "Kv11.2",
+         "erg2",
+         "HERG2",
+         "ERG-2",
+         "Eag-related protein 2",
+         "Ether-a-go-go-related protein 2",
+         "hERG-2",
+         "hERG2",
+         "ERG2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000162975",
+        "symbol": "KCNF1",
+        "name": "potassium voltage-gated channel modifier subfamily F member 1",
+        "synonyms": [
+         "Kv5.1",
+         "kH1",
+         "IK8",
+         "KCNF",
+         "KV5.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184611",
+        "symbol": "KCNH7",
+        "name": "potassium voltage-gated channel subfamily H member 7",
+        "synonyms": [
+         "Kv11.3",
+         "HERG3",
+         "erg3",
+         "ERG-3",
+         "Eag-related protein 3",
+         "Ether-a-go-go-related protein 3",
+         "hERG-3",
+         "ERG3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000102057",
+        "symbol": "KCND1",
+        "name": "potassium voltage-gated channel subfamily D member 1",
+        "synonyms": [
+         "Kv4.1",
+         "KV4.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000026559",
+        "symbol": "KCNG1",
+        "name": "potassium voltage-gated channel modifier subfamily G member 1",
+        "synonyms": [
+         "Kv6.1",
+         "kH2",
+         "K13",
+         "KCNG",
+         "KV6.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178342",
+        "symbol": "KCNG2",
+        "name": "potassium voltage-gated channel modifier subfamily G member 2",
+        "synonyms": [
+         "Kv6.2",
+         "KCNF2",
+         "KV6.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000135519",
+        "symbol": "KCNH3",
+        "name": "potassium voltage-gated channel subfamily H member 3",
+        "synonyms": [
+         "Kv12.2",
+         "BEC1",
+         "elk2",
+         "ELK channel 2",
+         "ELK2",
+         "KIAA1282"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000156486",
+        "symbol": "KCNS2",
+        "name": "potassium voltage-gated channel modifier subfamily S member 2",
+        "synonyms": [
+         "Kv9.2",
+         "KIAA1144",
+         "KV9.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000089558",
+        "symbol": "KCNH4",
+        "name": "potassium voltage-gated channel subfamily H member 4",
+        "synonyms": [
+         "Kv12.3",
+         "elk1",
+         "BEC2",
+         "ELK channel 1",
+         "ELK1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_PlY3AbxlvD68Lykx7DrIaUlFyOW",
+    "chemblId": "CHEMBL284348",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL284348",
+    "name": "DALFAMPRIDINE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for gait disturbance and multiple sclerosis symptom measurement and 29 investigational indications.",
+    "synonyms": [
+     "4-aminopyridine",
+     "4-ap",
+     "Dalfampridine",
+     "EL-970",
+     "Fampridina",
+     "Fampridine",
+     "Fampridine (4-aminopyridine)",
+     "NSC-15041",
+     "biib041",
+     "d-er",
+     "dalfampridine er",
+     "dalfampridine extended release",
+     "dalfampridine-er",
+     "fampridine-pr",
+     "fampridine-sr",
+     "pr-fam",
+     "prolonged-release fampridine"
+    ],
+    "tradeNames": [
+     "Ampyra",
+     "Ampyra extended release",
+     "Fampridine accord",
+     "Fampyra"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "NUKYPUAOHBNCPY-UHFFFAOYSA-N",
+    "canonicalSmiles": "Nc1ccncc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "BLOCKER",
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000053918",
+        "symbol": "KCNQ1",
+        "name": "potassium voltage-gated channel subfamily Q member 1",
+        "synonyms": [
+         "Kv7.1",
+         "KCNA8",
+         "KVLQT1",
+         "JLNS1",
+         "LQT1",
+         "LQT",
+         "KCNA9",
+         "ATFB1",
+         "ATFB3",
+         "Kv1.9",
+         "RWS",
+         "SQT2",
+         "WRS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171385",
+        "symbol": "KCND3",
+        "name": "potassium voltage-gated channel subfamily D member 3",
+        "synonyms": [
+         "Kv4.3",
+         "KSHIVB",
+         "SCA22",
+         "SCA19",
+         "BRGDA9",
+         "KCND3L",
+         "KCND3S",
+         "KV4.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000055118",
+        "symbol": "KCNH2",
+        "name": "potassium voltage-gated channel subfamily H member 2",
+        "synonyms": [
+         "Kv11.1",
+         "HERG",
+         "erg1",
+         "LQT2",
+         "ERG-1",
+         "Eag-related protein 1",
+         "Ether-a-go-go-related protein 1",
+         "H-ERG",
+         "hERG-1",
+         "hERG1",
+         "ERG",
+         "ERG1",
+         "HERG1",
+         "SQT1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177301",
+        "symbol": "KCNA2",
+        "name": "potassium voltage-gated channel subfamily A member 2",
+        "synonyms": [
+         "Kv1.2",
+         "HK4",
+         "DEE32",
+         "EIEE32",
+         "HBK5",
+         "HUKIV",
+         "KV1.2",
+         "MK2",
+         "NGK1",
+         "RBK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000111262",
+        "symbol": "KCNA1",
+        "name": "potassium voltage-gated channel subfamily A member 1",
+        "synonyms": [
+         "Kv1.1",
+         "RBK1",
+         "HUK1",
+         "MBK1",
+         "AEMK",
+         "EA1",
+         "HBK1",
+         "KV1.1",
+         "MK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000075043",
+        "symbol": "KCNQ2",
+        "name": "potassium voltage-gated channel subfamily Q member 2",
+        "synonyms": [
+         "Kv7.2",
+         "ENB1",
+         "BFNC",
+         "KCNA11",
+         "HNSPC",
+         "EBN",
+         "EBN1",
+         "DEE7",
+         "KV7.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184156",
+        "symbol": "KCNQ3",
+        "name": "potassium voltage-gated channel subfamily Q member 3",
+        "synonyms": [
+         "Kv7.3",
+         "EBN2",
+         "BFNC2",
+         "KV7.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000104848",
+        "symbol": "KCNA7",
+        "name": "potassium voltage-gated channel subfamily A member 7",
+        "synonyms": [
+         "Kv1.7",
+         "HAK6",
+         "KV1.7"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000185760",
+        "symbol": "KCNQ5",
+        "name": "potassium voltage-gated channel subfamily Q member 5",
+        "synonyms": [
+         "Kv7.5",
+         "MRD46"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000117013",
+        "symbol": "KCNQ4",
+        "name": "potassium voltage-gated channel subfamily Q member 4",
+        "synonyms": [
+         "Kv7.4",
+         "DFNA2",
+         "DFNA2A",
+         "KV7.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143473",
+        "symbol": "KCNH1",
+        "name": "potassium voltage-gated channel subfamily H member 1",
+        "synonyms": [
+         "Kv10.1",
+         "eag",
+         "h-eag",
+         "eag1",
+         "hEAG",
+         "K(V)10.1",
+         "EAG channel 1",
+         "hEAG1",
+         "EAG",
+         "EAG1",
+         "TMBTS",
+         "ZLS1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182255",
+        "symbol": "KCNA4",
+        "name": "potassium voltage-gated channel subfamily A member 4",
+        "synonyms": [
+         "Kv1.4",
+         "HK1",
+         "HPCN2",
+         "PCN2",
+         "KCNA4L",
+         "HBK4",
+         "HUKII",
+         "KCNA8",
+         "KV1.4",
+         "MCIDDS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000130037",
+        "symbol": "KCNA5",
+        "name": "potassium voltage-gated channel subfamily A member 5",
+        "synonyms": [
+         "Kv1.5",
+         "HK2",
+         "HPCN1",
+         "ATFB7",
+         "HCK1",
+         "KV1.5",
+         "PCN1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177272",
+        "symbol": "KCNA3",
+        "name": "potassium voltage-gated channel subfamily A member 3",
+        "synonyms": [
+         "Kv1.3",
+         "MK3",
+         "HLK3",
+         "HPCN3",
+         "RP11-284N8.3",
+         "HGK5",
+         "HUKIII",
+         "KV1.3",
+         "PCN3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000151079",
+        "symbol": "KCNA6",
+        "name": "potassium voltage-gated channel subfamily A member 6",
+        "synonyms": [
+         "Kv1.6",
+         "HBK2",
+         "PPP1R96",
+         "KV1.6"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000129159",
+        "symbol": "KCNC1",
+        "name": "potassium voltage-gated channel subfamily C member 1",
+        "synonyms": [
+         "Kv3.1",
+         "EPM7",
+         "KV3.1",
+         "KV4",
+         "NGK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184408",
+        "symbol": "KCND2",
+        "name": "potassium voltage-gated channel subfamily D member 2",
+        "synonyms": [
+         "Kv4.2",
+         "RK5",
+         "KIAA1044",
+         "KV4.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182674",
+        "symbol": "KCNB2",
+        "name": "potassium voltage-gated channel subfamily B member 2",
+        "synonyms": [
+         "Kv2.2",
+         "KV2.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000116396",
+        "symbol": "KCNC4",
+        "name": "potassium voltage-gated channel subfamily C member 4",
+        "synonyms": [
+         "Kv3.4",
+         "HKSHIIIC",
+         "C1orf30",
+         "KSHIIIC",
+         "KV3.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000131398",
+        "symbol": "KCNC3",
+        "name": "potassium voltage-gated channel subfamily C member 3",
+        "synonyms": [
+         "Kv3.3",
+         "SCA13",
+         "KSHIIID",
+         "KV3.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000158445",
+        "symbol": "KCNB1",
+        "name": "potassium voltage-gated channel subfamily B member 1",
+        "synonyms": [
+         "Kv2.1",
+         "DRK1",
+         "h-DRK1",
+         "DEE26"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143105",
+        "symbol": "KCNA10",
+        "name": "potassium voltage-gated channel subfamily A member 10",
+        "synonyms": [
+         "Kv1.8",
+         "Kcn1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000164794",
+        "symbol": "KCNV1",
+        "name": "potassium voltage-gated channel modifier subfamily V member 1",
+        "synonyms": [
+         "Kv8.1",
+         "HNKA",
+         "KCNB3",
+         "KV2.3",
+         "KV8.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000140015",
+        "symbol": "KCNH5",
+        "name": "potassium voltage-gated channel subfamily H member 5",
+        "synonyms": [
+         "Kv10.2",
+         "H-EAG2",
+         "eag2",
+         "hEAG2",
+         "EAG2",
+         "DEE112"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171126",
+        "symbol": "KCNG3",
+        "name": "potassium voltage-gated channel modifier subfamily G member 3",
+        "synonyms": [
+         "Kv6.3",
+         "KV10.1",
+         "KV6.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168418",
+        "symbol": "KCNG4",
+        "name": "potassium voltage-gated channel modifier subfamily G member 4",
+        "synonyms": [
+         "Kv6.4",
+         "KCNG3",
+         "KV6.3",
+         "KV6.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168263",
+        "symbol": "KCNV2",
+        "name": "potassium voltage-gated channel modifier subfamily V member 2",
+        "synonyms": [
+         "Kv8.2",
+         "CDSRR",
+         "KV11.1",
+         "RCD3B"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000124134",
+        "symbol": "KCNS1",
+        "name": "potassium voltage-gated channel modifier subfamily S member 1",
+        "synonyms": [
+         "Kv9.1",
+         "hKv9.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000183960",
+        "symbol": "KCNH8",
+        "name": "potassium voltage-gated channel subfamily H member 8",
+        "synonyms": [
+         "Kv12.1",
+         "elk3",
+         "hElk-1",
+         "ELK channel 3",
+         "ELK3",
+         "ELK",
+         "ELK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166006",
+        "symbol": "KCNC2",
+        "name": "potassium voltage-gated channel subfamily C member 2",
+        "synonyms": [
+         "Kv3.2",
+         "DEE103",
+         "KV3.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170745",
+        "symbol": "KCNS3",
+        "name": "potassium voltage-gated channel modifier subfamily S member 3",
+        "synonyms": [
+         "Kv9.3",
+         "KV9.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000173826",
+        "symbol": "KCNH6",
+        "name": "potassium voltage-gated channel subfamily H member 6",
+        "synonyms": [
+         "Kv11.2",
+         "erg2",
+         "HERG2",
+         "ERG-2",
+         "Eag-related protein 2",
+         "Ether-a-go-go-related protein 2",
+         "hERG-2",
+         "hERG2",
+         "ERG2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000162975",
+        "symbol": "KCNF1",
+        "name": "potassium voltage-gated channel modifier subfamily F member 1",
+        "synonyms": [
+         "Kv5.1",
+         "kH1",
+         "IK8",
+         "KCNF",
+         "KV5.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184611",
+        "symbol": "KCNH7",
+        "name": "potassium voltage-gated channel subfamily H member 7",
+        "synonyms": [
+         "Kv11.3",
+         "HERG3",
+         "erg3",
+         "ERG-3",
+         "Eag-related protein 3",
+         "Ether-a-go-go-related protein 3",
+         "hERG-3",
+         "ERG3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000102057",
+        "symbol": "KCND1",
+        "name": "potassium voltage-gated channel subfamily D member 1",
+        "synonyms": [
+         "Kv4.1",
+         "KV4.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000026559",
+        "symbol": "KCNG1",
+        "name": "potassium voltage-gated channel modifier subfamily G member 1",
+        "synonyms": [
+         "Kv6.1",
+         "kH2",
+         "K13",
+         "KCNG",
+         "KV6.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178342",
+        "symbol": "KCNG2",
+        "name": "potassium voltage-gated channel modifier subfamily G member 2",
+        "synonyms": [
+         "Kv6.2",
+         "KCNF2",
+         "KV6.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000135519",
+        "symbol": "KCNH3",
+        "name": "potassium voltage-gated channel subfamily H member 3",
+        "synonyms": [
+         "Kv12.2",
+         "BEC1",
+         "elk2",
+         "ELK channel 2",
+         "ELK2",
+         "KIAA1282"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000156486",
+        "symbol": "KCNS2",
+        "name": "potassium voltage-gated channel modifier subfamily S member 2",
+        "synonyms": [
+         "Kv9.2",
+         "KIAA1144",
+         "KV9.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000089558",
+        "symbol": "KCNH4",
+        "name": "potassium voltage-gated channel subfamily H member 4",
+        "synonyms": [
+         "Kv12.3",
+         "elk1",
+         "BEC2",
+         "ELK channel 1",
+         "ELK1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_4d90A5565XanDlWRZ4ANm6w9wvK",
+    "chemblId": "CHEMBL2107762",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107762",
+    "name": "NERISPIRDINE",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "HP-184",
+     "HP184",
+     "Nerispirdina",
+     "Nerispirdine",
+     "Nerispirdine hydrochloride"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "BTDHTARYCBHHPJ-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCCN(c1ccncc1F)n1cc(C)c2ccccc21",
+    "mechanismsOfAction": [
+     {
+      "actionType": "BLOCKER",
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000053918",
+        "symbol": "KCNQ1",
+        "name": "potassium voltage-gated channel subfamily Q member 1",
+        "synonyms": [
+         "Kv7.1",
+         "KCNA8",
+         "KVLQT1",
+         "JLNS1",
+         "LQT1",
+         "LQT",
+         "KCNA9",
+         "ATFB1",
+         "ATFB3",
+         "Kv1.9",
+         "RWS",
+         "SQT2",
+         "WRS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171385",
+        "symbol": "KCND3",
+        "name": "potassium voltage-gated channel subfamily D member 3",
+        "synonyms": [
+         "Kv4.3",
+         "KSHIVB",
+         "SCA22",
+         "SCA19",
+         "BRGDA9",
+         "KCND3L",
+         "KCND3S",
+         "KV4.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000055118",
+        "symbol": "KCNH2",
+        "name": "potassium voltage-gated channel subfamily H member 2",
+        "synonyms": [
+         "Kv11.1",
+         "HERG",
+         "erg1",
+         "LQT2",
+         "ERG-1",
+         "Eag-related protein 1",
+         "Ether-a-go-go-related protein 1",
+         "H-ERG",
+         "hERG-1",
+         "hERG1",
+         "ERG",
+         "ERG1",
+         "HERG1",
+         "SQT1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177301",
+        "symbol": "KCNA2",
+        "name": "potassium voltage-gated channel subfamily A member 2",
+        "synonyms": [
+         "Kv1.2",
+         "HK4",
+         "DEE32",
+         "EIEE32",
+         "HBK5",
+         "HUKIV",
+         "KV1.2",
+         "MK2",
+         "NGK1",
+         "RBK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000111262",
+        "symbol": "KCNA1",
+        "name": "potassium voltage-gated channel subfamily A member 1",
+        "synonyms": [
+         "Kv1.1",
+         "RBK1",
+         "HUK1",
+         "MBK1",
+         "AEMK",
+         "EA1",
+         "HBK1",
+         "KV1.1",
+         "MK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000075043",
+        "symbol": "KCNQ2",
+        "name": "potassium voltage-gated channel subfamily Q member 2",
+        "synonyms": [
+         "Kv7.2",
+         "ENB1",
+         "BFNC",
+         "KCNA11",
+         "HNSPC",
+         "EBN",
+         "EBN1",
+         "DEE7",
+         "KV7.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184156",
+        "symbol": "KCNQ3",
+        "name": "potassium voltage-gated channel subfamily Q member 3",
+        "synonyms": [
+         "Kv7.3",
+         "EBN2",
+         "BFNC2",
+         "KV7.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000104848",
+        "symbol": "KCNA7",
+        "name": "potassium voltage-gated channel subfamily A member 7",
+        "synonyms": [
+         "Kv1.7",
+         "HAK6",
+         "KV1.7"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000185760",
+        "symbol": "KCNQ5",
+        "name": "potassium voltage-gated channel subfamily Q member 5",
+        "synonyms": [
+         "Kv7.5",
+         "MRD46"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000117013",
+        "symbol": "KCNQ4",
+        "name": "potassium voltage-gated channel subfamily Q member 4",
+        "synonyms": [
+         "Kv7.4",
+         "DFNA2",
+         "DFNA2A",
+         "KV7.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143473",
+        "symbol": "KCNH1",
+        "name": "potassium voltage-gated channel subfamily H member 1",
+        "synonyms": [
+         "Kv10.1",
+         "eag",
+         "h-eag",
+         "eag1",
+         "hEAG",
+         "K(V)10.1",
+         "EAG channel 1",
+         "hEAG1",
+         "EAG",
+         "EAG1",
+         "TMBTS",
+         "ZLS1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182255",
+        "symbol": "KCNA4",
+        "name": "potassium voltage-gated channel subfamily A member 4",
+        "synonyms": [
+         "Kv1.4",
+         "HK1",
+         "HPCN2",
+         "PCN2",
+         "KCNA4L",
+         "HBK4",
+         "HUKII",
+         "KCNA8",
+         "KV1.4",
+         "MCIDDS"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000130037",
+        "symbol": "KCNA5",
+        "name": "potassium voltage-gated channel subfamily A member 5",
+        "synonyms": [
+         "Kv1.5",
+         "HK2",
+         "HPCN1",
+         "ATFB7",
+         "HCK1",
+         "KV1.5",
+         "PCN1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000177272",
+        "symbol": "KCNA3",
+        "name": "potassium voltage-gated channel subfamily A member 3",
+        "synonyms": [
+         "Kv1.3",
+         "MK3",
+         "HLK3",
+         "HPCN3",
+         "RP11-284N8.3",
+         "HGK5",
+         "HUKIII",
+         "KV1.3",
+         "PCN3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000151079",
+        "symbol": "KCNA6",
+        "name": "potassium voltage-gated channel subfamily A member 6",
+        "synonyms": [
+         "Kv1.6",
+         "HBK2",
+         "PPP1R96",
+         "KV1.6"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000129159",
+        "symbol": "KCNC1",
+        "name": "potassium voltage-gated channel subfamily C member 1",
+        "synonyms": [
+         "Kv3.1",
+         "EPM7",
+         "KV3.1",
+         "KV4",
+         "NGK2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184408",
+        "symbol": "KCND2",
+        "name": "potassium voltage-gated channel subfamily D member 2",
+        "synonyms": [
+         "Kv4.2",
+         "RK5",
+         "KIAA1044",
+         "KV4.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000182674",
+        "symbol": "KCNB2",
+        "name": "potassium voltage-gated channel subfamily B member 2",
+        "synonyms": [
+         "Kv2.2",
+         "KV2.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000116396",
+        "symbol": "KCNC4",
+        "name": "potassium voltage-gated channel subfamily C member 4",
+        "synonyms": [
+         "Kv3.4",
+         "HKSHIIIC",
+         "C1orf30",
+         "KSHIIIC",
+         "KV3.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000131398",
+        "symbol": "KCNC3",
+        "name": "potassium voltage-gated channel subfamily C member 3",
+        "synonyms": [
+         "Kv3.3",
+         "SCA13",
+         "KSHIIID",
+         "KV3.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000158445",
+        "symbol": "KCNB1",
+        "name": "potassium voltage-gated channel subfamily B member 1",
+        "synonyms": [
+         "Kv2.1",
+         "DRK1",
+         "h-DRK1",
+         "DEE26"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000143105",
+        "symbol": "KCNA10",
+        "name": "potassium voltage-gated channel subfamily A member 10",
+        "synonyms": [
+         "Kv1.8",
+         "Kcn1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000164794",
+        "symbol": "KCNV1",
+        "name": "potassium voltage-gated channel modifier subfamily V member 1",
+        "synonyms": [
+         "Kv8.1",
+         "HNKA",
+         "KCNB3",
+         "KV2.3",
+         "KV8.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000140015",
+        "symbol": "KCNH5",
+        "name": "potassium voltage-gated channel subfamily H member 5",
+        "synonyms": [
+         "Kv10.2",
+         "H-EAG2",
+         "eag2",
+         "hEAG2",
+         "EAG2",
+         "DEE112"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171126",
+        "symbol": "KCNG3",
+        "name": "potassium voltage-gated channel modifier subfamily G member 3",
+        "synonyms": [
+         "Kv6.3",
+         "KV10.1",
+         "KV6.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168418",
+        "symbol": "KCNG4",
+        "name": "potassium voltage-gated channel modifier subfamily G member 4",
+        "synonyms": [
+         "Kv6.4",
+         "KCNG3",
+         "KV6.3",
+         "KV6.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168263",
+        "symbol": "KCNV2",
+        "name": "potassium voltage-gated channel modifier subfamily V member 2",
+        "synonyms": [
+         "Kv8.2",
+         "CDSRR",
+         "KV11.1",
+         "RCD3B"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000124134",
+        "symbol": "KCNS1",
+        "name": "potassium voltage-gated channel modifier subfamily S member 1",
+        "synonyms": [
+         "Kv9.1",
+         "hKv9.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000183960",
+        "symbol": "KCNH8",
+        "name": "potassium voltage-gated channel subfamily H member 8",
+        "synonyms": [
+         "Kv12.1",
+         "elk3",
+         "hElk-1",
+         "ELK channel 3",
+         "ELK3",
+         "ELK",
+         "ELK1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166006",
+        "symbol": "KCNC2",
+        "name": "potassium voltage-gated channel subfamily C member 2",
+        "synonyms": [
+         "Kv3.2",
+         "DEE103",
+         "KV3.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170745",
+        "symbol": "KCNS3",
+        "name": "potassium voltage-gated channel modifier subfamily S member 3",
+        "synonyms": [
+         "Kv9.3",
+         "KV9.3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000173826",
+        "symbol": "KCNH6",
+        "name": "potassium voltage-gated channel subfamily H member 6",
+        "synonyms": [
+         "Kv11.2",
+         "erg2",
+         "HERG2",
+         "ERG-2",
+         "Eag-related protein 2",
+         "Ether-a-go-go-related protein 2",
+         "hERG-2",
+         "hERG2",
+         "ERG2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000162975",
+        "symbol": "KCNF1",
+        "name": "potassium voltage-gated channel modifier subfamily F member 1",
+        "synonyms": [
+         "Kv5.1",
+         "kH1",
+         "IK8",
+         "KCNF",
+         "KV5.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184611",
+        "symbol": "KCNH7",
+        "name": "potassium voltage-gated channel subfamily H member 7",
+        "synonyms": [
+         "Kv11.3",
+         "HERG3",
+         "erg3",
+         "ERG-3",
+         "Eag-related protein 3",
+         "Ether-a-go-go-related protein 3",
+         "hERG-3",
+         "ERG3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000102057",
+        "symbol": "KCND1",
+        "name": "potassium voltage-gated channel subfamily D member 1",
+        "synonyms": [
+         "Kv4.1",
+         "KV4.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000026559",
+        "symbol": "KCNG1",
+        "name": "potassium voltage-gated channel modifier subfamily G member 1",
+        "synonyms": [
+         "Kv6.1",
+         "kH2",
+         "K13",
+         "KCNG",
+         "KV6.1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000178342",
+        "symbol": "KCNG2",
+        "name": "potassium voltage-gated channel modifier subfamily G member 2",
+        "synonyms": [
+         "Kv6.2",
+         "KCNF2",
+         "KV6.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000135519",
+        "symbol": "KCNH3",
+        "name": "potassium voltage-gated channel subfamily H member 3",
+        "synonyms": [
+         "Kv12.2",
+         "BEC1",
+         "elk2",
+         "ELK channel 2",
+         "ELK2",
+         "KIAA1282"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000156486",
+        "symbol": "KCNS2",
+        "name": "potassium voltage-gated channel modifier subfamily S member 2",
+        "synonyms": [
+         "Kv9.2",
+         "KIAA1144",
+         "KV9.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000089558",
+        "symbol": "KCNH4",
+        "name": "potassium voltage-gated channel subfamily H member 4",
+        "synonyms": [
+         "Kv12.3",
+         "elk1",
+         "BEC2",
+         "ELK channel 1",
+         "ELK1"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "BLOCKER",
+      "mechanismOfAction": "Sodium channel alpha subunit blocker",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000144285",
+        "symbol": "SCN1A",
+        "name": "sodium voltage-gated channel alpha subunit 1",
+        "synonyms": [
+         "Nav1.1",
+         "GEFSP2",
+         "HBSCI",
+         "NAC1",
+         "SMEI",
+         "SCN1",
+         "FEB3",
+         "DEE6",
+         "DEE6A",
+         "DEE6B",
+         "DRVT",
+         "EIEE6",
+         "FEB3A",
+         "FHM3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000183873",
+        "symbol": "SCN5A",
+        "name": "sodium voltage-gated channel alpha subunit 5",
+        "synonyms": [
+         "Nav1.5",
+         "LQT3",
+         "HB1",
+         "HBBD",
+         "PFHB1",
+         "IVF",
+         "HB2",
+         "HH1",
+         "SSS1",
+         "CDCD2",
+         "CMPD2",
+         "ICCD",
+         "CMD1E",
+         "VF1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000007314",
+        "symbol": "SCN4A",
+        "name": "sodium voltage-gated channel alpha subunit 4",
+        "synonyms": [
+         "Nav1.4",
+         "HYPP",
+         "SkM1",
+         "HYKPP",
+         "CMS16",
+         "CMYO22A",
+         "CMYP22A",
+         "HOKPP2",
+         "NAC1A",
+         "Na(V)1.4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000136546",
+        "symbol": "SCN7A",
+        "name": "sodium voltage-gated channel alpha subunit 7",
+        "synonyms": [
+         "Nav2.1",
+         "Nav2.2",
+         "NaG",
+         "SCN6A"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000136531",
+        "symbol": "SCN2A",
+        "name": "sodium voltage-gated channel alpha subunit 2",
+        "synonyms": [
+         "Nav1.2",
+         "HBSCII",
+         "HBSCI",
+         "SCN2A1",
+         "SCN2A2",
+         "HBA",
+         "NAC2",
+         "BFIC3",
+         "BFIS3",
+         "BFNIS",
+         "DEE11",
+         "EA9",
+         "EIEE11",
+         "Na(v)1.2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000169432",
+        "symbol": "SCN9A",
+        "name": "sodium voltage-gated channel alpha subunit 9",
+        "synonyms": [
+         "Nav1.7",
+         "PN1",
+         "NE-NA",
+         "NENA",
+         "ETHA",
+         "hNE-Na",
+         "FEB3B",
+         "GEFSP7",
+         "HSAN2D",
+         "SFNP"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000153253",
+        "symbol": "SCN3A",
+        "name": "sodium voltage-gated channel alpha subunit 3",
+        "synonyms": [
+         "Nav1.3",
+         "KIAA1356",
+         "NAC3",
+         "DEE62",
+         "EIEE62",
+         "FFEVF4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000168356",
+        "symbol": "SCN11A",
+        "name": "sodium voltage-gated channel alpha subunit 11",
+        "synonyms": [
+         "Nav1.9",
+         "NaN",
+         "SNS-2",
+         "SCN12A",
+         "PN5",
+         "SNS2",
+         "FEPS3",
+         "HSAN7",
+         "NAV1.9"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000196876",
+        "symbol": "SCN8A",
+        "name": "sodium voltage-gated channel alpha subunit 8",
+        "synonyms": [
+         "Nav1.6",
+         "NaCh6",
+         "PN4",
+         "CerIII",
+         "CIAT",
+         "MED",
+         "BFIS5",
+         "CERIII",
+         "DEE13",
+         "EIEE13",
+         "MYOCL2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000185313",
+        "symbol": "SCN10A",
+        "name": "sodium voltage-gated channel alpha subunit 10",
+        "synonyms": [
+         "Nav1.8",
+         "hPN3",
+         "SNS",
+         "PN3",
+         "FEPS2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

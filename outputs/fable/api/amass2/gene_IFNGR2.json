@@ -1,0 +1,383 @@
+{
+ "core": "genecore",
+ "query": "IFNGR2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_WssgivgJR9KWg6dLjCVhlv28vDN",
+    "ensemblGeneId": "ENSG00000159128",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5440",
+    "symbol": "IFNGR2",
+    "name": "interferon gamma receptor 2",
+    "synonyms": [
+     "AF-1",
+     "IFNGT1",
+     "IFN-gamma receptor 2",
+     "IFN-gamma-R2",
+     "IFN-gamma-R-beta",
+     "IFGR2",
+     "IMD28"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene (IFNGR2) encodes the non-ligand-binding beta chain of the gamma interferon receptor. Human interferon-gamma receptor is a heterodimer of IFNGR1 and IFNGR2. Defects in IFNGR2 are a cause of mendelian susceptibility to mycobacterial disease (MSMD), also known as familial disseminated atypical mycobacterial infection. MSMD is a genetically heterogeneous disease with autosomal recessive, autosomal dominant or X-linked inheritance. [provided by RefSeq, Jul 2008]",
+    "location": "21q22.11",
+    "chromosome": "21",
+    "strand": "+",
+    "entrezGeneId": "3460",
+    "hgncId": "HGNC:5440",
+    "uniprotIds": [
+     "P38484"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "555",
+      "name": "Fibronectin type III domain containing"
+     },
+     {
+      "id": "599",
+      "name": "Interferon receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000290219.11",
+     "NM_005534.4"
+    ],
+    "omimId": [
+     "147569"
+    ],
+    "orphanet": "122580",
+    "iuphar": "HGNC:5440",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 161,
+      "expected": 171.6,
+      "oe": 0.9382,
+      "oeLower": 0.8255,
+      "oeUpper": 1.0693,
+      "constraintZ": 0.4828
+     },
+     "missense": {
+      "observed": 362,
+      "expected": 415.74,
+      "oe": 0.8707,
+      "oeLower": 0.7992,
+      "oeUpper": 0.9499,
+      "constraintZ": 1.124
+     },
+     "lossOfFunction": {
+      "observed": 15,
+      "expected": 41.055,
+      "oe": 0.3654,
+      "oeLower": 0.2445,
+      "oeUpper": 0.5626,
+      "loeuf": 0.5626,
+      "pli": 0.8067,
+      "loeufDecile": 2,
+      "loeufRank": 4110
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1017,
+     "medianGeneEffect": 0.1031,
+     "minGeneEffect": -0.3272,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_StGfediKfzuqy8cfPPhAB60r117",
+    "ensemblGeneId": "ENSG00000027697",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5439",
+    "symbol": "IFNGR1",
+    "name": "interferon gamma receptor 1",
+    "synonyms": [
+     "CD119",
+     "IFNGR",
+     "IFN-gamma receptor 1",
+     "IFN-gamma-R1",
+     "IFN-gamma-R-alpha",
+     "IMD27A",
+     "IMD27B"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene (IFNGR1) encodes the ligand-binding chain (alpha) of the gamma interferon receptor. Human interferon-gamma receptor is a heterodimer of IFNGR1 and IFNGR2. A genetic variation in IFNGR1 is associated with susceptibility to Helicobacter pylori infection. In addition, defects in IFNGR1 are a cause of mendelian susceptibility to mycobacterial disease, also known as familial disseminated atypical mycobacterial infection. [provided by RefSeq, Jul 2008]",
+    "location": "6q23.3",
+    "chromosome": "6",
+    "strand": "-",
+    "entrezGeneId": "3459",
+    "hgncId": "HGNC:5439",
+    "uniprotIds": [
+     "P15260"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "599",
+      "name": "Interferon receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000367739.9",
+     "NM_000416.3"
+    ],
+    "omimId": [
+     "107470"
+    ],
+    "orphanet": "122576",
+    "iuphar": "HGNC:5439",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "Med-Quality Pocket"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 199,
+      "expected": 209.51,
+      "oe": 0.9499,
+      "oeLower": 0.8464,
+      "oeUpper": 1.0683,
+      "constraintZ": 0.4331
+     },
+     "missense": {
+      "observed": 533,
+      "expected": 583.43,
+      "oe": 0.9136,
+      "oeLower": 0.8511,
+      "oeUpper": 0.9814,
+      "constraintZ": 0.8905
+     },
+     "lossOfFunction": {
+      "observed": 23,
+      "expected": 35.357,
+      "oe": 0.6505,
+      "oeLower": 0.4681,
+      "oeUpper": 0.9216,
+      "loeuf": 0.9216,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 9289
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 2,
+     "meanGeneEffect": 0.0948,
+     "medianGeneEffect": 0.099,
+     "minGeneEffect": -1.4692,
+     "topDependencies": [
+      {
+       "cellLineName": "COLO 205",
+       "depmapId": "ACH-001039",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.4692,
+       "expression": null
+      },
+      {
+       "cellLineName": "SNU-C1",
+       "depmapId": "ACH-000722",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.8376,
+       "expression": 6.3829
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_21e6RRDhvnuCyM6Gt6LziE43Rsp",
+    "ensemblGeneId": "ENSG00000243646",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5965",
+    "symbol": "IL10RB",
+    "name": "interleukin 10 receptor subunit beta",
+    "synonyms": [
+     "CRF2-4",
+     "CDW210B",
+     "IL-10R2",
+     "CRFB4",
+     "D21S58",
+     "D21S66",
+     "IL-10 receptor subunit beta",
+     "IL-10R subunit beta",
+     "IL-10RB",
+     "IL-10R subunit 2",
+     "CDw210b",
+     "IBD25"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene belongs to the cytokine receptor family. It is an accessory chain essential for the active interleukin 10 receptor complex. Coexpression of this and IL10RA proteins has been shown to be required for IL10-induced signal transduction. This gene and three other interferon receptor genes, IFAR2, IFNAR1, and IFNGR2, form a class II cytokine receptor gene cluster located in a small region on chromosome 21. [provided by RefSeq, Jul 2008]",
+    "location": "21q22.11",
+    "chromosome": "21",
+    "strand": "+",
+    "entrezGeneId": "3588",
+    "hgncId": "HGNC:5965",
+    "uniprotIds": [
+     "Q08334"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000290200.7",
+     "NM_000628.5"
+    ],
+    "omimId": [
+     "123889"
+    ],
+    "orphanet": "244742",
+    "iuphar": "HGNC:5965",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 142,
+      "expected": 145.86,
+      "oe": 0.9735,
+      "oeLower": 0.8496,
+      "oeUpper": 1.119,
+      "constraintZ": 0.1907
+     },
+     "missense": {
+      "observed": 328,
+      "expected": 397.06,
+      "oe": 0.8261,
+      "oeLower": 0.7549,
+      "oeUpper": 0.9051,
+      "constraintZ": 1.4781
+     },
+     "lossOfFunction": {
+      "observed": 30,
+      "expected": 38.693,
+      "oe": 0.7753,
+      "oeLower": 0.5801,
+      "oeUpper": 1.0516,
+      "loeuf": 1.0516,
+      "pli": 0,
+      "loeufDecile": 6,
+      "loeufRank": 11497
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.032,
+     "medianGeneEffect": 0.0308,
+     "minGeneEffect": -0.6998,
+     "topDependencies": [
+      {
+       "cellLineName": "Farage",
+       "depmapId": "ACH-001498",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6998,
+       "expression": 4.2116
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}
