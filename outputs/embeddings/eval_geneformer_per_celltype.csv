@@ -1,0 +1,8 @@
+label,macro_f1,n_cells,n_donors,note,model
+Fibroblasts,0.675,2000,285,,geneformer
+Macrophages CCL3/4+ CXCL9/10+,0.706,1333,87,,geneformer
+Macrophages CD163-hi,0.705,2000,291,,geneformer
+Macrophages CD163-lo,0.676,2000,294,,geneformer
+Macrophages ITGA4+,0.697,2000,289,,geneformer
+Monocytes S100A8/9+,0.661,1561,176,,geneformer
+Monocytes SOD2+,0.739,1162,53,,geneformer

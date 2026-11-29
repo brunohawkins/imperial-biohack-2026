@@ -56,9 +56,13 @@ def fetch(repo: pathlib.Path) -> None:
                         URL, str(repo)], check=True)
     tree = git(repo, "ls-tree", "-r", "HEAD", "--", "data/human/counts", "metadata.tsv", *DGE,
                text=True).stdout
-    oids = "\n".join(line.split()[2] for line in tree.splitlines())
-    git(repo, "-c", "fetch.negotiationAlgorithm=noop", "fetch", "origin", "--no-tags",
-        "--no-write-fetch-head", "--filter=blob:none", "--stdin", input=oids, text=True)
+    oids = [line.split()[2] for line in tree.splitlines()]
+    # one fetch of all ~55k blobs exits 128 on git 2.39 (Apple); batches of 2,000 work (~23 s each)
+    for i in range(0, len(oids), 2000):
+        git(repo, "-c", "fetch.negotiationAlgorithm=noop", "fetch", "origin", "--no-tags",
+            "--no-write-fetch-head", "--filter=blob:none", "--stdin",
+            input="\n".join(oids[i:i + 2000]), text=True)
+        print(f"fetched {min(i + 2000, len(oids))}/{len(oids)} blobs", flush=True)
 
 
 def show(repo: pathlib.Path, path: str) -> pd.DataFrame:

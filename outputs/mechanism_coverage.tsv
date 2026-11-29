@@ -1,0 +1,25 @@
+mechanism	core	n_genes	genes
+Innate sensing / autophagy	True	7	ATG16L1, CARD9, LACC1, NCF1, NCF4, PLCG2, TLR9
+IL-23 / Th17 axis	True	6	IL12A, IL12B, IL23A, JAK2, STAT3, TYK2
+Integrin trafficking	True	6	ICAM1, ITGA4, ITGAL, ITGB1, ITGB7, MADCAM1
+JAK / STAT signalling	True	6	IFNGR2, JAK1, JAK2, JAK3, STAT3, TYK2
+Antimetabolite / immunosuppression	False	5	DHFR, FKBP1A, NCBP1, PPAT, RBX1
+cAMP / PDE signalling	False	5	ADCY7, GNAS, PDE4A, PDE4B, PDE4D
+Eicosanoid / prostaglandin	True	4	ALOX5, PPARG, PTGS1, PTGS2
+T-cell costimulation	False	4	CD80, CD86, PRKCB, TAGAP
+IL-6 / gp130 / OSM	True	3	IL6ST, JAK1, OSMR
+S1P / lymphocyte egress	True	3	S1PR1, S1PR4, S1PR5
+TNF signalling	True	3	TNF, TNFRSF14, TNFSF15
+Fibrosis / stromal remodelling	True	2	MMP1, SMAD7
+IL-10 / regulatory tolerance	True	2	BACH2, IL2RA
+Antigen presentation	False	1	IRF8
+Epithelial barrier	True	1	FUT2
+Glucocorticoid signalling	False	1	NR3C1
+IL-1 / inflammasome	True	1	IL1R2
+Metabolic / bile acid	False	1	PPIF
+Monocyte / chemokine recruitment	True	1	CXCL10
+B cell / plasma cell	False	0	
+Complement	True	0	
+Epigenetic state maintenance	True	0	
+Neutrophil recruitment	True	0	
+Oxidative stress	True	0	

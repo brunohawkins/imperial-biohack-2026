@@ -1,0 +1,9 @@
+ranking,gold,note,recall@100,hits@20,precision@25,mechanisms@100,random recall@100
+DE only,pinnacle_136,fair vs both,0.022,0,0.0,11,0.016
+DE only,opentargets_tier1_2,fair vs both,0.064,0,0.0,11,0.015
+genetics + DE,pinnacle_136,fair vs both,0.036,2,0.08,12,0.016
+genetics + DE,opentargets_tier1_2,fair vs both,0.064,2,0.08,12,0.014
+genetics + DE + PINNACLE,pinnacle_136,fair vs OT only,0.292,10,0.56,18,0.016
+genetics + DE + PINNACLE,opentargets_tier1_2,fair vs OT only,0.34,5,0.28,18,0.016
+full v0 (circular),pinnacle_136,CIRCULAR,0.277,17,0.84,19,0.277
+full v0 (circular),opentargets_tier1_2,CIRCULAR,0.723,15,0.76,19,0.723

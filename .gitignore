@@ -35,6 +35,17 @@ data/*
 .vscode/
 .idea/
 
+# Pipeline outputs and generated fixtures
+outputs/smoke/
+tests/fixtures/
+.coverage
+.pytest_cache/
+.ruff_cache/
+!data/teammates/
+!data/teammates/**
+
+# Embedding matrices: large and reproducible from Helical run ids
+outputs/**/*.npy
 # IBDverse v0 pipeline (wip/v0-pipeline)
 !data/README.md
 !data/priors/

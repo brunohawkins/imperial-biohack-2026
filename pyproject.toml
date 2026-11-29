@@ -1,0 +1,53 @@
+[project]
+name = "pipeline"
+version = "0.1.0"
+description = "Scaffold for the IBD drug-target ranking pipeline (Imperial BioHack 2026)"
+readme = "src/pipeline/README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "anndata",
+    "numpy",
+    "openpyxl",
+    "pandas",
+    "pyarrow",
+    "pyyaml",
+    "scanpy",
+    "scipy",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-cov", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pipeline", "src/perturb"]
+
+[tool.uv]
+# Supply-chain cooldown: resolve only releases that were at least a week old when this was locked.
+exclude-newer = "2026-11-21T00:00:00Z"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=pipeline --cov=perturb --cov-report=term-missing --cov-fail-under=80"
+filterwarnings = ["ignore::FutureWarning", "ignore::DeprecationWarning"]
+
+[tool.coverage.run]
+source = ["pipeline", "perturb"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "D"]
+ignore = ["E501", "D105", "D107", "D203", "D213"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+"src/data_build/*" = ["D", "E", "F", "I", "B", "UP"]
+"src/nebius/*" = ["D", "E", "F", "I", "B", "UP"]
+"src/md_to_pdf.py" = ["D", "E", "F", "I", "B", "UP"]

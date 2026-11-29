@@ -1,0 +1,101 @@
+rank,gene_symbol,ensembl_id,source,axis,direction,mechanism
+1,ITGA4,ENSG00000115232,evidence,leukocyte_trafficking,inhibit,Integrin trafficking
+2,JAK2,ENSG00000096968,evidence,cytokine_signalling,inhibit,IL-23 / Th17 axis; JAK / STAT signalling
+3,PPARG,ENSG00000132170,evidence,metabolic_oxidative,ACTIVATE,Eicosanoid / prostaglandin
+4,ALOX5,ENSG00000012779,evidence,,inhibit,Eicosanoid / prostaglandin
+5,JAK3,ENSG00000105639,evidence,cytokine_signalling,inhibit,JAK / STAT signalling
+6,NR3C1,ENSG00000113580,evidence,,inhibit,Glucocorticoid signalling
+7,TYK2,ENSG00000105397,evidence,cytokine_signalling,inhibit,IL-23 / Th17 axis; JAK / STAT signalling
+8,PTGS2,ENSG00000073756,evidence,,inhibit,Eicosanoid / prostaglandin
+9,ITGB7,ENSG00000139626,evidence,leukocyte_trafficking,inhibit,Integrin trafficking
+10,TNF,ENSG00000232810,evidence,cytokine_signalling,inhibit,TNF signalling
+11,IL12B,ENSG00000113302,evidence,cytokine_signalling,inhibit,IL-23 / Th17 axis
+12,JAK1,ENSG00000162434,evidence,cytokine_signalling,inhibit,IL-6 / gp130 / OSM; JAK / STAT signalling
+13,IL23A,ENSG00000110944,evidence,cytokine_signalling,inhibit,IL-23 / Th17 axis
+14,PTGS1,ENSG00000095303,evidence,,inhibit,Eicosanoid / prostaglandin
+15,BACH2,ENSG00000112182,evidence,tcell_tolerance,inhibit,IL-10 / regulatory tolerance
+16,IL2RA,ENSG00000134460,evidence,tcell_tolerance,ACTIVATE,IL-10 / regulatory tolerance
+17,PPAT,ENSG00000128059,evidence,,inhibit,Antimetabolite / immunosuppression
+18,STAT3,ENSG00000168610,evidence,cytokine_signalling,inhibit,IL-23 / Th17 axis; JAK / STAT signalling
+19,PRKCB,ENSG00000166501,evidence,tcell_tolerance,inhibit,T-cell costimulation
+20,S1PR1,ENSG00000170989,evidence,leukocyte_trafficking,inhibit,S1P / lymphocyte egress
+21,S1PR5,ENSG00000180739,evidence,leukocyte_trafficking,inhibit,S1P / lymphocyte egress
+22,ITGB1,ENSG00000150093,evidence,leukocyte_trafficking,inhibit,Integrin trafficking
+23,S1PR4,ENSG00000125910,evidence,leukocyte_trafficking,inhibit,S1P / lymphocyte egress
+24,FUT2,ENSG00000176920,evidence,epithelial_barrier,inhibit,Epithelial barrier
+25,ATG16L1,ENSG00000085978,evidence,innate_sensing_autophagy,ACTIVATE,Innate sensing / autophagy
+26,INAVA,ENSG00000163362,evidence,,inhibit,
+27,IL12A,ENSG00000168811,evidence,cytokine_signalling,inhibit,IL-23 / Th17 axis
+28,IRF5,ENSG00000128604,evidence,,inhibit,
+29,IRF8,ENSG00000140968,evidence,,inhibit,Antigen presentation
+30,TNFSF15,ENSG00000181634,evidence,cytokine_signalling,inhibit,TNF signalling
+31,ZBTB38,ENSG00000177311,evidence,,inhibit,
+32,IFNGR2,ENSG00000159128,evidence,,inhibit,JAK / STAT signalling
+33,CARD9,ENSG00000187796,evidence,innate_sensing_autophagy,ACTIVATE,Innate sensing / autophagy
+34,PDE4A,ENSG00000065989,evidence,,inhibit,cAMP / PDE signalling
+35,IL10RA,ENSG00000110324,evidence,cytokine_signalling,ACTIVATE,IL-10 / regulatory tolerance
+36,ADCY7,ENSG00000121281,evidence,metabolic_oxidative,inhibit,cAMP / PDE signalling
+37,SLC26A3,ENSG00000091138,evidence,epithelial_barrier,inhibit,
+38,NXPE1,ENSG00000095110,evidence,epithelial_barrier,inhibit,
+39,CD40,ENSG00000101017,evidence,tcell_tolerance,inhibit,T-cell costimulation
+40,NR5A2,ENSG00000116833,evidence,epithelial_barrier,inhibit,
+41,LACC1,ENSG00000179630,evidence,,inhibit,Innate sensing / autophagy
+42,CCL20,ENSG00000115009,evidence,,inhibit,
+43,RASGRP1,ENSG00000172575,evidence,,inhibit,
+44,PTPN22,ENSG00000134242,evidence,tcell_tolerance,inhibit,JAK / STAT signalling
+45,IL23R,ENSG00000162594,evidence,cytokine_signalling,inhibit,IL-23 / Th17 axis
+46,SMAD3,ENSG00000166949,evidence,fibrosis_stroma,inhibit,Fibrosis / stromal remodelling; IL-10 / regulatory tolerance
+47,EGFR,ENSG00000146648,evidence,,inhibit,
+48,NOD2,ENSG00000167207,evidence,innate_sensing_autophagy,ACTIVATE,Innate sensing / autophagy
+49,SATB2,ENSG00000119042,evidence,,inhibit,
+50,IL10,ENSG00000136634,evidence,cytokine_signalling,ACTIVATE,IL-10 / regulatory tolerance
+51,JAZF1,ENSG00000153814,evidence,,inhibit,
+52,SMURF1,ENSG00000198742,evidence,,inhibit,
+53,TET2,ENSG00000168769,evidence,,inhibit,
+54,DENND1B,ENSG00000213047,evidence,,inhibit,
+55,IMPDH2,ENSG00000178035,evidence,,inhibit,Antimetabolite / immunosuppression
+56,FOXO1,ENSG00000150907,evidence,,inhibit,
+57,NCF4,ENSG00000100365,evidence,innate_sensing_autophagy,ACTIVATE,Innate sensing / autophagy
+58,IL18RAP,ENSG00000115607,evidence,cytokine_signalling,inhibit,IL-1 / inflammasome
+59,FCGR2A,ENSG00000143226,evidence,innate_sensing_autophagy,inhibit,Innate sensing / autophagy
+60,ZNF831,ENSG00000124203,evidence,,inhibit,
+61,ZFP36L1,ENSG00000185650,evidence,,inhibit,
+62,CSF2RB,ENSG00000100368,evidence,leukocyte_trafficking,inhibit,Monocyte / chemokine recruitment
+63,IL10RB,ENSG00000243646,ot_rescue,cytokine_signalling,ACTIVATE,IL-10 / regulatory tolerance
+64,ADAM17,ENSG00000151694,ot_rescue,,ACTIVATE,
+65,IL21,ENSG00000138684,ot_rescue,tcell_tolerance,inhibit,IL-23 / Th17 axis
+66,GPR35,ENSG00000178623,ot_rescue,metabolic_oxidative,inhibit,
+67,IL37,ENSG00000125571,ot_rescue,,inhibit,IL-1 / inflammasome
+68,CXCR2,ENSG00000180871,ot_rescue,leukocyte_trafficking,inhibit,Neutrophil recruitment
+69,MAP3K8,ENSG00000107968,ot_rescue,,inhibit,
+70,NFKBIA,ENSG00000100906,ot_rescue,,inhibit,TNF signalling
+71,PTPN2,ENSG00000175354,ot_rescue,tcell_tolerance,ACTIVATE,JAK / STAT signalling
+72,MST1,ENSG00000173531,ot_rescue,epithelial_barrier,inhibit,Epithelial barrier
+73,SH2B3,ENSG00000111252,ot_rescue,,inhibit,
+74,NKX2-3,ENSG00000119919,ot_rescue,,inhibit,
+75,DLD,ENSG00000091140,ot_rescue,,inhibit,
+76,CD6,ENSG00000013725,ot_rescue,,inhibit,
+77,PTGER4,ENSG00000171522,ot_rescue,,inhibit,Eicosanoid / prostaglandin
+78,FOSL2,ENSG00000075426,ot_rescue,,inhibit,
+79,PRDM1,ENSG00000057657,ot_rescue,tcell_tolerance,inhibit,B cell / plasma cell; Epigenetic state maintenance
+80,NFKB1,ENSG00000109320,ot_rescue,,inhibit,TNF signalling
+81,GPR65,ENSG00000140030,ot_rescue,,inhibit,
+82,TRIM22,ENSG00000132274,ot_rescue,,inhibit,
+83,RIPK1,ENSG00000137275,ot_rescue,innate_sensing_autophagy,inhibit,TNF signalling
+84,FOS,ENSG00000170345,ot_rescue,,inhibit,
+85,CARD8,ENSG00000105483,ot_rescue,,inhibit,IL-1 / inflammasome
+86,CDKAL1,ENSG00000145996,ot_rescue,,inhibit,
+87,PDGFB,ENSG00000100311,ot_rescue,fibrosis_stroma,inhibit,
+88,IAH1,ENSG00000134330,ot_rescue,,inhibit,
+89,PLAU,ENSG00000122861,ot_rescue,fibrosis_stroma,inhibit,
+90,GALC,ENSG00000054983,ot_rescue,metabolic_oxidative,inhibit,
+91,CIITA,ENSG00000179583,ot_rescue,,inhibit,Antigen presentation
+92,MMP9,ENSG00000100985,ot_rescue,fibrosis_stroma,inhibit,Fibrosis / stromal remodelling
+93,CR1,ENSG00000203710,mechanism_coverage,innate_sensing_autophagy,inhibit,Complement
+94,SLC39A8,ENSG00000138821,mechanism_coverage,metabolic_oxidative,inhibit,Metabolic / bile acid
+95,XDH,ENSG00000158125,mechanism_coverage,metabolic_oxidative,inhibit,Oxidative stress
+96,IL18R1,ENSG00000115604,evidence_fill,,inhibit,IL-1 / inflammasome
+97,NDFIP1,ENSG00000131507,evidence_fill,,inhibit,
+98,ABO,ENSG00000175164,evidence_fill,,inhibit,
+99,OSMR,ENSG00000145623,evidence_fill,cytokine_signalling,inhibit,IL-6 / gp130 / OSM
+100,IL1R2,ENSG00000115590,evidence_fill,,inhibit,IL-1 / inflammasome

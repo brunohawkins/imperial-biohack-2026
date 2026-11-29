@@ -4,9 +4,14 @@ then filters, three tiers, pathway-diversity cap, internal benchmark.
 Inputs : results/gene_evidence.csv (v0, from rank_targets.py), results/v1/features_v1.csv (features_v1.py),
          data/priors/*, data/reference/* (teammate tables; PINNACLE used ONLY for evaluation)
 Outputs: results/v1/evidence_v1.csv, results/v1/ranking_v1_top100.csv, results/v1/benchmark_v1.csv,
-         outputs/submission_v1.csv (rank,gene) and outputs/submission_v1_annotated.csv
+         outputs/submission_isaac_v1.csv (rank,gene) and outputs/submission_isaac_v1_annotated.csv
+         (named isaac_* because outputs/submission_v1.csv is Bruno's v1 on integrated-workflow)
 Flags  : --keep-nsaid   keep PTGS1/PTGS2 (default: excluded; NSAIDs can precipitate IBD flares)
-Usage  : python -I src/rank_v1.py [--keep-nsaid]
+         --ibd          widen the data channel from Crohn's ileum to IBD: adds UC colon single-cell signals
+                        (src/features_uc.py, Smillie 2019) and bulk-biopsy support from IBD TaMMA
+                        (src/tamma_cd.py: CD ileum, CD colon, UC colon/rectum). Writes to results/v1_ibd/ and
+                        outputs/submission_isaac_v1_ibd*.csv; same file schema, so rank_v2/v3 can read it.
+Usage  : python -I src/rank_v1.py [--keep-nsaid] [--ibd]
 """
 import os, re, sys
 import numpy as np, pandas as pd
@@ -15,7 +20,10 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
 from rank_v0 import AXES, NEEDS_ACTIVATION  # teammate's pathway axes + activate-not-inhibit genes
 
 KEEP_NSAID = "--keep-nsaid" in sys.argv
-REF, PRI, OUT = "data/reference", "data/priors", "results/v1"
+IBD = "--ibd" in sys.argv
+REF, PRI, FEAT = "data/reference", "data/priors", "results/v1"
+OUT = "results/v1_ibd" if IBD else "results/v1"
+SUB = "outputs/submission_isaac_v1" + ("_ibd" if IBD else "")
 os.makedirs(OUT, exist_ok=True); os.makedirs("outputs", exist_ok=True)
 
 GENE2AXIS = {}
@@ -26,7 +34,7 @@ for ax, s in AXES.items():
 # ---------------- load v0 evidence + v1 features ----------------
 ev = pd.read_csv("results/gene_evidence.csv", low_memory=False)
 ev = ev.sort_values("de_best", ascending=False).drop_duplicates("gene_id")  # one row per Ensembl ID
-f1 = pd.read_csv(f"{OUT}/features_v1.csv", usecols=["gene_id", "s_state", "state_best_label", "s_lr", "lr_best_pair"])
+f1 = pd.read_csv(f"{FEAT}/features_v1.csv", usecols=["gene_id", "s_state", "state_best_label", "s_lr", "lr_best_pair"])
 ev = ev.merge(f1, on="gene_id", how="left")
 tr = pd.read_csv(f"{PRI}/opentargets_tractability.csv", usecols=["gene_id", "symbol", "s_tract"]).rename(
     columns={"symbol": "hgnc"})
@@ -95,6 +103,35 @@ ev["s_de"] = ev.s_de.fillna(0)
 ev["s_data"] = np.maximum.reduce([ev.s_de, ev.s_state.clip(0, 1), 0.8 * ev.s_lr])
 ev["data_source"] = np.select([ev.s_data == 0, ev.s_data == ev.s_de, ev.s_data == ev.s_state.clip(0, 1)],
                               ["", "DE", "state"], "L-R")
+ev["cd_up"] = ((ev.s_de > 0) & (ev.de_best_lfc.fillna(0) > 0)) | (ev.s_state > 0) | (ev.s_lr > 0)
+ev["expr_cpm"] = ev.focus_max_cpm.fillna(0)
+
+if IBD:
+    # UC colon single-cell (Smillie 2019; fibroblast subsets + macrophages/monocytes) and IBD TaMMA bulk biopsies
+    uc = pd.read_csv("results/uc/features_uc.csv")
+    uc["uc_focus_max_cpm"] = uc.filter(like="uc_cpm_I|").max(1)
+    uc = uc[["gene_id", "s_de_uc", "uc_de_up", "uc_de_best_group", "s_state_uc", "uc_state_label", "uc_focus_max_cpm"]]
+    bk = pd.read_csv("results/tamma/tamma_ibd_bulk.csv")[["gene_id", "cd_ileum_z", "cd_colon_z", "uc_z", "bulk_up_n"]]
+    ev = ev.merge(uc, on="gene_id", how="left").merge(bk, on="gene_id", how="left")
+    for c in ["s_de_uc", "s_state_uc", "uc_focus_max_cpm", "bulk_up_n"]:
+        ev[c] = ev[c].fillna(0)
+    ev["uc_de_up"] = ev.uc_de_up.fillna(False).astype(bool)
+    ev.loc[ev.ambient, ["s_de_uc", "s_state_uc"]] = 0.0          # same ambient guard as the CD signals
+    ev["s_data_cd"] = ev.s_data
+    # UC DE counts only when the gene RISES in UC (inhibitor logic; the CD channel keeps v1's behaviour)
+    ev["s_data_uc"] = np.maximum(ev.s_de_uc * ev.uc_de_up, ev.s_state_uc.clip(0, 1))
+    ev["uc_up"] = ev.uc_de_up | (ev.s_state_uc > 0)
+    # best single-cell signal from either disease (UC at 0.9: external cohort, colon not ileum), scaled by
+    # how many independent bulk contrasts agree (0-3 of CD ileum / CD colon / UC; Stouffer z >= 3),
+    # plus a bonus when the gene rises in BOTH diseases' focus cells
+    ev["s_data"] = (np.maximum(ev.s_data_cd, 0.9 * ev.s_data_uc) * (0.8 + 0.2 * ev.bulk_up_n / 3) +
+                    0.1 * (ev.cd_up & ev.uc_up)).clip(0, 1)
+    ev["data_source"] = np.where(ev.s_data == 0, "", np.where(ev.s_data_cd >= 0.9 * ev.s_data_uc,
+                                 ev.data_source.where(ev.data_source != "", "DE"), "UC"))
+    ev["expr_cpm"] = np.maximum(ev.expr_cpm, ev.uc_focus_max_cpm)
+    print("IBD data channel: genes with CD signal", int((ev.s_data_cd > 0).sum()), "| UC signal",
+          int((ev.s_data_uc > 0).sum()), "| both up", int((ev.cd_up & ev.uc_up).sum()),
+          "| bulk-supported (>=2 contrasts)", int((ev.bulk_up_n >= 2).sum()))
 
 # ---------------- filters / penalties ----------------
 HOUSEKEEPING = {"B2M", "ACTB", "ACTG1", "GAPDH", "TMSB4X", "TMSB10", "FTL", "FTH1", "UBC", "UBB", "EEF1A1",
@@ -108,7 +145,7 @@ if not KEEP_NSAID:
     ev.loc[ev.gene.isin(NSAID), "excluded"] = True
 pen = np.ones(len(ev))
 pen[ev.gene.isin(INEFFECTIVE).values] = 0.6
-unexpr = (ev.focus_max_cpm.fillna(0) < 1) & (ev.s_clin < 0.6) & (ev.s_gen < 0.5)
+unexpr = (ev.expr_cpm < 1) & (ev.s_clin < 0.6) & (ev.s_gen < 0.5)
 pen[unexpr.values] *= 0.5
 
 # ---------------- score + tiers ----------------
@@ -118,7 +155,7 @@ ev["s_expr"] = ev.s_expr.fillna(0); ev["ot_literature"] = ev.ot_literature.filln
 ev["ot_overall"] = ev.ot_overall.fillna(0)
 ev["evidence"] = sum(ev[k] * w for k, w in W.items()) * pen
 ev["tier"] = 3
-expr10 = ev.focus_max_cpm.fillna(0) >= 10
+expr10 = ev.expr_cpm >= 10
 ev.loc[(ev.s_gen >= 0.5) & (ev.s_data > 0), "tier"] = 2                                # genetics + dysregulated here
 ev.loc[(ev.ot_genetic_association.fillna(0) >= 0.6) & expr10, "tier"] = 2              # strong genetics + expressed
 ev.loc[(ev.s_clin >= 0.4) & (ev.s_clin < 0.8), "tier"] = 2
@@ -133,7 +170,7 @@ ev.to_csv(f"{OUT}/evidence_v1.csv", index=False)
 N, N_DISC, N_2A, CAP = 100, 15, 40, 10
 pool = ev[~ev.excluded & ev.gene.notna()].sort_values("final", ascending=False).drop_duplicates("gene")
 # tier 2a = clinical-stage (s_clin 0.4-0.8) with some support in this tissue; 2b = genetics + data
-support = (pool.s_data > 0) | (pool.focus_max_cpm.fillna(0) >= 10) | (pool.s_gen >= 0.3)
+support = (pool.s_data > 0) | (pool.expr_cpm >= 10) | (pool.s_gen >= 0.3)
 pool["subtier"] = np.select([pool.tier == 1, (pool.tier == 2) & (pool.s_clin >= 0.4) & support, pool.tier == 2],
                             ["1", "2a", "2b"], "3")
 picked, counts = [], {}
@@ -155,9 +192,12 @@ pool["key2b"] = (0.35 * pool.s_gen + 0.25 * pool.ot_genetic_association.fillna(0
 take(pool[pool.subtier == "2b"].sort_values("key2b", ascending=False), N - N_DISC)
 # discovery: strongest IBDverse signal among the rest, must be tractable and expressed in focus cells
 up = (pool.data_source != "DE") | (pool.de_best_lfc > 0)  # inhibitor logic: discovery genes must rise in disease
+if IBD:  # rise in either disease, and be replicated: up in both diseases' focus cells, or >= 2 bulk contrasts
+    up = (pool.cd_up | pool.uc_up) & ((pool.cd_up & pool.uc_up) | (pool.bulk_up_n >= 2))
 disc = pool[~pool.gene.isin(picked) & (pool.tier == 3) & (pool.s_data > 0) & up & (pool.s_tract >= 0.4) &
-            (pool.focus_max_cpm >= 10)].copy()
-disc["disc_score"] = (disc.s_data + 0.3 * disc.s_state + 0.2 * disc.s_lr + 0.2 * disc.s_exp + 0.3 * disc.ot_overall +
+            (pool.expr_cpm >= 10)].copy()
+st_best = np.maximum(disc.s_state, disc.s_state_uc) if IBD else disc.s_state
+disc["disc_score"] = (disc.s_data + 0.3 * st_best + 0.2 * disc.s_lr + 0.2 * disc.s_exp + 0.3 * disc.ot_overall +
                       0.2 * disc.s_tract)
 for _, r in disc.sort_values("disc_score", ascending=False).iterrows():
     if len(picked) == N:
@@ -169,9 +209,12 @@ top = pool.set_index("gene").loc[picked].reset_index()
 top.insert(0, "rank", range(1, len(top) + 1))
 cols = ["rank", "gene", "gene_id", "tier", "subtier", "final", "s_gen", "s_clin", "s_exp", "s_data", "data_source",
         "de_best_label", "state_best_label", "lr_best_pair", "s_tract", "focus_max_cpm", "axis", "direction"]
+if IBD:
+    cols[cols.index("s_data") + 1:cols.index("s_data") + 1] = ["s_data_cd", "s_data_uc", "cd_up", "uc_up", "bulk_up_n"]
+    cols += ["uc_de_best_group", "uc_state_label", "cd_ileum_z", "cd_colon_z", "uc_z"]
 top[cols].to_csv(f"{OUT}/ranking_v1_top100.csv", index=False)
-top[["rank", "gene"]].to_csv("outputs/submission_v1.csv", index=False)
-top[cols].to_csv("outputs/submission_v1_annotated.csv", index=False)
+top[["rank", "gene"]].to_csv(f"{SUB}.csv", index=False)
+top[cols].to_csv(f"{SUB}_annotated.csv", index=False)
 assert len(top) == N and top.gene.is_unique
 
 # ---------------- internal benchmark ----------------
@@ -188,8 +231,13 @@ data_only = ev[~ev.excluded].sort_values("s_data", ascending=False).drop_duplica
 runs = {"DE_baseline": pd.read_csv("results/baseline_de_top100.csv").gene.tolist(),
         "v1_data_only": data_only,
         "composite_v0": pd.read_csv("results/composite_v0_top100.csv").gene.tolist(),
-        "teammate_v0": pd.read_csv("outputs/submission_v0.csv").gene_symbol.tolist(),
-        "v1" + ("_keepNSAID" if KEEP_NSAID else ""): picked}
+        "teammate_v0": pd.read_csv("outputs/submission_v0.csv").gene_symbol.tolist()}
+if IBD and os.path.exists("results/v1/ranking_v1_top100.csv"):
+    runs["v1 (CD data only)"] = pd.read_csv("results/v1/ranking_v1_top100.csv").gene.tolist()
+for f, name in [("outputs/submission_v3.csv", "team_v3")]:
+    if os.path.exists(f):
+        s = pd.read_csv(f); runs[name] = s[s.columns[1]].tolist()
+runs[("v1_ibd" if IBD else "v1") + ("_keepNSAID" if KEEP_NSAID else "")] = picked
 rows = []
 for name, lst in runs.items():
     r = {"ranking": name}
