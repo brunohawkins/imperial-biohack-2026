@@ -1,0 +1,246 @@
+{
+ "core": "biomedcore",
+ "query": "IL37 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_NDLTLmRwZRD9zs2wshcnfnkt8Fd",
+    "pmid": "31781119",
+    "pmcid": "PMC6857648",
+    "doi": "10.3389/fimmu.2019.02632",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31781119/",
+    "title": "Interleukin-37 Inhibits Colon Carcinogensis During Chronic Colitis",
+    "abstract": "Inflammatory bowel disease increases the risk of developing colon cancer. Interleukin (IL-) 37 is a fundamental inhibitor of innate immunity by reducing systemic and local inflammation. IL-37 protein is expressed in healthy and diseased bowel and liver tissue. Here, we tested whether transgenic expression of human IL-37 protects IL-10 deficient (IL-10KO) mice from chronic colitis. IL-37tg mice were crossbred with IL-10KO mice. Homozygous IL-10KO/IL-37tg and IL10KO drank 2% dextran sulfate sodium (DSS) in water for 5 days to induce mild colitis. Colon carcinogenesis was triggered by intragastric administration of celecoxib. Endpoints were clinical parameters of colitis, cytokine responses in LPS-stimulated whole blood and explanted colon specimen and qPCR analysis of colon biopsies. Colon inflammation and number of adenoma-carcinoma were analyzed by histology. During the DSS-induction phase IL-10KO and IL-10KO/IL-37tg mice had a similar weight loss due to mild acute colitis. From day 115 there was a significantly improved weight gain in IL-10KO/IL37-tg mice, though colon length was similar. After ex vivo LPS stimulation whole blood of IL-10KO/IL-37tg compared to IL-10KO mice released less IL-6, IL-17, IFN\u03b3, and TNF\u03b1 and ex vivo colon cultures showed reduced IL-6 production both indicative of reduced inflammatory conditions under the influence of IL-37. Six out of 10 IL-10KO mice developed colon adenoma and carcinoma. Only one adenoma but no carcinoma was detected in colons of IL-10KO/IL-37tg mice. In conclusion, IL-37 transgene expression protects IL-10KO mice from colon carcinogenesis. It remains unclear whether IL-37 has direct tumor suppressing properties.",
+    "authors": [
+     "Steffeni Mountford",
+     "Andrea Ringleb",
+     "Rahel Schwaiger",
+     "Doris Mayr",
+     "Sebastian Kobold",
+     "Charles A. Dinarello",
+     "Philip Bufler"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "10",
+    "language": "eng",
+    "publicationDate": "2019-11-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 13,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Chronic Disease",
+     "Colitis",
+     "Colon",
+     "Dextran Sulfate",
+     "Interleukin-1",
+     "Interleukin-10",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Mice, Transgenic",
+     "Transgenes"
+    ],
+    "keywords": [
+     "IL-37",
+     "carcinogenesis",
+     "chronic colitis",
+     "cytokines",
+     "inflammation"
+    ],
+    "substances": [
+     "IL37 protein, human",
+     "Interleukin-1",
+     "Interleukin-10",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_8ogD0DWZ78biGdzfuIgg23ffqgZ",
+    "pmid": "21873195",
+    "pmcid": "PMC3189085",
+    "doi": "10.1073/pnas.1111982108",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21873195/",
+    "title": "Interleukin 37 expression protects mice from colitis",
+    "abstract": "IL-37, a newly described member of the IL-1 family, functions as a fundamental inhibitor of innate inflammation and immunity. In the present study, we examined a role for IL-37 during experimental colitis. A transgenic mouse strain was generated to express human IL-37 (hIL-37tg), and these mice were subjected to dextran sulfate sodium (DSS)-induced colitis. Despite the presence of a CMV promoter to drive expression of IL-37, mRNA transcripts were not present in colons at the resting state. Expression was observed only upon disruption of the epithelial barrier, with a six- to sevenfold increase (P = 0.02) on days 3 and 5 after continuous exposure to DSS. During the development of colitis, clinical disease scores were reduced by 50% (P < 0.001), and histological indices of colitis were one-third less in hIL-37tg mice compared with WT counterparts (P < 0.001). Reduced inflammation was associated with decreased leukocyte recruitment into the colonic lamina propria. In addition, release of IL-1\u03b2 and TNF\u03b1 from ex vivo colonic explant tissue was decreased 5- and 13-fold, respectively, compared with WT (P \u2264 0.005), whereas IL-10 was increased sixfold (P < 0.001). However, IL-10 was not required for the anti-inflammatory effects of IL-37 because IL-10-receptor antibody blockade did not reverse IL-37-mediated protection. Mechanistically, IL-37 originating from hematopoietic cells was sufficient to exert anti-inflammatory effects because WT mice reconstituted with hIL-37tg bone marrow were protected from colitis. Thus, IL-37 emerges as key modulator of intestinal inflammation.",
+    "authors": [
+     "E\u00f3in N. McNamee",
+     "Joanne C. Masterson",
+     "Paul Jedlicka",
+     "Martine C. McManus",
+     "Almut Grenz",
+     "Colm B. Collins",
+     "Marcel F. Nold",
+     "Claudia A. Nold\u2010Petry",
+     "Philip Bufler",
+     "Charles A. Dinarello",
+     "Jes\u00fas Rivera\u2013Nieves"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issn": "0027-8424",
+    "volumeIssue": "108(40)",
+    "language": "eng",
+    "publicationDate": "2011-08-22",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 317,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Analysis of Variance",
+     "Animals",
+     "Colitis",
+     "Dextran Sulfate",
+     "Flow Cytometry",
+     "Humans",
+     "Interleukin-1",
+     "Interleukin-1beta",
+     "Mice",
+     "Mice, Transgenic",
+     "Real-Time Polymerase Chain Reaction",
+     "Reverse Transcriptase Polymerase Chain Reaction",
+     "Tumor Necrosis Factor-alpha"
+    ],
+    "keywords": [],
+    "substances": [
+     "IL37 protein, human",
+     "Interleukin-1",
+     "Interleukin-1beta",
+     "Tumor Necrosis Factor-alpha",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Z8xN8WCaWNDCbzBlI0dFtVxiBj8",
+    "pmid": "35836813",
+    "pmcid": "PMC9274733",
+    "doi": "10.7150/thno.69616",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35836813/",
+    "title": "Interleukin-37 exacerbates experimental colitis in an intestinal microbiome-dependent fashion",
+    "abstract": "Background: Inflammatory bowel disease (IBD) involves complicated crosstalk between host immunity and the gut microbiome, whereas the mechanics of how they govern intestinal inflammation remain poorly understood. In this study, we investigated the contribution of environmental factors to shaping gut microbiota composition in colitis mice that were transgenic for human IL-37, a natural anti-inflammatory cytokine possessing pathogenic and protective functions related to microbiota alterations. Methods: Mice transgenic expressing human IL-37 (IL-37tg) were housed under conventional and specific pathogen-free (SPF) conditions to develop a mouse model of dextran sulfate sodium (DSS)-induced colitis. 16S ribosomal RNA sequencing was used for analyzing fecal microbial communities. The efficacy of microbiota in the development of colitis in IL-37tg mice was investigated after antibiotic treatment and fecal microbiota transplantation (FMT). The mechanism by which IL-37 worsened colitis was studied by evaluating intestinal epithelial barrier function, immune cell infiltration, the expression of diverse cytokines and chemokines, as well as activated signaling pathways. Results: We found that IL-37 overexpression aggravated DSS-induced colitis in conventional mice but protected against colitis in SPF mice. These conflicting results from IL-37tg colitis mice are ascribed to a dysbiosis of the gut microbiota in which detrimental bacteria increased in IL-37tg conventional mice. We further identified that the outcome of IL-37-caused colon inflammation is strongly related to intestinal epithelial barrier impairment caused by pathogenic bacteria, neutrophils, and NK cells recruitment in colon lamina propria and mesenteric lymph node to enhance inflammatory responses in IL-37tg conventional mice. Conclusions: The immunoregulatory properties of IL-37 are detrimental in the face of dysbiosis of the intestinal microbiota, which contributes to exacerbated IBD occurrences that are uncontrollable by the immune system, suggesting that depleting gut pathogenic bacteria or maintaining intestinal microbial and immune homeostasis could be a promising therapeutic strategy for IBD.",
+    "authors": [
+     "Junxiao Cong",
+     "Dandan Wu",
+     "Hanying Dai",
+     "Yanmei Ma",
+     "Chenghui Liao",
+     "Lingyun Li",
+     "Liang Ye",
+     "Zhong Huang"
+    ],
+    "journal": "Theranostics",
+    "issn": "1838-7640",
+    "volumeIssue": "12(11)",
+    "language": "eng",
+    "publicationDate": "2022-07-04",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 18,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Bacteria",
+     "Colitis",
+     "Colon",
+     "Cytokines",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Dysbiosis",
+     "Gastrointestinal Microbiome",
+     "Humans",
+     "Inflammation",
+     "Inflammatory Bowel Diseases",
+     "Interleukins",
+     "Mice",
+     "Mice, Inbred C57BL"
+    ],
+    "keywords": [
+     "IL-37",
+     "Inflammatory bowel disease",
+     "Intestinal microbiota",
+     "cytokines",
+     "immunoregulation"
+    ],
+    "substances": [
+     "Cytokines",
+     "Interleukins",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_5Bbp9U97jyxrBro6KhVM1UALpxh",
+    "pmid": "24275599",
+    "pmcid": null,
+    "doi": "10.1016/j.smim.2013.10.004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24275599/",
+    "title": "Interleukin-37",
+    "abstract": "IL-37 was formerly termed IL-1 family member 7. The cytokine was discovered by in silico research of human databases. Although there are no genes in the databases with an open reading frame for a murine homologue for IL-37, human IL-37 is functional in the mouse. Like others members of the IL-1 family, IL-37 lacks a signal peptide. The precursor form of IL-37 has a caspase-1 site, but the role of caspase-1 in the processing and secretion of IL-37 has not been documented with certainty. IL-37 is similar to IL-1\u03b1 and IL-33, in that the cytokine is found in the nucleus where, like IL-1\u03b1 and IL-33, functions in transcription. Translocation of IL-37 to the nucleus likely involves SMAD3, which is a component of the TGF\u03b2 anti-inflammatory signaling pathway. Also similar to IL-1\u03b1 and IL-33, with loss of membrane integrity upon cell death, the IL-37 precursor exits from the cell where it binds to the IL-18 receptor alpha chain. However, this binding results in reduced inflammation. Without a murine form of IL-37, deletion studies were carried out with specific siRNA. In human monocytes deficient in IL-37, LPS and IL-1\u03b2 induced cytokines increased 2-3 fold, suggesting that endogenous IL-37 serves as a break on inflammation. Indeed, in mice expressing human IL-37, inflammation is reduced in models of LPS shock, chemical colitis, cardiac ischemia and contact dermatitis. ",
+    "authors": [
+     "Charles A. Dinarello",
+     "Philip Bufler"
+    ],
+    "journal": "Seminars in immunology",
+    "issn": "1044-5323",
+    "volumeIssue": "25(6)",
+    "language": "eng",
+    "publicationDate": "2013-11-23",
+    "lastUpdateDate": "2026-03-09",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 93,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Amino Acid Sequence",
+     "Animals",
+     "Caspase 1",
+     "Cell Nucleus",
+     "Colitis",
+     "Humans",
+     "Inflammation",
+     "Interleukin-1",
+     "Interleukin-18",
+     "Interleukin-18 Receptor alpha Subunit",
+     "Macrophages",
+     "Mice",
+     "Protein Isoforms",
+     "Signal Transduction"
+    ],
+    "keywords": [],
+    "substances": [
+     "IL37 protein, human",
+     "Interleukin-1",
+     "Interleukin-18",
+     "Interleukin-18 Receptor alpha Subunit",
+     "Protein Isoforms",
+     "Caspase 1"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

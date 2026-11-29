@@ -1,0 +1,271 @@
+{
+ "core": "biomedcore",
+ "query": "CCRL2 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_SN297zzXbovLpPkpn423E7ZiCjE",
+    "pmid": "23847708",
+    "pmcid": "PMC3705577",
+    "doi": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23847708/",
+    "title": "Chemokine receptor-like 2 is involved in ischemic brain injury",
+    "abstract": "We examined the role of CCRL2 in ischemic brain injury using both in vitro and in vivo mouse stroke models. The expression of CCRL2 was enhanced at both the RNA and protein levels in cultured brain slices under ischemic conditions. Ischemia-induced cell death was reduced in brain slices derived from CCRL2 knockout (KO) mice in comparison with those from wild type (WT) mice. The infarct volume was smaller and neurological deficits were attenuated in CCRL2 KO mice when compared to WT mice subjected to a transient middle cerebral artery occlusion. Our data suggest that CCRL2 is involved in ischemia-induced brain injury in mice.",
+    "authors": [
+     "Robert M. Douglas",
+     "Alice H Chen",
+     "Alejandra Iniguez",
+     "Juan Wang",
+     "Zhengxing Fu",
+     "Frank L Powell Jr",
+     "Gabriel G. Haddad",
+     "Hang Yao"
+    ],
+    "journal": "Journal of experimental stroke & translational medicine",
+    "issn": "1939-067X",
+    "volumeIssue": "6",
+    "language": "eng",
+    "publicationDate": "2013-02-17",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 8,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_BofD5cylRmVUle8wuLHIX8upRDV",
+    "pmid": "21056554",
+    "pmcid": "PMC3049852",
+    "doi": "10.1016/j.yexcr.2010.10.023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21056554/",
+    "title": "Chemokine-like receptor 1 (CMKLR1) and chemokine (C-C motif) receptor-like 2 (CCRL2); two multifunctional receptors with unusual properties",
+    "abstract": "Chemokine-like receptor 1 (CMKLR1), also known as ChemR23, and chemokine (C-C motif) receptor-like 2 (CCRL2) are 7-transmembrane receptors that were cloned in the late 1990s based on their homology to known G-protein-coupled receptors. They were previously orphan receptors without any known biological roles; however, recent studies identified ligands for these receptors and their functions have begun to be unveiled. The plasma protein-derived chemoattractant chemerin is a ligand for CMKLR1 and activation of CMKLR1 with chemerin induces the migration of macrophages and dendritic cells (DCs) in vitro, suggesting a proinflammatory role. However, in vivo studies using CMKLR-deficient mice suggest an anti-inflammatory role for this receptor, possibly due to the recruitment of tolerogenic plasmacytoid DCs. Chemerin/CMKLR1 interaction also promotes adipogenesis and angiogenesis. The anti-inflammatory lipid mediator, resolving E1, is another CMKLR1 ligand and it inhibits leukocyte infiltration and proinflammatory gene expression. These divergent results suggest that CMKLR1 is a multifunctional receptor. The chemokine CCL5 and CCL19 are reported to bind to CCRL2. Like Duffy antigen for chemokine receptor (DARC), D6 and CCX-CKR, CCRL2 does not signal, but it constitutively recycles, potentially reducing local concentration of CCL5 and CCL19 and subsequent immune responses. Surprisingly, chemerin, a ligand for CMKLR1, is a ligand for CCRL2. CCRL2 binds chemerin and increases local chemerin concentration to efficiently present it to CMKLR1 on nearby cells, providing a link between CCRL2 and CMKLR1. Although these findings suggest an anti-inflammatory role, a recent study using CCRL2-deficient mice indicates a proinflammatory role; thus, CCRL2 may also be multifunctional. Further studies using CMKLR1- or CCRL2-deficient mice are needed to further define the role of these receptors in immune responses and other cellular processes.",
+    "authors": [
+     "Teizo Yoshimura",
+     "Joost J. Oppenheim"
+    ],
+    "journal": "Experimental cell research",
+    "issn": "0014-4827",
+    "volumeIssue": "317(5)",
+    "language": "eng",
+    "publicationDate": "2010-11-04",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, U.S. Gov't, Non-P.H.S.",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 165,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Humans",
+     "Receptors, CCR",
+     "Receptors, Chemokine",
+     "Receptors, G-Protein-Coupled"
+    ],
+    "keywords": [],
+    "substances": [
+     "CCRL2 protein, human",
+     "CMKLR1 protein, human",
+     "CMKLR1 protein, mouse",
+     "Ccrl2 protein, mouse",
+     "Receptors, CCR",
+     "Receptors, Chemokine",
+     "Receptors, G-Protein-Coupled"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_7Ipi1V1SNzoifOI64mQtT9CMdE7",
+    "pmid": "20606167",
+    "pmcid": "PMC3389732",
+    "doi": "10.1182/blood-2009-12-259903",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20606167/",
+    "title": "Nonredundant role of CCRL2 in lung dendritic cell trafficking",
+    "abstract": "Chemokine CC motif receptor-like 2 (CCRL2) is a heptahelic transmembrane receptor that shows the highest degree of homology with CCR1, an inflammatory chemokine receptor. CCRL2 mRNA was rapidly (30 minutes) and transiently (2-4 hours) regulated during dendritic cell (DC) maturation. Protein expression paralleled RNA regulation. In vivo, CCRL2 was expressed by activated DC and macrophages, but not by eosinophils and T cells. CCRL2(-/-) mice showed normal recruitment of circulating DC into the lung, but a defective trafficking of antigen-loaded lung DC to mediastinal lymph nodes. This defect was associated to a reduction in lymph node cellularity and reduced priming of T helper cell 2 response. CCRL2(-/-) mice were protected in a model of ovalbumin-induced airway inflammation, with reduced leukocyte recruitment in the BAL (eosinophils and mononuclear cells) and reduced production of the T helper cell 2 cytokines, interleukin-4 and -5, and chemokines CCL11 and CCL17. The central role of CCRL2 deficiency in DC was supported by the fact that adoptive transfer of CCRL2(-/-) antigen-loaded DC in wild-type animals recapitulated the phenotype observed in knockout mice. These data show a nonredundant role of CCRL2 in lung DC trafficking and propose a role for this receptor in the control of excessive airway inflammatory responses.",
+    "authors": [
+     "Karel Otero",
+     "Annunciata Vecchi",
+     "Emilio Hirsch",
+     "Jennifer Kearley",
+     "William Vermi",
+     "Annalisa Del Prete",
+     "Safiy\u00e8 Gonzalvo-Feo",
+     "Cec\u00edlia Garlanda",
+     "Ornella Azzolino",
+     "Laura Salogni",
+     "Clare M. Lloyd",
+     "Fabio Facchetti",
+     "Alberto Mantovani",
+     "Silvano Sozzani"
+    ],
+    "journal": "Blood",
+    "issn": "0006-4971",
+    "volumeIssue": "116(16)",
+    "language": "eng",
+    "publicationDate": "2010-07-06",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 92,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Allergens",
+     "Animals",
+     "Cell Movement",
+     "Cytokines",
+     "Dendritic Cells",
+     "Gene Deletion",
+     "Gene Expression Regulation",
+     "Inflammation",
+     "Lung",
+     "Lymph Nodes",
+     "Lymphocytes",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Receptors, CCR",
+     "Receptors, Chemokine"
+    ],
+    "keywords": [],
+    "substances": [
+     "Allergens",
+     "Ccrl2 protein, mouse",
+     "Cytokines",
+     "Receptors, CCR",
+     "Receptors, Chemokine"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_RpvOz4cuSo88wxnjJnhZuICpXbz",
+    "pmid": "36662882",
+    "pmcid": "PMC9858354",
+    "doi": "10.1371/journal.pone.0280590",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36662882/",
+    "title": "Studies with neutralizing antibodies suggest CXCL8-mediated neutrophil activation is independent of C-C motif chemokine receptor-like 2 (CCRL2) ligand binding function",
+    "abstract": "C-C motif chemokine receptor-like 2 (CCRL2) is a non-signaling 7 transmembrane receptor that binds chemotactic ligands to shape leukocyte recruitment to sites of inflammation. However, there is a lack of consensus on the ligands that directly bind CCRL2 or their functional impact. Studies with CCRL2 knockout mice have demonstrated that neutrophils have impaired degranulation and migration in response to CXCL8, where the underlying molecular mechanism is proposed to be due to the formation of CCRL2 heterodimers with the chemokine receptor CXCR2. Herein, we characterized the ligands that bind directly to CCRL2 and interrogated the impact of CCRL2 neutralization on CXCL8 signaling in neutrophils using pharmacological antibody tools. Using flow cytometry and Surface Plasmon Resonance microscopy (SPRm) cell binding experiments, we confirmed that chemerin, but not previously reported C-C chemokines, binds CCRL2. Furthermore, we identified human and mouse CCRL2 antibodies that neutralized chemerin binding to CCRL2. Unexpectedly, we found that neutralization of CCRL2 with these antibodies did not attenuate CXCL8-induced human neutrophil degranulation nor CXCL8-induced murine neutrophil recruitment to the peritoneum. Based on the observed differences in modulating CCRL2 function with neutralizing antibodies compared to the reported CCRL2 deficient murine models, we hypothesize that the ligand binding function of CCRL2 is dispensable for CXCL8 signaling in neutrophils. Finally, extensive profiling of CCRL2 expression on peripheral blood leukocytes revealed monocytes, dendritic cells (DC), and subpopulations of natural killer T (NKT) cells as additional targets, highlighting potential roles for CCRL2 in human cell types beyond neutrophils that warrants future investigation.",
+    "authors": [
+     "Zhenwei Su",
+     "Jonathan Brooks",
+     "Jeffrey W. Pelker",
+     "Tatyana Andreyeva",
+     "Hanna Sobon",
+     "Roger M. Gifford",
+     "Matthew Powers",
+     "Jing Wang",
+     "Corey Dower",
+     "Martin Hegen",
+     "Dean Messing",
+     "Alfredo Darmanin Sheehan",
+     "Joseph J. Brennan"
+    ],
+    "journal": "PloS one",
+    "issn": "1932-6203",
+    "volumeIssue": "18(1)",
+    "language": "eng",
+    "publicationDate": "2023-01-20",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 6,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Animals",
+     "Mice",
+     "Receptors, CCR",
+     "Neutrophil Activation",
+     "Antibodies, Neutralizing",
+     "Ligands",
+     "Signal Transduction",
+     "Interleukin-8",
+     "Neutrophils"
+    ],
+    "keywords": [],
+    "substances": [
+     "Receptors, CCR",
+     "Antibodies, Neutralizing",
+     "Ligands",
+     "Interleukin-8",
+     "Ccrl2 protein, mouse"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Mv9bu5q8f6pxlIQPbQBtLzMTlPl",
+    "pmid": "40183719",
+    "pmcid": null,
+    "doi": "10.1016/j.jcyt.2025.03.003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40183719/",
+    "title": "CCRL2 deficiency and dyslipidemia: implications for thrombocytopenia post allo-HSCT",
+    "abstract": "BACKGROUND: \nAllogeneic hematopoietic stem cell transplantation (allo-HSCT) has been the most effective treatment for refractory hematologic diseases. Thrombocytopenia (TP) and dyslipidemia are common complications that affect the prognosis of patients after allo-HSCT. The chemokine (c-c motif) receptor-like 2 (CCRL2) has various roles in immune and inflammatory responses, while its function in thrombopoiesis after allo-HSCT has not been reported. Therefore, this study investigated the role of CCRL2 in thrombopoiesis under conditions of dyslipidemia.\nMETHODS: \nDifferentially expressed genes in bone marrow-derived nucleated cells were analysed using next-generation RNA sequencing. Enzyme-linked immunosorbent assay (ELISA) was used to detect the concentrations of thrombopoietin (TPO) or chemerin. CCRL2 and ApoE double knockout (CCRL2-/-ApoE-/-) mice were generated by crossing CCRL2-/- mice with ApoE-/- mice. Inflammatory cytokines, megakaryocyte (MK) polyploidization, and reactive oxygen species (ROS) levels were assessed by flow cytometry. Giemsa staining of human bone marrow smears and hematoxylin and eosin (H&E) staining of paraffin-embedded murine bone marrow slices were performed to identify MK morphology. Immunoblotting was employed to analyze autophagic protein levels by detecting LC3.\nRESULTS: \nCCRL2 was significantly downregulated in platelets and MKs of TP children with impaired megakaryopoiesis, severe dyslipidemia, and strong cytokine storms. Platelet counts and high-ploidy MKs in CCRL2-/-ApoE-/- mice were significantly reduced compared to CCRL2+/+ApoE-/- and CCRL2+/+ApoE+/+ mice, accompanied by decreased ROS levels and increased autophagic protein expression.\nCONCLUSION: \nOur results demonstrated that both CCRL2 and lipid homeostasis are closely related to thrombopoiesis, and may provide potential targets for the prevention of TP after allo-HSCT.",
+    "authors": [
+     "Fei Yang",
+     "Xi Jia",
+     "Ying Liu",
+     "Shenghao Hua",
+     "Weixi Li",
+     "Xuejun Shao",
+     "Qi Wang"
+    ],
+    "journal": "Cytotherapy",
+    "issn": "1465-3249",
+    "volumeIssue": "27(9)",
+    "language": "eng",
+    "publicationDate": "2025-03-20",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Dyslipidemias",
+     "Mice",
+     "Humans",
+     "Hematopoietic Stem Cell Transplantation",
+     "Thrombocytopenia",
+     "Megakaryocytes",
+     "Mice, Knockout",
+     "Thrombopoiesis",
+     "Transplantation, Homologous",
+     "Reactive Oxygen Species",
+     "Male",
+     "Female"
+    ],
+    "keywords": [
+     "ApoE",
+     "CCRL2",
+     "allogeneic hematopoietic stem cell transplantation (allo-HSCT)",
+     "thrombocytopenia (TP)",
+     "thrombopoiesis"
+    ],
+    "substances": [
+     "Reactive Oxygen Species"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

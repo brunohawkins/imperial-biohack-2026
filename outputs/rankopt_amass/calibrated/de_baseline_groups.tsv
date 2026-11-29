@@ -1,0 +1,9 @@
+de_list	partition	>= 1 genes	>= 2 genes	>= 3 genes	>= 4 genes
+all_cell_types_log10q	v3_axes	5	1	1	1
+all_cell_types_log10q	pathway	5	3	3	2
+all_cell_types_log10q	cell_type	7	5	4	2
+all_cell_types_log10q	drug_class	6	3	3	3
+team_stand_in_pseudobulk_focus	v3_axes	6	6	4	1
+team_stand_in_pseudobulk_focus	pathway	5	5	5	3
+team_stand_in_pseudobulk_focus	cell_type	7	5	5	4
+team_stand_in_pseudobulk_focus	drug_class	6	5	4	3

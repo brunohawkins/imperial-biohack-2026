@@ -1,0 +1,257 @@
+{
+ "core": "drugcore",
+ "query": "ABCB1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_MTW0TwBtnllqOZNcLvOE05aKYXS",
+    "chemblId": "CHEMBL444172",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL444172",
+    "name": "ZOSUQUIDAR",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 1 2, with 1 investigational indication.",
+    "synonyms": [
+     "Zosuquidar"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "IHOVFYSQUDPMCN-DBEBIPAYSA-N",
+    "canonicalSmiles": "O[C@@H](COc1cccc2ncccc12)CN1CCN([C@@H]2c3ccccc3[C@@H]3[C@H](c4ccccc42)C3(F)F)CC1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "P-glycoprotein 1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000085563",
+        "symbol": "ABCB1",
+        "name": "ATP binding cassette subfamily B member 1",
+        "synonyms": [
+         "P-gp",
+         "CD243",
+         "GP170",
+         "ABC20",
+         "p-170",
+         "PGY1",
+         "MDR1",
+         "CLCS",
+         "ENPAT",
+         "P-GP"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_7T7FT5jruAKv5sxCpc5ci9omiKO",
+    "chemblId": "CHEMBL348475",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL348475",
+    "name": "TARIQUIDAR",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 11 investigational indications.",
+    "synonyms": [
+     "Tariquidar",
+     "XR-9576",
+     "XR9576"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "LGGHDPFKSSRQNS-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1cc2c(cc1OC)CN(CCc1ccc(NC(=O)c3cc(OC)c(OC)cc3NC(=O)c3cnc4ccccc4c3)cc1)CC2",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "P-glycoprotein 1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000085563",
+        "symbol": "ABCB1",
+        "name": "ATP binding cassette subfamily B member 1",
+        "synonyms": [
+         "P-gp",
+         "CD243",
+         "GP170",
+         "ABC20",
+         "p-170",
+         "PGY1",
+         "MDR1",
+         "CLCS",
+         "ENPAT",
+         "P-GP"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_GKgqCJNqQJJL46d6yWfONqDGKe6",
+    "chemblId": "CHEMBL1086218",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1086218",
+    "name": "VALSPODAR",
+    "description": "Protein drug with a maximum clinical stage of Phase 3 (across all indications), with 10 investigational indications.",
+    "synonyms": [
+     "PSC 833",
+     "PSC833",
+     "SDZ PSC 833",
+     "SDZ-PSC 833",
+     "Valspodar",
+     "psc-833"
+    ],
+    "tradeNames": [
+     "Amdray"
+    ],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "YJDYDFNKCBANTM-QCWCSKBGSA-N",
+    "canonicalSmiles": "C/C=C/C[C@@H](C)C(=O)[C@H]1C(=O)N[C@@H](C(C)C)C(=O)N(C)CC(=O)N(C)[C@@H](CC(C)C)C(=O)N[C@@H](C(C)C)C(=O)N(C)[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)N[C@H](C)C(=O)N(C)[C@@H](CC(C)C)C(=O)N(C)[C@@H](CC(C)C)C(=O)N(C)[C@@H](C(C)C)C(=O)N1C",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "P-glycoprotein 1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000085563",
+        "symbol": "ABCB1",
+        "name": "ATP binding cassette subfamily B member 1",
+        "synonyms": [
+         "P-gp",
+         "CD243",
+         "GP170",
+         "ABC20",
+         "p-170",
+         "PGY1",
+         "MDR1",
+         "CLCS",
+         "ENPAT",
+         "P-GP"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_7BnR8meu25kUBrLu3Z4Z4QKPtxq",
+    "chemblId": "CHEMBL4594298",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594298",
+    "name": "ENCEQUIDAR",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "Encequidar",
+     "HM-30181",
+     "HM30181",
+     "HM30181AK",
+     "Pgp inhibitor hm30181ak"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": "AHJUHHDDCJQACA-UHFFFAOYSA-N",
+    "canonicalSmiles": "COc1cc2c(cc1OC)CN(CCc1ccc(-n3nnc(-c4cc(OC)c(OC)cc4NC(=O)c4cc(=O)c5ccccc5o4)n3)cc1)CC2",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "P-glycoprotein 1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000085563",
+        "symbol": "ABCB1",
+        "name": "ATP binding cassette subfamily B member 1",
+        "synonyms": [
+         "P-gp",
+         "CD243",
+         "GP170",
+         "ABC20",
+         "p-170",
+         "PGY1",
+         "MDR1",
+         "CLCS",
+         "ENPAT",
+         "P-GP"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Hf1Uog25fHUA3IXYv26cqGD7KUZ",
+    "chemblId": "CHEMBL350775",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL350775",
+    "name": "BIRICODAR",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "Biricodar"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "CGVWPQOFHSAKRR-NDEPHWFRSA-N",
+    "canonicalSmiles": "COc1cc(C(=O)C(=O)N2CCCC[C@H]2C(=O)OC(CCCc2cccnc2)CCCc2cccnc2)cc(OC)c1OC",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "P-glycoprotein 1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000085563",
+        "symbol": "ABCB1",
+        "name": "ATP binding cassette subfamily B member 1",
+        "synonyms": [
+         "P-gp",
+         "CD243",
+         "GP170",
+         "ABC20",
+         "p-170",
+         "PGY1",
+         "MDR1",
+         "CLCS",
+         "ENPAT",
+         "P-GP"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Multidrug resistance-associated protein 1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000103222",
+        "symbol": "ABCC1",
+        "name": "ATP binding cassette subfamily C member 1 (ABCC1 blood group)",
+        "synonyms": [
+         "GS-X",
+         "MRP",
+         "MRP1",
+         "LTC4 transporter",
+         "ABC29",
+         "ABCC",
+         "DFNA77"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

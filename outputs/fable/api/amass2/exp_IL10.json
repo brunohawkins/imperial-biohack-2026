@@ -1,0 +1,210 @@
+{
+ "core": "biomedcore",
+ "query": "IL10 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_RFbNx9pXBv13dQLnqc7nRJmvOhD",
+    "pmid": "20671959",
+    "pmcid": "PMC2910480",
+    "doi": "10.1155/2010/621069",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20671959/",
+    "title": "Molecular Characterization of the Onset and Progression of Colitis in Inoculated Interleukin-10 Gene-Deficient Mice: A Role for PPARalpha",
+    "abstract": "The interleukin-10 gene-deficient (Il10(-/-)) mouse is a model of human inflammatory bowel disease and Ppara has been identified as one of the key genes involved in regulation of colitis in the bacterially inoculated Il10(-/-) model. The aims were to (1) characterize colitis onset and progression using a histopathological, transcriptomic, and proteomic approach and (2) investigate links between PPARalpha and IL10 using gene network analysis. Bacterial inoculation resulted in severe colitis in Il10(-/-) mice from 10 to 12 weeks of age. Innate and adaptive immune responses showed differences in gene expression relating to colitis severity. Actin cytoskeleton dynamics, innate immunity, and apoptosis-linked gene and protein expression data suggested a delayed remodeling process in 12-week-old Il10(-/-) mice. Gene expression changes in 12-week-old Il10(-/-) mice were related to PPARalpha signaling likely to control colitis, but how PPARalpha activation might regulate intestinal IL10 production remains to be determined.",
+    "authors": [
+     "Bianca Knoch",
+     "Matthew P. G. Barnett",
+     "Janine M. Cooney",
+     "Warren C. McNabb",
+     "Diane Barraclough",
+     "William A. Laing",
+     "Shuotun Zhu",
+     "Zaneta A. Park",
+     "Paul Maclean",
+     "Scott O. Knowles",
+     "Nicole C. Roy"
+    ],
+    "journal": "PPAR research",
+    "issn": "1687-4757",
+    "volumeIssue": "2010",
+    "language": "eng",
+    "publicationDate": "2010-06-30",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 20,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Xffg5PlAvfWz9LBCIRCgo7CkLkF",
+    "pmid": "20951137",
+    "pmcid": "PMC3006653",
+    "doi": "10.1053/j.gastro.2010.09.047",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20951137/",
+    "title": "Colitis and intestinal inflammation in IL10-/- mice results from IL-13R\u03b12-mediated attenuation of IL-13 activity",
+    "abstract": "BACKGROUND & AIMS: \nThe cytokine interleukin (IL)-10 is required to maintain immune homeostasis in the gastrointestinal tract. IL-10 null mice spontaneously develop colitis or are more susceptible to induction of colitis by infections, drugs, and autoimmune reactions. IL-13 regulates inflammatory conditions; its activity might be compromised by the IL-13 decoy receptor (IL-13R\u03b12).\nMETHODS: \nWe examined the roles of IL-13 and IL-13R\u03b12 in intestinal inflammation in mice. To study the function of IL-13R\u03b12, il10(-/-) mice were crossed with il13r\u03b12(-/-) to generate il10(-/-)il13r\u03b12(-/-) double knockout (dKO) mice. Colitis was induced with the gastrointestinal toxin piroxicam or Trichuris muris infection.\nRESULTS: \nInduction of colitis by interferon (IFN)-\u03b3 or IL-17 in IL-10 null mice requires IL-13R\u03b12. Following exposure of il10(-/-) mice to piroxicam or infection with T muris, production of IL-13R\u03b12 increased, resulting in decreased IL-13 bioactivity and increased inflammation in response to IFN-\u03b3 or IL-17A. In contrast to il10(-/-) mice, dKO mice were resistant to piroxicam-induced colitis; they also developed less severe colitis during chronic infection with T muris infection. In both models, resistance to IFN-\u03b3 and IL-17-mediated intestinal inflammation was associated with increased IL-13 activity. Susceptibility to colitis was restored when the dKO mice were injected with monoclonal antibodies against IL-13, confirming its protective role.\nCONCLUSIONS: \nColitis and intestinal inflammation in IL10(-/-) mice results from IL-13R\u03b12-mediated attenuation of IL-13 activity. In the absence of IL-13R\u03b12, IL-13 suppresses proinflammatory Th1 and Th17 responses. Reagents that block the IL-13 decoy receptor IL-13R\u03b12 might be developed for inflammatory bowel disease associated with increased levels of IFN-\u03b3 and IL-17.",
+    "authors": [
+     "Mark S. Wilson",
+     "Thirumalai R. Ramalingam",
+     "Aymeric Rivollier",
+     "Kevin Shenderov",
+     "Margaret Mentink\u2010Kane",
+     "Satish K. Madala",
+     "Allen W. Cheever",
+     "David Artis",
+     "Brian L. Kelsall",
+     "Thomas A. Wynn"
+    ],
+    "journal": "Gastroenterology",
+    "issn": "0016-5085",
+    "volumeIssue": "140(1)",
+    "language": "eng",
+    "publicationDate": "2010-10-14",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, N.I.H., Intramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 104,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Female",
+     "Gastroenteritis",
+     "Interferon-gamma",
+     "Interleukin-10",
+     "Interleukin-13",
+     "Interleukin-13 Receptor alpha2 Subunit",
+     "Interleukin-17",
+     "Mice",
+     "Mice, Inbred BALB C",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Piroxicam",
+     "Trichuriasis"
+    ],
+    "keywords": [],
+    "substances": [
+     "Interleukin-13",
+     "Interleukin-13 Receptor alpha2 Subunit",
+     "Interleukin-17",
+     "Interleukin-10",
+     "Piroxicam",
+     "Interferon-gamma"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_UNbwZ5jwZpqO0YkwLAPfFSZDhXG",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/jcag/gwz047.234",
+    "url": "https://doi.org/10.1093/jcag/gwz047.234",
+    "title": "A235 THE INFLUENCE OF IL10 ON COLITIS DEVELOPMENT IN NOD2 DEFICIENT MICE",
+    "abstract": "Abstract Background Inflammatory bowel disease (IBD) risk genes include interleukin-10 (IL10) and nucleotide-binding oligomerization domain-containing protein 2 (NOD2). Although their specific roles in intestinal inflammation are unclear, these proteins are involved in modulating host-microbe interactions and intestinal homeostasis. Aims Since IL10 is an anti-inflammatory cytokine that maintains intestinal homeostasis, we hypothesized that mice deficient for both IL10 and NOD2 would be more susceptible to colitis than mice with only the NOD2 deletion. Methods In-house generated NOD2-/- x IL10-/- (double knockout) and NOD2-/- x IL10+/+ littermate mice of varying ages (3\u201320 weeks of age) were weighed and stools samples were collected at weekly intervals. Lipocalin-2 (LCN-2) levels were quantified in stool by ELISA. A subset of mice from each genotype received 3.5% dextran sulfate sodium (DSS) supplemented water for 5 days starting at eight weeks of age. Mice were sacrificed after two days of regular water, on day 8. Results Untreated NOD2-/- x IL10+/+ mice showed higher fecal LCN-2 compared to NOD2-/- x IL10-/- mice at all ages, although this trend was not significant. Within DSS-treated mice, LCN-2 levels in stool collected at sacrifice (on day 8) were significantly higher in NOD2-/- x IL10+/+ mice, compared to NOD2-/- x IL10-/- mice. Moreover, only 50% (2 of 4) of the NOD2-/- x IL10+/+ DSS-treated mice survived to day 8, whereas all four NOD2-/- x IL10-/- DSS-treated mice survived. Conclusions Fecal LCN-2 indicates the extent of neutrophil infiltration, which is reflective of the severity of intestinal inflammation. As such, LCN-2 levels suggest that NOD2-/- x IL10+/+ mice have higher baseline inflammation and are more susceptible to DSS-induced colitis than double knockout NOD2-/- x IL10-/- mice. These results are contrary to our hypothesis that combining IL10 and NOD2 deficiency would increase colitis susceptibility as compared to NOD2 deficiency alone. This suggests that the absence of IL10 may actually reduce the severity of DSS-induced colitis in NOD2 deficient mice. The role of IL10 in modulating the gut microbiome using this model remains to be assessed. Funding Agencies CAG",
+    "authors": [
+     "M D Gryfe",
+     "Kenneth Croitoru",
+     "Ashleigh Goethel",
+     "Andrew A. Luchak"
+    ],
+    "journal": "Journal of the Canadian Association of Gastroenterology",
+    "issn": "2515-2084",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2020-02-01",
+    "lastUpdateDate": "2026-09-21",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "NOD2",
+     "Interleukin 10",
+     "Colitis",
+     "Inflammation",
+     "Feces",
+     "Biology",
+     "Immunology",
+     "Medicine",
+     "Cytokine",
+     "Internal medicine",
+     "Crohn's disease",
+     "Disease",
+     "Microbiology"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_CM7rVuf5igPb5PVkYN1AtUjPQL5",
+    "pmid": "19133689",
+    "pmcid": "PMC2763592",
+    "doi": "10.1002/ibd.20850",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19133689/",
+    "title": "Gene expression patterns in experimental colitis in IL-10-deficient mice",
+    "abstract": "BACKGROUND: \nWhile others have described gene expression patterns in humans with inflammatory bowel diseases and animals with chemically induced colitis, a genome-wide comparison of gene expression in genetically susceptible animals that develop spontaneous colitis has not been reported.\nMETHODS: \nWe used microarray technology to compare gene expression profiles in cecal specimens from specific pathogen-free IL10-deficient (IL10-/-) mice with colitis and normal wildtype (WT) mice. RNA isolated from ceca of IL10-/- and WT mice was subjected to microarray analysis. The results were confirmed by real-time polymerase chain reaction (PCR) and immunofluorescence microscopy of selected molecules. Expression of the selected genes in dextran sodium sulfate (DSS)-treated mice with colitis and epithelial cell lines activated with pathophysiologic stimuli was measured by real-time PCR.\nRESULTS: \nHistological inflammation of the colon and IL-12/23p40 secretion from intestinal explants were greater in IL10-/- and DSS-treated mice versus WT and untreated mice. Microarray analysis demonstrated >10-fold induction of the following molecules in the ceca of IL10-/- mice: mitochondrial ribosomal protein-L33, aquaporin-4, indoleamine-pyrrole-2,3-dioxygenase, and MHC class II with 63, 25, 20, and 12-fold increases, respectively. Cytochrome-P450, pancreatic lipase-related protein-2, and transthyretin were downregulated in IL10-/- mice. MHC II was increased throughout the colon, and aquaporin-4 was increased in the basolateral aspect of cecal epithelial cells. MHC II mRNA was increased in epithelial cells treated with IFN-gamma, but not TNF or Toll-like receptor ligands.\nCONCLUSIONS: \nAlthough most upregulated genes in experimental colitis are immune-related, aquaporin-4 and mitochondrial ribosomal protein-L33, which have not been previously associated with inflammation, were most highly upregulated.",
+    "authors": [
+     "Jonathan J. Hansen",
+     "Lisa Holt",
+     "Balfour R. Sartor"
+    ],
+    "journal": "Inflammatory bowel diseases",
+    "issn": "1078-0998",
+    "volumeIssue": "15(6)",
+    "language": "eng",
+    "publicationDate": "2009-06-01",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 57,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Aquaporin 4",
+     "Cecum",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Expression Profiling",
+     "Gene Expression Regulation",
+     "Histocompatibility Antigens Class II",
+     "Interleukin-10",
+     "Mice",
+     "Mice, Mutant Strains",
+     "Oligonucleotide Array Sequence Analysis",
+     "Ribosomal Proteins",
+     "Th1 Cells"
+    ],
+    "keywords": [],
+    "substances": [
+     "Aqp4 protein, mouse",
+     "Aquaporin 4",
+     "Histocompatibility Antigens Class II",
+     "Ribosomal Proteins",
+     "Interleukin-10"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,493 @@
+{
+ "core": "genecore",
+ "query": "DLD",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_5y9iWyQBwXYfSao6ZZcXsWxNI1M",
+    "ensemblGeneId": "ENSG00000091140",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2898",
+    "symbol": "DLD",
+    "name": "dihydrolipoamide dehydrogenase",
+    "synonyms": [
+     "DLDH",
+     "E3",
+     "OGDC-E3",
+     "LAD",
+     "GCSL",
+     "PHE3",
+     "DLDD"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the class-I pyridine nucleotide-disulfide oxidoreductase family. The encoded protein has been identified as a moonlighting protein based on its ability to perform mechanistically distinct functions. In homodimeric form, the encoded protein functions as a dehydrogenase and is found in several multi-enzyme complexes that regulate energy metabolism. However, as a monomer, this protein can function as a protease. Mutations in this gene have been identified in patients with E3-deficient maple syrup urine disease and lipoamide dehydrogenase deficiency. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Jan 2014]",
+    "location": "7q31.1",
+    "chromosome": "7",
+    "strand": "+",
+    "entrezGeneId": "1738",
+    "hgncId": "HGNC:2898",
+    "uniprotIds": [
+     "P09622"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1547",
+      "name": "Pyruvate dehydrogenase complex subunits"
+     },
+     {
+      "id": "2022",
+      "name": "Oxoglutarate dehydrogenase complex subunits"
+     },
+     {
+      "id": "2258",
+      "name": "Flavoproteins"
+     },
+     {
+      "id": "3647",
+      "name": "Oxoadipate dehydrogenase complex subunits"
+     },
+     {
+      "id": "3649",
+      "name": "Branched chain alpha-keto acid dehydrogenase complex subunits"
+     },
+     {
+      "id": "4070",
+      "name": "Oxidoreductases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000205402.10",
+     "NM_000108.5"
+    ],
+    "omimId": [
+     "238331"
+    ],
+    "orphanet": "121102",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Oxidoreductase"
+     ],
+     "leafChemblClassId": 10
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 204,
+      "expected": 199.56,
+      "oe": 1.0222,
+      "oeLower": 0.9121,
+      "oeUpper": 1.148,
+      "constraintZ": -0.1874
+     },
+     "missense": {
+      "observed": 541,
+      "expected": 608.64,
+      "oe": 0.8889,
+      "oeLower": 0.8285,
+      "oeUpper": 0.9543,
+      "constraintZ": 1.1694
+     },
+     "lossOfFunction": {
+      "observed": 36,
+      "expected": 62.181,
+      "oe": 0.5789,
+      "oeLower": 0.4438,
+      "oeUpper": 0.7645,
+      "loeuf": 0.7645,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6785
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 275,
+     "meanGeneEffect": -0.2889,
+     "medianGeneEffect": -0.2229,
+     "minGeneEffect": -1.8507,
+     "topDependencies": [
+      {
+       "cellLineName": "OCUB-M",
+       "depmapId": "ACH-002179",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.8507,
+       "expression": null
+      },
+      {
+       "cellLineName": "HCC1806",
+       "depmapId": "ACH-000624",
+       "tissue": "breast",
+       "disease": "Breast Ductal Carcinoma In Situ",
+       "geneEffect": -1.7452,
+       "expression": 5.6407
+      },
+      {
+       "cellLineName": "SU-DHL-5",
+       "depmapId": "ACH-000660",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.7355,
+       "expression": 6.5855
+      },
+      {
+       "cellLineName": "YCUB-2",
+       "depmapId": "ACH-003590",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -1.718,
+       "expression": 6.8696
+      },
+      {
+       "cellLineName": "CHRF-288-11",
+       "depmapId": "ACH-003273",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.6478,
+       "expression": 7.5786
+      },
+      {
+       "cellLineName": "SU-DHL-8",
+       "depmapId": "ACH-000656",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.3876,
+       "expression": 6.1306
+      },
+      {
+       "cellLineName": "Reh",
+       "depmapId": "ACH-000960",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -1.3826,
+       "expression": 6.7171
+      },
+      {
+       "cellLineName": "NCI-H322",
+       "depmapId": "ACH-000837",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.3648,
+       "expression": 5.0624
+      },
+      {
+       "cellLineName": "OCI-LY-19",
+       "depmapId": "ACH-000124",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.3309,
+       "expression": 5.6749
+      },
+      {
+       "cellLineName": "JHOS-4",
+       "depmapId": "ACH-000584",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.3223,
+       "expression": 6.3288
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_a0OCV54lGfFv0CpOy6VjdZ1Dz6J",
+    "ensemblGeneId": "ENSG00000166816",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:19708",
+    "symbol": "LDHD",
+    "name": "lactate dehydrogenase D",
+    "synonyms": [
+     "DLD",
+     "Lactate dehydrogenase D",
+     "DLACD"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene belongs to the D-isomer specific 2-hydroxyacid dehydrogenase family. The similar protein in yeast has both D-lactate and D-glycerate dehydrogenase activities. Alternative splicing occurs at this locus and two transcript variants encoding distinct isoforms have been identified. [provided by RefSeq, Jul 2008]",
+    "location": "16q23.1",
+    "chromosome": "16",
+    "strand": "-",
+    "entrezGeneId": "197257",
+    "hgncId": "HGNC:19708",
+    "uniprotIds": [
+     "Q86WU2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2258",
+      "name": "Flavoproteins"
+     },
+     {
+      "id": "3558",
+      "name": "D-lactate dehydrogenase family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000450168.3",
+     "NM_194436.3"
+    ],
+    "omimId": [
+     "607490"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 350,
+      "expected": 288.55,
+      "oe": 1.213,
+      "oeLower": 1.1116,
+      "oeUpper": 1.3252,
+      "constraintZ": -2.1585
+     },
+     "missense": {
+      "observed": 747,
+      "expected": 668.03,
+      "oe": 1.1182,
+      "oeLower": 1.0532,
+      "oeUpper": 1.1879,
+      "constraintZ": -1.303
+     },
+     "lossOfFunction": {
+      "observed": 58,
+      "expected": 52.933,
+      "oe": 1.0957,
+      "oeLower": 0.8871,
+      "oeUpper": 1.3635,
+      "loeuf": 1.3635,
+      "pli": 0,
+      "loeufDecile": 8,
+      "loeufRank": 15462
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1256,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0425,
+     "medianGeneEffect": -0.0405,
+     "minGeneEffect": -0.7406,
+     "topDependencies": [
+      {
+       "cellLineName": "COR-L279",
+       "depmapId": "ACH-000257",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.7406,
+       "expression": 0.3132
+      },
+      {
+       "cellLineName": "MC-IXC",
+       "depmapId": "ACH-002160",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.5153,
+       "expression": null
+      },
+      {
+       "cellLineName": "EBC-1",
+       "depmapId": "ACH-000563",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5063,
+       "expression": 0.1958
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_WoBHiebDxDBOz8P7belnRknaYth",
+    "ensemblGeneId": "ENSG00000071889",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13749",
+    "symbol": "FAM3A",
+    "name": "FAM3 metabolism regulating signaling molecule A",
+    "synonyms": [
+     "DXS560S",
+     "2-19",
+     "XAP-7",
+     "2.19",
+     "DLD"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a cytokine-like protein. The expression of this gene may be regulated by peroxisome proliferator-activated receptor gamma, and the encoded protein may be involved in the regulation of glucose and lipid metabolism. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Aug 2013]",
+    "location": "Xq28",
+    "chromosome": "X",
+    "strand": "-",
+    "entrezGeneId": "60343",
+    "hgncId": "HGNC:13749",
+    "uniprotIds": [
+     "P98173"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000447601.7",
+     "NM_021806.4"
+    ],
+    "omimId": [
+     "300492"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "UniProt SigP or TMHMM",
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 108,
+      "expected": 90.182,
+      "oe": 1.1976,
+      "oeLower": 1.0247,
+      "oeUpper": 1.4052,
+      "constraintZ": -1.1195
+     },
+     "missense": {
+      "observed": 154,
+      "expected": 216.61,
+      "oe": 0.711,
+      "oeLower": 0.6237,
+      "oeUpper": 0.8127,
+      "constraintZ": 1.8144
+     },
+     "lossOfFunction": {
+      "observed": 5,
+      "expected": 18.139,
+      "oe": 0.2756,
+      "oeLower": 0.1441,
+      "oeUpper": 0.5796,
+      "loeuf": 0.5796,
+      "pli": 0.9051,
+      "loeufDecile": 2,
+      "loeufRank": 4340
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 5,
+     "meanGeneEffect": 0.0594,
+     "medianGeneEffect": 0.0632,
+     "minGeneEffect": -0.5724,
+     "topDependencies": [
+      {
+       "cellLineName": "SUM-149PT",
+       "depmapId": "ACH-001390",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.5724,
+       "expression": 6.1186
+      },
+      {
+       "cellLineName": "KS-1",
+       "depmapId": "ACH-000631",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.5546,
+       "expression": 4.5355
+      },
+      {
+       "cellLineName": "G-401",
+       "depmapId": "ACH-000096",
+       "tissue": "kidney",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -0.5442,
+       "expression": 4.6278
+      },
+      {
+       "cellLineName": "PACADD-188",
+       "depmapId": "ACH-001382",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.536,
+       "expression": 4.6336
+      },
+      {
+       "cellLineName": "AGS",
+       "depmapId": "ACH-000880",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5005,
+       "expression": 4.9109
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

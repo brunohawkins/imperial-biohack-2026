@@ -1,0 +1,1362 @@
+{
+ "core": "trialcore",
+ "query": "bc8 131i Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_G55C5frjih5K1facuinJF08vjeF",
+    "nctId": "NCT00119366",
+    "registryId": "NCT00119366",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00119366",
+    "url": "https://clinicaltrials.gov/study/NCT00119366",
+    "briefTitle": "Iodine I 131 Monoclonal Antibody BC8, Fludarabine Phosphate, Total Body Irradiation, and Donor Stem Cell Transplant Followed by Cyclosporine and Mycophenolate Mofetil in Treating Patients With Advanced Acute Myeloid Leukemia or Myelodysplastic Syndrome",
+    "officialTitle": "A Phase II Trial Combining Radiolabeled BC8 (Anti-CD45) Antibody With Fludarabine and Low Dose TBI Followed by Related or Unrelated PBSC Infusion and Post-Transplant Immunosuppression for Patients With Advanced AML or High Risk Myelodysplastic Syndrome",
+    "briefSummary": "This phase II trial studies the side effects and best dose of iodine I 131 monoclonal antibody BC8 when given together with fludarabine phosphate, total-body irradiation, and donor stem cell transplant followed by cyclosporine and mycophenolate mofetil in treating patients with acute myeloid leukemia or myelodysplastic syndrome that has spread to other places in the body and usually cannot be cured or controlled with treatment. Giving chemotherapy drugs, such as fludarabine phosphate, and total-body irradiation before a donor peripheral blood stem cell transplant helps stop the growth of cancer or abnormal cells and helps stop the patient's immune system from rejecting the donor's stem cells. Also, radiolabeled monoclonal antibodies, such as iodine I 131 monoclonal antibody BC8, can find cancer cells and carry cancer-killing substances to them without harming normal cells. When the healthy stem cells from a donor are infused into the patient they may help the patient's bone marrow make stem cells, red blood cells, white blood cells, and platelets. Sometimes the transplanted cells from a donor can make an immune response against the body's normal cells. Giving fludarabine phosphate and total-body irradiation before the transplant together with cyclosporine and mycophenolate mofetil after the transplant may stop this from happening. Giving a radiolabeled monoclonal antibody together with donor stem cell transplant, cyclosporine, and mycophenolate mofetil may be an effective treatment for advanced acute myeloid leukemia or myelodysplastic syndromes.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2003-05-31",
+    "primaryCompletionDate": "2014-08-31",
+    "completionDate": "2019-05-08",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 18,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Fred Hutchinson Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Fred Hutchinson Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Bzv2QyPJykNj5U19Jmt5oD3Em45",
+      "name": "Fred Hutch Cancer Center",
+      "rorId": "007ps6h72",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Adult Acute Myeloid Leukemia With 11q23 (MLL) Abnormalities",
+     "Adult Acute Myeloid Leukemia With Del(5q)",
+     "Adult Acute Myeloid Leukemia With Inv(16)(p13;q22)",
+     "Adult Acute Myeloid Leukemia With t(15;17)(q22;q12)",
+     "Adult Acute Myeloid Leukemia With t(16;16)(p13;q22)",
+     "Adult Acute Myeloid Leukemia With t(8;21)(q22;q22)",
+     "Childhood Myelodysplastic Syndromes",
+     "Chronic Myelomonocytic Leukemia",
+     "Previously Treated Myelodysplastic Syndromes",
+     "Recurrent Adult Acute Myeloid Leukemia",
+     "Recurrent Childhood Acute Myeloid Leukemia",
+     "Refractory Anemia With Excess Blasts in Transformation",
+     "Refractory Anemia With Excess Blasts",
+     "Refractory Anemia With Ringed Sideroblasts",
+     "Refractory Cytopenia With Multilineage Dysplasia",
+     "Secondary Acute Myeloid Leukemia",
+     "Secondary Myelodysplastic Syndromes"
+    ],
+    "conditionMeshTerms": [
+     "Anemia, Refractory, with Excess of Blasts",
+     "Congenital Abnormalities",
+     "Leukemia, Myeloid, Acute",
+     "Leukemia, Myelomonocytic, Chronic"
+    ],
+    "interventionTypes": [
+     "OTHER",
+     "DRUG",
+     "RADIATION",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "laboratory biomarker analysis",
+     "cyclosporine",
+     "fludarabine phosphate",
+     "iodine I 131 monoclonal antibody BC8",
+     "mycophenolate mofetil",
+     "allogeneic hematopoietic stem cell transplantation",
+     "peripheral blood stem cell transplantation",
+     "total-body irradiation"
+    ],
+    "interventionMeshTerms": [
+     "Cyclosporine",
+     "fludarabine phosphate",
+     "Mycophenolic Acid",
+     "Peripheral Blood Stem Cell Transplantation",
+     "Whole-Body Irradiation"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "1809.00",
+    "secondaryIds": [
+     "P30CA015704",
+     "NCI-2010-00234"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Dose-limiting Toxicities (DLT) 100 Days After Transplant"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Participants With 100% Donor Chimerism at Day 28 and Day 84",
+     "Number of Participants With Transplant Related Mortality Within 100 Days After Transplant",
+     "Participant Disease Response Within 4 Weeks After Transplant",
+     "Severity of Acute GVHD in Patients Who Completed the Study Treatment",
+     "Two-year Disease-free Survival of Study Participants Who Completed the Study Regimen"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 50,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2022-08-01",
+    "whyStopped": "Funding ended before target accrual was reached; participants are no longer being examined or receiving intervention.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose Level 10: 28 Gy iodine-131 monoclonal antibody BC8",
+      "description": "RADIOIMMUNOTHERAPY: Patients receive therapeutic iodine I 131 monoclonal antibody BC8 IV on day -12.\nCONDITIONING: Patients receive fludarabine phosphate IV on days -4 to -2 and undergo TBI on day 0.\nTRANSPLANTATION: After completion of TBI, patients undergo allogeneic PBSC transplant on day 0.\nIMMUNOSUPPRESSION: Patients with a matched related donor receive cyclosporine IV or PO BID on days -3 to 56 followed by a taper to day 180 in the absence of graft-versus-host disease. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO 2 BID on days 0 to 27. Patients with a matched unrelated donor receive cyclosporine IV or PO BID on days -3 to 100 followed by a taper to day 180. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO TID on days 0 to 40 followed by a taper to day 96."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose Level 1: 12 Gy iodine-131 monoclonal antibody BC8",
+      "description": "RADIOIMMUNOTHERAPY: Patients receive therapeutic iodine I 131 monoclonal antibody BC8 IV on day -12.\nCONDITIONING: Patients receive fludarabine phosphate IV on days -4 to -2 and undergo TBI on day 0.\nTRANSPLANTATION: After completion of TBI, patients undergo allogeneic PBSC transplant on day 0.\nIMMUNOSUPPRESSION: Patients with a matched related donor receive cyclosporine IV or PO BID on days -3 to 56 followed by a taper to day 180 in the absence of graft-versus-host disease. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO 2 BID on days 0 to 27. Patients with a matched unrelated donor receive cyclosporine IV or PO BID on days -3 to 100 followed by a taper to day 180. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO TID on days 0 to 40 followed by a taper to day 96."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose Level 7: 22 Gy iodine-131 monoclonal antibody BC8",
+      "description": "RADIOIMMUNOTHERAPY: Patients receive therapeutic iodine I 131 monoclonal antibody BC8 IV on day -12.\nCONDITIONING: Patients receive fludarabine phosphate IV on days -4 to -2 and undergo TBI on day 0.\nTRANSPLANTATION: After completion of TBI, patients undergo allogeneic PBSC transplant on day 0.\nIMMUNOSUPPRESSION: Patients with a matched related donor receive cyclosporine IV or PO BID on days -3 to 56 followed by a taper to day 180 in the absence of graft-versus-host disease. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO 2 BID on days 0 to 27. Patients with a matched unrelated donor receive cyclosporine IV or PO BID on days -3 to 100 followed by a taper to day 180. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO TID on days 0 to 40 followed by a taper to day 96."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose Level 8: 24 Gy iodine-131 monoclonal antibody BC8",
+      "description": "RADIOIMMUNOTHERAPY: Patients receive therapeutic iodine I 131 monoclonal antibody BC8 IV on day -12.\nCONDITIONING: Patients receive fludarabine phosphate IV on days -4 to -2 and undergo TBI on day 0.\nTRANSPLANTATION: After completion of TBI, patients undergo allogeneic PBSC transplant on day 0.\nIMMUNOSUPPRESSION: Patients with a matched related donor receive cyclosporine IV or PO BID on days -3 to 56 followed by a taper to day 180 in the absence of graft-versus-host disease. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO 2 BID on days 0 to 27. Patients with a matched unrelated donor receive cyclosporine IV or PO BID on days -3 to 100 followed by a taper to day 180. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO TID on days 0 to 40 followed by a taper to day 96."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose Level 9: 26 Gy iodine-131 monoclonal antibody BC8",
+      "description": "RADIOIMMUNOTHERAPY: Patients receive therapeutic iodine I 131 monoclonal antibody BC8 IV on day -12.\nCONDITIONING: Patients receive fludarabine phosphate IV on days -4 to -2 and undergo TBI on day 0.\nTRANSPLANTATION: After completion of TBI, patients undergo allogeneic PBSC transplant on day 0.\nIMMUNOSUPPRESSION: Patients with a matched related donor receive cyclosporine IV or PO BID on days -3 to 56 followed by a taper to day 180 in the absence of graft-versus-host disease. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO 2 BID on days 0 to 27. Patients with a matched unrelated donor receive cyclosporine IV or PO BID on days -3 to 100 followed by a taper to day 180. Beginning 4-6 hours after PBSC transplant, these patients also receive mycophenolate mofetil PO TID on days 0 to 40 followed by a taper to day 96."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_15DDRebQsMOdzrHqmQX4Zj0ak1U",
+    "nctId": "NCT00860171",
+    "registryId": "NCT00860171",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00860171",
+    "url": "https://clinicaltrials.gov/study/NCT00860171",
+    "briefTitle": "Iodine I 131 Monoclonal Antibody BC8 Before Autologous Stem Cell Transplant in Treating Patients With Relapsed or Refractory Hodgkin Lymphoma or Non-Hodgkin Lymphoma",
+    "officialTitle": "A Study Evaluating Escalating Doses of 131I-BC8 (Anti-CD45) Antibody Followed by Autologous Stem Cell Transplantation for Relapsed or Refractory Lymphoid Malignancies",
+    "briefSummary": "This phase I trial studies the side effects and best dose of iodine I 131 monoclonal antibody BC8 when given before autologous stem cell transplant in treating patients with Hodgkin lymphoma or non-Hodgkin lymphoma that has returned after a period of improvement or does not respond to treatment. Radiolabeled monoclonal antibodies, such as iodine I 131 monoclonal antibody BC8, can find cancer cells and carry cancer-killing substances to them without harming normal cells. Giving iodine I 131 monoclonal antibody BC8 before an autologous stem cell transplant may kill more cancer cells.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-02-28",
+    "primaryCompletionDate": "2015-03-31",
+    "completionDate": "2020-03-21",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 16,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Fred Hutchinson Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Fred Hutchinson Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Bzv2QyPJykNj5U19Jmt5oD3Em45",
+      "name": "Fred Hutch Cancer Center",
+      "rorId": "007ps6h72",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Recurrent B-Cell Non-Hodgkin Lymphoma",
+     "Recurrent Hodgkin Lymphoma",
+     "Recurrent T-Cell Non-Hodgkin Lymphoma",
+     "Refractory B-Cell Non-Hodgkin Lymphoma",
+     "Refractory Hodgkin Lymphoma",
+     "Refractory T-Cell Non-Hodgkin Lymphoma"
+    ],
+    "conditionMeshTerms": [
+     "Hodgkin Disease",
+     "Lymphoma, B-Cell",
+     "Lymphoma, T-Cell"
+    ],
+    "interventionTypes": [
+     "PROCEDURE",
+     "OTHER",
+     "RADIATION"
+    ],
+    "interventionNames": [
+     "Autologous Hematopoietic Stem Cell Transplantation",
+     "Laboratory Biomarker Analysis",
+     "Iodine I 131 Monoclonal Antibody BC8"
+    ],
+    "interventionMeshTerms": [
+     "Iodine-131"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "2238.00",
+    "secondaryIds": [
+     "P01CA044991",
+     "P30CA015704",
+     "NCI-2010-00128"
+    ],
+    "primaryOutcomeMeasures": [
+     "I-131 Activity Administered",
+     "Maximum Tolerated Dose (MTD) of I-131-BC8 That Can be Delivered Prior to Transplant"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse Events",
+     "Overall Survival",
+     "Progression-free Survival",
+     "Relapse Rate"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2017-10-12",
+    "whyStopped": "Terminated due to lack of funding",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (iodine I 131 monoclonal antibody B, autologous HCT)",
+      "description": "Patients receive a dosimetric dose of iodine I 131 monoclonal antibody BC8 IV on day -20 and a therapeutic dose on day -11. Before day -20, patients may also receive up to 2 additional dosimetric doses of iodine I 131 monoclonal antibody BC8 IV approximately 1-2 weeks apart. Patients then undergo autologous stem cell transplantation on day 0."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_WQPSkrdomfpMWB2HaANVflrFsSP",
+    "nctId": "NCT00005940",
+    "registryId": "NCT00005940",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00005940",
+    "url": "https://clinicaltrials.gov/study/NCT00005940",
+    "briefTitle": "Radiolabeled BC8 Antibody, Busulfan, Cyclophosphamide Followed by Donor Stem Cell Transplant in Treating Patients With Acute Myelogenous Leukemia in First Remission",
+    "officialTitle": "Phase II Study of Radiolabeled BC8 (Anti-CD45) Antibody Combined With Busulfan and Cyclophosphamide as Treatment for Acute Myelogenous Leukemia in First Remission Followed by HLA-Identical Related Peripheral Blood Stem Cell Transplantation",
+    "briefSummary": "This phase II trial studies how well iodine I 131 monoclonal antibody BC8, busulfan, and cyclophosphamide followed by donor stem cell transplant works in treating patients with acute myeloid leukemia that has decreased or disappeared, but the cancer may still be in the body. Giving chemotherapy drugs, such as busulfan and cyclophosphamide before a donor peripheral blood stem cell transplant helps stop the growth of cancer or abnormal cells and helps stop the patient's immune system from rejecting the donor's stem cells. Also, radiolabeled monoclonal antibodies, such as iodine I 131 monoclonal antibody BC8, can find cancer cells and carry cancer-killing substances to them without harming normal cells. When the stem cells from a related donor, that closely matches the patient's blood, are infused into the patient they may help the patient's bone marrow make stem cells, red blood cells, white blood cells, and platelets.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "1999-10-31",
+    "primaryCompletionDate": "2006-01-31",
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 18,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Fred Hutchinson Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Fred Hutchinson Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Bzv2QyPJykNj5U19Jmt5oD3Em45",
+      "name": "Fred Hutch Cancer Center",
+      "rorId": "007ps6h72",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Adult Acute Myeloid Leukemia With 11q23 (MLL) Abnormalities",
+     "Adult Acute Myeloid Leukemia With Del(5q)",
+     "Adult Acute Myeloid Leukemia With Inv(16)(p13;q22)",
+     "Adult Acute Myeloid Leukemia With t(15;17)(q22;q12)",
+     "Adult Acute Myeloid Leukemia With t(16;16)(p13;q22)",
+     "Adult Acute Myeloid Leukemia With t(8;21)(q22;q22)",
+     "Adult Acute Myeloid Leukemia in Remission"
+    ],
+    "conditionMeshTerms": [
+     "Congenital Abnormalities"
+    ],
+    "interventionTypes": [
+     "OTHER",
+     "DRUG",
+     "RADIATION",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "laboratory biomarker analysis",
+     "cyclosporine",
+     "cyclophosphamide",
+     "methotrexate",
+     "iodine I 131 monoclonal antibody BC8",
+     "busulfan",
+     "allogeneic bone marrow transplantation",
+     "allogeneic hematopoietic stem cell transplantation",
+     "peripheral blood stem cell transplantation"
+    ],
+    "interventionMeshTerms": [
+     "Busulfan",
+     "Cyclophosphamide",
+     "Cyclosporine",
+     "merphos",
+     "Methotrexate",
+     "Peripheral Blood Stem Cell Transplantation",
+     "Transplantation"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "1470.00",
+    "secondaryIds": [
+     "P01CA044991",
+     "P30CA015704",
+     "NCI-2013-01361",
+     "1470",
+     "CDR0000067778",
+     "FHCRC-1470.00",
+     "NCI-H00-0056"
+    ],
+    "primaryOutcomeMeasures": [
+     "Disease-free survival (DFS)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall survival (OS)",
+     "Relapse of AML patients",
+     "Transplant-related mortality"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (radiolabeled BC8, chemotherapy, PBSCT)",
+      "description": "RADIOLABELED ANTIBODY: Patients receive iodine I 131 monoclonal antibody BC8 IV on day -13.\nCHEMOTHERAPY: Patients receive busulfan PO every 6 hours on days -7 to -4 and cyclophosphamide IV on days -3 and -2.\nTRANSPLANT: Patients undergo allogeneic PBSC or BM transplant on day 0.\nGRAFT-VS-HOST DISEASE PREVENTION: Patients receive cyclosporine IV or PO every 12 hours on days -1 to 50 with a taper to day 180. Patients also receive methotrexate IV on days 1, 3, 6, and 11."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_2ui06qMoYbf8DCBsvALQ6rpItfp",
+    "nctId": "NCT01678443",
+    "registryId": "NCT01678443",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01678443",
+    "url": "https://clinicaltrials.gov/study/NCT01678443",
+    "briefTitle": "Monoclonal Antibody Therapy Before Stem Cell Transplant in Treating Patients With Relapsed or Refractory Lymphoid Malignancies",
+    "officialTitle": "A Phase I Study Evaluating Escalating Doses of 90Y-BC8-DOTA (Anti-CD45) Antibody Followed by Autologous Stem Cell Transplantation for Relapsed or Refractory Lymphoid Malignancies",
+    "briefSummary": "This phase I trial studies the side effects and best dose of monoclonal antibody therapy before stem cell transplant in treating patients with relapsed or refractory lymphoid malignancies. Radiolabeled monoclonal antibodies, such as yttrium-90 anti-CD45 monoclonal antibody BC8, can find cancer cells and carry cancer-killing substances to them without harming normal cells. When the healthy stem cells from a donor are infused into the patient they may help the patient's bone marrow make stem cells, red blood cells, white blood cells, and platelets. Giving radiolabeled monoclonal antibody before a stem cell transplant may be an effective treatment for relapsed or refractory lymphoid malignancies.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "1999-09-01",
+    "primaryCompletionDate": "2013-09-21",
+    "completionDate": "2018-09-27",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 2,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Fred Hutchinson Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Fred Hutchinson Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Bzv2QyPJykNj5U19Jmt5oD3Em45",
+      "name": "Fred Hutch Cancer Center",
+      "rorId": "007ps6h72",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Adult Nasal Type Extranodal NK/T-cell Lymphoma",
+     "Anaplastic Large Cell Lymphoma",
+     "Angioimmunoblastic T-cell Lymphoma",
+     "Cutaneous B-cell Non-Hodgkin Lymphoma",
+     "Extranodal Marginal Zone B-cell Lymphoma of Mucosa-associated Lymphoid Tissue",
+     "Hepatosplenic T-cell Lymphoma",
+     "Intraocular Lymphoma",
+     "Nodal Marginal Zone B-cell Lymphoma",
+     "Noncutaneous Extranodal Lymphoma",
+     "Peripheral T-cell Lymphoma",
+     "Recurrent Adult Burkitt Lymphoma",
+     "Recurrent Adult Diffuse Large Cell Lymphoma",
+     "Recurrent Adult Diffuse Mixed Cell Lymphoma",
+     "Recurrent Adult Diffuse Small Cleaved Cell Lymphoma",
+     "Recurrent Adult Grade III Lymphomatoid Granulomatosis",
+     "Recurrent Adult Hodgkin Lymphoma",
+     "Recurrent Adult Immunoblastic Large Cell Lymphoma",
+     "Recurrent Adult Lymphoblastic Lymphoma",
+     "Recurrent Adult T-cell Leukemia/Lymphoma",
+     "Recurrent Cutaneous T-cell Non-Hodgkin Lymphoma",
+     "Recurrent Grade 1 Follicular Lymphoma",
+     "Recurrent Grade 2 Follicular Lymphoma",
+     "Recurrent Grade 3 Follicular Lymphoma",
+     "Recurrent Mantle Cell Lymphoma",
+     "Recurrent Marginal Zone Lymphoma",
+     "Recurrent Mycosis Fungoides/Sezary Syndrome",
+     "Recurrent Small Lymphocytic Lymphoma",
+     "Refractory Hairy Cell Leukemia",
+     "Small Intestine Lymphoma",
+     "Splenic Marginal Zone Lymphoma",
+     "T-cell Large Granular Lymphocyte Leukemia",
+     "Testicular Lymphoma",
+     "Waldenstr\u00f6m Macroglobulinemia"
+    ],
+    "conditionMeshTerms": [
+     "Burkitt Lymphoma",
+     "Hodgkin Disease",
+     "Immunoblastic Lymphadenopathy",
+     "Intraocular Lymphoma",
+     "Leukemia, Hairy Cell",
+     "Leukemia, Large Granular Lymphocytic",
+     "Leukemia, Lymphocytic, Chronic, B-Cell",
+     "Lymphoma, B-Cell, Marginal Zone",
+     "Lymphoma, Extranodal NK-T-Cell",
+     "Lymphoma, Follicular",
+     "Lymphoma, Large B-Cell, Diffuse",
+     "Lymphoma, Large-Cell, Anaplastic",
+     "Lymphoma, Large-Cell, Immunoblastic",
+     "Lymphoma, Mantle-Cell",
+     "Lymphoma, Non-Hodgkin",
+     "Lymphoma, T-Cell, Cutaneous",
+     "Lymphoma, T-Cell, Peripheral",
+     "Mycosis Fungoides",
+     "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+     "Precursor T-Cell Lymphoblastic Leukemia-Lymphoma",
+     "Sezary Syndrome",
+     "Waldenstrom Macroglobulinemia"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "RADIATION",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "indium In 111 anti-CD45 monoclonal antibody BC8",
+     "yttrium Y 90 anti-CD45 monoclonal antibody BC8",
+     "peripheral blood stem cell transplantation"
+    ],
+    "interventionMeshTerms": [
+     "Indium",
+     "Peripheral Blood Stem Cell Transplantation"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "2361.00",
+    "secondaryIds": [
+     "P01CA044991",
+     "P30CA015704",
+     "NCI-2012-01505"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Dose Limiting Toxicities (DLT) of Yttrium-90 Anti-CD45"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall Response Rate",
+     "Overall Survival",
+     "Progression-free Survival",
+     "Tumor to Normal Organ Ratios"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2017-11-09",
+    "whyStopped": "Terminated due to low accrual.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (yttrium-90 anti-CD45 monoclonal antibody BC8)",
+      "description": "Patients receive indium-111 anti-CD45 monoclonal antibody BC8 IV on day -28 and (if necessary) day -21. Patients receive yttrium-90 anti-CD45 monoclonal antibody BC8 IV on day -28, -14, and -13. Patients then undergo autologous peripheral blood stem cell transplantation on day 0."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_SMQwmcD4gE98sLuCVO3LliWwlth",
+    "nctId": "NCT00291486",
+    "registryId": "NCT00291486",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00291486",
+    "url": "https://clinicaltrials.gov/study/NCT00291486",
+    "briefTitle": "Capecitabine and 131I-huA33 in Patients With Metastatic Colorectal Cancer",
+    "officialTitle": "Phase I Trial of Oral Capecitabine Combined With 131I-huA33 in Patients With Metastatic Colorectal Cancer",
+    "briefSummary": "The purpose of this clinical trial is to determine whether it is safe to treat patients with advanced colorectal cancer, with humanised A33 antibody tagged with radioactive iodine (131I-huA33) in combination with chemotherapy (capecitabine).",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2003-10-31",
+    "primaryCompletionDate": "2008-01-03",
+    "completionDate": "2012-08-29",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 19,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Ludwig Institute for Cancer Research",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Ludwig Institute for Cancer Research",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_J9iYN9zqOzhB2b54lD4xR1mY1mf",
+      "name": "Ludwig Cancer Research",
+      "rorId": "02vh2pt65",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Colorectal Neoplasms"
+    ],
+    "conditionMeshTerms": [
+     "Colorectal Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "131I-huA33 (131-Iodine on humanised monoclonal antibody A33)",
+     "Capecitabine"
+    ],
+    "interventionMeshTerms": [
+     "Capecitabine"
+    ],
+    "facilityCountries": [
+     "AU"
+    ],
+    "keywords": [],
+    "orgStudyId": "LUD2002-017",
+    "secondaryIds": [
+     "R21CA108145-01A1"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Patients With Dose-Limiting Toxicities (DLT)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Biodistribution of 131I-huA33 Measured by Whole Body Clearance and Normal Organ Clearance Reported as Mean Biological Half-life (T1/2 Biological) After Initial 131I-huA33 Infusion",
+     "Impact of Capecitabine on 131I-huA33 Clearance (CL) as Measured by Initial and Therapy Dose Clearance (CL)",
+     "Mean Specific Absorbed Dose of 131I-huA33 for Normal Organs Calculated From the Initial Infusion",
+     "Mean Total Tumor Dose of 131I-huA33",
+     "Number of Patients With Human Anti-human Antibodies (HAHA) to 131I-huA33",
+     "Number of Patients With Tumour Response Assessed by Response Evaluation Criteria in Solid Tumors (RECIST).",
+     "Pharmacokinetics (PK) of 131I-huA33 as Measured by Area Under the Serum Concentration Curve Extrapolated to Infinite Time (AUC)",
+     "Pharmacokinetics (PK) of 131I-huA33 as Measured by Clearance (CL)",
+     "Pharmacokinetics (PK) of 131I-huA33 as Measured by Maximum Serum Concentration (Cmax)",
+     "Pharmacokinetics (PK) of 131I-huA33 as Measured by T\u00bd\u03b1 and T\u00bd\u03b2 (Half Lives of the Initial and Terminal Phases of Disposition, Respectively)",
+     "Pharmacokinetics (PK) of 131I-huA33 as Measured by the Volume of the Central Compartment (V1)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2022-01-11",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 1",
+      "description": "20 millicurie (mCi) 131I-huA33, 1500 mg/m2/day capecitabine\nAll patients received an initial dose of 5 mg huA33 conjugated to 5-8 mCi 131I on day 0.\nThis was followed 7 \u00b1 2 days later by inpatient administration of a single infusion of 131I-huA33 with a constant protein dose of 10 mg/m2 huA33.\nCapecitabine was administered in 2 divided doses per day on days 1-14 of each 21-day cycle for a total of 4 cycles. Daily doses were rounded to the nearest 150 mg."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 3",
+      "description": "30 millicurie (mCi) 131I-huA33, 1000 mg/m2/day capecitabine\nAll patients received an initial dose of 5 mg huA33 conjugated to 5-8 mCi 131I on day 0.\nThis was followed 7 \u00b1 2 days later by inpatient administration of a single infusion of 131I-huA33 with a constant protein dose of 10 mg/m2 huA33.\nCapecitabine was administered in 2 divided doses per day on days 1-14 of each 21-day cycle for a total of 4 cycles. Daily doses were rounded to the nearest 150 mg."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 2",
+      "description": "30 millicurie (mCi) 131I-huA33, 1500 mg/m2/day capecitabine\nAll patients received an initial dose of 5 mg huA33 conjugated to 5-8 mCi 131I on day 0.\nThis was followed 7 \u00b1 2 days later by inpatient administration of a single infusion of 131I-huA33 with a constant protein dose of 10 mg/m2 huA33.\nCapecitabine was administered in 2 divided doses per day on days 1-14 of each 21-day cycle for a total of 4 cycles. Daily doses were rounded to the nearest 150 mg."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 4",
+      "description": "40 millicurie (mCi) 131I-huA33, 1000 mg/m2/day capecitabine\nAll patients received an initial dose of 5 mg huA33 conjugated to 5-8 mCi 131I on day 0.\nThis was followed 7 \u00b1 2 days later by inpatient administration of a single infusion of 131I-huA33 with a constant protein dose of 10 mg/m2 huA33.\nCapecitabine was administered in 2 divided doses per day on days 1-14 of each 21-day cycle for a total of 4 cycles. Daily doses were rounded to the nearest 150 mg."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 5",
+      "description": "40 millicurie (mCi) 131I-huA33, 1250 mg/m2/day capecitabine\nAll patients received an initial dose of 5 mg huA33 conjugated to 5-8 mCi 131I on day 0.\nThis was followed 7 \u00b1 2 days later by inpatient administration of a single infusion of 131I-huA33 with a constant protein dose of 10 mg/m2 huA33.\nCapecitabine was administered in 2 divided doses per day on days 1-14 of each 21-day cycle for a total of 4 cycles. Daily doses were rounded to the nearest 150 mg."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_BjouUA89EZVgJownITikQ8sx0As",
+    "nctId": "NCT01300572",
+    "registryId": "NCT01300572",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01300572",
+    "url": "https://clinicaltrials.gov/study/NCT01300572",
+    "briefTitle": "Yttrium-90 Anti-CD45 Monoclonal Antibody BC8 Followed by Donor Stem Cell Transplant in Treating Patients With High-Risk AML, ALL, or MDS",
+    "officialTitle": "A Study Evaluating Escalating Doses of 90Y-DOTA-BC8 (Anti-CD45) Antibody Followed by Allogeneic Stem Cell Transplantation for High-Risk Acute Myeloid Leukemia (AML) Acute Lymphoblastic Leukemia (ALL), or Myelodysplastic Syndrome (MDS)",
+    "briefSummary": "This phase I trial studies the side effects and maximum tolerated dose of yttrium Y 90 anti-cluster of differentiation 45 (CD45) monoclonal antibody BC8 (90Y-BC8) followed by donor stem cell transplant in treating patients with acute myeloid leukemia (AML), acute lymphoblastic leukemia (ALL), or myelodysplastic syndrome (MDS) that is likely to come back or spread. Giving chemotherapy drugs, such as fludarabine phosphate (FLU), and total-body irradiation (TBI) before a donor peripheral blood stem cell (PBSC) or bone marrow transplant helps stop the growth of cancer or abnormal cells and helps stop the patient's immune system from rejecting the donor's stem cells. Radiolabeled monoclonal antibodies, such as 90Y-BC8, can find cancer cells and carry cancer-killing substances to them without harming normal cells. When the healthy stem cells from a donor are infused into the patient they may help the patient's bone marrow make stem cells, red blood cells, white blood cells, and platelets. Sometimes the transplanted cells from a donor can make an immune response against the body's normal cells. Giving FLU, 90Y-BC8, and TBI before the transplant together with cyclosporine and mycophenolate mofetil after the transplant may stop this from happening.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-01-31",
+    "primaryCompletionDate": "2017-10-29",
+    "completionDate": "2019-11-22",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 16,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Fred Hutchinson Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Fred Hutchinson Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Bzv2QyPJykNj5U19Jmt5oD3Em45",
+      "name": "Fred Hutch Cancer Center",
+      "rorId": "007ps6h72",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Chronic Myelomonocytic Leukemia",
+     "Previously Treated Myelodysplastic Syndrome",
+     "Recurrent Adult Acute Lymphoblastic Leukemia",
+     "Recurrent Adult Acute Myeloid Leukemia",
+     "Refractory Anemia With Excess Blasts",
+     "Secondary Acute Myeloid Leukemia"
+    ],
+    "conditionMeshTerms": [
+     "Anemia, Refractory, with Excess of Blasts",
+     "Leukemia, Myeloid, Acute",
+     "Leukemia, Myelomonocytic, Chronic",
+     "Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+    ],
+    "interventionTypes": [
+     "OTHER",
+     "BIOLOGICAL",
+     "DRUG",
+     "RADIATION",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "Laboratory Biomarker Analysis",
+     "Pharmacological Study",
+     "Indium In 111 Anti-CD45 Monoclonal Antibody BC8",
+     "Fludarabine Phosphate",
+     "Cyclosporine",
+     "Mycophenolate Mofetil",
+     "Yttrium Y 90 Anti-CD45 Monoclonal Antibody BC8",
+     "Total-Body Irradiation",
+     "Allogeneic Hematopoietic Stem Cell Transplantation",
+     "Peripheral Blood Stem Cell Transplantation",
+     "Allogeneic Bone Marrow Transplantation"
+    ],
+    "interventionMeshTerms": [
+     "Cyclosporine",
+     "Cyclosporins",
+     "fludarabine phosphate",
+     "Indium",
+     "Mycophenolic Acid",
+     "Peripheral Blood Stem Cell Transplantation",
+     "Whole-Body Irradiation"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "2468.00",
+    "secondaryIds": [
+     "P01CA044991",
+     "P30CA015704",
+     "NCI-2011-00150",
+     "2468",
+     "2468.00A"
+    ],
+    "primaryOutcomeMeasures": [
+     "The MTD of Radiation Delivered Via 90Y-DOTA-BC8 When Combined With FLU and 2 Gy TBI as a Preparative Regimen for Patients Aged \u2265 18 With Advanced AML, ALL, and High-risk MDS."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Achievement of Remission",
+     "Disease-free Survival",
+     "Duration of Remission",
+     "Estimation of Absorbed Radiation Doses to Normal Organs, Marrow and Tumor",
+     "Overall Survival",
+     "Rates of Acute GvHD",
+     "Rates of Donor Chimerism",
+     "Rates of Engraftment",
+     "Rates of Non-relapse Mortality"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2019-01-25",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Y-90-BC8 & Allogeneic Transplant",
+      "description": "PREPARATIVE REGIMEN: Patients receive 90Y-BC8 via central line on approximately day -12, fludarabine phosphate IV over 30 minutes on days -4 to -2, and 2 Gy TBI on day 0.\nTRANSPLANTATION: Patients undergo allogeneic PBSC or bone marrow transplant on day 0.\nGVHD PROPHYLAXIS: Patients receive mycophenolate mofetil PO or IV every 12 hours on days 0-27 (for patients with related donors) or every 8 hours on days 0-40 with taper to day 96 (for patients with unrelated donors). Patients also receive cyclosporine PO or IV every 12 hours on days -3 to 56 (for patients with related donors) or 100 (for patients with unrelated donors) with taper to day 180."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_BkLsjwa0FsPWAslsMWfiSnuJSPh",
+    "nctId": "NCT03670966",
+    "registryId": "NCT03670966",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03670966",
+    "url": "https://clinicaltrials.gov/study/NCT03670966",
+    "briefTitle": "211At-BC8-B10 Followed by Donor Stem Cell Transplant in Treating Patients With Relapsed or Refractory High-Risk Acute Leukemia or Myelodysplastic Syndrome",
+    "officialTitle": "A Phase I/II Study Evaluating Escalating Doses of 211At-Labeled Anti-CD45 MAb BC8-B10 (211At-BC8-B10) Followed by Related Haplo-Identical Allogeneic Hematopoietic Cell Transplantation for High-Risk Acute Leukemia or Myelodysplastic Syndrome (MDS)",
+    "briefSummary": "This phase I/II trial studies the side effects and best dose of a radioactive agent linked to an antibody (211At-BC8-B10) followed by donor stem cell transplant in treating patients with high-risk acute leukemia or myelodysplastic syndrome that has come back (recurrent) or isn't responding to treatment (refractory). 211At-BC8-B10 is a monoclonal antibody that may interfere with the ability of cancer cells to grow and spread. Giving chemotherapy and total body irradiation before a stem cell transplant helps stop the growth of cells in the bone marrow, including normal blood-forming cells (stem cells) and cancer cells. When the healthy stem cells from a donor are infused into the patient, they may help the patient's bone marrow make stem cells, red blood cells, white blood cells, and platelets. Sometimes the transplanted cells from a donor can attack the body's normal cells, called graft versus host disease. Giving cyclophosphamide, mycophenolate mofetil, and tacrolimus after a transplant may stop this from happening.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-07-10",
+    "primaryCompletionDate": "2028-01-28",
+    "completionDate": "2029-10-20",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Fred Hutchinson Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Fred Hutchinson Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Bzv2QyPJykNj5U19Jmt5oD3Em45",
+      "name": "Fred Hutch Cancer Center",
+      "rorId": "007ps6h72",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Acute Lymphoblastic Leukemia in Remission",
+     "Acute Myeloid Leukemia Arising From Previous Myelodysplastic Syndrome",
+     "Acute Myeloid Leukemia in Remission",
+     "Chronic Myelomonocytic Leukemia",
+     "Hematopoietic and Lymphoid Cell Neoplasm",
+     "Myelodysplastic Syndrome With Excess Blasts",
+     "Recurrent Acute Lymphoblastic Leukemia",
+     "Recurrent Acute Myeloid Leukemia",
+     "Recurrent Mixed Phenotype Acute Leukemia",
+     "Refractory Acute Lymphoblastic Leukemia",
+     "Refractory Acute Myeloid Leukemia",
+     "Refractory Mixed Phenotype Acute Leukemia"
+    ],
+    "conditionMeshTerms": [
+     "Anemia, Refractory, with Excess of Blasts",
+     "Hematologic Neoplasms",
+     "Leukemia, Biphenotypic, Acute",
+     "Leukemia, Lymphoid",
+     "Leukemia, Monocytic, Acute",
+     "Leukemia, Myeloid, Acute",
+     "Leukemia, Myelomonocytic, Chronic",
+     "Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "BIOLOGICAL",
+     "PROCEDURE",
+     "RADIATION"
+    ],
+    "interventionNames": [
+     "Mycophenolate Mofetil",
+     "Tacrolimus",
+     "Recombinant Granulocyte Colony-Stimulating Factor",
+     "Cyclophosphamide",
+     "Fludarabine Phosphate",
+     "Astatine At 211 Anti-CD45 Monoclonal Antibody BC8-B10",
+     "Peripheral Blood Stem Cell Transplantation",
+     "Total-Body Irradiation",
+     "Biospecimen Collection",
+     "Bone Marrow Aspiration and Biopsy",
+     "Bone Marrow Transplantation"
+    ],
+    "interventionMeshTerms": [
+     "Biopsy",
+     "Bone Marrow Transplantation",
+     "Cyclophosphamide",
+     "fludarabine phosphate",
+     "Mycophenolic Acid",
+     "pegylated granulocyte colony-stimulating factor",
+     "Peripheral Blood Stem Cell Transplantation",
+     "Tacrolimus",
+     "Whole-Body Irradiation"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Lymphoid Leukemia",
+     "Myeloid and Monocytic Leukemia",
+     "Other Hematopoietic"
+    ],
+    "orgStudyId": "RG1003349",
+    "secondaryIds": [
+     "P01CA078902",
+     "P30CA015704",
+     "10060",
+     "NCI-2018-01788"
+    ],
+    "primaryOutcomeMeasures": [
+     "Incidence of dose limiting toxicity (DLT)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Achievement of remission",
+     "Disease-free survival",
+     "Donor chimerism",
+     "Non-relapse mortality (NRM)",
+     "Number of patients experiencing Immune reconstitution",
+     "Number of patients experiencing Moderate/severe chronic GVHD",
+     "Number of patients experiencing Number of Grade II-IV acute graft versus host disease (GVHD)",
+     "Overall survival",
+     "Rate of engraftment"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (211At-BC8-B10, chemotherapy, TBI, MMF, G-CSF)",
+      "description": "PREPARATIVE REGIMEN: Patients receive astatine At 211 anti-CD45 monoclonal antibody BC8-B10 infusion over 6-8 hours on day -8, fludarabine IV over 30 minutes on days -6 to -2, and cyclophosphamide IV over 1 hour on days -6 and -5. Patients also undergo TBI on day -1.\nTRANSPLANT: Patients undergo PBSC or bone marrow transplant on day 0.\nGVHD PROPHYLAXIS: Patients receive cyclophosphamide IV over 1-2 hours on days 3-4, mycophenolate mofetil IV or PO TID on days 5-35, and tacrolimus IV over 1-2 hours (changed to PO once tolerated) on days 5-180 with taper beginning on day 84 per physician discretion. Patients also begin G-CSF IV or SC on day 5 to continue until ANC \\> 1000/mm\\^3 x 3 days.\nPatients undergo bone marrow biopsy and aspiration and blood sample collection throughout the study."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_OzRILJoAqtJGzBfTbx0PD7wz6nM",
+    "nctId": "NCT02209727",
+    "registryId": "NCT02209727",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02209727",
+    "url": "https://clinicaltrials.gov/study/NCT02209727",
+    "briefTitle": "Single Dose Escalation Study of 131I-Sibrotuzumab in Patients With Advanced or Metastatic Non-small Cell Lung Cancer",
+    "officialTitle": "A Phase I Single Dose Escalation Study of 131I-Sibrotuzumab in Patients With Advanced or Metastatic Non-small Cell Lung Cancer",
+    "briefSummary": "Study to determine the maximum tolerated dose (MTD) and safety profile of a single-dose administration of sibrotuzumab (50 mg) conjugated to an increasing dose of 131 I isotope.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2000-12-31",
+    "primaryCompletionDate": "2002-06-30",
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 9,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Boehringer Ingelheim",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Boehringer Ingelheim",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_B6Oj5mlkmJEcAlvUFQRDr6Kgc3R",
+      "name": "Boehringer Ingelheim (Germany)",
+      "rorId": "00q32j219",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "131I-Sibrotuzumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "1152.6",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Determination of the dose limiting toxicity (DLT)",
+     "Determination of the maximum tolerated dose (MTD)",
+     "Occurrence of toxicity"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Maximum tumor response using the World Health Organisation (WHO) Disease Response Criteria"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "131I-Sibrotuzumab",
+      "description": "single therapy dose administered over 60 minutes at week 4"
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PBVY8Bg2UIrbIK5Get9mtuxyVbv",
+    "nctId": "NCT04083183",
+    "registryId": "NCT04083183",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04083183",
+    "url": "https://clinicaltrials.gov/study/NCT04083183",
+    "briefTitle": "Total Body Irradiation and Astatine-211-Labeled BC8-B10 Monoclonal Antibody for the Treatment of Nonmalignant Diseases",
+    "officialTitle": "Targeted Astatine-211-Labeled BC8-B10 Monoclonal Antibody as Reduced Intensity Conditioning for Nonmalignant Diseases",
+    "briefSummary": "This phase I/II trial studies the best dose of total body irradiation with astatine-211 BC8-B10 monoclonal antibody for the treatment of patients with nonmalignant diseases undergoing hematopoietic cell transplant. Radiation therapy uses high energy gamma rays to kill cancer cells and shrink tumors. Astatine-211-labeled BC8-B10 monoclonal antibody is a monoclonal antibody, called anti-CD45 monoclonal antibody BC8-B10, linked to a radioactive/toxic agent called astatine 211. Anti-CD45 monoclonal antibody BC8-B10 is attached to CD45 antigen positive cancer cells in a targeted way and delivers astatine 211 to kill them. Giving astatine-211 BC8-B10 monoclonal antibody and total-body irradiation before a donor stem cell transplant may help stop the growth of cells in the bone marrow, including normal blood-forming cells (stem cells) and cancer cells. It may also stop the patient's immune system from rejecting the donor's stem cells.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-06-16",
+    "primaryCompletionDate": "2028-01-09",
+    "completionDate": "2028-01-09",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Fred Hutchinson Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Heart, Lung, and Blood Institute (NHLBI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Fred Hutchinson Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Bzv2QyPJykNj5U19Jmt5oD3Em45",
+      "name": "Fred Hutch Cancer Center",
+      "rorId": "007ps6h72",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "organization": {
+       "amassId": "AMOC_HqvFDoeLXmsfrnjQOeUb37ZrgBA",
+       "name": "National Heart, Lung, and Blood Institute",
+       "rorId": "012pb6c26",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Non-Malignant Neoplasm"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "DRUG",
+     "RADIATION",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "Astatine At 211 Anti-CD45 Monoclonal Antibody BC8-B10",
+     "Lapine T-Lymphocyte Immune Globulin",
+     "Cyclophosphamide",
+     "Fludarabine",
+     "Mycophenolate Mofetil",
+     "Sirolimus",
+     "Total-Body Irradiation",
+     "Biospecimen Collection",
+     "Bone Marrow Aspiration",
+     "Hematopoietic Cell Transplantation"
+    ],
+    "interventionMeshTerms": [
+     "Antilymphocyte Serum",
+     "Cyclophosphamide",
+     "fludarabine phosphate",
+     "fludarabine",
+     "Hematopoietic Stem Cell Transplantation",
+     "Mycophenolic Acid",
+     "Sirolimus",
+     "Stem Cell Transplantation",
+     "thymoglobulin",
+     "Whole-Body Irradiation"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "RG1005632",
+    "secondaryIds": [
+     "P01HL122173-01",
+     "9524",
+     "NCI-2019-05727"
+    ],
+    "primaryOutcomeMeasures": [
+     "Graft rejection (arm A)",
+     "Graft rejection (arm B)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Donor chimerism",
+     "Overall survival",
+     "Rate of acute graft versus host disease (GVHD)",
+     "Rate of chronic GVHD",
+     "Transplant related mortality"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 49,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (astatine 211,fludarabine,cyclophosphamide,TBI,HCT)",
+      "description": "Patients receive astatine At 211 anti-CD45 monoclonal antibody BC8-B10 IV on any day between days -10 and -7, fludarabine IV on days -6 to -2, cyclophosphamide IV over 1 hour on days -6 to -5 and 3 to 4, and thymoglobulin IV over 4-6 hours on days -4 to -2. Patients undergo TBI on day -1 and hematopoietic cell transplant on day 0. Beginning day 5, patients also receive mycophenolate mofetil PO or IV thrice daily every 8 hours up to day 35 if no GVHD present and sirolimus PO daily until day 365. Patients undergo blood sample collection and may undergo bone marrow aspiration throughout the study."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_GEDaCrvW3ZDmGPKRP6ZXF2h4fXJ",
+    "nctId": "NCT01503242",
+    "registryId": "NCT01503242",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01503242",
+    "url": "https://clinicaltrials.gov/study/NCT01503242",
+    "briefTitle": "90 Y-BC8-DOTA Monoclonal Antibody, Fludarabine Phosphate, and Total-Body Irradiation Followed by Donor Peripheral Blood Stem Cell Transplant in Treating Patients With Multiple Myeloma",
+    "officialTitle": "A Phase I Study of 90Y-BC8-DOTA Monoclonal Antibody, Fludarabine and TBI Followed by HLA-Matched, Allogeneic Peripheral Blood Stem Cell Transplant for the Treatment of Multiple Myeloma",
+    "briefSummary": "This phase I trial studies the side effects and best dose of yttrium Y 90 anti-CD45 monoclonal antibody BC8 when given together with fludarabine phosphate and total-body irradiation followed by donor peripheral blood stem cell transplant in treating patients with multiple myeloma. Radiolabeled monoclonal antibodies, such as yttrium Y 90 anti-CD45 monoclonal antibody BC8, can find cancer cells and carry cancer-killing substances to them without harming normal cells. Giving chemotherapy drugs, such as fludarabine phosphate, and total-body irradiation before a donor peripheral blood stem cell transplant helps stop the growth of cancer cells and helps stop the patient's immune system from rejecting the donor's stem cells. When the healthy stem cells from a donor are infused into the patient they may help the patient's bone marrow make stem cells, red blood cells, white blood cells, and platelets. Sometimes the transplanted cells from a donor can make an immune response against the body's normal cells. Giving yttrium Y 90 anti-CD45 monoclonal antibody BC8, fludarabine phosphate, and total-body irradiation before the transplant together with cyclosporine and mycophenolate mofetil after the transplant may stop this from happening and may be an effective treatment for multiple myeloma.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-01-09",
+    "primaryCompletionDate": "2017-06-06",
+    "completionDate": "2019-12-06",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 15,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Fred Hutchinson Cancer Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Fred Hutchinson Cancer Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Bzv2QyPJykNj5U19Jmt5oD3Em45",
+      "name": "Fred Hutch Cancer Center",
+      "rorId": "007ps6h72",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Plasma Cell Myeloma",
+     "Refractory Plasma Cell Myeloma"
+    ],
+    "conditionMeshTerms": [
+     "Multiple Myeloma"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "RADIATION",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "Mycophenolate Mofetil",
+     "Fludarabine Phosphate",
+     "Yttrium Y 90 Anti-CD45 Monoclonal Antibody BC8",
+     "Cyclosporine",
+     "Total-Body Irradiation",
+     "Allogeneic Hematopoietic Stem Cell Transplantation",
+     "Peripheral Blood Stem Cell Transplantation"
+    ],
+    "interventionMeshTerms": [
+     "Cyclosporine",
+     "Cyclosporins",
+     "fludarabine phosphate",
+     "Mycophenolic Acid",
+     "Peripheral Blood Stem Cell Transplantation",
+     "Whole-Body Irradiation"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "2450.00",
+    "secondaryIds": [
+     "P30CA015704",
+     "R21CA155911",
+     "NCI-2010-02041",
+     "2450"
+    ],
+    "primaryOutcomeMeasures": [
+     "MTD of radiation delivered via 90 Y-BC8-DOTA",
+     "Tissue localization of 111In-BC8-DOTA Ab"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Disease response",
+     "Disease-free survival",
+     "Duration of remission",
+     "Overall survival"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (monoclonal antibody, chemo, TBI, transplant)",
+      "description": "Patients receive 90Y-BC8 Ab IV on day -12 and fludarabine phosphate IV on days -4 to -2. Patients undergo TBI and allogeneic peripheral blood stem cell transplant on day 0. Patients also receive graft-vs-host disease prophylaxis comprising cyclosporine PO BID on days -3 to 56 with taper to day 180 or on days -3 to 100 with taper to 180; and mycophenolate mofetil IV or PO BID on days 0-27, or 0-40 with taper to 96."
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

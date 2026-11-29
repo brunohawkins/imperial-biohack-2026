@@ -1,0 +1,305 @@
+{
+ "core": "genecore",
+ "query": "IL10RB",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_21e6RRDhvnuCyM6Gt6LziE43Rsp",
+    "ensemblGeneId": "ENSG00000243646",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5965",
+    "symbol": "IL10RB",
+    "name": "interleukin 10 receptor subunit beta",
+    "synonyms": [
+     "CRF2-4",
+     "CDW210B",
+     "IL-10R2",
+     "CRFB4",
+     "D21S58",
+     "D21S66",
+     "IL-10 receptor subunit beta",
+     "IL-10R subunit beta",
+     "IL-10RB",
+     "IL-10R subunit 2",
+     "CDw210b",
+     "IBD25"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene belongs to the cytokine receptor family. It is an accessory chain essential for the active interleukin 10 receptor complex. Coexpression of this and IL10RA proteins has been shown to be required for IL10-induced signal transduction. This gene and three other interferon receptor genes, IFAR2, IFNAR1, and IFNGR2, form a class II cytokine receptor gene cluster located in a small region on chromosome 21. [provided by RefSeq, Jul 2008]",
+    "location": "21q22.11",
+    "chromosome": "21",
+    "strand": "+",
+    "entrezGeneId": "3588",
+    "hgncId": "HGNC:5965",
+    "uniprotIds": [
+     "Q08334"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000290200.7",
+     "NM_000628.5"
+    ],
+    "omimId": [
+     "123889"
+    ],
+    "orphanet": "244742",
+    "iuphar": "HGNC:5965",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 142,
+      "expected": 145.86,
+      "oe": 0.9735,
+      "oeLower": 0.8496,
+      "oeUpper": 1.119,
+      "constraintZ": 0.1907
+     },
+     "missense": {
+      "observed": 328,
+      "expected": 397.06,
+      "oe": 0.8261,
+      "oeLower": 0.7549,
+      "oeUpper": 0.9051,
+      "constraintZ": 1.4781
+     },
+     "lossOfFunction": {
+      "observed": 30,
+      "expected": 38.693,
+      "oe": 0.7753,
+      "oeLower": 0.5801,
+      "oeUpper": 1.0516,
+      "loeuf": 1.0516,
+      "pli": 0,
+      "loeufDecile": 6,
+      "loeufRank": 11497
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.032,
+     "medianGeneEffect": 0.0308,
+     "minGeneEffect": -0.6998,
+     "topDependencies": [
+      {
+       "cellLineName": "Farage",
+       "depmapId": "ACH-001498",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6998,
+       "expression": 4.2116
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_8XTxGnRErnw7ywZklB5baPXn1F7",
+    "ensemblGeneId": "ENSG00000223799",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:44303",
+    "symbol": "IL10RB-DT",
+    "name": "IL10RB divergent transcript",
+    "synonyms": [
+     "IFNAR2-AS1",
+     "IL10RB-AS1"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "21q22.11",
+    "chromosome": "21",
+    "strand": "-",
+    "entrezGeneId": "100288432",
+    "hgncId": "HGNC:44303",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1990",
+      "name": "Divergent transcripts"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_5zdHkG6cNaLNmUYfYRcqGxzqp3m",
+    "ensemblGeneId": "ENSG00000183709",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18364",
+    "symbol": "IFNL2",
+    "name": "interferon lambda 2",
+    "synonyms": [
+     "IL-28A",
+     "IL28A",
+     "IFN-lambda-2",
+     "ZCYTO20",
+     "IFNL2a",
+     "IFNL3a"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a cytokine distantly related to type I interferons and the IL-10 family. This gene, interleukin 28B (IL28B), and interleukin 29 (IL29) are three closely related cytokine genes that form a cytokine gene cluster on a chromosomal region mapped to 19q13. Expression of the cytokines encoded by the three genes can be induced by viral infection. All three cytokines have been shown to interact with a heterodimeric class II cytokine receptor that consists of interleukin 10 receptor, beta (IL10RB) and interleukin 28 receptor, alpha (IL28RA). [provided by RefSeq, Jul 2008]",
+    "location": "19q13.2",
+    "chromosome": "19",
+    "strand": "+",
+    "entrezGeneId": "282616",
+    "hgncId": "HGNC:18364",
+    "uniprotIds": [
+     "Q8IZJ0"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "598",
+      "name": "Interferons"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000331982.6",
+     "NM_172138.2"
+    ],
+    "omimId": [
+     "607401"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:18364",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 96,
+      "expected": 113.42,
+      "oe": 0.8464,
+      "oeLower": 0.7175,
+      "oeUpper": 1.0029,
+      "constraintZ": 0.9762
+     },
+     "missense": {
+      "observed": 225,
+      "expected": 257.29,
+      "oe": 0.8745,
+      "oeLower": 0.7846,
+      "oeUpper": 0.9767,
+      "constraintZ": 0.8585
+     },
+     "lossOfFunction": {
+      "observed": 17,
+      "expected": 18.685,
+      "oe": 0.9098,
+      "oeLower": 0.6227,
+      "oeUpper": 1.3647,
+      "loeuf": 1.3647,
+      "pli": 0,
+      "loeufDecile": 8,
+      "loeufRank": 15478
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1060,
+     "dependentCellLines": 4,
+     "meanGeneEffect": 0.1144,
+     "medianGeneEffect": 0.1151,
+     "minGeneEffect": -1.3574,
+     "topDependencies": [
+      {
+       "cellLineName": "HMMME",
+       "depmapId": "ACH-002033",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -1.3574,
+       "expression": 0
+      },
+      {
+       "cellLineName": "NCI-H1836",
+       "depmapId": "ACH-000559",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.6545,
+       "expression": 0
+      },
+      {
+       "cellLineName": "SW 156",
+       "depmapId": "ACH-001398",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.5584,
+       "expression": 0
+      },
+      {
+       "cellLineName": "L82",
+       "depmapId": "ACH-001111",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -0.5313,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

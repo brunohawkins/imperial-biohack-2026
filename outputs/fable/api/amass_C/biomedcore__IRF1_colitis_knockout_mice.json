@@ -1,0 +1,295 @@
+{
+ "core": "biomedcore",
+ "query": "IRF1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_DBE9afTy0Wfphen4o5rmDDtSmMg",
+    "pmid": "31827213",
+    "pmcid": "PMC6906452",
+    "doi": "10.1038/s41598-019-55378-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31827213/",
+    "title": "Inactivation of Interferon Regulatory Factor 1 Causes Susceptibility to Colitis-Associated Colorectal Cancer",
+    "abstract": "The mechanisms linking chronic inflammation of the gut (IBD) and increased colorectal cancer susceptibility are poorly understood. IBD risk is influenced by genetic factors, including the IBD5 locus (human 5q31), that harbors the IRF1 gene. A cause-to-effect relationship between chronic inflammation and colorectal cancer, and a possible role of IRF1 were studied in Irf1-/- mice in a model of colitis-associated colorectal cancer (CA-CRC) induced by azoxymethane and dextran sulfate. Loss of Irf1 causes hyper-susceptibility to CA-CRC, with early onset and increased number of tumors leading to rapid lethality. Transcript profiling (RNA-seq) and immunostaining of colons shows heightened inflammation and enhanced enterocyte proliferation in Irf1-/- mutants, prior to appearance of tumors. Considerable infiltration of leukocytes is seen in Irf1-/- colons at this early stage, and is composed primarily of proinflammatory Gr1+ Cd11b+ myeloid cells and other granulocytes, as well as CD4+ lymphoid cells. Differential susceptibility to CA-CRC of Irf1-/- vs. B6 controls is fully transferable through hematopoietic cells as observed in bone marrow chimera studies. Transcript signatures seen in Irf1-/- mice in response to AOM/DSS are enriched in clinical specimens from patients with IBD and with colorectal cancer. In addition, IRF1 expression in the colon is significantly decreased in late stage colorectal cancer (stages 3, 4) and is associated with poorer prognosis. This suggests that partial or complete loss of IRF1 expression alters the type, number, and function of immune cells in situ during chronic inflammation, possibly via the creation of a tumor-promoting environment.",
+    "authors": [
+     "Thiviya Jeyakumar",
+     "Nassima Fodil",
+     "Lauren Van Der Kraak",
+     "Charles Meunier",
+     "Romain Cayrol",
+     "Kevin McGregor",
+     "David Langlais",
+     "Celia M.T. Greenwood",
+     "Nicole Beauchemin",
+     "Philippe Gros"
+    ],
+    "journal": "Scientific reports",
+    "issn": "2045-2322",
+    "volumeIssue": "9(1)",
+    "language": "eng",
+    "publicationDate": "2019-12-11",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 19,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Colon",
+     "Colorectal Neoplasms",
+     "Disease Models, Animal",
+     "Genetic Predisposition to Disease",
+     "Interferon Regulatory Factor-1",
+     "Intestinal Mucosa",
+     "Mice",
+     "Mice, Knockout"
+    ],
+    "keywords": [],
+    "substances": [
+     "Interferon Regulatory Factor-1"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_7pLutRNbjfqeE7hbPO9OaBjJgr2",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/ibd/izy393.162",
+    "url": "https://doi.org/10.1093/ibd/izy393.162",
+    "title": "P145 INACTIVATION OF IRF1 CAUSES SUSCEPTIBILITY TO COLITIS-ASSOCIATED COLORECTAL CANCER",
+    "abstract": "Colorectal cancer is a highly prevalent malignancy worldwide, with an increased incidence in patients diagnosed with inflammatory bowel disorders (IBD). Risk of IBD is strongly influenced by genetic factors, including the IBD5 locus (5q31), harboring the IRF1 gene. Our studies have shown that in the azoxymethane (AOM)/dextran sodium sulfate (DSS) murine model of colitis-associated colorectal cancer (CA-CRC), loss of interferon regulatory factor 1 (Irf1) results in enhanced tumorigenesis. Transcriptome profiling of AOM/DSS treated colons conducted early in the pathogenesis of CA-CRC showed heightened colonic inflammation and leukocyte infiltration in Irf1-/- mice compared to WT controls, well before the appearance of tumors. Immunoprofiling by flow cytometry revealed this to be a predominantly myeloid influx with an accumulation of proinflammatory Gr1+ Cd11b+ cells in the colons of mutant mice, as well as increases in CD3+ lymphoid cells and mast cell activation. Furthermore, CA-CRC experimentation in bone marrow chimeras proved that it was loss of Irf1 in the hematopoietic compartments that drove tumorigenesis. Finally, human correlative studies showed extensive overlap between genes upregulated in active ulcerative colitis lesions and AOM/DSS treated Irf1-/- mice, as well as decreased expression of IRF1 in later stage colorectal cancer, associated with poorer prognosis in these patients, establishing loss of IRF1expression as a strong genetic signature to identify susceptible populations. The results from this study establish IRF1 as a major regulator of inflammatory response in situ in the gut, and as a major driver of colitis-associated colorectal cancer in both mice and humans.",
+    "authors": [
+     "Thiviya Jeyakumar",
+     "Nassima Fodil",
+     "Lauren Van Der Kraak",
+     "Charles Meunier",
+     "Romain Cayrol",
+     "Kevin McGregor",
+     "David Langlais",
+     "Celia M.T. Greenwood",
+     "Nicole Beauchemin",
+     "Philippe Gros"
+    ],
+    "journal": "Inflammatory Bowel Diseases",
+    "issn": "1078-0998",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2019-02-01",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Azoxymethane",
+     "IRF1",
+     "Colorectal cancer",
+     "Cancer research",
+     "Proinflammatory cytokine",
+     "Carcinogenesis",
+     "Colitis",
+     "Biology",
+     "Inflammatory bowel disease",
+     "Ulcerative colitis",
+     "Immunology",
+     "Cancer",
+     "Inflammation",
+     "Medicine",
+     "Pathology",
+     "Gene expression",
+     "Genetics",
+     "Gene"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_DeFdHtSAv6Z2qqCGHhZSIg4JT3i",
+    "pmid": "32554929",
+    "pmcid": "PMC7406299",
+    "doi": "10.1172/jci.insight.136720",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32554929/",
+    "title": "Interferon regulatory factor 1 regulates PANoptosis to prevent colorectal cancer",
+    "abstract": "Interferon regulatory factor 1 (IRF1) regulates diverse biological functions, including modulation of cellular responses involved in tumorigenesis. Genetic mutations and altered IRF1 function are associated with several cancers. Although the function of IRF1 in the immunobiology of cancer is emerging, IRF1-specific mechanisms regulating tumorigenesis and tissue homeostasis in vivo are not clear. Here, we found that mice lacking IRF1 were hypersusceptible to colorectal tumorigenesis. IRF1 functions in both the myeloid and epithelial compartments to confer protection against AOM/DSS-induced colorectal tumorigenesis. We further found that IRF1 also prevents tumorigenesis in a spontaneous mouse model of colorectal cancer. The attenuated cell death in the colons of Irf1-/- mice was due to defective pyroptosis, apoptosis, and necroptosis (PANoptosis). IRF1 does not regulate inflammation and the inflammasome in the colon. Overall, our study identified IRF1 as an upstream regulator of PANoptosis to induce cell death during colitis-associated tumorigenesis.",
+    "authors": [
+     "Rajendra Karki",
+     "Bhesh Raj Sharma",
+     "Ein Lee",
+     "Balaji Banoth",
+     "R. K. Subbarao Malireddi",
+     "Parimal Samir",
+     "Shraddha Tuladhar",
+     "Harisankeerth Mummareddy",
+     "Amanda R. Burton",
+     "Peter Vogel",
+     "Thirumala\u2010Devi Kanneganti"
+    ],
+    "journal": "JCI insight",
+    "issn": "2379-3708",
+    "volumeIssue": "5(12)",
+    "language": "eng",
+    "publicationDate": "2020-06-18",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 276,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Cell Transformation, Neoplastic",
+     "Colonic Neoplasms",
+     "Colorectal Neoplasms",
+     "Inflammasomes",
+     "Interferon Regulatory Factor-1",
+     "Mice",
+     "Necroptosis"
+    ],
+    "keywords": [
+     "Cancer",
+     "Colorectal cancer",
+     "Immunology",
+     "Innate immunity",
+     "Oncology"
+    ],
+    "substances": [
+     "Inflammasomes",
+     "Interferon Regulatory Factor-1",
+     "Irf1 protein, mouse"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_RR78EKVvMeYT3PK7FK0hDxHGycn",
+    "pmid": "33137133",
+    "pmcid": "PMC7605671",
+    "doi": "10.1371/journal.pone.0239119",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33137133/",
+    "title": "Interferon Regulatory Factor-1 (IRF1) activates autophagy to promote liver ischemia/reperfusion injury by inhibiting \u03b2-catenin in mice",
+    "abstract": "Autophagy is an important factor in liver ischemia-reperfusion injury. In the current study we investigate the function of interferon regulatory factor-1 (IRF1) in regulating autophagy to promote hepatic ischemia reperfusion injury (IR). The high expression of IRF1 during hepatic IR exhibited increased liver damage and was associated with activation of autophagy shown by Western blot markers, as well as immunofluorescent staining for autophagosomes. These effects were diminished by IRF1 deficiency in IRF1 knock out (KO) mice. Moreover, the autophagy inhibitor 3-MA decreased IR-induced liver necrosis and markedly abrogated the rise in liver injury tests (AST/ALT). \u03b2-catenin expression decreased during liver IR and was increased in the IRF1 KO mice. Immunoprecipitation assay showed the binding between IRF1 and \u03b2-catenin. Overexpression of IRF1 induced autophagy and also inhibited the expression of \u03b2-catenin. \u03b2-catenin inhibitor increased autophagy while \u03b2-catenin agonist suppressed autophagy in primary mouse hepatocytes. These results indicate that IRF1 induced autophagy aggravates hepatic IR injury in part by inhibiting \u03b2-catenin and suggests that targeting IRF1 may be an effective strategy in reducing hepatic IR injury.",
+    "authors": [
+     "Bing Yan",
+     "Jing Luo",
+     "Christof Kaltenmeier",
+     "Qiang Du",
+     "Donna B. Stolz",
+     "Patricia Loughran",
+     "Yihe Yan",
+     "Xiao Cui",
+     "David A. Geller"
+    ],
+    "journal": "PloS one",
+    "issn": "1932-6203",
+    "volumeIssue": "15(11)",
+    "language": "eng",
+    "publicationDate": "2020-11-02",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 11,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Autophagy",
+     "Interferon Regulatory Factor-1",
+     "Liver",
+     "Liver Diseases",
+     "Male",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Reperfusion Injury",
+     "beta Catenin"
+    ],
+    "keywords": [],
+    "substances": [
+     "CTNNB1 protein, mouse",
+     "Interferon Regulatory Factor-1",
+     "Irf1 protein, mouse",
+     "beta Catenin"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_J8BeOMkFUI9dynjBRsJr4jEZfTJ",
+    "pmid": "39487505",
+    "pmcid": "PMC11529560",
+    "doi": "10.1186/s12931-024-02987-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39487505/",
+    "title": "Loss of interferon regulatory factor-1 prevents lung fibrosis by upregulation of pon1 expression",
+    "abstract": "BACKGROUND: \nInterferon regulatory factor-1 (IRF1) is a transcription factor that plays a significant role in various biological processes, including inflammatory injury, viral infection, cell death, and immune responses, and it has been extensively studied in the context of different lung diseases. However, the mechanism underlying its involvement in lung fibrosis remains largely unknown.\nMETHODS: \nWild type (WT) mice, IRF1 global-null mice (Irf1-/-) were subjected to a bleomycin-induced lung fibrosis model to enable examination of the role of IRF1 in lung fibrosis. Proteomic analysis of lung tissue from WT and Irf1-/- mice treated with saline or bleomycin was performed to explore the mechanism of IRF1 in regulating lung fibrosis.\nRESULTS: \nIn the bleomycin-induced fibrosis mouse model, increased expression of IRF1 was observed. Irf1 knockout mice displayed decreased lung fibrosis relative to WT mice following treatment with bleomycin. The protein expression of fibronectin, as assessed by the Western blot analysis of lung tissues, was downregulated in Irf1-/- mice. We observed a similar reduction in collagen content using hydroxyproline detection. Histologically, there was less collagen deposition in the lungs of Irf1-/- mice compared with WT mice. Proteomics data revealed that IRF1 may be involved in lung fibrosis via the regulation of ferroptosis. We determined that paraoxonase 1(PON1), a poorly characterized protein in lung fibrosis, was upregulated in Irf1-/- mice following exposure to bleomycin. In vitro experiments revealed that IRF1 could regulate the level of GSH and MDA through PON1. We also determined that PON1 levels were lower in the plasma of IPF patients compared with healthy controls.\nCONCLUSION: \nOur data highlight the importance of IRF1 in the fibrotic process, and PON1 may be a potential mediator of IRF1 in the progression of lung fibrosis.",
+    "authors": [
+     "Aiyuan Zhou",
+     "Xiyan Zhang",
+     "Xinyue Hu",
+     "Tiao Li",
+     "Wenzhong Peng",
+     "Hang Yang",
+     "Dingding Deng",
+     "Chunheng Mo",
+     "Rongli Lu",
+     "Pinhua Pan"
+    ],
+    "journal": "Respiratory research",
+    "issn": "1465-9921",
+    "volumeIssue": "25(1)",
+    "language": "eng",
+    "publicationDate": "2024-11-01",
+    "lastUpdateDate": "2026-04-06",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 9,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Interferon Regulatory Factor-1",
+     "Mice",
+     "Pulmonary Fibrosis",
+     "Up-Regulation",
+     "Mice, Knockout",
+     "Humans",
+     "Mice, Inbred C57BL",
+     "Aryldialkylphosphatase",
+     "Bleomycin",
+     "Male",
+     "Female",
+     "Lung"
+    ],
+    "keywords": [
+     "Ferroptosis",
+     "IRF1",
+     "Lung fibrosis",
+     "PON1"
+    ],
+    "substances": [
+     "Interferon Regulatory Factor-1",
+     "Irf1 protein, mouse",
+     "Aryldialkylphosphatase",
+     "Bleomycin",
+     "IRF1 protein, human"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

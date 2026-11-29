@@ -1,0 +1,54 @@
+{
+ "core": "drugcore",
+ "query": "OSMR",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_KHHhIXG0B5pzyVIwyktsaUN0x9",
+    "chemblId": "CHEMBL4594341",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594341",
+    "name": "VIXARELIMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2 (across all indications), with 10 investigational indications.",
+    "synonyms": [
+     "30C6 (N73D) IGG4P.AGLY/IGG1",
+     "30C6 [N73D) IgG4P.agly/IgG1",
+     "BIIB-069",
+     "BIIB069",
+     "KPL-716",
+     "Kpl-716",
+     "Vixarelimab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Oncostatin-M-specific receptor subunit beta inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000145623",
+        "symbol": "OSMR",
+        "name": "oncostatin M receptor",
+        "synonyms": [
+         "OSMRB",
+         "OSMRbeta",
+         "IL-31 receptor subunit beta",
+         "IL-31R subunit beta",
+         "IL-31R-beta",
+         "IL-31RB",
+         "PLCA1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

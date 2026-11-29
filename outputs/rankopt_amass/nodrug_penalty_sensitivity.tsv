@@ -1,0 +1,5 @@
+nodrug_penalty	drug_bonus	expected_hits_true	worst_case_hits	n_nodrug_kept	nodrug_kept
+0.0	0.1	79.66666666666666	77	7	BANK1;BCL2L11;KLF3;PUS10;RUNX3;SP140;TAGAP
+0.25	0.1	79.0	76	4	BANK1;RUNX3;SP140;TAGAP
+0.5	0.1	79.0	75	3	BANK1;RUNX3;TAGAP
+1.0	0.1	77.33333333333333	74	0	

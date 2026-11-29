@@ -1,0 +1,365 @@
+{
+ "core": "genecore",
+ "query": "ELF1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_XLMFOmnIrb1IBP44oZEgJJYE4pL",
+    "ensemblGeneId": "ENSG00000120690",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3316",
+    "symbol": "ELF1",
+    "name": "E74 like ETS transcription factor 1",
+    "synonyms": [
+     "EFTUD1",
+     "RIA1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes an E26 transformation-specific related transcription factor. The encoded protein is primarily expressed in lymphoid cells and acts as both an enhancer and a repressor to regulate transcription of various genes. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Feb 2009]",
+    "location": "13q14.11",
+    "chromosome": "13",
+    "strand": "-",
+    "entrezGeneId": "1997",
+    "hgncId": "HGNC:3316",
+    "uniprotIds": [
+     "P32519"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "534",
+      "name": "ETS transcription factor family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000239882.7",
+     "NM_172373.4"
+    ],
+    "omimId": [
+     "189973"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 248,
+      "expected": 266.22,
+      "oe": 0.9316,
+      "oeLower": 0.84,
+      "oeUpper": 1.0349,
+      "constraintZ": 0.6664
+     },
+     "missense": {
+      "observed": 627,
+      "expected": 742.2,
+      "oe": 0.8448,
+      "oeLower": 0.7914,
+      "oeUpper": 0.9024,
+      "constraintZ": 1.8034
+     },
+     "lossOfFunction": {
+      "observed": 24,
+      "expected": 59.851,
+      "oe": 0.401,
+      "oeLower": 0.2904,
+      "oeUpper": 0.5639,
+      "loeuf": 0.5639,
+      "pli": 0.4419,
+      "loeufDecile": 2,
+      "loeufRank": 4127
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 15,
+     "meanGeneEffect": -0.1029,
+     "medianGeneEffect": -0.0929,
+     "minGeneEffect": -0.7926,
+     "topDependencies": [
+      {
+       "cellLineName": "RCH-ACV",
+       "depmapId": "ACH-000922",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -0.7926,
+       "expression": 6.8177
+      },
+      {
+       "cellLineName": "DIFI",
+       "depmapId": "ACH-002233",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.7673,
+       "expression": null
+      },
+      {
+       "cellLineName": "JVE-207",
+       "depmapId": "ACH-002662",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.7453,
+       "expression": 6.4734
+      },
+      {
+       "cellLineName": "SU-DHL-8",
+       "depmapId": "ACH-000656",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6357,
+       "expression": 6.5718
+      },
+      {
+       "cellLineName": "CL-40",
+       "depmapId": "ACH-000798",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5609,
+       "expression": 5.5496
+      },
+      {
+       "cellLineName": "GCT-27",
+       "depmapId": "ACH-001502",
+       "tissue": "testis",
+       "disease": "Non-Seminomatous Germ Cell Tumor",
+       "geneEffect": -0.544,
+       "expression": 4.4322
+      },
+      {
+       "cellLineName": "HuG1-N",
+       "depmapId": "ACH-000239",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5398,
+       "expression": 4.424
+      },
+      {
+       "cellLineName": "MONO-MAC-1",
+       "depmapId": "ACH-001129",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.5378,
+       "expression": 6.5863
+      },
+      {
+       "cellLineName": "IST-MES1",
+       "depmapId": "ACH-000569",
+       "tissue": "pleura",
+       "disease": "Pleural Mesothelioma",
+       "geneEffect": -0.5316,
+       "expression": 4.1391
+      },
+      {
+       "cellLineName": "TL-1",
+       "depmapId": "ACH-002055",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5272,
+       "expression": 7.8342
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Wuurltadcxv4xrW2GwC8rVswVHw",
+    "ensemblGeneId": "ENSG00000130165",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28691",
+    "symbol": "ELOF1",
+    "name": "elongation factor 1",
+    "synonyms": [
+     "MGC4549",
+     "ELF1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Enables RNA polymerase II complex binding activity and protein-macromolecule adaptor activity. Involved in transcription-coupled nucleotide-excision repair. Is active in chromosome and nucleus. [provided by Alliance of Genome Resources, Jun 2026]",
+    "location": "19p13.2",
+    "chromosome": "19",
+    "strand": "-",
+    "entrezGeneId": "84337",
+    "hgncId": "HGNC:28691",
+    "uniprotIds": [
+     "P60002"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000252445.8",
+     "NM_032377.4"
+    ],
+    "omimId": [
+     "619818"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 31,
+      "expected": 31.88,
+      "oe": 0.9724,
+      "oeLower": 0.7308,
+      "oeUpper": 1.3124,
+      "constraintZ": 0.093
+     },
+     "missense": {
+      "observed": 59,
+      "expected": 86.313,
+      "oe": 0.6836,
+      "oeLower": 0.5544,
+      "oeUpper": 0.849,
+      "constraintZ": 1.2538
+     },
+     "lossOfFunction": {
+      "observed": 4,
+      "expected": 7.0971,
+      "oe": 0.5636,
+      "oeLower": 0.2776,
+      "oeUpper": 1.2898,
+      "loeuf": 1.2898,
+      "pli": 0.1047,
+      "loeufDecile": 8,
+      "loeufRank": 14785
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 375,
+     "meanGeneEffect": -0.3774,
+     "medianGeneEffect": -0.3697,
+     "minGeneEffect": -1.5686,
+     "topDependencies": [
+      {
+       "cellLineName": "OCI-LY18",
+       "depmapId": "ACH-001616",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.5686,
+       "expression": 5.3602
+      },
+      {
+       "cellLineName": "LP-1",
+       "depmapId": "ACH-000204",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.5442,
+       "expression": 5.598
+      },
+      {
+       "cellLineName": "KARPAS 1718",
+       "depmapId": "ACH-001533",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.492,
+       "expression": 6.4844
+      },
+      {
+       "cellLineName": "Panc 08.13",
+       "depmapId": "ACH-000417",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -1.447,
+       "expression": 5.9724
+      },
+      {
+       "cellLineName": "SU-DHL-10",
+       "depmapId": "ACH-000271",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.3311,
+       "expression": 5.5036
+      },
+      {
+       "cellLineName": "OCI-LY-19",
+       "depmapId": "ACH-000124",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.2952,
+       "expression": 5.6345
+      },
+      {
+       "cellLineName": "RI-1",
+       "depmapId": "ACH-000398",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.2823,
+       "expression": 6.3315
+      },
+      {
+       "cellLineName": "WILL-1",
+       "depmapId": "ACH-002678",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.2729,
+       "expression": 5.8513
+      },
+      {
+       "cellLineName": "EW-7",
+       "depmapId": "ACH-002119",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -1.2482,
+       "expression": null
+      },
+      {
+       "cellLineName": "NALM-16",
+       "depmapId": "ACH-001993",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -1.2387,
+       "expression": 6.4496
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-10-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

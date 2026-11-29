@@ -1,0 +1,254 @@
+{
+ "core": "biomedcore",
+ "query": "nonsteroidal anti-inflammatory drugs inflammatory bowel disease relapse flare",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_BQAV49BYzIUnPn1NcRS6I6HnMc8",
+    "pmid": "16416231",
+    "pmcid": null,
+    "doi": "10.1007/s10620-006-3103-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16416231/",
+    "title": "Relapse of inflammatory bowel disease associated with use of nonsteroidal anti-inflammatory drugs",
+    "abstract": "To determine whether an association exists between relapse in inflammatory bowel disease and use of nonsteroidal anti-inflammatory drugs (NSAIDs), a retrospective records review was conducted of patients with Crohn's disease, ulcerative colitis, or indeterminate colitis examined at an outpatient tertiary care center between July 17, 2000, and November 1, 2001. Extracted data collected during the patient's last visit included medication use, maintenance therapy, disease activity, and smoking status. Use of NSAIDs was defined as a daily dose or more of any type the month before relapse. Of 60 patients (22, relapse; 38, remission), 9 (41%) in relapse and 10 (26%) in remission used NSAIDs. Maintenance therapy varied from 68% (relapse) to 92% (remission). The adjusted odds ratio between medication use and relapse was 6.31 (95% confidence interval, 1.16-34.38; P = .03). Use of NSAIDs was associated with relapse. A prospective cohort study that corrects for maintenance therapy is needed to evaluate this relationship.",
+    "authors": [
+     "Angela M. Meyer",
+     "Nizar N. Ramzan",
+     "Russell I. Heigh",
+     "Jonathan A. Leighton"
+    ],
+    "journal": "Digestive diseases and sciences",
+    "issn": "0163-2116",
+    "volumeIssue": "51(1)",
+    "language": "eng",
+    "publicationDate": "2006-01-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Comparative Study",
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 67,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adult",
+     "Anti-Inflammatory Agents, Non-Steroidal",
+     "Arthritis",
+     "Confidence Intervals",
+     "Female",
+     "Follow-Up Studies",
+     "Humans",
+     "Incidence",
+     "Inflammatory Bowel Diseases",
+     "Male",
+     "Middle Aged",
+     "Odds Ratio",
+     "Recurrence",
+     "Retrospective Studies",
+     "Risk Factors"
+    ],
+    "keywords": [],
+    "substances": [
+     "Anti-Inflammatory Agents, Non-Steroidal"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_4PtQMVwZuHgKFbrFys5u4mEFQbq",
+    "pmid": "27713289",
+    "pmcid": "PMC4034022",
+    "doi": "10.3390/ph3041084",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27713289/",
+    "title": "Non Steroidal Anti-Inflammatory Drugs and Inflammatory Bowel Disease",
+    "abstract": "Inflammatory Bowel Diseases (IBD) are an immune mediated chronic or relapsing disorders of the gastrointestinal (GI) tract. IBD is characterized by a chronic intestinal inflammatory process with various components contributing to the pathogenesis of the disease including environmental factors such as smoking or use of Non Steroidal Anti-Inflammatory Drugs (NSAIDS). NSAIDS are among the most commonly used medications for the treatment of various inflammatory conditions. The main factor limiting NSAIDS use is the concern for the development of gastrointestinal toxicity including mucosal injury. A possible association between the use of NSAIDS and the onset or relapse of IBD has been repeatedly suggested. This article will review the current concepts and evidence of the relationship between IBD and NSAIDS.",
+    "authors": [
+     "Amir Klein",
+     "Rami Eliakim"
+    ],
+    "journal": "Pharmaceuticals (Basel, Switzerland)",
+    "issn": "1424-8247",
+    "volumeIssue": "3(4)",
+    "language": "eng",
+    "publicationDate": "2010-04-12",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Review",
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 93,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "Crohn's",
+     "IBD",
+     "NSAIDs",
+     "Ulcerative Colitis"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_9F2GGSu8ebzzZDvEeneQIQfi1zP",
+    "pmid": "25314574",
+    "pmcid": null,
+    "doi": "10.3109/00365521.2014.966753",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25314574/",
+    "title": "Nonsteroidal anti-inflammatory drugs and exacerbations of inflammatory bowel disease",
+    "abstract": "BACKGROUND: \nNonsteroidal anti-inflammatory drugs (NSAIDs) are the most commonly prescribed analgesics for treatment of variety of pain and inflammatory conditions. Their effects on the gastrointestinal tract are well described, but their possible propensity to cause clinical relapse in patients with inflammatory bowel disease (IBD) remains somewhat unclear.\nAIM: \nWe reviewed case reports, case-control and cohort studies, as well as clinical trials of NSAIDs in patients with quiescent IBD in order to better assess the magnitude and type of effect.\nRESULTS: \nThe published literature on this subject is of mixed quality and many of the studies are open to criticism. The majority of patients with IBD tolerate these medications, while in the sole clinical trial of NSAIDs 20% experienced a clinical and laboratory documented relapse of disease, within 7-10 days of NSAID ingestion. The data on cyclooxygenase (COX)-2-selective anti-inflammatory analgesic are somewhat unclear, but nimesulide, celecoxib and etoricoxib do not appear to be associated with relapse of disease.\nCONCLUSION: \nConventional NSAIDs may cause clinical relapse in about 20% of patients with quiescent IBD, which may be due to dual inhibition of the COX enzymes. Certain COX-2-selective NSAIDs appear to be safe.",
+    "authors": [
+     "Charlotte Kvasnovsky",
+     "Usman Iqbal Aujla",
+     "Ingvar Bjarnason"
+    ],
+    "journal": "Scandinavian journal of gastroenterology",
+    "issn": "0036-5521",
+    "volumeIssue": "50(3)",
+    "language": "eng",
+    "publicationDate": "2014-10-14",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 81,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Anti-Inflammatory Agents, Non-Steroidal",
+     "Celecoxib",
+     "Clinical Trials as Topic",
+     "Cyclooxygenase 2",
+     "Cyclooxygenase 2 Inhibitors",
+     "Etoricoxib",
+     "Gastrointestinal Tract",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Observational Studies as Topic",
+     "Pain",
+     "Pyrazoles",
+     "Pyridines",
+     "Recurrence",
+     "Sulfonamides",
+     "Sulfones"
+    ],
+    "keywords": [
+     "COX-1",
+     "COX-2",
+     "Crohn\u2019s disease",
+     "cyclooxygenase",
+     "exacerbations",
+     "indeterminate colitis",
+     "inflammatory bowel disease",
+     "nonsteroidal anti-inflammatory drugs",
+     "ulcerative colitis"
+    ],
+    "substances": [
+     "Anti-Inflammatory Agents, Non-Steroidal",
+     "Cyclooxygenase 2 Inhibitors",
+     "Pyrazoles",
+     "Pyridines",
+     "Sulfonamides",
+     "Sulfones",
+     "Cyclooxygenase 2",
+     "Celecoxib",
+     "nimesulide",
+     "Etoricoxib"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_301KrLAPVlwmApTOechO0wx8Ndl",
+    "pmid": "15569105",
+    "pmcid": null,
+    "doi": "10.1111/j.1365-2036.2004.02270.x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15569105/",
+    "title": "Systematic review: is ingestion of paracetamol or non-steroidal anti-inflammatory drugs associated with exacerbations of inflammatory bowel disease?",
+    "abstract": "AIM: \nTo examine the published evidence on the association between paracetamol or non-steroidal anti-inflammatory drugs and relapse in inflammatory bowel disease.\nMETHODS: \nMedline searches were performed till June 2004 and Embase till April 2003. Abstracts published in Gut and Gastroenterology from 1999 to 2004 were hand-searched. Twenty-nine relevant abstracts and papers were identified.\nRESULTS: \nTwenty-two patients with relapse of inflammatory bowel disease following exposure to non-steroidal anti-inflammatory drugs have been described in case-reports. Four patients were re-exposed to non-steroidal anti-inflammatory drugs and relapsed again. Two had relapsed after taking a cyclo-oxygenase 2 inhibitor. One study described increased inflammatory activity and clinical relapse in some patients after challenge with naproxen or nabumetone. Fifteen epidemiological studies were identified. All had small sample sizes and many had methodological problems. Six studies found evidence for an association between non-steroidal anti-inflammatory drug use and relapse of inflammatory bowel disease, but the association was significant in only two. Three studies suggested a relationship between paracetamol use and exacerbations of inflammatory bowel disease.\nCONCLUSIONS: \nNon-steroidal anti-inflammatory drugs may precipitate a relapse in some patients with inflammatory bowel disease. This may be an idiosyncratic reaction. The published evidence does not support the view that non-steroidal anti-inflammatory drugs are important in inducing relapse of inflammatory bowel disease. There is weak evidence that paracetamol may be more important.",
+    "authors": [
+     "Kimberly Y.Z. Forrest",
+     "Deborah Symmons",
+     "P.N. Foster"
+    ],
+    "journal": "Alimentary pharmacology & therapeutics",
+    "issn": "0269-2813",
+    "volumeIssue": "20(10)",
+    "language": "eng",
+    "publicationDate": "2004-11-15",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Systematic Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 69,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Acetaminophen",
+     "Adult",
+     "Aged",
+     "Aged, 80 and over",
+     "Analgesics, Non-Narcotic",
+     "Anti-Inflammatory Agents, Non-Steroidal",
+     "Female",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Male",
+     "Middle Aged"
+    ],
+    "keywords": [],
+    "substances": [
+     "Analgesics, Non-Narcotic",
+     "Anti-Inflammatory Agents, Non-Steroidal",
+     "Acetaminophen"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_CCAnfJEkQCp1tKa8KL3xENUkAFi",
+    "pmid": "25230166",
+    "pmcid": null,
+    "doi": "10.1097/MIB.0000000000000165",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25230166/",
+    "title": "Nonsteroidal anti-inflammatory drugs and inflammatory bowel disease: pathophysiology and clinical associations",
+    "abstract": "Nonsteroidal anti-inflammatory drugs (NSAIDs) produce significant gastrointestinal (GI) adverse events. Laboratory and clinical studies suggest that NSAIDs have the potential to trigger the onset or relapse of inflammatory bowel disease. In this review, the currently available information on the mechanism of action of NSAID injury of the GI tract and the pathophysiology of GI effects of NSAIDs, including immune dysregulation will be assessed. A detailed description of NSAID effects on individual GI organs will be discussed. This is followed by a MEDLINE review of clinical literature on the relationship between NSAID ingestion and the development and worsening of inflammatory bowel disease.",
+    "authors": [
+     "Ibrahim Habib",
+     "Andrew Mazulis",
+     "Grigory Roginsky",
+     "Eli D. Ehrenpreis"
+    ],
+    "journal": "Inflammatory bowel diseases",
+    "issn": "1078-0998",
+    "volumeIssue": "20(12)",
+    "language": "eng",
+    "publicationDate": "2014-12-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 25,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Anti-Inflammatory Agents, Non-Steroidal",
+     "Gastrointestinal Tract",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Prognosis"
+    ],
+    "keywords": [],
+    "substances": [
+     "Anti-Inflammatory Agents, Non-Steroidal"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

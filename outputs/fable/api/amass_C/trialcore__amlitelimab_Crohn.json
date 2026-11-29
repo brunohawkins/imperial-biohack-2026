@@ -1,0 +1,971 @@
+{
+ "core": "trialcore",
+ "query": "amlitelimab Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_IfdI90qD0FxdWBjdDFzdXKalgfr",
+    "nctId": null,
+    "registryId": "KCT0008635",
+    "sourceRegistry": "kct",
+    "sourceUrl": "https://cris.nih.go.kr/cris/search/detailSearchEn.do?seq=24751",
+    "url": "https://cris.nih.go.kr/cris/search/detailSearchEn.do?seq=24751",
+    "briefTitle": "A parallel, Phase 1, randomized, open label study to evaluate the pharmacokinetics, safety and tolerability of single subcutaneous dose amlitelimab in healthy Chinese and Japanese adult participants.",
+    "officialTitle": "A parallel, Phase 1, randomized, open label study to evaluate the pharmacokinetics, safety and tolerability of single subcutaneous dose amlitelimab in healthy Chinese and Japanese adult participants.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-08-02",
+    "primaryCompletionDate": null,
+    "completionDate": "2023-02-13",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi-Aventis Korea",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi-Aventis Korea",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Drug : Investigational medicinal product(s) (IMP): Amlitelimab \u2022 Formulation: A 125 mg/mL amlitelimab solution in a vial to deliver 125 mg of amlitelimab in a 1 mL injection \u2022 Route(s) of administration: SC injection \u2022 Dose regimen: - Intervention group 1: a single SC dose of 125 mg - Intervention group 2: a single SC dose of 250 mg The duration of the study for a participant will be approximately 17 weeks and include: \u2022 Screening period: up to 4 weeks (Day -28 to Day -2). \u2022 Institutionalization period: 3 days (Day -1 to Day 2, single SC amlitelimab administration on Day 1) \u2022 Follow-up period: up to 13 weeks (follow-up period from Day 3 to the EOS visit at Day 92\u00b12 days)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "KR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Whenever measurements of vital signs, ECG, and blood samples for PK, or safety coincide, the following order will be respected: ECG, vital signs, PK, and then blood safety samples. In order to respect exact timing of PK samples (refer to flow chart for time window allowance for PK samples), the other measurements will be done ahead of the scheduled time."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 20,
+    "maxAgeYears": 45,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_UFssChdequqnUiUFZyI4Hc9L20w",
+    "nctId": "NCT02520843",
+    "registryId": "NCT02520843",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02520843",
+    "url": "https://clinicaltrials.gov/study/NCT02520843",
+    "briefTitle": "An Innovative Treatment for Fistula-in-ano in Crohn Disease : Local Micro Reinjection of Autologous Fat and SVF",
+    "officialTitle": "An Innovative Treatment for Fistula-in-ano in Crohn Disease : Local Micro Reinjection of Autologous Fat and Stromal Vascular Fraction",
+    "briefSummary": "Crohn's disease is a chronic inflammation of all or part of the digestive tract,  from the mouth to the anus . .\nCell therapy is a new and promising approach for the treatment of inflammatory disease including Crohn's disease and fistulas.\nAdipose tissue seems to be an ideal source for cell therapy. This is a prospective, open, non-comparative, single center, phase I-II clinical trial. It will involve 10 patients and will be conducted over a period of 28 month.\nThis protocol is designed to evaluate, in patients with Crohn's disease and fistula-in-ano refractory to conventional medical and surgical treatment, the safety and efficacy of local microinjection of autologous adipose tissue and SVF from microaspirate .\nThe main objective is to assess tolerance and security. The secondary objective is to evaluate the effectiveness of this technique",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-10-31",
+    "primaryCompletionDate": "2018-02-28",
+    "completionDate": "2018-02-28",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assistance Publique Hopitaux De Marseille",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assistance Publique Hopitaux De Marseille",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_SExgMbykFesNfgT9fDYBVH9m8WD",
+      "name": "Assistance Publique H\u00f4pitaux de Marseille",
+      "rorId": "002cp4060",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "stromal vascular fraction (SVF)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": "2013-002602-31",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "efficacy (measured as an absence of purulent collections superior to 2 cms concerning the fistula measured clinically and by MRI)",
+     "safety (measured by an absence of fever and local inflammatories symptoms)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "improvement of quality of life (assessed by questionnaire)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Crohn's disease treated by SVF",
+      "description": "Patients with Crohn's disease and fistula-in-ano refractory to conventional medical and surgical treatment, treated by Stromal Vascular Fraction ( SVF) reinjection"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_TUH7qEi2hNbRxeI4NByq74R68U0",
+    "nctId": null,
+    "registryId": "CTIS2024-511213-38-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-511213-38-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-511213-38-00",
+    "briefTitle": "A Phase 2a/b study of the efficacy and safety of subcutaneous amlitelimab in adults with non-responsive celiac disease",
+    "officialTitle": "A Phase 2a/b, randomized, double blind, placebo controlled, parallel group study to investigate the efficacy and safety of subcutaneous amlitelimab in adult patients with non responsive celiac disease as an adjunct to a gluten free diet - DRI17963",
+    "briefSummary": "Main Objective: To evaluate the efficacy of amlitelimab vs placebo to improve or attenuate gluten-induced changes in intestinal mucosa in participants with non-responsive celiac disease (NRCD) in two independent conditions, as an adjunct to a gluten-free diet (gluten-free product population) and with background gluten exposure (SIGE population)\n\nSecondary Objective: To evaluate the effect of amlitelimab vs placebo to control the severity of symptoms of celiac disease in participants with NRCD, To assess the safety and tolerability of amlitelimab treatment in participants with NRCD, To characterize the pharmacokinetic (PK) profile of amlitelimab administered by subcutaneous (SC) injection in participants with NRCD, To characterize immunogenicity of amlitelimab administered by SC injection in participants with NRCD",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-10-15",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-07-02",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 680,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi-Aventis Recherche & Developpement",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi-Aventis Recherche & Developpement",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Coeliac disease",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Amlitelimab matching placebo to test product",
+     "Amlitelimab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "CA",
+     "IL",
+     "US",
+     "GB",
+     "AU",
+     "TR",
+     "CL",
+     "BR",
+     "FR",
+     "SE",
+     "FI",
+     "IT",
+     "NL",
+     "CZ",
+     "SK",
+     "PL",
+     "BE",
+     "GR",
+     "DE",
+     "ES"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1298-7193"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Change in Villus Height to Crypt Depth Ratio (Vh:Cd) from baseline to Week 28"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Change in Celiac Disease Symptom Diary (CDSD) Gastrointestinal (GI) symptom severity score",
+     "Secondary end point(s):Percentage of participants who experienced treatment-emergent adverse events (TEAEs), including serious adverse events (SAEs) and adverse events of special interest (AESI) during the placebo-controlled treatment period and the long-term extension",
+     "Secondary end point(s):Percentage of participants with potentially clinically significant abnormalities (PCSA) for vital signs and clinical laboratory assessments during the placebo-controlled treatment period and the long-term extension",
+     "Secondary end point(s):Percentage of participants discontinued from study treatment due to TEAEs during the placebo-controlled treatment period and the long-term extension",
+     "Secondary end point(s):Serum amlitelimab concentrations measured at prespecified timepoints",
+     "Secondary end point(s):Incidence of anti-drug antibodies (ADAs) of amlitelimab"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ToSu77nehsGEBa42JNrChVd4VPX",
+    "nctId": null,
+    "registryId": "NL-OMON47567",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "url": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "briefTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144",
+    "officialTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144 - ETRO-GA29145",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-07-08",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 23,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease",
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Every 4 weeks an SC-injections with etrolizumab",
+     "Crohn\u007fs disease",
+     "Etrolizumab",
+     "inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "AU",
+     "AT",
+     "BE",
+     "BR",
+     "BG",
+     "CA",
+     "HR",
+     "CZ",
+     "EE",
+     "FR",
+     "DE",
+     "HU",
+     "IL",
+     "IT",
+     "KR",
+     "LV",
+     "LT",
+     "MX",
+     "NL",
+     "NZ",
+     "PL",
+     "RO",
+     "RU",
+     "RS",
+     "SK",
+     "ZA",
+     "ES",
+     "SE",
+     "CH",
+     "TR",
+     "UA",
+     "GB",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2014-003855-76",
+     "NL52292.018.15"
+    ],
+    "primaryOutcomeMeasures": [
+     "The efficacy outcome measures for this study are as follows: \u2022 CDAI remission assessed at 12-week intervals during Part 1 (OLE) \u2022 PRO2 remission assessed at 12-week intervals during Part 1 (OLE) The safety outcome measures for Part 1 of this study are as follows: \u2022 Incidence and severity of adverse events \u2022 Incidence of serious adverse events \u2022 Incidence, rate per subject-year, and severity of infection-related adverse events \u2022 Incidence of serious infection-related adverse events \u2022 Incidence and severity of injection-site reactions \u2022 Incidence of adverse events leading to etrolizumab discontinuation \u2022 Incidence of laboratory abnormalities \u2022 Incidence and rate per subject-year of malignancies \u2022 Incidence of ATAs to etrolizumab \u2022 Incidence and severity of hypersensitivity reactions The safety outcome measure for Part 2 of this study is as follows: \u2022 Incidence of suspected or confirmed PML events"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_METvtjQsqH3VRSaycfPa9thRZZR",
+    "nctId": null,
+    "registryId": "CTRI/2023/12/060418",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=95394",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=95394",
+    "briefTitle": "Open label, long-term study evaluating safety and efficacy of subcutaneous amlitelimab in participants aged 12 years and older with moderate to severe atopic dermatitis",
+    "officialTitle": "An Open-Label multinational, multicenter study to evaluate the long-term safety, tolerability, and efficacy of subcutaneous amlitelimab in participants aged 12 years and older with moderate to severe atopic dermatitis - ATLANTIS",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-05-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 901,
+    "enrollmentType": null,
+    "sponsorName": "Sanofi India Limited (SIL)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi India Limited (SIL)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_5lsfgAaB9hvF9K51bsTBieNkuhY",
+      "name": "Sanofi (India)",
+      "rorId": "043zsj038",
+      "root": {
+       "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+       "name": "Sanofi (France)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Atopic dermatitis, unspecified"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "amlitelimab drug product"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "BR",
+     "CA",
+     "CL",
+     "CN",
+     "CZ",
+     "DK",
+     "FR",
+     "DE",
+     "IN",
+     "IT",
+     "JP",
+     "MX",
+     "NL",
+     "PL",
+     "KR",
+     "ZA",
+     "ES",
+     "TW",
+     "GB",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2022-502188-39-00",
+     "LTS17789, PA 2, Version number: 1, dated 29 November 2023"
+    ],
+    "primaryOutcomeMeasures": [
+     "- To characterize the safety of long-term treatment with amlitelimab monotherapy administered by sub-cutaneous (SC) injection in participants with moderate-to-severe AD - Percentage of participants who experienced Treatment-Emergent Adverse Events (TEAEs) - Percentage of participants who experienced Treatment-Emergent Serious Adverse Events (TESAEs) (Timepoint: From baseline to Week 52)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "- Additional characterization of the safety of long-term treatment with amlitelimab monotherapy administered by SC injection in participants with moderate-to-severe AD - To characterize the efficacy of treatment with amlitelimab monotherapy administered by SC injection in participants with moderate-to-severe AD - To characterize the effect of amlitelimab on measures of Patient-Reported Outcomes (PROs) & quality of life (QoL) - Percentage of participants who experienced Treatment-Emergent Adverse Events of Special Interest (AESI) - Percentage of participants with Potentially Clinically Significant Abnormalities (PCSA) for vital signs & clinical laboratory assessments , & electrocardiogram (ECG) (Timepoint: From baseline to Week 52)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_LQSUOVDXDdSt9LRvR6CCVSuV9md",
+    "nctId": null,
+    "registryId": "CTIS2023-505803-22-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505803-22-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505803-22-00",
+    "briefTitle": "Proof-of-concept study evaluating subcutaneous amlitelimab in adult participants with moderate to severe hidradenitis suppurativa.",
+    "officialTitle": "A Phase 2, randomized, double-blind, placebo-controlled, parallel group, proof-of-concept study assessing the efficacy and safety of amlitelimab in adult participants with moderate to severe hidradenitis suppurativa. - ACT17967",
+    "briefSummary": "Main Objective: To evaluate the efficacy of amlitelimab in the subgroup of participants with HS\n\nSecondary Objective: To evaluate the efficacy of amlitelimab in the subgroup of participants with HS, To evaluate the effect of amlitelimab on skin pain in the subgroup of participants with HS, To evaluate the effect of amlitelimab on pruritus in the subgroup of participants with HS, To evaluate the effect of amlitelimab on quality of life in subgroup of participants with HS, To evaluate the safety and tolerability of amlitelimab in participants with HS, To characterize the pharmacokinetic profile of amlitelimab administered by SC injection in participants with HS, To characterize immunogenicity of amlitelimab administered by SC injection in participants with HS",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-04-15",
+    "primaryCompletionDate": null,
+    "completionDate": "2025-10-11",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 84,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sanofi-Aventis Research & Development",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi-Aventis Research & Development",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+      "name": "Sanofi (France)",
+      "rorId": "02n6c9837",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Hidradenitis",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Amlitelimab",
+     "Amlitelimab matching placebo comprised of the same excipients as the Test product without the active substance"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CA",
+     "AU",
+     "US",
+     "CL",
+     "FR",
+     "HU",
+     "PT",
+     "DE",
+     "ES",
+     "PL",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1290-9497"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The clinical response as measured by the percentage of participants achieving HiSCR50 at Week 16"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Time to onset of achieving HiSCR50",
+     "Secondary end point(s):Absolute change from baseline in AN count at Week 16",
+     "Secondary end point(s):Percentage change in AN count at Week 16",
+     "Secondary end point(s):Percentage of participants achieving HiSCR75 at Week 16",
+     "Secondary end point(s):Percentage of participants achieving HiSCR90 at Week 16",
+     "Secondary end point(s):Percentage of participants who experience improvement by at least 1 International Hidradenitis Suppurativa Severity Score System (IHS4) stage at Week 16",
+     "Secondary end point(s):Change in absolute score from Baseline in IHS4 at Week 16",
+     "Secondary end point(s):Percentage of participants who experience a flare at Week 16",
+     "Secondary end point(s):Percentage of participants achieving IHS4-55 at Week 16",
+     "Secondary end point(s):Percentage of participants achieving at least 30% reduction and at least 1 unit reduction from Baseline in weekly average of daily HS-Skin Pain NRS at Week 16 among participants with baseline NRS =3",
+     "Secondary end point(s):Percentage of participants with improvement (reduction) in Peak Pruritus Numerical Rating Scale (PP-NRS) =4 from Baseline at Week 16 among participants with baseline PP-NRS =4",
+     "Secondary end point(s):Percentage of participants who experience 5- point reduction in DLQI at Week 16 among participants with baseline DLQI =4",
+     "Secondary end point(s):Change from Baseline in the total Hidradenitis Suppurativa Quality of Life (HiSQOL) score at Week 16",
+     "Secondary end point(s):Incidence of treatment-emergent adverse events (TEAEs), adverse event of special interest (AESIs), and serious adverse events (SAEs) including local injection site reactions in the Safety Population",
+     "Secondary end point(s):Incidence of potentially clinically significant abnormalities in laboratory tests, vital signs, and electrocardiograms in the Safety Population",
+     "Secondary end point(s):Serum amlitelimab concentrations measured at prespecified time points in the PK population",
+     "Secondary end point(s):Incidence of antidrug antibodies (ADA) of amlitelimab at prespecified timepoints in the ADA population"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_NSWRX54qnRtDEK5YTsOLKre7uoa",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2080223890",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "briefTitle": "Phase 2a clinical trial for Crohn disease using adrenomedullin",
+    "officialTitle": "Effects of adrenomedullin in biologics-resistant patients with Crohn disease: randomized, double-blind, placebo-controlled phase 2a clinical trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-05-23",
+    "primaryCompletionDate": null,
+    "completionDate": "2019-11-22",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Miyazaki",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Miyazaki",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_3fK1SrPKR7Sd1gA2VyVhlVby56Y",
+      "name": "University of Miyazaki",
+      "rorId": "0447kww10",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : adrenomedullin INN of investigational material : adrenomedullin Therapeutic category code : 249 Other hormone preparations (including antihormone preparations) Dosage and Administration for Investigational material : 8 hours infusion per day control material(s) Generic name etc : placebo INN of investigational material : placebo Therapeutic category code : --- Other Dosage and Administration for Investigational material : 8 hours infusion per day"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-183947"
+    ],
+    "primaryOutcomeMeasures": [
+     "efficacy change of CDAI at week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "safety efficacy change of CDAIat week 4 and 6 effective rate of CDAI at week 8 endoscopic evaluation (SESCD) at week 8 change of CRP at week 4 and 8 fecal immunochemical test and calprotectin at week 1"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_8UvHpZ5CMfqY4UfyjuZTLVznqc0",
+    "nctId": null,
+    "registryId": "CTRI/2025/01/078988",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=120769",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=120769",
+    "briefTitle": "This study will evaluate treatment response and safety of amlitelimab injection in moderate-to-severe atopic dermatitis patients aged 12 years and older.",
+    "officialTitle": "A Phase 3, multinational, multicenter, randomized, double-blind, placebo-controlled, parallel group 48-week extension study to evaluate the treatment response and safety of two amlitelimab dose regimens administered as monotherapy by subcutaneous injection in participants aged 12 years and older with moderate-to-severe atopic dermatitis - ESTUARY",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-01-31",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 961,
+    "enrollmentType": null,
+    "sponsorName": "Sanofi Healthcare India Pvt Limited",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sanofi Healthcare India Pvt Limited",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_5lsfgAaB9hvF9K51bsTBieNkuhY",
+      "name": "Sanofi (India)",
+      "rorId": "043zsj038",
+      "root": {
+       "amassId": "AMOC_ZDgY3bFOjBI1orCEs7zKHHk4Oxv",
+       "name": "Sanofi (France)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Atopic dermatitis, unspecified"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Intervention1: Amlitelimab: For participants with body weight \u00e2?\u00a5 40 kg Dose formulation: 125 mg/mL amlitelimab solution in a PFS to deliver 250 mg of amlitelimab in a 2 mL injection. Unit dose strength(s): 250 mg (125 mg/mL) Intervention description: 250 mg Q4W or 250 mg Q12W. Loading dose for Groups D and E: 250 mg (1 injection of placebo, 1 injection of amlitelimab 250 mg) Loading dose for Group F: 500 mg (2 injections of amlitelimab 250 mg) Route of Administration: SC to abdomen, outer thigh, or upper arm Treatment duration:48 weeks For participants with body weight \u00e2?\u00a525kg and40kg Dose formulation: 62.5 mg/mL amlitelimab solution in a PFS to deliver 125 mg of amlitelimab in a 2 mL injection. Unit dose strength(s): 125 mg (62.5 mg/mL) Intervention description: 125 mg Q4W or 125 mg Q12W Loading dose for Groups D and E: 125 mg (1 injection of placebo, 1 injection of amlitelimab 125 mg) Loading dose for Group F: 250 mg (2 injections of amlitelimab 125 mg) Route of Administration: SC to abdomen, outer thigh, or upper arm Treatment duration:48 weeks Control Intervention1: Placebo: Dose formulation: identical formulation to the amlitelimab formulation without amlitelimab in a PFS to deliver placebo in a 2 mL injection. Unit dose strength(s): 0 mg/mL of amlitelimab Intervention description: Placebo Q4W Route of Administration: SC to abdomen, outer thigh, or upper arm Treatment duration:48 weeks"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU",
+     "BR",
+     "CA",
+     "CL",
+     "CN",
+     "KP",
+     "FR",
+     "DE",
+     "GR",
+     "IN",
+     "IL",
+     "PL",
+     "TW",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EFC17600 Amended Protocol 05, version 01 dated 15 Aug 2025",
+     "EU trial number: 2023-508096-36",
+     "IND-153717"
+    ],
+    "primaryOutcomeMeasures": [
+     "To demonstrate the maintenance of treatment response to amlitelimab monotherapy Q4W compared to treatment withdrawal and subsequently amlitelimab monotherapy Q12W compared to treatment withdrawal in responders with moderate-to-severe AD (Timepoint: Baseline, Week 48)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "To demonstrate the maintenance of treatment response to amlitelimab monotherapy compared to treatment withdrawal in responders with moderate -to-severe AD (Timepoint: Baseline, Week 48)",
+     "To characterize the treatment response to amlitelimab monotherapy in non-responders with moderate-to-severe AD (Timepoint: Baseline, Week 48)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PS4mwgrIrT7HgHxK5czfoYBrMvT",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2061230090",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2061230090",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2061230090",
+    "briefTitle": "A study to evaluate the efficacy and safety of subcutaneous amlitelimab in participants aged 18 years and older with moderate-to-severe atopic dermatitis on background topical corticosteroids",
+    "officialTitle": "A Phase 3, randomized, double-blind, placebo-controlled, parallel-group, 3-arm, multinational, multicenter study to evaluate the efficacy and safety of amlitelimab by subcutaneous injection in participants aged 18 years and older with moderate-to-severe atopic dermatitis on background topical corticosteroids",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-01-22",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 496,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tanaka Tomoyuki",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tanaka Tomoyuki",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Dermatitis atopic"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Drug: SAR445229 (amlitelimab) Pharmaceutical form: Injection solution, Route of administration: Subctaneous injection Drug: Placebo Pharmaceutical form: Injection solution, Route of administration: Subctaneous injection Arm description - Experimental: Amlitelimab dose 1, Subcutaneous injection as per protocol - Experimental: Amlitelimab dose 2, Subcutaneous injection as per protocol - Placebo Comparator: Placebo, Subcutaneous injection as per protocol"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "TBD",
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1. European Union (EU), EU reference countries, and Japan: Proportion of participants with Validated Investigator Global Assessment scale for Atopic Dermatitis (vIGA-AD) of 0 (clear) or 1 (almost clear) and a reduction from baseline of >=2 points at Week 24 [Time Frame: Week 24] The vIGA-AD is an Investigator-completed assessment scale used to determine severity of AD and clinical response to treatment. It is based on a 5-point scale, ranging from 0 (clear) to 4 (severe). 2. EU, EU reference countries, and Japan: Proportion of participants reaching 75% reduction from baseline in Eczema Area and Severity Index (EASI) score (EASI-75) at Week 24 [Time Frame: Week 24] The EASI is an Investigator-assessed validated tool used to measure the extent (area) and severity of AD. Total score ranges from 0 to 72 with a higher score indicating increased extent and severity of AD. 3. United States (US) and US reference countries: Proportion of participants with vIGA-AD of 0 (clear) or 1 (almost clear) and a reduction from baseline of >=2 points at Week 24 [Time Frame: Week 24] Refer to the primary outcome-1 for \"vIGA-AD\"."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1. Proportion of participants reaching EASI-75 at Week 24 (for US and US reference countries only) [Time Frame: Week 24] Refer to the primary outcome-2 for \"EASI\". EASI-75 is 75% reduction from baseline in EASI score. 2. Proportion of participants with vIGA-AD 0 (clear) or 1 (almost clear) with presence of only barely perceptible erythema (no induration/papulation, no lichenification, no oozing or crusting) [Time Frame: Baseline to Week 24] Refer to the primary outcome-1 for \"vIGA-AD\". 3. Proportion of participants with >=4-point reduction in weekly average of daily Peak Pruritus-Numerical Rating Scale (PP-NRS) from baseline in participants with baseline weekly average of daily PP-NRS >=4 [Time Frame: Baseline to Week 24] The PP-NRS is a validated single item 0-10 numeric rating scale assessing peak pruritus (itch) associated with AD with 0 = no itch and 10 = worst itch imaginable. 4. Proportion of participants reaching EASI-75 [Time Frame: Baseline to Week 20] Refer to the primary outcome-2 for \"EASI\". EASI-75 is 75% reduction from baseline in EASI score. 5. Proportion of participants with vIGA-AD of 0 (clear) or 1 (almost clear) and a reduction from baseline of >=2 points [Time Frame: Baseline to Week 20] Refer to the primary outcome-1 for \"vIGA-AD\". 6. Proportion of participants reaching EASI-90 [Time Frame: Baseline to Week 24] Refer to the primary outcome-2 for \"EASI\". EASI-90 is 90% reduction from baseline in EASI score. 7. Proportion of participants reaching EASI-100 [Time Frame: Baseline to Week 24] Refer to the primary outcome-2 for \"EASI\". EASI-100 is 100% reduction from baseline in EASI score. 8. Change in Dermatology Quality of Life (QoL) Index (DLQI) from baseline [Time Frame: Baseline to Week 24] The DLQI is a validated 10-item questionnaire to measure dermatology-specific QoL in adult patients. Overall scoring ranges from 0 to 30, with a higher score indicating a poorer QoL. 9. Proportion of participants with a reduction in DLQI >=4 from baseline in participants with DLQI baseline >=4 [Time Frame: Baseline to Week 24] Refer to the secondary outcome-8 for \"DLQI\". 10. Change in Hospital Anxiety Depression Scale (HADS) from baseline [Time Frame: Baseline to Week 24] The HADS is 14-item questionnaire with two subscales: anxiety & depression. Each subscale (anxiety & depression) ranges 0-21. The total HADS score ranges 0-42 with higher score indicating a poorer state. 11. Proportion of participants with HADS subscale Anxiety (HADS-A) =8 [Time Frame: Baseline to Week 24] HADS-A score ranges 0-21 with higher score indicating a poorer state. 12. Proportion of participants with HADS subscale Depression (HADS-D) =8 [Time Frame: Baseline to Week 24] HADS-D score ranges 0-21 with higher score indicating a poorer state. 13. Change in weekly average of daily Skin Pain-Numerical Rating Scale (SP-NRS) from baseline [Time Frame: Baseline to Week 24] The SP-NRS is a single item 0-10 numeric rating scale assessing skin pain associated with AD with 0 = no pain and 10 = worst possible pain imaginable. 14. Proportion of participants with a reduction in weekly average of daily SP-NRS >=4 from baseline in participants with baseline weekly average of daily SP-NRS >=4 [Time Frame: Baseline to Week 24] Refer to the secondary outcome-13 for \"SP-NRS\". 15. Change in weekly average of daily Sleep Disturbance-Numerical Rating Scale (SD-NRS) from baseline [Time Frame: Baseline to Week 24] The SD-NRS is a single item 0-10 numeric rating scale assessing sleep disturbance associated with AD with 0 = no sleep loss and 10 = did not sleep at all. 16. Proportion of participants with a reduction in weekly average of daily SD-NRS >=3 from baseline in participants with Baseline weekly average of daily SD-NRS >=3 [Time Frame: Baseline to Week 24] Refer to the secondary outcome-15 for \"SD-NRS\". 17. Proportion of participants with a reduction in weekly average of daily SD-NRS >=5 from baseline in participants with baseline weekly average of daily SD-NRS >=5 [Time Frame: Baseline to Week 24] Refer to the secondary outcome-15 for \"SD-NRS\". 18. Percent change in EASI score from baseline [Time Frame: Baseline to Week 24] Refer to the primary outcome-2 for \"EASI\". 19. Percent change in weekly average of daily PP-NRS from baseline [Time Frame: Baseline to Week 24] Refer to the secondary outcome-3 for \"PP-NRS\". 20. Proportion of participants reaching EASI-50 [Time Frame: Baseline to Week 24] Refer to the primary outcome-2 for \"EASI\". EASI-50 is 50% reduction from baseline in EASI score. 21. Proportion of participants with EASI = [Time Frame: Baseline to Week 24] Refer to the primary outcome-2 for \"EASI\". 22. Change in percent Body Surface Area (BSA) affected by AD from baseline [Time Frame: Baseline to Week 24] 23. Percent change in Scoring Atopic Dermatitis (SCORAD) index from baseline [Time Frame: Baseline to Week 24] The SCORAD index is a clinical tool to evaluate the extent and severity of AD. Total score ranges from 0 (absent disease) to 103 (severe disease). 24. Proportion of participants with a reduction in SCORAD >=8.7 points from baseline in participants with baseline SCORAD score >=8.7 [Time Frame: Baseline to Week 24] Refer to the secondary outcome-23 for \"SCORAD\". 25. Proportion of participants with a reduction in Patient Oriented Eczema Measure (POEM) >=4 from baseline in participants with POEM Baseline >=4 [Time Frame: Baseline to Week 24] The POEM is a 7-item self-assessment questionnaire that assesses disease symptoms on a 5-point scale",
+     "0 (no days) to 4 (every day in the last week). The sum of the 7 items gives the total POEM score of 0 (absent disease) to 28 (very severe). Higher scores indicated more severe disease and poor QoL. 26. Change in POEM from baseline [Time Frame: Baseline to Week 24] Refer to the secondary outcome-25 for \"POEM\". 27. Proportion of participants with rescue medication use [Time Frame: Baseline to Week 24] 28. Cumulative amount of TCS consumption [Time Frame: Baseline to Week 24] 29. Percentage of TCS/TCI free days [Time Frame: Baseline to Week 24] 30. Percentage of participants who experienced Treatment-Emergent Adverse Events, experienced Treatment-Emergent Serious Adverse Events and/or Treatment-Emergent Adverse Events of Special Interest [Time Frame: Baseline to Week 40] 31. Serum amlitelimab concentrations [Time Frame: Baseline to Week 40] 32. Incidence of antidrug antibodies of amlitelimab [Time Frame: Baseline to Week 40]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

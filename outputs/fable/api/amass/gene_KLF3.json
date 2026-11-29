@@ -1,0 +1,247 @@
+{
+ "core": "genecore",
+ "query": "KLF3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_2Y00shtP0grs66id2JAXkDG7Bds",
+    "ensemblGeneId": "ENSG00000109787",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16516",
+    "symbol": "KLF3",
+    "name": "KLF transcription factor 3",
+    "synonyms": [
+     "BKLF"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Enables sequence-specific double-stranded DNA binding activity. Predicted to be involved in regulation of transcription by RNA polymerase II. Located in nucleoplasm. [provided by Alliance of Genome Resources, Jul 2025]",
+    "location": "4p14",
+    "chromosome": "4",
+    "strand": "+",
+    "entrezGeneId": "51274",
+    "hgncId": "HGNC:16516",
+    "uniprotIds": [
+     "P57682"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "28",
+      "name": "Zinc fingers C2H2-type"
+     },
+     {
+      "id": "624",
+      "name": "KLF transcription factors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000261438.10",
+     "NM_016531.6"
+    ],
+    "omimId": [
+     "609392"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 145,
+      "expected": 172.75,
+      "oe": 0.8394,
+      "oeLower": 0.7335,
+      "oeUpper": 0.9634,
+      "constraintZ": 1.2597
+     },
+     "missense": {
+      "observed": 338,
+      "expected": 449.66,
+      "oe": 0.7517,
+      "oeLower": 0.6878,
+      "oeUpper": 0.8225,
+      "constraintZ": 2.2458
+     },
+     "lossOfFunction": {
+      "observed": 6,
+      "expected": 32.696,
+      "oe": 0.1835,
+      "oeLower": 0.1005,
+      "oeUpper": 0.3622,
+      "loeuf": 0.3622,
+      "pli": 0.9998,
+      "loeufDecile": 1,
+      "loeufRank": 1844
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 11,
+     "meanGeneEffect": 0.055,
+     "medianGeneEffect": 0.0697,
+     "minGeneEffect": -1.181,
+     "topDependencies": [
+      {
+       "cellLineName": "AsPC-1",
+       "depmapId": "ACH-000222",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -1.181,
+       "expression": 5.8837
+      },
+      {
+       "cellLineName": "HPAF-II",
+       "depmapId": "ACH-000094",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -1.1003,
+       "expression": 5.058
+      },
+      {
+       "cellLineName": "SNU-620",
+       "depmapId": "ACH-000325",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.9368,
+       "expression": 5.2146
+      },
+      {
+       "cellLineName": "Capan-1",
+       "depmapId": "ACH-000354",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.7488,
+       "expression": 4.8818
+      },
+      {
+       "cellLineName": "KNS-81",
+       "depmapId": "ACH-000479",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.6941,
+       "expression": 4.3113
+      },
+      {
+       "cellLineName": "COLO 205",
+       "depmapId": "ACH-001039",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.6172,
+       "expression": null
+      },
+      {
+       "cellLineName": "HCC-78",
+       "depmapId": "ACH-000562",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.6157,
+       "expression": 3.8048
+      },
+      {
+       "cellLineName": "TUHR14TKB",
+       "depmapId": "ACH-000317",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.5701,
+       "expression": 3.9679
+      },
+      {
+       "cellLineName": "RH-30",
+       "depmapId": "ACH-000833",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdomyosarcoma",
+       "geneEffect": -0.565,
+       "expression": 4.1177
+      },
+      {
+       "cellLineName": "HUP-T4",
+       "depmapId": "ACH-000213",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.5493,
+       "expression": 4.3945
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_KSSRUiRP94VvjD6eApmEHYSXr8w",
+    "ensemblGeneId": "ENSG00000253218",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:41518",
+    "symbol": "KLF3P1",
+    "name": "KLF3 pseudogene 1",
+    "synonyms": [],
+    "geneType": "PSEUDO",
+    "summary": null,
+    "location": "5q35.1",
+    "chromosome": "5",
+    "strand": "-",
+    "entrezGeneId": "651815",
+    "hgncId": "HGNC:41518",
+    "uniprotIds": [],
+    "hgncGeneGroups": [],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Q5l0NvmxziMY6RaNKykscKyp91j",
+    "ensemblGeneId": "ENSG00000241879",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:41519",
+    "symbol": "KLF3P2",
+    "name": "KLF3 pseudogene 2",
+    "synonyms": [],
+    "geneType": "PSEUDO",
+    "summary": null,
+    "location": "3q25.31",
+    "chromosome": "3",
+    "strand": "+",
+    "entrezGeneId": "100124394",
+    "hgncId": "HGNC:41519",
+    "uniprotIds": [],
+    "hgncGeneGroups": [],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

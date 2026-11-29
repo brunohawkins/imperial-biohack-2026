@@ -1,0 +1,891 @@
+{
+ "core": "trialcore",
+ "query": "icotinib Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2AxHNUh6PcsxpHTfregNdBCG3Rp",
+    "nctId": "NCT02961270",
+    "registryId": "NCT02961270",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02961270",
+    "url": "https://clinicaltrials.gov/study/NCT02961270",
+    "briefTitle": "Icotinib in Non-small Cell Lung Cancer Patients With Uncommon EGFR Mutation",
+    "officialTitle": "Clinical Activity of Icotinib in Patients With Advanced Non-small-cell Lung Cancer Harbouring Uncommon EGFR Mutations: a Single-arm, Prospective, Phase 2 Study",
+    "briefSummary": "This study aims to evaluate the efficacy of icotinib, a first generation EGFR TKI, in non-small cell lung cancer patients harboring uncommon EGFR mutation",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-11-30",
+    "primaryCompletionDate": "2017-12-31",
+    "completionDate": "2018-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Chinese Academy of Medical Sciences",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Chinese Academy of Medical Sciences",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_LwSjjrIElLpagtoFWhLHkoZLSi",
+      "name": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+      "rorId": "02drdmm93",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Icotinib"
+    ],
+    "interventionMeshTerms": [
+     "icotinib"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "CAMS-ZH-001",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "progression-free survival"
+    ],
+    "secondaryOutcomeMeasures": [
+     "overall survival",
+     "tumor response rate"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "icotinib",
+      "description": "patients will be administered study drug (icotinib) until disease progression or unacceptable toxicity"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_5BjjSumdU3waNSwdMkcenupH3B",
+    "nctId": "NCT02486354",
+    "registryId": "NCT02486354",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02486354",
+    "url": "https://clinicaltrials.gov/study/NCT02486354",
+    "briefTitle": "Icotinib in Advanced Metastatic Patients With NSCLC Previously Treated With Chemotherapy",
+    "officialTitle": "Safety and Efficacy of Icotinib in Advanced Metastatic Patients With NSCLC Previously Treated With Chemotherapy: a Single-arm, Phase 3 Study",
+    "briefSummary": "This study was a single-arm, multi-center, prospective, phase 3 trial aimed to evaluate the efficacy and safety of icotinib in patients with locally advanced or metastatic NSCLC after failure of at least one platinum-based chemotherapy regimen.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-03-31",
+    "primaryCompletionDate": "2011-10-31",
+    "completionDate": "2012-04-30",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 128,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Betta Pharmaceuticals Co., Ltd.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Betta Pharmaceuticals Co., Ltd.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8cez7UfR8Ww24DcPRhlO6KmA4Z4",
+      "name": "Betta Pharmaceuticals (China)",
+      "rorId": "00tf10278",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "icotinib"
+    ],
+    "interventionMeshTerms": [
+     "icotinib"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "BD-IC-III01-V2",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "progression-free survival"
+    ],
+    "secondaryOutcomeMeasures": [
+     "number of patients suffered adverse events",
+     "objective response rate",
+     "overall survival"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "icotinib",
+      "description": "Patients were administered with oral icotinib (tablet form, 125 mg) three times daily within two days after enrollment until disease progression or unacceptable toxicity."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_4IDL8gRTGuhofrv9YXin1DG4zzG",
+    "nctId": null,
+    "registryId": "NL-OMON45688",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/45688",
+    "url": "https://onderzoekmetmensen.nl/en/trial/45688",
+    "briefTitle": "Diet as add on therapy for active Crohn*s disease",
+    "officialTitle": "Diet as add on therapy for active Crohn*s disease - Diet and Crohn*s disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-05-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Leids Universitair Medisch Centrum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Leids Universitair Medisch Centrum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NKASvLgQosWvZRkIVGbjEtaTmW2",
+      "name": "Leiden University Medical Center",
+      "rorId": "05xvt9f17",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn",
+     "diet"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL60573.058.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The study period will last for 6 months, and the primary outcome measure will be adherence to the diet and diet related quality of life."
+    ],
+    "secondaryOutcomeMeasures": [
+     "* Symptoms (CDAI) (standard medical care) * Fecal calprotectin at baseline, 3 and 6 months (standard medical care) * C-reactive protein at baseline, 3 and 6 months (standard medical care) * Health related quality of life, as measured using sIBDQ * Nutritional status and anthropometry (body weight, hand grip strength) * Diet quality (MDS-score) and food intake (3-day food diary) * Fibroscan analysis to assess effect of the diet on liver fat content * Waist hip ratio (as a marker for visceral adiposity) * Fitmate analysis to make a personalized metabolic expenditure estimation * BIVA analysis (baseline en 6 maanden) * AGE reader (baseline en 6 maanden)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_3qOBdf9OzlKRwjAB1xwA95iviuJ",
+    "nctId": null,
+    "registryId": "ChiCTR-PPC-15006771",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=11454",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=11454",
+    "briefTitle": "Clinical study of icotinib combined with radiotherapy in the treatment of EGFR mutation in stage III lung adenocarcinoma",
+    "officialTitle": "Clinical study of icotinib combined with radiotherapy in the treatment of EGFR mutation in stage III lung adenocarcinoma",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2015-07-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "Department of Radiation Oncology, Chinese PLA General Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Department of Radiation Oncology, Chinese PLA General Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_VDqmBQeMg4vSeDE7MOs4aqhZTIK",
+      "name": "Chinese PLA General Hospital",
+      "rorId": "04gw3ra78",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Lung cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "icotinib",
+     "PP"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "ORR",
+     "PFS"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_CgSS3UITYNwZfOtlyNNmrskrlOI",
+    "nctId": null,
+    "registryId": "ChiCTR-OOC-14005555",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=9938",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=9938",
+    "briefTitle": "An open-lab, multicenter, prospective study of Icotinib in treating patients with advanced nasopharyngeal carcinoma (NPC)",
+    "officialTitle": "An open-lab, multicenter, prospective study of Icotinib in treating patients with advanced nasopharyngeal carcinoma (NPC)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2014-10-25",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 55,
+    "enrollmentType": null,
+    "sponsorName": "The First affiliated Hospital of Guangxi Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The First affiliated Hospital of Guangxi Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Q0MTnU6Uqkb9m00JL5KXVrw1u8n",
+      "name": "First Affiliated Hospital of GuangXi Medical University",
+      "rorId": "030sc3x20",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "nasopharyngeal carcinoma (NPC)"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Icotinib"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "DCR",
+     "PFS",
+     "OS"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_D5p4ev5RGSemnBOReeJSmOxLaOr",
+    "nctId": "NCT02033148",
+    "registryId": "NCT02033148",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02033148",
+    "url": "https://clinicaltrials.gov/study/NCT02033148",
+    "briefTitle": "Icotinib Hydrochloride in Treating Patients With Advanced Cancers",
+    "officialTitle": "A Phase 1 Study to Evaluate the Safety and Pharmacokinetic Profile of Icotinib in Patients With Advanced Cancers",
+    "briefSummary": "This phase I trial studies the side effects and best dose of icotinib hydrochloride in treating patients with advanced cancers. Icotinib hydrochloride may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2014-08-31",
+    "primaryCompletionDate": "2016-06-30",
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Roswell Park Cancer Institute",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Roswell Park Cancer Institute",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_TTrK9BMHOSoiGSUoKiZQrUGDuVY",
+      "name": "Roswell Park Comprehensive Cancer Center",
+      "rorId": "0499dwk57",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Unspecified Adult Solid Tumor, Protocol Specific"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "OTHER",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "laboratory biomarker analysis",
+     "pharmacological study",
+     "icotinib hydrochloride"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "I 237913",
+    "secondaryIds": [
+     "NCI-2013-02448"
+    ],
+    "primaryOutcomeMeasures": [
+     "MTD of icotinib hydrochloride, defined as the highest dose level at which =< 1 of 6 evaluable patients experiences a dose-limiting toxicity, as graded using NCI CTCAE version 4.0",
+     "PK parameters of icotinib hydrochloride"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Best response, defined to be the best objective status recorded from the start of the treatment until disease progression/recurrence (taking as reference for progressive disease the smallest measurements recorded since the treatment started)",
+     "Frequency of toxicities, graded according to NCI CTCAE version 4.0",
+     "Objective tumor response, assessed using RECIST 1.1"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "changes in study design by sponsor not acceptable for participating",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (icotinib hydrochloride)",
+      "description": "Patients receive icotinib hydrochloride PO BID on days 1-28. Courses repeat every 4 weeks in the absence of disease progression or unacceptable toxicity."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_TIG5EcUPNzwXpCmPS6oGuw2lGFo",
+    "nctId": "NCT02009605",
+    "registryId": "NCT02009605",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02009605",
+    "url": "https://clinicaltrials.gov/study/NCT02009605",
+    "briefTitle": "Icotinib in Previously Treated Non/Light-smoking Patients With Advanced Squamous Cell Lung Cancer",
+    "officialTitle": "An Open-label, Single-armed Pilot Study to Evaluate the Efficacy of Icotinib in Previously Treated Non/Light-smoking Patients With Squamous Lung Cancer",
+    "briefSummary": "This study is designed to evaluate the efficacy of icotinib at routine dose in previously treated non/light-smoking patients with advanced squamous cell lung cancer.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "NOT_YET_RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-03-31",
+    "primaryCompletionDate": "2016-01-31",
+    "completionDate": "2016-03-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Zhejiang University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Zhejiang University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_YMP0ypWs8ogIhdm8zCytEWS052g",
+      "name": "Zhejiang University",
+      "rorId": "00a2xv884",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Squamous Cell Carcinoma of Lung"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Icotinib"
+    ],
+    "interventionMeshTerms": [
+     "icotinib"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [
+     "icotinib, SCC"
+    ],
+    "orgStudyId": "ZYTOP 1401",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Objective Response Rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Participants with Adverse Events",
+     "Overall survival",
+     "Progression free survival"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "one arm",
+      "description": "Icotinib of routine dose Icotinib: 125mg, oral administration, three times per day."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_AmglwUUW4b685mx1QaZg7Hx2yO2",
+    "nctId": "NCT02883543",
+    "registryId": "NCT02883543",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02883543",
+    "url": "https://clinicaltrials.gov/study/NCT02883543",
+    "briefTitle": "First-line Icotinib With Concurrent Radiotherapy for NSCLC With EGFR Mutation",
+    "officialTitle": "Phase III Study of Icotinib With Concurrent Radiotherapy as First-line Treatment for Unresectable/Oligometastasis NSCLC With EGFR Activating Mutation: a Prospective, Multicentre, Open-label, Randomised Study",
+    "briefSummary": "Eligible patients are administered with oral icotinib 125mg three times daily for two months, in which responsive patients (partial response and stable disease) are randomized (1: 1: 1) and receive icotinib plus concurrent radiotherapy, or chemotherapy plus concurrent radiotherapy, or icotinib monotherapy.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "ACTIVE_NOT_RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-06-30",
+    "primaryCompletionDate": "2018-06-30",
+    "completionDate": "2019-06-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 330,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Daping Hospital and the Research Institute of Surgery of the Third Military Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Daping Hospital and the Research Institute of Surgery of the Third Military Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Qpq5PfGrQ8BL9g2bYhARf6vdRGa",
+      "name": "Daping Hospital",
+      "rorId": "00fthae95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ],
+    "interventionTypes": [
+     "RADIATION",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Radiotherapy",
+     "Chemotherapy",
+     "icotinib"
+    ],
+    "interventionMeshTerms": [
+     "Drug Therapy",
+     "icotinib",
+     "Radiotherapy"
+    ],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "RILI2016",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Incidence of radiation injure of the lungs",
+     "Progression-free survival"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall survival",
+     "Quality of life",
+     "Tumor response after icotinib induction"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "chemotherapy plus radiotherapy",
+      "description": "Eligible patients are administered with oral icotinib 125mg three times daily for two months, in which responsive patients (partial response and stable disease) are randomized (1: 1: 1) and receive chemotherapy plus concurrent radiotherapy."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "icotinib",
+      "description": "Eligible patients are administered with oral icotinib 125mg three times daily for two months, in which responsive patients (partial response and stable disease) are randomized (1: 1: 1) and receive icotinib monotherapy."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "icotinib plus radiotherapy",
+      "description": "Eligible patients are administered with oral icotinib 125mg three times daily for two months, in which responsive patients (partial response and stable disease) are randomized (1: 1: 1) and receive icotinib plus concurrent radiotherapy."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Y1gXC2fVgwjx6TjlZPb9b3Tlty6",
+    "nctId": "NCT01707329",
+    "registryId": "NCT01707329",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01707329",
+    "url": "https://clinicaltrials.gov/study/NCT01707329",
+    "briefTitle": "Icotinib in Combination With Chemotherapy Versus Chemotherapy Alone in Patients Progressed After Icotinib Treatment",
+    "officialTitle": "A Phase II Randomised, Double Blind, Placebo Controlled Study to Assess the Efficacy and Safety of Icotinib in Combination With Chemotherapy Versus Chemotherapy Alone in Patients Who Have Progressed After Icotinib Treatment in NSCLC",
+    "briefSummary": "This phase II randomised, double blind, placebo controlled, multicentre trial is designed to assess the efficacy and safety of continuous icotinib plus chemotherapy versus chemotherapy alone in patients who have progressed after benefiting from previous second or third-line icotinib treatment (more than 6 months) in locally advanced or metastatic non-small cell lung cancer.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-09-30",
+    "primaryCompletionDate": "2016-07-31",
+    "completionDate": "2016-12-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 180,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Betta Pharmaceuticals Co., Ltd.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Betta Pharmaceuticals Co., Ltd.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8cez7UfR8Ww24DcPRhlO6KmA4Z4",
+      "name": "Betta Pharmaceuticals (China)",
+      "rorId": "00tf10278",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Chemotherapy",
+     "Icotinib+chemotherapy"
+    ],
+    "interventionMeshTerms": [
+     "Docetaxel",
+     "Drug Therapy",
+     "icotinib",
+     "Pemetrexed"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "BD-IC-IV44",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Progression Free Survival"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall survival"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Chemotherapy",
+      "description": "Docetaxel 60-75mg/m2, 4 cycles; or pemetrexed 500mg/m2, 4 cycles."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Icotinib+Chemotherapy",
+      "description": "Icotinib: 125 mg is administered orally three times per day. Chemotherapy: docetaxel 75mg/m2, 4 cycles; or pemetrexed 500mg/m2, 4 cycles."
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,1016 @@
+{
+ "core": "trialcore",
+ "query": "fingolimod Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_X9Sq1yMKas5LduQVjKPM2JcFkeP",
+    "nctId": null,
+    "registryId": "EUCTR2007-002627-32-FI",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-002627-32",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-002627-32",
+    "briefTitle": "A double-blind, randomized, multicenter, placebo-controlled, parallel-group study comparing the efficacy and safety of 0.5 mg fingolimod administered orally once daily versus placebo in patients with primary progressive multiple sclerosis - efficacy and safety of 0.5 mg fingolimod in patients with primary progressive multiple sclerosis",
+    "officialTitle": "A double-blind, randomized, multicenter, placebo-controlled, parallel-group study comparing the efficacy and safety of 0.5 mg fingolimod administered orally once daily versus placebo in patients with primary progressive multiple sclerosis - efficacy and safety of 0.5 mg fingolimod in patients with primary progressive multiple sclerosis",
+    "briefSummary": "Main Objective: To evaluate the effect of 0.5 mg fingolimod relative to placebo on delaying the time to sustained disability progression.\n\nSecondary Objective: \u2022 To evaluate the effect of 0.5 mg fingolimod relative to placebo on delaying the time to 3-month sustained disability progression as measured by the EDSS. \u2022 To evaluate the effect of 0.5 mg fingolimod relative to placebo on the time to 3-month sustained disability progression as measured by the 25\u2019TWT. \u2022 To evaluate the effect of 0.5 mg fingolimod relative to placebo on the time to 3-month sustained disability progression as measured by the 9-HPT.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-06-05",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 940,
+    "enrollmentType": null,
+    "sponsorName": "Novartis Pharma AG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis Pharma AG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Primary progressive multiple sclerosis",
+     "Nervous System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fingolimod",
+     "FTY720"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "FI",
+     "ES",
+     "TR",
+     "IT",
+     "CH",
+     "GB",
+     "FR",
+     "HU",
+     "CZ",
+     "CA",
+     "PL",
+     "BE",
+     "AU",
+     "DK",
+     "NL",
+     "DE",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2007-002627-32",
+     "2007-002627-32-CZ"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary endpoint is the time to sustained disability progression, which is defined based on three types of events for each subject: \u2022 3-month sustained increase of at least 20% from Baseline in the 25\u2019TWT or \u2022 3-month sustained increase from Baseline in the EDSS score (1 point in patients with Baseline EDSS score 3.5 to 5.0",
+     "0.5 point in patients with Baseline EDSS score of 5.5 or 6.0) or \u2022 3-month sustained increase of at least 20% from Baseline in the 9-HPT in either one of the hands (dominant or non-dominant) Disability progression in this study can be achieved by the occurrence of any of three events for each subject (See enclosed protocol for further details, section 10.4.). In addition, primary efficacy analysis will be based on data from the 654 newly-randomized patients following implementation of FTY720D 2306 Protocol Amendment 5.",
+     "Timepoint(s) of evaluation of this end point: 36 months"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: 36 months",
+     "Secondary end point(s): To evaluate the effect of fingolimod 0.5 mg relative to placebo on delaying the time to 3-month sustained disability progression as measured by the EDSS To evaluate the effect of fingolimod 0.5 mg relative to placebo on the time to 3-month sustained disability progression as measured by the 25\u2019TWT To evaluate the effect of fingolimod 0.5 mg relative to placebo on the time to 3-month sustained disability progression as measured by the 9-HPT"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ToSu77nehsGEBa42JNrChVd4VPX",
+    "nctId": null,
+    "registryId": "NL-OMON47567",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "url": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "briefTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144",
+    "officialTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144 - ETRO-GA29145",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-07-08",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 23,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease",
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Every 4 weeks an SC-injections with etrolizumab",
+     "Crohn\u007fs disease",
+     "Etrolizumab",
+     "inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "AU",
+     "AT",
+     "BE",
+     "BR",
+     "BG",
+     "CA",
+     "HR",
+     "CZ",
+     "EE",
+     "FR",
+     "DE",
+     "HU",
+     "IL",
+     "IT",
+     "KR",
+     "LV",
+     "LT",
+     "MX",
+     "NL",
+     "NZ",
+     "PL",
+     "RO",
+     "RU",
+     "RS",
+     "SK",
+     "ZA",
+     "ES",
+     "SE",
+     "CH",
+     "TR",
+     "UA",
+     "GB",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2014-003855-76",
+     "NL52292.018.15"
+    ],
+    "primaryOutcomeMeasures": [
+     "The efficacy outcome measures for this study are as follows: \u2022 CDAI remission assessed at 12-week intervals during Part 1 (OLE) \u2022 PRO2 remission assessed at 12-week intervals during Part 1 (OLE) The safety outcome measures for Part 1 of this study are as follows: \u2022 Incidence and severity of adverse events \u2022 Incidence of serious adverse events \u2022 Incidence, rate per subject-year, and severity of infection-related adverse events \u2022 Incidence of serious infection-related adverse events \u2022 Incidence and severity of injection-site reactions \u2022 Incidence of adverse events leading to etrolizumab discontinuation \u2022 Incidence of laboratory abnormalities \u2022 Incidence and rate per subject-year of malignancies \u2022 Incidence of ATAs to etrolizumab \u2022 Incidence and severity of hypersensitivity reactions The safety outcome measure for Part 2 of this study is as follows: \u2022 Incidence of suspected or confirmed PML events"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_BwZpTryJONfzTLPdlxYU26dfzWN",
+    "nctId": null,
+    "registryId": "NL-OMON53395",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/53395",
+    "url": "https://onderzoekmetmensen.nl/en/trial/53395",
+    "briefTitle": "Prospective rAndomized controlled tRial of Crohn*s diseAse exclusion Diet vs corticosteroIds in patientS with activE Crohn*s disease",
+    "officialTitle": "Prospective rAndomized controlled tRial of Crohn*s diseAse exclusion Diet vs corticosteroIds in patientS with activE Crohn*s disease - PARADISE",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-04-09",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 25,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assistance Publique \u2013 H\u00f4pitaux de Paris (AP-HP)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assistance Publique \u2013 H\u00f4pitaux de Paris (AP-HP)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_8YPoufps73aNwJxLqVC6zynFpaI",
+      "name": "Assistance Publique \u2013 H\u00f4pitaux de Paris",
+      "rorId": "00pg5jh14",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Groep 1 ontvangt het Crohns Disease Exclusie Dieet plus drinkvoeding Groep 2 ontvangt corticosteroiden en kan daarna voor het Crohns Disease Exclusie Dieet kiezen."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "FR",
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2021-A01995-36",
+     "NL82030.018.22",
+     "NL-007159"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary endpoint: endoscopic response at week 16, without corticosteroids or further therapeutic intervention, assessed by a centralized, anonymous and blinded, double lecture panel of panenteric PillCam Crohn*s Capsule (PCC). Endoscopic response is defined by a decrease of at least 50% in the Lewis score for patients with small bowel CD, decrease of SES-CD of at least 50% in patients with colonic CD and both of these in patients with small bowel and colonic CD, compared to baseline"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Compare between the 2 arms of the trial: - (Steroid-free) clinical remission (HBI least 3 points in HBI) - (Steroid-free) clinical remission (CDAI least 70 points in CDAI) - Need for further therapeutic intervention (i.e., steroids, immunosuppressants, new biologic or surgery) - Decrease of fecal calprotectin of at least 50%, off steroids. - Fecal calprotectin of less than 250 \u00b5g/g, less than 100 \u00b5g/g and less than 50 \u00b5g/g - CRP serum level - Median HBI, calprotectin and CRP - Endoscopic remission as defined as Lewis score SES-CD=0-2 in the colon, without further therapeutic intervention (surgery, biologics or dietary intervention) - Endoscopic response and remission graded by Eliakim scores - Segmental endoscopic response and remission - Body weight, arterial pressure and fasting serum glucose - Gut microbiota composition (PCR 16s, PCR 18S for fungi and protists, metabolomics and shotgun metagenomics) at baseline, week 6 and week 16 - Complianceto corticosteroid treatment: Medication Adherence Report Scale - Compliance to CDED: - o Dietary habits questionnaires - o 72-H food diaries - Safety will be assessed by the adverse events, either severe or not, and the SUSARQuality of life will be assessed by short IBDQ - Work productivity and activity will be assessed by the WPAI questionnaire"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_YtbiYGsju1uzIbukPMSXA091rWl",
+    "nctId": "NCT01559142",
+    "registryId": "NCT01559142",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01559142",
+    "url": "https://clinicaltrials.gov/study/NCT01559142",
+    "briefTitle": "Efficacy and Safety of Two Regimens of Maintenance Therapy in Children With Crohn Disease",
+    "officialTitle": "Efficacy and Safety of Induction Therapy With Three Doses of Infliximab in Patients With Crohn Disease Aged 7-17 Years-multicenter Open Study. Efficacy and Safety of Two Regimens of Maintenance Therapy in Patients With Crohn Disease Aged 7-17 Years-multicenter Randomized Study",
+    "briefSummary": "The aim of the study is confirmation of efficacy of induction therapy with three doses of infliximab In patients with Crohn disease aged 7-17 years, and comparison of efficacy and safety of two regiment of maintenance therapy:\n1. Infliximab with immunomodulation\n2. Infliximab alone",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "ACTIVE_NOT_RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-11-30",
+    "primaryCompletionDate": "2012-04-30",
+    "completionDate": "2012-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Children's Memorial Health Institute, Poland",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Children's Memorial Health Institute, Poland",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_740UvQ0xIQ8Nm587eaTXyV61FuV",
+      "name": "Children's Memorial Health Institute",
+      "rorId": "020atbp69",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Infliximab (IFX alone)",
+     "Infliximab with azathioprine (IIFX + AZA)"
+    ],
+    "interventionMeshTerms": [
+     "Azathioprine",
+     "Infliximab"
+    ],
+    "facilityCountries": [
+     "PL"
+    ],
+    "keywords": [
+     "azathioprine",
+     "Crohn Disease",
+     "infliximab"
+    ],
+    "orgStudyId": "IP CZD 2008-01-14",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical disease activity"
+    ],
+    "secondaryOutcomeMeasures": [
+     "endoscopic disease activity"
+    ],
+    "minAgeYears": 7,
+    "maxAgeYears": 17,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "IFX TG",
+      "description": null
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "IFX alone",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_V29oYRuvdEyXtGc4OeL28wImijJ",
+    "nctId": null,
+    "registryId": "IRCT201406018323N10",
+    "sourceRegistry": "irct",
+    "sourceUrl": "http://en.irct.ir/trial/8799",
+    "url": "http://en.irct.ir/trial/8799",
+    "briefTitle": "The evaluation of the efficacy and safety of oral fingolimod in relapsing remitting multiple sclerosis",
+    "officialTitle": "The evaluation of the efficacy and safety of oral fingolimod in relapsing remitting multiple sclerosis",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2014-12-22",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Vice-chancellor for research, Kermanshah University of Medical Sciences",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Vice-chancellor for research, Kermanshah University of Medical Sciences",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_SCIdR1IDpNI89V7zD4M1Zfd0EJM",
+      "name": "Kermanshah University of Medical Sciences",
+      "rorId": "05vspf741",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "multiple sclerosis",
+     "Disseminated Multiple Sclerosis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "fingolimod capsule, chemical formulation FTY -720 , (0.5 mg/ day, oral , every day) for 12 months ,made in Osvah Pharmaceutical Company in Islamic Republic Of Iran, generic name Cap. Fingolide\u00ae.",
+     "Treatment - Drugs",
+     "fingolimod capsule, chemical formulation FTY -720 , (0.5 mg/ day, oral , every day) for 12 months ,made in Osvah Pharmaceutical Company in Islamic Republic Of Iran, generic name Cap. Fingolide\u00ae"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Expanded disability score scale,EDSS. (Timepoint: before intervention and every 3 months after intervention. Method of measurement: EDSS qustionair.)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Annual relapse rate. (Timepoint: before intervention and monthly after intervention. Method of measurement: physical examination by neurologist and EDSS questionair.)",
+     "Disability progression. (Timepoint: before intervention and monthly after intervention. Method of measurement: one point increment in EDSS that remains for 3 months, without new relapse at the time of evaluation.)",
+     "Drug side effects. (Timepoint: before intervention and monthly after intervention. Method of measurement: patient reported complications and designed drug side effect questionair.)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 45,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_1yPlGYnVfT5Cl6tZcAfoTM8pZNu",
+    "nctId": null,
+    "registryId": "EUCTR2013-002660-17-DK",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2013-002660-17",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2013-002660-17",
+    "briefTitle": "Long-term follow-up at 10-years of patients enrolled in the fingolimod Phase II program in relapsing multiple sclerosis",
+    "officialTitle": "Long-term follow-up at 10-years of patients enrolled in the fingolimod Phase II program in relapsing multiple sclerosis - ACROSS",
+    "briefSummary": "Main Objective: To investigate whether continuous use of fingolimod over 10 years reduces the progression of disability, as measured by the mean Expanded Disability Status Scale (EDSS) score, compared to shorter treatment duration\n\nSecondary Objective: 1. Additional assessments of the development of disability from disease onset and from start of treatment in D2201 2. Assessment of change in MRI measures 3. Assessment of novel MRI measures at 10 years 4. Correlational analyses \u2013 duration of treatment with clinical outcomes, MRI measures with clinical outcomes, cognitive measures with MRI outcomes. Atrophy measures comparing results with old MRI scanner and new MRI scanner at 10 years (for sites with access to the D2201/2201E1 MRI scanner)",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-06-02",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 281,
+    "enrollmentType": null,
+    "sponsorName": "Novartis Pharma Services AG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis Pharma Services AG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "multiple sclerosis",
+     "Multiple sclerosis relapse",
+     "Nervous System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Gilenya",
+     "Fingolmod",
+     "Fingolimod",
+     "FINGOLIMOD HYDROCHLORIDE"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PT",
+     "FR",
+     "CA",
+     "FI",
+     "PL",
+     "ES",
+     "DK",
+     "DE",
+     "IT",
+     "GB",
+     "CH"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CFTY720D2201E2",
+     "2013-002660-17-IT"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): the change from baseline (D2201 baseline) in EDSS score at the 10-year follow-up visit",
+     "Timepoint(s) of evaluation of this end point: 10 year since starting study (FTY720D2201)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): Proportion of patients with disability progression at 10 years will be summarized -Change in MRI measures at 10 year follow up -New MRI measures (deep gey matter volume, corical thickness, T1 hypointense lesion \u201cblack hole\u201d volume) will be measured at 10 year follow up -Correlative analysis (treatment duration and clinical outcomes",
+     "MRI measures and clinical outcomes",
+     "cognitive measures and MRI outcomes",
+     "atrophy measures between old and new MRI scans) will be done at 10 year follow up",
+     "Timepoint(s) of evaluation of this end point: 10 year since starting study (FTY720D2201)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Hk5hC2xkjgb0QNyNM0VigAp3PZ1",
+    "nctId": "NCT00662649",
+    "registryId": "NCT00662649",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00662649",
+    "url": "https://clinicaltrials.gov/study/NCT00662649",
+    "briefTitle": "Long-term Efficacy and Safety of Fingolimod (FTY720) in Patients With Relapsing-remitting Multiple Sclerosis",
+    "officialTitle": "An Extension of the 24-month, Double-blind, Randomized, Multicenter, Placebo-controlled, Parallel-group Study Comparing Efficacy and Safety of Fingolimod (FTY720) 1.25 mg and 0.5 mg Administered Orally Once Daily Versus Placebo in Patients With Relapsing-remitting Multiple Sclerosis",
+    "briefSummary": "This extension study of was designed to evaluate the long-term safety, tolerability, and efficacy of fingolimod (FTY720) in patients with multiple sclerosis. The Extension study was an extension to the 24-month Core study (CFTY720D2301/NCT00289978).",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-02-29",
+    "primaryCompletionDate": "2011-06-30",
+    "completionDate": "2011-06-30",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 920,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novartis",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Multiple Sclerosis"
+    ],
+    "conditionMeshTerms": [
+     "Multiple Sclerosis"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fingolimod 0.5 mg",
+     "Fingolimod 1.25 mg"
+    ],
+    "interventionMeshTerms": [
+     "Fingolimod Hydrochloride"
+    ],
+    "facilityCountries": [
+     "NL",
+     "TR",
+     "IL",
+     "GR",
+     "DE",
+     "PL",
+     "SK",
+     "GB",
+     "CZ",
+     "BE",
+     "RO",
+     "HU",
+     "ZA",
+     "AU",
+     "FR",
+     "IE",
+     "SE",
+     "CA",
+     "FI",
+     "RU",
+     "CH",
+     "EE"
+    ],
+    "keywords": [
+     "Fingolimod",
+     "Multiple sclerosis.",
+     "Relapse-remitting"
+    ],
+    "orgStudyId": "CFTY720D2301E1",
+    "secondaryIds": [
+     "2007-004122-24"
+    ],
+    "primaryOutcomeMeasures": [
+     "Annualized Aggregate Relapse Rate (ARR) During Months 0 to End of Study(Core [CFTY720D2301/NCT00289978] and Extension Study)",
+     "Annualized Aggregate Relapse Rate (ARR) During Months 0-24 (Core Study) and Months 24-48 (Extension Study)",
+     "Change (Expressed as Ratio) in the Annualized Aggregate Relapse Rate (ARR) From Months 0-24 (Core Study) to Months 24-48 (Extension Study)",
+     "Time to First Confirmed Relapse up to End of Study: Kaplan-Meier Estimate of Percentage of Patients Relapse-free"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in Mean Number of New or Newly Enlarged T2 Magnetic Resonance Imaging (MRI) Lesions During Months 0-24 (Core Study) and Months 24-48 (Extension Study)",
+     "Percent Change in Brain Volume From Month 0 End of Study (Core and Extension Study)",
+     "Percent Change in Brain Volume From Month 0 to Month 24 (Core Study) and From Month 24 to Month 48 (Extension Study)",
+     "Percentage of Patients Free of New or Newly Enlarged T2 Magnetic Resonance Imaging (MRI) Lesions During Months 0-24 (Core Study) and Months 24-48 (Extension Study)",
+     "Time to First 3-month Confirmed Disability Progression up to End of Study Based on Expanded Disability Status Scale (EDSS): Kaplan-Meier Estimate of Percentage of Patients Free of Disability Progression"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": 58,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2012-07-12",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fingolimod 1.25 mg",
+      "description": "Patients continued the same dose to which they had been randomized in the Core study (CFTY720D2301/NCT00289978), fingolimod 1.25 mg/day, in this Extension study."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fingolimod 0.5 mg",
+      "description": "Patients continued the same dose to which they had been randomized in the Core study, fingolimod 0.5 mg/day, in this Extension study."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Placebo-fingolimod",
+      "description": "Patients randomized to placebo in the Core study were re randomized to fingolimod (either 0.5 or 1.25 mg/day) in this Extension study."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Placebo-fingolimod 0.5 mg",
+      "description": "Patients randomized to placebo in the Core study were re randomized to fingolimod 0.5 mg/day in this Extension study."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Placebo-fingolimod 1.25 mg",
+      "description": "Patients randomized to placebo in the Core study were re randomized to fingolimod 1.25 mg/day in this Extension study."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

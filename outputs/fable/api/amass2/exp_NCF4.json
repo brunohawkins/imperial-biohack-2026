@@ -1,0 +1,250 @@
+{
+ "core": "biomedcore",
+ "query": "NCF4 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_Pi0HRKcgKf1dWkLGtrMEUK1e3Gv",
+    "pmid": "24879159",
+    "pmcid": "PMC4091174",
+    "doi": "10.4161/auto.28638",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24879159/",
+    "title": "Deficient autophagy unravels the ROS paradox in chronic granulomatous disease",
+    "abstract": "Autophagy defects resulting in inflammation appear to be a key feature in the pathogenesis of Crohn colitis. An inflammatory colitis indistinguishable from Crohn disease is described in patients with chronic granulomatous disease (CGD). Patients with CGD have a mutated NADPH complex and are therefore deficient in reactive oxygen species (ROS) production; however, the underlying mechanism for the inflammatory colitis in CGD remained unknown. In a recent study, our group reported that NADPH-dependent ROS deficiency results in autophagic dysfunction that subsequently contributes to increased IL1B/interleukin 1\u03b2 production. Mice deficient in the NADPH-complex component NCF4/p40phox, and CGD patients with a defect in NCF4 display minimal recruitment of LC3 to phagosomes in response to internalized bacteria and fungi. Human monocytes from patients with CGD with defective LC3 recruitment show increased IL1B production after LPS stimulation. Blocking IL1 protects NCF4-deficient mice from experimental colitis; importantly, improved clinical outcome in 2 CGD patients with colitis is also observed with IL1 blockade. Moreover, blocking IL1 restores defective autophagy in CGD mice and cells from patients with CGD. Thus, autophagic dysfunction underlies the pathogenesis of granulomatous colitis in CGD, and blocking IL1 can be used to treat CGD colitis. ",
+    "authors": [
+     "Frank L. van de Veerdonk",
+     "Charles A. Dinarello"
+    ],
+    "journal": "Autophagy",
+    "issn": "1554-8627",
+    "volumeIssue": "10(6)",
+    "language": "eng",
+    "publicationDate": "2014-06-01",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Comment"
+    ],
+    "isRetracted": false,
+    "citationCount": 38,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Anti-Inflammatory Agents",
+     "Colitis",
+     "Granulomatous Disease, Chronic",
+     "Humans",
+     "Interleukin 1 Receptor Antagonist Protein",
+     "Phagosomes",
+     "Receptors, Interleukin-1"
+    ],
+    "keywords": [
+     "CGD",
+     "Crohn disease",
+     "LC3-associated phagocytosis",
+     "aspergillosis",
+     "colitis",
+     "inflammation",
+     "interleukin-1"
+    ],
+    "substances": [
+     "Anti-Inflammatory Agents",
+     "Interleukin 1 Receptor Antagonist Protein",
+     "Receptors, Interleukin-1"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_P6ulHrwWVGyZagYkVVceQTt98iE",
+    "pmid": "29062317",
+    "pmcid": "PMC5640886",
+    "doi": "10.3389/fimmu.2017.01270",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29062317/",
+    "title": "p40 phox -Deficient Mice Exhibit Impaired Bacterial Clearance and Enhanced Pro-inflammatory Responses during Salmonella enterica serovar Typhimurium Infection",
+    "abstract": "Salmonella enterica serovar Typhimurium (S. Typhimurium) is a major cause of acute gastroenteritis in humans. During infection, reactive oxygen species (ROS), generated from NADPH oxidase (a multisubunit enzyme complex), are required for pathogen killing upon phagocytosis and for regulating pro-inflammatory signaling in phagocytic cells. Mutations in subunits forming the NADPH complex may lead to enhanced susceptibility to infection and inflammatory disease. Compared to other NADPH oxidase subunits, the function of p40 phox is relatively understudied, particularly in the context of intestinal bacterial infection. In this study, we utilized genetically engineered mice to determine the role of p40 phox in the response to S. Typhimurium infection. We show that mice lacking p40 phox are more susceptible to oral infection with S. Typhimurium, as demonstrated by significantly enhanced bacterial dissemination to spleen and liver, and development of exacerbated bacterial colitis. Moreover, we demonstrate that the increased infection and disease severity are correlated with markedly increased F4/80+ macrophage and Ly6G+ neutrophil infiltration in the infected tissues, coincident with significantly elevated pro-inflammatory cytokines (IL-1\u03b2 and TNF-\u03b1) and chemoattractant molecules in the infected tissues. Functional analysis of macrophages and neutrophils further shows that p40 phox deficiency impairs bacteria- or PMA-induced intracellular ROS production as well as intracellular killing of Salmonella. These observations indicate that the p40 phox subunit of NADPH oxidase plays an essential role in suppressing intracellular multiplication of Salmonella in macrophages and in the regulation of both systemic and mucosal inflammatory responses to bacterial infection.",
+    "authors": [
+     "Yali Li",
+     "Meili Lv",
+     "Chien\u2010Wen Su",
+     "Shaorong Long",
+     "Wei Zhang",
+     "Kara L. Conway",
+     "Weifen Li",
+     "Ramnik J. Xavier",
+     "Hai Ning Shi"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "8",
+    "language": "eng",
+    "publicationDate": "2017-10-09",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 9,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "NADPH oxidase",
+     "Salmonella infection",
+     "bacterial killing",
+     "inflammation",
+     "mucosa"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_FywZVSE8QZnpBC2gFvtOdWQKdq",
+    "pmid": "19692703",
+    "pmcid": "PMC2759653",
+    "doi": "10.1182/blood-2009-07-231498",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19692703/",
+    "title": "A new genetic subgroup of chronic granulomatous disease with autosomal recessive mutations in p40 phox and selective defects in neutrophil NADPH oxidase activity",
+    "abstract": "Chronic granulomatous disease (CGD), an immunodeficiency with recurrent pyogenic infections and granulomatous inflammation, results from loss of phagocyte superoxide production by recessive mutations in any 1 of 4 genes encoding subunits of the phagocyte NADPH oxidase. These include gp91(phox) and p22(phox), which form the membrane-integrated flavocytochrome b, and cytosolic subunits p47(phox) and p67(phox). A fifth subunit, p40(phox), plays an important role in phagocytosis-induced superoxide production via a phox homology (PX) domain that binds to phosphatidylinositol 3-phosphate (PtdIns(3)P). We report the first case of autosomal recessive mutations in NCF4, the gene encoding p40(phox), in a boy who presented with granulomatous colitis. His neutrophils showed a substantial defect in intracellular superoxide production during phagocytosis, whereas extracellular release of superoxide elicited by phorbol ester or formyl-methionyl-leucyl-phenylalanine (fMLF) was unaffected. Genetic analysis of NCF4 showed compound heterozygosity for a frameshift mutation with premature stop codon and a missense mutation predicting a R105Q substitution in the PX domain. Parents and a sibling were healthy heterozygous carriers. p40(phox)R105Q lacked binding to PtdIns(3)P and failed to reconstitute phagocytosis-induced oxidase activity in p40(phox)-deficient granulocytes, with premature loss of p40(phox)R105Q from phagosomes. Thus, p40(phox) binding to PtdIns(3)P is essential for phagocytosis-induced oxidant production in human neutrophils and its absence can be associated with disease.",
+    "authors": [
+     "Juan D. Matute",
+     "Andr\u00e9s A. Arias",
+     "Nicola Wright",
+     "Iwona Wrobel",
+     "Christopher C. M. Waterhouse",
+     "Xing Jun Li",
+     "Christophe C. Marchal",
+     "Natalie D. Stull",
+     "David B. Lewis",
+     "MacGregor Steele",
+     "James D. Kellner",
+     "Weiming Yu",
+     "Samy O. Meroueh",
+     "William M. Nauseef",
+     "Mary C. Dinauer"
+    ],
+    "journal": "Blood",
+    "issn": "0006-4971",
+    "volumeIssue": "114(15)",
+    "language": "eng",
+    "publicationDate": "2009-08-19",
+    "lastUpdateDate": "2026-09-20",
+    "createDate": "2026-05-17",
+    "publicationTypes": [
+     "Case Reports",
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 417,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Adult",
+     "Amino Acid Substitution",
+     "Carcinogens",
+     "Cell Line, Tumor",
+     "Child",
+     "Codon, Terminator",
+     "DNA Mutational Analysis",
+     "Female",
+     "Genes, Recessive",
+     "Genetic Diseases, Inborn",
+     "Granulomatous Disease, Chronic",
+     "Heterozygote",
+     "Humans",
+     "Male",
+     "Mutation, Missense",
+     "N-Formylmethionine Leucyl-Phenylalanine",
+     "NADPH Oxidases",
+     "Neutrophils",
+     "Phagocytosis",
+     "Phorbol Esters",
+     "Phosphatidylinositol Phosphates",
+     "Superoxides"
+    ],
+    "keywords": [],
+    "substances": [
+     "Carcinogens",
+     "Codon, Terminator",
+     "Phorbol Esters",
+     "Phosphatidylinositol Phosphates",
+     "phosphatidylinositol 3-phosphate",
+     "Superoxides",
+     "N-Formylmethionine Leucyl-Phenylalanine",
+     "NADPH Oxidases",
+     "NCF4 protein, human"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_HESy2AjzSJObXn0ZBJRQ9xFvzAg",
+    "pmid": "33780601",
+    "pmcid": "PMC8091579",
+    "doi": "10.1002/2211-5463.13155",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33780601/",
+    "title": "Role of p40phox in host defense against Citrobacter rodentium infection",
+    "abstract": "NADPH oxidase (NOX) is a membrane-bound enzyme complex that generates reactive oxygen species (ROS). Mutations in NOX subunit genes have been implicated in the pathogenesis of inflammatory bowel disease (IBD), indicating a crucial role for ROS in regulating host immune responses. In this study, we utilize genetically deficient mice to investigate whether defects in p40phox , one subunit of NOX, impair host immune response in the intestine and aggravate disease in an infection-based (Citrobacter rodentium) model of colitis. We show that p40phox deficiency does not increase susceptibility of mice to C. rodentium infection, as no differences in body weight loss, bacterial clearance, colonic pathology, cytokine production, or immune cell recruitment were observed between p40phox-/- and wild-type mice. Interestingly, higher IL-10 levels were observed in the supernatants of MLN cells and splenocytes isolated from infected p40phox -deficient mice. Further, a higher expression level of inducible nitric oxide synthase (iNOS) was also noted in mice lacking p40phox . In contrast to wild-type mice, p40phox-/- mice exhibited greater NO production after LPS or bacterial antigen re-stimulation. These results suggest that p40phox-/- mice do not develop worsened colitis. While the precise mechanisms are unclear, it may involve the observed alteration in cytokine responses and enhancement in levels of iNOS and NO.",
+    "authors": [
+     "Yanyun Yan",
+     "Yali Li",
+     "Meili Lv",
+     "Weifen Li",
+     "Hai Ning Shi"
+    ],
+    "journal": "FEBS open bio",
+    "issn": "2211-5463",
+    "volumeIssue": "11(5)",
+    "language": "eng",
+    "publicationDate": "2021-04-09",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-05-27",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "China",
+     "Citrobacter rodentium",
+     "Colitis",
+     "Colon",
+     "Disease Models, Animal",
+     "Enterobacteriaceae Infections",
+     "Female",
+     "Immunity",
+     "Inflammatory Bowel Diseases",
+     "Intestinal Mucosa",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "NADPH Oxidases",
+     "Nitric Oxide Synthase Type II",
+     "Phosphoproteins",
+     "Reactive Oxygen Species",
+     "Receptors, G-Protein-Coupled"
+    ],
+    "keywords": [
+     "\nC. rodentium\n",
+     "IBD",
+     "colonic inflammation",
+     "p40phox"
+    ],
+    "substances": [
+     "Lancl1 protein, mouse",
+     "Phosphoproteins",
+     "Reactive Oxygen Species",
+     "Receptors, G-Protein-Coupled",
+     "neutrophil cytosol factor 40K",
+     "Nitric Oxide Synthase Type II",
+     "NADPH Oxidases"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "core": "biomedcore",
+ "query": "NCF4 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_Pi0HRKcgKf1dWkLGtrMEUK1e3Gv",
+    "pmid": "24879159",
+    "pmcid": "PMC4091174",
+    "doi": "10.4161/auto.28638",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24879159/",
+    "title": "Deficient autophagy unravels the ROS paradox in chronic granulomatous disease",
+    "abstract": "Autophagy defects resulting in inflammation appear to be a key feature in the pathogenesis of Crohn colitis. An inflammatory colitis indistinguishable from Crohn disease is described in patients with chronic granulomatous disease (CGD). Patients with CGD have a mutated NADPH complex and are therefore deficient in reactive oxygen species (ROS) production; however, the underlying mechanism for the inflammatory colitis in CGD remained unknown. In a recent study, our group reported that NADPH-dependent ROS deficiency results in autophagic dysfunction that subsequently contributes to increased IL1B/interleukin 1\u03b2 production. Mice deficient in the NADPH-complex component NCF4/p40phox, and CGD patients with a defect in NCF4 display minimal recruitment of LC3 to phagosomes in response to internalized bacteria and fungi. Human monocytes from patients with CGD with defective LC3 recruitment show increased IL1B production after LPS stimulation. Blocking IL1 protects NCF4-deficient mice from experimental colitis; importantly, improved clinical outcome in 2 CGD patients with colitis is also observed with IL1 blockade. Moreover, blocking IL1 restores defective autophagy in CGD mice and cells from patients with CGD. Thus, autophagic dysfunction underlies the pathogenesis of granulomatous colitis in CGD, and blocking IL1 can be used to treat CGD colitis. ",
+    "authors": [
+     "Frank L. van de Veerdonk",
+     "Charles A. Dinarello"
+    ],
+    "journal": "Autophagy",
+    "issn": "1554-8627",
+    "volumeIssue": "10(6)",
+    "language": "eng",
+    "publicationDate": "2014-06-01",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Comment"
+    ],
+    "isRetracted": false,
+    "citationCount": 38,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Anti-Inflammatory Agents",
+     "Colitis",
+     "Granulomatous Disease, Chronic",
+     "Humans",
+     "Interleukin 1 Receptor Antagonist Protein",
+     "Phagosomes",
+     "Receptors, Interleukin-1"
+    ],
+    "keywords": [
+     "CGD",
+     "Crohn disease",
+     "LC3-associated phagocytosis",
+     "aspergillosis",
+     "colitis",
+     "inflammation",
+     "interleukin-1"
+    ],
+    "substances": [
+     "Anti-Inflammatory Agents",
+     "Interleukin 1 Receptor Antagonist Protein",
+     "Receptors, Interleukin-1"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_CdW6FKXcAgOPD4JQ3oCYd4Q0Kzb",
+    "pmid": "36095971",
+    "pmcid": "PMC9482113",
+    "doi": "10.1016/j.redox.2022.102422",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36095971/",
+    "title": "NCF4 dependent intracellular reactive oxygen species regulate plasma cell formation",
+    "abstract": "Defective reactive oxygen species (ROS) production by genetically determined variants of the NADPH oxidase 2 (NOX2) complex component, NCF4, leads to enhanced production of autoantibodies to collagen type II (COL2) and severe collagen-induced arthritis (CIA) in mice. To further understand this process, we used mice harboring a mutation in the lipid endosomal membrane binding site (R58A) of NCF4 subunit. This mutation did not affect the extracellular ROS responses but showed instead decreased intracellular responses following B cell stimulation. Immunization with COL2 led to severe arthritis with increased antibody levels in Ncf458A mutated animals without significant effects on antigen presentation, autoreactive T cell activation and germinal center formation. Instead, plasma cell formation was enhanced and had altered CXCR3/CXCR4 expression. This B cell intrinsic effect was further confirmed with chimeric B cell transfer experiments and in vitro LPS or CD40L with anti-IgM stimulation. We conclude that NCF4 regulates the terminal differentiation of B cells to plasma cells through intracellular ROS.",
+    "authors": [
+     "Chang He",
+     "Huqiao Luo",
+     "Ana Coelho",
+     "Meng Liu",
+     "Qijing Li",
+     "Jing Xu",
+     "Alexander Kr\u00e4mer",
+     "Stephen Malin",
+     "Zuyi Yuan",
+     "Rikard Holmdahl"
+    ],
+    "journal": "Redox biology",
+    "issn": "2213-2317",
+    "volumeIssue": "56",
+    "language": "eng",
+    "publicationDate": "2022-08-27",
+    "lastUpdateDate": "2026-03-12",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 15,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Arthritis, Experimental",
+     "Autoantibodies",
+     "CD40 Ligand",
+     "Collagen Type II",
+     "Lipopolysaccharides",
+     "Mice",
+     "NADPH Oxidase 2",
+     "NADPH Oxidases",
+     "Phosphoproteins",
+     "Plasma Cells",
+     "Reactive Oxygen Species"
+    ],
+    "keywords": [
+     "Autoimmunity",
+     "B cell",
+     "Neutrophil cytosolic factor 4",
+     "Oxidative eustress",
+     "Plasma cell",
+     "Redox regulation"
+    ],
+    "substances": [
+     "Autoantibodies",
+     "Collagen Type II",
+     "Lipopolysaccharides",
+     "Phosphoproteins",
+     "Reactive Oxygen Species",
+     "neutrophil cytosol factor 40K",
+     "CD40 Ligand",
+     "NADPH Oxidase 2",
+     "NADPH Oxidases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_VcnPov3V5hCGbfPN42DReyNJzPc",
+    "pmid": "38886341",
+    "pmcid": "PMC11183137",
+    "doi": "10.1038/s41467-024-49549-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38886341/",
+    "title": "NCF4 attenuates colorectal cancer progression by modulating inflammasome activation and immune surveillance",
+    "abstract": "The spatiotemporal regulation of inflammasome activation remains unclear. To examine the mechanism underlying the assembly and regulation of the inflammasome response, here we perform an immunoprecipitation-mass spectrometry analysis of apoptosis-associated speck-like protein containing a CARD (ASC) and identify NCF4/1/2 as ASC-binding proteins. Reduced NCF4 expression is associated with colorectal cancer development and decreased five-year survival rate in patients with colorectal cancer. NCF4 cooperates with NCF1 and NCF2 to promote NLRP3 and AIM2 inflammasome activation. Mechanistically, NCF4 phosphorylation and puncta distribution switches from the NADPH complex to the perinuclear region, mediating ASC oligomerization, speck formation and inflammasome activation. NCF4 functions as a sensor of ROS levels, to establish a balance between ROS production and inflammasome activation. NCF4 deficiency causes severe colorectal cancer in mice, increases transit-amplifying and precancerous cells, reduces the frequency and activation of CD8+ T and NK cells, and impairs the inflammasome-IL-18-IFN-\u03b3 axis during the early phase of colorectal tumorigenesis. Our study implicates NCF4 in determining the spatial positioning of inflammasome assembly and contributing to inflammasome-mediated anti-tumor responses.",
+    "authors": [
+     "Longjun Li",
+     "Rudi Mao",
+     "Shenli Yuan",
+     "Qingqing Xie",
+     "Jinyu Meng",
+     "Yu Gu",
+     "Siyu Tan",
+     "Xiaoqing Xu",
+     "Chengjiang Gao",
+     "Hongbin Liu",
+     "Chunhong Ma",
+     "Si Ming Man",
+     "Xiangbo Meng",
+     "Tao Xu",
+     "Xiaopeng Qi"
+    ],
+    "journal": "Nature communications",
+    "issn": "2041-1723",
+    "volumeIssue": "15(1)",
+    "language": "eng",
+    "publicationDate": "2024-06-17",
+    "lastUpdateDate": "2026-10-24",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 23,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Colorectal Neoplasms",
+     "Inflammasomes",
+     "Animals",
+     "Humans",
+     "Mice",
+     "CARD Signaling Adaptor Proteins",
+     "Reactive Oxygen Species",
+     "Immunologic Surveillance",
+     "Disease Progression",
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "NADPH Oxidases",
+     "Mice, Knockout",
+     "Interleukin-18",
+     "Mice, Inbred C57BL",
+     "Male",
+     "CD8-Positive T-Lymphocytes",
+     "Killer Cells, Natural",
+     "Female",
+     "Phosphorylation",
+     "Cell Line, Tumor"
+    ],
+    "keywords": [],
+    "substances": [
+     "Inflammasomes",
+     "CARD Signaling Adaptor Proteins",
+     "Reactive Oxygen Species",
+     "NCF4 protein, human",
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "NADPH Oxidases",
+     "Interleukin-18",
+     "PYCARD protein, human"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_ErcvmPSDnRcUsl5og0oRjy7Eqgw",
+    "pmid": "27231144",
+    "pmcid": null,
+    "doi": "10.1089/ars.2016.6675",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27231144/",
+    "title": "A Reduction in Intracellular Reactive Oxygen Species Due to a Mutation in NCF4 Promotes Autoimmune Arthritis in Mice",
+    "abstract": "AIMS: \nThe mechanisms linking deficits in the phagocytic NADPH oxidase 2 (NOX2) complex to autoimmunity are so far incompletely understood. Deficiency in neutrophil cytosolic factor 1 (NCF1) inactivates the NOX2 complex, leading to a dramatic reduction of intra- and extracellular reactive oxygen species (ROS) and enhanced susceptibility to autoimmune disease. The contribution of intracellular NOX2 activity to autoimmune regulation is, however, unknown. Another component of the NOX2 complex, NCF4, directs the NOX2 complex to phagosomal membranes via binding to phosphatidylinositol 3-phosphate (PtdIns3P) and has been proposed to regulate intracellular ROS levels. To address the impact of NCF4 and selective changes in intracellular ROS production on autoimmune inflammation, we studied collagen-induced arthritis (CIA) and mannan-induced psoriatic arthritis-like disease (MIP) in mice lacking NCF4 and mice with a mutation in the PtdIns3P-binding site of NCF4.\nRESULTS: \nTargeted deletion of Ncf4 (Ncf4-/-) led to severe defects in overall ROS production due to concomitant reduction of NCF2 and NCF1. These mice displayed delayed neutrophil apoptosis and enhanced innate immune responses, and they developed aggravated CIA and MIP. Disruption of the PtdIns3P-binding site by targeted mutation (Ncf4*/*) resulted in selective defects in intracellular NOX2 activity, which entailed milder effects on innate immunity and MIP but clearly promoted susceptibility to CIA. Innovation and Conclusion: This is, to our knowledge, the first study addressing the development of autoimmunity in an organism with selectively compromised NOX2-dependent intracellular ROS levels. Our data reveal a specific role for NCF4-mediated intracellular ROS production in regulating autoimmunity and chronic inflammation. Antioxid. Redox Signal. 25, 983-996.",
+    "authors": [
+     "Susann Winter",
+     "Malin Hultqvist Hopkins",
+     "Frida Laulund",
+     "Rikard Holmdahl"
+    ],
+    "journal": "Antioxidants & redox signaling",
+    "issn": "1523-0864",
+    "volumeIssue": "25(18)",
+    "language": "eng",
+    "publicationDate": "2016-07-08",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 38,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Apoptosis",
+     "Arthritis",
+     "Arthritis, Experimental",
+     "Autoimmune Diseases",
+     "Cytokines",
+     "Cytosol",
+     "Gene Expression Regulation",
+     "Genetic Predisposition to Disease",
+     "Immunity, Innate",
+     "Inflammation Mediators",
+     "Membrane Glycoproteins",
+     "Mice",
+     "Mice, Knockout",
+     "Mutation",
+     "NADPH Oxidase 2",
+     "NADPH Oxidases",
+     "Phosphoproteins",
+     "Reactive Oxygen Species",
+     "Signal Transduction"
+    ],
+    "keywords": [
+     "NOX2 complex",
+     "Ncf4",
+     "arthritis",
+     "autoimmunity",
+     "p40phox",
+     "reactive oxygen species"
+    ],
+    "substances": [
+     "Cytokines",
+     "Inflammation Mediators",
+     "Membrane Glycoproteins",
+     "Phosphoproteins",
+     "Reactive Oxygen Species",
+     "neutrophil cytosol factor 40K",
+     "Cybb protein, mouse",
+     "NADPH Oxidase 2",
+     "NADPH Oxidases"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

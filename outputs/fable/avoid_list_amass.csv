@@ -1,0 +1,8 @@
+gene,drug,decision,trial_ids,pmids,finding (from Amass record text)
+IL17A,secukinumab (anti-IL-17A),avoid,NCT00584740 (Ph2 terminated: futility at interim); NCT01009281,22595313,"Blockade of IL-17A was ineffective and higher rates of adverse events were noted compared with placebo"; post-marketing reports of new-onset IBD (PMID 29746636)
+IL17RA,brodalumab (anti-IL-17RA),avoid,NCT01150890; NCT01199302 (Ph2 terminated: imbalance in worsening Crohn's disease),27481309,"disproportionate number of cases of worsening CD ... no evidence of meaningful efficacy"
+IL17F,(covered by IL17RA blockade),avoid (by mechanism),NCT01150890,27481309,IL-17RA blockade removes IL-17A and IL-17F signalling; no IL-17F-specific IBD trial found
+IFNG,fontolizumab (anti-IFN-gamma),avoid / down-weight,NCT00072943 (Ph2 completed),19637334,"a strong clinical response to fontolizumab was not observed" (CRP fell; no clinical efficacy)
+CTLA4,abatacept (CTLA4-Ig),avoid,NCT00406653 (Ph3 CD terminated); NCT00410410 (Ph3 UC completed),22504093,"abatacept is not efficacious for the treatment of moderate-to-severe CD or UC"
+PTGS1,non-selective NSAIDs,avoid,NCT00640809,25314574; 16416231,"Conventional NSAIDs may cause clinical relapse in about 20% of patients with quiescent IBD ... due to dual inhibition of the COX enzymes"
+PTGS2,COX-2-selective (celecoxib),weak: safe but no efficacy evidence,NCT00177866 (Ph4 terminated: funding),16469681; 25314574,"celecoxib ... did not have a greater relapse rate than placebo" in UC remission; "Certain COX-2-selective NSAIDs appear to be safe" -- safety only, no evidence it treats IBD

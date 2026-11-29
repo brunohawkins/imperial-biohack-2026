@@ -1,0 +1,277 @@
+{
+ "core": "biomedcore",
+ "query": "DUSP22 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_1tymuGnxtJqAKPnsd3BSFuxcuyN",
+    "pmid": "36765305",
+    "pmcid": "PMC9921195",
+    "doi": "10.1186/s12916-023-02745-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36765305/",
+    "title": "Dual-specificity phosphatases 22-deficient T cells contribute to the pathogenesis of ankylosing spondylitis",
+    "abstract": "BACKGROUND: \nDual-specificity phosphatases (DUSPs) can dephosphorylate both tyrosine and serine/threonine residues of their substrates and regulate T cell-mediated immunity and autoimmunity. The aim of this study was to investigate the potential roles of DUSPs in ankylosing spondylitis (AS).\nMETHODS: \nSixty AS patients and 45 healthy controls were enrolled in this study. Associations of gene expression of 23 DUSPs in peripheral T cells with inflammatory cytokine gene expression and disease activity of AS were analyzed. Finally, we investigated whether the characteristics of AS are developed in DUSP-knockout mice.\nRESULTS: \nThe mRNA levels of DUSP4, DUSP5, DUSP6, DUSP7, and DUSP14 in peripheral T cells were significantly higher in AS group than those of healthy controls (all p < 0.05), while DUSP22 (also named JKAP) mRNA levels were significantly lower in AS group than healthy controls (p < 0.001). The mRNA levels of DUSP4, DUSP5, DUSP6, DUSP7, and DUSP14 in T cells were positively correlated with mRNA levels of tumor necrosis factor-\u03b1 (TNF-\u03b1), whereas DUSP22 was inversely correlated (all p < 0.05). In addition, inverse correlations of DUSP22 gene expression in peripheral T cells with C-reactive protein, erythrocyte sedimentation rate, and Bath Ankylosing Spondylitis Disease Activity Index (BASDAI) were observed (all p < 0.05). More importantly, aged DUSP22 knockout mice spontaneously developed syndesmophyte formation, which was accompanied by an increase of TNF-\u03b1+, interleukin-17A+, and interferon-\u03b3+ CD3+ T cells.\nCONCLUSIONS: \nDUSP22 may play a crucial role in the pathogenesis and regulation of disease activity of AS.",
+    "authors": [
+     "Ming\u2010Han Chen",
+     "Huai\u2010Chia Chuang",
+     "Yi\u2010Chen Yeh",
+     "Chung\u2010Tei Chou",
+     "Tse\u2010Hua Tan"
+    ],
+    "journal": "BMC medicine",
+    "issn": "1741-7015",
+    "volumeIssue": "21(1)",
+    "language": "eng",
+    "publicationDate": "2023-02-10",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 15,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Mice",
+     "Dual-Specificity Phosphatases",
+     "Mice, Knockout",
+     "RNA, Messenger",
+     "Spondylitis, Ankylosing",
+     "T-Lymphocytes",
+     "Tumor Necrosis Factor-alpha",
+     "Mitogen-Activated Protein Kinase Phosphatases"
+    ],
+    "keywords": [
+     "Ankylosing spondylitis",
+     "DUSP22",
+     "Interferon-\u03b3",
+     "Interleukin-17A",
+     "Tumor necrosis factor-\u03b1"
+    ],
+    "substances": [
+     "Dual-Specificity Phosphatases",
+     "RNA, Messenger",
+     "Tumor Necrosis Factor-alpha",
+     "Dusp14 protein, mouse",
+     "DUSP22 protein, human",
+     "Mitogen-Activated Protein Kinase Phosphatases",
+     "Dusp22 protein, mouse"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_ROpCM7FkVvwggbyu0t7y84WaLn9",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.4049/jimmunol.212.supp.0220.5352",
+    "url": "https://doi.org/10.4049/jimmunol.212.supp.0220.5352",
+    "title": "Sequential regulation of Lck K63-ubiquitination and autophosphorylation by the E3 ligase UBR2 and the phosphatase DUSP22 in TCR signaling",
+    "abstract": "Abstract Dual-specificity phosphatase 22 (DUSP22, also named JKAP) downregulation in peripheral blood T cells is correlated with human SLE nephritis and T-cell leukemia. DUSP22 also dephosphorylates and inactivates Lck in the turn-off stage of TCR signaling, leading to suppression of autoimmune disease. We found that DUSP22 dephosphorylated the E3 ligase UBR2, leading to SCF E3 ubiquitin complex-mediated UBR2 ubiquitination and degradation. Remarkably, UBR2 induced Lck K63-linked ubiquitination, leading to subsequent Lck Tyr394 autophosphorylation and activation upon TCR signaling. Thus, DUSP22 also can inactivate Lck indirectly by inducing UBR2 degradation. Moreover, the proinflammatory cytokine induction and inflammatory responses in DUSP22 KO mice was blocked by knocking out UBR2 in DUSP22/UBR2 double KO mice. The UBR2-Lck interaction and Lck Lys63-linked ubiquitination were indeed induced in T cells of human SLE patients. Taken together, DUSP22 dephosphorylates UBR2 and induces its degradation, leading to inactivation of Lck and suppression of inflammation. Overall, our results reveal a novel activation mechanism of Lck by K63-linked ubiquitination in TCR signaling.",
+    "authors": [
+     "Tse\u2010Hua Tan",
+     "Huai-Chia Chuang"
+    ],
+    "journal": "The Journal of Immunology",
+    "issn": "0022-1767",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2024-05-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Autophosphorylation",
+     "Ubiquitin ligase",
+     "Ubiquitin",
+     "T-cell receptor",
+     "Cell biology",
+     "Phosphatase",
+     "Biology",
+     "Chemistry",
+     "Phosphorylation",
+     "Genetics",
+     "Gene",
+     "Protein kinase A",
+     "T cell"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_B5dhT9pSE7Rzne5YxF3PkKptZWi",
+    "pmid": "24714587",
+    "pmcid": null,
+    "doi": "10.1038/ncomms4618",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24714587/",
+    "title": "The phosphatase JKAP/DUSP22 inhibits T-cell receptor signalling and autoimmunity by inactivating Lck",
+    "abstract": "JNK pathway-associated phosphatase (JKAP, also known as DUSP22 or JSP-1) is a JNK activator. The in vivo role of JKAP in immune regulation remains unclear. Here we report that JKAP directly inactivates Lck by dephosphorylating tyrosine-394 residue during T-cell receptor (TCR) signalling. JKAP-knockout T cells display enhanced cell proliferation and cytokine production. JKAP-knockout mice show enhanced T-cell-mediated immune responses and are more susceptible to experimental autoimmune encephalomyelitis (EAE). In addition, the recipient mice that are adoptively transferred with JKAP-knockout T cells show exacerbated EAE symptoms. Aged JKAP-knockout mice spontaneously develop inflammation and autoimmunity. Thus, our results indicate that JKAP is an important phosphatase that inactivates Lck in the TCR signalling turn-off stage, leading to suppression of T-cell-mediated immunity and autoimmunity. ",
+    "authors": [
+     "Ju-Pi Li",
+     "Chia-Yu Yang",
+     "Huai-Chia Chuang",
+     "Joung-Liang Lan",
+     "Der-Yuan Chen",
+     "Yi\u2010Ming Chen",
+     "Xiaohong Wang",
+     "Alice Chen",
+     "John W. Belmont",
+     "Tse\u2010Hua Tan"
+    ],
+    "journal": "Nature communications",
+    "issn": "2041-1723",
+    "volumeIssue": "5",
+    "language": "eng",
+    "publicationDate": "2014-04-09",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 134,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Humans",
+     "Mice",
+     "Autoimmunity",
+     "Cell Line, Tumor",
+     "Densitometry",
+     "Dual-Specificity Phosphatases",
+     "Encephalomyelitis, Autoimmune, Experimental",
+     "Enzyme-Linked Immunosorbent Assay",
+     "Immunoblotting",
+     "Immunoprecipitation",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Microscopy, Confocal",
+     "Phosphoprotein Phosphatases",
+     "Signal Transduction"
+    ],
+    "keywords": [],
+    "substances": [
+     "Dual-Specificity Phosphatases",
+     "Dusp22 protein, mouse",
+     "Phosphoprotein Phosphatases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_JGx7KvROU2SLygQNBB7MLFkBu8F",
+    "pmid": "31159473",
+    "pmcid": "PMC6600418",
+    "doi": "10.3390/ijms20112710",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31159473/",
+    "title": "Dual-Specificity Phosphatases in Immunity and Infection: An Update",
+    "abstract": "Kinase activation and phosphorylation cascades are key to initiate immune cell activation in response to recognition of antigen and sensing of microbial danger. However, for balanced and controlled immune responses, the intensity and duration of phospho-signaling has to be regulated. The dual-specificity phosphatase (DUSP) gene family has many members that are differentially expressed in resting and activated immune cells. Here, we review the progress made in the field of DUSP gene function in regulation of the immune system during the last decade. Studies in knockout mice have confirmed the essential functions of several DUSP-MAPK phosphatases (DUSP-MKP) in controlling inflammatory and anti-microbial immune responses and support the concept that individual DUSP-MKP shape and determine the outcome of innate immune responses due to context-dependent expression and selective inhibition of different mitogen-activated protein kinases (MAPK). In addition to the canonical DUSP-MKP, several small-size atypical DUSP proteins regulate immune cells and are therefore also reviewed here. Unexpected and complex findings in DUSP knockout mice pose new questions regarding cell type-specific and redundant functions. Another emerging question concerns the interaction of DUSP-MKP with non-MAPK binding partners and substrate proteins. Finally, the pharmacological targeting of DUSPs is desirable to modulate immune and inflammatory responses.",
+    "authors": [
+     "Roland Lang",
+     "Faizal A.M. Raffi"
+    ],
+    "journal": "International journal of molecular sciences",
+    "issn": "1422-0067",
+    "volumeIssue": "20(11)",
+    "language": "eng",
+    "publicationDate": "2019-06-02",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 149,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Dual-Specificity Phosphatases",
+     "Gene Expression Regulation, Enzymologic",
+     "Humans",
+     "Immunity",
+     "Infections",
+     "Inflammation",
+     "Mitogen-Activated Protein Kinase Phosphatases",
+     "Mitogen-Activated Protein Kinases",
+     "Models, Molecular"
+    ],
+    "keywords": [
+     "MAPK phosphatase",
+     "T cell",
+     "atypical DUSP",
+     "cytokines",
+     "inflammation",
+     "macrophage"
+    ],
+    "substances": [
+     "Mitogen-Activated Protein Kinases",
+     "Mitogen-Activated Protein Kinase Phosphatases",
+     "Dual-Specificity Phosphatases"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_S7WEzMQhPV2j494d6pdUuMrjtOp",
+    "pmid": "42087139",
+    "pmcid": "PMC13147768",
+    "doi": "10.1186/s12929-026-01251-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42087139/",
+    "title": "DUSP family phosphatases in cell signaling, inflammation, and chronic diseases",
+    "abstract": "Multiple members (DUSP1-29) of dual-specificity phosphatase (DSP) family are key regulators of mitogen-activated protein kinases (MAPKs), which regulate numerous physiological responses. Eight DUSPs are also named MAPK phosphatases (MKPs). DUSP dysregulation contributes to the pathogenesis of various human inflammatory and chronic diseases. Downregulation of DUSP1, DUSP3, DUSP11, and DUSP22, as well as upregulation of DUSP4, DUSP6, and DUSP23 are involved in human autoimmune diseases. Besides autoimmune diseases, reduction of DUSP1, DUSP2, and DUSP14, as well as induction of DUSP8 contribute to the pathogenesis of allergic diseases. Additionally, decreased levels of DUSP2, DUSP11, DUSP22, and DUSP28 are associated with human inflammatory bowel diseases. Moreover, deficiency of 10 DUSPs, as well as induction of DUSP4 are associated with metabolic diseases. Downregulation of 5 DUSPs are involved in cardiovascular disease pathogenesis; in contrast, upregulation of other 5 DUSPs are correlated with cardiovascular diseases. Collectively, dysregulated DUSPs could be diagnostic biomarkers and therapeutic targets for inflammatory diseases. Due to complex expression patterns of DUSPs, it is crucial to study the regulatory mechanisms of individual DUSPs in various inflammatory and chronic diseases. In this review, we summarize the roles and regulatory mechanisms of DUSPs in human inflammatory and chronic diseases. We also discuss the potential therapeutic applications of DUSP agonists/inhibitors in human inflammatory and chronic diseases.",
+    "authors": [
+     "Chia\u2010Wen Wang",
+     "Huai-Chia Chuang",
+     "Tse\u2010Hua Tan"
+    ],
+    "journal": "Journal of biomedical science",
+    "issn": "1021-7770",
+    "volumeIssue": "33(1)",
+    "language": "eng",
+    "publicationDate": "2026-05-06",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-08-14",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Humans",
+     "Dual-Specificity Phosphatases",
+     "Inflammation",
+     "Signal Transduction",
+     "Chronic Disease",
+     "Mitogen-Activated Protein Kinase Phosphatases",
+     "Animals"
+    ],
+    "keywords": [
+     "Allergic diseases",
+     "Autoimmune diseases",
+     "Cardiovascular diseases",
+     "DUSP",
+     "Diabetes",
+     "Inflammation",
+     "MKP",
+     "Metabolic diseases",
+     "Obesity",
+     "Phosphatase"
+    ],
+    "substances": [
+     "Dual-Specificity Phosphatases",
+     "Mitogen-Activated Protein Kinase Phosphatases"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

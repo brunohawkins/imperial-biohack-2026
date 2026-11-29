@@ -1,0 +1,211 @@
+{
+ "core": "genecore",
+ "query": "ITGA4",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_LF7WPSRqFwD54Xy8YKbjCWyA1OM",
+    "ensemblGeneId": "ENSG00000115232",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6140",
+    "symbol": "ITGA4",
+    "name": "integrin subunit alpha 4",
+    "synonyms": [
+     "CD49d",
+     "CD49D",
+     "IA4"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The gene encodes a member of the integrin alpha chain family of proteins. Integrins are heterodimeric integral membrane proteins composed of an alpha chain and a beta chain that function in cell surface adhesion and signaling. The encoded preproprotein is proteolytically processed to generate light and heavy chains that comprise the alpha 4 subunit. This subunit associates with a beta 1 or beta 7 subunit to form an integrin that may play a role in cell motility and migration. This integrin is a therapeutic target for the treatment of multiple sclerosis, Crohn's disease and inflammatory bowel disease. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Oct 2015]",
+    "location": "2q31.3",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "3676",
+    "hgncId": "HGNC:6140",
+    "uniprotIds": [
+     "P13612"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "1160",
+      "name": "Integrin alpha subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000397033.7",
+     "NM_000885.6"
+    ],
+    "omimId": [
+     "192975"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:6140",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 483,
+      "expected": 438.03,
+      "oe": 1.1027,
+      "oeLower": 1.0236,
+      "oeUpper": 1.1888,
+      "constraintZ": -1.2819
+     },
+     "missense": {
+      "observed": 1076,
+      "expected": 1252.7,
+      "oe": 0.8589,
+      "oeLower": 0.8171,
+      "oeUpper": 0.9032,
+      "constraintZ": 2.1297
+     },
+     "lossOfFunction": {
+      "observed": 63,
+      "expected": 133.62,
+      "oe": 0.4715,
+      "oeLower": 0.3849,
+      "oeUpper": 0.5815,
+      "loeuf": 0.5815,
+      "pli": 0,
+      "loeufDecile": 2,
+      "loeufRank": 4364
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1255,
+     "dependentCellLines": 23,
+     "meanGeneEffect": -0.1387,
+     "medianGeneEffect": -0.1331,
+     "minGeneEffect": -0.8087,
+     "topDependencies": [
+      {
+       "cellLineName": "D425",
+       "depmapId": "ACH-001053",
+       "tissue": "other",
+       "disease": "Embryonal Tumor",
+       "geneEffect": -0.8087,
+       "expression": 5.1193
+      },
+      {
+       "cellLineName": "ECC4",
+       "depmapId": "ACH-002024",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.7117,
+       "expression": 0.0181
+      },
+      {
+       "cellLineName": "COLO-800",
+       "depmapId": "ACH-000401",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.6768,
+       "expression": 6.4208
+      },
+      {
+       "cellLineName": "TKKK",
+       "depmapId": "ACH-001863",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -0.6744,
+       "expression": 0.0659
+      },
+      {
+       "cellLineName": "KP-2",
+       "depmapId": "ACH-000281",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.652,
+       "expression": 0.5276
+      },
+      {
+       "cellLineName": "HEC-116",
+       "depmapId": "ACH-001518",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.6426,
+       "expression": 0.0162
+      },
+      {
+       "cellLineName": "PK-45H",
+       "depmapId": "ACH-000468",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.6287,
+       "expression": 0.1933
+      },
+      {
+       "cellLineName": "PK-45H",
+       "depmapId": "ACH-000468",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.6287,
+       "expression": 0.0436
+      },
+      {
+       "cellLineName": "HKA-1",
+       "depmapId": "ACH-001521",
+       "tissue": "skin of body",
+       "disease": "Cutaneous Squamous Cell Carcinoma",
+       "geneEffect": -0.6071,
+       "expression": 0.0062
+      },
+      {
+       "cellLineName": "KYSE-30",
+       "depmapId": "ACH-000777",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.6016,
+       "expression": 0.1836
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,965 @@
+{
+ "core": "trialcore",
+ "query": "mavrilimumab inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_U4gGTcmImHkj8Bjxteufd16yGYF",
+    "nctId": null,
+    "registryId": "EUCTR2011-005649-10-GB",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005649-10",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005649-10",
+    "briefTitle": "An exploratory clinical study to investigate mavrilimumab, an antibody being developed for the treatment of moderate to severe rheumatoid arthritis, an inflammatory condition that affects the joints versus a different antibody whose mechanism works by inhibiting tumor necrosis factor.",
+    "officialTitle": "A Phase 2 Exploratory Study of Mavrilimumab versus Anti tumor Necrosis Factor in Subjects with Rheumatoid Arthritis Protocol:CD-IA-CAM-3001-1107 - Mavrilimumab versus Anti tumor Necrosis Factor in Rheumatoid Arthritis",
+    "briefSummary": "Main Objective: To explore the efficacy of mavrilimumab compared to an anti-TNF antibody in adult subjects with moderate-to-severe active RA who have had an inadequate response to one or two other anti-TNF agents for efficacy and safety reasons.\n\nSecondary Objective: Evaluation of safety tolerability, pharmacokinetic effects and immunogenicity of mavrilimumab.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-07-05",
+    "primaryCompletionDate": null,
+    "completionDate": "2015-02-06",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 120,
+    "enrollmentType": null,
+    "sponsorName": "MedImmune Limited",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MedImmune Limited",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid arthritis",
+     "Musculoskeletal Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "mavrilimumab",
+     "Simponi",
+     "Golimumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PT",
+     "SK",
+     "GR",
+     "ES",
+     "RU",
+     "IL",
+     "GB",
+     "FR",
+     "HU",
+     "CZ",
+     "MX",
+     "AR",
+     "BR",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CD-IA-CAM-3001-1107",
+     "2011-005649-10-DE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: Week 24",
+     "Primary end point(s): Established endpoints of RA efficacy, as defined in the protocol."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): Safety and tolerability via assessment of AEs and SAEs. Assessment of PK and IM parameters, as defined in the protocol.",
+     "Timepoint(s) of evaluation of this end point: 36 weeks (24 weeks treatment + 12 weeks Safety Follow-up)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_KkoiCPDdO5EySXTMBScVpi4XjL2",
+    "nctId": null,
+    "registryId": "EUCTR2011-005648-93-GB",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005648-93",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005648-93",
+    "briefTitle": "A clinical study to investigate the safety of mavrilimumab, an antibody being developed for the treatment of moderate to severe rheumatoid arthritis, an inflammatory condition that affects the joints.",
+    "officialTitle": "An Open-label Extension Study to Evaluate the Long-term Safety of Mavrilimumab in Adult Subjects with Rheumatoid Arthritis Protocol Ref: CD-IA-CAM-3001-1109 - An Open-label of Mavrilimumab in Rheumatoid Arthritis",
+    "briefSummary": "Main Objective: To evaluate the long-term safety of mavrilimumab in adult subjects with moderate-to-severe active Rheumatoid Arthritis (RA) who were previously treated in a qualifying study. The qualifying study in the UK is CD-IA-CAM-3001-1107.\n\nSecondary Objective: Evaluation of clinical effiacy and patient reported outcomes, pharmacodynamic (PD) effects and immunogenicity (IM).",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-07-12",
+    "primaryCompletionDate": null,
+    "completionDate": "2015-09-30",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 400,
+    "enrollmentType": null,
+    "sponsorName": "MedImmune Ltd",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MedImmune Ltd",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid arthritis",
+     "Musculoskeletal Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "mavrilimumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PT",
+     "RS",
+     "EE",
+     "SK",
+     "GR",
+     "ES",
+     "UA",
+     "RU",
+     "CL",
+     "GB",
+     "FR",
+     "HU",
+     "CZ",
+     "MX",
+     "AR",
+     "ZA",
+     "BG",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CD-IA-CAM-3001-1109",
+     "103,411",
+     "2011-005648-93-EE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Long-term safety of mavrilimumab.",
+     "Timepoint(s) of evaluation of this end point: At protocol-scheduled evaluation visits, up to 5 years, commercial availability or discontinuation of development, whichever is sooner."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2UYqmnFxnAznMQHKR9q1F91hrjt",
+    "nctId": null,
+    "registryId": "NL-OMON46657",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "url": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "briefTitle": "Inflammatory Bowel Disease Tracker",
+    "officialTitle": "Inflammatory Bowel Disease Tracker - IBD Tracker",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-06-19",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_RVmFfHd1TUgCVoAkWlrg62I7tlK",
+      "name": "Massachusetts Institute of Technology",
+      "rorId": "042nb2s44",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease - Crohn's disease or ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62559.042.18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Changes in the gut microbiome, metabolome (in stool, in blood, and in urine), and physiological biomarkers in correlation with patients* health or disease state over the 12-month study period. At the end of the 12-month study period, in all patients, we will have profiled numerous biomarkers, as well as tracked their general well-being and disease activity using the clinical disease activity scores (the Simple Clinical Colitis Activity Index for ulcerative colitis, or the Harvey Bradshaw Index for Crohn*s Disease)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HPnClhWTMxrmBBkeuC29Y5cWKZ",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000028089",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "briefTitle": "Prospective cohort study of medication for inflammatory bowel disease",
+    "officialTitle": "Prospective cohort study of medication for inflammatory bowel disease - Prospective cohort study of medication for inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 600,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The rate of clinical efficacy at 8 weeks after initiation of treatment"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_GEqZ2rZsBNuQL9aHnlaXIJHmDgC",
+    "nctId": null,
+    "registryId": "ChiCTR2300074686",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=197950",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=197950",
+    "briefTitle": "Study of extra-intestinal manifestations of inflammatory bowel disease",
+    "officialTitle": "Study of extra-intestinal manifestations of inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-08-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 2000,
+    "enrollmentType": null,
+    "sponsorName": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WYwxCL3DEUOmd9c9JTn92hht0B6",
+      "name": "Sir Run Run Shaw Hospital",
+      "rorId": "00ka6rp58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Prevalence and type of extraintestinal manifestations in inflammatory bowel disease populations"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Gender",
+     "Age at diagnosis",
+     "Duration of disease in years",
+     "Disease characteristics of inflammatory bowel disease (subtype, location, behavior)",
+     "Family history of inflammatory bowel disease",
+     "Surgery history of inflammatory bowel disease",
+     "Medication of patients with inflammatory bowel disease"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_7AdP6t50chthRAY0rk4amhzQgD2",
+    "nctId": "NCT04447469",
+    "registryId": "NCT04447469",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04447469",
+    "url": "https://clinicaltrials.gov/study/NCT04447469",
+    "briefTitle": "Study of Mavrilimumab (KPL-301) in Participants Hospitalized With Severe Corona Virus Disease 2019 (COVID-19) Pneumonia and Hyper-inflammation",
+    "officialTitle": "A Phase 2/3, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Mavrilimumab (KPL-301) Treatment in Adult Subjects Hospitalized With Severe COVID-19 Pneumonia and Hyper-inflammation",
+    "briefSummary": "Interventional, randomized, double-blind, placebo-controlled study encompassing 2 development phases (Phase 2 and Phase 3).",
+    "acronym": null,
+    "phase": "PHASE2/PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-07-28",
+    "primaryCompletionDate": "2021-11-12",
+    "completionDate": "2022-01-14",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 814,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Kiniksa Pharmaceuticals International, plc",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Kiniksa Pharmaceuticals, Ltd."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Kiniksa Pharmaceuticals International, plc",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_7vwsPQw04OzIjL8z7bS9KEzzepM",
+      "name": "Kiniksa Pharmaceuticals (United States)",
+      "rorId": "01352rw33",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Kiniksa Pharmaceuticals, Ltd.",
+      "organization": {
+       "amassId": "AMOC_7vwsPQw04OzIjL8z7bS9KEzzepM",
+       "name": "Kiniksa Pharmaceuticals (United States)",
+       "rorId": "01352rw33",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "COVID"
+    ],
+    "conditionMeshTerms": [
+     "COVID-19",
+     "Pneumonia"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "mavrilimumab",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "mavrilimumab"
+    ],
+    "facilityCountries": [
+     "BR",
+     "PE",
+     "ZA",
+     "US",
+     "CL"
+    ],
+    "keywords": [
+     "COVID-19",
+     "hyper-inflammation",
+     "pneumonia"
+    ],
+    "orgStudyId": "KPL-301-C203",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Cohort 1, Phase 2: Percentage of Participants Alive and Free of Mechanical Ventilation at Day 29",
+     "Cohort 1, Phase 3: Percentage of Participants Alive and Free of Mechanical Ventilation at Day 29",
+     "Cohort 2, Phase 2: Percentage of Participants Who Died by Day 29",
+     "Cohort 2, Phase 3: Percentage of Participants Who Died by Day 29"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Cohort 1, Phase 2: Time to 2-point Clinical Improvement by Day 29",
+     "Phase 2, Cohort 1: Percentage of Participants Who Die by Day 29",
+     "Phase 2, Cohort 1: Time to Return to Room Air or Discharge by Day 29",
+     "Phase 2, Cohort 2: Time to 1-Point Clinical Improvement by Day 29",
+     "Phase 3, Cohort 1: Overall Survival by Day 29",
+     "Phase 3, Cohort 1: Percentage of Participants Who Died at Day 29",
+     "Phase 3, Cohort 1: Ventilation-Free Survival (Time to Ventilation or Death) by Day 29",
+     "Phase 3, Cohort 2: Time to 1-point Clinical Improvement by Day 29"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2025-01-22",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "10 mg/kg (Cohort 2)",
+      "description": "Mechanically ventilated participants administered mavrilimumab 10 mg/kg as a single IV infusion"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "6 mg/kg (Cohort 2)",
+      "description": "Mechanically ventilated participants administered mavrilimumab 6 mg/kg as a single IV infusion"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo (Cohort 2)",
+      "description": "Mechanically ventilated participants administered placebo as a single IV infusion"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "10 mg/kg (Cohort 1)",
+      "description": "Non-mechanically ventilated participants administered mavrilimumab 10 mg/kg as a single IV infusion"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "6 mg/kg (Cohort 1)",
+      "description": "Non-mechanically ventilated participants administered mavrilimumab 6 mg/kg as a single IV infusion"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo (Cohort 1)",
+      "description": "Non-mechanically ventilated participants administered placebo as a single IV infusion"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_3pTCrMfCfMNc19N54u0WtwmBmSD",
+    "nctId": null,
+    "registryId": "DRKS00032771",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00032771",
+    "url": "http://drks.de/search/en/trial/DRKS00032771",
+    "briefTitle": "A cross-sectional study in patients with inflammatory bowel disease (IBD) and healthy controls to analyze the relationship between dietary behavior and the intestinal microbiome-metabolome axis",
+    "officialTitle": "A cross-sectional study in patients with inflammatory bowel disease (IBD) and healthy controls to analyze the relationship between dietary behavior and the intestinal microbiome-metabolome axis - NOURISHED",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-10-04",
+    "primaryCompletionDate": null,
+    "completionDate": "2024-12-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 350,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Medizinische Hochschule Hannover",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Medizinische Hochschule Hannover",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_Vj4jIYBuKaHIVKwZNOjsp6hJ6gk",
+      "name": "Medizinische Hochschule Hannover",
+      "rorId": "00f2yqf98",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Patients with inflammatory bowel disease (IBD)",
+     "Healthy controls"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "10847_BO_S_2023"
+    ],
+    "primaryOutcomeMeasures": [
+     "Characterization of nutritional behavior, intestinal microbiome, and metabolite profiles of IBD patients and healthy controls."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Characterization of nutritional behavior and the intestinal microbiome Composition and metabolite profiles of IBD patients in remission and in moderately high activity of their disease. Analysis and characterization of individual quality of life, Nutrition-related quality of life and fatigue symptoms in IBD patients in correlation with nutritional behavior, the intestinal microbiome composition and the metabolome."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_XCT8VQnqqD0qUPNGmLHFXbYeHBv",
+    "nctId": null,
+    "registryId": "NL-OMON44555",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "url": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "briefTitle": "Immunological profiles in Inflammatory Bowel Disease",
+    "officialTitle": "Immunological profiles in Inflammatory Bowel Disease - Immunological profiles in IBD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-11-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rijnstate Ziekenhuis",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rijnstate Ziekenhuis",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_T19klSXzr6tNiFvKo0qrkKRfHSB",
+      "name": "Rijnstate Hospital",
+      "rorId": "0561z8p38",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "IBD",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn's Disease",
+     "Gutmucosa",
+     "Immunology",
+     "Ulcerative Colitis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62103.091.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The description of the different mucosal T-cell and serological biomarker immunological profiles at baseline and follow up in newly diagnosed IBD patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The correlation between these different immunologic profiles and clinical indicators of disease activity, disease course and response to the received therapy. To assess clinical disease activity in case of Crohn*s disease (CD) the Harvey-Bradshaw severity Index and in case of Ulcerative Colitis (UC) the simple clinical activity index will be used. To assess endoscopic activity in case of CD the simple endoscopic score Crohn*s disease (SES-CD) and in case of UC the MAYO score will be used."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

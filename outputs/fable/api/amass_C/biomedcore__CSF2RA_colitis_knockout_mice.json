@@ -1,0 +1,306 @@
+{
+ "core": "biomedcore",
+ "query": "CSF2RA colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_DMNUQ0PvXPpQCKTXGj88wyV7q5n",
+    "pmid": "35043685",
+    "pmcid": "PMC8917935",
+    "doi": "10.1152/ajplung.00175.2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35043685/",
+    "title": "A murine model of hereditary pulmonary alveolar proteinosis caused by homozygous Csf2ra gene disruption",
+    "abstract": "Hereditary pulmonary alveolar proteinosis (hPAP) is a rare disorder caused by recessive mutations in GM-CSF receptor subunit \u03b1/\u03b2 genes (CSF2RA/CSF2RB, respectively) characterized by impaired GM-CSF-dependent surfactant clearance by alveolar macrophages (AMs) resulting in alveolar surfactant accumulation and hypoxemic respiratory failure. Because hPAP is caused by CSF2RA mutations in most patients, we created an animal model of hPAP caused by Csf2ra gene disruption (Csf2ra-/- mice) and evaluated the effects on AMs and lungs. Macrophages from Csf2ra-/- mice were unable to bind and clear GM-CSF, did not exhibit GM-CSF signaling, and had functional defects in phagocytosis, cholesterol clearance, and surfactant clearance. Csf2ra-/- mice developed a time-dependent, progressive lung disease similar to hPAP in children caused by CSF2RA mutations with respect to the clinical, physiological, histopathological, biochemical abnormalities, biomarkers of PAP lung disease, and clinical course. In contrast, Csf2ra+/- mice had functionally normal AMs and no lung disease. Pulmonary macrophage transplantation (PMT) without myeloablation resulted in long-term engraftment, restoration of GM-CSF responsiveness to AMs, and a safe and durable treatment effect that lasted for the duration of the experiment (6 mo). Results demonstrate that homozygous (but not heterozygous) Csf2ra gene ablation caused hPAP identical to hPAP in children with CSF2RA mutations, identified AMs as the cellular site of hPAP pathogenesis in Csf2ra-/- mice, and have implications for preclinical studies supporting the translation of PMT as therapy of hPAP in humans.",
+    "authors": [
+     "Kenjiro Shima",
+     "Paritha Arumugam",
+     "Anthony Sallese",
+     "Yuko Horio",
+     "Yan Ma",
+     "Cole Trapnell",
+     "Matthew Wessendarp",
+     "Claudia Chalk",
+     "Cormac McCarthy",
+     "Brenna C. Carey",
+     "Bruce C. Trapnell",
+     "Takuji Suzuki"
+    ],
+    "journal": "American journal of physiology. Lung cellular and molecular physiology",
+    "issn": "1040-0605",
+    "volumeIssue": "322(3)",
+    "language": "eng",
+    "publicationDate": "2022-01-19",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 20,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Disease Models, Animal",
+     "Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Humans",
+     "Macrophages, Alveolar",
+     "Mice",
+     "Pulmonary Alveolar Proteinosis",
+     "Pulmonary Surfactants",
+     "Receptors, Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Surface-Active Agents"
+    ],
+    "keywords": [
+     "GM-CSF receptor",
+     "alveolar macrophage",
+     "hereditary pulmonary alveolar proteinosis",
+     "surfactant homeostasis"
+    ],
+    "substances": [
+     "CSF2RA protein, human",
+     "Csf2ra protein, mouse",
+     "Pulmonary Surfactants",
+     "Receptors, Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Surface-Active Agents",
+     "Granulocyte-Macrophage Colony-Stimulating Factor"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_5YeczR5mweQxyuvpRVOBv0yyESB",
+    "pmid": "27468760",
+    "pmcid": "PMC5610570",
+    "doi": "10.1189/jlb.4HI0316-157R",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27468760/",
+    "title": "Frontline Science: Coincidental null mutation of Csf2r\u03b1 in a colony of PI3K\u03b3-/- mice causes alveolar macrophage deficiency and fatal respiratory viral infection",
+    "abstract": "PI3Ks have been identified as key signaling proteins involved in many basic biologic processes in health and disease. Transgenic animals have been essential tools to study the underlying molecular mechanisms in this context and therefore, have been widely used to elucidate the role of these factors in many different settings. More specifically, PI3K\u03b3, a subunit highly expressed in the hematopoietic system, has been implicated to play an important role in many inflammatory diseases as well as cancer. Here, we report identification of multiple, additional, previously unknown mutations in the genome of a widely used PI3K\u03b3-deficient (PI3K\u03b3-/-) mouse colony. These include a STOP mutation in the GM-CSFR\u03b1 chain, leading to a complete and specific deficiency in GM-CSF signaling. PI3K\u03b3-/- animals consequently lacked alveolar macrophages (AMs) and succumbed rapidly to influenza virus infection. Furthermore, PI3K\u03b3-/- mice carried an additional mutation that affects mucin 2 (Muc2) transcripts. This protein is strongly involved in the regulation of colorectal cancer, and indeed, conflicting reports have indicated that PI3K\u03b3-/- animals spontaneously develop colorectal tumors. Thus, we uncover previously unknown, confounding factors present in a strain of PI3K\u03b3-/- mice, leading to additional deficiencies in important signaling pathways with potentially wide-ranging implications for the interpretation of previous studies. By separating the mutations, we established a unique Csf2ra-/- mouse model that allows us to study the role of cell intrinsic GM-CSFR signaling in vivo without confounding variables introduced by defective IL-5R and IL-3R signaling in mice lacking the common \u03b2 chain (Csf2rb).",
+    "authors": [
+     "Christoph Schneider",
+     "Samuel Philip Nobs",
+     "Alex K. Heer",
+     "Emilio Hirsch",
+     "Josef Penninger",
+     "Owen M. Siggs",
+     "Manfred K\u00f6pf"
+    ],
+    "journal": "Journal of leukocyte biology",
+    "issn": "0741-5400",
+    "volumeIssue": "101(2)",
+    "language": "eng",
+    "publicationDate": "2016-07-28",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 30,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Class Ib Phosphatidylinositol 3-Kinase",
+     "Crosses, Genetic",
+     "Disease Susceptibility",
+     "Female",
+     "Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Macrophages, Alveolar",
+     "Male",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Mutation",
+     "Orthomyxoviridae",
+     "Orthomyxoviridae Infections",
+     "Receptors, Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Respiratory Tract Diseases",
+     "Signal Transduction"
+    ],
+    "keywords": [
+     "GM-CSF receptor",
+     "PI3K",
+     "influenza",
+     "mucin 2"
+    ],
+    "substances": [
+     "Receptors, Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Class Ib Phosphatidylinositol 3-Kinase",
+     "Pik3cg protein, mouse"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_LWlNdd4RouWshtbpsrQQOs21rzv",
+    "pmid": "36203597",
+    "pmcid": "PMC9531258",
+    "doi": "10.3389/fimmu.2022.900755",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36203597/",
+    "title": "Csf2ra deletion attenuates acute lung injuries induced by intratracheal inoculation of aerosolized ricin in mice",
+    "abstract": "Specific therapeutics are not available for acute lung injury (ALI) induced by ricin toxin (RT). Inhibiting the host immune response in the course of pulmonary ricinosis is hypothesized to be of benefit and can be achieved by impairing granulocyte-macrophage colony-stimulating factor (GM-CSF) signaling, thereby reducing the pro-inflammatory response to exogenous foreign body invasion. However, it is unknown whether mice with impaired GM-CSF signaling can survive after RT inhalation. To test this, colony stimulating factor 2 receptor alpha (Csf2ra) knockout (KO) mice that lack GM-CSF signaling and wild-type (WT) mice models of intratracheal exposure to a lethal dose (2\u00d7 LD50) of RT were established. Survival was greater in Csf2ra KO mice 21 days after RT inhalation compared with WT mice. Highly co-expressed genes that probably attenuated the pro-inflammatory response in the lung of Csf2ra KO mice were identified. Bioinformatics analysis revealed that transcriptome changes involved mostly inflammation-related genes after RT exposure in both Csf2ra KO mice and WT mice. However, the activity levels of pro-inflammatory pathways, such as the TNF signaling pathway and NF-\u03baB signaling pathway, in Csf2ra KO mice were significantly decreased and the degree of neutrophil chemotaxis and recruitment inhibited after RT-exposure relative to WT mice. RT-qPCR and flow cytometry validated results of RNA-Seq analysis. This work provides potential avenues for host-directed therapeutic applications that can mitigate the severity of ALI-induced by RT.",
+    "authors": [
+     "Fuliang Zong",
+     "Sha Li",
+     "Yifeng Wang",
+     "Nan Xiao",
+     "Mengyun Deng",
+     "Zhipeng Zhang",
+     "Duo Su",
+     "Bo Gao",
+     "Dongsheng Zhou",
+     "Lingfei Hu",
+     "Huiying Yang"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "13",
+    "language": "eng",
+    "publicationDate": "2022-09-20",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 5,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Acute Lung Injury",
+     "Animals",
+     "Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Mice",
+     "Mice, Knockout",
+     "NF-kappa B",
+     "Receptors, Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Ricin"
+    ],
+    "keywords": [
+     "ALI",
+     "Csf2ra",
+     "GM-CSF receptor",
+     "RNA-Seq",
+     "RT",
+     "inflammation response"
+    ],
+    "substances": [
+     "Csf2ra protein, mouse",
+     "NF-kappa B",
+     "Receptors, Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Granulocyte-Macrophage Colony-Stimulating Factor",
+     "Ricin"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_PUGNSlfSI6MxlG0oyIRWwl86zeO",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1183/13993003.congress-2023.oa3276",
+    "url": "https://doi.org/10.1183/13993003.congress-2023.oa3276",
+    "title": "Preclinical studies supporting a first-in-human trial of pulmonary macrophage transplantation therapy of CSF2RA-associaited PAP",
+    "abstract": "CSF2RA mutations cause hereditary pulmonary alveolar proteinosis (hPAP), a disorder of alveolar macrophage dysfunction, surfactant accumulation, and hypoxemic respiratory failure, and, in some patients, serious infections or pulmonary fibrosis - without an approved disease-specific therapy. After reporting hPAP in 2008, we developed diagnostics, identified a patient cohort, and defined its pathogenesis, presentation, and natural history. We discovered that lentiviral-mediated CSF2RA gene transfer restored GM-CSF signaling in hPAP patient macrophages. We developed and validated Csf2raKO mice as a model of hPAP and found pulmonary macrophage transplantation (PMT) corrected hPAP and normalized disease-related biomarkers. After reaching an agreement with the US FDA, a formal toxicology study demonstrated that PMT was safe, defined the cell dose-clinical benefit response relationship, and established a no adverse effects level (NOAEL), minimum effective dose, and maximum safe dose. In addition, we developed novel methods for manufacturing and certificating clinical grade, autologous CD34+ cell-derived, lentiviral vector-mediated CSF2RA gene-corrected macrophages under good manufacturing practice (GMP)-compliant conditions in our institutional GMP manufacturing facility. A macrophage cell product-delivery device compatibility study established the accuracy, viability, potency, composition, and sterility of delivering gene-corrected macrophages using a video-bronchoscope. Our investigational new drug application (IND 28593) and human clinical trial were approved by the FDA and our institutional review board and the clinical trial is scheduled to begin in 2023.",
+    "authors": [
+     "Paritha Arumugam",
+     "Brenna Carey",
+     "L. Trump-Durbin",
+     "Matthew Wessendarp",
+     "Takuji Suzuki",
+     "Fnu Spoorthi",
+     "Yan Ma",
+     "Kenjiro Shima",
+     "Jennifer Stock",
+     "Claudia Chalk",
+     "Kathryn A. Wikenheiser\u2010Brokamp",
+     "Carolyn Lutzko",
+     "Bruce C. Trapnell"
+    ],
+    "journal": null,
+    "issn": null,
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2023-09-09",
+    "lastUpdateDate": "2026-09-17",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 1,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "Medicine",
+     "Clinical trial",
+     "Transplantation",
+     "Adverse effect",
+     "Genetic enhancement",
+     "Pharmacology",
+     "Immunology",
+     "Internal medicine",
+     "Biology",
+     "Gene"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,888 @@
+{
+ "core": "trialcore",
+ "query": "methotrexate inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_LOn7b0AL3IENc31CjNzpbLQvGY5",
+    "nctId": "NCT05927064",
+    "registryId": "NCT05927064",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05927064",
+    "url": "https://clinicaltrials.gov/study/NCT05927064",
+    "briefTitle": "Study Evaluating the Persistence, Efficacy and Tolerability of Methotrexate in Inflammatory Bowel Disease Patients",
+    "officialTitle": "Multicenter Study Evaluating the Persistence, Efficacy and Tolerability of Methotrexate in Inflammatory Bowel Disease Patients",
+    "briefSummary": "Methotrexate is one of the immunosuppressants used in chronic inflammatory bowel disease (IBD). It is indicated as monotherapy for induction and maintenance treatment of Crohn's disease (CD), or in combination with anti-tumor necrosis factor (TNF) agents for prevention of immunization.\nThe main objective is to assess the persistence rate of methotrexate treatment in patients followed for chronic inflammatory bowel disease (IBD).",
+    "acronym": "MICI-METHO",
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-07-21",
+    "primaryCompletionDate": "2024-01-12",
+    "completionDate": "2024-01-12",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1282,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Central Hospital, Nancy, France",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Central Hospital, Nancy, France",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_1wTBRGBDaR2HFpuzV2irmkaSrRS",
+      "name": "Centre Hospitalier R\u00e9gional et Universitaire de Nancy",
+      "rorId": "016ncsr12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": "2023PI032",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Persistence rate of methotrexate treatment in chronic inflammatory bowel disease patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Assess the effectiveness of induction therapy with methotrexate for Crohn's patient",
+     "Assess the effectiveness of induction therapy with methotrexate for Ulcerative colitis patient",
+     "Assess the safety of methotrexate therapy",
+     "Describe the reasons for discontinuation of methotrexate therapy"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_4463p033xW9lneMNIozGwrtpoqf",
+    "nctId": "NCT00035074",
+    "registryId": "NCT00035074",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00035074",
+    "url": "https://clinicaltrials.gov/study/NCT00035074",
+    "briefTitle": "A Pharmacokinetic Study to Determine the Oral Bioavailability of Methotrexate in Patients With Inflammatory Bowel Disease",
+    "officialTitle": "A Pharmacokinetic Study to Determine the Oral Bioavailability of Methotrexate in Patients With Inflammatory Bowel Disease",
+    "briefSummary": "Patients with inflammatory bowel disease (IBD) who require methotrexate (MTX)for treatment currently receive this drug by injection. MTX is also available as a pill that can be given by mouth but it is not known how well the drug enters the body in patients with Crohn's disease or ulcerative colitis. This study is being done to compare how much MTX enters the body when the drug is taken by mouth compared to when it is given by injection. If the drug is well absorbed, it may allow patients to receive the drug by mouth.",
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "National Center for Research Resources (NCRR)",
+    "sponsorType": "NIH",
+    "collaborators": [
+     "Crohn's and Colitis Foundation"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "National Center for Research Resources (NCRR)",
+     "type": "NIH",
+     "organization": {
+      "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+      "name": "National Institutes of Health",
+      "rorId": "01cwqze88",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Crohn's and Colitis Foundation",
+      "organization": {
+       "amassId": "AMOC_D96y4E0gd3BJJcxJlb3FCtXNPq9",
+       "name": "Crohn's and Colitis Foundation",
+       "rorId": "05f2xbq60",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Methotrexate"
+    ],
+    "interventionMeshTerms": [
+     "Methotrexate"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "NCRR-M01RR00240-1757",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 0,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "CROSSOVER",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_GWt0rqzAn34X8z9hgDvoauZbMLq",
+    "nctId": "NCT03204136",
+    "registryId": "NCT03204136",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03204136",
+    "url": "https://clinicaltrials.gov/study/NCT03204136",
+    "briefTitle": "Tacrolimus Versus Methotrexate as Rescue Therapy for Refractory Inflammatory Bowel Disease",
+    "officialTitle": "Tacrolimus Versus Methotrexate as Rescue Therapy for Refractory Inflammatory Bowel Disease: an Open-label, Retrospective Study",
+    "briefSummary": "Mesalazine, steroid, immunosuppressants and biologic agents are main medical treatments in treating inflammatory bowel diseases. Yet some patients develop severe side effects or initial invalid to conventional therapies. Some studies have already showed that tarcolimus and methotrexate are both effective in inducing and maintaining disease remission. Here we conduct a retrospective study to compare the efficancy of tarcolimus and methotrexate in treating refractory inflammatory bowel diseases as rescue therapy.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "NOT_YET_RECRUITING",
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-07-01",
+    "primaryCompletionDate": "2019-04-01",
+    "completionDate": "2019-12-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Key Laboratory of Gastroenterology and Hepatology, Ministry of Health, China",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Key Laboratory of Gastroenterology and Hepatology, Ministry of Health, China",
+     "type": "OTHER_GOV",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "shrjibdc20170401",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "disease activity assessment after one year treatment"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The number of participants require surgical intervention during treatment and the number of participants with treatment-related adverse events."
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "methotrexate",
+      "description": "refractory inflammatory bowel disease patents who used methotrexate to induce and maintain remission"
+     },
+     {
+      "type": null,
+      "title": "tarcolimus",
+      "description": "refractory inflammatory bowel disease patents who used tarcolimus to induce and maintain remission"
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_SDLrJ0htvQaVG7MgTy5w55fJPWu",
+    "nctId": null,
+    "registryId": "ACTRN12626000771358",
+    "sourceRegistry": "anzctr",
+    "sourceUrl": "https://anzctr.org.au/ACTRN12626000771358.aspx",
+    "url": "https://anzctr.org.au/ACTRN12626000771358.aspx",
+    "briefTitle": "Positive framing on perceptions of biologic treatment for inflammatory bowel disease: An intervention study",
+    "officialTitle": "Evaluating a Positive Signal Mindset Intervention for perception of biologic treatment for inflammatory bowel disease in newly prescribed or switching patients: A Randomised Controlled Trial in New Zealand",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-08-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 48,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Dr Kate MacKrill, The University of Auckland",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Dr Kate MacKrill, The University of Auckland",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_3Nq52avtKYyEyP0jb8xutfeSe9k",
+      "name": "University of Auckland",
+      "rorId": "03b94tp07",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease",
+     "Oral and Gastrointestinal - Inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "The intervention is based on that developed by Yielder et al. (2025), which was validated in a sample of Rheumatoid Arthritis patients prescribed methotrexate. The intervention has been adapted for Inflammatory Bowel Disease (IBD) patients prescribed any of the funded biologics. The intervention consists of a 5-minute video comprised of 'talking heads', voiceover and information text on screen. The video starts by providing standard information about biologic treatment. The video then explains the potential symptoms and experiences that may occur as result of taking biologic treatments and patient mindsets towards the medication are addressed by framing potential symptoms as positive signals that the treatment is working inside the body. The video informs patients of the importance of ongoing monitoring of health while taking their treatment and will distinguish between non-severe symptoms that may cause discomfort but are medically safe, and severe side effects that are picked up and monitored through regular blood tests. The intervention has been reviewed for medical accuracy by an IBD Nurse Practitioner at Middlemore Hospital. The intervention will be delivered by tablet by a student researcher at the patient's routine biologic education clinic appointment or at their infusion appointment. Patients will also receive a pamphlet explaining the key points of the video. They will also receive a booster phone call from the student researcher two weeks later to remind them of the topics covered in the video. The video and pamphlet were designed specifically for this study."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NZ"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Nil"
+    ],
+    "primaryOutcomeMeasures": [
+     "Side effect burden[The Side Effect Attribution Scale (MacKrill et al., 2021) Immediately post-intervention, one-month follow-up]",
+     "Treatment mindsets[Meta-Mindset Measure (Santoro et al., 2020) Baseline, post-intervention, one-month follow-up]",
+     "Anticipated adherence[The Anticipated Adherence Index (Wright et al., 2023) Baseline, post-intervention, one-month follow-up]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Illness perceptions[Brief Illness Perceptions Questionnaire (Broadbent et al., 2006) Baseline, post-intervention, one-month follow-up]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_MpP9vw5nOQeyDxob9nsFtuzg983",
+    "nctId": "NCT03860012",
+    "registryId": "NCT03860012",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03860012",
+    "url": "https://clinicaltrials.gov/study/NCT03860012",
+    "briefTitle": "Folic Acid in Pediatric Inflammatory Bowel Disease",
+    "officialTitle": "Evaluating the Efficacy of Weekly Folic Acid in Pediatric Inflammatory Bowel Disease Patients on Methotrexate",
+    "briefSummary": "Inflammatory bowel disease often requires immunomodulators, such as methotrexate, to maintain disease remission. This medication is administered as one dose weekly. Methotrexate can cause folic acid deficiency, so the current recommendation is to give daily folic acid supplementation while on methotrexate. Standard of care is to administer folic acid supplements daily. Patient compliance with daily folic acid is often suboptimal. The rationale is that weekly folic acid supplementation is as efficacious as daily dosing, and less frequent dosing likely will help improve patient compliance. The optimal dosing schedule of folate supplementation in relation to methotrexate is not known and there are not many research studies that have studied changing dosing of folate supplementation. One particular research study examined the effect of different dosing of folic acid supplements in patients with rheumatoid arthritis taking methotrexate. The study showed that folic acid at two different doses per week (5 mg low dose vs 27.5 mg high dose) did not effect the efficacy of methotrexate therapy, and patients who were on either folic acid supplementation had lower toxicity scores compared to patients not on folic acid supplementation. This study shows that folic acid dosed once per week can be useful in preventing methotrexate toxicity for rheumatoid arthritis patients. There were no studies that could be found that have studied this correlation for pediatric inflammatory bowel disease. Based on this current study, once weekly dosing of folic acid in IBD patients on methotrexate has the potential to be as efficacious as daily dosing.",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-09-11",
+    "primaryCompletionDate": "2019-12-31",
+    "completionDate": "2020-05-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Le Bonheur Children's Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Le Bonheur Children's Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Cq4eLy2d8XMnC6Z55hw5hI8NuMe",
+      "name": "Le Bonheur Children's Hospital",
+      "rorId": "056wg8a82",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Heartburn",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Folic Acid"
+    ],
+    "interventionMeshTerms": [
+     "Folic Acid"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "acid",
+     "folic",
+     "methotrexate"
+    ],
+    "orgStudyId": "Folic acid in Peds IBD",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Evaluation of Folate level",
+     "Evaluation of Folate level"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 2,
+    "maxAgeYears": 21,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Folic Acid 800 mcg once weekly",
+      "description": "Patients on daily folic acid with a normal baseline folate level will be switched to once weekly dosing."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_ZXO8Y4CqdFuBRbg14UMZnfM3ACy",
+    "nctId": null,
+    "registryId": "NL-OMON55661",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/55661",
+    "url": "https://onderzoekmetmensen.nl/en/trial/55661",
+    "briefTitle": "Risk-stratified randomized controlled trial in paediatric Crohn*s Disease: Methotrexate versus azathioprine or adalimumab for maintaining remission in patients at low or at high risk for aggressive disease course, respectively * a treatment strategy",
+    "officialTitle": "Risk-stratified randomized controlled trial in paediatric Crohn*s Disease: Methotrexate versus azathioprine or adalimumab for maintaining remission in patients at low or at high risk for aggressive disease course, respectively * a treatment strategy - REDUCE-RISK in CD-PIBD-TRIAL",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-04-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 5,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "PIBD-NET",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "PIBD-NET",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease",
+     "Inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "After initial diagnosis of moderate to severe Crohn's disease and an open induction therapy (exclusive enteral nutrion (orally or by NGT) and/or steroid therapy) patients are included in this treatment strategy-RCT by week 3 +/-1 and allocated to the high or low risk group for progressive and aggressive disease course. In the low risk group: patients are 1:1 randomized to methotrexate versus azathioprine/6mercaptopurine as maintenance therapy until month 12 In the high risk group: patients are 1:1 randomized to methotrexate versus adalimumab as maintenance therapy until month 12"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2016-000522-18-NL",
+     "NL59161.078.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "Rate of sustained steroid/EEN-free remission at month 12, where sustained remission is defined as wPCDAI *12.5 and CRP *1,5, fold the normal upper limit without a relapse since week 12."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Comparison between the two treatment arms per risk group (high risk vs low risk for aggressive disease evolution) (and inter-risk group analysis for MTX-treated patients) plus analysis of adalimumab-treated patients from inclusion (TOP-down) versus patients switched to adalimumab due to failure of immunomodulator therapy (STEP-up)."
+    ],
+    "minAgeYears": 2,
+    "maxAgeYears": 17,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_TZgd8qi7L8kzbmv2t9hevmL52Qe",
+    "nctId": "NCT02461784",
+    "registryId": "NCT02461784",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02461784",
+    "url": "https://clinicaltrials.gov/study/NCT02461784",
+    "briefTitle": "The Effect of Methotrexate on Sperm Quality in Men With Inflammatory Bowel Disease",
+    "officialTitle": "The Effect of Methotrexate on Sperm Quality in Men With Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD) is a chronic inflammatory disorder of the gastrointestinal tract which includes Crohn's disease (CD) and ulcerative colitis (UC) which peak in incidence (rate or frequency) during the reproductive years. An increasing number of young people will face challenging decisions regarding medical management of this chronic disease during a period of time when they are still completing schooling, establishing their career, and/or are building a family.\nTreatment options for IBD consist of immunosuppressive therapy, such as immunomodulators (azathioprine and methotrexate). Methotrexate (MTX) is a folic acid antagonist (a substance that interferes with or inhibits the action of another). It is thought that MTX works by decreasing the inflammation in the gastrointestinal tract. MTX has been studied for many years and in used as treatment in not only IBD, but also in conditions such as rheumatoid arthritis and lupus. However, due to concerns about the safety of MTX, particularly in regards to fertility and pregnancy has limited its current use.\nParticipants are invited to take part in this research project to determine whether the treatment of IBD patients with MTX is associated with an increased risk for infertility. Investigators will recruit 75 male IBD patients under MTX treatment for their IBD as well as 75 healthy male controls for a total of 150 patients at the University of Wisconsin Hospital \\& Clinics.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2016-01-21",
+    "primaryCompletionDate": "2020-03-10",
+    "completionDate": "2020-03-10",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Wisconsin, Madison",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Wisconsin, Madison",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_HVaDyIzk25fRwajvDbYu4gC3rvw",
+      "name": "University of Wisconsin\u2013Madison",
+      "rorId": "01y2jtd41",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease (IBD)"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "Semen & Data Collection"
+    ],
+    "interventionMeshTerms": [
+     "Data Collection",
+     "Seeds"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "2015-0487",
+    "secondaryIds": [
+     "A534250",
+     "MTX/Sperm in IBD",
+     "Protocol Version 8/24/2015",
+     "SMPH\\MEDICINE\\GASTROENT"
+    ],
+    "primaryOutcomeMeasures": [
+     "Compare semen characteristics between male IBD patients on Methotrexate and non-methotrexate exposed males."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 40,
+    "sex": "MALE",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": "slow enrollment per COVID-19 pandemic and staffing resources",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Case",
+      "description": "Male subjects with IBD diagnosis currently taking methotrexate (MTX) as treatment for their disease."
+     },
+     {
+      "type": null,
+      "title": "Control",
+      "description": "Male subjects with IBD diagnosis not exposed to methotrexate (MTX) as treatment for their disease."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_LSWypSfILYNEYGIE46AD4SgQOhJ",
+    "nctId": "NCT04205734",
+    "registryId": "NCT04205734",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04205734",
+    "url": "https://clinicaltrials.gov/study/NCT04205734",
+    "briefTitle": "Methotrexate Polyglutamate Measurements in Patients With Inflammatory Bowel Disease",
+    "officialTitle": "Methotrexate Polyglutamate Measurements in Patients With Inflammatory Bowel Disease",
+    "briefSummary": "There are currently no serum levels to help guide appropriate methotrexate therapy. Data from this study will assess the correlation between dosing and whole blood methotrexate(MTX) polyglutamate measurements in children and adolescents with IBD.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "SUSPENDED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2021-01-30",
+    "primaryCompletionDate": "2024-12-31",
+    "completionDate": "2024-12-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Boston Children's Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Boston Children's Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Xxil944zBkezetsnQPRfJIzbVYQ",
+      "name": "Boston Children's Hospital",
+      "rorId": "00dvg7y05",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "IBD"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DIAGNOSTIC_TEST"
+    ],
+    "interventionNames": [
+     "MTX Assessment"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "IRB-P00028947",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Methotrexate Polyglutamate Level"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The correlation between Methotrexate Polyglutamate Levels and Clinical History",
+     "The correlation between Methotrexate Polyglutamate Levels and Lab Parameters"
+    ],
+    "minAgeYears": 1,
+    "maxAgeYears": 21,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": "COVID Restrictions",
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_GjgT5Tql2zpWdAJZmVoO0BejvYV",
+    "nctId": "NCT04304950",
+    "registryId": "NCT04304950",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04304950",
+    "url": "https://clinicaltrials.gov/study/NCT04304950",
+    "briefTitle": "Chronotherapy in Inflammatory Bowel Disease",
+    "officialTitle": "Chronotherapy in Inflammatory Bowel Disease",
+    "briefSummary": "This study aims to determine if there is any difference in the efficacy of Inflammatory Bowel Disease (IBD) medication and disease outcomes when taken in the morning or in the evening. The IBD medications being observed are azathioprine and 6-mercaptopurine. The study team believes that there may be a benefit to taking the medication at a certain time of day. To test this theory the study asks participants who are already taking either azathioprine or 6-mercaptopurine for IBD to take the medication consistently at either the morning or in the evening based on when they currently take their medication. Participation is up to 10 weeks +/- 3 days. There will be 2 study visits where the participant will be asked to fill in questionnaires related to their IBD symptoms, their sleep habits, sleep quality, and general health information followed by a blood draw.",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-04-25",
+    "primaryCompletionDate": "2021-12-31",
+    "completionDate": "2023-04-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 28,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rush University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rush University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_VpC54p9MLolcoTZhhGWYAle3KoD",
+      "name": "Rush University Medical Center",
+      "rorId": "01j7c0b24",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Morning Group",
+     "Evening Group"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "16040505",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "6-Methylmercaptopurine Levels in Blood",
+     "Harvey Bradshaw Activity Index",
+     "Short Inflammatory Bowel Disease Questionnaire",
+     "Thioguanine Levels in Blood (Morning Versus Evening Dosing)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Munich Chronotype Questionnaire ( MCTQ)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2023-06-27",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Morning",
+      "description": "Participants with Ulcerative Colitis or Crohn's Disease taking 6-Mercatopurine or Azathioprine orally once a day in the evening were assigned to the morning group. Instead of taking their medication at their usual PM time, they were instructed to take their medications in the morning for the duration of the study-10 weeks. The dosage amount is per clinical care and not defined by the study protocol."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Evening",
+      "description": "Participants with Ulcerative Colitis or Crohn's Disease taking 6-Mercatopurine or Azathioprine orally once a day in the morning were assigned to the evening group. Instead of taking their medication at their usual AM time, they were instructed to take their medications in the evening for the duration of the study-10 weeks. The dosage amount is per clinical care and not defined by the study protocol."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

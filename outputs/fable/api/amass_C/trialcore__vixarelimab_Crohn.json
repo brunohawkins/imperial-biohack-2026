@@ -1,0 +1,1043 @@
+{
+ "core": "trialcore",
+ "query": "vixarelimab Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_EE4AjyICktK3RbYs0HuhWMTFmNA",
+    "nctId": null,
+    "registryId": "CTIS2023-506655-19-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-506655-19-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-506655-19-00",
+    "briefTitle": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Vixarelimab in Participants with Moderate to Severe Ulcerative Colitis",
+    "officialTitle": "A Phase II, Multicenter Induction Study with an Active Treatment Extension to Evaluate the Efficacy, Safety, and Pharmacokinetics of Vixarelimab in Patients with Moderate to Severe Ulcerative Colitis - GA44839",
+    "briefSummary": "Main Objective: To evaluate the efficacy of vixarelimab compared to placebo in the induction of clinical remission at Week 12\n\nSecondary Objective: To evaluate the efficacy of vixarelimab compared with placebo in the induction of clinical response, endoscopic improvement, and endoscopic remission, To evaluate the safety of vixarelimab compared with placebo, To characterize the pharmacokinetics of vixarelimab, To evaluate the immune response to vixarelimab",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-05-28",
+    "primaryCompletionDate": null,
+    "completionDate": "2025-06-17",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 260,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genentech Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genentech Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Mx5VQUe536RNexH3ZU2UCaY6OWc",
+      "name": "Genentech",
+      "rorId": "04gndp242",
+      "root": {
+       "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+       "name": "F. Hoffmann-La Roche AG"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis (UC)",
+     "Ulcerative colitis",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Vixarelimab",
+     "Vixarelimab Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "GB",
+     "TW",
+     "MX",
+     "AR",
+     "BR",
+     "KR",
+     "US",
+     "IL",
+     "RS",
+     "CA",
+     "CN",
+     "DE",
+     "IT",
+     "BE",
+     "GR",
+     "PL",
+     "CZ",
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): 1. Clinical remission at Week 12, with clinical remission defined as modified Mayo Score (mMS) of = 2, including stool frequency subscore = 1, rectal bleeding subscore = 0, endoscopy subscore = 1"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):1. Clinical response at Week 12, with clinical response defined as decrease from baseline in the mMS of = 2 and = 30% reduction from baseline, with either a decrease in rectal bleeding subscore of = 1 or absolute rectal bleeding subscore of = 1",
+     "Secondary end point(s):2. Endoscopic improvement at Week 12, with endoscopic improvement defined as a Mayo endoscopy subscore of = 1 (score of 1 modified to exclude friability)",
+     "Secondary end point(s):3. Endoscopic remission at Week 12, with endoscopic remission defined as a Mayo endoscopy subscore of 0",
+     "Secondary end point(s):4. Incidence and severity of adverse events, with severity determined according to the DAIDS toxicity grading scale",
+     "Secondary end point(s):5. Serum concentration of vixarelimab at specified timepoints",
+     "Secondary end point(s):6. Prevalence of anti-drug antibodies (ADAs) at baseline and incidence of ADAs during the study"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_EyVvu6LTYk9Aj80g540r8IVMHIo",
+    "nctId": "NCT06137183",
+    "registryId": "NCT06137183",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06137183",
+    "url": "https://clinicaltrials.gov/study/NCT06137183",
+    "briefTitle": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Vixarelimab in Participants With Moderate to Severe Ulcerative Colitis (UC)",
+    "officialTitle": "A Phase II, Multicenter Induction Study With an Active Treatment Extension to Evaluate the Efficacy, Safety, and Pharmacokinetics of Vixarelimab in Patients With Moderate to Severe Ulcerative Colitis",
+    "briefSummary": "The purpose of this study is to evaluate the efficacy, safety, and pharmacokinetics (PK) of vixarelimab compared with placebo in participants with moderate to severe UC who have demonstrated inadequate response to, loss of response to, or intolerance to prior conventional or advanced therapy.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-05-01",
+    "primaryCompletionDate": "2025-06-16",
+    "completionDate": "2025-06-16",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 79,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genentech, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genentech, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Mx5VQUe536RNexH3ZU2UCaY6OWc",
+      "name": "Genentech",
+      "rorId": "04gndp242",
+      "root": {
+       "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+       "name": "F. Hoffmann-La Roche AG"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis",
+     "Colitis, Ulcerative",
+     "Gastrointestinal Diseases",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "Vixarelimab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PL",
+     "GR",
+     "US",
+     "RS",
+     "IT",
+     "BR",
+     "CZ",
+     "KR",
+     "CN",
+     "MX",
+     "FR",
+     "TW"
+    ],
+    "keywords": [
+     "Colitis",
+     "Gastrointestinal Disease",
+     "Inflammatory Bowel Disease",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "GA44839",
+    "secondaryIds": [
+     "2023-506655-19-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Clinical Remission at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Induction: Number of Participants With Anti-drug Antibodies (ADAs)",
+     "Number of Participants With Adverse Events (AEs)",
+     "Percentage of Participants With Clinical Response at Week 12",
+     "Percentage of Participants With Endoscopic Improvement at Week 12",
+     "Percentage of Participants With Endoscopic Remission at Week 12",
+     "Serum Concentration of Vixarelimab at Specified Timepoints"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2026-02-24",
+    "whyStopped": "Based on a futility analysis, which suggested that the Moonglow study was unlikely to meet its primary endpoint.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants will receive placebo SC during the induction period and vixarelimab SC during the optional ATE period."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Vixarelimab Dose Regimen 2",
+      "description": "Participants will receive vixarelimab SC during the induction period and the optional ATE period."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Vixarelimab Dose Regimen 1",
+      "description": "Participants will receive vixarelimab subcutaneously (SC) during the induction period and the optional ATE period."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Bsx8maC2TxlFD62TWRSK6kJjwFv",
+    "nctId": "NCT06693908",
+    "registryId": "NCT06693908",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06693908",
+    "url": "https://clinicaltrials.gov/study/NCT06693908",
+    "briefTitle": "A Study to Evaluate the Activity, and Safety of Vixarelimab in Participants With Moderate to Severe Active Ulcerative Colitis",
+    "officialTitle": "A Phase Ic Open-label Study to Evaluate the Pharmacodynamic Effects, Pharmacokinetics, and Safety of Vixarelimab in Patients With Moderate to Severe Active Ulcerative Colitis",
+    "briefSummary": "This study aims to evaluate the pharmacodynamic (PD) effects of vixarelimab in the gut of participants with active moderate to severe ulcerative colitis (UC).",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-03-31",
+    "primaryCompletionDate": "2026-07-13",
+    "completionDate": "2026-08-18",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genentech, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genentech, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Mx5VQUe536RNexH3ZU2UCaY6OWc",
+      "name": "Genentech",
+      "rorId": "04gndp242",
+      "root": {
+       "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+       "name": "F. Hoffmann-La Roche AG"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderate to Severe Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Vixarelimab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "GA45735",
+    "secondaryIds": [
+     "2024-516287-29-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Change From Baseline in Fibroblast Products From Colonic Tissue"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Participants With Adverse Events (AEs), With Severity Determined According to Division of AIDS (DAIDS) Toxicity Grading Scale",
+     "Number of Participants with Anti-drug Antibodies (ADA) to Vixarelimab",
+     "Serum Concentration of Vixarelimab"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Vixarelimab",
+      "description": "Participants will receive subcutaneous (SC) injections of vixarelimab during the treatment period."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_7Xncg5yHp0bXLRCdznpEH9QRE8M",
+    "nctId": null,
+    "registryId": "EUCTR2004-005016-93-SE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2004-005016-93",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2004-005016-93",
+    "briefTitle": "Oral immunoglobulin - a novel treatment of children with Crohn\u00b4s disease - Oral immunoglobulin",
+    "officialTitle": "Oral immunoglobulin - a novel treatment of children with Crohn\u00b4s disease - Oral immunoglobulin",
+    "briefSummary": "Main Objective: To estimate the efficacy of oral immunoglobulin treatment of children with active Crohn\u00b4s disease.\n\nSecondary Objective: To assess the tolerability of oral immunoglobulin treatment of children with active Crohn\u00b4s disease.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2005-04-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 15,
+    "enrollmentType": null,
+    "sponsorName": "Vrinnevi Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Vrinnevi Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Zt4APBRp4XuRjVDUjifKCiSt1Fi",
+      "name": "Vrinnevisjukhuset i Norrk\u00f6ping",
+      "rorId": "03q82br40",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Children with the chronic inflammatory bowel Crohn\u00b4s disease in an active phase"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Polyglobin 10%"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The efficacy of oral immunoglobulin as treatment of children with active Crohn\u00b4s disease."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_6xUvAAESGL7Aboq8nzLT1oAblj1",
+    "nctId": "NCT03816891",
+    "registryId": "NCT03816891",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03816891",
+    "url": "https://clinicaltrials.gov/study/NCT03816891",
+    "briefTitle": "Study to Assess the Efficacy, Safety, and Tolerability of Vixarelimab in Reducing Pruritus in Prurigo Nodularis",
+    "officialTitle": "A Phase 2a/b, Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Efficacy, Safety, Tolerability and Pharmacokinetics of KPL-716 in Reducing Pruritus in Subjects With Prurigo Nodularis",
+    "briefSummary": "Study of the efficacy, safety, tolerability, pharmacokinetics (PK), and immunogenicity of Vixarelimab (KPL-716) in subjects with prurigo nodularis (PN).",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-03-11",
+    "primaryCompletionDate": "2022-12-28",
+    "completionDate": "2023-08-24",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 240,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genentech, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Kiniksa Pharmaceuticals, Ltd."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Genentech, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Mx5VQUe536RNexH3ZU2UCaY6OWc",
+      "name": "Genentech",
+      "rorId": "04gndp242",
+      "root": {
+       "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+       "name": "F. Hoffmann-La Roche AG"
+      }
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Kiniksa Pharmaceuticals, Ltd.",
+      "organization": {
+       "amassId": "AMOC_7vwsPQw04OzIjL8z7bS9KEzzepM",
+       "name": "Kiniksa Pharmaceuticals (United States)",
+       "rorId": "01352rw33",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Prurigo Nodularis",
+     "Pruritis"
+    ],
+    "conditionMeshTerms": [
+     "Pruritus"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "Vixarelimab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE",
+     "CA",
+     "US",
+     "FR",
+     "IT",
+     "BE",
+     "GB",
+     "AT",
+     "KR",
+     "AU",
+     "PL",
+     "TW",
+     "CZ"
+    ],
+    "keywords": [],
+    "orgStudyId": "KPL-716-C201",
+    "secondaryIds": [
+     "GS45044"
+    ],
+    "primaryOutcomeMeasures": [
+     "Phase 2a & 2b: Percent Change From Baseline in Weekly Average Worst Itch-Numeric Rating Scale (WI-NRS) Score"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Phase 2a: Change From Baseline in 5-D Pruritus Total Score Over Time",
+     "Phase 2a: Change From Baseline in PN-NAT Over Time: Estimate of Hardness of Nodules Over the Whole Body",
+     "Phase 2a: Change From Baseline in PN-NAT Over Time: Extent of Excoriations Over the Whole Body",
+     "Phase 2a: Change From Baseline in Prurigo Nodularis Nodule Assessment Tool (PN-NAT) Over Time: Number of Nodules Over the Whole Body Score",
+     "Phase 2a: Change From Baseline in Pruritis Visual Analog Scale (VAS) Over Time",
+     "Phase 2a: Change From Baseline in QoL Measure Itchy Quality of Life (ItchyQoL) Over Time",
+     "Phase 2a: Change From Baseline in Quality of Life (QoL) Measure Dermatology QoL Index (DLQI) Over Time",
+     "Phase 2a: Change From Baseline in Sleep Loss VAS Over Time",
+     "Phase 2a: Change From Baseline in Weekly Average of Difficulty Falling Asleep NRS Over Time",
+     "Phase 2a: Change From Baseline in Weekly Average of Sleep Quality NRS Over Time",
+     "Phase 2a: Change From Baseline in Weekly Average of WI-NRS Over Time",
+     "Phase 2a: Percent Change From Baseline in 5-D Pruritus Total Score Over Time",
+     "Phase 2a: Percent Change From Baseline in Pruritis Visual Analog Scale (VAS) Over Time",
+     "Phase 2a: Percent Change From Baseline in Pruritus Visual Analog Scale (VAS) at Week 8",
+     "Phase 2a: Percent Change From Baseline in QoL Measure DLQI Over Time",
+     "Phase 2a: Percent Change From Baseline in QoL Measure Itchy QoL Over Time",
+     "Phase 2a: Percent Change From Baseline in Sleep Loss VAS Over Time",
+     "Phase 2a: Percent Change From Baseline in Weekly Average of Difficulty Falling Asleep NRS Over Time",
+     "Phase 2a: Percent Change From Baseline in Weekly Average of Sleep Quality NRS Over Time",
+     "Phase 2a: Percent Change From Baseline in Weekly Average of WI-NRS Over Time",
+     "Phase 2a: Percentage of Participants Achieving at Least a 4-point Reduction From Baseline in Weekly Average WI-NRS Over Time",
+     "Phase 2a: Percentage of Participants Achieving at Least a 4-point Reduction From Baseline in Weekly Average WI-NRS at Week 8",
+     "Phase 2a: Percentage of Participants With Improvement in Prurigo Nodularis Investigator Global Assessment (PN-IGA) by 2 Categories Over Time",
+     "Phase 2b: Change From Baseline in ItchyQoL Over Time",
+     "Phase 2b: Change From Baseline in Weekly Average of Sleep Loss VAS Over Time",
+     "Phase 2b: Change From Baseline in Weekly Average of WI-NRS Over Time",
+     "Phase 2b: Percent Change From Baseline in ItchyQoL Over Time",
+     "Phase 2b: Percent Change From Baseline in Weekly Average of Sleep Loss VAS Over Time",
+     "Phase 2b: Percent Change From Baseline in Weekly Average of WI-NRS Over Time",
+     "Phase 2b: Percentage of Participants Achieving 0 (Clear) or 1 (Almost Clear) in Investigator's Global Assessment for Prurigo Nodularis-Stage (IGA-CNPG-S) Over Time",
+     "Phase 2b: Percentage of Participants Achieving 0 or 1 in PN-IGA Over Time",
+     "Phase 2b: Percentage of Participants Achieving a Score of 0 or 1 in PN-IGA at Week 16",
+     "Phase 2b: Percentage of Participants Achieving at Least a 4-Point Reduction From Baseline in Weekly Average WI-NRS Over Time",
+     "Phase 2b: Percentage of Participants Achieving at Least a 4-point Reduction From Baseline in Weekly Average WI-NRS at Week 16",
+     "Phase 2b: Percentage of Participants Achieving at Least a 6-Point Reduction From Baseline in Weekly Average WI-NRS Over Time",
+     "Phase 2b: Percentage of Participants Achieving at Least a 6-Point Reduction From Baseline in Weekly Average WI-NRS at Week 16",
+     "Phase 2b: Percentage of Participants With at Least 2-Point Improvement From Baseline in PN-IGA Over Time",
+     "Phase 2b: Percentage of Participants With at Least 2-point Improvement From Baseline in IGA-CNPG-S Over Time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2026-01-13",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Phase 2b - Placebo SC, Q4W (DBL)",
+      "description": "Placebo SC, every 4 weeks (Q4W) for 16 weeks during Double Blind Period"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Phase 2a - Placebo SC QW",
+      "description": "Placebo loading dose followed by placebo weekly for 8 weeks (Protocol Version 3) or 16 weeks (Protocol Version 2)"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Phase 2b - Vixarelimab 120 mg SC, Q4W (DBL)",
+      "description": "Vixarelimab 120 mg SC, every 4 weeks (Q4W) for 16 weeks during Double Blind Period"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Phase 2b - Vixarelimab 360 mg SC, Every 2 Weeks (Q2W; OLE)",
+      "description": "Vixarelimab 360 mg SC, every 2 weeks for 36 weeks during Open Label Extension"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Phase 2b - Vixarelimab 360 mg SC, Q4W (DBL)",
+      "description": "Vixarelimab 360 mg SC, every 4 weeks (Q4W) for 16 weeks during Double Blind Period"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Phase 2b - Vixarelimab 540 mg SC Every 4 Weeks (Q4W; DBL)",
+      "description": "Vixarelimab 540 mg SC, every 4 weeks (Q4W) for 16 weeks during Double Blind Period"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Phase 2a - Vixarelimab 360 mg SC Weekly (QW)",
+      "description": "Vixarelimab 720 mg loading dose followed by 360 mg weekly for 8 weeks (Protocol Version 3) or 16 weeks (Protocol Version 2)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_D9ud2GtEHbBd95DKtXLVeq90wgL",
+    "nctId": null,
+    "registryId": "ChiCTR2500106175",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=279774",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=279774",
+    "briefTitle": "A Multicenter, Single-arm Study to Evaluate the Efficacy and Safety of Anjianning\u00ae in Adult Patients with Moderately to Severely Active Crohn 's Disease in the Real-world",
+    "officialTitle": "A Multicenter, Single-arm Study to Evaluate the Efficacy and Safety of Anjianning\u00ae in Adult Patients with Moderately to Severely Active Crohn 's Disease in the Real-world",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-08-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "The Second Affiliated Hospital of AFMU",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The Second Affiliated Hospital of AFMU",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn 's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Adalimumab Solution for Injection"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Proportion of CD patients achieving clinical remission and clinical response",
+     "Proportion of subjects who discontinue corticosteroids and achieve clinical remission"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_O337Qblp6CJ06926wHVTLf6m9jW",
+    "nctId": null,
+    "registryId": "CTIS2022-502828-42-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2022-502828-42-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2022-502828-42-00",
+    "briefTitle": "A Study to Evaluate the Efficacy and Safety of Vixarelimab Compared with Placebo in Patients with Idiopathic Pulmonary Fibrosis and in Patients with Systemic Sclerosis-Associated Interstitial Lung Disease",
+    "officialTitle": "A Two-Cohort, Phase II, Multicenter, Randomized, Double-Blind, Parallel-Group, Placebo-Controlled Study Evaluating the Efficacy and Safety of Vixarelimab Compared with Placebo in Patients with Idiopathic Pulmonary Fibrosis and in Patients with Systemic Sclerosis-Associated Interstitial Lung Disease - GB44496",
+    "briefSummary": "Main Objective: To evaluate the efficacy of vixarelimab compared with placebo on lung function for each cohort\n\nSecondary Objective: To evaluate the efficacy of vixarelimab compared with placebo for each cohort, To evaluate symptoms and quality of life of patients treated with vixarelimab compared with placebo for each cohort, To evaluate the safety of vixarelimab compared with placebo for each cohort, To evaluate the safety of longer-term treatment with vixarelimab for each cohort, To characterize the pharmacokinetics of vixarelimab for each cohort, To evaluate the immune response to vixarelimab for each cohort",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-09-27",
+    "primaryCompletionDate": null,
+    "completionDate": "2026-01-12",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 330,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genentech Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genentech Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Mx5VQUe536RNexH3ZU2UCaY6OWc",
+      "name": "Genentech",
+      "rorId": "04gndp242",
+      "root": {
+       "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+       "name": "F. Hoffmann-La Roche AG"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Idiopathic Pulmonary Fibrosis, Systemic Sclerosis-Associated Interstitial Lung Disease",
+     "Systemic sclerosis pulmonary",
+     "Idiopathic pulmonary fibrosis",
+     "Respiratory Tract Diseases",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Vixarelimab",
+     "Vixarelimab Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "KR",
+     "MX",
+     "CA",
+     "AU",
+     "TW",
+     "CL",
+     "ZA",
+     "US",
+     "AR",
+     "BR",
+     "IL",
+     "NZ",
+     "ES",
+     "BE",
+     "PL",
+     "HU",
+     "GR",
+     "FR",
+     "DE",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): 1. Absolute change from baseline to Week 52 in FVC (mL)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):1. Absolute change from baseline to Week 52 in 6MWT distance (in meters)",
+     "Secondary end point(s):2. Absolute change from baseline to Week 52 in percentage of predicted FVC",
+     "Secondary end point(s):3. Change from baseline to Week 52 in DLCO [Hb]",
+     "Secondary end point(s):4. Time to disease progression, defined as time to first occurrence of =10% absolute decline in percentage of predicted FVC, =15% relative decline in 6MWT distance, lung transplantation, or death",
+     "Secondary end point(s):5. Time to first acute exacerbation of ILD, or suspected acute exacerbation of ILD, as determined by the CAC",
+     "Secondary end point(s):6. Change from baseline to Week 52 in quantitative lung fibrosis on HRCT scan of the thorax",
+     "Secondary end point(s):7. Survival, as measured by all-cause mortality",
+     "Secondary end point(s):8. Cohort 2: Change from baseline to Week 52 in skin sclerosis, as measured by the modified Rodnan skin score (mRSS)",
+     "Secondary end point(s):9. Change from baseline to Week 52 in health-related quality of life (HRQoL), as measured by the King\u2019s Brief Interstitial Lung Disease (K-BILD) Questionnaire total score",
+     "Secondary end point(s):10. Change from baseline to Week 52 in cough, as measured by the Living with Pulmonary Fibrosis (L-PF) Symptoms cough domain score",
+     "Secondary end point(s):11. Change from baseline to Week 52 in dyspnea, as measured by the L-PF Symptoms dyspnea domain score",
+     "Secondary end point(s):12. Cohort 2: Change from baseline to Week 52 in pruritus, as measured by the 5-D Itch Scale total score",
+     "Secondary end point(s):13. Incidence and severity of adverse events, with severity determined according to the Division of AIDS (DAIDS) toxicity grading scale",
+     "Secondary end point(s):14. Change from baseline in targeted vital signs",
+     "Secondary end point(s):15. Change from baseline in targeted clinical laboratory test results",
+     "Secondary end point(s):16. Serum concentration of vixarelimab at specified timepoints",
+     "Secondary end point(s):17. Prevalence of anti-drug antibodies (ADAs) at baseline and incidence of ADAs during the study"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HAe4B4NvuCubj5Gs0QA6z5fRGD",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000003666",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000004443",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000004443",
+    "briefTitle": "Open-labeled prospective randomized study between weekly and intensive(twice a week) treatment of GMA(granulocyte and monocyte absorption apheresis) for crohn disease",
+    "officialTitle": "Open-labeled prospective randomized study between weekly and intensive(twice a week) treatment of GMA(granulocyte and monocyte absorption apheresis) for crohn disease - Open-labeled prospective randomized study between weekly and intensive(twice a week) treatment of GMA(granulocyte and monocyte absorption apheresis) for crohn disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2014-03-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 200,
+    "enrollmentType": null,
+    "sponsorName": "Division of Gastroenterology and Hepatology,Drpartment of Internal Medicine,Keio University Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Keio Center for Clinical Research"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Division of Gastroenterology and Hepatology,Drpartment of Internal Medicine,Keio University Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_GpocZ8e5JzBPSeaUWOeh1w8ZDPD",
+      "name": "Keio University Hospital",
+      "rorId": "01k8ej563",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Keio Center for Clinical Research",
+      "organization": {
+       "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+       "name": "Keio University",
+       "rorId": "02kn6nx58",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Patiens in weekly GMA receive one treatment per week.The maximum number of treatments allowed is ten. Patiens in intensive GMA receive two treatment per week. The maximum number of treatments allowed is ten."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The primary measure of response was clinical remission at the end of the study (weekly GMA:11week,intensive GMA:6week).Clinical remission is defined as CDAI<150"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical remission at 6week Clinical response at 6week Clinical response is defined as 70points reduction in their CDAI Reduction in CDAI Reduction in CRP Induction time to remission Safety assessment"
+    ],
+    "minAgeYears": 12,
+    "maxAgeYears": 75,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_FQX7IT3D3jwo4sDg0sPeOKac69v",
+    "nctId": null,
+    "registryId": "EUCTR2010-020137-10-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020137-10",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020137-10",
+    "briefTitle": "An Open-Label, Multicenter, Efficacy and Safety Study to Evaluate Two Treatment Algorithms in Subjects with Moderate to Severe Crohn`s Disease. - CALM",
+    "officialTitle": "An Open-Label, Multicenter, Efficacy and Safety Study to Evaluate Two Treatment Algorithms in Subjects with Moderate to Severe Crohn`s Disease. - CALM",
+    "briefSummary": "Main Objective: To demonstrate that tight control of disease activity using stringent criteria based on CDAI, hs-CRP, fecal Calprotectin, and corticosteroid use improves the rate of mucosal healing at Week 56, as compared to management using less stringent criteria based on CDAI and corticosteroid use.\n\nSecondary Objective: To assess the pharmacokinetics (PK) of adalimumab following subcutaneous administration.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-11-07",
+    "primaryCompletionDate": null,
+    "completionDate": "2017-01-05",
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 240,
+    "enrollmentType": null,
+    "sponsorName": "Abbott GmBH & Co. KG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Abbott GmBH & Co. KG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Ljxfm4K2pWuXXC2CVqQCsXAdgdb",
+      "name": "Abbott (United States)",
+      "rorId": "0052svj16",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn`s disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "HUMIRA*SC 2SIR+F 40MG 0,8ML+2T",
+     "Adalimumab",
+     "Azathioprin-ratiopharm 25 mg",
+     "Azathioprine",
+     "Azathioprine - ratiopharm 50 mg",
+     "Decortin 5 mg",
+     "Prednisone",
+     "Decortin 20 mg"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "HU",
+     "CZ",
+     "BE",
+     "ES",
+     "LT",
+     "AT",
+     "NL",
+     "DE",
+     "GB",
+     "IT",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "M11-271",
+     "2010-020137-10-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary efficacy variable is the proportion of subjects with mucosal healing (CDEIS < 4) and no deep ulcerations on ileocolonoscopy (absence of all deep ulcerations in all segments explored in CDEIS) at Week 56."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

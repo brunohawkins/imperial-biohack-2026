@@ -1,0 +1,691 @@
+{
+ "core": "trialcore",
+ "query": "OSMR inhibitor Crohn's disease OR ulcerative colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_DUATJE9yFvx8BHXHKvVG6qmk9y8",
+    "nctId": "NCT07697456",
+    "registryId": "NCT07697456",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07697456",
+    "url": "https://clinicaltrials.gov/study/NCT07697456",
+    "briefTitle": "Study of Advanced Therapies for the Treatment of Adult Participants With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+    "officialTitle": "A Phase 2 Platform Basket Study Evaluating Advanced Therapies in Subjects With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+    "briefSummary": "Crohn's disease (CD) and Ulcerative colitis (UC) are 2 types of inflammatory bowel diseases which cause long-lasting, severe inflammation (redness, swelling) in the digestive tract. CD can affect any part of the digestive tract causing many different symptoms including belly pain, diarrhea, tiredness, and weight loss. UC affects the lining of the rectum and colon (large intestine) and can cause bleeding, belly pain, and diarrhea. This platform basket study will evaluate how safe and effective advanced therapies are in adults with moderately to severely active Crohn's Disease (CD) or Ulcerative Colitis (UC).\nThis study currently includes 2 substudies evaluating different treatments in participants with CD or UC. Substudy 1 will evaluate the combination of risankizumab and trosunilimab (ABBV-466) and Substudy 2 will evaluate the combination of risankizumab and ABBV-701 (ABBV-7066). When adult participants with moderately to severely active CD or UC join the study, they will undergo a 2-step randomization within CD and UC substudies, respectively. The first unblinded randomization will assign participants into a substudy, and the second blinded randomization will assign participants to a treatment arm within the assigned substudy. Approximately 100 adult participants will be enrolled per treatment arm across both substudies at approximately 400 sites worldwide.\nThere may be higher treatment burden for participants in this trial compared to their standard of care treatment without participating in this study. Participants will attend regular visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, stool tests, endoscopies, checking for side effects and completing questionnaires and a daily diary.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-07-31",
+    "primaryCompletionDate": "2031-10-31",
+    "completionDate": "2031-10-31",
+    "lastUpdateDate": "2026-10-29",
+    "createDate": null,
+    "hasResults": false,
+    "enrollment": 2000,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "AbbVie",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AbbVie",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+      "name": "AbbVie (United States)",
+      "rorId": "02g5p4n58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "ABBV-701",
+     "Risankizumab",
+     "Trosunilimab"
+    ],
+    "interventionMeshTerms": [
+     "risankizumab"
+    ],
+    "facilityCountries": [
+     "US",
+     "IL",
+     "TW",
+     "JP",
+     "CA"
+    ],
+    "keywords": [
+     "ABBV-466",
+     "ABBV-701",
+     "ABBV-7066",
+     "Crohn's disease",
+     "Risankizumab",
+     "Trosunilimab",
+     "Ulcerative colitis"
+    ],
+    "orgStudyId": "M26-266",
+    "secondaryIds": [
+     "2026-525959-86-00",
+     "2026-525960-16-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Crohn's Disease Specific: Percentage of Participants Achieving Endoscopic Remission",
+     "Number of Participants with Adverse Events (AEs)",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Endoscopic Remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Crohn's Disease Specific: Percentage of Participants Achieving CDAI Clinical Remission",
+     "Crohn's Disease Specific: Percentage of Participants Achieving CDAI Clinical Remission",
+     "Crohn's Disease Specific: Percentage of Participants With Clinical Remission Per Stool Frequency/Abdominal Pain Score (SF/APS)",
+     "Crohn's Disease Specific: Percentage of Participants With Clinical Remission Per Stool Frequency/Abdominal Pain Score (SF/APS)",
+     "Crohn's Disease Specific: Percentage of Participants who Achieve Endoscopic Remission",
+     "Crohn's Disease Specific: Percentage of Participants who Achieve Endoscopic Response",
+     "Crohn's Disease Specific: Percentage of Participants who Achieve Endoscopic Response",
+     "Ulcerative Colitis Specific: Percentage of Participants Achieving Endoscopic Improvement",
+     "Ulcerative Colitis Specific: Percentage of Participants Achieving Endoscopic Improvement",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Clinical Response Per mMS",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Clinical Response Per mMS",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Endoscopic Remission",
+     "Ulcerative Colitis Specific: Percentage of Participants with Clinical Remission per mMS",
+     "Ulcerative Colitis Specific: Percentage of Participants with Clinical Remission per modified Mayo Score (mMS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 2 ABBV-701 monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive ABBV-701 Dose B as induction treatment and Dose D maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 3 ABBV-701 monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive ABBV-701 Dose F as induction treatment and Dose H maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 1 Risankizumab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Risankizumab Dose B as induction treatment followed by Risankizumab Dose D as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 1 Risankizumab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Risankizumab Dose B as induction treatment followed by Risankizumab Dose D as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 2 Trosunilimab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Trosunilimab Dose B as induction treatment followed by Trosunilimab Dose D as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 3 Trosunilimab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Trosunilimab Dose F as induction treatment followed by Trosunilimab Dose H as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 4 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Crohn's Disease (CD) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose B followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose D"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 5 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Crohn's Disease (CD) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose F followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose H"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 6 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Crohn's Disease (CD) participants will receive induction treatment of ABBV-7066 (Risankizumab/ ABBV-701) combination Dose K followed by maintenance treatment of ABBV-7066 (Risankizumab/ ABBV-701) combination Dose L"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 4 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Crohn's Disease (CD) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose B followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose D."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 5 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Crohn's Disease (CD) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose F followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose H."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 2 ABBV-701 monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive ABBV-701 Dose A as induction treatment and Dose C maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 3 ABBV-701 monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive ABBV-701 Dose E as induction treatment and Dose G maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 1 Risankizumab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Risankizumab Dose A as induction treatment followed by Risankizumab Dose C as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 1 Risankizumab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Risankizumab Dose A as induction treatment followed by Risankizumab Dose C as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 2 Trosunilimab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Trosunilimab Dose A as induction treatment followed by Trosunilimab Dose C as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 3 Trosunilimab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Trosunilimab Dose E as induction treatment followed by Trosunilimab Dose G as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 4 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Ulcerative Colitis (UC) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose A followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose C"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 5 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Ulcerative Colitis (UC) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose E followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose G"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 4 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Ulcerative Colitis (UC) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose A followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose C."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 5 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Ulcerative Colitis (UC) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose E followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose G."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 6 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Ulcerative Colitis (UC) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose I followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose J"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_8X1owGeBE6cBGIgzSlgIFu4a4KT",
+    "nctId": "NCT07483073",
+    "registryId": "NCT07483073",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07483073",
+    "url": "https://clinicaltrials.gov/study/NCT07483073",
+    "briefTitle": "A Master Protocol (IIBD): A Study of Multiple Drugs in Adults With Ulcerative Colitis or Crohn's Disease",
+    "officialTitle": "A Master Protocol for Phase 2, Randomized, Controlled Studies of Multiple Interventions for the Treatment of Adults With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease",
+    "briefSummary": "Study IIBD is a master protocol that will support a collection of individual sub studies that share key design components. Participants will be assigned to the appropriate study prior to randomization to a treatment group. The studies aim to evaluate the efficacy and safety of new treatments in adults with moderately to severely active ulcerative colitis or Crohn's disease and will last at least 62 weeks.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-05-04",
+    "primaryCompletionDate": "2027-06-30",
+    "completionDate": "2028-03-31",
+    "lastUpdateDate": "2026-11-26",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Eli Lilly and Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Eli Lilly and Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Mirikizumab - Intravenous (IV)",
+     "Mirikizumab - Subcutaneous (SC)",
+     "LY4395089"
+    ],
+    "interventionMeshTerms": [
+     "mirikizumab"
+    ],
+    "facilityCountries": [
+     "IL",
+     "US",
+     "DE",
+     "HU",
+     "BR",
+     "CN",
+     "IT",
+     "BE",
+     "CA",
+     "PL"
+    ],
+    "keywords": [],
+    "orgStudyId": "27807",
+    "secondaryIds": [
+     "2025-524112-11-00",
+     "J6Z-MC-CD01",
+     "J6Z-MC-IIBD"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants Allocated to Each of the Intervention-Specific Appendices (ISA)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "LY4395089 and Mirikizumab Co-Administration",
+      "description": "Study Period 1: Co-administration of LY4395089 administered orally and mirikizumab administered IV. Study Period 2: Responders will stop LY4395089 and receive mirikizumab SC."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Mirikizumab",
+      "description": "Study Period 1: mirikizumab administered via IV. Study Period 2: Responders will receive mirikizumab SC."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_EE4AjyICktK3RbYs0HuhWMTFmNA",
+    "nctId": null,
+    "registryId": "CTIS2023-506655-19-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-506655-19-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-506655-19-00",
+    "briefTitle": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Vixarelimab in Participants with Moderate to Severe Ulcerative Colitis",
+    "officialTitle": "A Phase II, Multicenter Induction Study with an Active Treatment Extension to Evaluate the Efficacy, Safety, and Pharmacokinetics of Vixarelimab in Patients with Moderate to Severe Ulcerative Colitis - GA44839",
+    "briefSummary": "Main Objective: To evaluate the efficacy of vixarelimab compared to placebo in the induction of clinical remission at Week 12\n\nSecondary Objective: To evaluate the efficacy of vixarelimab compared with placebo in the induction of clinical response, endoscopic improvement, and endoscopic remission, To evaluate the safety of vixarelimab compared with placebo, To characterize the pharmacokinetics of vixarelimab, To evaluate the immune response to vixarelimab",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-05-28",
+    "primaryCompletionDate": null,
+    "completionDate": "2025-06-17",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 260,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genentech Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genentech Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Mx5VQUe536RNexH3ZU2UCaY6OWc",
+      "name": "Genentech",
+      "rorId": "04gndp242",
+      "root": {
+       "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+       "name": "F. Hoffmann-La Roche AG"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis (UC)",
+     "Ulcerative colitis",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Vixarelimab",
+     "Vixarelimab Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "GB",
+     "TW",
+     "MX",
+     "AR",
+     "BR",
+     "KR",
+     "US",
+     "IL",
+     "RS",
+     "CA",
+     "CN",
+     "DE",
+     "IT",
+     "BE",
+     "GR",
+     "PL",
+     "CZ",
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): 1. Clinical remission at Week 12, with clinical remission defined as modified Mayo Score (mMS) of = 2, including stool frequency subscore = 1, rectal bleeding subscore = 0, endoscopy subscore = 1"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):1. Clinical response at Week 12, with clinical response defined as decrease from baseline in the mMS of = 2 and = 30% reduction from baseline, with either a decrease in rectal bleeding subscore of = 1 or absolute rectal bleeding subscore of = 1",
+     "Secondary end point(s):2. Endoscopic improvement at Week 12, with endoscopic improvement defined as a Mayo endoscopy subscore of = 1 (score of 1 modified to exclude friability)",
+     "Secondary end point(s):3. Endoscopic remission at Week 12, with endoscopic remission defined as a Mayo endoscopy subscore of 0",
+     "Secondary end point(s):4. Incidence and severity of adverse events, with severity determined according to the DAIDS toxicity grading scale",
+     "Secondary end point(s):5. Serum concentration of vixarelimab at specified timepoints",
+     "Secondary end point(s):6. Prevalence of anti-drug antibodies (ADAs) at baseline and incidence of ADAs during the study"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_EyVvu6LTYk9Aj80g540r8IVMHIo",
+    "nctId": "NCT06137183",
+    "registryId": "NCT06137183",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06137183",
+    "url": "https://clinicaltrials.gov/study/NCT06137183",
+    "briefTitle": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Vixarelimab in Participants With Moderate to Severe Ulcerative Colitis (UC)",
+    "officialTitle": "A Phase II, Multicenter Induction Study With an Active Treatment Extension to Evaluate the Efficacy, Safety, and Pharmacokinetics of Vixarelimab in Patients With Moderate to Severe Ulcerative Colitis",
+    "briefSummary": "The purpose of this study is to evaluate the efficacy, safety, and pharmacokinetics (PK) of vixarelimab compared with placebo in participants with moderate to severe UC who have demonstrated inadequate response to, loss of response to, or intolerance to prior conventional or advanced therapy.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-05-01",
+    "primaryCompletionDate": "2025-06-16",
+    "completionDate": "2025-06-16",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 79,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Genentech, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Genentech, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Mx5VQUe536RNexH3ZU2UCaY6OWc",
+      "name": "Genentech",
+      "rorId": "04gndp242",
+      "root": {
+       "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+       "name": "F. Hoffmann-La Roche AG"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis",
+     "Colitis, Ulcerative",
+     "Gastrointestinal Diseases",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "Vixarelimab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PL",
+     "GR",
+     "US",
+     "RS",
+     "IT",
+     "BR",
+     "CZ",
+     "KR",
+     "CN",
+     "MX",
+     "FR",
+     "TW"
+    ],
+    "keywords": [
+     "Colitis",
+     "Gastrointestinal Disease",
+     "Inflammatory Bowel Disease",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "GA44839",
+    "secondaryIds": [
+     "2023-506655-19-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Clinical Remission at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Induction: Number of Participants With Anti-drug Antibodies (ADAs)",
+     "Number of Participants With Adverse Events (AEs)",
+     "Percentage of Participants With Clinical Response at Week 12",
+     "Percentage of Participants With Endoscopic Improvement at Week 12",
+     "Percentage of Participants With Endoscopic Remission at Week 12",
+     "Serum Concentration of Vixarelimab at Specified Timepoints"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2026-02-24",
+    "whyStopped": "Based on a futility analysis, which suggested that the Moonglow study was unlikely to meet its primary endpoint.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants will receive placebo SC during the induction period and vixarelimab SC during the optional ATE period."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Vixarelimab Dose Regimen 2",
+      "description": "Participants will receive vixarelimab SC during the induction period and the optional ATE period."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Vixarelimab Dose Regimen 1",
+      "description": "Participants will receive vixarelimab subcutaneously (SC) during the induction period and the optional ATE period."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_MYFI15dCW7X3LC6QugI2TNpO5Uk",
+    "nctId": "NCT06651281",
+    "registryId": "NCT06651281",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06651281",
+    "url": "https://clinicaltrials.gov/study/NCT06651281",
+    "briefTitle": "Extension Study of Long-term Safety and Efficacy of Tulisokibart in Participants With Crohn's Disease or Ulcerative Colitis (MK-7240-011)",
+    "officialTitle": "A Phase 3 Extension Study to Evaluate the Long-term Safety and Efficacy of Tulisokibart in Participants With Crohn's Disease or Ulcerative Colitis",
+    "briefSummary": "Researchers want to learn more about tulisokibart (also known as MK-7240) in an extension study. Tulisokibart is a medicine designed to treat active, moderate to severe Crohn's disease (CD) and ulcerative colitis (UC). An extension study is a type of study where people who received tulisokibart in certain other studies for CD or UC (called a parent study) may be able to join this study. The goals of this study are to learn about the safety of tulisokibart over time in people with CD or UC, and if people tolerate it.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-11-25",
+    "primaryCompletionDate": "2037-12-17",
+    "completionDate": "2037-12-17",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1380,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Tulisokibart",
+     "Placebo to tulisokibart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "HU",
+     "US",
+     "CZ",
+     "PL",
+     "FR",
+     "GB",
+     "GE"
+    ],
+    "keywords": [],
+    "orgStudyId": "7240-011",
+    "secondaryIds": [
+     "2024-513533-20-00",
+     "U1111-1306-6970"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants Who Discontinue Study Treatment Due to an AE",
+     "Number of Participants Who Experience an Adverse Event (AE)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Group 3: High Dose Blinded",
+      "description": "Participants receive a blinded high dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Group 4: Low Dose Blinded",
+      "description": "Participants receive a blinded low dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Group 2: High Dose Unblinded",
+      "description": "Participants receive a high dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Group 1: Low Dose Unblinded",
+      "description": "Participants receive a low dose subcutaneous (SC) tulisokibart regimen."
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

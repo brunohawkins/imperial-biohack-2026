@@ -1,0 +1,186 @@
+{
+ "core": "genecore",
+ "query": "SBNO2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_6sF7a1CfHYNFNdcM0GaYK6IIMK3",
+    "ensemblGeneId": "ENSG00000064932",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29158",
+    "symbol": "SBNO2",
+    "name": "strawberry notch homolog 2",
+    "synonyms": [
+     "FLJ00173",
+     "Stno",
+     "Sno",
+     "KIAA0963",
+     "SNO",
+     "STNO"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Predicted to enable chromatin DNA binding activity and histone binding activity. Involved in several processes, including cellular response to interleukin-6; macrophage activation involved in immune response; and negative regulation of DNA-templated transcription. Predicted to be active in nucleus. [provided by Alliance of Genome Resources, Jul 2025]",
+    "location": "19p13.3",
+    "chromosome": "19",
+    "strand": "-",
+    "entrezGeneId": "22904",
+    "hgncId": "HGNC:29158",
+    "uniprotIds": [
+     "Q9Y2G9"
+    ],
+    "hgncGeneGroups": [],
+    "maneSelect": [
+     "ENST00000361757.8",
+     "NM_014963.3"
+    ],
+    "omimId": [
+     "615729"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 1147,
+      "expected": 892.56,
+      "oe": 1.2851,
+      "oeLower": 1.2244,
+      "oeUpper": 1.3493,
+      "constraintZ": -5.0815
+     },
+     "missense": {
+      "observed": 2092,
+      "expected": 2003.7,
+      "oe": 1.0441,
+      "oeLower": 1.0073,
+      "oeUpper": 1.0824,
+      "constraintZ": -0.8413
+     },
+     "lossOfFunction": {
+      "observed": 89,
+      "expected": 146.34,
+      "oe": 0.6082,
+      "oeLower": 0.5124,
+      "oeUpper": 0.7254,
+      "loeuf": 0.7254,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6227
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 26,
+     "meanGeneEffect": -0.0156,
+     "medianGeneEffect": -0.0017,
+     "minGeneEffect": -1.7528,
+     "topDependencies": [
+      {
+       "cellLineName": "HCC-78",
+       "depmapId": "ACH-000562",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.7528,
+       "expression": 6.2455
+      },
+      {
+       "cellLineName": "DEL",
+       "depmapId": "ACH-000233",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.6296,
+       "expression": 7.0419
+      },
+      {
+       "cellLineName": "Ki-JK",
+       "depmapId": "ACH-000773",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.2976,
+       "expression": 6.9218
+      },
+      {
+       "cellLineName": "SUP-M2",
+       "depmapId": "ACH-000226",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.1321,
+       "expression": 6.1768
+      },
+      {
+       "cellLineName": "KARPAS-299",
+       "depmapId": "ACH-000053",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -0.9624,
+       "expression": 7.1167
+      },
+      {
+       "cellLineName": "CADO-ES1",
+       "depmapId": "ACH-000210",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.6795,
+       "expression": 4.8226
+      },
+      {
+       "cellLineName": "SK-MEL-30",
+       "depmapId": "ACH-000810",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.6747,
+       "expression": 5.2613
+      },
+      {
+       "cellLineName": "UACC-62",
+       "depmapId": "ACH-000425",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.6745,
+       "expression": 5.4755
+      },
+      {
+       "cellLineName": "OAW42",
+       "depmapId": "ACH-000704",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.6654,
+       "expression": 4.8609
+      },
+      {
+       "cellLineName": "NCI-H2087",
+       "depmapId": "ACH-000841",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.6582,
+       "expression": 5.698
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

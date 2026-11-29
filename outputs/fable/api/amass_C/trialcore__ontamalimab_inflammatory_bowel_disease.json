@@ -1,0 +1,944 @@
+{
+ "core": "trialcore",
+ "query": "ontamalimab inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_PZjebEx8fT6uU2C55CMkKSGYDxk",
+    "nctId": null,
+    "registryId": "EUCTR2017-000576-29-BG",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2017-000576-29",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2017-000576-29",
+    "briefTitle": "Research study to determine whether an investigational drug, SHP647, is safe and effective in the treatment of moderate to severe Crohn\u2019s Disease, compared with placebo (dummy treatment) \u2013 using a randomised and blinded study design (investigator and patients are not aware whether they receive study drug or placebo)(CARMEN CD 306).",
+    "officialTitle": "A Phase 3 Randomized, Double-blind, Placebo-controlled, Parallel-group Efficacy and Safety Study of SHP647 as Induction Therapy in Subjects With Moderate to Severe Crohn\u2019s Disease (CARMEN CD 306) - CARMEN CD 306",
+    "briefSummary": "Main Objective: The co-primary objectives of this study are: - to evaluate the efficacy of ontamalimab in inducing clinical remission based on 2-item patient-reported outcome (PRO) (abdominal pain severity and very soft stool/liquid stool frequency) in subjects with moderate to severe Crohn\u2019s disease (CD). - to evaluate the efficacy of ontamalimab in inducing endoscopic response based on centrally read colonoscopy in subjects with moderate to severe Crohn\u2019s disease (CD).\n\nSecondary Objective: Key secondary objectives: - To evaluate the efficacy of ontamalimab in inducing clinical remission as measured by CD Activity Index CDAI - To evaluate the efficacy of ontamalimab in inducing enhanced endoscopic response based on centrally read colonoscopy. - To evaluate the efficacy of ontamalimab in inducing clinical remission based on abdominal pain severity and very soft stool/liquid stool frequency (alternate thresholds). - To evaluate the efficacy of ontamalimab in inducing clinical response based on patient-reported clinical signs and symptoms (as measured by 2-item PRO). - To evaluate the efficacy of ontamalimab in inducing clinical remission based on patient-reported clinical signs and symptoms (as measured by 2-item PRO). as well as inducing endoscopic response based on centrally read colonoscopy in the same subject. - To evaluate the efficacy of ontamalimab in inducing endoscopic healing based on centrally read colonoscopy.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-09-14",
+    "primaryCompletionDate": null,
+    "completionDate": "2020-08-18",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 1032,
+    "enrollmentType": null,
+    "sponsorName": "Shire Human Genetic Therapies, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shire Human Genetic Therapies, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Tr67UcNBzPPLtHGP1ulkGs2Ka52",
+      "name": "Takeda (United States)",
+      "rorId": "03bygaq51",
+      "root": {
+       "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+       "name": "Takeda (Japan)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u2019s disease",
+     "Crohn's disease (colon)",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "SHP647",
+     "ontamalimab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "PT",
+     "EE",
+     "SK",
+     "GR",
+     "ES",
+     "UA",
+     "IE",
+     "LB",
+     "TR",
+     "CO",
+     "CH",
+     "HU",
+     "MX",
+     "CA",
+     "AR",
+     "BE",
+     "BG",
+     "JP",
+     "BA",
+     "KR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "SHP647-306",
+     "2017-000576-29-IE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The coprimary efficacy endpoints are: ? Clinical remission at the Week 16 visit as defined by the following: 2-item PRO subscores of average worst daily abdominal pain =3 (based on 11-point NRS) over the 7 most recent days and average daily stool frequency =2 of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days. The 7 most recent days may or may not be contiguous during the 10 days of data collection before colonoscopy preparation, depending on days to be excluded because of missing data. If fewer than 7 days are available, the endpoint will be calculated on all available most recent 6 or 5 days. If fewer than 5 days are available, the endpoint will be treated as missing. ? Endoscopic response at Week 16 as measured by a decrease in SES-CD of at least 25% from baseline.",
+     "Timepoint(s) of evaluation of this end point: Week 16 visit"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Timepoint(s) of evaluation of this end point: Week 16 visit",
+     "Secondary end point(s): The key secondary efficacy endpoints are as follows: ? Clinical remission at the Week 16 visit as measured by a CDAI score of ? Enhanced endoscopic response at Week 16 as measured by a decrease in SES -CD of at least 50% from baseline. ? Clinical remission at the Week 16 visit as defined by the following: 2-item PRO subscores of average daily abdominal pain =1 (based on the 4-point scale) over the 7 most recent days and average daily stool frequency =3 of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days. The 7 most recent days may or may not be contiguous during the 10 days of data collection before colonoscopy preparation, depending on days to be excluded because of missing data. If fewer than 7 days are available, the endpoint will be calculated on all available most recent 6 or 5 days. If fewer than 5 days are available, the endpoint will be treated as missing. ? Clinical response at the Week 16 visit as measured by the 2-item PRO and defined as meeting at least 1 of the following 2 criteria: o A decrease of =30% and at least 2 points from baseline in the average daily worst abdominal pain over the 7 most recent days*, with the average daily stool frequency of type 6/7 (very soft stools/liquid stools) either: (a) Not worsening from baseline and/or (b) Meeting the criteria for clinical remission, ie, 2-item PRO subscore of average daily stool frequency =2 of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days* o A decrease of =30% from baseline in the average daily stool frequency of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days*, with the average daily worst abdominal pain either: (a) Not worsening from baseline and/or (b) Meeting the criteria for clinical remission, ie, 2-item PRO subscore of average worst daily abdominal pain =3 (based on 11-point NRS) over the 7 most recent days* *Note: The 7 most recent days may or may not be contiguous during the 10 days of data collection before colonoscopy preparation, depending on days to be excluded because of missing data. If fewer than 7 days are available, the endpoint will be calculated on all available most recent 6 or 5 days. If fewer than 5 days are available, the endpoint will be treated as missing. \u2022 Clinical remission with endoscopic response, ie, both clinical remission by 2-item PRO and endoscopic response, as measured by a decrease in SES-CD of at least 25% at Week 16 (composite endpoint) \u2022 Complete endoscopic healing at Week 16 defined as SES-CD=0-2."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_9TDd3vzpI23T4HeWOtNBK5CegCu",
+    "nctId": null,
+    "registryId": "EUCTR2017-000575-88-DE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2017-000575-88",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2017-000575-88",
+    "briefTitle": "Research study to determine whether an investigational drug, SHP647, is safe and effective in the treatment of moderate to severe Crohn's Disease, compared with placebo (dummy treatment) \u2013 using a randomised and blinded study design (investigator and patients are not aware whetherthey receive study drug or placebo)",
+    "officialTitle": "A Phase 3 Randomized, Double-blind, Placebo-controlled, Parallel-group Efficacy and Safety Study of SHP647 as Induction Therapy in Subjects With Moderate to Severe Crohn\u2019s Disease (CARMEN CD 305) - CARMEN CD 305",
+    "briefSummary": "Main Objective: The coprimary objectives of this study are to evaluate the efficacy of ontamalimab in subjects with moderate to severe Crohn's Disease (CD) in: Inducing clinical remission based on 2-item patient-reported outcome (PRO) (abdominal pain severity and very soft stool/liquid stool frequency) Inducing endoscopic response based on centrally read colonoscopy.\n\nSecondary Objective: The key secondary objectives are as follows: To evaluate the efficacy of ontamalimab in inducing clinical remission as measured by Crohn's Disease Activity Index (CDAI) To evaluate the efficacy of ontamalimab in inducing enhanced endoscopic response based on centrally read colonoscopy To evaluate the efficacy of ontamalimab in inducing clinical remission based on abdominal pain severity and very soft stool/liquid stool frequency (alternate thresholds) To evaluate the efficacy of ontamalimab in inducing clinical response based on patient-reported clinical signs and symptoms (as measured by 2-item PRO) To evaluate the efficacy of ontamalimab in inducing clinical remission based on patient-reported clinical signs and symptoms (as measured by 2-item PRO) as well as inducing endoscopic response based on centrally read colonoscopy in the same subject To evaluate the efficacy of ontamalimab in inducing endoscopic healing based on centrally read colonoscopy.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-11-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1032,
+    "enrollmentType": null,
+    "sponsorName": "Shire Human Genetic Therapies, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shire Human Genetic Therapies, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Tr67UcNBzPPLtHGP1ulkGs2Ka52",
+      "name": "Takeda (United States)",
+      "rorId": "03bygaq51",
+      "root": {
+       "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+       "name": "Takeda (Japan)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "SHP647",
+     "ontamalimab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "GB",
+     "IT",
+     "CZ",
+     "BR",
+     "PL",
+     "HR",
+     "RO",
+     "AU",
+     "ZA",
+     "DE",
+     "NL",
+     "JP",
+     "LT",
+     "AT",
+     "RU",
+     "IL",
+     "US",
+     "RS"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "SHP647-305",
+     "2017-000575-88-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The coprimary efficacy endpoints are: ? Clinical remission at the Week 16 visit as defined by the following: 2-item PRO subscores of average worst daily abdominal pain =3 (based on 11-point NRS) over the 7 most recent days and average daily stool frequency =2 of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days. The 7 most recent days may or may not be contiguous during the 10 days of data collection before colonoscopy preparation, depending on days to be excluded because of missing data. If fewer than 7 days are available, the endpoint will be calculated on all available most recent 6 or 5 days. If fewer than 5 days are available, the endpoint will be treated as missing. ? Endoscopic response at Week 16 as measured by a decrease in SES-CD of at least 25% from baseline.",
+     "Timepoint(s) of evaluation of this end point: Week 16"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): The key secondary efficacy endpoints are as follows: ? Clinical remission at the Week 16 visit as measured by a CDAI score of ? Enhanced endoscopic response at Week 16 as measured by a decrease in SES-CD of at least 50% from baseline. ? Clinical remission at the Week 16 visit as defined by the following: 2-item PRO subscores of average daily abdominal pain =1 (based on the 4-point scale) over the 7 most recent days and average daily stool frequency =3 of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days. The 7 most recent days may or may not be contiguous during the 10 days of data collection before colonoscopy preparation, depending on days to be excluded because of missing data. If fewer than 7 days are available, the endpoint will be calculated on all available most recent 6 or 5 days. If fewer than 5 days are available, the endpoint will be treated as missing. ? Clinical response at the Week 16 visit as measured by the 2-item PRO and defined as meeting at least 1 of the following 2 criteria: o A decrease of =30% and at least 2 points from baseline in the average daily worst abdominal pain over the 7 most recent days*, with the average daily stool frequency of type 6/7 (very soft stools/liquid stools) either: (a) Not worsening from baseline and/or (b) Meeting the criteria for clinical remission, ie, 2-item PRO subscore of average daily stool frequency =2 of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days* o A decrease of =30% from baseline in the average daily stool frequency of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days*, with the average daily worst abdominal pain either: (a) Not worsening from baseline and/or (b) Meeting the criteria for clinical remission, ie, 2-item PRO subscore of average worst daily abdominal pain =3 (based on 11-point NRS) over the 7 most recent days",
+     "Timepoint(s) of evaluation of this end point: Week 16"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_IP7VzJeYdsPoSUBuPObvQt3fBcT",
+    "nctId": null,
+    "registryId": "EUCTR2017-000617-23-EE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2017-000617-23",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2017-000617-23",
+    "briefTitle": "Research study to determine whether an investigational drug, SHP647, is safe and effective in the treatment of moderate to severe Crohn\u2019s Disease, compared with placebo (dummy treatment) \u2013 using a randomised and blinded study design (investigator and patients are not aware whether they receive study drug or placebo.",
+    "officialTitle": "A Phase 3 Randomized, Double-blind, Placebo-controlled, Parallel-group Efficacy and Safety Study of SHP647 as MaintenanceTherapy in Subjects With Moderate to Severe Crohn\u2019s Disease (CARMEN CD 307) - CARMEN CD 307",
+    "briefSummary": "Main Objective: The coprimary objectives of the study are to evaluate the efficacy of SHP647 as maintenance treatment in subjects with moderate to severe Crohn's Disease (CD) based on: -Clinical remission based on 2-item patient-reported outcome (PRO) (abdominal pain severity and very soft stool/liquid stool frequency) -Enhanced endoscopic response based on centrally read colonoscopy.\n\nSecondary Objective: The key secondary objectives of the study are: To evaluate the efficacy of SHP647 as maintenance treatment: -on clinical remission as measured by Crohn's Disease Activity Index (CDAI) -on glucocorticoid-free clinical remission based on patient-reported clinical signs and symptoms (as measured by 2-item PRO) -on clinical remission based on abdominal pain severity and very soft stool/liquid stool frequency (alternate thresholds) -based on achieving clinical remission as well as achieving enhanced endoscopic response in the same subject -on complete endoscopic healing. To evaluate the efficacy of SHP647 on maintenance: -of clinical remission among subjects in clinical remission at baseline of the SHP647-307 study based on patient-reported clinical signs and symptoms (as measured by 2-item PRO) -of enhanced endoscopic response among subjects with enhanced endoscopic response at baseline of the SHP647-307 study based on centrally read colonoscopy",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-10-03",
+    "primaryCompletionDate": null,
+    "completionDate": "2021-09-13",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 983,
+    "enrollmentType": null,
+    "sponsorName": "Shire Human Genetic Therapies, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shire Human Genetic Therapies, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Tr67UcNBzPPLtHGP1ulkGs2Ka52",
+      "name": "Takeda (United States)",
+      "rorId": "03bygaq51",
+      "root": {
+       "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+       "name": "Takeda (Japan)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease",
+     "Crohn's disease (colon)",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "SHP647",
+     "ontamalimab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "RS",
+     "PT",
+     "EE",
+     "SK",
+     "GR",
+     "ES",
+     "UA",
+     "IE",
+     "RU",
+     "IL",
+     "CO",
+     "CH",
+     "IT",
+     "AU",
+     "ZA",
+     "NL",
+     "BA",
+     "KR",
+     "LT",
+     "AT",
+     "GB",
+     "CZ",
+     "HU",
+     "MX",
+     "CA",
+     "AR",
+     "BR",
+     "BE",
+     "PL",
+     "RO",
+     "HR",
+     "BG",
+     "DE",
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "SHP647-307",
+     "2017-000617-23-IE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Coprimary efficacy endpoints are: -Clinical remission as defined by the following: 2- item PRO subscores of average worst daily abdominal pain =3 (based on 11-point NRS) over the 7 most recent days and average daily stool frequency =2 of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days. The 7 most recent days may or may not be contiguous during the 10 days of data collection before colonoscopy preparation, depending on days to be excluded because of missing data. If fewer than 7 days are available, the endpoint will be calculated on all available most recent 6 or 5 days. If fewer than 5 days are available, the endpoint will be treated as missing. -Enhanced endoscopic response as measured by a decrease in SES-CD of at least 50% from induction study (SHP647-305 or SHP647-306) baseline.",
+     "Timepoint(s) of evaluation of this end point: week 52"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): The key secondary efficacy endpoints are as follows: ? Clinical remission at the Week 52 visit as measured by CDAI ? Glucocorticoid-free clinical remission at the Week 52 visit, among subjects using glucocorticoids at induction study baseline. Glucocorticoid-free clinical remission is defined as clinical remission by 2-item PRO (as defined for the coprimary endpoint) in addition to not requiring any treatment with glucocorticoids for at least 12 weeks prior to the Week 52 visit. ? Clinical remission at the Week 52 visit as defined by the following: CD daily e-diary subscores of average daily abdominal pain =1 (based on the 4-point scale) over the 7 most recent days and average daily stool frequency =3 of type 6/7 (very soft stools/liquid stools) as shown in the BSFS over the 7 most recent days. The 7 most recent days may or may not be contiguous during the 10 days of data collection before colonoscopy preparation, depending on days to be excluded because of missing data. If fewer than 7 days are available, the endpoint will be calculated on all available most recent 6 or 5 days. If fewer than 5 days are available, the endpoint will be treated as missing. ? Sustained clinical remission, ie, in clinical remission at the SHP647-307 Week 52 visit, among subjects who were in clinical remission by 2-item PRO (as defined for the coprimary endpoint) at the time of baseline in Study SHP647-307 ? Sustained enhanced endoscopic response, ie, in enhanced endoscopic response at the SHP647-307 Week 52 visit, among subjects who showed enhanced endoscopic response (as defined for the coprimary endpoint) at the time of baseline in Study SHP647-307 ? Both clinical remission by 2-item PRO and enhanced endoscopic response at Week 52 (composite endpoint) ? Complete endoscopic healing at Week 52 defined as SES-CD=0-2.",
+     "Timepoint(s) of evaluation of this end point: week 52"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_87jBrrAxQOyGESpGR2HXmCIt9Cj",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000054833",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000062653",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000062653",
+    "briefTitle": "Switching from originator infliximab to biosimilar (PF-06438179/GP1111) in patients with inflammatory bowel disease (SWIFT-BS study)",
+    "officialTitle": "Switching from originator infliximab to biosimilar (PF-06438179/GP1111) in patients with inflammatory bowel disease (SWIFT-BS study) - SWIFT-BS study",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2027-12-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "Sapporo IBD Clinic",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sapporo IBD Clinic",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease (Ulcerative colitis, Crohn's disease)"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The continuation rate of infliximab biosimilar (PF-06438179/GP1111) at 56 weeks."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_GEqZ2rZsBNuQL9aHnlaXIJHmDgC",
+    "nctId": null,
+    "registryId": "ChiCTR2300074686",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=197950",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=197950",
+    "briefTitle": "Study of extra-intestinal manifestations of inflammatory bowel disease",
+    "officialTitle": "Study of extra-intestinal manifestations of inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-08-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 2000,
+    "enrollmentType": null,
+    "sponsorName": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WYwxCL3DEUOmd9c9JTn92hht0B6",
+      "name": "Sir Run Run Shaw Hospital",
+      "rorId": "00ka6rp58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Prevalence and type of extraintestinal manifestations in inflammatory bowel disease populations"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Gender",
+     "Age at diagnosis",
+     "Duration of disease in years",
+     "Disease characteristics of inflammatory bowel disease (subtype, location, behavior)",
+     "Family history of inflammatory bowel disease",
+     "Surgery history of inflammatory bowel disease",
+     "Medication of patients with inflammatory bowel disease"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_XCT8VQnqqD0qUPNGmLHFXbYeHBv",
+    "nctId": null,
+    "registryId": "NL-OMON44555",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "url": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "briefTitle": "Immunological profiles in Inflammatory Bowel Disease",
+    "officialTitle": "Immunological profiles in Inflammatory Bowel Disease - Immunological profiles in IBD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-11-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rijnstate Ziekenhuis",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rijnstate Ziekenhuis",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_T19klSXzr6tNiFvKo0qrkKRfHSB",
+      "name": "Rijnstate Hospital",
+      "rorId": "0561z8p38",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "IBD",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn's Disease",
+     "Gutmucosa",
+     "Immunology",
+     "Ulcerative Colitis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62103.091.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The description of the different mucosal T-cell and serological biomarker immunological profiles at baseline and follow up in newly diagnosed IBD patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The correlation between these different immunologic profiles and clinical indicators of disease activity, disease course and response to the received therapy. To assess clinical disease activity in case of Crohn*s disease (CD) the Harvey-Bradshaw severity Index and in case of Ulcerative Colitis (UC) the simple clinical activity index will be used. To assess endoscopic activity in case of CD the simple endoscopic score Crohn*s disease (SES-CD) and in case of UC the MAYO score will be used."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_G2CoI1GskuDGrV6KYGGlMCZ5J8I",
+    "nctId": null,
+    "registryId": "ChiCTR2500110099",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=289988",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=289988",
+    "briefTitle": "Shanghai Clinical Cohort \u2013 Inflammatory Bowel Disease (Demonstration)",
+    "officialTitle": "Shanghai Clinical Cohort \u2013 Inflammatory Bowel Disease (Demonstration)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2025-09-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 700,
+    "enrollmentType": null,
+    "sponsorName": "Shanghai Jiaotong University School of Medicine, Renjl Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shanghai Jiaotong University School of Medicine, Renjl Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5DtAEg2DNhBgKjZ8vA2mV3K6Kcq",
+      "name": "Shanghai Jiao Tong University",
+      "rorId": "0220qvk04",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "HBI score",
+     "SCCDAI score"
+    ],
+    "secondaryOutcomeMeasures": [
+     "IBDQ",
+     "MAYO score",
+     "SES-CD score"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HPnClhWTMxrmBBkeuC29Y5cWKZ",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000028089",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "briefTitle": "Prospective cohort study of medication for inflammatory bowel disease",
+    "officialTitle": "Prospective cohort study of medication for inflammatory bowel disease - Prospective cohort study of medication for inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 600,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The rate of clinical efficacy at 8 weeks after initiation of treatment"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

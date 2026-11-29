@@ -1,0 +1,261 @@
+{
+ "core": "genecore",
+ "query": "IMPDH2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_ERMFYNaRcHWCBZD2yWXCgcPFTpM",
+    "ensemblGeneId": "ENSG00000178035",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6053",
+    "symbol": "IMPDH2",
+    "name": "inosine monophosphate dehydrogenase 2",
+    "synonyms": [
+     "IMP dehydrogenase 2",
+     "IMPD 2",
+     "IMPDH 2",
+     "IMP dehydrogenase II",
+     "IMPDH-II",
+     "IMPD2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes the rate-limiting enzyme in the de novo guanine nucleotide biosynthesis. It is thus involved in maintaining cellular guanine deoxy- and ribonucleotide pools needed for DNA and RNA synthesis. The encoded protein catalyzes the NAD-dependent oxidation of inosine-5'-monophosphate into xanthine-5'-monophosphate, which is then converted into guanosine-5'-monophosphate. This gene is up-regulated in some neoplasms, suggesting it may play a role in malignant transformation. [provided by RefSeq, Jul 2008]",
+    "location": "3p21.31",
+    "chromosome": "3",
+    "strand": "-",
+    "entrezGeneId": "3615",
+    "hgncId": "HGNC:6053",
+    "uniprotIds": [
+     "P12268"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3454",
+      "name": "Inosine monophosphate dehydrogenase family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000326739.9",
+     "NM_000884.3"
+    ],
+    "omimId": [
+     "146691"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:6053",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "acute rejection after kidney transplantation",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000178035",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "mycophenolate mofetil induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "mycophenolic acid induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "acute rejection",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000178035",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "mycophenolate mofetil induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "mycophenolic acid induced effect",
+        "type": "clinical"
+       }
+      ]
+     },
+     {
+      "event": "incidence of lymphopenia",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000178035",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "mycophenolate mofetil induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "mycophenolic acid induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Oxidoreductase"
+     ],
+     "leafChemblClassId": 10
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 270,
+      "expected": 241.31,
+      "oe": 1.1189,
+      "oeLower": 1.0132,
+      "oeUpper": 1.2376,
+      "constraintZ": -1.102
+     },
+     "missense": {
+      "observed": 446,
+      "expected": 659.15,
+      "oe": 0.6766,
+      "oeLower": 0.6263,
+      "oeUpper": 0.7318,
+      "constraintZ": 3.5409
+     },
+     "lossOfFunction": {
+      "observed": 33,
+      "expected": 57.81,
+      "oe": 0.5708,
+      "oeLower": 0.4326,
+      "oeUpper": 0.7633,
+      "loeuf": 0.7633,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 6772
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": true,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 612,
+     "meanGeneEffect": -0.5546,
+     "medianGeneEffect": -0.4885,
+     "minGeneEffect": -2.74,
+     "topDependencies": [
+      {
+       "cellLineName": "COLO 205",
+       "depmapId": "ACH-001039",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -2.74,
+       "expression": null
+      },
+      {
+       "cellLineName": "NCI-H1993",
+       "depmapId": "ACH-001137",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.9655,
+       "expression": null
+      },
+      {
+       "cellLineName": "HCC515",
+       "depmapId": "ACH-000872",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.8243,
+       "expression": 8.0619
+      },
+      {
+       "cellLineName": "NCI-H1836",
+       "depmapId": "ACH-000559",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -1.774,
+       "expression": 6.5732
+      },
+      {
+       "cellLineName": "Z-138",
+       "depmapId": "ACH-002500",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.6894,
+       "expression": 8.1975
+      },
+      {
+       "cellLineName": "Reh",
+       "depmapId": "ACH-000960",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -1.677,
+       "expression": 6.9477
+      },
+      {
+       "cellLineName": "PA-TU-8902",
+       "depmapId": "ACH-000599",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -1.6697,
+       "expression": 7.095
+      },
+      {
+       "cellLineName": "769-P",
+       "depmapId": "ACH-000411",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -1.6437,
+       "expression": 6.3251
+      },
+      {
+       "cellLineName": "CHLA-02-ATRT",
+       "depmapId": "ACH-003065",
+       "tissue": "other",
+       "disease": "Embryonal Tumor",
+       "geneEffect": -1.6167,
+       "expression": 6.7613
+      },
+      {
+       "cellLineName": "SU-DHL-5",
+       "depmapId": "ACH-000660",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.6132,
+       "expression": 8.0096
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

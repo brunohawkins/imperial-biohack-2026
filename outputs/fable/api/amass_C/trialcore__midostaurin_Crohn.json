@@ -1,0 +1,1035 @@
+{
+ "core": "trialcore",
+ "query": "midostaurin Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_JGoDBwLhR0bJ0scIgvtcnFIUydm",
+    "nctId": "NCT00866281",
+    "registryId": "NCT00866281",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00866281",
+    "url": "https://clinicaltrials.gov/study/NCT00866281",
+    "briefTitle": "A Study of the Safety and Preliminary Efficacy of Oral Midostaurin (PKC412) in Relapsed or Refractory Pediatric Leukemia",
+    "officialTitle": "A Phase I/II, Open-label, Dose-escalating Study to Evaluate the Safety, Tolerability and Pharmacokinetics of Twice Daily Oral Midostaurin and to Evaluate the Preliminary Clinical and Pharmacodynamic Response in Pediatric Patients With Relapsed or Refractory Leukemia",
+    "briefSummary": "This is a phase I/II pediatric dose-ranging study that will evaluate the safety, tolerability, clinical response, pharmacokinetics and pharmacodynamics of midostaurin in patients \\<18 years of age who have relapsed or refractory acute leukemias that may benefit from administration of midostaurin, including MLL-rearranged ALL and FLT3 positive AML.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-09-30",
+    "primaryCompletionDate": "2014-09-30",
+    "completionDate": "2014-09-30",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 22,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novartis Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Acute Lymphoblastic Leukemia",
+     "Acute Myeloid Leukemia"
+    ],
+    "conditionMeshTerms": [
+     "Leukemia, Myeloid, Acute",
+     "Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "midostaurin"
+    ],
+    "interventionMeshTerms": [
+     "midostaurin"
+    ],
+    "facilityCountries": [
+     "IT",
+     "FR",
+     "NL",
+     "US",
+     "SE"
+    ],
+    "keywords": [
+     "Acute Lymphoblastic Leukemia",
+     "Acute Myeloid Leukemia",
+     "ALL",
+     "AML",
+     "midostaurin",
+     "Pediatric relapsed or refractory FLT3 positive Acute Myeloid Leukemia",
+     "Pediatric relapsed or refractory Mixed-lineage leukemia gene rearranged Acute Lymphoblastic leukemia",
+     "PKC412"
+    ],
+    "orgStudyId": "CPKC412A2114",
+    "secondaryIds": [
+     "2008-006931-11"
+    ],
+    "primaryOutcomeMeasures": [
+     "Maximum Tolerated Dose (MTD) of Midostaurin- Posterior Probability of DLT"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Participants With Adverse Events (AEs), Serious Adverse Events (SAEs), Treatment Related AEs or SAEs and Death During the Study",
+     "Overall Survival With Midostaurin",
+     "Percentage of Participants With Best Overall Response by Indication",
+     "Plasma Concentrations of Midostaurin and Its Metabolites CGP52421 and CGP62221",
+     "Time to Response With Midostaurin"
+    ],
+    "minAgeYears": 0,
+    "maxAgeYears": 18,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2015-12-22",
+    "whyStopped": "Despite considerable efforts to boost recruitment during the final year of the study, no new patients were enrolled.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "60 mg/m^2 bid",
+      "description": "Participants received bodyweight and BSA stratified dose of midostaurin 60 mg/m\\^2 bid through oral route. The total daily dose in 60 mg/m\\^2 bid cohort was 120 mg/m\\^2."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "30 mg/m^2 bid",
+      "description": "Participants received bodyweight and body surface area (BSA) stratified dose of midostaurin 30 mg/m\\^2 twice daily (bid) through oral route. The total daily dose in 30 mg/m\\^2 bid cohort was 60 mg/m\\^2."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_4dQ0bKkALf0ibvnPzjtdbkdXzFU",
+    "nctId": "NCT05219266",
+    "registryId": "NCT05219266",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05219266",
+    "url": "https://clinicaltrials.gov/study/NCT05219266",
+    "briefTitle": "Managed Access Programs for PKC412, Midostaurin",
+    "officialTitle": "Managed Access Programs for PKC412, Midostaurin",
+    "briefSummary": "The purpose of this registration is to list Managed Access Programs (MAPs) related to PKC4, Midostaurin.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "NO_LONGER_AVAILABLE",
+    "lastKnownStatus": null,
+    "studyType": "EXPANDED_ACCESS",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Novartis Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Acute Myeloid Leukemia",
+     "Aggressive Systemic Mastocytosis",
+     "FMS-Like Tyrosine Kinase 3 (FLT3)-Mutated Acute Myeloid Leukemia",
+     "Mast Cell Leukemia",
+     "Systemic Mastocytosis With an Associated Hematologic Neoplasm"
+    ],
+    "conditionMeshTerms": [
+     "Leukemia, Mast-Cell",
+     "Leukemia, Myeloid, Acute",
+     "Mastocytosis, Systemic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "midostaurin"
+    ],
+    "interventionMeshTerms": [
+     "midostaurin"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "Aggressive systemic mastocytosis",
+     "AML",
+     "FLT3-mutated AML",
+     "Manage access program",
+     "MAP",
+     "Mast cell leukemia",
+     "Midostaurin",
+     "PKC412",
+     "Systemic mastocytosis with an associated hematologic neoplasm"
+    ],
+    "orgStudyId": "CPKC412A2407I",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Nrqq2bec7q38JpduEH1K3mKCxJf",
+    "nctId": "NCT03114228",
+    "registryId": "NCT03114228",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03114228",
+    "url": "https://clinicaltrials.gov/study/NCT03114228",
+    "briefTitle": "An Expanded Treatment Protocol (ETP) of Midostaurin (PKC412) in Patients 18 Years of Age or Older With Newly-diagnosed FLT3-mutated Acute Myeloid Leukemia (AML)",
+    "officialTitle": "An Open-labeled, Multi-Center, Expanded Treatment Protocol (ETP) of Midostaurin (PKC412) in Patients 18 Years of Age or Older With Newly-diagnosed FLT3-mutated Acute Myeloid Leukemia (AML) Who Are Eligible for Standard Induction and Consolidation Chemotherapy",
+    "briefSummary": "The purpose of this study is to gather and evaluate additional safety data on the combination of midostaurin and standard of care for adult patients with newly diagnosed Fms-like tyrosine kinase receptor (FLT3) mutated Acute Myeloid Leukemia (AML) who are eligible for standard induction and consolidation chemotherapy and are without satisfactory treatment alternatives prior to the commercial availability\\* and reimbursement of midostaurin during the regulatory approval process",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "NO_LONGER_AVAILABLE",
+    "lastKnownStatus": null,
+    "studyType": "EXPANDED_ACCESS",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Novartis Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novartis Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+      "name": "Novartis (Switzerland)",
+      "rorId": "02f9zrr09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "FLT3-mutated Acute Myeloid Leukemia"
+    ],
+    "conditionMeshTerms": [
+     "Leukemia",
+     "Leukemia, Myeloid, Acute"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Midostaurin"
+    ],
+    "interventionMeshTerms": [
+     "midostaurin"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [
+     "Acute myeloid leukemia",
+     "adult",
+     "AML",
+     "ETP",
+     "FLT3-mutated",
+     "FMS-like tyrosine kinase receptor",
+     "leukemia",
+     "midostaurin",
+     "myeloid",
+     "PKC412"
+    ],
+    "orgStudyId": "CPKC412A2001X",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_SdWys720w6UVzV9jtstwwmSufPn",
+    "nctId": null,
+    "registryId": "EUCTR2019-003863-23-DE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2019-003863-23",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2019-003863-23",
+    "briefTitle": "Addition of midostaurin and gemtuzumab ozogamicin to standard chemotherapy with cytarabine and daunorubicin in patients with newly diagnosed acute myeloid leukemia",
+    "officialTitle": "Midostaurin + Gemtuzumab Ozogamicin combination in first-line standard therapy for acute myeloid leukemia - MOSAIC",
+    "briefSummary": "Main Objective: To evaluate the tolerability and efficacy of midostaurin plus gemtuzumab ozogamicin (GO) in combination with standard AML induction chemotherapy\n\nSecondary Objective: To investigate potential correlations between CD33 expression, c-kit expression, FLT3-ITD mutational load and response",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-07-03",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 214,
+    "enrollmentType": null,
+    "sponsorName": "Technische Universit\u00e4t Dresden",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Technische Universit\u00e4t Dresden",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_6vd8Z9vMZxACiaA3wv1bcQqRGnD",
+      "name": "Technische Universit\u00e4t Dresden",
+      "rorId": "042aqky30",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Patients with newly diagnosed acute myeloid leukemia (AML) fit for intensive curative treatment displaying a cytogenetic aberration or fusion transcript in the core-binding factor (CBF) genes or FLT3 mutation",
+     "Acute myeloid leukemia",
+     "Cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Rydapt",
+     "MIDOSTAURIN",
+     "Mylotarg",
+     "GEMTUZUMAB OZOGAMICIN"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "TUD-MOSAIC-075"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): - Phase I (Dose escalation): Maximum tolerated dose of midostaurin plus gemtuzumab ozogamicin in combination with standard induction chemotherapy within a 3+3 design - Phase II (Expansion): Event-free survival",
+     "Timepoint(s) of evaluation of this end point: Phase I: day 28-42 of induction cycle 1 = DLT Evaluation period Phase II: up to 3 years from enrolment (unless the event occurs earlier)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): - CR/CRi rate, - Depth of remission and measurable residual disease (MRD) by PCR-based RUNX1-RUNX1T1 or CBFB-MYH11 and NPM1 measurements and by multicolor flow cytometry (MFC), - Duration of remission, cumulative incidence of relapse, - Relapse-free survival, - Overall survival, - Early mortality (ED30, ED60), - Tolerability (toxicity, adverse events, VOD), - CD33 expression of AML blasts, - Proportion of allogeneic stem cell transplantation following response.",
+     "Timepoint(s) of evaluation of this end point: up to 3 years from enrolment"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_LbFuNixRPmfNWlx0QdCHMsBywRc",
+    "nctId": "NCT01282502",
+    "registryId": "NCT01282502",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01282502",
+    "url": "https://clinicaltrials.gov/study/NCT01282502",
+    "briefTitle": "Midostaurin (PKC412) for Locally Advanced Rectal Cancer",
+    "officialTitle": "Phase I Study of Chemoradiation With Midostaurin (PKC412) For Locally Advanced Rectal Cancer",
+    "briefSummary": "This study combines midostaurin (PKC412) with radiation and a standard chemotherapy drug call 5-Fluorouracil (5-FU) for subjects with advanced rectal cancer. Midostaurin is a type of kinase inhibitor which works by blocking proteins associated with cancer cell growth. Previous studies also suggest that midostaurin may help increase the effectiveness of radiation therapy. In this research we are looking for the highest dose of midostaurin that can be given safely in combination with standard chemoradiation.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-08-31",
+    "primaryCompletionDate": "2015-03-31",
+    "completionDate": "2018-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 19,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Massachusetts General Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Massachusetts General Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Or0OLvp1J2aJGQxezsaQEgpFnww",
+      "name": "Massachusetts General Hospital",
+      "rorId": "002pd6e78",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Adenocarcinoma of the Rectum"
+    ],
+    "conditionMeshTerms": [
+     "Rectal Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Midostaurin"
+    ],
+    "interventionMeshTerms": [
+     "midostaurin"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "chemoradiation",
+     "chemotherapy",
+     "rectal cancer"
+    ],
+    "orgStudyId": "10-457",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine Maximum Tolerated Dose (MTD) of midostaurin in combination with standard 5-FU chemoradiation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Perform an exploratory analysis of the impact of selected mutations in APC, PTEN, BRAF, NRAS, and PIK3CA, among other genes",
+     "To determine surgical complication rate in patients who received preoperative radiation therapy",
+     "To determine the rate of Dworak Tumor Regression Grade 3/4 for locally advanced rectal cancer treated with study combination at the MTD, stratified by KRAS status (mutant vs. wild type)",
+     "To evaluate proteomic markers of response and resistance to midostaurin-based chemoradiation"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Midostaurin with chemoradiation",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_KBUVCz0ZwkL3eupaSa8YN2mEfZx",
+    "nctId": "NCT03951961",
+    "registryId": "NCT03951961",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03951961",
+    "url": "https://clinicaltrials.gov/study/NCT03951961",
+    "briefTitle": "Midostaurin in MRD (Minimal Residual Disease) Positive Acute Myeloid Leukemia After Allogeneic Stem Cell Transplantation",
+    "officialTitle": "Midostaurin in MRD (Minimal Residual Disease) Positive Acute Myeloid Leukemia After Allogeneic Stem Cell Transplantation",
+    "briefSummary": "The MAURITIUS trial is a single-arm, multicenter phase II study of single treatment with midostaurin being applied to AML (acute myeloid leukemia) patients with activating FLT3 (FMS-like tyrosine kinase3) mutations and either molecular relapse or persistent molecular positivity after allogeneic SCT. The leukemia-free survival (LFS), the achievement of MRD low as well as the incidence of GvHD after transplantation reflect the most relevant endpoints of this non-randomized clinical trial.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-03-20",
+    "primaryCompletionDate": "2021-02-28",
+    "completionDate": "2021-02-28",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Jena",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Ludwig-Maximilians - University of Munich"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of Jena",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_7BpPTvNXFskdByiDvQcc92donSv",
+      "name": "Friedrich Schiller University Jena",
+      "rorId": "05qpz1x62",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Ludwig-Maximilians - University of Munich",
+      "organization": {
+       "amassId": "AMOC_aPasrkult7kswsfcmrrynQJR7k",
+       "name": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen",
+       "rorId": "05591te55",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Acute Myeloid Leukemia, Adult"
+    ],
+    "conditionMeshTerms": [
+     "Leukemia, Myeloid, Acute"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Midostaurin"
+    ],
+    "interventionMeshTerms": [
+     "midostaurin"
+    ],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "MAURITIUS",
+    "secondaryIds": [
+     "2019-000136-26"
+    ],
+    "primaryOutcomeMeasures": [
+     "proportion of patients without AML relapse"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Incidence of acute and chronic graft-versus-host disease (GvHD)",
+     "Incidence of adverse events grade 3-5 of midostaurin after allogeneic SCT",
+     "Next-generation sequencing analyses of FLT3-mutation",
+     "number of patients with low MRD (Minimal Residual Disease)",
+     "quality of life assessment with certified EORTC QLQ - C30 questionnaire"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Insufficient Recruitment",
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Midostaurin",
+      "description": "50 mg Midostaurin bid for 12 months"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_7xQAUkeY2V58VqPMLzfjWoMSMZQ",
+    "nctId": "NCT01830361",
+    "registryId": "NCT01830361",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01830361",
+    "url": "https://clinicaltrials.gov/study/NCT01830361",
+    "briefTitle": "Trial to Assess the Efficacy of Midostaurin (PKC412) in Patients With c-KIT or FLT3-ITD Mutated t(8;21) AML",
+    "officialTitle": "A Single-arm Phase II Trial to Assess the Efficacy of Midostaurin (PKC412) Added to Standard Primary Therapy in Patients With Newly Diagnosed c-KIT or FLT3-ITD Mutated t(8;21) AML",
+    "briefSummary": "To assess the efficacy of tyrosine-kinase inhibitor midostaurin in c-KIT or FLT3-ITD mutated t(8;21) AML. To assess the efficacy of midostaurin depending on the type of c-KIT mutation",
+    "acronym": "MIDOKIT",
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-03-13",
+    "primaryCompletionDate": "2019-10-30",
+    "completionDate": "2019-10-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 18,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Technische Universit\u00e4t Dresden",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Novartis Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Technische Universit\u00e4t Dresden",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_6vd8Z9vMZxACiaA3wv1bcQqRGnD",
+      "name": "Technische Universit\u00e4t Dresden",
+      "rorId": "042aqky30",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Novartis Pharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+       "name": "Novartis (Switzerland)",
+       "rorId": "02f9zrr09",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Acute Myeloid Leukemia"
+    ],
+    "conditionMeshTerms": [
+     "Leukemia, Myeloid, Acute"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "midostaurin (PKC412)"
+    ],
+    "interventionMeshTerms": [
+     "midostaurin"
+    ],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [
+     "Acute Myeloid Leukemia",
+     "AML",
+     "c-KIT",
+     "chemotherapy",
+     "FLT3-ITD",
+     "midostaurin",
+     "t(8;21)"
+    ],
+    "orgStudyId": "TUD-MIDOKI-052",
+    "secondaryIds": [
+     "2011-002567-17"
+    ],
+    "primaryOutcomeMeasures": [
+     "Event-free Survival"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Cumulative incidence of relapse",
+     "MRD kinetics (molecular residual disease)",
+     "Overall survival",
+     "Relapse-free survival",
+     "Time to relapse",
+     "incidence of AEs/SAEs",
+     "morphologic and molecular CR rate"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "midostaurin (PKC412), capsules",
+      "description": "midostaurin 50 mg (two 25 mg capsules) is given in combination with the second of two induction cycles and in combination with three cycles of high-dose cytarabine (HiDAC) consolidation chemotherapies and maintenance treatment in patients with c-kit or FLT3-ITD positive t(8;21) AML in an open-label one-arm design. The first cycle of induction is not part of the study."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_GHVOj9XJ2hIMOpqL12X0pcWxmi5",
+    "nctId": "NCT00233454",
+    "registryId": "NCT00233454",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00233454",
+    "url": "https://clinicaltrials.gov/study/NCT00233454",
+    "briefTitle": "Phase 2 Midostaurin in Aggressive Systemic Mastocytosis and Mast Cell Leukemia",
+    "officialTitle": "A Single Arm, Phase 2, Open-Label Study to Determine the Efficacy of Twice Daily Oral Dosing of PKC412 <Midostaurin> Administered to Patients With Aggressive Systemic Mastocytosis (ASM) and Mast Cell Leukemia (MCL)",
+    "briefSummary": "The safety and efficacy of midostaurin (PKC412), a novel investigational drug, will be evaluated on the basis of response rate, when administered to patients with aggressive systemic mastocytosis (ASM) or mast cell leukemia (MCL)",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2005-03-31",
+    "primaryCompletionDate": "2010-06-18",
+    "completionDate": "2011-04-16",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 26,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Jason Robert Gotlib",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Novartis Pharmaceuticals",
+     "Novartis"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Jason Robert Gotlib",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Novartis Pharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+       "name": "Novartis (Switzerland)",
+       "rorId": "02f9zrr09",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Novartis",
+      "organization": {
+       "amassId": "AMOC_CdWPqPyfsvyyIBumChp7ppn9LCe",
+       "name": "Novartis (Switzerland)",
+       "rorId": "02f9zrr09",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Hematological Non-mast Cell Lineage Disease (AHNMD)",
+     "Leukemia, Mast Cell",
+     "Systemic Mastocytosis, Aggressive (ASM)"
+    ],
+    "conditionMeshTerms": [
+     "Aggression",
+     "Leukemia, Mast-Cell",
+     "Mastocytosis, Systemic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Midostaurin"
+    ],
+    "interventionMeshTerms": [
+     "midostaurin"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "IRB-13704",
+    "secondaryIds": [
+     "2213",
+     "95242",
+     "CPKC412D2201",
+     "HEMMPD0003"
+    ],
+    "primaryOutcomeMeasures": [
+     "Subjects With Clinical Response [Partial Response (PR) + Complete Response (CR)]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall Survival (OS)",
+     "Overall Survival (OS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2015-07-09",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Midostaurin",
+      "description": "100 mg midostaurin twice daily as oral capsules"
+     }
+    ],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

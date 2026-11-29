@@ -1,0 +1,2013 @@
+{
+ "core": "trialcore",
+ "query": "tulisokibart ulcerative colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_9PfytG7KuAqRdxfC5IqmPb6w8Xt",
+    "nctId": "NCT06052059",
+    "registryId": "NCT06052059",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06052059",
+    "url": "https://clinicaltrials.gov/study/NCT06052059",
+    "briefTitle": "A Study to Evaluate Efficacy and Safety of Tulisokibart (MK-7240) in Participants With Moderately to Severely Active Ulcerative Colitis (MK-7240-001)",
+    "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Program to Evaluate the Efficacy and Safety of MK-7240 in Participants With Moderately to Severely Active Ulcerative Colitis",
+    "briefSummary": "The purpose of this protocol is to evaluate the efficacy of tulisokibart in participants with moderately to severely active ulcerative colitis. Study 1's primary hypotheses are that at least 1 tulisokibart dose level is superior to Placebo in the proportion of participants achieving clinical remission according to the Modified Mayo Score at Week 12, and that at least 1 tulisokibart dose level is superior to Placebo in the proportion of participants achieving clinical remission according to the Modified Mayo Score at week 52. Study 2's primary hypothesis is that at least 1 tulisokibart dose level is superior to Placebo in the proportion of participants achieving clinical remission according to the Modified Mayo Score at Week 12.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-10-25",
+    "primaryCompletionDate": "2026-08-12",
+    "completionDate": "2029-08-01",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1109,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "PPD, Part of Thermo Fisher Scientific"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "PPD, Part of Thermo Fisher Scientific",
+      "organization": {
+       "amassId": "AMOC_BL023NVsCM7Dygy412roaxaxQ5M",
+       "name": "Thermo Fisher Scientific (United States)",
+       "rorId": "03x1ewr52",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "IV Tulisokibart",
+     "SC Tulisokibart",
+     "IV Placebo",
+     "SC Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP",
+     "LV",
+     "AU",
+     "IL",
+     "FR",
+     "MY",
+     "NL",
+     "US",
+     "TR",
+     "GR",
+     "NZ",
+     "HU",
+     "ES",
+     "CO",
+     "CA",
+     "GE",
+     "CN",
+     "RS",
+     "DE",
+     "CH",
+     "IT",
+     "PT",
+     "BR",
+     "SK",
+     "GB",
+     "CZ",
+     "RO",
+     "KR",
+     "ZA",
+     "TW",
+     "MX",
+     "PL",
+     "SE",
+     "BE",
+     "AT",
+     "UA",
+     "FI",
+     "LT",
+     "NO",
+     "AR",
+     "HR",
+     "BG",
+     "CL",
+     "DO",
+     "SG"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease"
+    ],
+    "orgStudyId": "7240-001",
+    "secondaryIds": [
+     "PR200-301",
+     "2023-507473-17-00",
+     "2024-518603-22-00",
+     "U1111-1296-0203",
+     "U1111-1314-0050",
+     "jRCT2031230563"
+    ],
+    "primaryOutcomeMeasures": [
+     "Study 1: Percentage of Participants Achieving Clinical Remission Per MMS at Week 52",
+     "Study 1: Percentage of Participants Achieving Clinical Remission Per Modified Mayo Score (MMS) at Week 12",
+     "Study 2: Percentage of Participants Achieving Clinical Remission Per MMS at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Diagnostic Assay Positive (Dx+) Participants Achieving Clinical Remission Per MMS at Week 12",
+     "Percentage of Dx+ Participants With Endoscopic Improvement at Week 12",
+     "Study 1: Change from Baseline in FACIT-Fatigue Score at Week 52",
+     "Study 1: Change from Baseline in Functional Assessment of Chronic Illness Therapy - Fatigue (FACIT-Fatigue) Score at Week 12",
+     "Study 1: Percentage of Dx+ Participants Achieving Clinical Remission Per MMS at Week 52",
+     "Study 1: Percentage of Dx+ Participants With Endoscopic Improvement at Week 52",
+     "Study 1: Percentage of Participants Achieving Clinical Remission Per pMMS at Week 12",
+     "Study 1: Percentage of Participants Achieving Clinical Remission Per pMMS at Week 52",
+     "Study 1: Percentage of Participants Achieving Clinical Response Per Partial Modified Mayo Score (pMMS) at Week 2",
+     "Study 1: Percentage of Participants Achieving Corticosteroid-Free Clinical Remission Per MMS at Week 52",
+     "Study 1: Percentage of Participants Achieving HEMI at Week 52",
+     "Study 1: Percentage of Participants Achieving HER at Week 52",
+     "Study 1: Percentage of Participants Achieving Histologic-Endoscopic Mucosal Improvement (HEMI) at Week 12",
+     "Study 1: Percentage of Participants Achieving Histologic-Endoscopic Remission (HER) at Week 12",
+     "Study 1: Percentage of Participants Achieving IBDQ Remission at Week 52",
+     "Study 1: Percentage of Participants Achieving Inflammatory Bowel Disease Questionnaire (IBDQ) Remission at Week 12",
+     "Study 1: Percentage of Participants Achieving Sustained Clinical Remission Per MMS at Both Week 12 and Week 52",
+     "Study 1: Percentage of Participants Achieving a Clinical Response Per MMS at Week 12",
+     "Study 1: Percentage of Participants Reporting No Abdominal Pain at Week 12",
+     "Study 1: Percentage of Participants Reporting No Abdominal Pain at Week 52",
+     "Study 1: Percentage of Participants Reporting No Bowel Urgency at Week 12",
+     "Study 1: Percentage of Participants Reporting No Bowel Urgency at Week 52",
+     "Study 1: Percentage of Participants Who Discontinued Study Intervention Due to an AE",
+     "Study 1: Percentage of Participants With Endoscopic Improvement at Week 12",
+     "Study 1: Percentage of Participants With Endoscopic Remission at Week 12",
+     "Study 1: Percentage of Participants With Endoscopic Remission at Week 52",
+     "Study 1: Percentage of Participants With One or More Adverse Events (AEs)",
+     "Study 1: Percentage of Participants with Endoscopic Improvement at Week 52",
+     "Study 1: Percentage of Participants with Sustained Endoscopic Improvement at Both Week 12 and Week 52",
+     "Study 2: Change from Baseline in FACIT-Fatigue Score at Week 12",
+     "Study 2: Percentage of Participants Achieving Clinical Remission Per pMMS at Week 12",
+     "Study 2: Percentage of Participants Achieving HEMI at Week 12",
+     "Study 2: Percentage of Participants Achieving HER at Week 12",
+     "Study 2: Percentage of Participants Achieving IBDQ Remission at Week 12",
+     "Study 2: Percentage of Participants Achieving a Clinical Response Per MMS at Week 12",
+     "Study 2: Percentage of Participants Reporting No Abdominal Pain at Week 12",
+     "Study 2: Percentage of Participants Reporting No Bowel Urgency at Week 12",
+     "Study 2: Percentage of Participants Who Discontinued Study Intervention Due to an AE",
+     "Study 2: Percentage of Participants With Endoscopic Improvement at Week 12",
+     "Study 2: Percentage of Participants With Endoscopic Remission at Week 12",
+     "Study 2: Percentage of Participants With One or More AEs",
+     "Study 2: Percentage of Participants with Clinical Response Per pMMS at Week 2"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Study 1: Placebo",
+      "description": "Participants receive IV placebo, followed by an SC placebo regimen."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Study 2: Placebo",
+      "description": "Participants receive IV placebo."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: High Dose Extension",
+      "description": "Participants receive a high dose SC tulisokibart regimen. Participants may be enrolled in this arm after completing participation in their original arm, if they meet protocol-specific prerequisites."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 2: High Dose Extension",
+      "description": "Participants receive a high dose SC tulisokibart regimen. Participants may be enrolled in this arm only after completing participation in their original arm, if they meet protocol-specific prerequisites."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: Low Dose Extension",
+      "description": "Participants receive a low dose SC tulisokibart and placebo regimen. Participants may be enrolled in this arm after completing participation in their original arm, if they meet protocol-specific prerequisites."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 2: Low Dose Extension",
+      "description": "Participants receive a low dose SC tulisokibart regimen. Participants may be enrolled in this arm only after completing participation in their original arm, if they meet protocol-specific prerequisites."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: High Dose Induction, Low Dose Maintenance",
+      "description": "Participants receive high dose IV tulisokibart, followed by a low dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 2: High Dose Induction",
+      "description": "Participants receive high dose IV tulisokibart."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: High Dose Induction, High Dose Maintenance",
+      "description": "Participants receive high dose intravenous (IV) tulisokibart, followed by a high dose subcutaneous (SC) tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: Low Dose Induction, Low Dose Maintenance",
+      "description": "Participants receive low dose IV tulisokibart, followed by a low dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 2: Low Dose Induction",
+      "description": "Participants receive low dose IV tulisokibart."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_MYFI15dCW7X3LC6QugI2TNpO5Uk",
+    "nctId": "NCT06651281",
+    "registryId": "NCT06651281",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06651281",
+    "url": "https://clinicaltrials.gov/study/NCT06651281",
+    "briefTitle": "Extension Study of Long-term Safety and Efficacy of Tulisokibart in Participants With Crohn's Disease or Ulcerative Colitis (MK-7240-011)",
+    "officialTitle": "A Phase 3 Extension Study to Evaluate the Long-term Safety and Efficacy of Tulisokibart in Participants With Crohn's Disease or Ulcerative Colitis",
+    "briefSummary": "Researchers want to learn more about tulisokibart (also known as MK-7240) in an extension study. Tulisokibart is a medicine designed to treat active, moderate to severe Crohn's disease (CD) and ulcerative colitis (UC). An extension study is a type of study where people who received tulisokibart in certain other studies for CD or UC (called a parent study) may be able to join this study. The goals of this study are to learn about the safety of tulisokibart over time in people with CD or UC, and if people tolerate it.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-11-25",
+    "primaryCompletionDate": "2037-12-17",
+    "completionDate": "2037-12-17",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1380,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Tulisokibart",
+     "Placebo to tulisokibart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "HU",
+     "US",
+     "CZ",
+     "PL",
+     "FR",
+     "GB",
+     "GE"
+    ],
+    "keywords": [],
+    "orgStudyId": "7240-011",
+    "secondaryIds": [
+     "2024-513533-20-00",
+     "U1111-1306-6970"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants Who Discontinue Study Treatment Due to an AE",
+     "Number of Participants Who Experience an Adverse Event (AE)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Group 3: High Dose Blinded",
+      "description": "Participants receive a blinded high dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Group 4: Low Dose Blinded",
+      "description": "Participants receive a blinded low dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Group 2: High Dose Unblinded",
+      "description": "Participants receive a high dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Group 1: Low Dose Unblinded",
+      "description": "Participants receive a low dose subcutaneous (SC) tulisokibart regimen."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_JEnjUOVCPM4DjrHqLWmpw7CMOfL",
+    "nctId": "NCT04996797",
+    "registryId": "NCT04996797",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04996797",
+    "url": "https://clinicaltrials.gov/study/NCT04996797",
+    "briefTitle": "A Phase 2 Safety and Efficacy Study of Tulisokibart (MK-7240/PRA023) in Subjects With Moderately to Severely Active Ulcerative Colitis (MK-7240-005)",
+    "officialTitle": "A Phase 2, Multi-Center, Double-Blind, Placebo-Controlled Study to Evaluate the Safety, Efficacy, and Pharmacokinetics of Induction Therapy With PRA023 in Subjects With Moderately to Severely Active Ulcerative Colitis",
+    "briefSummary": "The purpose of this study is to assess the safety and efficacy of tulisokibart in participants with moderately to severely active Ulcerative Colitis (UC). After the completion of the 12-week induction, all participants have the option to continue in the open-label extension for up to 170 weeks.",
+    "acronym": "ARTEMIS-UC",
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-07-14",
+    "primaryCompletionDate": "2023-06-06",
+    "completionDate": "2025-07-14",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": null,
+    "hasResults": true,
+    "enrollment": 178,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Prometheus Biosciences, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Prometheus Biosciences, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_QAhzh9AAcrA55tvz91kZhM5KolZ",
+      "name": "Prometheus Biosciences (United States)",
+      "rorId": "00jkh1375",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Severe combined immunodeficiency with sensitivity to ionizing radiation"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "DEVICE",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Tulisokibart",
+     "Companion Diagnostic (CDx) Testing",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU",
+     "IL",
+     "US",
+     "HU",
+     "IT",
+     "CZ",
+     "CA",
+     "FR",
+     "PL",
+     "BE",
+     "GB",
+     "GE"
+    ],
+    "keywords": [
+     "ARTEMIS",
+     "ARTEMIS-UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "PR200-102",
+    "secondaryIds": [
+     "2021-000091-11",
+     "MK-7240-005",
+     "PRA023",
+     "2023-509741-12-00",
+     "U1111-1309-6078"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Who Discontinued Due to an AE",
+     "Percentage of Participants Who Experienced an Adverse Event (AE)",
+     "Percentage of Participants Who Had One or More Serious Adverse Events",
+     "Percentage of Participants in Cohort 1 Achieving Clinical Remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants Who Are CDx+ (Cohorts 1 + 2) Who Had an IBDQ Response",
+     "Percentage of Participants Who Were CDx+ (Cohorts 1 + 2) With Clinical Remission",
+     "Percentage of Participants Who Were CDx+ (Cohorts 1 + 2) With Clinical Response",
+     "Percentage of Participants Who Were CDx+ (Cohorts 1 + 2) With Endoscopic Improvement",
+     "Percentage of Participants Who Were CDx+ (Cohorts 1 + 2) With Histologic Improvement",
+     "Percentage of Participants Who Were CDx+ (Cohorts 1 + 2) With Histologic-endoscopic Mucosal Healing",
+     "Percentage of Participants Who Were CDx+ (Cohorts 1 + 2) With Histologic-endoscopic Mucosal Improvement",
+     "Percentage of Participants Who Were CDx+ (Cohorts 1 + 2) With Symptomatic Remission",
+     "Percentage of Participants in Cohort 1 Achieving Clinical Response",
+     "Percentage of Participants in Cohort 1 With Endoscopic Improvement",
+     "Percentage of Participants in Cohort 1 With Histologic Improvement",
+     "Percentage of Participants in Cohort 1 With Histologic-endoscopic Mucosal Healing",
+     "Percentage of Participants in Cohort 1 With Histologic-endoscopic Mucosal Improvement",
+     "Percentage of Participants in Cohort 1 With Symptomatic Remission",
+     "Percentage of Participants in Cohort 1 With an Inflammatory Bowel Disease Questionnaire (IBDQ) Response"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2024-06-27",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": true,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Cohort 1 Placebo",
+      "description": "Participants who are CDx+ and CDx- will receive placebo administered by intravenous (IV) infusion on Day 1, Week 0 and the first day of Weeks 2, 6, and 10. After the completion of the 12-week induction, all participants have the option to continue in the open-label extension for up to 170 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 1 Tulisokibart",
+      "description": "Participants who are CDx+ and CDx- will receive tulisokibart administered by intravenous (IV) infusion at 1000 mg on Day 1, Week 0, and 500 mg on the first day of Weeks 2, 6, and 10. After the completion of the 12-week induction, all participants have the option to continue in the open-label extension for up to 170 weeks."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Cohort 2 Placebo",
+      "description": "Participants who are CDx+ will receive placebo administered by intravenous (IV) infusion on Day 1, Week 0 and the first day of Weeks 2, 6, and 10. After the completion of the 12-week induction, all participants have the option to continue in the open-label extension for up to 170 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 2 Tulisokibart",
+      "description": "Participants who are CDx+ will receive tulisokibart administered by intravenous (IV) infusion at 1000 mg on Day 1, Week 0 and 500 mg on the first day of Weeks 2, 6, and 10. After the completion of the 12-week induction, all participants have the option to continue in the open-label extension for up to 170 weeks."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_YoywEFohzOh4M01T1xmys61iHiF",
+    "nctId": null,
+    "registryId": "CTIS2024-513533-20-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-513533-20-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-513533-20-00",
+    "briefTitle": "A clinical study of tulisokibart in people with Crohn\u2019s disease or ulcerative colitis (MK-7240-011)",
+    "officialTitle": "A Phase 3 Extension Study to Evaluate the Long-term Safety and Efficacy of Tulisokibart in Participants With Crohn\u2019s Disease or Ulcerative Colitis - MK-7240-011",
+    "briefSummary": "Main Objective: To evaluate the long-term safety and tolerability of tulisokibart\n\nSecondary Objective: To evaluate the long-term efficacy of tulisokibart as assessed by the proportion of participants achieving clinical remission per Crohn\u2019s Disease Activity Index score at Week 364, To evaluate the long-term efficacy of tulisokibart in participants with CD as assessed by the proportion of participants achieving PRO-2 remission at Week 364, To evaluate the long-term efficacy of tulisokibart as assessed by the proportion of participants with endoscopic remission per Simplified Endoscopic Score for Crohn\u2019s disease at Week 364, To evaluate the long-term efficacy of tulisokibart as assessed by the proportion of participants with UC achieving clinical remission per Modified Mayo Score at Week 364",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-03-04",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1050,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u2019s Disease or Ulcerative Colitis",
+     "Disease Crohns",
+     "Ulcerative colitis",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Placebo to MK-7240 (Tulisokibart)",
+     "tulisokibart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN",
+     "RS",
+     "AR",
+     "NZ",
+     "SA",
+     "SG",
+     "JP",
+     "GE",
+     "BR",
+     "TR",
+     "AU",
+     "MX",
+     "US",
+     "UA",
+     "CO",
+     "MY",
+     "ZA",
+     "DO",
+     "CA",
+     "IL",
+     "CH",
+     "PE",
+     "CL",
+     "KR",
+     "TW",
+     "GB",
+     "PL",
+     "HU",
+     "FR",
+     "CZ"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1306-6970",
+     "150117"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Percentage of participants with =1 adverse event (AE), Percentage of participants discontinuing from study therapy due to AE"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Percentage of participants achieving clinical remission per Crohn\u2019s Disease Activity Index score at Week 364",
+     "Secondary end point(s):Percentage of participants achieving 2-patient-reported outcomes (PRO-2) remission per Crohn\u2019s Disease Activity Index score at Week 364",
+     "Secondary end point(s):Percentage of participants achieving endoscopic remission per Simplified Endoscopic Score for Crohn\u2019s Disease at Week 364",
+     "Secondary end point(s):Percentage of participants with UC achieving clinical remission per Modified Mayo Score at Week 364"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_BhTbQ8ALouVOXgooCseRwaftP7H",
+    "nctId": null,
+    "registryId": "CTIS2025-523766-25-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-523766-25-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-523766-25-00",
+    "briefTitle": "A clinical study of MK-7240 for the treatment of ulcerative colitis (MK-7240-001)",
+    "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Program to Evaluate the Efficacy and Safety of MK-7240 in Participants with Moderately to Severely Active Ulcerative Colitis - MK-7240-001",
+    "briefSummary": "Secondary Objective: Study 1: To evaluate the safety and tolerability of tulisokibart, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants with endoscopic improvement at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical response per partial modified Mayo score at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants with histologic-endoscopic mucosal improvement at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per partial modified Mayo score at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical response per partial modified Mayo score at Week 2, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving endoscopic remission at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants reporting no bowel urgency at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants reporting no abdominal pain at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by proportion of participants achieving Inflammatory Bowel Disease Questionnaire remission at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the mean change from baseline in Functional Assessment of Chronic Illness Therapy \u2013 Fatigue score at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo in the Diagnostic Assay positive subpopulation as assessed by the proportion of participants achieving clinical remission per modified Mayo score at Week 12 (pooled Study 1+2), Study 1: To evaluate the efficacy of tulisokibart compared to Placebo in the Diagnostic Assay positive subpopulation as assessed by the proportion of participants with endoscopic improvement at Week 12 (pooled Study 1+2), Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving histologic-endoscopic remission at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants with endoscopic improvement at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving corticosteroid free clinical remission per modified Mayo score at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving histologic-endoscopic mucosal improvement at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per partial modified Mayo score at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per modified Mayo score at both Week 12 and Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants reporting no bowel urgency at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants reporting no abdominal pain at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving endoscopic remission at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants with endoscopic improvement at both Week 12 and Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving histologic-endoscopic remission at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by proportion of participants achieving Inflammatory Bowel Disease Questionnaire remission at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the mean change from baseline in Functional Assessment of Chronic Illness Therapy \u2013 Fatigue score at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo in the Diagnostic Assay positive subpopulation as assessed the proportion of participants achieving clinical remission per modified Mayo score at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo in the Diagnostic Assay positive subpopulation as assessed by the proportion of participants with endoscopic improvement at Week 52\n\nMain Objective: Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per Modified Mayo Score at Week 12 Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per Modified Mayo Score at Week 52",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-07-11",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 988,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "tulisokibart",
+     "Placebo to MK-7240"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "MY",
+     "CN",
+     "CL",
+     "PH",
+     "CA",
+     "GB",
+     "CH",
+     "MX",
+     "IL",
+     "VN",
+     "TW",
+     "UA",
+     "DO",
+     "ZA",
+     "CO",
+     "JP",
+     "NZ",
+     "KR",
+     "SG",
+     "TR",
+     "US",
+     "GE",
+     "RS",
+     "BR",
+     "AU",
+     "BE",
+     "HR",
+     "BG",
+     "NO",
+     "RO",
+     "HU",
+     "PL",
+     "ES",
+     "IT",
+     "GR",
+     "NL",
+     "LT",
+     "FI",
+     "AT",
+     "CZ",
+     "SK",
+     "FR",
+     "PT",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1296-0203",
+     "150117"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Study 1: Percentage of Participants Achieving Clinical Remission Per Modified Mayo Score (MMS) at Week 12, Study 1: Percentage of Participants Achieving Clinical Remission Per MMS at Week 52"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving IBDQ Remission at Week 52",
+     "Secondary end point(s):Study 1: Change from Baseline in FACIT-Fatigue Score at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Dx+ Participants Achieving Clinical Remission Per MMS at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Dx+ Participants With Endoscopic Improvement at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants With One or More Adverse Events (AEs)",
+     "Secondary end point(s):Study 1: Percentage of Participants Who Discontinued Study Intervention Due to an AE",
+     "Secondary end point(s):Study 1: Percentage of Participants With Endoscopic Improvement at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Clinical Response Per MMS at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Histologic-Endoscopic Mucosal Improvement (HEMI) at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Clinical Remission Per partial MMS (pMMS) at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Clinical Response Per pMMS at Week 2",
+     "Secondary end point(s):Study 1: Percentage of Participants With Endoscopic Remission at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Reporting No Bowel Urgency at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Reporting No Abdominal Pain at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Inflammatory Bowel Disease Questionnaire (IBDQ) Remission at Week 12",
+     "Secondary end point(s):Study 1: Change from Baseline in Functional Assessment of Chronic Illness Therapy - Fatigue (FACIT-Fatigue) Score at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Diagnostic Assay Positive (Dx+) Participants Achieving Clinical Remission Per MMS at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Dx+ Participants With Endoscopic Improvement at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Histologic-Endoscopic Remission (HER) at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants with Endoscopic Improvement at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Corticosteroid-Free Clinical Remission Per MMS at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving HEMI at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Clinical Remission Per pMMS at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Sustained Clinical Remission Per MMS at Both Week 12 and Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Reporting No Bowel Urgency at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Reporting No Abdominal Pain at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants With Endoscopic Remission at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants with Sustained Endoscopic Improvement at Both Week 12 and Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving HER at Week 52"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JJRnYj0pUydDeY7QGyCpUfZCMGV",
+    "nctId": null,
+    "registryId": "CTIS2023-507473-17-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-507473-17-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-507473-17-00",
+    "briefTitle": "A clinical study of MK-7240 for the treatment of ulcerative colitis (MK-7240-001)",
+    "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Program to Evaluate the Efficacy and Safety of MK-7240 in Participants with Moderately to Severely Active Ulcerative Colitis - MK-7240-001",
+    "briefSummary": "Main Objective: Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per Modified Mayo Score at Week 12 Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per Modified Mayo Score at Week 52\n\nSecondary Objective: Study 1: To evaluate the safety and tolerability of tulisokibart, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants with endoscopic improvement at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical response per partial modified Mayo score at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants with histologic-endoscopic mucosal improvement at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per partial modified Mayo score at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical response per partial modified Mayo score at Week 2, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving endoscopic remission at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants reporting no bowel urgency at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants reporting no abdominal pain at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by proportion of participants achieving Inflammatory Bowel Disease Questionnaire remission at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the mean change from baseline in Functional Assessment of Chronic Illness Therapy \u2013 Fatigue score at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo in the Diagnostic Assay positive subpopulation as assessed by the proportion of participants achieving clinical remission per modified Mayo score at Week 12 (pooled Study 1+2), Study 1: To evaluate the efficacy of tulisokibart compared to Placebo in the Diagnostic Assay positive subpopulation as assessed by the proportion of participants with endoscopic improvement at Week 12 (pooled Study 1+2), Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving histologic-endoscopic remission at Week 12, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants with endoscopic improvement at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving corticosteroid free clinical remission per modified Mayo score at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving histologic-endoscopic mucosal improvement at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per partial modified Mayo score at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving clinical remission per modified Mayo score at both Week 12 and Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants reporting no bowel urgency at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants reporting no abdominal pain at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving endoscopic remission at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants with endoscopic improvement at both Week 12 and Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the proportion of participants achieving histologic-endoscopic remission at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by proportion of participants achieving Inflammatory Bowel Disease Questionnaire remission at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo as assessed by the mean change from baseline in Functional Assessment of Chronic Illness Therapy \u2013 Fatigue score at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo in the Diagnostic Assay positive subpopulation as assessed the proportion of participants achieving clinical remission per modified Mayo score at Week 52, Study 1: To evaluate the efficacy of tulisokibart compared to Placebo in the Diagnostic Assay positive subpopulation as assessed by the proportion of participants with endoscopic improvement at Week 52",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-07-11",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1005,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "tulisokibart",
+     "Placebo to MK-7240"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "MY",
+     "CN",
+     "CL",
+     "PH",
+     "CA",
+     "GB",
+     "CH",
+     "MX",
+     "IL",
+     "VN",
+     "TW",
+     "UA",
+     "DO",
+     "ZA",
+     "CO",
+     "JP",
+     "NZ",
+     "KR",
+     "SG",
+     "TR",
+     "US",
+     "GE",
+     "RS",
+     "BR",
+     "AU",
+     "SE",
+     "LV",
+     "BE",
+     "HR",
+     "BG",
+     "NO",
+     "RO",
+     "HU",
+     "PL",
+     "ES",
+     "IT",
+     "GR",
+     "NL",
+     "LT",
+     "FI",
+     "AT",
+     "CZ",
+     "SK",
+     "FR",
+     "PT",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1296-0203",
+     "150117"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Study 1: Percentage of Participants Achieving Clinical Remission Per Modified Mayo Score (MMS) at Week 12, Study 1: Percentage of Participants Achieving Clinical Remission Per MMS at Week 52"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Study 1: Percentage of Participants With One or More Adverse Events (AEs)",
+     "Secondary end point(s):Study 1: Percentage of Participants Who Discontinued Study Intervention Due to an AE",
+     "Secondary end point(s):Study 1: Percentage of Participants With Endoscopic Improvement at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Clinical Response Per MMS at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Histologic-Endoscopic Mucosal Improvement (HEMI) at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Clinical Remission Per partial MMS (pMMS) at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Clinical Response Per pMMS at Week 2",
+     "Secondary end point(s):Study 1: Percentage of Participants With Endoscopic Remission at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Reporting No Bowel Urgency at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Reporting No Abdominal Pain at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Inflammatory Bowel Disease Questionnaire (IBDQ) Remission at Week 12",
+     "Secondary end point(s):Study 1: Change from Baseline in Functional Assessment of Chronic Illness Therapy - Fatigue (FACIT-Fatigue) Score at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Diagnostic Assay Positive (Dx+) Participants Achieving Clinical Remission Per MMS at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Dx+ Participants With Endoscopic Improvement at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Histologic-Endoscopic Remission (HER) at Week 12",
+     "Secondary end point(s):Study 1: Percentage of Participants with Endoscopic Improvement at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Corticosteroid-Free Clinical Remission Per MMS at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving HEMI at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Clinical Remission Per pMMS at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving Sustained Clinical Remission Per MMS at Both Week 12 and Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Reporting No Bowel Urgency at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Reporting No Abdominal Pain at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants With Endoscopic Remission at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants with Sustained Endoscopic Improvement at Both Week 12 and Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving HER at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Participants Achieving IBDQ Remission at Week 52",
+     "Secondary end point(s):Study 1: Change from Baseline in FACIT-Fatigue Score at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Dx+ Participants Achieving Clinical Remission Per MMS at Week 52",
+     "Secondary end point(s):Study 1: Percentage of Dx+ Participants With Endoscopic Improvement at Week 52"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_t2sKUdjxgAD7oTcMBvNc7zyixJ",
+    "nctId": "NCT06829225",
+    "registryId": "NCT06829225",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06829225",
+    "url": "https://clinicaltrials.gov/study/NCT06829225",
+    "briefTitle": "Single Dose Study of Tulisokibart (MK-7240) in Healthy Chinese Participants (MK-7240-002)",
+    "officialTitle": "A Phase 1, Double-Blind, Placebo-Controlled, Single-Dose Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of MK-7240 in Healthy Chinese Participants.",
+    "briefSummary": "The goal of this study is to learn about the safety of tulisokibart in healthy participants and what happens to tulisokibart over time when participants receive treatment intravenously versus subcutaneously.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-06-13",
+    "primaryCompletionDate": "2024-11-11",
+    "completionDate": "2024-11-11",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 48,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Tulisokibart",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "7240-002",
+    "secondaryIds": [
+     "MK-7240-002"
+    ],
+    "primaryOutcomeMeasures": [
+     "Apparent Clearance (CL/F) of Tulisokibart",
+     "Apparent Terminal Half-life (t1/2) of Tulisokibart",
+     "Apparent Volume of Distribution (Vz/F) of Tulisokibart",
+     "Area Under the Concentration-time Curve From Time Zero to Infinity (AUC0-inf) of Tulisokibart",
+     "Area Under the Concentration-time Curve From Time Zero to the Last Quantifiable Concentration (AUC0-last) of Tulisokibart",
+     "Maximum Concentration (Cmax) of Tulisokibart",
+     "Number of Participants Who Discontinued the Study Due to AEs",
+     "Number of Participants Who Experience an Adverse Event (AE)",
+     "Time to Maximum Concentration (Tmax) of Tulisokibart"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Absolute Bioavailability Expressed as a Percentage (F%) of SC Tulisokibart"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo IV Infusion",
+      "description": "Participants will receive a single IV infusion dose of placebo on Day 1."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Tulisokibart Dose 1 Intravenous (IV) Infusion",
+      "description": "Participants will receive a single IV infusion dose of tulisokibart at dose 1 on Day 1."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Tulisokibart Dose 2 IV Infusion",
+      "description": "Participants will receive a single IV infusion dose of tulisokibart at dose 2 on Day 1."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Tulisokibart Dose 3 IV Infusion",
+      "description": "Participants will receive a single IV infusion dose of tulisokibart at dose 3 on Day 1."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo SC Injection",
+      "description": "Participants will receive a single SC injection dose of placebo at on Day 1."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Tulisokibart Dose 1 Treatment Subcutaneous (SC) Injection",
+      "description": "Participants will receive a single SC injection dose of tulisokibart at dose 1 on Day 1."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_LpafIF3K5GnPaayDzbZmGo3Gt6O",
+    "nctId": "NCT05013905",
+    "registryId": "NCT05013905",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05013905",
+    "url": "https://clinicaltrials.gov/study/NCT05013905",
+    "briefTitle": "A Phase 2a Safety and Efficacy Open-Label Study of Tulisokibart (MK-7240/PRA023) in Participants With Moderately to Severely Active Crohn's Disease (MK-7240-006)",
+    "officialTitle": "A Phase 2a, Multi-Center, Open-Label Study to Evaluate the Safety, Efficacy, and Pharmacokinetics of PRA023 in Subjects With Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "The purpose of this study is to assess the safety and efficacy of tulisokibart (MK-7240) in participants with moderately to severely active Crohn's Disease.\nAfter the completion of the 12-week Induction Period, eligible participants have the option to enter an Open-label Extension (OLE) Period for up to 170 weeks.",
+    "acronym": "APOLLO-CD",
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-07-28",
+    "primaryCompletionDate": "2022-09-23",
+    "completionDate": "2025-05-27",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 55,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Prometheus Biosciences, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Prometheus Biosciences, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_QAhzh9AAcrA55tvz91kZhM5KolZ",
+      "name": "Prometheus Biosciences (United States)",
+      "rorId": "00jkh1375",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DIAGNOSTIC_TEST",
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Companion Diagnostic (CDx)",
+     "Tulisokibart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU",
+     "US",
+     "CZ",
+     "FR",
+     "PL",
+     "BE",
+     "CA",
+     "GE"
+    ],
+    "keywords": [
+     "APOLLO",
+     "APOLLO-CD",
+     "Crohn's Disease"
+    ],
+    "orgStudyId": "PR200-103",
+    "secondaryIds": [
+     "2021-000092-37",
+     "7240-006",
+     "2023-509742-35-00",
+     "U1111-1309-6108"
+    ],
+    "primaryOutcomeMeasures": [
+     "Adverse Events Leading to Discontinuation",
+     "Adverse Events",
+     "Endoscopic Improvement",
+     "Serious Adverse Events"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Simple Endoscopy Score for Crohn's Disease (SES-CD)",
+     "Clinical Remission",
+     "Clinical Response",
+     "Endoscopic and Clinical Improvement",
+     "Normalization of C-reactive Protein",
+     "Normalization of Fecal Calprotectin",
+     "Number of Participants Achieving Biomarker and Clinical Composite Improvement",
+     "Number of Participants Positive for Anti-drug Antibody (ADA)",
+     "Number of Participants With Positive Neutralizing Anti-Bodies (NAB)",
+     "Serum Concentration of Tulisokibart",
+     "Two Component Patient-reported Outcome (PRO-2) Remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2023-11-01",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": true,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "OLE Tulisokibart 100 mg",
+      "description": "After completing the 12-week Induction Period, eligible participants have the option to enter the OLE Period for up to 170 weeks. Participants are randomized into the OLE Period to receive 100 mg tulisokibart by IV infusion every 4 weeks (q4w). At the discretion of the investigator, participants may titrate up to 250 mg Q4W if disease activity is not adequately controlled."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "OLE Tulisokibart 250 mg",
+      "description": "After completing the 12-week Induction Period, eligible participants have the option to enter the OLE Period for up to 170 weeks. Participants are randomized into the OLE Period to receive 250 mg tulisokibart by IV infusion q4w."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Induction Tulisokibart",
+      "description": "During the 12-week Induction Period, participants receive tulisokibart administered by intravenous (IV) infusion at 1000 mg at Week 0 and 500 mg at Weeks 2, 6, and 10."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_I8K5nPKWsXt8PPdnE3WIGmnTaY9",
+    "nctId": null,
+    "registryId": "ChiCTR2300076210",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=207196",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=207196",
+    "briefTitle": "A randomized controlled, multicenter clinical trial of healing (ulcerated enema II) for mild to moderate ulcerative colitis (active phase)",
+    "officialTitle": "A randomized controlled, multicenter clinical trial of healing (ulcerated enema II) for mild to moderate ulcerative colitis (active phase)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-10-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 160,
+    "enrollmentType": null,
+    "sponsorName": "Nanjing Hospital of Traditional Chinese Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Nanjing Hospital of Traditional Chinese Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_JLHhObK0Y3OZFGg7MIqpc9wie2X",
+      "name": "Nanjing Traditional Chinese Medicine Hospital",
+      "rorId": "016k98t76",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Mild to moderate ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "In addition to the control group, a recessed enema was added once a night for 2 weeks",
+     "Control group:According to the \"2018 Consensus Opinion on the Diagnosis and Treatment of Inflammatory Bowel Disease\" for the treatment of mild to moderate ulcerative colitis, all subjects were given oral mesalamine 3g or divided doses"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical response rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical remission",
+     "Mucosal healing rate",
+     "Mitigation maintenance situation",
+     "Efficacy of TCM symptoms"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_U5VP2qg2jK9kbaz5zmkq0Juhdlu",
+    "nctId": "NCT06430801",
+    "registryId": "NCT06430801",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06430801",
+    "url": "https://clinicaltrials.gov/study/NCT06430801",
+    "briefTitle": "A Study to Evaluate the Efficacy and Safety of Tulisokibart (MK-7240) in Participants With Moderate to Severe Crohn's Disease (MK-7240-008)",
+    "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Program to Evaluate the Efficacy and Safety of Tulisokibart in Participants With Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "The purpose of this protocol is to evaluate the efficacy and safety of tulisokibart in participants with moderately to severely active Crohn's disease. Study 1's primary hypotheses are that at least 1 tulisokibart dose level is superior to placebo in the proportion of participants achieving clinical remission per Crohn's Disease Activity Index score (\\<150, US/FDA) or per stool frequency and abdominal pain score (EU/EMA) and in the proportion of participants achieving endoscopic response at Week 52 (US/FDA and EU/EMA), and that at least 1 tulisokibart dose level is superior to placebo in the proportion of participants achieving clinical remission per Crohn's Disease Activity Index score (\\<150, US/FDA) or per stool frequency and abdominal pain score (EU/EMA) and in the proportion of participants achieving endoscopic response at Week 12 (US/FDA and EU/EMA). Study 2's primary hypothesis is that at least 1 tulisokibart dose level is superior to placebo in the proportion of participants achieving clinical remission per Crohn's Disease Activity Index score (\\<150, US/FDA) or stool frequency and abdominal pain score (EU/EMA) and in the proportion of participants achieving endoscopic response at Week 12 (US/FDA and EU/EMA).",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-06-05",
+    "primaryCompletionDate": "2028-10-30",
+    "completionDate": "2029-11-12",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1200,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "SC Tulisokibart",
+     "IV Tulisokibart",
+     "IV Placebo",
+     "SC Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES",
+     "JP",
+     "LV",
+     "AU",
+     "IL",
+     "FR",
+     "MY",
+     "NL",
+     "US",
+     "TR",
+     "KR",
+     "GR",
+     "NZ",
+     "HU",
+     "SK",
+     "IT",
+     "CA",
+     "CH",
+     "GE",
+     "CN",
+     "RS",
+     "MX",
+     "DE",
+     "CO",
+     "BR",
+     "GB",
+     "CZ",
+     "RO",
+     "PL",
+     "ZA",
+     "CL",
+     "DK",
+     "SE",
+     "IE",
+     "BE",
+     "PT",
+     "HK",
+     "AT",
+     "UA",
+     "FI",
+     "LT",
+     "PE",
+     "SA",
+     "HR",
+     "DO",
+     "SG",
+     "TW"
+    ],
+    "keywords": [],
+    "orgStudyId": "7240-008",
+    "secondaryIds": [
+     "MK-7240-008",
+     "2023-508636-61-00",
+     "U1111-1298-6080",
+     "jRCT2031240196"
+    ],
+    "primaryOutcomeMeasures": [
+     "Study 1 [EU/EMA Only]: Percentage of Participants Achieving Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 12",
+     "Study 1 [EU/EMA Only]: Percentage of Participants Achieving Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 52",
+     "Study 1 [US/FDA Only]: Percentage of Participants Achieving Clinical Remission per CDAI Score at Week 12",
+     "Study 1 [US/FDA Only]: Percentage of Participants Achieving Clinical Remission per Crohn's Disease Activity Index (CDAI) Score at Week 52",
+     "Study 1: Percentage of Participants Achieving Endoscopic Response at Week 12",
+     "Study 1: Percentage of Participants Achieving Endoscopic Response at Week 52",
+     "Study 2 [EU/EMA Only]: Percentage of Participants Achieving Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 12",
+     "Study 2 [US/FDA Only]: Percentage of Participants Achieving Clinical Remission per CDAI Score at Week 12",
+     "Study 2: Percentage of Participants Achieving Endoscopic Response at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Study 1 [EU/EMA Only]: Mean Change From Baseline in Inflammatory Bowel Disease Questionnaire (IBDQ) Score at Week 52",
+     "Study 1 [EU/EMA Only]: Percentage of Participants Achieving Clinical Remission per CDAI Score at Week 12",
+     "Study 1 [EU/EMA Only]: Percentage of Participants Achieving Clinical Remission per CDAI Score at Week 52",
+     "Study 1 [EU/EMA Only]: Percentage of Participants Achieving Corticosteroid-Free Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 52",
+     "Study 1 [US/FDA Only]: Percentage of Participants Achieving Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 12",
+     "Study 1 [US/FDA Only]: Percentage of Participants Achieving Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 52",
+     "Study 1 [US/FDA Only]: Percentage of Participants Achieving Corticosteroid-Free Clinical Remission per CDAI Score at Week 52",
+     "Study 1 and 2: Percentage of Participants in Diagnostic Assay Positive (Dx+) Subpopulation Achieving Clinical Remission per CDAI Score at Week 12",
+     "Study 1 and 2: Percentage of Participants in Dx+ Subpopulation Achieving Endoscopic Response at Week 12",
+     "Study 1: Mean Change From Baseline in FACIT-Fatigue Score at Week 52",
+     "Study 1: Mean Change From Baseline in Functional Assessment of Chronic Illness Therapy - Fatigue (FACIT-Fatigue) Score at Week 12",
+     "Study 1: Number of Participants Who Discontinue Study Intervention due to an AE",
+     "Study 1: Number of Participants Who Experienced an Adverse Event (AE)",
+     "Study 1: Percentage of Participants Achieving Clinical Remission per CDAI Score and Endoscopic Remission at Week 52",
+     "Study 1: Percentage of Participants Achieving Clinical Remission per Stool Frequency, Abdominal Pain Score, and Endoscopic Remission at Week 52",
+     "Study 1: Percentage of Participants Achieving Endoscopic Remission at Week 12",
+     "Study 1: Percentage of Participants Achieving Endoscopic Remission at Week 52",
+     "Study 1: Percentage of Participants Achieving Sustained Clinical Remission per CDAI at Both Week 12 and Week 52",
+     "Study 1: Percentage of Participants With Clinical Response (Decrease From Baseline at Least 100 Points) or Clinical Remission (<150) per CDAI Score at Week 6",
+     "Study 1: Percentage of Participants With Clinical Response per CDAI Score (Decrease From Baseline of \u2265100 Points) at Week 12",
+     "Study 1: Percentage of Participants With Clinical Response per CDAI Score (Decreased From Baseline of \u2265100 Points) at Week 52",
+     "Study 1: Percentage of Participants With Ulcer-Free Endoscopy at Week 52",
+     "Study 2 [EU/EMA Only]: Mean Change From Baseline in IBDQ Score at Week 12",
+     "Study 2 [EU/EMA Only]: Percentage of Participants Achieving Clinical Remission per CDAI Score at Week 12",
+     "Study 2 [US/FDA Only]: Percentage of Participants Achieving Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 12",
+     "Study 2: Mean Change From Baseline in FACIT-Fatigue Score at Week 12",
+     "Study 2: Number of Participants Who Discontinue Study Intervention due to an AE",
+     "Study 2: Number of Participants Who Experienced an AE",
+     "Study 2: Percentage of Participants Achieving Endoscopic Remission at Week 12",
+     "Study 2: Percentage of Participants With Clinical Response (Decreased From Baseline of \u2265100 Points) or Clinical Remission (<150) per CDAI Score at Week 6",
+     "Study 2: Percentage of Participants With Clinical Response per CDAI Score (Decreased From Baseline of \u2265100 Points) at Week 12",
+     "Study 2: Percentage of Participants With Ulcer-Free Endoscopy at Week 12"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Study 1: Placebo",
+      "description": "Participants receive IV placebo, followed by an SC placebo regimen."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Study 2: Placebo",
+      "description": "Participants receive IV placebo."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: High Dose Extension",
+      "description": "Participants receive a high dose SC tulisokibart regimen. Participants may continue in this arm after completing participation in their original arm, if they meet protocol-specific prerequisites."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 2: High Dose Extension",
+      "description": "Participants receive a high dose SC tulisokibart regimen. Participants may continue in this arm only after completing participation in their original arm, if they meet protocol-specific prerequisites."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: Low Dose Extension",
+      "description": "Participants receive a low dose SC tulisokibart and placebo regimen. Participants may continue in this arm after completing participation in their original arm, if they meet protocol-specific prerequisites."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 2: Low Dose Extension",
+      "description": "Participants receive a low dose SC tulisokibart regimen. Participants may continue in this arm only after completing participation in their original arm, if they meet protocol-specific prerequisites."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: High Dose Induction, Low Dose Maintenance",
+      "description": "Participants receive high dose IV tulisokibart, followed by a low dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 2: High Dose Induction",
+      "description": "Participants receive high dose IV tulisokibart."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: High Dose Induction, High Dose Maintenance",
+      "description": "Participants receive high dose intravenous (IV) tulisokibart, followed by a high dose subcutaneous (SC) tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 1: Low Dose Induction, Low Dose Maintenance",
+      "description": "Participants receive low dose IV tulisokibart, followed by a low dose SC tulisokibart regimen."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Study 2: Low Dose Induction",
+      "description": "Participants receive low dose IV tulisokibart."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Da0AJJ2KG3yHTXGELkCky7RBQLe",
+    "nctId": "NCT07463183",
+    "registryId": "NCT07463183",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07463183",
+    "url": "https://clinicaltrials.gov/study/NCT07463183",
+    "briefTitle": "A Study to Evaluate Efficacy and Safety of MK-8690 in Participants With Moderately to Severely Active Ulcerative Colitis (MK-8690-002)",
+    "officialTitle": "A Phase 2a Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of MK-8690 in Adult Participants With Moderately to Severely Active Ulcerative Colitis",
+    "briefSummary": "The purpose of this protocol is to evaluate the efficacy of MK-8690 in participants with moderately to severely active ulcerative colitis. The primary hypothesis is that MK-8690 is superior to placebo with respect to the proportion of participants achieving clinical remission per Modified Mayo Score at Week 12.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-03-24",
+    "primaryCompletionDate": "2027-10-28",
+    "completionDate": "2028-12-21",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": null,
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis Ulcerative",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "MK-8690",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL",
+     "US",
+     "KR",
+     "GR",
+     "CO",
+     "IT",
+     "DE",
+     "GB",
+     "CL",
+     "PL",
+     "FR",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "8690-002",
+    "secondaryIds": [
+     "MK-8690-002",
+     "2025-523479-49-00",
+     "U1111-1326-7763"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants Achieving Clinical Remission Per Modified Mayo Score (MMS) at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants Achieving Clinical Remission Per Partial Modified Mayo Score (pMMS) at Week 12",
+     "Percentage of Participants Achieving Clinical Response Per MMS at Week 12",
+     "Percentage of Participants Achieving Histologic-Endoscopic Mucosal Improvement (HEMI) at Week 12",
+     "Percentage of Participants Who Discontinued Study Intervention Due to an AE",
+     "Percentage of Participants With Endoscopic Improvement at Week 12",
+     "Percentage of Participants With One or More Adverse Events (AEs)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Period 2: MK-8690",
+      "description": "Participants who do not respond to treatment in Period 1 (regardless of treatment assignment in Period 1) will receive MK-8690 via subcutaneous injection for 12 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Period 3: MK-8690",
+      "description": "Participants who respond to treatment in either Period 1 or Period 2 will receive additional MK-8690 via subcutaneous injection for up to approximately 42 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Period 1: MK-8690",
+      "description": "Participants will receive MK-8690 via subcutaneous injection for 12 weeks."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Period 1: Placebo",
+      "description": "Participants will receive placebo via subcutaneous injection for 12 weeks."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_6bGjYmBXazAXmvpQLz1mUjlYZRg",
+    "nctId": null,
+    "registryId": "CTIS2025-523479-49-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-523479-49-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-523479-49-00",
+    "briefTitle": "A clinical trial of MK-8690 in people with ulcerative colitis (MK-8690-002)",
+    "officialTitle": "A Phase 2a Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of MK-8690 in Adult Participants with Moderately to Severely Active Ulcerative Colitis - MK-8690-002",
+    "briefSummary": "Main Objective: To evaluate the efficacy of MK-8690 compared to placebo as assessed by the proportion of participants achieving clinical remission per Modified Mayo Score at Week 12.\n\nSecondary Objective: To evaluate the safety and tolerability of MK-8690., To evaluate the efficacy of MK-8690 compared to placebo as assessed by the proportion of participants achieving a clinical response per Modified Mayo Score at Week 12., To evaluate the efficacy of MK-8690 compared to placebo as assessed by the proportion of participants with endoscopic improvement at Week 12., To evaluate the efficacy of MK-8690 compared to placebo as assessed by the proportion of participants achieving clinical remission per partial Modified Mayo Score at Week 12., To evaluate the efficacy of MK-8690 compared to placebo as assessed by the proportion of participants achieving histologic-endoscopic mucosal improvement at Week 12.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-07-29",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 106,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis ulcerative",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Placebo for MK-8690",
+     "MK-8690"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CA",
+     "CL",
+     "CO",
+     "KR",
+     "US",
+     "GB",
+     "FR",
+     "DE",
+     "GR",
+     "IT",
+     "NL",
+     "PL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1326-7763",
+     "161509"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Percentage of Participants Achieving Clinical Remission Per Modified Mayo Score (MMS) at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):Percentage of Participants With One or More Adverse Events (AEs)",
+     "Secondary end point(s):Percentage of Participants Who Discontinued Study Intervention Due to an AE",
+     "Secondary end point(s):Percentage of Participants Achieving Clinical Response Per MMS at Week 12",
+     "Secondary end point(s):Percentage of Participants With Endoscopic Improvement at Week 12",
+     "Secondary end point(s):Percentage of Participants Achieving Clinical Remission Per Partial Modified Mayo Score (pMMS) at Week 12",
+     "Secondary end point(s):Percentage of Participants Achieving Histologic-Endoscopic Mucosal Improvement at Week 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2rvdQyRBJP4uCXmVyCAkYG8RQlb",
+    "nctId": "NCT04924114",
+    "registryId": "NCT04924114",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04924114",
+    "url": "https://clinicaltrials.gov/study/NCT04924114",
+    "briefTitle": "A Study of MK-6194 (PT101) in Participants With Active Ulcerative Colitis (UC) (MK-6194-002)",
+    "officialTitle": "A Phase 1b, Randomized, Adaptive, Double-Blind, Placebo-Controlled, Multicenter Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Multiple Doses of PT101 in Subjects With Active Ulcerative Colitis",
+    "briefSummary": "The purpose of this study is to evaluate the safety, tolerability, pharmacokinetics, pharmacodynamics and immunogenicity of MK-6194 in participants with active UC.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-10-14",
+    "primaryCompletionDate": "2024-01-08",
+    "completionDate": "2024-07-15",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 57,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "MK-6194",
+     "MK-6194-matching placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "GB",
+     "DE",
+     "HU",
+     "MD",
+     "US",
+     "UA",
+     "PL",
+     "GE"
+    ],
+    "keywords": [],
+    "orgStudyId": "6194-002",
+    "secondaryIds": [
+     "2021-000093-28",
+     "PT101-201"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants Who Experienced an Adverse Event (AE)",
+     "Number of Participants Who Interrupted or Discontinued Study Treatment Due to an AE"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Apparent Clearance (CL/F) of MK-6194",
+     "Apparent Half-life (t1/2) of MK-6194",
+     "Apparent Volume of Distribution (Vd/F) of MK-6194",
+     "Area Under the Concentration Time-curve From Time 0 to the Last Quantifiable Concentration (AUC0-t)",
+     "Area Under the Curve From Time 0 to Infinity (AUC0-inf) of MK-6194",
+     "Change in Number of Conventional T Cells (Tcons) in Whole Blood",
+     "Change in Number of Natural Killer (NK) Cells in Whole Blood",
+     "Change in Number of Peripheral Regulatory T-cells (Tregs) in Whole Blood",
+     "Maximum Concentration (Cmax) of MK-6194",
+     "Minimum Concentration (Cmin) of MK-6194",
+     "Time to Cmax (Tmax) of MK-6194",
+     "Titer of Anti-drug Antibody (ADA) to MK-6194"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2025-03-24",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants received MK- 6194-matching placebo via subcutaneous injection, administered either at interval 1 or interval 2"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MK-6194 High Dose- Interval 1 (Less Frequent)",
+      "description": "Participants received high dose MK-6194 at specified less frequent intervals"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MK-6194 High Dose- Interval 2 (More Frequent)",
+      "description": "Participants received high dose of MK-6194 at specified more frequent intervals"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MK-6194 Low Dose - Interval 1 (Less Frequent)",
+      "description": "Participants received low dose of MK-6194 at specified less frequent intervals"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MK-6194 Medium Dose- Interval 2 (More Frequent)",
+      "description": "Participants received medium dose of MK-6194 at specified more frequent intervals"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_5SW1eZEHOFMAoFOgwSfQpAceDTV",
+    "nctId": null,
+    "registryId": "CTRI/2022/08/044613",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=69948",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=69948",
+    "briefTitle": "To study the effect of Tofacitinib along with corticosteroids in patients with acute severe ulcerative colitis.",
+    "officialTitle": "A Prospective PlaceboControlled Randomized ClinicalStudy Of Tofacitinib As AnAdjunct to corticosteroids inAcute Severe Ulcerative Colitis",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "SUSPENDED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-08-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "Dr Ajit Sood",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Dr Ajit Sood",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis, unspecified"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Patients with acute severe ulcerative colitis",
+     "Intravenous hydrocortisone (300 mg per day in three divided doses) plus Tofacitinib (10 mg thrice daily) for 7 days",
+     "Intravenous hydrocortisone (300 mg per day in three divided doses) plus Placebo (thrice daily) for 7 days"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NIL"
+    ],
+    "primaryOutcomeMeasures": [
+     "The effectiveness of tofacitinib as adjunctive therapy to intravenous hydrocortisone in patients with ASUC will be evaluated. This will see the response of tofacitinib in achieving remission in patients with ASUC (Timepoint: 7 days Drug or placebo therapy 14th day Follow up 8 weeks Follow up)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The effectiveness of Tofacitinib in patients with ASUC. (Timepoint: After 8 weeks Follow up)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_IrupTcH60fEy5fAiigS8hgoeESW",
+    "nctId": null,
+    "registryId": "ChiCTR2200065388",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=183490",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=183490",
+    "briefTitle": "\"Equalling\": Development and application of a comprehensive evaluation model for ulcerative colitis based on peripheral blood cell counts",
+    "officialTitle": "\"Equalling\": Development and application of a comprehensive evaluation model for ulcerative colitis based on peripheral blood cell counts",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": null,
+    "startDate": "2022-11-03",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1000,
+    "enrollmentType": null,
+    "sponsorName": "the Second Affiliated Hospital of Harbin Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "the Second Affiliated Hospital of Harbin Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_fFHW2chRfC63il3qmgbiccE1pt",
+      "name": "Second Affiliated Hospital of Harbin Medical University",
+      "rorId": "03s8txj32",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "1. Extent: Montreal classification",
+     "2. Severity: Mayo score, Truelove & Witts score, Mayo endoscopic score and Degree of Ulcerative colitis Burden of Luminal INflammation (DUBLIN) score.",
+     "Index test:Complete blood count: WBC, NEUT%, LYMPH%, MONO%, EO%, BASO%, NEUT, LYMPH, MONO, EO, BASO, HGB, RBC, HCT, MCV, MCH, MCHC, RDW-CV, RDW-SD, PLT, MPV, PDW, PCT, P-LCR."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "complete blood count",
+     "Colonoscopy"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

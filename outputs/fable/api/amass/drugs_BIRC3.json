@@ -1,0 +1,77 @@
+{
+ "core": "drugcore",
+ "query": "BIRC3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_QOhTlwvLtBj3RudJp1YvMXk9erI",
+    "chemblId": "CHEMBL3039522",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3039522",
+    "name": "BIRINAPANT",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 21 investigational indications.",
+    "synonyms": [
+     "Birinapant",
+     "TL-32711",
+     "TL32711"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "PKWRMUKBEYJEIX-DXXQBUJASA-N",
+    "canonicalSmiles": "CC[C@H](NC(=O)[C@H](C)NC)C(=O)N1C[C@@H](O)C[C@H]1Cc1c(-c2[nH]c3cc(F)ccc3c2C[C@@H]2C[C@H](O)CN2C(=O)[C@H](CC)NC(=O)[C@H](C)NC)[nH]c2cc(F)ccc12",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "cIAP1/cIAP2 inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000023445",
+        "symbol": "BIRC3",
+        "name": "baculoviral IAP repeat containing 3",
+        "synonyms": [
+         "cIAP2",
+         "hiap-1",
+         "MIHC",
+         "RNF49",
+         "MALT2",
+         "c-IAP2",
+         "API2",
+         "C-IAP2",
+         "hIAP-1",
+         "hIAP1",
+         "AIP1",
+         "CIAP2",
+         "HAIP1",
+         "HIAP1",
+         "IAP-1"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000110330",
+        "symbol": "BIRC2",
+        "name": "baculoviral IAP repeat containing 2",
+        "synonyms": [
+         "cIAP1",
+         "hiap-2",
+         "MIHB",
+         "RNF48",
+         "c-IAP1",
+         "API1",
+         "C-IAP1",
+         "hIAP-2",
+         "hIAP2",
+         "HIAP2",
+         "Hiap-2",
+         "IAP-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

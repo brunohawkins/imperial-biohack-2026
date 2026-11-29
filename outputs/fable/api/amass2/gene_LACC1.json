@@ -1,0 +1,142 @@
+{
+ "core": "genecore",
+ "query": "LACC1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_F0XjGmy7OTSfRKFfgMWKu8b4WNu",
+    "ensemblGeneId": "ENSG00000179630",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26789",
+    "symbol": "LACC1",
+    "name": "laccase domain multifunctional purine nucleosidase 1",
+    "synonyms": [
+     "FLJ38725",
+     "FAMIN",
+     "C13orf31",
+     "JUVAR"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes an oxidoreductase that promotes fatty-acid oxidation, with concomitant inflammasome activation, mitochondrial and NADPH-oxidase-dependent reactive oxygen species production, and bactericidal activity of macrophages. The encoded protein forms a complex with fatty acid synthase on peroxisomes and is thought to be modulated by peroxisome proliferator-activated receptor signaling events. Naturally occurring mutations in this gene are associated with inflammatory bowel disease, Behcet's disease, leprosy, ulcerative colitis, early-onset Crohn's disease, and systemic juvenile idiopathic arthritis. [provided by RefSeq, Apr 2017]",
+    "location": "13q14.11",
+    "chromosome": "13",
+    "strand": "+",
+    "entrezGeneId": "144811",
+    "hgncId": "HGNC:26789",
+    "uniprotIds": [
+     "Q8IV20"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3927",
+      "name": "Carbon-nitrogen lyases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000325686.7",
+     "NM_153218.4"
+    ],
+    "omimId": [
+     "613409"
+    ],
+    "orphanet": "454001",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 162,
+      "expected": 167.98,
+      "oe": 0.9644,
+      "oeLower": 0.8488,
+      "oeUpper": 1.0986,
+      "constraintZ": 0.2754
+     },
+     "missense": {
+      "observed": 426,
+      "expected": 511.22,
+      "oe": 0.8333,
+      "oeLower": 0.7699,
+      "oeUpper": 0.9028,
+      "constraintZ": 1.6075
+     },
+     "lossOfFunction": {
+      "observed": 25,
+      "expected": 34.807,
+      "oe": 0.7182,
+      "oeLower": 0.5234,
+      "oeUpper": 1.0031,
+      "loeuf": 1.0031,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 10663
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 4,
+     "meanGeneEffect": 0.0414,
+     "medianGeneEffect": 0.0459,
+     "minGeneEffect": -0.7618,
+     "topDependencies": [
+      {
+       "cellLineName": "HCC2998",
+       "depmapId": "ACH-001081",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.7618,
+       "expression": null
+      },
+      {
+       "cellLineName": "MOG-G-UVW",
+       "depmapId": "ACH-001126",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.6188,
+       "expression": null
+      },
+      {
+       "cellLineName": "SNU-81",
+       "depmapId": "ACH-000991",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5697,
+       "expression": 2.8867
+      },
+      {
+       "cellLineName": "Becker",
+       "depmapId": "ACH-001016",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.567,
+       "expression": 1.2491
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

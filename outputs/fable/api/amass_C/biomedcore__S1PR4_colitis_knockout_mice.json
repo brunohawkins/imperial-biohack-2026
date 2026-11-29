@@ -1,0 +1,311 @@
+{
+ "core": "biomedcore",
+ "query": "S1PR4 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_9mZQe3GaU6yk2i37kVeZ2KGlK3F",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1158/2326-6074.cricimteatiaacr18-a209",
+    "url": "https://doi.org/10.1158/2326-6074.cricimteatiaacr18-a209",
+    "title": "Targeting immune cell-specific sphingosine-1-phosphate receptor 4 to restore antitumor immunity resulting in improved therapy response",
+    "abstract": "Abstract The inflammatory tumor microenvironment is a critical element of tumor development and progression, as well as a parameter predicting the response to cancer treatment. An increased abundance of suppressive immune cells such as tumor-associated macrophages (TAMs) and regulatory T-cells (Tregs) appears thereby as a limiting factor for a successful treatment due to the inhibition of tumoricidal lymphocytes such as cytotoxic CD8+ T-cells. The bioactive lipid sphingosine-1-phosphate (S1P), which signals mainly through its five G-protein-coupled receptors (S1PR1-5), emerges as an important regulator of carcinogenesis that promotes tumor growth, angiogenesis and metastasis, among others, by affecting tumor immunity. We investigated S1PR4, which is exclusively expressed by immune cells, as a potential regulator of antitumor immunity. Using a transgenic mouse model of spontaneous invasive ductal mammary carcinoma (PyMT mice) and the AOM/DSS model of colitis-associated cancer, we show that S1PR4 deficiency (S1PR4-/-) leads to a significant decrease in lung metastasis and a delay of tumor growth in case of the PyMT breast cancer model and reduced colon tumor incidence and size in S1PR4-/- mice subjected to the AOM/DSS model. S1PR4-/- PyMT tumors contained macrophages with an altered activation profile, characterized by reduced IL-10, IL-1\u03b2 and IL-6 production. Likely as a consequence, S1PR4-/- mice showed a less immunosuppressive lymphocyte infiltrate composed of reduced Tregs and Th17 cells, but increased cytotoxic CD8+ T-cell numbers. Interestingly, AOM/DSS-treated colons of S1PR4-/- mice also displayed a marked increase in CD8+ intestinal epithelial lymphocytes, underlining the negative impact of S1PR4 signaling on CD8+ T-cell abundance during tumor development. Next, we asked whether increased CD8+ T-cell numbers in S1PR4-/- tumors would increase the efficacy of chemotherapy or immunotherapy. Indeed, S1PR4-/- PyMT mice exhibited a significantly improved response to treatment with doxorubicin (DXR), characterized by the absence of relapse, whereas WT PyMT tumors relapsed after DXR treatment. This enhanced tumor control was strictly CD8+ T-cell dependent, as shown by experiments utilizing CD8 antibody depletion in combination with DXR treatment. Finally, using a MC38 colon adenocarcinoma model, where MC38 cells were engrafted into the flanks of WT and S1PR4-/- mice, we demonstrate a synergistic effect of S1PR4 depletion and anti-PD-1 immunotherapy reflected by reduced tumor growth and an increased survival rate of tumor-bearing S1PR4-/- compared to WT mice. A similar effect of additional tumor growth reduction by combinatorial anti-PD-1 treatment was seen in S1PR4-/- PyMT mice compared to their WT counterpart, although less pronounced compared to the MC38 allograft model. Taken together, our data indicate that S1PR4 depletion restores antitumor immunity by, among other mechanisms, increasing CD8+ T-cell abundance, translating into enhanced response to chemotherapy and anti-PD-1 immunotherapy. Thus, we reveal the potential of S1PR4 as a target to improve cancer therapy. Citation Format: Catherine Olesch, Evelyn Sirait-Fischer, Bernhard Br\u00fcne, Andreas Weigert. Targeting immune cell-specific sphingosine-1-phosphate receptor 4 to restore antitumor immunity resulting in improved therapy response [abstract]. In: Proceedings of the Fourth CRI-CIMT-EATI-AACR International Cancer Immunotherapy Conference: Translating Science into Survival; Sept 30-Oct 3, 2018; New York, NY. Philadelphia (PA): AACR; Cancer Immunol Res 2019;7(2 Suppl):Abstract nr A209.",
+    "authors": [
+     "Catherine Olesch",
+     "Evelyn Sirait\u2010Fischer",
+     "Bernhard Br\u00fcne",
+     "Andreas Weigert"
+    ],
+    "journal": "Cancer Immunology Research",
+    "issn": "2326-6066",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2019-02-01",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 1,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Immune system",
+     "Cytotoxic T cell",
+     "Cancer research",
+     "S1PR1",
+     "Tumor microenvironment",
+     "Immunology",
+     "CD8",
+     "Metastasis",
+     "Tumor progression",
+     "Angiogenesis",
+     "Immunotherapy",
+     "Biology",
+     "Cancer",
+     "Medicine",
+     "Internal medicine",
+     "Vascular endothelial growth factor A",
+     "Vascular endothelial growth factor"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_SpGR9Tk57l7eMAH3PP9nAIfECsW",
+    "pmid": "39188715",
+    "pmcid": "PMC11345157",
+    "doi": "10.3389/fimmu.2024.1427509",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39188715/",
+    "title": "Sphingosine-1-Phosphate Receptor 4 links neutrophils and early local inflammation to lymphocyte recruitment into the draining lymph node to facilitate robust germinal center formation",
+    "abstract": "The successful development of germinal centers (GC) relies heavily on innate mechanisms to amplify the initial inflammatory cascade. In addition to their role in antigen presentation, innate cells are essential for the redirection of circulating lymphocytes toward the draining lymph node (dLN) to maximize antigen surveillance. Sphingosine-1-Phosphate (S1P) and its receptors (S1PR1-5) affect various aspects of immunity; however, the role of S1PR4 in regulating an immune response is not well understood. Here we use a footpad model of localized TH1 inflammation to carefully monitor changes in leukocyte populations within the blood, the immunized tissue, and the dLN. Within hours of immunization, neutrophils failed to adequately mobilize and infiltrate into the footpad tissue of S1PR4-/- mice, thereby diminishing the local vascular changes thought to be necessary for redirecting circulating cells toward the inflamed region. Neutrophil depletion with anti-Ly6G antibodies significantly reduced early tissue edema as well as the redirection and initial accumulation of nai\u0308ve lymphocytes in dLN of WT mice, while the effects were less prominent or absent in S1PR4-/- dLN. Adoptive transfer experiments further demonstrated that the lymphocyte homing deficiencies in vivo were not intrinsic to the donor S1PR4-/- lymphocytes, but were instead attributed to differences within the S1PR4-deficient host. Reduced cell recruitment in S1PR4-/- mice would seed the dLN with fewer antigen-respondent lymphocytes and indeed, dLN hypertrophy at the peak of the immune response was severely diminished, with attenuated GC and activation pathways in these mice. Histological examination of the S1PR4-/- dLN also revealed an underdeveloped vascular network with reduced expression of the leukocyte tethering ligand, PNAd, within high endothelial venule regions, suggesting inadequate growth of the dLN meant to support a robust GC response. Thus, our study reveals that S1PR4 may link early immune modulation by neutrophils to the initial recruitment of circulating lymphocytes and downstream expansion and maturation of the dLN, thereby contributing to optimal GC development during an adaptive response.",
+    "authors": [
+     "Andrea J. Luker",
+     "Abigail M. Wukitch",
+     "Joseph M. Kulinski",
+     "Sundar Ganesan",
+     "Juraj Kab\u00e1t",
+     "Justin Lack",
+     "Pamela A. Frischmeyer\u2010Guerrerio",
+     "Dean D. Metcalfe",
+     "Ana Olivera"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "15",
+    "language": "eng",
+    "publicationDate": "2024-08-12",
+    "lastUpdateDate": "2026-10-05",
+    "createDate": "2026-10-05",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Intramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 4,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Mice",
+     "Germinal Center",
+     "Inflammation",
+     "Lymph Nodes",
+     "Lymphocytes",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Neutrophils",
+     "Sphingosine-1-Phosphate Receptors",
+     "Th1 Cells"
+    ],
+    "keywords": [
+     "Sphingosine-1-phosphate receptor 4",
+     "germinal center reactions",
+     "inflammation",
+     "innate cells",
+     "lymph node hypertrophy",
+     "neutrophils"
+    ],
+    "substances": [
+     "Sphingosine-1-Phosphate Receptors",
+     "S1pr4 protein, mouse"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_PgQHrOGKzvqPqiA4W2eT83hL7zc",
+    "pmid": "34890841",
+    "pmcid": "PMC8810559",
+    "doi": "10.1016/j.jcmgh.2021.12.002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34890841/",
+    "title": "Sphingosine 1-Phosphate Receptor 4 Promotes Nonalcoholic Steatohepatitis by Activating NLRP3 Inflammasome",
+    "abstract": "BACKGROUND & AIMS: \nSphingosine 1-phosphate receptors (S1PRs) are a group of G-protein-coupled receptors that confer a broad range of functional effects in chronic inflammatory and metabolic diseases. S1PRs also may mediate the development of nonalcoholic steatohepatitis (NASH), but the specific subtypes involved and the mechanism of action are unclear.\nMETHODS: \nWe investigated which type of S1PR isoforms is activated in various murine models of NASH. The mechanism of action of S1PR4 was examined in hepatic macrophages isolated from high-fat, high-cholesterol diet (HFHCD)-fed mice. We developed a selective S1PR4 functional antagonist by screening the fingolimod (2-amino-2-[2-(4- n -octylphenyl)ethyl]-1,3- propanediol hydrochloride)-like sphingolipid-focused library.\nRESULTS: \nThe livers of various mouse models of NASH as well as hepatic macrophages showed high expression of S1pr4. Moreover, in a cohort of NASH patients, expression of S1PR4 was 6-fold higher than those of healthy controls. S1pr4+/- mice were protected from HFHCD-induced NASH and hepatic fibrosis without changes in steatosis. S1pr4 depletion in hepatic macrophages inhibited lipopolysaccharide-mediated Ca++ release and deactivated the Nod-like receptor pyrin domain-containning protein 3 (NLRP3) inflammasome. S1P increased the expression of S1pr4 in hepatic macrophages and activated NLRP3 inflammasome through inositol trisphosphate/inositol trisphosphate-receptor-dependent [Ca++] signaling. To further clarify the biological function of S1PR4, we developed SLB736, a novel selective functional antagonist of SIPR4. Similar to S1pr4+/- mice, administration of SLB736 to HFHCD-fed mice prevented the development of NASH and hepatic fibrosis, but not steatosis, by deactivating the NLRP3 inflammasome.\nCONCLUSIONS: \nS1PR4 may be a new therapeutic target for NASH that mediates the activation of NLRP3 inflammasome in hepatic macrophages.",
+    "authors": [
+     "Chung Hwan Hong",
+     "Myoung Seok Ko",
+     "Jae Hyun Kim",
+     "Hyun-kyung Cho",
+     "Chi\u2010Ho Lee",
+     "Ji Eun Yoon",
+     "Ji Young Yun",
+     "In\u2010Jeoung Baek",
+     "Jung Eun Jang",
+     "Seung Eun Lee",
+     "Yun Kyung Cho",
+     "Ji Yeon Baek",
+     "Soo Jin Oh",
+     "Bong Yong Lee",
+     "Joon Seo Lim",
+     "Jong\u2010Kook Lee",
+     "Sean M. Hartig",
+     "Laura Conde de la Rosa",
+     "Carmen Garc\u00eda\u2010Ruiz",
+     "Ki\u2010Up Lee",
+     "Jos\u00e9 C. Fern\u00e1ndez\u2010Checa",
+     "Ji Woong Choi",
+     "Sanghee Kim",
+     "Eun Hee Koh"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "13(3)",
+    "language": "eng",
+    "publicationDate": "2021-12-08",
+    "lastUpdateDate": "2026-03-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 40,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Humans",
+     "Inflammasomes",
+     "Mice",
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "Non-alcoholic Fatty Liver Disease",
+     "Sphingosine-1-Phosphate Receptors"
+    ],
+    "keywords": [
+     "Ca(++)",
+     "Functional Antagonist",
+     "Hepatic Macrophages",
+     "S1P"
+    ],
+    "substances": [
+     "Inflammasomes",
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "Nlrp3 protein, mouse",
+     "Sphingosine-1-Phosphate Receptors"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Hhlk94859Hfzt0ywVPjx4Afv33g",
+    "pmid": "32663191",
+    "pmcid": "PMC7524469",
+    "doi": "10.1172/JCI136928",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32663191/",
+    "title": "S1PR4 ablation reduces tumor growth and improves chemotherapy via CD8+ T cell expansion",
+    "abstract": "Tumor immunosuppression is a limiting factor for successful cancer therapy. The lipid sphingosine-1-phosphate (S1P), which signals through 5 distinct G protein-coupled receptors (S1PR1-5), has emerged as an important regulator of carcinogenesis. However, the utility of targeting S1P in tumors is hindered by S1P's impact on immune cell trafficking. Here, we report that ablation of the immune cell-specific receptor S1PR4, which plays a minor role in immune cell trafficking, delayed tumor development and improved therapy success in murine models of mammary and colitis-associated colorectal cancer through increased CD8+ T cell abundance. Transcriptome analysis revealed that S1PR4 affected proliferation and survival of CD8+ T cells in a cell-intrinsic manner via the expression of Pik3ap1 and Lta4h. Accordingly, PIK3AP1 expression was connected to increased CD8+ T cell proliferation and clinical parameters in human breast and colon cancer. Our data indicate a so-far-unappreciated tumor-promoting role of S1P by restricting CD8+ T cell expansion via S1PR4.",
+    "authors": [
+     "Catherine Olesch",
+     "Evelyn Sirait\u2010Fischer",
+     "Matthias Berkefeld",
+     "Annika F. Fink",
+     "Rosa M. Susen",
+     "Birgit Ritter",
+     "Birgitta E. Michels",
+     "Dieter Steinhilber",
+     "Florian R. Greten",
+     "Rajkumar Savai",
+     "Kazuhiko Takeda",
+     "Bernhard Br\u00fcne",
+     "Andreas Weigert"
+    ],
+    "journal": "The Journal of clinical investigation",
+    "issn": "0021-9738",
+    "volumeIssue": "130(10)",
+    "language": "eng",
+    "publicationDate": "2020-10-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-04-26",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 79,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "CD8-Positive T-Lymphocytes",
+     "Cell Proliferation",
+     "Cell Survival",
+     "Colitis",
+     "Colonic Neoplasms",
+     "Disease Progression",
+     "Female",
+     "Gene Expression Profiling",
+     "Gene Knockout Techniques",
+     "Humans",
+     "Mammary Neoplasms, Experimental",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Sphingosine-1-Phosphate Receptors",
+     "Tumor Microenvironment"
+    ],
+    "keywords": [
+     "Adaptive immunity",
+     "Cancer",
+     "G-protein coupled receptors",
+     "Immunology",
+     "Oncology"
+    ],
+    "substances": [
+     "Sphingosine-1-Phosphate Receptors",
+     "S1pr4 protein, mouse"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "core": "drugcore",
+ "query": "PTPRC",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_aVD2zlMlIiFQHt7W6IA7sCjAx0m",
+    "chemblId": "CHEMBL2109480",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109480",
+    "name": "AHN-12",
+    "description": "Unknown drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+    "synonyms": [
+     "AHN-12",
+     "Ahn-12"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE1",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Leukocyte common antigen binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000081237",
+        "symbol": "PTPRC",
+        "name": "protein tyrosine phosphatase receptor type C",
+        "synonyms": [
+         "LCA",
+         "T200",
+         "GP180",
+         "LY5",
+         "B220",
+         "CD45R",
+         "CD45",
+         "L-CA",
+         "IMD105"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_4b0sh2felDbXxL1NkyaQ8yQ1Kjn",
+    "chemblId": "CHEMBL2109630",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109630",
+    "name": "BC8 131I",
+    "description": "Unknown drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "BC8",
+     "Bc8 131i"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Leukocyte common antigen binding agent",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000081237",
+        "symbol": "PTPRC",
+        "name": "protein tyrosine phosphatase receptor type C",
+        "synonyms": [
+         "LCA",
+         "T200",
+         "GP180",
+         "LY5",
+         "B220",
+         "CD45R",
+         "CD45",
+         "L-CA",
+         "IMD105"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

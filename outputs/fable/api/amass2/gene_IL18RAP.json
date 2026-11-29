@@ -1,0 +1,154 @@
+{
+ "core": "genecore",
+ "query": "IL18RAP",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_KIoX3NdIqk928Hd8xoun1MOz5qi",
+    "ensemblGeneId": "ENSG00000115607",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5989",
+    "symbol": "IL18RAP",
+    "name": "interleukin 18 receptor accessory protein",
+    "synonyms": [
+     "AcPL",
+     "CD218b",
+     "IL-18 receptor accessory protein",
+     "IL-18RAcP",
+     "IL-1RAcPL",
+     "IL-1R-7",
+     "IL-1R7",
+     "IL-18R-beta",
+     "IL-18Rbeta",
+     "IL1R7",
+     "ACPL",
+     "CDw218b",
+     "IL18RB"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is an accessory subunit of the heterodimeric receptor for interleukin 18 (IL18), a proinflammatory cytokine involved in inducing cell-mediated immunity. This protein enhances the IL18-binding activity of the IL18 receptor and plays a role in signaling by IL18. Mutations in this gene are associated with Crohn's disease and inflammatory bowel disease, and susceptibility to celiac disease and leprosy. Alternatively spliced transcript variants of this gene have been described, but their full-length nature is not known. [provided by RefSeq, Feb 2014]",
+    "location": "2q12.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "8807",
+    "hgncId": "HGNC:5989",
+    "uniprotIds": [
+     "O95256"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "594",
+      "name": "Immunoglobulin like domain containing"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     },
+     {
+      "id": "1296",
+      "name": "TIR domain containing"
+     },
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000687160.1",
+     "NM_001393487.1"
+    ],
+    "omimId": [
+     "604509"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:5989",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 268,
+      "expected": 257.48,
+      "oe": 1.0409,
+      "oeLower": 0.9422,
+      "oeUpper": 1.1517,
+      "constraintZ": -0.3912
+     },
+     "missense": {
+      "observed": 667,
+      "expected": 704.77,
+      "oe": 0.9464,
+      "oeLower": 0.8883,
+      "oeUpper": 1.0089,
+      "constraintZ": 0.6068
+     },
+     "lossOfFunction": {
+      "observed": 37,
+      "expected": 58.092,
+      "oe": 0.6369,
+      "oeLower": 0.4899,
+      "oeUpper": 0.8379,
+      "loeuf": 0.8379,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 7896
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1228,
+     "dependentCellLines": 2,
+     "meanGeneEffect": 0.0005,
+     "medianGeneEffect": -0.0027,
+     "minGeneEffect": -0.5603,
+     "topDependencies": [
+      {
+       "cellLineName": "NCC-OS1-X2-C1",
+       "depmapId": "ACH-002778",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.5603,
+       "expression": 0.1425
+      },
+      {
+       "cellLineName": "MCF-7",
+       "depmapId": "ACH-000019",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.5096,
+       "expression": 0
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,291 @@
+{
+ "core": "genecore",
+ "query": "ITGB1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_SE3v2NA2YMHefUSdCBysDqrU8LQ",
+    "ensemblGeneId": "ENSG00000150093",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6153",
+    "symbol": "ITGB1",
+    "name": "integrin subunit beta 1",
+    "synonyms": [
+     "CD29",
+     "GPIIA",
+     "FNRB",
+     "MSK12",
+     "MDF2",
+     "VLA-BETA",
+     "VLAB"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Integrins are heterodimeric proteins made up of alpha and beta subunits. At least 18 alpha and 8 beta subunits have been described in mammals. Integrin family members are membrane receptors involved in cell adhesion and recognition in a variety of processes including embryogenesis, hemostasis, tissue repair, immune response and metastatic diffusion of tumor cells. This gene encodes a beta subunit. Multiple alternatively spliced transcript variants which encode different protein isoforms have been found for this gene. [provided by RefSeq, Jul 2008]",
+    "location": "10p11.22",
+    "chromosome": "10",
+    "strand": "-",
+    "entrezGeneId": "3688",
+    "hgncId": "HGNC:6153",
+    "uniprotIds": [
+     "P05556"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "1159",
+      "name": "Integrin beta subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000302278.8",
+     "NM_002211.4"
+    ],
+    "omimId": [
+     "135630"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:6153",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 323,
+      "expected": 316.76,
+      "oe": 1.0197,
+      "oeLower": 0.9312,
+      "oeUpper": 1.1181,
+      "constraintZ": -0.2093
+     },
+     "missense": {
+      "observed": 556,
+      "expected": 946.93,
+      "oe": 0.5872,
+      "oeLower": 0.5478,
+      "oeUpper": 0.6298,
+      "constraintZ": 5.4181
+     },
+     "lossOfFunction": {
+      "observed": 24,
+      "expected": 86.535,
+      "oe": 0.2773,
+      "oeLower": 0.2009,
+      "oeUpper": 0.39,
+      "loeuf": 0.39,
+      "pli": 1,
+      "loeufDecile": 1,
+      "loeufRank": 2136
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 221,
+     "meanGeneEffect": -0.2058,
+     "medianGeneEffect": -0.135,
+     "minGeneEffect": -2.1086,
+     "topDependencies": [
+      {
+       "cellLineName": "T3M-5",
+       "depmapId": "ACH-002042",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -2.1086,
+       "expression": 8.2611
+      },
+      {
+       "cellLineName": "HSC-4",
+       "depmapId": "ACH-000546",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -2.0109,
+       "expression": 7.0778
+      },
+      {
+       "cellLineName": "COLO 205",
+       "depmapId": "ACH-001039",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -1.991,
+       "expression": null
+      },
+      {
+       "cellLineName": "JOPACA-1",
+       "depmapId": "ACH-001353",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -1.8923,
+       "expression": 8.1606
+      },
+      {
+       "cellLineName": "RERF-GC-1B",
+       "depmapId": "ACH-000144",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -1.8146,
+       "expression": 6.6099
+      },
+      {
+       "cellLineName": "EW-16",
+       "depmapId": "ACH-002114",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -1.793,
+       "expression": null
+      },
+      {
+       "cellLineName": "TYK-nu",
+       "depmapId": "ACH-000430",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.7759,
+       "expression": 8.4919
+      },
+      {
+       "cellLineName": "Sa3",
+       "depmapId": "ACH-002030",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -1.6661,
+       "expression": 6.1163
+      },
+      {
+       "cellLineName": "UPCI-SCC-116",
+       "depmapId": "ACH-001698",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -1.656,
+       "expression": 5.9784
+      },
+      {
+       "cellLineName": "NCI-H1693",
+       "depmapId": "ACH-000021",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -1.633,
+       "expression": 8.6874
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_R6psqG4OpYrqa7S4EziohgVFLJV",
+    "ensemblGeneId": "ENSG00000229656",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53718",
+    "symbol": "ITGB1-DT",
+    "name": "ITGB1 divergent transcript",
+    "synonyms": [
+     "LincIN"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "10p11.22",
+    "chromosome": "10",
+    "strand": "+",
+    "entrezGeneId": "101929475",
+    "hgncId": "HGNC:53718",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1990",
+      "name": "Divergent transcripts"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_a2DkLzgzneVBskJXvEe4arvysKC",
+    "ensemblGeneId": "ENSG00000233387",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:53719",
+    "symbol": "IATPR",
+    "name": "ITGB1 adjacent tumor promoting lncRNA",
+    "synonyms": [
+     "TCONS_00018476",
+     "linc-ITGB1"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "10p11.22",
+    "chromosome": "10",
+    "strand": "-",
+    "entrezGeneId": "101929447",
+    "hgncId": "HGNC:53719",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1992",
+      "name": "Long non-coding RNAs with non-systematic symbols"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

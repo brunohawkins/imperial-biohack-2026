@@ -1,0 +1,998 @@
+{
+ "core": "trialcore",
+ "query": "fostamatinib Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_ZNQ4EB2XkmRBub9JOwPxB3CGG8F",
+    "nctId": null,
+    "registryId": "EUCTR2019-001882-34-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2019-001882-34",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2019-001882-34",
+    "briefTitle": "This is a Phase 3 multi-center, open-label extension study to evaluate the long-term safety and efficacy of fostamatinib (R788) in subjects with wAIHA who have completed 24 weeks of participation in study C-935788-057.",
+    "officialTitle": "A Phase 3 Open Label Extension Study of Fostamatinib Disodium in the Treatment of Warm Antibody Autoimmune Hemolytic Anemia - C-935788-058",
+    "briefSummary": "Main Objective: The primary objective of this study is: \u2022 To evaluate the long-term safety of fostamatinib in subjects with warm antibody autoimmune hemolytic anemia (wAIHA)\n\nSecondary Objective: The secondary objectives of this study are: \u2022 To estimate the efficacy of fostamatinib in subjects with warm antibody autoimmune hemolytic anemia (wAIHA) \u2022 To estimate the durability of response in subjects receiving fostamatinib for wAIHA \u2022 To assess steroid use in subjects with warm antibody autoimmune hemolytic anemia (wAIHA) treated with fostamatinib..",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-05-19",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 81,
+    "enrollmentType": null,
+    "sponsorName": "RIGEL PHARMACEUTICALS, INC.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "RIGEL PHARMACEUTICALS, INC.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Warm antibody autoimmune hemolytic anemia (wAIHA)",
+     "Autoimmune hemolytic anemia",
+     "Immune System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib Disodium",
+     "Fostamatinib",
+     "R788, fostamatinib disodium hexahydrate (in USPI/FPI)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "BY",
+     "US",
+     "CZ",
+     "ES",
+     "UA",
+     "AT",
+     "RU",
+     "GB",
+     "IT",
+     "FR",
+     "HU",
+     "CA",
+     "BE",
+     "RO",
+     "AU",
+     "DK",
+     "GE",
+     "BG",
+     "NO",
+     "NL",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "C-935788-058",
+     "2019-001882-34-ES"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Safety Endpoints: \u2022 Adverse events \u2022 Changes from baseline in selected laboratory values per CTCAE criteria V 5.0 \u2022 Changes from baseline in blood pressure over time Efficacy Endpoints: \u2022 Durable hemoglobin response (Yes/No) within 24 weeks of treatment A hemoglobin response is defined as a hemoglobin level of >10 g/dL and =2 g/dL higher than the baseline (i.e, hemoglobin value prior to fostamatinib exposure), during the previous 4 weeks, the steroid dose is not higher than the baseline level, and rescue medication is not administered. A durable response is defined as a hemoglobin response on at least 3 scheduled visits during the first 24 weeks of this study. \u2022 Hemoglobin response at 48 weeks (Yes/No) defined as subjects who achieve a durable response, as above, and have a hemoglobin response at 48 weeks \u2022 Hemoglobin response by week 24 \u2022 Partial hemoglobin response, defined as a Hgb change from baseline of =2 g/dL \u2022 Subjects who achieve steroid dose \u2022 Change from baseline in hemoglobin values over time \u2022 Change from baseline in steroid dose \u2022 Subjects requiring any rescue during this study \u2022 Overall duration of response and duration of first response \u2022 Subjects who decrease any concomitant wAIHA therapy",
+     "Timepoint(s) of evaluation of this end point: 24 week evaluation"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JnayUriYDS8xBmlZY9UtWj4cMdy",
+    "nctId": "NCT03363334",
+    "registryId": "NCT03363334",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03363334",
+    "url": "https://clinicaltrials.gov/study/NCT03363334",
+    "briefTitle": "Expanded Access of Fostamatinib in Patients With Persistent or Chronic Relapsing/Refractory ITP",
+    "officialTitle": "Expanded Access (Compassionate Use) of Fostamatinib in Patients With Persistent or Chronic Relapsing/Refractory Immune Thrombocytopenic Purpura (ITP)",
+    "briefSummary": "C-935788-055 is an open-label, multi-center, expanded access (EAP) study.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "NO_LONGER_AVAILABLE",
+    "lastKnownStatus": null,
+    "studyType": "EXPANDED_ACCESS",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Rigel Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Immune Thrombocytopenic Purpura"
+    ],
+    "conditionMeshTerms": [
+     "Purpura, Thrombocytopenic, Idiopathic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib disodium 100 mg",
+     "Fostamatinib disodium 150 mg"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "Immune Thrombocytopenia",
+     "ITP"
+    ],
+    "orgStudyId": "C-935788-055",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_NOJNXDuwtOYfHLULbcehHJgJ0QV",
+    "nctId": null,
+    "registryId": "EUCTR2011-005371-16-GB",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005371-16",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2011-005371-16",
+    "briefTitle": "Study to learn if 200mg test drug (Fostamatinib) helps people with Large B-Cell Lymphoma, a type of blood cancer",
+    "officialTitle": "Phase II Trial to Evaluate the Efficacy of Fostamatinib in Patients with Relapsed or Refractory Diffuse Large B-Cell Lymphoma (DLBCL) - Not Applicable",
+    "briefSummary": "Main Objective: To evaluate the efficacy of fostamatinib (200 mg bid) in patients with relapsed or refractory DLBCL, by assessing overall response rate (ORR)\n\nSecondary Objective: * To evaluate ORR and durable response rate (DRR) of patients with two distinct molecular subtypes of relpased or refractory DLBCL; B-cell receptor activation positive (BCA+) and B-cell receptor activation negative (BCA-). Several BCA signatures may be considered and selected signature(s) will be evaluated in a further study * To further evaluate the efficacy of fostamatinib (200 mg bid) in patients with relapsed or refractory DLBCL, by assessing duration of response (DoR) & progression free survival * To further evaluate the safety and tolerability of fostamatinib (200 mg bid) in the treatment of patients with relapsed or refractory DLBCL * To characterise the pharmacokinetics (PK) of R940406 (R406), the active metabolite of fostamatinib",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-07-30",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "Rigel Pharmaceuticals, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Diffuse Large B-cell Lymphoma",
+     "Diffuse large B-cell lymphoma NOS",
+     "Cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "fostamatinib tablet",
+     "fostamatinib disodium"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "GB"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "D4302C00001"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Overall Response Rate",
+     "Timepoint(s) of evaluation of this end point: A response rate of CR, PR, SD or relapsed disease will be assigned at week 8, 20, and 44 and/or final study visit"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): 1) Durable Response Rate 2) Progression Free Survival 3) Duration of Response 4) Safety 5) PK - to characterize the pharmacokinetics of R940406 (R406), the active metabolite of fostamatini",
+     "Timepoint(s) of evaluation of this end point: 1) Week 8, 20, and 44 and/or final study visit 2) Week 8, 20, and 44 and/or final study visit 3) Week 8, 20, and 44 and/or final study visit 4) Safety will be assessed in terms of adverse events, other significant adverse events, laboratory data/vital signs collected at all visits (Week 0, 1,2,3,4,8,12,16,20,44) 5) Before dosing, and at 1, 2, 4 and 8 hours after dosing on days 1, 8, and 29 and at each clinic visit every 8 to 16 weeks. Pts who have dose reduced will have one post dose PK sample drawn 1 to 4 hours after receiving their first treatment at lower dose leve 6) Pretreatment Blood Samples"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_MPhxq3pu2l6an9TXHSnr0JT99Bl",
+    "nctId": "NCT03764618",
+    "registryId": "NCT03764618",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03764618",
+    "url": "https://clinicaltrials.gov/study/NCT03764618",
+    "briefTitle": "A Phase 3, Multi-Center, Randomized, Double-Blind, Placebo-Controlled, Study of Fostamatinib Disodium in the Treatment of wAIHA",
+    "officialTitle": "A Phase 3, Multi-Center, Randomized, Double-Blind, Placebo-Controlled, Study of Fostamatinib Disodium in the Treatment of Warm Antibody Autoimmune Hemolytic Anemia",
+    "briefSummary": "The primary objective of this study is to assess the efficacy of fostamatinib in subjects with warm antibody autoimmune hemolytic anemia (wAIHA).",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-04-24",
+    "primaryCompletionDate": "2022-04-11",
+    "completionDate": "2022-04-11",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 90,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rigel Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Warm Antibody Autoimmune Hemolytic Anemia"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib disodium",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "DK",
+     "NL",
+     "FR",
+     "BE",
+     "US",
+     "ES",
+     "RS",
+     "NO",
+     "IT",
+     "AU",
+     "CZ",
+     "RO",
+     "HU",
+     "GB",
+     "UA",
+     "DE",
+     "CA",
+     "AT",
+     "RU",
+     "BG",
+     "GE",
+     "BY"
+    ],
+    "keywords": [
+     "wAIHA",
+     "Warm Antibody Autoimmune Hemolytic Anemia",
+     "Warm Autoimmune Hemolytic Anemia"
+    ],
+    "orgStudyId": "C-935788-057",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Durable Hemoglobin Response"
+    ],
+    "secondaryOutcomeMeasures": [
+     "A Hemoglobin Response by Week 24",
+     "Change From Baseline in Hemoglobin Level of 2 g/dL or Greater",
+     "Change in Functional Assessment of Chronic Illness Therapy - Fatigue Scale (FACIT-F)",
+     "Change in Hemoglobin From Baseline to End of Treatment",
+     "Use of Rescue Antibody Autoimmune Hemolytic Anemia (AIHA) Regimens Use After Week 4"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 100,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2023-05-25",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fostamatinib",
+      "description": "Initial dose is 100 mg by mouth (PO) twice a day (bid). At week 4 dose will be increased to fostamatinib 150 mg PO bid if subjects have adequately tolerated the study drug in the opinion of the Investigator."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Initial dose is 100 mg by mouth (PO) twice a day (bid). At week 4 dose will be increased to placebo 150 mg PO bid if subjects have adequately tolerated the study drug in the opinion of the Investigator."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Dj8mZORP1mnYfc30zWwcBOpsf2s",
+    "nctId": "NCT00706342",
+    "registryId": "NCT00706342",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00706342",
+    "url": "https://clinicaltrials.gov/study/NCT00706342",
+    "briefTitle": "Pilot Study of Fostamatinib Disodium/R935788 for the Treatment of Adult Refractory Immune Thrombocytopenic Purpura (ITP)",
+    "officialTitle": "A Phase II, Open-Label, Efficacy and Safety, Ascending Dose, Pilot Study of be Fostamatinib Disodium/R935788 for the Treatment of Adult Refractory Immune Thrombocytopenic Purpura",
+    "briefSummary": "The purpose of this study is to determine whether Fostamatinib Disodium is safe and effective in the treatment of Adult Refractory Immune Thrombocytopenic Purpura (ITP).",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-01-31",
+    "primaryCompletionDate": "2010-04-30",
+    "completionDate": "2010-04-30",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 18,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rigel Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Purpura, Thrombocytopenic, Idiopathic"
+    ],
+    "conditionMeshTerms": [
+     "Purpura, Thrombocytopenic, Idiopathic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib Disodium / R935788"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Adult Refractory Immune Thrombocytopenic Purpura (ITP)"
+    ],
+    "orgStudyId": "D4300C00022",
+    "secondaryIds": [
+     "C-935788-007"
+    ],
+    "primaryOutcomeMeasures": [
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Month 12",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Month 24",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Week 12",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Week 2",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Week 24",
+     "Summary of Patients Whose Platelet Count Increased by at Least 20,000/mm3 From Baseline to a Total of 30,000/mm3 or More - Week 6"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2014-08-13",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "1",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Zhoq3bQoKmoI4tCMZgaxAObaCxa",
+    "nctId": "NCT01499303",
+    "registryId": "NCT01499303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01499303",
+    "url": "https://clinicaltrials.gov/study/NCT01499303",
+    "briefTitle": "Study to Learn if 200mg Test Drug (Fostamatinib) Helps People With Large B-Cell Lymphoma,a Type of Blood Cancer",
+    "officialTitle": "Phase II Trial to Evaluate the Efficacy of Fostamatinib in Patients With Relapsed or Refractory Diffuse Large B-Cell Lymphoma(DLBCL)",
+    "briefSummary": "This study will evaluate the effectiveness of fostamatinib (200 mg twice a day) in patients with worsening or unmanageable lymphoma with a specific type of lymphoma called Diffuse Large B-Cell Lymphoma (abbreviated as DLBCL)",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-12-31",
+    "primaryCompletionDate": "2013-10-31",
+    "completionDate": "2013-10-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 101,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AstraZeneca",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AstraZeneca",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Diffuse Large B-Cell Lymphoma"
+    ],
+    "conditionMeshTerms": [
+     "Lymphoma",
+     "Lymphoma, Large B-Cell, Diffuse"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "US",
+     "GB"
+    ],
+    "keywords": [
+     "Diffuse Large B-Cell Lymphoma (DLBCL)",
+     "DLBCL",
+     "fostamatinib",
+     "lymphoma"
+    ],
+    "orgStudyId": "D4302C00001",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Objective Response Rate"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2014-08-22",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fostamatinib 200",
+      "description": "200mg fostamatinib bid n=60"
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_QH6JI0HiAkeUti32pBjWhqvxF2w",
+    "nctId": "NCT02433236",
+    "registryId": "NCT02433236",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02433236",
+    "url": "https://clinicaltrials.gov/study/NCT02433236",
+    "briefTitle": "Open Label Study of Fostamatinib in the Treatment of IgA Nephropathy",
+    "officialTitle": "A Phase 2, Multi-Centre, Open Label Extension Study of Fostamatinib in the Treatment of IgA Nephropathy for Patients Who Participated in Study C-935788-050",
+    "briefSummary": "Phase 2, multi-center, open label extension study to evaluate 2 dose regimens of fostamatinib in approximately 25 subjects. The study will consist of 11 visits over 15 months.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-09-30",
+    "primaryCompletionDate": "2015-09-30",
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rigel Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "IGA Nephropathy"
+    ],
+    "conditionMeshTerms": [
+     "Glomerulonephritis, IGA"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib Disodium tablet 100 mg",
+     "Fostamatinib Disodium tablet 150 mg"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "C-935788-051",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Participants with mean change of Proteinuria as measured by spot urine protein/creatinine ratio (sPCR)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 72,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Study withdrawn prior to enrollment of first subject",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fostamatinib Disodium tablet 100 mg",
+      "description": "Fostamatinib Disodium tablet 100 milligram (mg) by mouth twice a day for 15 months"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fostamatinib Disodium tablet 150 mg",
+      "description": "Fostamatinib Disodium tablet 150 milligram (mg) by mouth twice a day for 15 months"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_zzBz4REBaigekAKo45u6fCUdkJ",
+    "nctId": "NCT05040698",
+    "registryId": "NCT05040698",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05040698",
+    "url": "https://clinicaltrials.gov/study/NCT05040698",
+    "briefTitle": "Study of the Effect of Fostamatinib Upon Cutaneous Inflammation in the Setting of Hidradenitis Suppurativa",
+    "officialTitle": "An Exploratory, Proof-of-Concept Study of the Effect of Fostamatinib Upon Cutaneous Inflammation in the Setting of Hidradenitis Suppurativa",
+    "briefSummary": "A 16 week exploratory, Proof of Concept study to evaluate the effect of Fostamatinib (12 weeks of treatment) upon cutaneous inflammation in Hidradenitis Suppurativa.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-10-01",
+    "primaryCompletionDate": "2023-01-13",
+    "completionDate": "2023-01-27",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 20,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Holdsworth House Medical Practice",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Rigel Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Holdsworth House Medical Practice",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_VsqbIatmHtwdxG7mW8lWw2fMpHn",
+      "name": "Holdsworth House Medical Practice",
+      "rorId": "01ae50z68",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Rigel Pharmaceuticals",
+      "organization": {
+       "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+       "name": "Rigel (United States)",
+       "rorId": "05j0yvv31",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Hidradenitis Suppurativa"
+    ],
+    "conditionMeshTerms": [
+     "Hidradenitis Suppurativa"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "AU"
+    ],
+    "keywords": [
+     "fostamatinib",
+     "HS",
+     "Tavalisse"
+    ],
+    "orgStudyId": "JFR-001",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Week 12 evaluation",
+     "Week 4 evaluation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Abscess and Nodule Count Week 4",
+     "Abscess and Nodule count week 12",
+     "Dermatology Life Quality Index (DLQI)",
+     "Grade 2/3 Adverse Events",
+     "International Hidradenitis Suppurativa Severity Score (IHS4) Week 12",
+     "International Hidradenitis Suppurativa Severity Score (IHS4) Week 4",
+     "Physician Rated Overall Disease Severity"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Open Label Fostamatinib",
+      "description": "Open label Fostamatinib 100mg dose adjusted by the Principal Investigator after week 1"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_FTSXdlgmuoMCJLw8eSnEHmTM5iH",
+    "nctId": "NCT02076412",
+    "registryId": "NCT02076412",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02076412",
+    "url": "https://clinicaltrials.gov/study/NCT02076412",
+    "briefTitle": "A Efficacy and Safety Study of Fostamatinib in the Treatment of Persistent/Chronic Immune Thrombocytopenic Purpura (ITP)",
+    "officialTitle": "A Phase 3, Multi-Center, Randomized, Double-Blind, Placebo-Controlled, Study of Fostamatinib Disodium in the Treatment of Persistent/Chronic Immune Thrombocytopenic Purpura",
+    "briefSummary": "The purpose of this study is to determine whether fostamatinib is safe and effective in the treatment of persistent/chronic Immune Thrombocytopenic Purpura (ITP).",
+    "acronym": "FIT",
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-01-31",
+    "primaryCompletionDate": "2016-08-31",
+    "completionDate": "2016-08-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 74,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rigel Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rigel Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_8pNWBFa4RViV4r6nX2UBceeEqTT",
+      "name": "Rigel (United States)",
+      "rorId": "05j0yvv31",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Immune Thrombocytopenic Purpura"
+    ],
+    "conditionMeshTerms": [
+     "Purpura, Thrombocytopenic, Idiopathic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib Disodium",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "ES",
+     "NO",
+     "DE",
+     "CZ",
+     "RO",
+     "PL",
+     "US",
+     "BG",
+     "AT"
+    ],
+    "keywords": [],
+    "orgStudyId": "C-935788-048",
+    "secondaryIds": [
+     "2013-005453-76"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Stable Platelet Response of at Least 50,000/\u00b5L"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Frequency and Severity of Bleeding According to the ITP Bleeding Score (IBLS)",
+     "Frequency and Severity of Bleeding According to the World Health Organization (WHO) Bleeding Scale",
+     "Number of Participants With Platelet Count \u2265 30,000/\u03bcL and at Least 20,000/\u03bcL Above Baseline at Week 12",
+     "Number of Participants With Platelet Count \u2265 30,000/\u03bcL and at Least 20,000/\u03bcL Above Baseline at Week 24",
+     "Number of Participants With Platelet Count \u2265 50,000/\u00b5L at Week 12",
+     "Number of Participants With Platelet Count \u2265 50,000/\u00b5L at Week 24"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2019-01-25",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fostamatinib Disodium",
+      "description": "Fostamatinib Disodium tablet 100 mg or 150 mg PO bid (morning and evening) over the course of 24 weeks."
+     },
+     {
+      "type": "OTHER",
+      "title": "Placebo",
+      "description": "Placebo tablet PO bid (morning and evening) over the course of 24 weeks"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_GcWSizknpVj1qcLH7E8mqWOnBSJ",
+    "nctId": "NCT01608542",
+    "registryId": "NCT01608542",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01608542",
+    "url": "https://clinicaltrials.gov/study/NCT01608542",
+    "briefTitle": "A Single and Multiple Dose Study to Assess Blood and Urine Drug Levels of Fostamatinib in Healthy Japanese Subjects",
+    "officialTitle": "A Phase I, Open-label Study to Assess the Pharmacokinetics of Oral Fostamatinib in Healthy Japanese Subjects After Single and Multiple Doses",
+    "briefSummary": "This is a single and multiple dose study in healthy male and female (of non-child bearing potential) Japanese volunteers, to assess the blood and urine drug levels of Fostamatinib. Fostamatinib is being developed for the treatment of rheumatoid arthritis.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-06-30",
+    "primaryCompletionDate": "2012-08-31",
+    "completionDate": "2012-08-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AstraZeneca",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AstraZeneca",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Healthy Japanese Volunteers"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Fostamatinib 100mg",
+     "Fostamatinib 200mg"
+    ],
+    "interventionMeshTerms": [
+     "fostamatinib"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "FosD",
+     "fostamatinib",
+     "Japanese Healthy volunteers",
+     "Phase 1",
+     "Single and Multiple Dose Study"
+    ],
+    "orgStudyId": "D4300C00032",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Pharmacokinetic (PK) profile of fostamatinib from blood and urine in terms of AUC; tmax; Cmax; t1/2 and Rac."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Safety and tolerability profile in terms of adverse event monitoring, vital signs, physical examinations, clinical laboratory tests, 12 lead ECG"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": 45,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fostamatinib 100mg",
+      "description": "Up to two cohorts of Japanese subjects are planned to receive fostamatinib 100mg single and multiple twice daily doses"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Fostamatinib 200mg",
+      "description": "Up to two cohorts of Japanese subjects are planned to receive fostamatinib 200mg single and multiple twice daily doses"
+     }
+    ],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

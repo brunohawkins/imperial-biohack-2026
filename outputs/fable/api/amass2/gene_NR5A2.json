@@ -1,0 +1,178 @@
+{
+ "core": "genecore",
+ "query": "NR5A2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_DMm40GCFhYln9GC8ivFQrzZX7Fj",
+    "ensemblGeneId": "ENSG00000116833",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:7984",
+    "symbol": "NR5A2",
+    "name": "nuclear receptor subfamily 5 group A member 2",
+    "synonyms": [
+     "FTZ-F1beta",
+     "hB1F",
+     "LRH-1",
+     "FTZ-F1",
+     "hB1F-2",
+     "B1F2",
+     "LRH1",
+     "FTF",
+     "B1F",
+     "CPF"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a DNA-binding zinc finger transcription factor and is a member of the fushi tarazu factor-1 subfamily of orphan nuclear receptors. The encoded protein is involved in the expression of genes for hepatitis B virus and cholesterol biosynthesis, and may be an important regulator of embryonic development. [provided by RefSeq, Jun 2016]",
+    "location": "1q32.1",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "2494",
+    "hgncId": "HGNC:7984",
+    "uniprotIds": [
+     "O00482"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2080",
+      "name": "Nuclear receptor subfamily 5 group A"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000367362.8",
+     "NM_205860.3"
+    ],
+    "omimId": [
+     "604453"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:7984",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "High-Quality Pocket",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Transcription factor",
+      "Nuclear receptor",
+      "Nuclear hormone receptor subfamily 5",
+      "Nuclear hormone receptor subfamily 5 group A",
+      "Nuclear hormone receptor subfamily 5 group A member 2"
+     ],
+     "leafChemblClassId": 380
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 246,
+      "expected": 241.74,
+      "oe": 1.0176,
+      "oeLower": 0.9172,
+      "oeUpper": 1.131,
+      "constraintZ": -0.1633
+     },
+     "missense": {
+      "observed": 541,
+      "expected": 669.06,
+      "oe": 0.8086,
+      "oeLower": 0.7537,
+      "oeUpper": 0.8682,
+      "constraintZ": 2.1114
+     },
+     "lossOfFunction": {
+      "observed": 26,
+      "expected": 62.658,
+      "oe": 0.415,
+      "oeLower": 0.3042,
+      "oeUpper": 0.5758,
+      "loeuf": 0.5758,
+      "pli": 0.2164,
+      "loeufDecile": 2,
+      "loeufRank": 4271
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1254,
+     "dependentCellLines": 6,
+     "meanGeneEffect": -0.0381,
+     "medianGeneEffect": -0.0318,
+     "minGeneEffect": -1.5749,
+     "topDependencies": [
+      {
+       "cellLineName": "COV434",
+       "depmapId": "ACH-000123",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.5749,
+       "expression": 6.4805
+      },
+      {
+       "cellLineName": "HuH-7",
+       "depmapId": "ACH-000480",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -1.3452,
+       "expression": 4.9062
+      },
+      {
+       "cellLineName": "JHH-7",
+       "depmapId": "ACH-000848",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -0.7529,
+       "expression": 3.9395
+      },
+      {
+       "cellLineName": "Set-2",
+       "depmapId": "ACH-000195",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.6656,
+       "expression": 3.6451
+      },
+      {
+       "cellLineName": "FU97",
+       "depmapId": "ACH-000633",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.6326,
+       "expression": 5.8594
+      },
+      {
+       "cellLineName": "PEER",
+       "depmapId": "ACH-000519",
+       "tissue": "lymphoid tissue",
+       "disease": "T-Lymphoblastic Leukemia/Lymphoma",
+       "geneEffect": -0.5239,
+       "expression": 0.3114
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "core": "genecore",
+ "query": "CD6",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_WgNQON7MmzlaVh6RuNKTWqkcTC5",
+    "ensemblGeneId": "ENSG00000013725",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1691",
+    "symbol": "CD6",
+    "name": "CD6 molecule",
+    "synonyms": [
+     "Tp120",
+     "TP120"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a protein found on the outer membrane of T-lymphocytes as well as some other immune cells. The encoded protein contains three scavenger receptor cysteine-rich (SRCR) domains and a binding site for an activated leukocyte cell adhesion molecule. The gene product is important for continuation of T cell activation. This gene may be associated with susceptibility to multiple sclerosis (PMID: 19525953, 21849685). Multiple transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Dec 2011]",
+    "location": "11q12.2",
+    "chromosome": "11",
+    "strand": "+",
+    "entrezGeneId": "923",
+    "hgncId": "HGNC:1691",
+    "uniprotIds": [
+     "P30203"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "1404",
+      "name": "Scavenger receptor cysteine rich domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000313421.11",
+     "NM_006725.5"
+    ],
+    "omimId": [
+     "186720"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:1691",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Adhesion"
+     ],
+     "leafChemblClassId": 2
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 359,
+      "expected": 381.48,
+      "oe": 0.9411,
+      "oeLower": 0.8634,
+      "oeUpper": 1.027,
+      "constraintZ": 0.6867
+     },
+     "missense": {
+      "observed": 770,
+      "expected": 897.11,
+      "oe": 0.8583,
+      "oeLower": 0.8091,
+      "oeUpper": 0.911,
+      "constraintZ": 1.81
+     },
+     "lossOfFunction": {
+      "observed": 53,
+      "expected": 75.338,
+      "oe": 0.7035,
+      "oeLower": 0.5642,
+      "oeUpper": 0.8844,
+      "loeuf": 0.8844,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 8665
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1249,
+     "dependentCellLines": 18,
+     "meanGeneEffect": -0.0625,
+     "medianGeneEffect": -0.0541,
+     "minGeneEffect": -0.8057,
+     "topDependencies": [
+      {
+       "cellLineName": "MOLM-14",
+       "depmapId": "ACH-001574",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.8057,
+       "expression": 0.0275
+      },
+      {
+       "cellLineName": "CCLF_PEDS_0019_T",
+       "depmapId": "ACH-002433",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.7072,
+       "expression": 0.0601
+      },
+      {
+       "cellLineName": "BC-3",
+       "depmapId": "ACH-002215",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6731,
+       "expression": 0
+      },
+      {
+       "cellLineName": "EFE-184",
+       "depmapId": "ACH-000435",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.6049,
+       "expression": 0.0246
+      },
+      {
+       "cellLineName": "LOU-NH91",
+       "depmapId": "ACH-000176",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.603,
+       "expression": 0
+      },
+      {
+       "cellLineName": "SK-MEL-30",
+       "depmapId": "ACH-000810",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.5905,
+       "expression": 0
+      },
+      {
+       "cellLineName": "OS457",
+       "depmapId": "ACH-002688",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.589,
+       "expression": 0
+      },
+      {
+       "cellLineName": "C80",
+       "depmapId": "ACH-001459",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5847,
+       "expression": 0.0679
+      },
+      {
+       "cellLineName": "SH-10-TC",
+       "depmapId": "ACH-000764",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5657,
+       "expression": 0
+      },
+      {
+       "cellLineName": "SUM-159PT",
+       "depmapId": "ACH-001391",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.5551,
+       "expression": 0.0091
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_L4NAwOzwkKLil9AS585ERM5Y1l4",
+    "ensemblGeneId": "ENSG00000170017",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:400",
+    "symbol": "ALCAM",
+    "name": "activated leukocyte cell adhesion molecule",
+    "synonyms": [
+     "CD166",
+     "MEMD"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes activated leukocyte cell adhesion molecule (ALCAM), also known as CD166 (cluster of differentiation 166), which is a member of a subfamily of immunoglobulin receptors with five immunoglobulin-like domains (VVC2C2C2) in the extracellular domain. This protein binds to T-cell differentiation antigene CD6, and is implicated in the processes of cell adhesion and migration. Multiple alternatively spliced transcript variants encoding different isoforms have been found. [provided by RefSeq, Aug 2011]",
+    "location": "3q13.11",
+    "chromosome": "3",
+    "strand": "+",
+    "entrezGeneId": "214",
+    "hgncId": "HGNC:400",
+    "uniprotIds": [
+     "Q13740"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "590",
+      "name": "V-set domain containing"
+     },
+     {
+      "id": "592",
+      "name": "C2-set domain containing"
+     },
+     {
+      "id": "1410",
+      "name": "Ig-like cell adhesion molecule family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000306107.9",
+     "NM_001627.4"
+    ],
+    "omimId": [
+     "601662"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Unclassified protein"
+     ],
+     "leafChemblClassId": 601
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 249,
+      "expected": 242.5,
+      "oe": 1.0268,
+      "oeLower": 0.9261,
+      "oeUpper": 1.1405,
+      "constraintZ": -0.249
+     },
+     "missense": {
+      "observed": 591,
+      "expected": 695.06,
+      "oe": 0.8503,
+      "oeLower": 0.795,
+      "oeUpper": 0.9101,
+      "constraintZ": 1.6834
+     },
+     "lossOfFunction": {
+      "observed": 30,
+      "expected": 70.931,
+      "oe": 0.4229,
+      "oeLower": 0.3164,
+      "oeUpper": 0.5737,
+      "loeuf": 0.5737,
+      "pli": 0.1124,
+      "loeufDecile": 2,
+      "loeufRank": 4245
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": -0.0404,
+     "medianGeneEffect": -0.0403,
+     "minGeneEffect": -0.5363,
+     "topDependencies": [
+      {
+       "cellLineName": "AM-38",
+       "depmapId": "ACH-000269",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.5363,
+       "expression": 6.5263
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

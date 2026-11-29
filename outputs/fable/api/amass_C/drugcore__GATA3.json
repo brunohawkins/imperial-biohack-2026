@@ -1,0 +1,7 @@
+{
+ "core": "drugcore",
+ "query": "GATA3",
+ "response": {
+  "data": []
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "core": "genecore",
+ "query": "NXPE1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_2EWjGaraZMhs6XG4bZ7rKA2hebk",
+    "ensemblGeneId": "ENSG00000095110",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:28527",
+    "symbol": "NXPE1",
+    "name": "neurexophilin and PC-esterase domain family member 1",
+    "synonyms": [
+     "MGC34290",
+     "FAM55A"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Enables N-acetylneuraminate 9-O-acetyltransferase activity. Located in Golgi apparatus. [provided by Alliance of Genome Resources, Jun 2026]",
+    "location": "11q23.2",
+    "chromosome": "11",
+    "strand": "-",
+    "entrezGeneId": "120400",
+    "hgncId": "HGNC:28527",
+    "uniprotIds": [
+     "Q8N323"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2316",
+      "name": "Neurexophilin and PC-esterase domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000534921.3",
+     "NM_001395504.1"
+    ],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM",
+       "GO CC med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 229,
+      "expected": 231.39,
+      "oe": 0.9897,
+      "oeLower": 0.8887,
+      "oeUpper": 1.1042,
+      "constraintZ": 0.0938
+     },
+     "missense": {
+      "observed": 661,
+      "expected": 655.64,
+      "oe": 1.0082,
+      "oeLower": 0.946,
+      "oeUpper": 1.0751,
+      "constraintZ": -0.0892
+     },
+     "lossOfFunction": {
+      "observed": 31,
+      "expected": 33.3,
+      "oe": 0.9309,
+      "oeLower": 0.6996,
+      "oeUpper": 1.2564,
+      "loeuf": 1.2564,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 14414
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1222,
+     "dependentCellLines": 2,
+     "meanGeneEffect": 0.0741,
+     "medianGeneEffect": 0.0797,
+     "minGeneEffect": -0.5629,
+     "topDependencies": [
+      {
+       "cellLineName": "COLO 684",
+       "depmapId": "ACH-000864",
+       "tissue": "uterus",
+       "disease": "Endometrial Carcinoma",
+       "geneEffect": -0.5629,
+       "expression": 0
+      },
+      {
+       "cellLineName": "KYAE-1",
+       "depmapId": "ACH-001544",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophagogastric Adenocarcinoma",
+       "geneEffect": -0.5213,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

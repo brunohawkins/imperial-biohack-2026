@@ -1,0 +1,189 @@
+{
+ "core": "genecore",
+ "query": "ELMO1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_NhW6fqKf3sERAyWMMztfHP0oVQe",
+    "ensemblGeneId": "ENSG00000155849",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16286",
+    "symbol": "ELMO1",
+    "name": "engulfment and cell motility 1",
+    "synonyms": [
+     "KIAA0281",
+     "CED12",
+     "ELMO-1",
+     "CED-12"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the engulfment and cell motility protein family. These proteins interact with dedicator of cytokinesis proteins to promote phagocytosis and cell migration. Increased expression of this gene and dedicator of cytokinesis 1 may promote glioma cell invasion, and single nucleotide polymorphisms in this gene may be associated with diabetic nephropathy. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Aug 2013]",
+    "location": "7p14.2-p14.1",
+    "chromosome": "7",
+    "strand": "-",
+    "entrezGeneId": "9844",
+    "hgncId": "HGNC:16286",
+    "uniprotIds": [
+     "Q92556"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "543",
+      "name": "Engulfment and cell motility proteins"
+     },
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000310758.9",
+     "NM_014800.11"
+    ],
+    "omimId": [
+     "606420"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Unclassified protein"
+     ],
+     "leafChemblClassId": 601
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 346,
+      "expected": 346.03,
+      "oe": 0.9999,
+      "oeLower": 0.9159,
+      "oeUpper": 1.0929,
+      "constraintZ": 0.0011
+     },
+     "missense": {
+      "observed": 627,
+      "expected": 935.25,
+      "oe": 0.6704,
+      "oeLower": 0.628,
+      "oeUpper": 0.7161,
+      "constraintZ": 4.2988
+     },
+     "lossOfFunction": {
+      "observed": 26,
+      "expected": 98.901,
+      "oe": 0.2629,
+      "oeLower": 0.1927,
+      "oeUpper": 0.3648,
+      "loeuf": 0.3648,
+      "pli": 1,
+      "loeufDecile": 1,
+      "loeufRank": 1873
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1254,
+     "dependentCellLines": 4,
+     "meanGeneEffect": -0.0273,
+     "medianGeneEffect": -0.0192,
+     "minGeneEffect": -1.0253,
+     "topDependencies": [
+      {
+       "cellLineName": "SU-DHL-10",
+       "depmapId": "ACH-000271",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -1.0253,
+       "expression": 6.9116
+      },
+      {
+       "cellLineName": "L82",
+       "depmapId": "ACH-001111",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -0.5819,
+       "expression": 6.8104
+      },
+      {
+       "cellLineName": "HuNS1",
+       "depmapId": "ACH-000829",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5425,
+       "expression": 5.3008
+      },
+      {
+       "cellLineName": "RL",
+       "depmapId": "ACH-000371",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5158,
+       "expression": 6.5299
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Z4ryKRzlbuhxx2gfZU2Ds5YMTcq",
+    "ensemblGeneId": "ENSG00000224101",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:40765",
+    "symbol": "ELMO1-AS1",
+    "name": "ELMO1 antisense RNA 1",
+    "synonyms": [],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "7p14.2",
+    "chromosome": "7",
+    "strand": "+",
+    "entrezGeneId": "100861514",
+    "hgncId": "HGNC:40765",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1987",
+      "name": "Antisense RNAs"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

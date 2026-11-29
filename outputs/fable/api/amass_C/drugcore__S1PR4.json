@@ -1,0 +1,834 @@
+{
+ "core": "drugcore",
+ "query": "S1PR4",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_Dbz4nSUU3SxSDvvfxCawa3AqTTY",
+    "chemblId": "CHEMBL3989933",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989933",
+    "name": "ETRASIMOD ARGININE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval, with an approval for ulcerative colitis.",
+    "synonyms": [
+     "APD-334 L-ARGININE",
+     "APD334 L-Arginine",
+     "Etrasimod arginine"
+    ],
+    "tradeNames": [
+     "Velsipity"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "GVPVVOSNDUAUKM-YMQOIHNTSA-N",
+    "canonicalSmiles": "N=C(N)NCCC[C@@H](N)C(=O)O.O=C(O)C[C@H]1CCc2c1[nH]c1ccc(OCc3ccc(C4CCCC4)c(C(F)(F)F)c3)cc21",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor Edg-6 modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000125910",
+        "symbol": "S1PR4",
+        "name": "sphingosine-1-phosphate receptor 4",
+        "synonyms": [
+         "EDG6",
+         "S1P receptor 4",
+         "S1P4",
+         "S1P receptor Edg-6",
+         "LPC1",
+         "SLP4"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor Edg-1 modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000170989",
+        "symbol": "S1PR1",
+        "name": "sphingosine-1-phosphate receptor 1",
+        "synonyms": [
+         "edg-1",
+         "D1S3362",
+         "CD363",
+         "EDG1",
+         "S1P receptor 1",
+         "S1P1",
+         "S1P receptor Edg-1",
+         "CHEDG1",
+         "ECGF1",
+         "EDG-1"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor Edg-8 modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180739",
+        "symbol": "S1PR5",
+        "name": "sphingosine-1-phosphate receptor 5",
+        "synonyms": [
+         "Edg-8",
+         "EDG8",
+         "S1P receptor 5",
+         "S1P5",
+         "S1P receptor Edg-8",
+         "SPPR-1",
+         "SPPR-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_1LIGINGc0a2JTnt6Hpc6rkhWyc5",
+    "chemblId": "CHEMBL3358920",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3358920",
+    "name": "ETRASIMOD",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for ulcerative colitis and 10 investigational indications.",
+    "synonyms": [
+     "APD-334",
+     "APD-334(FREE ACID)",
+     "APD334",
+     "Apd334",
+     "Etrasimod"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "MVGWUTBTXDYMND-QGZVFWFLSA-N",
+    "canonicalSmiles": "O=C(O)C[C@H]1CCc2c1[nH]c1ccc(OCc3ccc(C4CCCC4)c(C(F)(F)F)c3)cc21",
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor Edg-1 agonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000170989",
+        "symbol": "S1PR1",
+        "name": "sphingosine-1-phosphate receptor 1",
+        "synonyms": [
+         "edg-1",
+         "D1S3362",
+         "CD363",
+         "EDG1",
+         "S1P receptor 1",
+         "S1P1",
+         "S1P receptor Edg-1",
+         "CHEDG1",
+         "ECGF1",
+         "EDG-1"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor Edg-6 modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000125910",
+        "symbol": "S1PR4",
+        "name": "sphingosine-1-phosphate receptor 4",
+        "synonyms": [
+         "EDG6",
+         "S1P receptor 4",
+         "S1P4",
+         "S1P receptor Edg-6",
+         "LPC1",
+         "SLP4"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor Edg-1 modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000170989",
+        "symbol": "S1PR1",
+        "name": "sphingosine-1-phosphate receptor 1",
+        "synonyms": [
+         "edg-1",
+         "D1S3362",
+         "CD363",
+         "EDG1",
+         "S1P receptor 1",
+         "S1P1",
+         "S1P receptor Edg-1",
+         "CHEDG1",
+         "ECGF1",
+         "EDG-1"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor Edg-8 modulator",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180739",
+        "symbol": "S1PR5",
+        "name": "sphingosine-1-phosphate receptor 5",
+        "synonyms": [
+         "Edg-8",
+         "EDG8",
+         "S1P receptor 5",
+         "S1P5",
+         "S1P receptor Edg-8",
+         "SPPR-1",
+         "SPPR-2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_RoPaU100uqfCwOuKO66BAdF1Xjp",
+    "chemblId": "CHEMBL5095050",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5095050",
+    "name": "FINGOLIMOD LAURYL SULFATE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval, with an approval for multiple sclerosis symptom measurement.",
+    "synonyms": [
+     "Fingolimod lauryl sulfate",
+     "Tascenso"
+    ],
+    "tradeNames": [
+     "Tascenso odt"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "XTLZVNMZICNQBB-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCCCCCCCCCCCOS(=O)(=O)O.CCCCCCCCc1ccc(CCC(N)(CO)CO)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor binding agent",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180739",
+        "symbol": "S1PR5",
+        "name": "sphingosine-1-phosphate receptor 5",
+        "synonyms": [
+         "Edg-8",
+         "EDG8",
+         "S1P receptor 5",
+         "S1P5",
+         "S1P receptor Edg-8",
+         "SPPR-1",
+         "SPPR-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000267534",
+        "symbol": "S1PR2",
+        "name": "sphingosine-1-phosphate receptor 2",
+        "synonyms": [
+         "Gpcr13",
+         "H218",
+         "AGR16",
+         "EDG5",
+         "DFNB68",
+         "S1P receptor 2",
+         "S1P2",
+         "S1P receptor Edg-5",
+         "EDG-5",
+         "LPB2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000125910",
+        "symbol": "S1PR4",
+        "name": "sphingosine-1-phosphate receptor 4",
+        "synonyms": [
+         "EDG6",
+         "S1P receptor 4",
+         "S1P4",
+         "S1P receptor Edg-6",
+         "LPC1",
+         "SLP4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000213694",
+        "symbol": "S1PR3",
+        "name": "sphingosine-1-phosphate receptor 3",
+        "synonyms": [
+         "EDG-3",
+         "FLJ37523",
+         "bA791O21.3",
+         "EDG3",
+         "C9orf47",
+         "C9orf108",
+         "S1P receptor 3",
+         "S1P3",
+         "S1P receptor Edg-3",
+         "LPB3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170989",
+        "symbol": "S1PR1",
+        "name": "sphingosine-1-phosphate receptor 1",
+        "synonyms": [
+         "edg-1",
+         "D1S3362",
+         "CD363",
+         "EDG1",
+         "S1P receptor 1",
+         "S1P1",
+         "S1P receptor Edg-1",
+         "CHEDG1",
+         "ECGF1",
+         "EDG-1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_S08SDXYUtGYbIFnqa7TkhqHaSKV",
+    "chemblId": "CHEMBL3707374",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3707374",
+    "name": "AMISELIMOD HYDROCHLORIDE",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 5 investigational indications.",
+    "synonyms": [
+     "Amiselimod hydrochloride",
+     "MT-1303"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "GEDVJGOVRLHFQG-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCCCCCCOc1ccc(CCC(N)(CO)CO)cc1C(F)(F)F.Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor modulator",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180739",
+        "symbol": "S1PR5",
+        "name": "sphingosine-1-phosphate receptor 5",
+        "synonyms": [
+         "Edg-8",
+         "EDG8",
+         "S1P receptor 5",
+         "S1P5",
+         "S1P receptor Edg-8",
+         "SPPR-1",
+         "SPPR-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000267534",
+        "symbol": "S1PR2",
+        "name": "sphingosine-1-phosphate receptor 2",
+        "synonyms": [
+         "Gpcr13",
+         "H218",
+         "AGR16",
+         "EDG5",
+         "DFNB68",
+         "S1P receptor 2",
+         "S1P2",
+         "S1P receptor Edg-5",
+         "EDG-5",
+         "LPB2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000125910",
+        "symbol": "S1PR4",
+        "name": "sphingosine-1-phosphate receptor 4",
+        "synonyms": [
+         "EDG6",
+         "S1P receptor 4",
+         "S1P4",
+         "S1P receptor Edg-6",
+         "LPC1",
+         "SLP4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000213694",
+        "symbol": "S1PR3",
+        "name": "sphingosine-1-phosphate receptor 3",
+        "synonyms": [
+         "EDG-3",
+         "FLJ37523",
+         "bA791O21.3",
+         "EDG3",
+         "C9orf47",
+         "C9orf108",
+         "S1P receptor 3",
+         "S1P3",
+         "S1P receptor Edg-3",
+         "LPB3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170989",
+        "symbol": "S1PR1",
+        "name": "sphingosine-1-phosphate receptor 1",
+        "synonyms": [
+         "edg-1",
+         "D1S3362",
+         "CD363",
+         "EDG1",
+         "S1P receptor 1",
+         "S1P1",
+         "S1P receptor Edg-1",
+         "CHEDG1",
+         "ECGF1",
+         "EDG-1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_FXWJt35NiDG7nPUVUO7KR7xn5xH",
+    "chemblId": "CHEMBL544665",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL544665",
+    "name": "FINGOLIMOD HYDROCHLORIDE",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for multiple sclerosis symptom measurement and 2 investigational indications.",
+    "synonyms": [
+     "FTY-720 HYDROCHLORIDE",
+     "FTY720",
+     "FTY720 HYDROCHLORIDE",
+     "Fingolimod",
+     "Fingolimod (as hydrochloride)",
+     "Fingolimod hcl",
+     "Fingolimod hydrochlorid",
+     "Fingolimod hydrochloride",
+     "Gilenia",
+     "fty"
+    ],
+    "tradeNames": [
+     "Fingolimod accord",
+     "Fingolimod mylan",
+     "Gilenya"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "SWZTYAVBMYWFGS-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCCCCCCCc1ccc(CCC(N)(CO)CO)cc1.Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor agonist",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180739",
+        "symbol": "S1PR5",
+        "name": "sphingosine-1-phosphate receptor 5",
+        "synonyms": [
+         "Edg-8",
+         "EDG8",
+         "S1P receptor 5",
+         "S1P5",
+         "S1P receptor Edg-8",
+         "SPPR-1",
+         "SPPR-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000267534",
+        "symbol": "S1PR2",
+        "name": "sphingosine-1-phosphate receptor 2",
+        "synonyms": [
+         "Gpcr13",
+         "H218",
+         "AGR16",
+         "EDG5",
+         "DFNB68",
+         "S1P receptor 2",
+         "S1P2",
+         "S1P receptor Edg-5",
+         "EDG-5",
+         "LPB2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000125910",
+        "symbol": "S1PR4",
+        "name": "sphingosine-1-phosphate receptor 4",
+        "synonyms": [
+         "EDG6",
+         "S1P receptor 4",
+         "S1P4",
+         "S1P receptor Edg-6",
+         "LPC1",
+         "SLP4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000213694",
+        "symbol": "S1PR3",
+        "name": "sphingosine-1-phosphate receptor 3",
+        "synonyms": [
+         "EDG-3",
+         "FLJ37523",
+         "bA791O21.3",
+         "EDG3",
+         "C9orf47",
+         "C9orf108",
+         "S1P receptor 3",
+         "S1P3",
+         "S1P receptor Edg-3",
+         "LPB3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170989",
+        "symbol": "S1PR1",
+        "name": "sphingosine-1-phosphate receptor 1",
+        "synonyms": [
+         "edg-1",
+         "D1S3362",
+         "CD363",
+         "EDG1",
+         "S1P receptor 1",
+         "S1P1",
+         "S1P receptor Edg-1",
+         "CHEDG1",
+         "ECGF1",
+         "EDG-1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_UCAPg6uVcV9Q8GSMgogqhoBfQay",
+    "chemblId": "CHEMBL3707375",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3707375",
+    "name": "AMISELIMOD",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "2240442",
+     "Amiselimod",
+     "MT-1303 FREE BASE"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "JVCPIJKPAKAIIP-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCCCCCCOc1ccc(CCC(N)(CO)CO)cc1C(F)(F)F",
+    "mechanismsOfAction": [
+     {
+      "actionType": "MODULATOR",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor modulator",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180739",
+        "symbol": "S1PR5",
+        "name": "sphingosine-1-phosphate receptor 5",
+        "synonyms": [
+         "Edg-8",
+         "EDG8",
+         "S1P receptor 5",
+         "S1P5",
+         "S1P receptor Edg-8",
+         "SPPR-1",
+         "SPPR-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000267534",
+        "symbol": "S1PR2",
+        "name": "sphingosine-1-phosphate receptor 2",
+        "synonyms": [
+         "Gpcr13",
+         "H218",
+         "AGR16",
+         "EDG5",
+         "DFNB68",
+         "S1P receptor 2",
+         "S1P2",
+         "S1P receptor Edg-5",
+         "EDG-5",
+         "LPB2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000125910",
+        "symbol": "S1PR4",
+        "name": "sphingosine-1-phosphate receptor 4",
+        "synonyms": [
+         "EDG6",
+         "S1P receptor 4",
+         "S1P4",
+         "S1P receptor Edg-6",
+         "LPC1",
+         "SLP4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000213694",
+        "symbol": "S1PR3",
+        "name": "sphingosine-1-phosphate receptor 3",
+        "synonyms": [
+         "EDG-3",
+         "FLJ37523",
+         "bA791O21.3",
+         "EDG3",
+         "C9orf47",
+         "C9orf108",
+         "S1P receptor 3",
+         "S1P3",
+         "S1P receptor Edg-3",
+         "LPB3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170989",
+        "symbol": "S1PR1",
+        "name": "sphingosine-1-phosphate receptor 1",
+        "synonyms": [
+         "edg-1",
+         "D1S3362",
+         "CD363",
+         "EDG1",
+         "S1P receptor 1",
+         "S1P1",
+         "S1P receptor Edg-1",
+         "CHEDG1",
+         "ECGF1",
+         "EDG-1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_8gDWNCJnl0PHzgCEkGnQNpK9jPv",
+    "chemblId": "CHEMBL314854",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL314854",
+    "name": "FINGOLIMOD",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 5 approved and 21 investigational indications.",
+    "synonyms": [
+     "FTY-720",
+     "Fingolimod",
+     "fty"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "KKGQTZUTZRNORY-UHFFFAOYSA-N",
+    "canonicalSmiles": "CCCCCCCCc1ccc(CCC(N)(CO)CO)cc1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor agonist",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180739",
+        "symbol": "S1PR5",
+        "name": "sphingosine-1-phosphate receptor 5",
+        "synonyms": [
+         "Edg-8",
+         "EDG8",
+         "S1P receptor 5",
+         "S1P5",
+         "S1P receptor Edg-8",
+         "SPPR-1",
+         "SPPR-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000267534",
+        "symbol": "S1PR2",
+        "name": "sphingosine-1-phosphate receptor 2",
+        "synonyms": [
+         "Gpcr13",
+         "H218",
+         "AGR16",
+         "EDG5",
+         "DFNB68",
+         "S1P receptor 2",
+         "S1P2",
+         "S1P receptor Edg-5",
+         "EDG-5",
+         "LPB2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000125910",
+        "symbol": "S1PR4",
+        "name": "sphingosine-1-phosphate receptor 4",
+        "synonyms": [
+         "EDG6",
+         "S1P receptor 4",
+         "S1P4",
+         "S1P receptor Edg-6",
+         "LPC1",
+         "SLP4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000213694",
+        "symbol": "S1PR3",
+        "name": "sphingosine-1-phosphate receptor 3",
+        "synonyms": [
+         "EDG-3",
+         "FLJ37523",
+         "bA791O21.3",
+         "EDG3",
+         "C9orf47",
+         "C9orf108",
+         "S1P receptor 3",
+         "S1P3",
+         "S1P receptor Edg-3",
+         "LPB3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170989",
+        "symbol": "S1PR1",
+        "name": "sphingosine-1-phosphate receptor 1",
+        "synonyms": [
+         "edg-1",
+         "D1S3362",
+         "CD363",
+         "EDG1",
+         "S1P receptor 1",
+         "S1P1",
+         "S1P receptor Edg-1",
+         "CHEDG1",
+         "ECGF1",
+         "EDG-1"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "BINDING AGENT",
+      "mechanismOfAction": "Sphingosine 1-phosphate receptor binding agent",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000180739",
+        "symbol": "S1PR5",
+        "name": "sphingosine-1-phosphate receptor 5",
+        "synonyms": [
+         "Edg-8",
+         "EDG8",
+         "S1P receptor 5",
+         "S1P5",
+         "S1P receptor Edg-8",
+         "SPPR-1",
+         "SPPR-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000267534",
+        "symbol": "S1PR2",
+        "name": "sphingosine-1-phosphate receptor 2",
+        "synonyms": [
+         "Gpcr13",
+         "H218",
+         "AGR16",
+         "EDG5",
+         "DFNB68",
+         "S1P receptor 2",
+         "S1P2",
+         "S1P receptor Edg-5",
+         "EDG-5",
+         "LPB2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000125910",
+        "symbol": "S1PR4",
+        "name": "sphingosine-1-phosphate receptor 4",
+        "synonyms": [
+         "EDG6",
+         "S1P receptor 4",
+         "S1P4",
+         "S1P receptor Edg-6",
+         "LPC1",
+         "SLP4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000213694",
+        "symbol": "S1PR3",
+        "name": "sphingosine-1-phosphate receptor 3",
+        "synonyms": [
+         "EDG-3",
+         "FLJ37523",
+         "bA791O21.3",
+         "EDG3",
+         "C9orf47",
+         "C9orf108",
+         "S1P receptor 3",
+         "S1P3",
+         "S1P receptor Edg-3",
+         "LPB3"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000170989",
+        "symbol": "S1PR1",
+        "name": "sphingosine-1-phosphate receptor 1",
+        "synonyms": [
+         "edg-1",
+         "D1S3362",
+         "CD363",
+         "EDG1",
+         "S1P receptor 1",
+         "S1P1",
+         "S1P receptor Edg-1",
+         "CHEDG1",
+         "ECGF1",
+         "EDG-1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

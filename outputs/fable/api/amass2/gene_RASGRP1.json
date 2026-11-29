@@ -1,0 +1,453 @@
+{
+ "core": "genecore",
+ "query": "RASGRP1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_TW1U6VJHaslLxGcU4dsHJbrtTD2",
+    "ensemblGeneId": "ENSG00000172575",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9878",
+    "symbol": "RASGRP1",
+    "name": "RAS guanyl releasing protein 1",
+    "synonyms": [
+     "CalDAG-GEFII",
+     "RASGRP",
+     "CALDAG-GEFI",
+     "CALDAG-GEFII",
+     "IMD64"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene is a member of a family of genes characterized by the presence of a Ras superfamily guanine nucleotide exchange factor (GEF) domain. It functions as a diacylglycerol (DAG)-regulated nucleotide exchange factor specifically activating Ras through the exchange of bound GDP for GTP. It activates the Erk/MAP kinase cascade and regulates T-cells and B-cells development, homeostasis and differentiation. Alternatively spliced transcript variants encoding different isoforms have been identified. Altered expression of the different isoforms of this protein may be a cause of susceptibility to systemic lupus erythematosus (SLE). [provided by RefSeq, Jul 2008]",
+    "location": "15q14",
+    "chromosome": "15",
+    "strand": "-",
+    "entrezGeneId": "10125",
+    "hgncId": "HGNC:9878",
+    "uniprotIds": [
+     "O95267"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "2321",
+      "name": "RAS guanyl releasing proteins"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000310803.10",
+     "NM_005739.4"
+    ],
+    "omimId": [
+     "603962"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:9878",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Other cytosolic protein"
+     ],
+     "leafChemblClassId": 8
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 325,
+      "expected": 353.42,
+      "oe": 0.9196,
+      "oeLower": 0.84,
+      "oeUpper": 1.008,
+      "constraintZ": 0.9019
+     },
+     "missense": {
+      "observed": 711,
+      "expected": 965.37,
+      "oe": 0.7365,
+      "oeLower": 0.6927,
+      "oeUpper": 0.7836,
+      "constraintZ": 3.4916
+     },
+     "lossOfFunction": {
+      "observed": 37,
+      "expected": 95.094,
+      "oe": 0.3891,
+      "oeLower": 0.2993,
+      "oeUpper": 0.5119,
+      "loeuf": 0.5119,
+      "pli": 0.8026,
+      "loeufDecile": 1,
+      "loeufRank": 3479
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 11,
+     "meanGeneEffect": -0.1141,
+     "medianGeneEffect": -0.1053,
+     "minGeneEffect": -0.97,
+     "topDependencies": [
+      {
+       "cellLineName": "KARPAS-422",
+       "depmapId": "ACH-000315",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.97,
+       "expression": 5.9764
+      },
+      {
+       "cellLineName": "UACC-3199",
+       "depmapId": "ACH-002499",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.5683,
+       "expression": 0.408
+      },
+      {
+       "cellLineName": "HCC-15",
+       "depmapId": "ACH-000878",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5498,
+       "expression": 0.316
+      },
+      {
+       "cellLineName": "SU-DHL-10",
+       "depmapId": "ACH-000271",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.5471,
+       "expression": 4.0936
+      },
+      {
+       "cellLineName": "JVE-207",
+       "depmapId": "ACH-002662",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.5468,
+       "expression": 0.0783
+      },
+      {
+       "cellLineName": "JURKAT",
+       "depmapId": "ACH-000995",
+       "tissue": "lymphoid tissue",
+       "disease": "T-Lymphoblastic Leukemia/Lymphoma",
+       "geneEffect": -0.542,
+       "expression": 5.8725
+      },
+      {
+       "cellLineName": "IA-LM",
+       "depmapId": "ACH-000672",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5393,
+       "expression": 0.0669
+      },
+      {
+       "cellLineName": "IA-LM",
+       "depmapId": "ACH-000672",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5393,
+       "expression": 0.0668
+      },
+      {
+       "cellLineName": "IA-LM",
+       "depmapId": "ACH-000672",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.5393,
+       "expression": 0.0668
+      },
+      {
+       "cellLineName": "KO52",
+       "depmapId": "ACH-000498",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.5268,
+       "expression": 0.7426
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_GCtk2aNnCKQb4ch2op1Qc6ZBFQ6",
+    "ensemblGeneId": "ENSG00000124181",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9065",
+    "symbol": "PLCG1",
+    "name": "phospholipase C gamma 1",
+    "synonyms": [
+     "PLC148",
+     "PLC-II",
+     "PLCgamma1",
+     "NCKAP3",
+     "PLC1",
+     "PLC-gamma-1",
+     "IDAA"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene catalyzes the formation of inositol 1,4,5-trisphosphate and diacylglycerol from phosphatidylinositol 4,5-bisphosphate. This reaction uses calcium as a cofactor and plays an important role in the intracellular transduction of receptor-mediated tyrosine kinase activators. For example, when activated by SRC, the encoded protein causes the Ras guanine nucleotide exchange factor RasGRP1 to translocate to the Golgi, where it activates Ras. Also, this protein has been shown to be a major substrate for heparin-binding growth factor 1 (acidic fibroblast growth factor)-activated tyrosine kinase. Two transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jul 2008]",
+    "location": "20q12",
+    "chromosome": "20",
+    "strand": "+",
+    "entrezGeneId": "5335",
+    "hgncId": "HGNC:9065",
+    "uniprotIds": [
+     "P19174"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "467",
+      "name": "Phospholipases"
+     },
+     {
+      "id": "682",
+      "name": "Pleckstrin homology domain containing"
+     },
+     {
+      "id": "741",
+      "name": "SH2 domain containing"
+     },
+     {
+      "id": "832",
+      "name": "C2 domain containing phospholipases"
+     },
+     {
+      "id": "863",
+      "name": "EF-hand domain containing"
+     },
+     {
+      "id": "1691",
+      "name": "MicroRNA protein coding host genes"
+     },
+     {
+      "id": "4034",
+      "name": "SH3 domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000685551.1",
+     "NM_002660.3"
+    ],
+    "omimId": [
+     "172420"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:9065",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "Angioedema",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000124181",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "acetaminophen induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "aspirin induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "diclofenac induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "propionic acid derivatives induced effect",
+        "type": "clinical"
+       },
+       {
+        "name": "pyrazolones induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Enzyme"
+     ],
+     "leafChemblClassId": 1
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 658,
+      "expected": 647.9,
+      "oe": 1.0156,
+      "oeLower": 0.9528,
+      "oeUpper": 1.0832,
+      "constraintZ": -0.2368
+     },
+     "missense": {
+      "observed": 1281,
+      "expected": 1709,
+      "oe": 0.7495,
+      "oeLower": 0.716,
+      "oeUpper": 0.7849,
+      "constraintZ": 4.4158
+     },
+     "lossOfFunction": {
+      "observed": 71,
+      "expected": 177.78,
+      "oe": 0.3994,
+      "oeLower": 0.3298,
+      "oeUpper": 0.4866,
+      "loeuf": 0.4866,
+      "pli": 0.721,
+      "loeufDecile": 1,
+      "loeufRank": 3208
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 13,
+     "meanGeneEffect": 0.0096,
+     "medianGeneEffect": 0.0243,
+     "minGeneEffect": -0.9804,
+     "topDependencies": [
+      {
+       "cellLineName": "KMS-11",
+       "depmapId": "ACH-000714",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9804,
+       "expression": 5.2631
+      },
+      {
+       "cellLineName": "SW579",
+       "depmapId": "ACH-000163",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.9146,
+       "expression": 6.6368
+      },
+      {
+       "cellLineName": "JMU-RTK-2",
+       "depmapId": "ACH-001532",
+       "tissue": "kidney",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -0.8558,
+       "expression": 6.0766
+      },
+      {
+       "cellLineName": "BC-2",
+       "depmapId": "ACH-002478",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.8038,
+       "expression": 4.2813
+      },
+      {
+       "cellLineName": "JR",
+       "depmapId": "ACH-001096",
+       "tissue": "external soft tissue zone",
+       "disease": "Rhabdomyosarcoma",
+       "geneEffect": -0.7178,
+       "expression": 6.5279
+      },
+      {
+       "cellLineName": "42-MG-BA",
+       "depmapId": "ACH-000323",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.7148,
+       "expression": 7.2885
+      },
+      {
+       "cellLineName": "G-292, clone A141B1",
+       "depmapId": "ACH-000082",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.7095,
+       "expression": 6.286
+      },
+      {
+       "cellLineName": "HuH-6",
+       "depmapId": "ACH-000671",
+       "tissue": "liver",
+       "disease": "Hepatoblastoma",
+       "geneEffect": -0.7059,
+       "expression": 5.5335
+      },
+      {
+       "cellLineName": "HuH-7",
+       "depmapId": "ACH-000480",
+       "tissue": "liver",
+       "disease": "Hepatocellular Carcinoma",
+       "geneEffect": -0.6766,
+       "expression": 6.1142
+      },
+      {
+       "cellLineName": "JMSU-1",
+       "depmapId": "ACH-000753",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.6745,
+       "expression": 6.4524
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "core": "drugcore",
+ "query": "RORC",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_OGXPvYVak8KRK4YrGngEr2KKFi5",
+    "chemblId": "CHEMBL3545357",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545357",
+    "name": "JTE-151",
+    "description": "Unknown drug.",
+    "synonyms": [
+     "Jte-151"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "UNKNOWN",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Nuclear receptor ROR-gamma antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000143365",
+        "symbol": "RORC",
+        "name": "RAR related orphan receptor C",
+        "synonyms": [
+         "RZRG",
+         "RORG",
+         "NR1F3",
+         "TOR",
+         "IMD42",
+         "RZR-GAMMA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

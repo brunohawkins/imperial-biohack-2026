@@ -1,0 +1,1148 @@
+{
+ "core": "trialcore",
+ "query": "pegilodecakin Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_5LPXiMbJC0achTdsXcZjyewvbkU",
+    "nctId": "NCT02009449",
+    "registryId": "NCT02009449",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02009449",
+    "url": "https://clinicaltrials.gov/study/NCT02009449",
+    "briefTitle": "A Phase 1 Study of Pegilodecakin (LY3500518) in Participants With Advanced Solid Tumors",
+    "officialTitle": "A Phase 1, Open-Label Dose Escalation First-in-Human Study to Evaluate the Tolerability, Safety, Maximum Tolerated Dose, Preliminary Clinical Activity and Pharmacokinetics of AM0010 in Patients With Advanced Solid Tumors",
+    "briefSummary": "This is a first-in-human, open-label, dose escalation study to evaluate the safety and tolerability of pegilodecakin in participants with advanced solid tumors, dosed daily subcutaneously as a monotherapy or in combination with chemotherapy or immunotherapy.",
+    "acronym": "IVY",
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-11-15",
+    "primaryCompletionDate": "2019-02-19",
+    "completionDate": "2023-07-22",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 353,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Eli Lilly and Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "ARMO BioSciences"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Eli Lilly and Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "ARMO BioSciences",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Breast Cancer",
+     "Colorectal Carcinoma",
+     "Melanoma",
+     "Non-small Cell Lung Carcinoma",
+     "Ovarian Cancer",
+     "Pancreatic Carcinoma",
+     "Prostate Cancer",
+     "Renal Cell Carcinoma",
+     "Solid Tumors"
+    ],
+    "conditionMeshTerms": [
+     "Breast Neoplasms",
+     "Carcinoma, Non-Small-Cell Lung",
+     "Carcinoma, Renal Cell",
+     "Colorectal Neoplasms",
+     "Melanoma",
+     "Neoplasms",
+     "Ovarian Neoplasms",
+     "Pancreatic Neoplasms",
+     "Prostatic Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Capecitabine",
+     "Pegilodecakin",
+     "FOLFOX (Oxaliplatin/Leucovorin/5-Fluorouracil)",
+     "Gemcitabine/carboplatin",
+     "gemcitabine/nab-paclitaxel",
+     "nivolumab",
+     "Paclitaxel",
+     "Pazopanib",
+     "Pembrolizumab",
+     "Paclitaxel or Docetaxel and Carboplatin or Cisplatin"
+    ],
+    "interventionMeshTerms": [
+     "AM0010",
+     "Capecitabine",
+     "Carboplatin",
+     "Cisplatin",
+     "Docetaxel",
+     "Folfox protocol",
+     "Gemcitabine",
+     "Nivolumab",
+     "Oxaliplatin",
+     "Paclitaxel",
+     "pazopanib",
+     "pegilodecakin",
+     "pembrolizumab"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Cancer",
+     "Oncology",
+     "Phase 1/Phase 1b",
+     "Solid Tumors"
+    ],
+    "orgStudyId": "17159",
+    "secondaryIds": [
+     "AM0010-001",
+     "J1L-AM-JZGA"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With TEAEs and SAEs Observed During the Study of Pegilodecakin",
+     "Pharmacokinetic (PK): Serum Concentration of Pegilodecakin"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of Participants With Anti-Pegilodecakin Antibody Formation",
+     "Part A: Number of Participants With Overall Response Rate (ORR)",
+     "Part B: Number of Participants With Overall Response Rate (ORR)",
+     "Part C: Number of Participants With Overall Response Rate (ORR)",
+     "Part D: Number of Participants With Overall Response Rate (ORR)",
+     "Part E: Number of Participants With Overall Response Rate (ORR)",
+     "Part F: Number of Participants With Overall Response Rate (ORR)",
+     "Part G: Number of Participants With Overall Response Rate (ORR)",
+     "Part H: Number of Participants With Overall Response Rate (ORR)",
+     "Part I: Number of Participants With Overall Response Rate (ORR)",
+     "Part J: Number of Participants With Overall Response Rate (ORR)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2026-07-09",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part A: Pegilodecakin 0.08/0.1 mg",
+      "description": "Participants received 0.08 or 0.1 mg of Pegilodecakin once daily (QD) administered subcutaneously (SC).\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part B: Pegilodecakin 0.2/0.25 mg + Platinum/Taxane",
+      "description": "Participants received 0.2 or 0.25 mg of Pegilodecakin QD administered SC along with Platinum/Taxane combination on Day 1 of each 21-day cycle for a maximum of 5 or 6 cycles. Participants received:\nPaclitaxel 200 or 175 mg/m\u00b2 intravenously (IV) over 3 hours, or docetaxel 75 or 65 mg/m\u00b2 IV over 1 hour, followed by carboplatin (AUC 6/5/4; max 6 \u00d7 150 mg) IV over 30 minutes or cisplatin 75 mg/m\u00b2 IV over 6-8 hours.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part C: Pegilodecakin 0.2/0.25 mg + FOLFOX",
+      "description": "Participants received 0.2 or 0.25 mg of Pegilodecakin QD administered SC and FOLFOX treatment on Day 1 of each 14-day cycle for a maximum of 12 cycles. Participants received:\noxaliplatin 85 mg/m2 IV over 2 hours, and leucovorin 200 mg/m2 IV over 2 hours, followed by 5-Fluorouracil (FU) 400 mg/m2 IV bolus over 2-4 minutes, 5-FU 600 mg/m2/day IV over 22 hours, and leucovorin 200 mg/m2 over 2 hours on Day 2 followed by 5-FU 400 mg/m2 IV bolus over 2-4 minutes, and 5-FU 600 mg/m2/day IV over 22 hours.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part A: Pegilodecakin 0.2/0.25 mg",
+      "description": "Participants received 0.2 or 0.25 mg of Pegilodecakin QD administered SC. Study treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part B: Pegilodecakin 0.4/0.5 mg + Platinum/Taxane",
+      "description": "Participants received 0.4 or 0.5 mg of Pegilodecakin QD administered SC along with Platinum/Taxane combination on Day 1 of each 21-day cycle for a maximum of 5 or 6 cycles. Participants received:\nPaclitaxel 200 or 175 mg/m\u00b2 intravenously (IV) over 3 hours, or docetaxel 75 or 65 mg/m\u00b2 IV over 1 hour, followed by carboplatin (AUC 6/5/4; max 6 \u00d7 150 mg) IV over 30 minutes or cisplatin 75 mg/m\u00b2 IV over 6-8 hours.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part C: Pegilodecakin 0.4/0.5 mg + FOLFOX",
+      "description": "Participants received 0.4 or 0.5 mg of Pegilodecakin QD administered SC and FOLFOX treatment on Day 1 of each 14-day cycle for a maximum of 12 cycles. Participants received:\noxaliplatin 85 mg/m2 IV over 2 hours, and leucovorin 200 mg/m2 IV over 2 hours, followed by 5-FU 400 mg/m2 IV bolus over 2-4 minutes, 5-FU 600 mg/m2/day IV over 22 hours, and leucovorin 200 mg/m2 over 2 hours on Day 2 followed by 5-FU 400 mg/m2 IV bolus over 2-4 minutes, and 5-FU 600 mg/m2/day IV over 22 hours.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part D: Pegilodecakin 0.4/ 0.5 mg + Gemcitabine/Nab-Paclitaxel",
+      "description": "Participants received 0.4 or 0.5 mg of Pegilodecakin QD administered SC with Gemcitabine 1000 mg/m2 IV over 30 minutes plus nab-paclitaxel 125 mg/m2 IV over 30 to 40 minutes on Days 1, 8, and 15 of every 28-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part J: Pegilodecakin 0.4/0.5 mg + Gemcitabine/Carboplatin",
+      "description": "Participants received 0.4 or 0.5 mg of Pegilodecakin QD administered SC with gemcitabine 500 mg/m2 IV over 30 minutes followed by carboplatin targeting an AUC2 IV over 60 minutes on Days 1 and 8 of each 21-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part A: Pegilodecakin 0.4/0.5 mg",
+      "description": "Participants received 0.4 or 0.5 mg of Pegilodecakin QD administered SC. Study treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part B: Pegilodecakin 0.8/1 mg + Platinum/Taxane",
+      "description": "Participants received 0.8 or 1 mg of Pegilodecakin QD administered SC along with Platinum/Taxane combination on Day 1 of each 21-day cycle for a maximum of 5 or 6 cycles. Participants received:\nPaclitaxel 200 or 175 mg/m\u00b2 intravenously (IV) over 3 hours, or docetaxel 75 or 65 mg/m\u00b2 IV over 1 hour, followed by carboplatin (AUC 6/5/4; max 6 \u00d7 150 mg) IV over 30 minutes or cisplatin 75 mg/m\u00b2 IV over 6-8 hours.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part C: Pegilodecakin 0.8/1 mg + FOLFOX",
+      "description": "Participants received 0.8 or 1 mg of Pegilodecakin QD administered SC and FOLFOX treatment on Day 1 of each 14-day cycle for a maximum of 12 cycles. Participants received:\noxaliplatin 85 mg/m2 IV over 2 hours, and leucovorin 200 mg/m2 IV over 2 hours, followed by 5-FU 400 mg/m2 IV bolus over 2-4 minutes, 5-FU 600 mg/m2/day IV over 22 hours, and leucovorin 200 mg/m2 over 2 hours on Day 2 followed by 5-FU 400 mg/m2 IV bolus over 2-4 minutes, and 5-FU 600 mg/m2/day IV over 22 hours.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part E: Pegilodecakin 0.8/1 mg + Capecitabine",
+      "description": "Participants received 0.8 or 1 mg of Pegilodecakin QD administered SC with Capecitabine 1000 mg/m\u00b2 orally twice daily (BID) on Days 1 through 14 of each 21-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part I: Pegilodecakin 0.8/1 mg + Nivolumab",
+      "description": "Participants received 0.8 or 1 mg of Pegilodecakin QD administered SC with Nivolumab 3 mg/kg IV infusion over 60 minutes on Day 1 of each 14-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part F: Pegilodecakin 0.8/ 1 mg + Paclitaxel",
+      "description": "Participants received 0.8 or 1 mg of Pegilodecakin QD administered SC with Paclitaxel 80 mg/m2 IV over 3 hours on Days 1, 8, and 15 of every 28-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part H: Pegilodecakin 0.8/1 mg + Pembrolizumab",
+      "description": "Participants received 0.8 or 1 mg of Pegilodecakin QD administered SC with Pembrolizumab 2 mg/kg bolus IV infusion over 30 minutes on Day 1 of each 21-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part J: Pegilodecakin 0.8/1 mg + Gemcitabine/Carboplatin",
+      "description": "Participants received 0.8 or 1 mg of Pegilodecakin QD administered SC with gemcitabine 500 mg/m2 IV over 30 minutes followed by carboplatin targeting an Area Under the Curve of 2 mg/mL x min (AUC2) IV over 60 minutes on Days 1 and 8 of each 21-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part A: Pegilodecakin 0.8/1 mg",
+      "description": "Participants received 0.8 or 1 mg of Pegilodecakin QD administered SC. Study treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part I: Pegilodecakin 1.6/2 mg + Nivolumab",
+      "description": "Participants received 1.6 or 2 mg of Pegilodecakin QD administered SC with Nivolumab 3 mg/kg IV infusion over 60 minutes on Day 1 of each 14-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part H: Pegilodecakin 1.6/2 mg + Pembrolizumab",
+      "description": "Participants received 1.6 or 2 mg of Pegilodecakin QD administered SC with Pembrolizumab 2 mg/kg bolus IV infusion over 30 minutes on Day 1 of each 21-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part A: Pegilodecakin 1.6/2 mg",
+      "description": "Participants received 1.6 or 2 mg of Pegilodecakin QD administered SC. Study treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part H: Pegilodecakin 3.2/4 mg + Pembrolizumab",
+      "description": "Participants received 3.2 or 4 mg of Pegilodecakin QD administered SC with Pembrolizumab 2 mg/kg bolus IV infusion over 30 minutes on Day 1 of each 21-day cycle.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part A: Pegilodecakin 3.2/4 mg",
+      "description": "Participants received 3.2 or 4 mg of Pegilodecakin QD administered SC. Study treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part G: Pegilodecakin 0.8/1 mg + Pazopanib",
+      "description": "Participants received a 0.8 or 1 mg of Pegilodecakin QD administered SC with Pazopanib 800 mg orally QD.\nStudy treatment continued until disease progression, death, unacceptable toxicity, or end of trial."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_1YSTGt2aFSJxyULxBvA9xkS7ySq",
+    "nctId": null,
+    "registryId": "ChiCTR2500108355",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=284496",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=284496",
+    "briefTitle": "Post-marketing clinical studies of Anbait\u00ae (infliximab) for ulcerative colitis in adults and children over 6 years old, adult Crohn's disease and Crohn's disease in children over 6 years old, and adult fistulous Crohn's disease",
+    "officialTitle": "Post-marketing clinical studies of Anbait\u00ae (infliximab) for ulcerative colitis in adults and children over 6 years old, adult Crohn's disease and Crohn's disease in children over 6 years old, and adult fistulous Crohn's disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-08-31",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": null,
+    "sponsorName": "The Second Affiliated Hospital of Air Force Medical University of the People's Liberation Army of China",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The Second Affiliated Hospital of Air Force Medical University of the People's Liberation Army of China",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_H0IszzqyiWky7ydwPv69hhoaH5Z",
+      "name": "Air Force Medical University",
+      "rorId": "00ms48f15",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative colitis in adults, Ulcerative colitis in children over 6 years old, Crohn's disease in adults, Fistulizing Crohn's disease in adults, Crohn's disease in children over 6 years old,"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Ulcerative colitis in adults:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Ulcerative colitis in children over 6 years old:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Crohn's disease in adults:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Fistulizing Crohn's disease in adults:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently.",
+     "Crohn's disease in children over 6 years old:The first administration of Anbait was 5 mg/kg, the same dose will be given at the 2nd and 6th weeks,and then every 8 weeks subsequently."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical response rate",
+     "Clinical remission rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse events, AE"
+    ],
+    "minAgeYears": 6,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_CnJaovQe0iMSRqNQN8LAGUzrw0L",
+    "nctId": null,
+    "registryId": "JPRN-jRCT1080225069",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT1080225069",
+    "briefTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "officialTitle": "A retrospective chart review to evaluate a personalized predictive digital Crohn's disease computational model",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2020-08-19",
+    "primaryCompletionDate": null,
+    "completionDate": "2022-04-25",
+    "lastUpdateDate": "2026-11-11",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 152,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Takeda Pharmaceutical Company Limited",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "PwC Consulting LCC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Takeda Pharmaceutical Company Limited",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+      "name": "Takeda (Japan)",
+      "rorId": "04hjbmv12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "PwC Consulting LCC",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : Biologics for the treatment of Crohn's disease INN of investigational material : - Therapeutic category code : 239 Other agents affecting digestive organs Dosage and Administration for Investigational material : - control material(s) Generic name etc : - INN of investigational material : - Therapeutic category code : --- Other Dosage and Administration for Investigational material : -"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-205164"
+    ],
+    "primaryOutcomeMeasures": [
+     "other Proportion of patients with a digital twin match in the virtual patients' library Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation other Proportion of correct predictions across biomarkers, clinical outcomes, endoscopic images and treatment sequences dimensions Time Frame: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "efficacy Changes in CDAI, CDEIS and SES-CD scores from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation CDAI, CDEIS and SES-CD scores are used to assess Crohn's disease activity, with higher scores indicating more severe disease. efficacy Proportion of patients achieving endoscopic mucosal healing at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic mucosal healing is defined as absence of ulceration. efficacy Proportion of patients achieving endoscopic response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic response is defined a >= 50% improvement from the baseline in SES-CD. efficacy Proportion of patients achieving clinical response at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical response is defined as a >= 100-point decrease in CDAI score from the initiation of biologics. efficacy Proportion of patients achieving clinical remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The clinical remission is defined as CDAI score of = efficacy Proportion of patients achieving a corticosteroids free remission at week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The corticosteroids free remission is defined as the clinical remission with corticosteroid-free, though corticosteroids were used at the initiation of biologics. safety Proportion of patients switching from a biologic treatment to another one Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Proportion of patients demonstrating a complication as bowel stricture, internal penetrating disease or non-perianal surgery, notably bowel resection or stricturoplasty after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation safety Biomarkers as serum CRP, serum albumin and fecal calprotectin: changes in concentration from baseline to week 14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Baseline and Week 14, 26, 52 and 104 after a biologic treatment initiation safety Number of Participants who have One or More Adverse Events Timeframe: Up to Week 104 after a biologic treatment initiation Adverse event (AE) is defined as any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have a causal relationship with this treatment. efficacy Proportion of patients achieving endoscopic remission at week14, 26, 52 and 104 after a biologic treatment initiation Timeframe: Week 14, 26, 52 and 104 after a biologic treatment initiation The endoscopic remission is defined as SES-CD score of <=4."
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_SdjNh01VEBYKEOdo9QY5QwdIVw1",
+    "nctId": "NCT03267732",
+    "registryId": "NCT03267732",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03267732",
+    "url": "https://clinicaltrials.gov/study/NCT03267732",
+    "briefTitle": "A Study to Evaluate the Pharmacokinetics in Participants After Dosing With Pegilodecakin (LY3500518)",
+    "officialTitle": "A Phase 1 Study to Evaluate the Pharmacokinetics of Single and Multiple Doses of AM0010 in Healthy Adult Subjects",
+    "briefSummary": "To evaluate the pharmacokinetics of single and multiple doses of pegilodecakin in healthy participants.",
+    "acronym": "Willow 1",
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-09-05",
+    "primaryCompletionDate": "2017-10-17",
+    "completionDate": "2017-10-17",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Eli Lilly and Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "ARMO BioSciences"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Eli Lilly and Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "ARMO BioSciences",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Healthy Adult Subjects"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Pegilodecakin"
+    ],
+    "interventionMeshTerms": [
+     "AM0010",
+     "pegilodecakin"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "17297",
+    "secondaryIds": [
+     "AM0010-801",
+     "J1L-AM-JZGE"
+    ],
+    "primaryOutcomeMeasures": [
+     "PK: Apparent Total Body Clearance (CL/F) of Pegilodecakin After a Single Dose (Day 1)",
+     "PK: Apparent Total Body Clearance at Steady State (CLss/F) of Pegilodecakin After Multiple Dose (Day 4 to 9)",
+     "PK: Area Under the Serum Concentration Versus Time Curve From Time Zero to Infinity AUC[0-inf] of Pegilodecakin After a Single Dose (Day 1)",
+     "PK: Area Under the Serum Concentration Versus Time Curve at Steady State (AUC[0-tlast], ss) of Pegilodecakin After Multiple Dose (Day 4 to 9)",
+     "PK: Maximum Serum Concentration at Steady State (Cmax,ss) of Pegilodecakin After Multiple Dose (Day 4 to 9)",
+     "PK: Time of Maximum Concentration (Tmax) of Pegilodecakin After a Single Dose (Day 1)",
+     "PK: Time of Maximum Serum Concentration at Steady State (Tmax,ss) of Pegilodecakin After Multiple Dose (Day 4 to 9)",
+     "Pharmacokinetic (PK): Maximal Serum Concentration (Cmax) of Pegilodecakin After a Single Dose (Day 1)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2026-10-02",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Pegilodecakin (10 \u03bcg/kg)",
+      "description": "10 \u03bcg/kg of pegilodecakin was administered as subcutaneous injection. Flat dosing was used with 2 weight-banded dose levels based on body weight (ie, either 800 \u03bcg for participants who weighed 80 kg or less and 1600 \u03bcg for participants who weighed greater than 80 kg)."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Pegilodecakin (5 \u03bcg/kg)",
+      "description": "5 microgram per kilogram (\u03bcg/kg) of pegilodecakin was administered as subcutaneous injection. Flat dosing was used with 2 weight-banded dose levels based on body weight (ie, either 400 \u03bcg for participants who weighed 80 kg or less and 800 \u03bcg for participants who weighed greater than 80 kg)."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_GTTTjgb5DFTVi8DWcgCrlNUWeQ5",
+    "nctId": "NCT03554434",
+    "registryId": "NCT03554434",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03554434",
+    "url": "https://clinicaltrials.gov/study/NCT03554434",
+    "briefTitle": "An Expanded Access Program for AM0010 (Pegilodecakin)",
+    "officialTitle": "An Expanded Access Program for AM0010 (Pegilodecakin) Subcutaneous Injection",
+    "briefSummary": "This is an Expanded Access Program (EAP) available to patients who have advanced cancers, who have failed or progressed on standard of care systemic therapy and do not qualify for ongoing clinical trials.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "NO_LONGER_AVAILABLE",
+    "lastKnownStatus": null,
+    "studyType": "EXPANDED_ACCESS",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Eli Lilly and Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "ARMO BioSciences"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Eli Lilly and Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "ARMO BioSciences",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Breast Cancer",
+     "Colorectal Carcinoma",
+     "Melanoma",
+     "Non-small Cell Lung Carcinoma",
+     "Ovarian Cancer",
+     "Pancreatic Carcinoma",
+     "Prostate Cancer",
+     "Renal Cell Carcinoma",
+     "Solid Tumors"
+    ],
+    "conditionMeshTerms": [
+     "Breast Neoplasms",
+     "Carcinoma, Non-Small-Cell Lung",
+     "Carcinoma, Renal Cell",
+     "Colorectal Neoplasms",
+     "Melanoma",
+     "Ovarian Neoplasms",
+     "Pancreatic Neoplasms",
+     "Prostatic Neoplasms"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "AM0010"
+    ],
+    "interventionMeshTerms": [
+     "AM0010",
+     "pegilodecakin"
+    ],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "AM0010-99",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_65ZytHweDF3e5pwlfIdoYsVqDjT",
+    "nctId": "NCT02923921",
+    "registryId": "NCT02923921",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02923921",
+    "url": "https://clinicaltrials.gov/study/NCT02923921",
+    "briefTitle": "Study of Pegilodecakin (LY3500518) With FOLFOX Compared to FOLFOX Alone Second-line Tx in Participants With Metastatic Pancreatic Cancer",
+    "officialTitle": "Randomized Study of AM0010 in Combination With FOLFOX Compared to FOLFOX Alone as Second-line Tx in Pts With Metastatic Pancreatic Cancer That Has Progressed During or Following a First-Line Gemcitabine Containing Regimen",
+    "briefSummary": "To compare the efficacy of pegilodecakin in combination with FOLFOX versus FOLFOX alone in participants with metastatic pancreatic cancer as measured by overall survival.",
+    "acronym": "Sequoia",
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-03-01",
+    "primaryCompletionDate": "2019-09-09",
+    "completionDate": "2020-03-05",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 567,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Eli Lilly and Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "ARMO BioSciences"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Eli Lilly and Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "ARMO BioSciences",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Pancreatic Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Pancreatic Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "FOLFOX",
+     "Pegilodecakin"
+    ],
+    "interventionMeshTerms": [
+     "AM0010",
+     "Fluorouracil",
+     "Folfox protocol",
+     "Leucovorin",
+     "Oxaliplatin",
+     "pegilodecakin"
+    ],
+    "facilityCountries": [
+     "GB",
+     "ES",
+     "IT",
+     "US",
+     "DE",
+     "FR",
+     "BE",
+     "KR",
+     "PL",
+     "AT",
+     "AU",
+     "CA",
+     "TW"
+    ],
+    "keywords": [],
+    "orgStudyId": "17158",
+    "secondaryIds": [
+     "2016-003858-33",
+     "AM0010-301",
+     "J1L-AM-JZGB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Overall Survival"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Duration of Response (DOR)",
+     "Percentage of Participants Achieving Complete Response (CR) or Partial Response (PR) [Objective Response Rate (ORR)] That Assessed by Investigator",
+     "Percentage of Participants Alive at 1 Year (12-Month Survival Rate)",
+     "Percentage of Participants With a Best Overall Response of Complete Response (CR), Partial Response (PR) or Stable Disease (SD): Disease Control Rate (DCR)",
+     "Progression Free Survival"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2020-10-19",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "FOLFOX",
+      "description": "FOLFOX (dl-LV 400 mg/m2 and oxaliplatin 85 mg/m2 followed by bolus 5-FU 400 mg/m2 and a 46-hour infusion of 5-FU 2400 mg/m2) initiated on Day 1 of a 14-day cycles for up to 12 cycles or until disease progression."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Pegilodecakin + FOLFOX",
+      "description": "Pegilodecakin 5 microgram per kilogram (\u03bcg/kg) dosed as one of the following 2 fixed doses: 0.4 milligram (mg) for participants weighing \u226480 kg or 0.8 mg for participants weighing\\>80 kg on Days 1-5 and Days 8-12 subcutaneously (SC) plus FOLFOX \\[dl-Leucovorin (dl-LV) 400 milligram per meter square (mg/m2) and oxaliplatin 85 mg/m2 followed by bolus 5-fluorouracil (5-FU) 400 mg/m2 and a 46 to 48 hour infusion of 5- FU 2400 mg/m2\\] initiated on Day 1 of a 14-day cycles for up to 12 cycles or until disease progression. After discontinuation of FOLFOX in the absence of tumor progression \\[that is (i.e., completion of the planned 12 cycles or unacceptable FOLFOX related toxicity\\], Pegilodecakin 10\u00b5g/kg maintenance treatment administered as one of the 2 fixed doses, either 0.8 mg for participants weighing \u226480 kg or 1.6 mg for participants weighing\\>80 kg."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Hjd5fFVjtDVEaIocAVVxBuFo77l",
+    "nctId": "NCT03381547",
+    "registryId": "NCT03381547",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03381547",
+    "url": "https://clinicaltrials.gov/study/NCT03381547",
+    "briefTitle": "A 3-Way Crossover Study to Evaluate the Pharmacokinetics in Participants After Dosing With Pegilodecakin (LY3500518)",
+    "officialTitle": "An Open Label, Randomized, Single Dose, 3-Way Crossover Study to Evaluate the Pharmacokinetics of Different Dose Levels and Dose Formulations of AM0010 in Healthy Adult Subjects",
+    "briefSummary": "To evaluate the pharmacokinetics of different dose levels and dose formulations of pegilodecakin in healthy adult participants.",
+    "acronym": "Willow 2",
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-12-18",
+    "primaryCompletionDate": "2018-02-13",
+    "completionDate": "2018-02-13",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Eli Lilly and Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "ARMO BioSciences"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Eli Lilly and Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "ARMO BioSciences",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Healthy Adult Subjects"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Pegilodecakin"
+    ],
+    "interventionMeshTerms": [
+     "AM0010",
+     "pegilodecakin"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "17298",
+    "secondaryIds": [
+     "AM0010-802",
+     "J1L-AM-JZGF"
+    ],
+    "primaryOutcomeMeasures": [
+     "PK: Apparent Total Body Clearance of (CL/F) of Pegilodecakin",
+     "PK: Area Under the Concentration-Versus-Time Curve (AUC) of Pegilodecakin",
+     "PK: Time of Maximum Concentration (Tmax) of Pegilodecakin",
+     "Pharmacokinetics (PK): Maximum Drug Concentration (Cmax) of Pegilodecakin"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "CROSSOVER",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2026-07-07",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Pegilodecakin: Treatment C",
+      "description": "Participants received AM0010 (pegilodecakin) SQ doses of 0.4 mg at 2 mg/mL administered as 0.2 mL injections for body weight \u226480 kg and SQ doses of 0.8 mg at 2 mg/mL administered as 0.4 mL injections for body weight \\>80 kg."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Pegilodecakin: Treatment B",
+      "description": "Participants received AM0010 (pegilodecakin) SQ doses of 0.4 mg at 4 mg/mL administered as 0.1 mL injections for body weight \u226480 kg and SQ doses of 0.8 mg at 4 mg/mL administered as 0.2 mL injections for body weight \\>80 kg."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Pegilodecakin: Treatment A",
+      "description": "Participants received AM0010 (pegilodecakin) subcutaneous (SQ) doses of 0.8 mg at 4 mg/mL administered as 0.2 mL injections for body weight \u226480 kg and SQ doses of 1.6 mg at 4 mg/mL administered as 0.4 mL injections for body weight \\>80 kg."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_ZsK5fJKt0ZPD40Cjgt9T3GJygR3",
+    "nctId": "NCT03382912",
+    "registryId": "NCT03382912",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03382912",
+    "url": "https://clinicaltrials.gov/study/NCT03382912",
+    "briefTitle": "Study of Pegilodecakin (LY3500518) With Nivolumab Compared to Nivolumab Alone Second-line Tx in Participants With Metastatic Non-Small Cell Lung Cancer",
+    "officialTitle": "A Randomized Phase 2 Trial of AM0010 in Combination With Nivolumab vs. Nivolumab Alone as Second-Line Therapy in Subjects With Stage IV / Metastatic Wild Type Non-Small Cell Lung Cancer and Low Tumor Expression of PD-L1",
+    "briefSummary": "To compare the efficacy of pegilodecakin in combination with nivolumab versus nivolumab alone in participants with metastatic non-small cell lung cancer as measured by objective response rate.",
+    "acronym": "Cypress 2",
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-03-22",
+    "primaryCompletionDate": "2019-08-28",
+    "completionDate": "2020-03-03",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 52,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Eli Lilly and Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "ARMO BioSciences"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Eli Lilly and Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "ARMO BioSciences",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Non Small Cell Lung Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Nivolumab",
+     "Pegilodecakin"
+    ],
+    "interventionMeshTerms": [
+     "AM0010",
+     "Nivolumab",
+     "pegilodecakin"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "17161",
+    "secondaryIds": [
+     "AM0010-202",
+     "J1L-AM-JZGD"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With a Best Overall Response of Complete Response (CR) or Partial Response (PR) [Objective Response Rate (ORR)]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Disease Control Rate (DCR): Percentage of Participants With a Best Overall Response of Complete Response (CR), Partial Response (PR) or Stable Disease (SD)",
+     "Duration of Response",
+     "Overall Survival (OS)",
+     "Progression Free Survival (PFS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2020-09-11",
+    "whyStopped": "The CYPRESS-2 trial was closed early after the planned final analysis because the risk benefit ratio is unfavorable.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Nivolumab",
+      "description": "Participants received Nivolumab on day 1 of each 14- or 28- day cycle over approximately 30 minutes intravenous (IV) infusion at 240 mg every two weeks (Q2W), or 480 mg every 4 weeks (Q4W)."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Pegilodecakin+Nivolumab",
+      "description": "Participants received Pegilodecakin subcutaneously at 0.8 milligrams (mg) (\u226480 kilograms (kg) body weight) or 1.6 mg (\\>80 kg body weight) once daily (QD) in the abdomen, thigh or back of upper arm.\nNivolumab administered on day 1 of each 14 or 28 day cycle over approximately 30 minutes intravenous (IV) infusion at 240 mg every 2 weeks (Q2W), or 480 mg every 4 weeks (Q4W)."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_HBRmWj7men8Dlz3unbAkois9sM5",
+    "nctId": "NCT01102855",
+    "registryId": "NCT01102855",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01102855",
+    "url": "https://clinicaltrials.gov/study/NCT01102855",
+    "briefTitle": "Endomicroscopy and Crohn\u00b4s Disease",
+    "officialTitle": "Confocal Laser Endomicroscopy in Patients With Crohn\u00b4s Disease",
+    "briefSummary": "Purpose:\nThe main objective of this study is to determine endomicroscopic features of Crohn\u00b4s disease.\nBackground:\nCrohn\u00b4s disease is an inflammatory disease of the intestines that may affect any part of the gastrointestinal tract from anus to mouth, causing a wide variety of symptoms. Diagnosis is based on several histologic features including transmural pattern of inflammation, crypt abscesses and granulomas. Confocal laser endomicroscopy (CLE) is rapidly emerging as a valuable tool for gastrointestinal endoscopic imaging, enabling the endoscopist to obtain an optical biopsy of the gastrointestinal mucosa during the endoscopic procedure.\nScope:\nIn patients with Crohn\u00b4s disease.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2009-10-31",
+    "primaryCompletionDate": "2011-08-31",
+    "completionDate": "2011-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Erlangen-N\u00fcrnberg Medical School",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Erlangen-N\u00fcrnberg Medical School",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_7VDouupGiB2rCEPhElbarNsn6xQ",
+      "name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "rorId": "00f7hpc57",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u00b4s Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "HN-0002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine endomicroscopic features of Crohn\u00b4s disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Comparison of CLE findings with conventional histology."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 85,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": true
+   }
+  ]
+ }
+}

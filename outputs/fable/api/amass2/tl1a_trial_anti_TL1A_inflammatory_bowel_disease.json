@@ -1,0 +1,1416 @@
+{
+ "core": "trialcore",
+ "query": "anti-TL1A inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_VPhNpuSjdHxP3TfWmjjLqKzByLP",
+    "nctId": "NCT02066272",
+    "registryId": "NCT02066272",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02066272",
+    "url": "https://clinicaltrials.gov/study/NCT02066272",
+    "briefTitle": "Safety of Anti-tumor Necrosis Factor (TNF) Monoclonal Antibodies in Inflammatory Bowel Disease",
+    "officialTitle": "Safety of Anti-TNF Antibodies, Including Biosimilars, in Treatment of Inflammatory Bowel Disease: Multicentre Cohort Observational Study (SATIMOS)",
+    "briefSummary": "Anti-TNF (tumor necrosis factor) monoclonal antibodies have revolutionized management of Inflammatory bowel disease. Their common features include high efficacy but also immunogenicity and increased infection risk. Since 2013, two generics or biosimilars of the first anti-TNF have been registered in Europe, which long lerm safety profile needs yet to be established.\nThis prospective, multicenter, observational cohort study will assess safety of treatment of anti-TNF monoclonal antibodies in inflammatory bowel disease patients in Poland.\nEligible are consecutive patients in whom anti-TNF is started for Crohn's disease, ulcerative colitis or indeterminate colitis between January 1st, 2014 and December 31st, 2015. Data to be collected include demography, Montreal classification, indication to treatment, previous treatment, operations, extraintestinal manifestations and concomitant diseases. Data on response, tolerability and safety of anti-TNF and on concomitant treatment will be collected. Adverse events logs will be completed. Majority of IBD centres in Poland, pediatric and adult, academic and regional, have agreed to participate in the study.\nAs a result of the study, the frequency of adverse events in a cohort of Polish IBD patients on various anti-TNFs will be established.",
+    "acronym": "SATIMOS",
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2014-01-31",
+    "primaryCompletionDate": "2015-12-31",
+    "completionDate": "2016-12-31",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 400,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maria Sklodowska-Curie National Research Institute of Oncology",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Children's Memorial Health Institute, Poland",
+     "Intestinal Section of the Polish Society of Gastroenterology"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maria Sklodowska-Curie National Research Institute of Oncology",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NNwZbKyK0gZTvGfIjFhW8pUDO9b",
+      "name": "The Maria Sklodowska-Curie National Research Institute of Oncology",
+      "rorId": "04qcjsm24",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Children's Memorial Health Institute, Poland",
+      "organization": {
+       "amassId": "AMOC_740UvQ0xIQ8Nm587eaTXyV61FuV",
+       "name": "Children's Memorial Health Institute",
+       "rorId": "020atbp69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Intestinal Section of the Polish Society of Gastroenterology",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PL"
+    ],
+    "keywords": [
+     "anti-TNF",
+     "biosimilars",
+     "IBD",
+     "safety"
+    ],
+    "orgStudyId": "29/2013",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The frequency of adverse events on induction of remission and maintenance treatment using anti-TNFs (including biosimilars) in a cohort of IBD patients"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "IBD patients who start or re-start anti-TNF therapy"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_XCT8VQnqqD0qUPNGmLHFXbYeHBv",
+    "nctId": null,
+    "registryId": "NL-OMON44555",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "url": "https://onderzoekmetmensen.nl/en/trial/44555",
+    "briefTitle": "Immunological profiles in Inflammatory Bowel Disease",
+    "officialTitle": "Immunological profiles in Inflammatory Bowel Disease - Immunological profiles in IBD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-11-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Rijnstate Ziekenhuis",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Rijnstate Ziekenhuis",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_T19klSXzr6tNiFvKo0qrkKRfHSB",
+      "name": "Rijnstate Hospital",
+      "rorId": "0561z8p38",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "IBD",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn's Disease",
+     "Gutmucosa",
+     "Immunology",
+     "Ulcerative Colitis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62103.091.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The description of the different mucosal T-cell and serological biomarker immunological profiles at baseline and follow up in newly diagnosed IBD patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The correlation between these different immunologic profiles and clinical indicators of disease activity, disease course and response to the received therapy. To assess clinical disease activity in case of Crohn*s disease (CD) the Harvey-Bradshaw severity Index and in case of Ulcerative Colitis (UC) the simple clinical activity index will be used. To assess endoscopic activity in case of CD the simple endoscopic score Crohn*s disease (SES-CD) and in case of UC the MAYO score will be used."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ZNxi0rNnN68PSPr6CNxsXq6zpPP",
+    "nctId": null,
+    "registryId": "NL-OMON39856",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/39856",
+    "url": "https://onderzoekmetmensen.nl/en/trial/39856",
+    "briefTitle": "Biomarkers predicting the effect of anti-TNF treatment in pediatric and adult inflammatory bowel disease.",
+    "officialTitle": "Biomarkers predicting the effect of anti-TNF treatment in pediatric and adult inflammatory bowel disease. - Biomarkers of anti-TNF treatment in IBD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2013-11-22",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Erasmus MC, Universitair Medisch Centrum Rotterdam",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Erasmus MC, Universitair Medisch Centrum Rotterdam",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_RqEMGsrTTlsCmPiEP7EYO8UqddW",
+      "name": "Erasmus MC",
+      "rorId": "018906e22",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL42736.078.13"
+    ],
+    "primaryOutcomeMeasures": [
+     "1. pre-treatment serum level of endogenous anti-TNF in relation to initial response (= clinical remission) or non-response at week 8 in the two age groups. 2. RNA expression profiles in relation to initial response (= clinical remission) or non-response at week 8 in the two age groups"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 2,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_4mBHqbFrBQ23nbcMW9iOq9skY3h",
+    "nctId": "NCT01971970",
+    "registryId": "NCT01971970",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01971970",
+    "url": "https://clinicaltrials.gov/study/NCT01971970",
+    "briefTitle": "Biomarkers of Anti-TNF Treatment in Inflammatory Bowel Disease (IBD)",
+    "officialTitle": "Biomarkers Predicting the Effect of Anti-TNF Treatment in Pediatric and Adult Inflammatory Bowel Disease",
+    "briefSummary": "Anti-TNF treatment (infliximab (IFX), adalimumab (ADA)) has become standard therapy for refractory pediatric and adult Crohn's disease (CD) patients, and is used for the induction (primary response) and maintenance of remission. When effective, clinical and endoscopic remission is reached within weeks. However, primary non-response is observed in 20% of pediatric patients, and in 40% of adult CD patients, suggesting a more robust acute response to anti-TNF therapy in children as compared to adults.During maintenance treatment, 60 - 80% of patients have secondary loss of response, necessitating dose adjustments to maintain clinical response. Anti-TNF treatment is also increasingly used in ulcerative colitis (UC), and has been shown to induce remission in active disease. For UC, the comparison between the efficacy in children versus adults is more difficult to report as studies in children are scarce. Anti-TNF treatment is associated with rare but potentially fatal side effects, infusion reactions, and is an expensive treatment. To avoid overtreatment it is necessary to early identify non-responders to treatment, and therefore it is important to develop predictive biomarkers of treatment response.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2013-10-31",
+    "primaryCompletionDate": "2016-10-30",
+    "completionDate": "2017-01-30",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 45,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Erasmus Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Merck Sharp & Dohme LLC"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Erasmus Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_RqEMGsrTTlsCmPiEP7EYO8UqddW",
+      "name": "Erasmus MC",
+      "rorId": "018906e22",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Merck Sharp & Dohme LLC",
+      "organization": {
+       "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+       "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+       "rorId": "02891sr49",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "Adalimumab",
+     "Infliximab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab",
+     "Infliximab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [
+     "Adalimumab",
+     "Adult",
+     "Anti-TNF response",
+     "Biomarker",
+     "Inflammatory bowel disease",
+     "Infliximab",
+     "Pediatric"
+    ],
+    "orgStudyId": "NL-42736.078.13",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Pre-treatment Serum Level of Endogenous Anti-TNF in Relation to Primary Clinical Response or Non-response",
+     "RNA Expression Profiles in Relation to Clinical Endpoints"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Anti-TNF Treatment Specific Outcomes",
+     "Number of Participants With Clinical Endpoints of Interest.",
+     "Number of Participants With Concommitant Treatment"
+    ],
+    "minAgeYears": 6,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": "2022-01-27",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Adult IBD patients",
+      "description": "Anti-TNF naive patients with either Crohn's disease or ulcerative colitis will be treated with either Infliximab or Adalimumab"
+     },
+     {
+      "type": null,
+      "title": "Pediatric IBD patients",
+      "description": "Anti-TNF naive patients with either Crohn's disease or ulcerative colitis will be treated with either Infliximab or Adalimumab"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_2MZasmO1fTE6HOyjALTTi0Zayd9",
+    "nctId": "NCT02073526",
+    "registryId": "NCT02073526",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02073526",
+    "url": "https://clinicaltrials.gov/study/NCT02073526",
+    "briefTitle": "Anti-TNF-alpha Trough Level Measurements in Inflammatory Bowel Disease",
+    "officialTitle": "Anti-TNF-alpha Trough Level Measurements in Inflammatory Bowel Disease",
+    "briefSummary": "Drug serum concentrations will be measured at several time-points for inflammatory disease patients treated with anti-TNF agents. The purpose is to determine which patients that will clinically benefit from either discontinue treatment, adjusting the dose, switch to another anti-TNF agent or a different class of medication.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2013-05-31",
+    "primaryCompletionDate": "2016-05-31",
+    "completionDate": "2016-11-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1230,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Oslo University Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Oslo University Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_POviO6qb1RcQ8zNuxr9hIGtI593",
+      "name": "Oslo University Hospital",
+      "rorId": "00j9c2840",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Inflammatory Bowel Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Infliximab, adalimumab, certolizumab pegol"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab",
+     "Certolizumab Pegol",
+     "Infliximab"
+    ],
+    "facilityCountries": [
+     "NO"
+    ],
+    "keywords": [
+     "Anti-TNF",
+     "Antibodies, Monoclonal",
+     "Drug concentration",
+     "ELISA",
+     "TNF-alpha",
+     "Trough level"
+    ],
+    "orgStudyId": "2013-1352",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Measurement of drug serum concentrations"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Assay validation",
+     "Change in individuals drug serum concentration",
+     "Measure soluble TNF-receptor in serum"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Anti-TNF",
+      "description": "Inflammatory bowel patients age 18 and over treated with anti-TNF agents"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_2i1awLNL8BSHsVzFC8PpOhxbmd7",
+    "nctId": "NCT07644117",
+    "registryId": "NCT07644117",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07644117",
+    "url": "https://clinicaltrials.gov/study/NCT07644117",
+    "briefTitle": "Individualizing Anti-TNF Therapy in Patients With Inflammatory Bowel Disease",
+    "officialTitle": "Individualizing Anti-TNF Therapy in Patients With Inflammatory Bowel Disease: Pre-Treatment Prediction of Immunogenicity and Response. A Prospective Observational Study.",
+    "briefSummary": "This observational study aims to identify genes that may affect how patients with inflammatory bowel disease respond to anti-TNF treatment and why some patients lose response to treatment over time. The study will examine whether genetic markers can help predict which patients are more likely to respond to anti-TNF therapy.\nParticipants who have not previously received anti-TNF treatment and are about to start advanced therapy will provide a blood sample to test for the genetic markers. Participants will also undergo regular assessments of current treatment, disease activity, and inflammatory markers during follow-up.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2025-01-04",
+    "primaryCompletionDate": "2028-05-31",
+    "completionDate": "2028-12-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Shmuel Kivity, MD",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shmuel Kivity, MD",
+     "type": "OTHER_GOV",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease (CD)",
+     "IBD (Inflammatory Bowel Disease)",
+     "Ulcerative Colitis (UC)"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "OTHER"
+    ],
+    "interventionNames": [
+     "This is an observational study with no intervention. Patients will receive anti- TNF therapy as part of their standard care"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab",
+     "Certolizumab Pegol",
+     "golimumab",
+     "Infliximab"
+    ],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [
+     "Anti-TNF",
+     "IBD",
+     "Response to treatment"
+    ],
+    "orgStudyId": "0156-TLV-GN",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Rates of clinical remission for CD",
+     "Rates of clinical remission for CD",
+     "Rates of clinical remission for CD",
+     "Rates of clinical remission for UC",
+     "Rates of clinical remission for UC",
+     "Rates of clinical remission for UC",
+     "Rates of clinical response in CD patients",
+     "Rates of clinical response in CD patients",
+     "Rates of clinical response in CD patients",
+     "Rates of clinical response in UC patients",
+     "Rates of clinical response in UC patients",
+     "Rates of clinical response in UC patients"
+    ],
+    "secondaryOutcomeMeasures": [
+     "CRP levels",
+     "CRP levels",
+     "Drug levels",
+     "Drug levels",
+     "Drug levels",
+     "Fecal calprotectin levels",
+     "Fecal calprotectin levels",
+     "Fecal calprotectin levels",
+     "Immunogenicity",
+     "Immunogenicity",
+     "Immunogenicity",
+     "Rates of endoscopic remission for CD",
+     "Rates of endoscopic remission for UC",
+     "Rates of endoscopic response for CD",
+     "Rates of endoscopic response for UC",
+     "Therapeutic success",
+     "c-reactive protein (CRP) levels"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "na\u00efve to anti-TNF therapy"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_ZNeI6sp5cybOBZyUgoIaKGGjabI",
+    "nctId": null,
+    "registryId": "DRKS00004240",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00004240",
+    "url": "http://drks.de/search/en/trial/DRKS00004240",
+    "briefTitle": "Do cutaneous adverse events significantly affect monoclonal antibody based anti-TNF therapies in inflammatory bowel disease patients? A national experience throughout all care levels through the German Inflammatory Bowel Disease Study Group.",
+    "officialTitle": "Do cutaneous adverse events significantly affect monoclonal antibody based anti-TNF therapies in inflammatory bowel disease patients? A national experience throughout all care levels through the German Inflammatory Bowel Disease Study Group. - GISG SKIN",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2012-12-01",
+    "primaryCompletionDate": null,
+    "completionDate": "2016-12-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 220,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Charit\u00e9 Campus Virchow-Klinikum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Charit\u00e9 Campus Virchow-Klinikum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_J7jutvTaQMLbIdxKogsJbDrTGjx",
+      "name": "Charit\u00e9 \u2013 Universit\u00e4tsmedizin Berlin",
+      "rorId": "001w7jn25",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease, unspecified",
+     "Ulcerative colitis, unspecified"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "All patients who begin a new anti-TNF therapy for Crohn's disease or ulcerative colitis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Primary Endpoint: Impact of a skin reaction during the preceeding month on the anti-TNF therapy in the ongoing month. Primary statistical analysis: comparison of the likelyhood of a therapy modification in a particular month if during the preceeding month (a) no skin reaction occured versus (b) a skin reaction occured"
+    ],
+    "secondaryOutcomeMeasures": [
+     "\u2022How common are skin reactions are anti-TNF related skin reactions in Crohn's disease and ulcerative colitis? \u2022which skin reactions do occur? \u2022When do they occur? \u2022Do skin reactions correlate with the disease phenotype? \u2022Does the inflammatory activity correlate with skin reactions? \u2022Do patient demographics correlate with skin reactions?? \u2022Do skin reactions correlate with concomitant mdeications?"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_BtHRb6cIdWRRSzBmb7axt3N9EIG",
+    "nctId": "NCT00340444",
+    "registryId": "NCT00340444",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00340444",
+    "url": "https://clinicaltrials.gov/study/NCT00340444",
+    "briefTitle": "Genetic Studies of Inflammatory Bowel Disease",
+    "officialTitle": "Genetic Study of Inflammatory Bowel Disease",
+    "briefSummary": "This study will examine the existence of genetic regions that are believed to bring about a risk for inflammatory bowel disease (IBD), with its subtypes of Crohn's disease and ulcerative colitis. It will identify the locations of chromosomes responsible for hereditary IBD through linkage analysis, a technique in genetic research in which the occurrence of a disorder in a family is evaluated alongside a known genetic disorder. The project will also do fine mapping of genes and examine possible genes associated with IBD.\nIBD is a chronic and often disabling disorder of the gastrointestinal tract, affecting about 500,000 Americans. Both Crohn's disease and ulcerative colitis share many characteristics, such as abdominal pain, bloody diarrhea, fever, fatigue, and malnutrition. But the main factors that distinguish these subtypes depend on the location and depth of inflammation. Tests and analyses can generally pinpoint some of the differences between the two, but sometimes there are major overlaps in characteristics, and the diagnosis is known as indeterminate IBD. The exact cause of IBD is not known, but genetic and environmental factors are known to contribute to risk for the disease. The single most important environmental risk factor has been smoking exposure at the time the diagnosis is made. Also, several genetic risk factors are ethnicity, family history, and polymorphisms-abilities to take on different forms-in the NOD2 gene.\nPatients who have a diagnosis of IBD and their family members 5 years of age and older who have or do not have that diagnosis may be eligible for this study.\nParticipants will be asked to complete a questionnaire on their health, ethnic background, religion, habits, family medical history, and medications. Information will also be sought on the diagnosis, course, complications, and treatment of IBD, as well as risk factors. In addition, there will be collection of blood to be used for DNA preparation, storage of lymphocytes, and information on immunology.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2003-11-06",
+    "primaryCompletionDate": null,
+    "completionDate": "2007-09-19",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10000,
+    "enrollmentType": null,
+    "sponsorName": "National Human Genome Research Institute (NHGRI)",
+    "sponsorType": "NIH",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "National Human Genome Research Institute (NHGRI)",
+     "type": "NIH",
+     "organization": {
+      "amassId": "AMOC_MATO6Bu6t2gdpsvsCXo5JKbJNoe",
+      "name": "National Human Genome Research Institute",
+      "rorId": "00baak391",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Association",
+     "Covariates",
+     "Crohn's Disease",
+     "Fine Mapping",
+     "Inflammatory Bowel Disease",
+     "Linkage",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "999904045",
+    "secondaryIds": [
+     "04-HG-N045"
+    ],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HPnClhWTMxrmBBkeuC29Y5cWKZ",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000028089",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "briefTitle": "Prospective cohort study of medication for inflammatory bowel disease",
+    "officialTitle": "Prospective cohort study of medication for inflammatory bowel disease - Prospective cohort study of medication for inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 600,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The rate of clinical efficacy at 8 weeks after initiation of treatment"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_7m9oo8Q4TrnkNvJXYfG5ZjctfkR",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000005032",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000005987",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000005987",
+    "briefTitle": "Investigation of biomarkers for predicting effectiveness of treatments for inflammatory bowel diseases",
+    "officialTitle": "Investigation of biomarkers for predicting effectiveness of treatments for inflammatory bowel diseases - Investigation of biomarkers for predicting effectiveness of treatments for inflammatory bowel diseases",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2018-03-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 200,
+    "enrollmentType": null,
+    "sponsorName": "Saitama medical Center, Saitama medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Saitama medical Center, Saitama medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_ZzEHnQE8bIFbXaX92ynYCybytos",
+      "name": "Saitama Medical Center, Saitama Medical University",
+      "rorId": "00ma6wk53",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "to measure several inflammatory substances before and after the leukocyteapheresis, anti-TNF alpha antibody and tacrolimus for patients with inflammatory bowel diseases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To investigate the several inflammatory substances to find out the usefullness biomarkers to predict the efficacy and prognosis of treatments in inflammatory bowel diseases"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2UYqmnFxnAznMQHKR9q1F91hrjt",
+    "nctId": null,
+    "registryId": "NL-OMON46657",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "url": "https://onderzoekmetmensen.nl/en/trial/46657",
+    "briefTitle": "Inflammatory Bowel Disease Tracker",
+    "officialTitle": "Inflammatory Bowel Disease Tracker - IBD Tracker",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-06-19",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Center for Microbiome Informatics and Therapeutics, Massachusetts Institute of Technology",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_RVmFfHd1TUgCVoAkWlrg62I7tlK",
+      "name": "Massachusetts Institute of Technology",
+      "rorId": "042nb2s44",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease - Crohn's disease or ulcerative colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL62559.042.18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Changes in the gut microbiome, metabolome (in stool, in blood, and in urine), and physiological biomarkers in correlation with patients* health or disease state over the 12-month study period. At the end of the 12-month study period, in all patients, we will have profiled numerous biomarkers, as well as tracked their general well-being and disease activity using the clinical disease activity scores (the Simple Clinical Colitis Activity Index for ulcerative colitis, or the Harvey Bradshaw Index for Crohn*s Disease)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_D3wKgRd0qzfbL1hju2dY2TKEDRF",
+    "nctId": "NCT03833310",
+    "registryId": "NCT03833310",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03833310",
+    "url": "https://clinicaltrials.gov/study/NCT03833310",
+    "briefTitle": "Novel Biomarkers in Inflammatory Bowel Disease",
+    "officialTitle": "Novel Biomarkers in Diagnosis of Inflammatory Bowel Disease",
+    "briefSummary": "The inflammatory bowel diseases represent a heterogeneous group of chronic , relapsing- inflammatory disorders of the gastrointestinal tract. Crohn's disease and ulcerative colitis are the two major clinical forms. Considerable effort has been devoted to the development of an accurate ,noninvasive biomarkers that have increased diagnostic sensitivity and specificity .\nOsteoprotegerin is a member of the Tumor Necrosis Factor Receptor superfamily of proteins. I is of particular importance in bone metabolism, inflammation , tumorigenesis, and other processes where cell differentiation, survival, and death are controlled.\nSoluble Receptor activator of nuclear factor kappa-\u0392 ligand is known as a type II membrane protein and as a member of tumor necrosis factor superfamily . Soluble Receptor activator of nuclear factor kappa-\u0392 ligand has been identified to affect the immune system and a binding partner of ( Osteoprotegerin ), and controls cell proliferation.\nNF-\u03baB is a transcription factor that activates inhibitor of kappa B kinase in the cytosol upon being stimulated by inflammatory stimuli with subsequent signaling pathways via canonical or non-canonical lead to migration of NF-\u03baB toward the nucleus and hence initiates the targeting gene such as pro-inflammatory cells.\nTFF3 is predominantly expressed in the goblet cells of the small intestine and colon . Trefoil factor 3 has a key role in mucosal defense and restitution in the gastrointestinal mucosa. It has an anti-apoptotic effect on intestinal epithelial cells. Moreover, it contributes to the stabilization and maintenance of the intestinal epithelial barrier function by simulating the recovery of tight junction proteins .",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-11-01",
+    "primaryCompletionDate": "2021-01-01",
+    "completionDate": "2021-04-15",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 70,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assiut University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assiut University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WGLoP564xRmAVOZwdBZkTPbeakL",
+      "name": "Assiut University",
+      "rorId": "01jaj8n65",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIAGNOSTIC_TEST"
+    ],
+    "interventionNames": [
+     "Osteoprotegerin, sRANKL, NfKB and TFF3 markers in serum in inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "EG"
+    ],
+    "keywords": [],
+    "orgStudyId": "vosrd",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "level of Osteoprotegerin, sRANKL, NF kappaB and TFF3 in newly diagnosed patients with inflammatory bowel disease"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_OI7FTcEQdvhNqKnjlKnI0LZFJ1P",
+    "nctId": "NCT03241992",
+    "registryId": "NCT03241992",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03241992",
+    "url": "https://clinicaltrials.gov/study/NCT03241992",
+    "briefTitle": "MyChart in Patients With Inflammatory Bowel Disease.",
+    "officialTitle": "Utility of MyChart for Improving Quality of Life and Patient Satisfaction in Patients With Inflammatory Bowel Disease.",
+    "briefSummary": "This study will be the first to assess the use of an electronic health records patient portal for patients with Inflammatory Bowel Disease. Patients with Inflammatory Bowel Disease (IBD), have reduced quality of life, high rates of depression and anxiety, do not receive routine preventative health maintenance (such as vaccines) at the same rate as the general public, and have low adherence to medications. The investigators are seeking to understand whether an electronic health record patient portal (EPIC's MyChart), can be utilized to improve quality of life in this patient population.",
+    "acronym": "MyIBD",
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-11-15",
+    "primaryCompletionDate": "2019-01-20",
+    "completionDate": "2019-01-20",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 128,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Boston Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Boston Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_fVsacwQbh4iZdaBqWMnpoiFczT",
+      "name": "Boston Medical Center",
+      "rorId": "010b9wj87",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "BEHAVIORAL"
+    ],
+    "interventionNames": [
+     "MyChart Disease Specific"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Electronic Health Record",
+     "IBD",
+     "Inflammatory Bowel Disease",
+     "Patient Portal",
+     "Quality of Life"
+    ],
+    "orgStudyId": "H-35695",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Quality of life based on the SIBDQ"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Influenza vaccine uptake",
+     "Pneumococcal pneumonia (PCV13, PPSV23) vaccine uptake",
+     "Satisfaction with MyChart",
+     "Time to Referral for Behavioral Health"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MyChart Intervention",
+      "description": "Subjects in the control arm will be enrolled in MyChart during the consent process and receive MyChart Disease Specific targeted IBD information and reminders as well as mood questionnaires. At week 2 subjects will receive reminders to get vaccinated with another reminder sent at 3 months. At month 1, subjects will receive the Promis Adult Short Form questionnaires for depression and anxiety through MyChart. If a subject is identified as having mild, moderate or a severe mood disorder a message will be sent to their gastroenterologist with a recommendation to discuss the results with the patient and to consider a referral to mental health services. Subjects will also receive educational information about IBD every 6 weeks along with reminders to take their medications."
+     },
+     {
+      "type": "NO_INTERVENTION",
+      "title": "Usual Care",
+      "description": "Subjects in the control arm will be enrolled in MyChart during the consent process if they are not previously enrolled. Enrollment in MyChart will provide them with access to their medical record and the ability to send or receive messages with their gastroenterologist or any other providers they see at our institution. For patients with IBD it is standard practice to discuss medication adherence, vaccinations, and their mood at each appointment. Subjects will receive generic, non-IBD related messages through MyChart."
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

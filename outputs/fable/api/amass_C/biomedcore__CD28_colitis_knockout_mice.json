@@ -1,0 +1,290 @@
+{
+ "core": "biomedcore",
+ "query": "CD28 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_L5ibnEoxZn8t96vIMFIyoTlzsOj",
+    "pmid": "37090733",
+    "pmcid": "PMC10113529",
+    "doi": "10.3389/fimmu.2023.1105432",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37090733/",
+    "title": "CD28-signaling can be partially compensated in CD28-knockout mice but is essential for virus elimination in a murine model of multiple sclerosis",
+    "abstract": "The intracerebral infection of mice with Theiler's murine encephalomyelitis virus (TMEV) represents a well-established animal model for multiple sclerosis (MS). Because CD28 is the main co-stimulatory molecule for the activation of T cells, we wanted to investigate its impact on the course of the virus infection as well as on a potential development of autoimmunity as seen in susceptible mouse strains for TMEV. In the present study, 5 weeks old mice on a C57BL/6 background with conventional or tamoxifen-induced, conditional CD28-knockout were infected intracerebrally with TMEV-BeAn. In the acute phase at 14 days post TMEV-infection (dpi), both CD28-knockout strains showed virus spread within the central nervous system (CNS) as an uncommon finding in C57BL/6 mice, accompanied by histopathological changes such as reduced microglial activation. In addition, the conditional, tamoxifen-induced CD28-knockout was associated with acute clinical deterioration and weight loss, which limited the observation period for this mouse strain to 14 dpi. In the chronic phase (42 and 147 dpi) of TMEV-infection, surprisingly only 33% of conventional CD28-knockout mice showed chronic TMEV-infection with loss of motor function concomitant with increased spinal cord inflammation, characterized by T- and B cell infiltration, microglial activation and astrogliosis at 33-42 dpi. Therefore, the clinical outcome largely depends on the time point of the CD28-knockout during development of the immune system. Whereas a fatal clinical outcome can already be observed in the early phase during TMEV-infection for conditional, tamoxifen-induced CD28-knockout mice, only one third of conventional CD28-knockout mice develop clinical symptoms later, accompanied by ongoing inflammation and an inability to clear the virus. However, the development of autoimmunity could not be observed in this C57BL/6 TMEV model irrespective of the time point of CD28 deletion.",
+    "authors": [
+     "Kirsten H\u00fclsk\u00f6tter",
+     "Fred L\u00fchder",
+     "Eva Leitzen",
+     "Alexander Fl\u00fcgel",
+     "Wolfgang Baumg\u00e4rtner"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "14",
+    "language": "eng",
+    "publicationDate": "2023-04-05",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 3,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Mice",
+     "Animals",
+     "Multiple Sclerosis",
+     "CD28 Antigens",
+     "Disease Models, Animal",
+     "Mice, Knockout",
+     "Mice, Inbred C57BL"
+    ],
+    "keywords": [
+     "Theiler\u2019s murine encephalomyelitis virus (TMEV)",
+     "conditional CD28-knockout",
+     "conventional CD28-knockout",
+     "immunology & infectious diseases",
+     "multiple sclerosis (MS) disease",
+     "neuroimmunology and neuropathology"
+    ],
+    "substances": [
+     "CD28 Antigens"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_60IDvsxvFRsGnQ0QpB6WcTLvN7F",
+    "pmid": "11837936",
+    "pmcid": null,
+    "doi": "10.1097/00054725-200201000-00005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11837936/",
+    "title": "Interleukin-2-deficient mice develop colitis in the absence of CD28 costimulation",
+    "abstract": "The intestinal lamina propria contains lymphocytes that are chronically activated by exposure to luminal antigens. Dysregulation of these cells is thought to be central to the pathogenesis of bowel inflammation in experimental models of inflammatory bowel disease. CD28 signals on peripheral T cells provide important costimulatory signals that enhance T-cell proliferation and activation responses to antigens. However, the role of CD28 signals in lamina propria T cells or models of inflammatory bowel disease have not been determined. Accordingly, we examined T lymphocyte activation and proliferation in CD28-deficient (CD28-/-) mice to examine the in vivo roles of CD28 signals in lamina propria T-cell homeostasis. We further generated CD28-/- interleukin (IL)-2-/- double mutant mice to assess the role of CD28 signals in supporting the spontaneously activated and pathogenic T cells that accumulate in IL-2-/- mice. CD28-/- lamina propria T cells displayed reduced activation markers, but were present in normal numbers and proliferated normally. IL-2-/- lymphocytes expressed high levels of bcl-xL, whereas CD28-/- IL-2-/- cells had substantially less bcl-xL. However, lymphadenopathy and ulcerative colitis-like disease occurred in both IL-2-/- and CD28-/- IL-2-/- mice. Thus, CD28 provides a functional costimulatory signal to lamina propria T cells but is not required for homeostasis of these cells. In addition, neither CD28 nor bcl-xL appears to be required for the spontaneous accumulation of T cells in IL-2-/- mice. This suggests that other costimulatory molecules or T-cell receptor ligation alone drive lymphocyte expansion in IL-2-deficient mice.",
+    "authors": [
+     "David L. Boone",
+     "Themistocles Dassopoulos",
+     "James P. Lodolce",
+     "Sophia Chai",
+     "Marcia Chien",
+     "Averil Ma"
+    ],
+    "journal": "Inflammatory bowel diseases",
+    "issn": "1078-0998",
+    "volumeIssue": "8(1)",
+    "language": "eng",
+    "publicationDate": "2002-01-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 14,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "CD28 Antigens",
+     "Colitis",
+     "Disease Models, Animal",
+     "Interleukin-2",
+     "Intestinal Mucosa",
+     "Lymphocyte Activation",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Signal Transduction",
+     "T-Lymphocytes"
+    ],
+    "keywords": [],
+    "substances": [
+     "CD28 Antigens",
+     "Interleukin-2"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Zif2Kf0D2xNwb6ZcL1LduIUw7Ov",
+    "pmid": "18832683",
+    "pmcid": "PMC2673332",
+    "doi": "10.4049/jimmunol.181.8.5278",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18832683/",
+    "title": "Spontaneous colitis occurrence in transgenic mice with altered B7-mediated costimulation",
+    "abstract": "The B7 costimulatory molecules govern many aspects of T cell immune responses by interacting with CD28 for costimulation, but also with CTLA-4 for immune suppression. Although blockade of CTLA-4 with Ab in humans undergoing cancer immune therapy has led to some cases of inflammatory bowel disease, spontaneous animal models of colitis that depend upon modulation of B7 interactions have not been previously described. In this study, we demonstrate that mice expressing a soluble B7-2 Ig Fc chimeric protein spontaneously develop colitis that is dependent on CD28-mediated costimulation of CD4(+) T cells. We show that the chimeric protein has mixed agonistic/antagonist properties, and that it acts in part by blocking the cell intrinsic effects on T cell activation of engagement of CTLA-4. Disease occurred in transgenic mice that lack expression of the endogenous B7 molecules (B7 double knock-out mice), because of the relatively weak costimulatory delivered by the chimeric protein. Surprisingly, colitis was more severe in this context, which was associated with the decreased number of Foxp3(+) regulatory T cells in transgenic B7 double knock-out mice. This model provides an important tool for examining how B7 molecules and their effects on CTLA-4 modulate T cell function and the development of inflammatory diseases.",
+    "authors": [
+     "Gisen Kim",
+     "Olga Turovskaya",
+     "Matthew Levin",
+     "Fergus R. Byrne",
+     "John Whoriskey",
+     "James McCabe",
+     "Mitchell Kronenberg"
+    ],
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "issn": "0022-1767",
+    "volumeIssue": "181(8)",
+    "language": "eng",
+    "publicationDate": "2008-10-15",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 13,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Antigens, CD",
+     "B7-1 Antigen",
+     "CD28 Antigens",
+     "CTLA-4 Antigen",
+     "Colitis",
+     "Disease Models, Animal",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Lymphocyte Activation",
+     "Mice",
+     "Mice, Knockout",
+     "Recombinant Fusion Proteins",
+     "T-Lymphocytes, Regulatory"
+    ],
+    "keywords": [],
+    "substances": [
+     "Antigens, CD",
+     "B7-1 Antigen",
+     "CD28 Antigens",
+     "CTLA-4 Antigen",
+     "CTLA4 protein, human",
+     "Ctla4 protein, mouse",
+     "Recombinant Fusion Proteins"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_BRRoe1bhw3DipkdcWvgrqB0zgjL",
+    "pmid": "14698856",
+    "pmcid": "PMC7119462",
+    "doi": "10.1016/j.jneuroim.2003.10.053",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14698856/",
+    "title": "Coronavirus-induced demyelination occurs in the absence of CD28 costimulatory signals",
+    "abstract": "Infection of mice with mouse hepatitis virus (MHV) strain A59 results in acute encephalitis, hepatitis, and chronic demyelinating disease. T lymphocytes play an important role in MHV infection, and costimulatory signals are an important component of T cell function. To elucidate the role of the main costimulatory molecule, CD28, in MHV pathogenesis and demyelination, we examined the kinetics of MHV-A59 infection in CD28 knockout mice. MHV-A59-infected CD28 knockout mice developed acute encephalitis and hepatitis, and the same degree of chronic demyelination as normal C57Bl/6 (B6) mice. Thus, CD28, the costimulatory T cell molecule, is not required for MHV infection and MHV-induced demyelination.",
+    "authors": [
+     "Donna M. Gonzales",
+     "Li Fu",
+     "Yun Li",
+     "Jayasri Das Sarma",
+     "Ehud Lavi"
+    ],
+    "journal": "Journal of neuroimmunology",
+    "issn": "0165-5728",
+    "volumeIssue": "146(1-2)",
+    "language": "eng",
+    "publicationDate": "2004-01-01",
+    "lastUpdateDate": "2026-11-28",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Comparative Study",
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 4,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Brain",
+     "CD28 Antigens",
+     "Coronavirus",
+     "Coronavirus Infections",
+     "Demyelinating Diseases",
+     "Liver",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout"
+    ],
+    "keywords": [],
+    "substances": [
+     "CD28 Antigens"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_L94zqrAApcGplVjIiWaZvM5tjK0",
+    "pmid": "14734605",
+    "pmcid": null,
+    "doi": "10.1093/intimm/dxh019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14734605/",
+    "title": "Blocking inducible co-stimulator in the absence of CD28 impairs Th1 and CD25+ regulatory T cells in murine colitis",
+    "abstract": "Several autoimmune disease models depend on an imbalance in the activation of aggressor T(h)1 and CD4(+)CD25(+) regulatory T (T(reg)) cells. Here we compare the requirement for signals through the co-stimulatory molecules CD28 and inducible co-stimulator (ICOS) in chronic murine colitis, a model for inflammatory bowel disease. We used a colitis model in which disease-causing CD45RB(hi) T cells alone or in combination with CD4(+)CD25(+) T cells from either CD28-deficient or wild-type donors were transferred into T cell-deficient animals, half of which were treated with ICOS-blocking reagents. Blocking ICOS on the surface of CD28-deficient T(h)1 cells abrogated development of colitis, whereas blocking CD28 or ICOS alone had little to no effect on disease induction. In contrast to T(h)1 cells, regulatory T cell functioning depended mostly on CD28 signaling with only a minor contribution for ICOS. We conclude that CD28 and ICOS collaborate to development of murine colitis by aggressor T(h)1 cells, and that CD28 is required for T(reg) cells, which should caution against the use of CD28-blocking reagents in inflammatory bowel disease.",
+    "authors": [
+     "Ype P de Jong",
+     "Svend T Rietdijk",
+     "William A Faubion",
+     "Ana C Abadia-Molina",
+     "Kareem Clarke",
+     "Emiko Mizoguchi",
+     "Jane Tian",
+     "Tracy Delaney",
+     "Stephen Manning",
+     "Jose-Carlos Gutierrez-Ramos",
+     "Atul K Bhan",
+     "Anthony J Coyle",
+     "Cox Terhorst"
+    ],
+    "journal": "International immunology",
+    "issn": "0953-8178",
+    "volumeIssue": "16(2)",
+    "language": "eng",
+    "publicationDate": "2004-02-01",
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Comparative Study",
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 32,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Antigens, Differentiation, T-Lymphocyte",
+     "B7-1 Antigen",
+     "CD28 Antigens",
+     "CD4 Antigens",
+     "Colitis",
+     "Cytokines",
+     "Inducible T-Cell Co-Stimulator Ligand",
+     "Inducible T-Cell Co-Stimulator Protein",
+     "Inflammatory Bowel Diseases",
+     "Leukocyte Common Antigens",
+     "Lymphocyte Activation",
+     "Mice",
+     "Mice, Knockout",
+     "Signal Transduction",
+     "Th1 Cells"
+    ],
+    "keywords": [],
+    "substances": [
+     "Antigens, Differentiation, T-Lymphocyte",
+     "B7-1 Antigen",
+     "CD28 Antigens",
+     "CD4 Antigens",
+     "Cytokines",
+     "Icos protein, mouse",
+     "Inducible T-Cell Co-Stimulator Ligand",
+     "Inducible T-Cell Co-Stimulator Protein",
+     "Leukocyte Common Antigens"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

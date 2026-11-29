@@ -1,0 +1,958 @@
+{
+ "core": "trialcore",
+ "query": "itolizumab Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_ToSu77nehsGEBa42JNrChVd4VPX",
+    "nctId": null,
+    "registryId": "NL-OMON47567",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "url": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "briefTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144",
+    "officialTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144 - ETRO-GA29145",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-07-08",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 23,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease",
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Every 4 weeks an SC-injections with etrolizumab",
+     "Crohn\u007fs disease",
+     "Etrolizumab",
+     "inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "AU",
+     "AT",
+     "BE",
+     "BR",
+     "BG",
+     "CA",
+     "HR",
+     "CZ",
+     "EE",
+     "FR",
+     "DE",
+     "HU",
+     "IL",
+     "IT",
+     "KR",
+     "LV",
+     "LT",
+     "MX",
+     "NL",
+     "NZ",
+     "PL",
+     "RO",
+     "RU",
+     "RS",
+     "SK",
+     "ZA",
+     "ES",
+     "SE",
+     "CH",
+     "TR",
+     "UA",
+     "GB",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2014-003855-76",
+     "NL52292.018.15"
+    ],
+    "primaryOutcomeMeasures": [
+     "The efficacy outcome measures for this study are as follows: \u2022 CDAI remission assessed at 12-week intervals during Part 1 (OLE) \u2022 PRO2 remission assessed at 12-week intervals during Part 1 (OLE) The safety outcome measures for Part 1 of this study are as follows: \u2022 Incidence and severity of adverse events \u2022 Incidence of serious adverse events \u2022 Incidence, rate per subject-year, and severity of infection-related adverse events \u2022 Incidence of serious infection-related adverse events \u2022 Incidence and severity of injection-site reactions \u2022 Incidence of adverse events leading to etrolizumab discontinuation \u2022 Incidence of laboratory abnormalities \u2022 Incidence and rate per subject-year of malignancies \u2022 Incidence of ATAs to etrolizumab \u2022 Incidence and severity of hypersensitivity reactions The safety outcome measure for Part 2 of this study is as follows: \u2022 Incidence of suspected or confirmed PML events"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_SPSIZbBBHwik5jAOlGGtO0jruKg",
+    "nctId": null,
+    "registryId": "CTRI/2022/11/047054",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=75440",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=75440",
+    "briefTitle": "A phase II Clinical trial of Itolizumab for the induction of remission in biologics na\u00efve patients with moderate to severely active ulcerative colitis",
+    "officialTitle": "A phase 2 randomized, double-blind, parallel-group, placebo and active-controlled, two treatment period study to evaluate the safety and efficacy of Itolizumab for the induction of remission in biologics na\u00efve patients with moderate to severely active ulcerative colitis",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-11-27",
+    "primaryCompletionDate": null,
+    "completionDate": "2024-08-23",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 90,
+    "enrollmentType": null,
+    "sponsorName": "Biocon Limited",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Biocon Limited",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_6jF5hnpRdTra6JVjucBIyO8OmBW",
+      "name": "Biocon (India)",
+      "rorId": "047kynf18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Other specified diseases of the digestive system"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Itolizumab",
+     "Placebo & Adalimumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "BIO-ITOLIZ-207, Ver.1.0, Dated 11-May-2022"
+    ],
+    "primaryOutcomeMeasures": [
+     "Proportion of participants who achieved clinical remission per Total Mayo Score (Timepoint: Week 12)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Treatment Period 1 1.Proportion of Participants Who Achieved Clinical Response Per Total Mayo Score. (Timepoint: Week 12)",
+     "2.Proportion of participants who Achieved Mucosal Healing. (Timepoint: Week 12)",
+     "3.Proportion of Participants who achieved endoscopic remission. (Timepoint: Week 12)",
+     "Treatment Period 2 \u2013 Participants who were responders at Week 12 1.Proportion who achieved clinical remission per Total Mayo Score. (Timepoint: Week 24.)",
+     "2.Proportion who achieved Mucosal Healing (Timepoint: Week 24.)",
+     "3. Proportion who achieved endoscopic remission. (Timepoint: Week 24)",
+     "Who were non-responders at Week 12 1. Proportion who achieved clinical remission per Total Mayo Score. (Timepoint: Week 24)",
+     "2. Proportion who achieved clinical response per Total Mayo Score (Timepoint: Week 24)",
+     "3. Proportion who achieved Mucosal Healing. (Timepoint: Week 24)",
+     "4. Proportion who achieved endoscopic remission. (Timepoint: Week 24)",
+     "5. Proportion who achieved Histologic Remission (Timepoint: Week 24)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_TDYiC7fWSemFi8iMsUDnUfI8uiv",
+    "nctId": null,
+    "registryId": "ACTRN12616000138482",
+    "sourceRegistry": "anzctr",
+    "sourceUrl": "https://anzctr.org.au/ACTRN12616000138482.aspx",
+    "url": "https://anzctr.org.au/ACTRN12616000138482.aspx",
+    "briefTitle": "A study looking at the safety and effect of two kinds of Itolizumab in Normal Healthy Subjects.",
+    "officialTitle": "A Randomized, Double Blind, Placebo Controlled, Single Ascending Dose, Phase I Study of Itolizumab (Bmab 600) Administered Subcutaneously and a Randomized, Partial Blind, Placebo-controlled, Comparative Pharmacokinetic and Safety Study of Two Formulations of Itolizumab Administered Intravenously and a Bioavailability Assessment of Subcutaneous Administration of Itolizumab (Bmab 600) in Normal Healthy Subjects",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-03-08",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-11",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 74,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Biocon Research Limited",
+    "sponsorType": null,
+    "collaborators": [
+     "Novotech (Australia) Pty Limited"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Biocon Research Limited",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_6jF5hnpRdTra6JVjucBIyO8OmBW",
+      "name": "Biocon (India)",
+      "rorId": "047kynf18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Novotech (Australia) Pty Limited",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Psoriasis",
+     "Rheumatoid arthritis",
+     "Multiple Sclerosis",
+     "Inflammatory and Immune System - Rheumatoid arthritis",
+     "Skin - Dermatological conditions",
+     "Neurological - Multiple sclerosis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Itolizumab (Bmab 600) In Stage 1 -escalating single doses administered subcutaneously at 0.8, 1.6, 2.4 and 3.2 mg/kg dose levels. In Stage 2 \u2013 single dose of 0.8mg/kg administered subcutaneously or intravenous infusion at 0.8 mg/kg dose level over 2 hours Itolizumab (NS0) Stage 2- single dose administered as intravenous infusion at 0.8 mg/kg dose level over 2 hours. All doses will be administered in the clinic by study staff."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Bm600-NHV-01-G-01"
+    ],
+    "primaryOutcomeMeasures": [
+     "To evaluate the safety and tolerance of ascending, single doses of Itolizumab (Bmab 600) administered subcutaneously in normal healthy subjects. This will be assessed by monitoring adverse events, physical examination findings including injection site reactions, vital signs, laboratory parameters and electrocardiogram.[For Stage 1, subjects will be assessed at Day 1-5, 8, 11, 15, 29, 43 and Day 57. For Stage 2, Day 1-5, 6, 8, 11, 15, 29, 43, 57 and Day 75]",
+     "To compare the pharmacokinetics (PK) of Itolizumab NS0 and Bmab-600 administered intravenously. This will be assessed by collecting and analysing blood samples for drug concentrations at various time points. PK parameters include: Cmax, AUC, Tmax, T1/2[Collection of blood samples at various time points (pre-dose, 1, 1.5, 2, 2.5, 4, 6, 12, 24 hours and Days 3, 4, 5, 6, 8, 11, 15, 29, 43, 57 and 75) ]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "To evaluate immunogenicity of single doses of Itolizumab (Bmab 600) administered subcutaneously. This will be assessed by analysing blood samples for anti-drug antibodies.[Collection of blood samples at various time points (Days 1, 8, 29, 57 and 75) ]",
+     "To characterize the pharmacokinetic (PK) profile of single doses of Itolizumab (Bmab-600) administered subcutaneously. This will be assessed by collecting and analysing blood samples for Bmab 600 drug concentrations at various time points. PK parameters include: Cmax, AUC, Tmax, T1/2[Collection of blood samples at various time points (pre-dose, 2, 4, 8, 12, 24 hours and Days 3, 4, 5, 8, 11, 15, 29, 43, 57 and 75). ]",
+     "To determine the absolute bioavailability of Itolizumab (Bmab 600) administered subcutaneously. This will be assessed by analysing blood samples for drug levels and comparing exposure (AUC) after subcutaneous and intravenous administration.[Collection of blood samples at various time points (pre-dose, 1, 1.5, 2, 2.5, 4, 6, 12, 24 hours and Days 3, 4, 5, 6, 8, 11, 15, 29, 43, 57 and 75)]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 50,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_CCxaQsFjRtHZbyQ9nsYxNOFbo61",
+    "nctId": "NCT05263999",
+    "registryId": "NCT05263999",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05263999",
+    "url": "https://clinicaltrials.gov/study/NCT05263999",
+    "briefTitle": "A Study of Itolizumab in Combination With Corticosteroids for the First-Line Treatment of Acute Graft Versus Host Disease (EQUATOR)",
+    "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Multicenter Study of Itolizumab in Combination With Corticosteroids for the Initial Treatment of Acute Graft Versus Host Disease",
+    "briefSummary": "This is a multi-center study to compare the efficacy and safety of itolizumab versus placebo as first-line therapy for subjects with Grade III-IV aGVHD or Grade II with LGI involvement, in combination with corticosteroids",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-04-29",
+    "primaryCompletionDate": "2025-04-22",
+    "completionDate": "2025-05-12",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": null,
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Equillium",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Biocon Limited"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Equillium",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Biocon Limited",
+      "organization": {
+       "amassId": "AMOC_6jF5hnpRdTra6JVjucBIyO8OmBW",
+       "name": "Biocon (India)",
+       "rorId": "047kynf18",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Acute GVHD",
+     "Acute-graft-versus-host Disease",
+     "GVHD",
+     "Graft Versus Host Disease",
+     "aGVHD"
+    ],
+    "conditionMeshTerms": [
+     "Graft vs Host Disease"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "EQ001 Placebo",
+     "Itolizumab"
+    ],
+    "interventionMeshTerms": [
+     "itolizumab"
+    ],
+    "facilityCountries": [
+     "AU",
+     "FR",
+     "BE",
+     "US",
+     "NZ",
+     "ES",
+     "DE",
+     "IT",
+     "KR",
+     "IL",
+     "PT",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "EQ-100-02",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The efficacy of itolizumab versus placebo as initial therapy for aGVHD in combination with corticosteroids in achieving early disease response."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Assess the impact of itolizumab versus placebo on other clinically relevant efficacy measures,",
+     "Evaluate the durability of response to itolizumab versus placebo as initial therapy for aGVHD in combination with corticosteroids."
+    ],
+    "minAgeYears": 12,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "The FDA declined to grant Breakthrough Therapy designation or support an Accelerated Approval pathway based on the EQUATOR study data.",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "EQ001 Placebo",
+      "description": "EQ001 Placebo administered in a blinded fashion by intravenous infusion every 2 weeks for a total of 7 doses"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Itolizumab (EQ001)",
+      "description": "Itolizumab (EQ001) administered in a blinded fashion by intravenous infusion every 2 weeks for a total of 7 doses."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_NSWRX54qnRtDEK5YTsOLKre7uoa",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2080223890",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "briefTitle": "Phase 2a clinical trial for Crohn disease using adrenomedullin",
+    "officialTitle": "Effects of adrenomedullin in biologics-resistant patients with Crohn disease: randomized, double-blind, placebo-controlled phase 2a clinical trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-05-23",
+    "primaryCompletionDate": null,
+    "completionDate": "2019-11-22",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Miyazaki",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Miyazaki",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_3fK1SrPKR7Sd1gA2VyVhlVby56Y",
+      "name": "University of Miyazaki",
+      "rorId": "0447kww10",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : adrenomedullin INN of investigational material : adrenomedullin Therapeutic category code : 249 Other hormone preparations (including antihormone preparations) Dosage and Administration for Investigational material : 8 hours infusion per day control material(s) Generic name etc : placebo INN of investigational material : placebo Therapeutic category code : --- Other Dosage and Administration for Investigational material : 8 hours infusion per day"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-183947"
+    ],
+    "primaryOutcomeMeasures": [
+     "efficacy change of CDAI at week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "safety efficacy change of CDAIat week 4 and 6 effective rate of CDAI at week 8 endoscopic evaluation (SESCD) at week 8 change of CRP at week 4 and 8 fecal immunochemical test and calprotectin at week 1"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_QcKgYNk6hhcx8TpkGaLzHCkVXaH",
+    "nctId": null,
+    "registryId": "DRKS00010935",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00010935",
+    "url": "http://drks.de/search/en/trial/DRKS00010935",
+    "briefTitle": "Early Predictive parameters of Immunosuppressivetherapy in Crohn's disease (EPIC)",
+    "officialTitle": "Early Predictive parameters of Immunosuppressivetherapy in Crohn's disease (EPIC)",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2010-05-01",
+    "primaryCompletionDate": null,
+    "completionDate": "2015-06-30",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 300,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AbbVie Deutschland GmbH & Co. KG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AbbVie Deutschland GmbH & Co. KG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_B4uKUWDX8VstxtKZHC5ujSLdXIc",
+      "name": "AbbVie (Germany)",
+      "rorId": "03538jp08",
+      "root": {
+       "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+       "name": "AbbVie (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease [regional enteritis]"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Group 1: Patients with a new diagnosis of active Crohn's disease: documentation of demographic data, history of Crohn's disease, previous extraintestinal manifestations, treatment with Case Report Forms for 24 months"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Proportion of patients (in %) who need immunosuppressive therapy within 24 months from enrollment with at least one of the defined major predictive parameters: - age at onset - ileocolonic disease - joint manifestations - cutaneous manifestations - steroids at first flare - no response to steroids at any flare"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Proportion of patients (in %) who are hospitalized because of their Crohn\u2019s disease within 24 months from enrollment with at least one of the above stated major predictive parameters"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_5fBtUeOQhZfsu4TFRQDnnH1mIO0",
+    "nctId": null,
+    "registryId": "RPCEC00000444",
+    "sourceRegistry": "rpcec",
+    "sourceUrl": "https://rpcec.sld.cu/en/trials/RPCEC00000444-En",
+    "url": "https://rpcec.sld.cu/en/trials/RPCEC00000444-En",
+    "briefTitle": "Exploratory, open and multicenter study of the use of the humanized monoclonal antibody itolizumab (antiCD6) in patients with solid tumors.",
+    "officialTitle": "Exploratory, open and multicenter study of the use of the humanized monoclonal antibody itolizumab (antiCD6) in patients with solid tumors.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-11-07",
+    "primaryCompletionDate": null,
+    "completionDate": "2024-10-03",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 40,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Center of Molecular Immunology (CIM)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Center of Molecular Immunology (CIM)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_MnxmzZlljXiBUeREKNmaWy2cvDc",
+      "name": "Center of Molecular Immunology (Cuba)",
+      "rorId": "01gh7yb82",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Solid tumors CD 318+, Breast cancer, Colon cancer, Ovarian cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Group A (Experimental): Itolizumab in two stages, Induction (stage I) and Maintenance (stage II). In stage I, the patient will receive a dosage of 100 mg, by endovenous route, every 7 days duringfor 8 weeks with a total of 9 doses. After 21 days of stage I completed, the patient will begin the stage II. In this stage the patient will receive 100 mg, by endovenous route, every 21 days until complete 6 administrations. Group B (Experimental): Itolizumab in two stages, Induction (stage I) and Maintenance (stage II). In stage I, the patient will receive a dosage of 200 mg, by endovenous route, every 14 days for 8 weeks with a total of 5 doses. After 21 days of stage I completed, the patient will begin the stage II. In this stage the patient will receive 100 mg,by endovenous route, every 21 days until complete 6 administrations."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CU"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "FL-EC-0029"
+    ],
+    "primaryOutcomeMeasures": [
+     "1. Serious adverse event of intensity grade 3/4 that threatens/incapacitates or that produces death (From the total number of patients who will receive treatment, the percentage that developed serious AEs will be calculated, according to the (CTCAE v5) classification). Measurement time: During the treatment until month 12. 2.Objective response rate (Complete Response o Partial Response according to the Response Evaluation Criteria in Solid Tumors (RECIST version 1.1). It will be classified as Complete Response (CR), Partial Response (PR), Stable Disease (SD) or Progressive Disease (PD)). Measurement time: Week 30."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1. Overall Survival (Time elapsed from randomization until the patient's death will be measured, regardless of the cause or until the date of the latest news by clinical history). Measurement time: 12 months. 2. Immunological evaluation (The expansion of the populations of effector T lymphocytes, natural killer cells (NK) and Treg lymphocytes will be evaluated. In these populations, the memory subpopulations and the activation parameters will also be estimated. The ROC curves will be evaluated to study possible predictive thresholds of OR, SV and PFS. Thresholds will be evaluated as those that maximize the Sensitivity (probability of detecting a positive result if the objective response is positive) and Specificity (probability of detecting a negative result if there is no objective response) of the Area under the ROC curve. If such thresholds are obtained, the immunological variables will be categorized and the positive predictive values (VP+), the negative predictive values (VP-) and the % of classifications will be estimated, correctly evaluated with their respective 95% confidence intervals). Measurement time: Day 0 and weeks 8,11,26,30 and 48. 3. Response duration (Time, in days, elapsed from the date the patient achieves a response with study treatment (CR/PR) to objective disease progression or death). Measurement time: 12 months"
+    ],
+    "minAgeYears": 19,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_UwaD4z0azjkMZBpyMiXHDEgeY5O",
+    "nctId": null,
+    "registryId": "CTIS2024-516064-28-00",
+    "sourceRegistry": "ctis",
+    "sourceUrl": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-516064-28-00",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-516064-28-00",
+    "briefTitle": "A Phase 3 Study of Itolizumab in Combination with Corticosteroids for the Initial Treatment of Acute Graft Versus Host Disease (Complication of Bone Marrow Transplants).",
+    "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Multicenter Study of Itolizumab in Combination with Corticosteroids for the Initial Treatment of Acute Graft Versus Host Disease - EQ-100-02",
+    "briefSummary": "Main Objective: To assess the efficacy of itolizumab versus placebo as initial therapy for aGVHD in combination with corticosteroids in achieving early disease response.\n\nSecondary Objective: 1. To evaluate the durability of response to itolizumab versus placebo as initial therapy for aGVHD in combination with corticosteroids., 2. To evaluate systemic corticosteroid use in subjects treated with itolizumab versus placebo., 3. To assess the impact of itolizumab versus placebo on other clinically relevant efficacy measures, including survival outcomes and cGVHD incidence., 4. To evaluate the safety and tolerability of itolizumab versus placebo as initial therapy for aGVHD in combination with corticosteroids.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-10-05",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 200,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Equillium Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Equillium Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Acute Graft Versus Host Disease",
+     "Allogeneic peripheral hematopoietic stem cell transplant",
+     "GVHD",
+     "Immune system processes"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "itolizumab-matching placebo",
+     "EQ001"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "US",
+     "NZ",
+     "KR",
+     "CA",
+     "GB",
+     "AU",
+     "BE",
+     "FR",
+     "DE",
+     "PT",
+     "ES",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "U1111-1308-4015",
+     "2021-004529-57"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Complete Response rate at Day 29."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s):1. Overall response rate at Day 29.",
+     "Secondary end point(s):2. Durable complete response rate from Day 29 through Day 99."
+    ],
+    "minAgeYears": 0,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

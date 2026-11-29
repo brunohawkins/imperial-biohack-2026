@@ -1,0 +1,214 @@
+{
+ "core": "drugcore",
+ "query": "IL10RB",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_YJsq9WBb0AatviAy1zm2oTBAaPV",
+    "chemblId": "CHEMBL4594542",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594542",
+    "name": "EFLEPEDOCOKIN ALFA",
+    "description": "Protein drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "Eflepedocokin alfa",
+     "Eflepedocokina alfa",
+     "Eflepedocokine alfa",
+     "F 652",
+     "F-652",
+     "F652",
+     "Il-22 dimer f-652",
+     "Promenakin"
+    ],
+    "tradeNames": [],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "IL22 Receptor agonist",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000243646",
+        "symbol": "IL10RB",
+        "name": "interleukin 10 receptor subunit beta",
+        "synonyms": [
+         "CRF2-4",
+         "CDW210B",
+         "IL-10R2",
+         "CRFB4",
+         "D21S58",
+         "D21S66",
+         "IL-10 receptor subunit beta",
+         "IL-10R subunit beta",
+         "IL-10RB",
+         "IL-10R subunit 2",
+         "CDw210b",
+         "IBD25"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000142677",
+        "symbol": "IL22RA1",
+        "name": "interleukin 22 receptor subunit alpha 1",
+        "synonyms": [
+         "CRF2-9",
+         "IL22R",
+         "IL-22 receptor subunit alpha-1",
+         "IL-22R-alpha-1",
+         "IL-22RA1",
+         "IL22R1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_GPb4ZzDGDRNeJo0RclXySuop3lO",
+    "chemblId": "CHEMBL3989992",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989992",
+    "name": "PEGILODECAKIN",
+    "description": "Protein drug with a maximum clinical stage of Phase 3 (across all indications), with 10 investigational indications.",
+    "synonyms": [
+     "AM-0010",
+     "AM0010",
+     "LY-3500518",
+     "LY3500518",
+     "Pegilodecakin",
+     "Pegilodecakina",
+     "Pegilodecakine"
+    ],
+    "tradeNames": [],
+    "drugType": "PROTEIN",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "IL-10 receptor agonist",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000243646",
+        "symbol": "IL10RB",
+        "name": "interleukin 10 receptor subunit beta",
+        "synonyms": [
+         "CRF2-4",
+         "CDW210B",
+         "IL-10R2",
+         "CRFB4",
+         "D21S58",
+         "D21S66",
+         "IL-10 receptor subunit beta",
+         "IL-10R subunit beta",
+         "IL-10RB",
+         "IL-10R subunit 2",
+         "CDw210b",
+         "IBD25"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000110324",
+        "symbol": "IL10RA",
+        "name": "interleukin 10 receptor subunit alpha",
+        "synonyms": [
+         "HIL-10R",
+         "CDW210A",
+         "CD210a",
+         "CD210",
+         "IL10R",
+         "IL-10 receptor subunit alpha",
+         "IL-10R subunit alpha",
+         "IL-10RA",
+         "IL-10R subunit 1",
+         "IL-10R1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_HI3tu3LZjlSuuxBYhQNM53iwFnp",
+    "chemblId": "CHEMBL2108723",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108723",
+    "name": "PEGINTERFERON LAMBDA-1A",
+    "description": "Unknown drug with a maximum clinical stage of Phase 3 (across all indications), with 8 investigational indications.",
+    "synonyms": [
+     "BMS-914143",
+     "BMS914143",
+     "PEG-IL-29",
+     "PEG-RIL-29",
+     "PEG-RLL-29",
+     "Peginterferon lambda-1a",
+     "Pegylated interferon lambda",
+     "interferon lambda",
+     "lambda",
+     "pegifn\u03bb",
+     "peginterferon lambda"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "AGONIST",
+      "mechanismOfAction": "Interferon lambda receptor agonist",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000243646",
+        "symbol": "IL10RB",
+        "name": "interleukin 10 receptor subunit beta",
+        "synonyms": [
+         "CRF2-4",
+         "CDW210B",
+         "IL-10R2",
+         "CRFB4",
+         "D21S58",
+         "D21S66",
+         "IL-10 receptor subunit beta",
+         "IL-10R subunit beta",
+         "IL-10RB",
+         "IL-10R subunit 2",
+         "CDw210b",
+         "IBD25"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000185436",
+        "symbol": "IFNLR1",
+        "name": "interferon lambda receptor 1",
+        "synonyms": [
+         "CRF2/12",
+         "IFNLR",
+         "IL-28R1",
+         "IL28RA",
+         "IFN-lambda receptor 1",
+         "IFN-lambda-R1",
+         "CRF2-12",
+         "IL-28 receptor subunit alpha",
+         "IL-28R-alpha",
+         "IL-28RA",
+         "LICR2"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

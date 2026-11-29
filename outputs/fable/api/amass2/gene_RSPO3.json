@@ -1,0 +1,114 @@
+{
+ "core": "genecore",
+ "query": "RSPO3",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_TPHLKYJk04OWW3dgCGtZP7T8gPe",
+    "ensemblGeneId": "ENSG00000146374",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:20866",
+    "symbol": "RSPO3",
+    "name": "R-spondin 3",
+    "synonyms": [
+     "FLJ14440",
+     "THSD2",
+     "hPWTSR",
+     "hRspo3",
+     "PWTSR",
+     "CRISTIN1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene belongs to the R-spondin family. The encoded protein plays a role in the regulation of Wnt (wingless-type MMTV integration site family)/beta-catenin and Wnt/planar cell polarity (PCP) signaling pathways, which are involved in development, cell growth and disease pathogenesis. Genome-wide association studies suggest a correlation of this gene with bone mineral density and risk of fracture. This gene may be involved in tumor development. [provided by RefSeq, Jul 2013]",
+    "location": "6q22.33",
+    "chromosome": "6",
+    "strand": "+",
+    "entrezGeneId": "84870",
+    "hgncId": "HGNC:20866",
+    "uniprotIds": [
+     "Q9BXY4"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1898",
+      "name": "R-spondin family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000356698.9",
+     "NM_032784.5"
+    ],
+    "omimId": [
+     "610574"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:20866",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 108,
+      "expected": 106.98,
+      "oe": 1.0095,
+      "oeLower": 0.8638,
+      "oeUpper": 1.1845,
+      "constraintZ": -0.0586
+     },
+     "missense": {
+      "observed": 294,
+      "expected": 322.5,
+      "oe": 0.9116,
+      "oeLower": 0.8289,
+      "oeUpper": 1.0041,
+      "constraintZ": 0.6768
+     },
+     "lossOfFunction": {
+      "observed": 17,
+      "expected": 36.493,
+      "oe": 0.4658,
+      "oeLower": 0.3188,
+      "oeUpper": 0.6987,
+      "loeuf": 0.6987,
+      "pli": 0.0355,
+      "loeufDecile": 3,
+      "loeufRank": 5864
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1243,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1147,
+     "medianGeneEffect": 0.117,
+     "minGeneEffect": -0.3241,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

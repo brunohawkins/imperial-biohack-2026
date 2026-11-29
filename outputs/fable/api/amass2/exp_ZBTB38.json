@@ -1,0 +1,253 @@
+{
+ "core": "biomedcore",
+ "query": "ZBTB38 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_DJ8dwMMcdKHZMnDu354bI8Ur1Zd",
+    "pmid": "35297517",
+    "pmcid": "PMC9055898",
+    "doi": "10.1111/cpr.13215",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35297517/",
+    "title": "Heterozygous loss of Zbtb38 leads to early embryonic lethality via the suppression of Nanog and Sox2 expression",
+    "abstract": "OBJECTIVES: \nMammalian DNA methyltransferases are essential to re-establish global DNA methylation patterns during implantation, which is critical for transmitting epigenetic information to the next generation. In contrast, the significance of methyl-CpG binding proteins (MBPs) that bind methylated CpG remains almost unknown at this stage. We previously demonstrated that Zbtb38 (also known as CIBZ)-a zinc finger type of MBP-is required for mouse embryonic stem (ES) cell proliferation by positively regulating Nanog expression. However, the physiological function of Zbtb38 in vivo remains unclear.\nMATERIALS AND METHODS: \nThis study used the Cre-loxP system to generate conditional Zbtb38 knockout mice. Cell proliferation and apoptosis were studied by immunofluorescence staining. Quantitative real-time PCR, immunoblotting and immunofluorescence were performed to investigate the molecular mechanisms.\nRESULTS: \nGermline loss of the Zbtb38 single allele resulted in decreased epiblast cell proliferation and increased apoptosis shortly after implantation, leading to early embryonic lethality. Heterozygous loss of Zbtb38 reduced the expression of Nanog, Sox2, and the genes responsible for epiblast proliferation, differentiation, and cell viability. Although this early lethal phenotype, Zbtb38 is dispensable for ES cell establishment and identity.\nCONCLUSIONS: \nThese findings indicate that Zbtb38 is essential for early embryonic development via the suppression of Nanog and Sox2 expression.",
+    "authors": [
+     "Miki Nishio",
+     "Takuya Matsuura",
+     "Shunya Hibi",
+     "Shiomi Ohta",
+     "Chio Oka",
+     "Noriaki Sasai",
+     "Yasumasa Ishida",
+     "Eishou Matsuda"
+    ],
+    "journal": "Cell proliferation",
+    "issn": "0960-7722",
+    "volumeIssue": "55(4)",
+    "language": "eng",
+    "publicationDate": "2022-03-17",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 14,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Cell Differentiation",
+     "DNA Methylation",
+     "Embryonic Stem Cells",
+     "Homeodomain Proteins",
+     "Mammals",
+     "Mice",
+     "Mouse Embryonic Stem Cells",
+     "Nanog Homeobox Protein",
+     "Octamer Transcription Factor-3",
+     "Repressor Proteins",
+     "Zinc Fingers"
+    ],
+    "keywords": [],
+    "substances": [
+     "Zbtb38 protein, mouse",
+     "Homeodomain Proteins",
+     "Nanog Homeobox Protein",
+     "Octamer Transcription Factor-3",
+     "Repressor Proteins"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_LGsPSTixPLdsjM9Aws6y4iBLh96",
+    "pmid": "32956421",
+    "pmcid": "PMC7505459",
+    "doi": "10.1371/journal.pone.0235183",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32956421/",
+    "title": "ZBTB38 is dispensable for antibody responses",
+    "abstract": "Members of the broad complex, tram track, bric-a-brac and zinc finger (BTB-ZF) family of transcription factors, such as BCL-6, ZBTB20, and ZBTB32, regulate antigen-specific B cell differentiation, plasma cell longevity, and the duration of antibody production. We found that ZBTB38, a different member of the BTB-ZF family that binds methylated DNA at CpG motifs, is highly expressed by germinal center B cells and plasma cells. To define the functional role of ZBTB38 in B cell responses, we generated mice conditionally deficient in this transcription factor. Germinal center B cells lacking ZBTB38 dysregulated very few genes relative to wild-type and heterozygous littermate controls. Accordingly, mice with hematopoietic-specific deletion of Zbtb38 showed normal germinal center B cell numbers and antibody responses following immunization with hapten-protein conjugates. Memory B cells from these animals functioned normally in secondary recall responses. Despite expression of ZBTB38 in hematopoietic stem cells, progenitors and mature myeloid and lymphoid lineages were also present in normal numbers in mutant mice. These data demonstrate that ZBTB38 is dispensable for hematopoiesis and antibody responses. These conditional knockout mice may instead be useful in defining the functional importance of ZBTB38 in other cell types and contexts.",
+    "authors": [
+     "Rachel Wong",
+     "Deepta Bhattacharya"
+    ],
+    "journal": "PloS one",
+    "issn": "1932-6203",
+    "volumeIssue": "15(9)",
+    "language": "eng",
+    "publicationDate": "2020-09-21",
+    "lastUpdateDate": "2026-11-28",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 10,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Antibody Formation",
+     "B-Lymphocytes",
+     "Gene Deletion",
+     "Gene Expression",
+     "Hematopoiesis",
+     "Immunization",
+     "Mice",
+     "Mice, Knockout",
+     "Repressor Proteins"
+    ],
+    "keywords": [],
+    "substances": [
+     "Zbtb38 protein, mouse",
+     "Repressor Proteins"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Kxgh2rhwkhAdPTHYb7WBnnChQrO",
+    "pmid": "22710191",
+    "pmcid": "PMC3760724",
+    "doi": "10.1053/j.gastro.2012.06.008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22710191/",
+    "title": "Wiskott-Aldrich syndrome protein deficiency in innate immune cells leads to mucosal immune dysregulation and colitis in mice",
+    "abstract": "BACKGROUND & AIMS: \nImmunodeficiency and autoimmune sequelae, including colitis, develop in patients and mice deficient in Wiskott-Aldrich syndrome protein (WASP), a hematopoietic cell-specific intracellular signaling molecule that regulates the actin cytoskeleton. Development of colitis in WASP-deficient mice requires lymphocytes; transfer of T cells is sufficient to induce colitis in immunodeficient mice. We investigated the interactions between innate and adaptive immune cells in mucosal regulation during development of T cell-mediated colitis in mice with WASP-deficient cells of the innate immune system.\nMETHODS: \nNai\u0308ve and/or regulatory CD4(+) T cells were transferred from 129 SvEv mice into RAG-2-deficient (RAG-2 KO) mice or mice lacking WASP and RAG-2 (WRDKO). Animals were observed for the development of colitis; effector and regulatory functions of innate immune and T cells were analyzed with in vivo and in vitro assays.\nRESULTS: \nTransfer of unfractionated CD4(+) T cells induced severe colitis in WRDKO, but not RAG-2 KO, mice. Nai\u0308ve wild-type T cells had higher levels of effector activity and regulatory T cells had reduced suppressive function when transferred into WRDKO mice compared with RAG-2 KO mice. Regulatory T-cell proliferation, generation, and maintenance of FoxP3 expression were reduced in WRDKO recipients and associated with reduced numbers of CD103(+) tolerogenic dendritic cells and levels of interleukin-10. Administration of interleukin-10 prevented induction of colitis following transfer of T cells into WRDKO mice.\nCONCLUSIONS: \nDefective interactions between WASP-deficient innate immune cells and normal T cells disrupt mucosal regulation, potentially by altering the functions of tolerogenic dendritic cells, production of interleukin-10, and homeostasis of regulatory T cells.",
+    "authors": [
+     "Deanna D. Nguyen",
+     "Marc\u2010Andr\u00e9 Wurbel",
+     "Jeremy A. Goettel",
+     "Michelle A. Eston",
+     "Osub Ahmed",
+     "Romela Marin",
+     "Elisa K. Boden",
+     "Eduardo J. Villablanca",
+     "Helena Pa\u00efdassi",
+     "Vineet Ahuja",
+     "Hans\u2010Christian Reinecker",
+     "Edda Fiebiger",
+     "Adam Lacy\u2010Hulbert",
+     "Bruce Horwitz",
+     "J. Rodrigo Mora",
+     "Scott B. Snapper"
+    ],
+    "journal": "Gastroenterology",
+    "issn": "0016-5085",
+    "volumeIssue": "143(3)",
+    "language": "eng",
+    "publicationDate": "2012-06-15",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 34,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Adoptive Transfer",
+     "Animals",
+     "Antigens, CD",
+     "CD11b Antigen",
+     "CD4-Positive T-Lymphocytes",
+     "Cell Proliferation",
+     "Cells, Cultured",
+     "Colitis",
+     "Colon",
+     "DNA-Binding Proteins",
+     "Dendritic Cells",
+     "Disease Models, Animal",
+     "Forkhead Transcription Factors",
+     "Immune Tolerance",
+     "Immunity, Innate",
+     "Immunity, Mucosal",
+     "Integrin alpha Chains",
+     "Interleukin-10",
+     "Intestinal Mucosa",
+     "Lymphocyte Activation",
+     "Mice",
+     "Mice, 129 Strain",
+     "Mice, Knockout",
+     "T-Lymphocytes, Regulatory",
+     "Time Factors",
+     "Transplantation Chimera",
+     "Wiskott-Aldrich Syndrome Protein"
+    ],
+    "keywords": [],
+    "substances": [
+     "Antigens, CD",
+     "CD11b Antigen",
+     "DNA-Binding Proteins",
+     "Forkhead Transcription Factors",
+     "Foxp3 protein, mouse",
+     "IL10 protein, mouse",
+     "Integrin alpha Chains",
+     "Rag2 protein, mouse",
+     "Was protein, mouse",
+     "Wiskott-Aldrich Syndrome Protein",
+     "alpha E integrins",
+     "Interleukin-10"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

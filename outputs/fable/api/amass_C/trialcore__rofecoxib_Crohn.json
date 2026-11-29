@@ -1,0 +1,916 @@
+{
+ "core": "trialcore",
+ "query": "rofecoxib Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PuISNyDUPP1ThyUfFpsxkxpsw1s",
+    "nctId": null,
+    "registryId": "ISRCTN29775286",
+    "sourceRegistry": "isrctn",
+    "sourceUrl": "http://isrctn.com/ISRCTN29775286",
+    "url": "http://isrctn.com/ISRCTN29775286",
+    "briefTitle": "The effect of rofecoxib on colorectal liver metastases",
+    "officialTitle": null,
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "1998-01-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Cancer Research UK (CRUK) (UK)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Cancer Research UK (CRUK) (UK)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_MF20jRq3jYKdnU0v4Zj3km0po1V",
+      "name": "Cancer Research UK",
+      "rorId": "054225q67",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colorectal cancer, liver metastases",
+     "Cancer",
+     "Malignant neoplasm of colon"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "1. Rofecoxib 25 mg/day 2. Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CRC COX2"
+    ],
+    "primaryOutcomeMeasures": [
+     "Not provided at time of registration"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Not provided at time of registration"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Tca5FXSjmAU1nC1uSSOb8GEdstJ",
+    "nctId": "NCT00282386",
+    "registryId": "NCT00282386",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00282386",
+    "url": "https://clinicaltrials.gov/study/NCT00282386",
+    "briefTitle": "A Study to Evaluate the Effect of MK0966 (Rofecoxib) on the Recurrence of Colorectal Adenomas (0966-122)",
+    "officialTitle": "A Multicenter, Randomized, Parallel-Group, Placebo-Controlled, Double-Blind Study With In-House Blinding to Determine the Effect of 156 Weeks of Treatment With MK0966 on the Recurrence of Neoplastic Polyps of the Large Bowel in Patients With a History of Colorectal Adenomas",
+    "briefSummary": "This study was to compare the effect of 156 weeks of treatment with MK-0966 (Rofecoxib) versus placebo on the recurrence of colorectal adenomas (growths that occur on the inside (the lining) of the large intestine, also known as the colon) in patients with a history of colorectal adenomas.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "1999-12-23",
+    "primaryCompletionDate": "2004-09-01",
+    "completionDate": "2004-09-01",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2586,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colorectal Adenoma"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "MK0966; Rofecoxib / Duration of Treatment: 156 weeks",
+     "Placebo/ Duration of Treatment: 156 weeks"
+    ],
+    "interventionMeshTerms": [
+     "Duration of Therapy",
+     "rofecoxib"
+    ],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "0966-122",
+    "secondaryIds": [
+     "2006_005"
+    ],
+    "primaryOutcomeMeasures": [
+     "Cumulative colorectal adenoma recurrence during treatment in patients with an increased risk to develop colorectal cancer."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Cumulative colorectal adenoma recurrence during treatment in all patients",
+     "Cumulative colorectal adenoma recurrence during treatment in patients with a history of colorectal adenoma",
+     "To evaluate safety & tolerability of rofecoxib"
+    ],
+    "minAgeYears": 40,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "PREVENTION",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_34Z1Urqs4hHQpNYDfccTejFT7aA",
+    "nctId": "NCT00140894",
+    "registryId": "NCT00140894",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00140894",
+    "url": "https://clinicaltrials.gov/study/NCT00140894",
+    "briefTitle": "A Study of Rofecoxib in Familial Adenomatous Polyposis (FAP) (0966-205)(TERMINATED)",
+    "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled Study to Assess the Safety and Efficacy of Rofecoxib in Familial Adenomatous Polyposis (FAP)",
+    "briefSummary": "A study to evaluate rofecoxib in the treatment of rectal, colon, or duodenal adenomas in patients with Familial Adenomatous Polyposis.",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2002-08-06",
+    "primaryCompletionDate": null,
+    "completionDate": "2004-10-11",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 62,
+    "enrollmentType": null,
+    "sponsorName": "Merck Sharp & Dohme LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Merck Sharp & Dohme LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "rorId": "02891sr49",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Adenomatous Polyposis Coli"
+    ],
+    "conditionMeshTerms": [
+     "Adenomatous Polyposis Coli",
+     "Cancer Pain",
+     "Osteoarthritis"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Comparator: placebo / Duration of Treatment: 24 weeks",
+     "MK0966; rofecoxib / Duration of Treatment: 24 weeks"
+    ],
+    "interventionMeshTerms": [
+     "Duration of Therapy",
+     "rofecoxib"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "Cancer Pain",
+     "Osteoarthritis"
+    ],
+    "orgStudyId": "0966-205",
+    "secondaryIds": [
+     "2005_052"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number and average size of rectal polyps",
+     "Safety and tolerability"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number and average size of duodenal polyps",
+     "Proportions of patients with improved overall colon rating"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_MmRMw8sbiCHdk8RwCvxFtvbeI5O",
+    "nctId": "NCT00031863",
+    "registryId": "NCT00031863",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00031863",
+    "url": "https://clinicaltrials.gov/study/NCT00031863",
+    "briefTitle": "Rofecoxib After Surgery in Treating Patients With Stage II or Stage III Colorectal Cancer",
+    "officialTitle": "Phase III, Randomized, Double Blind, Placebo Controlled Study of Rofecoxib in Colorectal Cancer Patients Following Adjuvant Chemotherapy",
+    "briefSummary": "RATIONALE: Rofecoxib may stop the growth of cancer by stopping blood flow to the tumor and killing tumor cells that remain after surgery. It is not yet known if rofecoxib is effective in treating colorectal cancer.\nPURPOSE: Randomized phase III trial to determine the effectiveness of giving rofecoxib after surgery in treating patients who have stage II or stage III colorectal cancer.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2001-02-28",
+    "primaryCompletionDate": null,
+    "completionDate": "2007-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Cancer Research Campaign Clinical Trials Centre",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Cancer Research Campaign Clinical Trials Centre",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colorectal Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Colonic Neoplasms",
+     "Colorectal Neoplasms",
+     "Rectal Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "rofecoxib",
+     "adjuvant therapy"
+    ],
+    "interventionMeshTerms": [
+     "Chemotherapy, Adjuvant",
+     "rofecoxib"
+    ],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [
+     "stage II colon cancer",
+     "stage II rectal cancer",
+     "stage III colon cancer",
+     "stage III rectal cancer"
+    ],
+    "orgStudyId": "CRC-TU-VICTOR",
+    "secondaryIds": [
+     "CDR0000069235",
+     "CRC-TU-COX2",
+     "EU-20054",
+     "ISRCTN98278138",
+     "NCCTG-N004B"
+    ],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_EGyF2KkqYgdOF2RWbuAcMgKDJD",
+    "nctId": null,
+    "registryId": "PER-005-01",
+    "sourceRegistry": "repec",
+    "sourceUrl": "https://www.ins.gob.pe/ensayosclinicos/rpec/recuperarECPBNuevoEN.asp?numec=005-01",
+    "url": "https://www.ins.gob.pe/ensayosclinicos/rpec/recuperarECPBNuevoEN.asp?numec=005-01",
+    "briefTitle": "A 12-WEEK STUDY CONTROLLED WITH AN ACTIVE COMPARATOR AGENT TO EVALUATE THE EFFICACY AND SAFETY OF ROFECOXIB FOR THE TREATMENT OF YOUTH RHEUMATOID ARTHRITIS",
+    "officialTitle": "A 12-WEEK STUDY CONTROLLED WITH AN ACTIVE COMPARATOR AGENT TO EVALUATE THE EFFICACY AND SAFETY OF ROFECOXIB FOR THE TREATMENT OF YOUTH RHEUMATOID ARTHRITIS",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "1900-01-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "MERCK SHARP & DOHME PERU S.R.L.,",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MERCK SHARP & DOHME PERU S.R.L.,",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_Pj72VzIRfsy5Nu0guyL5q6e2b0B",
+      "name": "MSD (Peru)",
+      "rorId": "004q9wj75",
+      "root": {
+       "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+       "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Juvenile rheumatoid arthritis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Group name:Low dose of rofecoxib Type of group",
+     "1 N\u00b0 of participants:75 Intervention(s) description:0.35 mg / kg / day in patients from 2 to 11 years of age (without exceeding 12.5 mg / day) OR 12.5 mg per day for patients 12 to 17 years old Group name:Naproxen Type of group",
+     "2 N\u00b0 of participants:75 Intervention(s) description:15 / mg / kg / day. Patients from 2 to 11 years of age will receive formulations in suspension and those from 12 to 17 years will be given tablets."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Outcome name:Evaluation by the Patient or Parents of Global Wellbeing Measure:Global Wellbeing Timepoints:In the pre-study visit and in all subsequent visits."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Outcome name:Researchers Global Assessment of the Disease Activity Measure:Disease Activity Timepoints:In the pre-study visit and in all subsequent visits.",
+     "Outcome name:Patient assessment of functional capacity (CHAQ) Measure:Functional Capacity (CHAQ) Timepoints:In the pre-study visit and in all subsequent visits.",
+     "Outcome name:Global Assessment by the Patient / Parents of Pain Measure:Pain Timepoints:In the pre-study visit and in all subsequent visits.",
+     "Outcome name:Evaluation of the joints and the total of active joints Measure:Number of Joints with Active Arthritis Timepoints:Active articulations in visits 2 and 7 (post-study). Evaluation of joints in all visits.",
+     "Outcome name:Evaluation of the joints Measure:Number of Joints with Limited Range of Mobility Timepoints:Evaluation of joints in all visits.",
+     "Outcome name:Evaluation by the Patient or Parents of Global Wellbeing Measure:Proportion of patients who stopped treatment due to lack of efficacy Timepoints:In the pre-study visit and in all subsequent visits.",
+     "Outcome name:Measurement of VSG Measure:VSG Timepoints:On visits 1, 2, 4, 5 y 7"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_70Mc8HgNsh9NlF0IoHhSpUigiSz",
+    "nctId": null,
+    "registryId": "PER-018-01",
+    "sourceRegistry": "repec",
+    "sourceUrl": "https://www.ins.gob.pe/ensayosclinicos/rpec/recuperarECPBNuevoEN.asp?numec=018-01",
+    "url": "https://www.ins.gob.pe/ensayosclinicos/rpec/recuperarECPBNuevoEN.asp?numec=018-01",
+    "briefTitle": "EXTENSION OF 52 WEEKS, ACTIVE COMPARATOR OF A 12-WEEK STUDY OF ROFECOXIB FOR THE TREATMENT OF PATIENTS WITH YOUTH RHEUMATOID ARTHRITIS",
+    "officialTitle": "EXTENSION OF 52 WEEKS, ACTIVE COMPARATOR OF A 12-WEEK STUDY OF ROFECOXIB FOR THE TREATMENT OF PATIENTS WITH YOUTH RHEUMATOID ARTHRITIS",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "1900-01-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 19,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "MERCK SHARP & DOHME PERU S.R.L.,",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MERCK SHARP & DOHME PERU S.R.L.,",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_Pj72VzIRfsy5Nu0guyL5q6e2b0B",
+      "name": "MSD (Peru)",
+      "rorId": "004q9wj75",
+      "root": {
+       "amassId": "AMOC_IF4UcExlIHcYKM8eRbmqefCf3iU",
+       "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Juvenile rheumatoid arthritis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Group name:2 to 11 years old Type of group",
+     "1 N\u00b0 of participants:. Intervention(s) description:Rofecoxib 0.7 mg / kg / day taken as 0.14 ml / kg once a day in a suspension of 5.0 mg / mL or naproxen with initial dose of 15 mg / kg / day, taken as 0.3 mU / kg twice a day in a suspension of 25 mg / mL. Group name:12 to 17 years old Type of group",
+     "1 N\u00b0 of participants:. Intervention(s) description:25 mg of rofecoxib (taken in a tablet once a day) or naproxen 375 or 500 mg twice a day to approximate as much as possible to a total daily dose of 15 mg / kg."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "PER-018-01"
+    ],
+    "primaryOutcomeMeasures": [
+     "Outcome name:Analogue visual scale of 100 mm (EVA). This refers to how the patient is affected by his arthritis. Measure:Evaluation by the Patient / Parents of Global Wellbeing Timepoints:Filled weekly by the patient"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Outcome name:Articular Examination Based on Articular Count. Joints will be scored as to: inflammation, direct pressure sensitivity and pain to passive manipulation through the full range of available mobility, range of mobility and number of active joints. Measure:Global Assessment by the Disease Activity Researcher Timepoints:6 months",
+     "Outcome name:CHAQ Scales of discomfort and disability Measure:Functional capacity Timepoints:On visits 9. 10, 11 y 12",
+     "Outcome name:Individual counting of inflamed joints, painful / sensitive joints and in the evaluation of range of mobility. Measure:Number of Joints with Active Arthritis Timepoints:10th visit",
+     "Outcome name:Individual counting of inflamed joints, painful / tender joints and in the evaluation of range of mobility Measure:Number of Joints with Limited Range of Mobility Timepoints:10th visit",
+     "Outcome name:Analogue visual scale of 100 mm (EVA). Measure:Global Assessment by the Patient / Parents of Pain Timepoints:Filled weekly by the patient"
+    ],
+    "minAgeYears": 0,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Wt2R5xtqC09r44drkzvSN75HuEW",
+    "nctId": null,
+    "registryId": "PER-047-03",
+    "sourceRegistry": "repec",
+    "sourceUrl": "https://www.ins.gob.pe/ensayosclinicos/rpec/recuperarECPBNuevoEN.asp?numec=047-03",
+    "url": "https://www.ins.gob.pe/ensayosclinicos/rpec/recuperarECPBNuevoEN.asp?numec=047-03",
+    "briefTitle": "A DOUBLE-BLIND, RANDOMIZED, PLACEBO-CONTROLLED, MULTICENTRIC STUDY TO EVALUATE THE EFFECTS OF ROFECOXIB IN REDUCING THE RISK OF PROSTATE CANCER (VIP STUDY).",
+    "officialTitle": "A DOUBLE-BLIND, RANDOMIZED, PLACEBO-CONTROLLED, MULTICENTRIC STUDY TO EVALUATE THE EFFECTS OF ROFECOXIB IN REDUCING THE RISK OF PROSTATE CANCER (VIP STUDY).",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "1900-01-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 41,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "ELI LILLY INTERAMERICA INC.,",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "ELI LILLY INTERAMERICA INC.,",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Malignant neoplasm of prostate"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Group name:Placebo Type of group",
+     "1 N\u00b0 of participants:7500 Intervention(s) description:It will be administered with placebo rofecoxib 25 mg / day for six years."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "SG",
+     "DE",
+     "AT",
+     "BE",
+     "DK",
+     "FI",
+     "FR",
+     "GR",
+     "NL",
+     "IT",
+     "PT",
+     "GB",
+     "SE",
+     "CH",
+     "AU",
+     "NZ",
+     "CZ",
+     "AR",
+     "BR",
+     "CA",
+     "CL",
+     "CO",
+     "CR",
+     "US",
+     "VE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Outcome name:Adverse event is defined as any unfavorable and unintended change in the structure, function, or chemistry of the body contracted with the Use of the SPONSOR product, which is considered or not related to the use of the product. Any endeavor (ie, any clinically significant adverse change in frequency and / or intensity) of a preexisting condition that is temporarily associated with the use of the SPONSOR product is also considered an adverse event. Measure:Evaluation and registration of adverse effects Timepoints:3 month"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Outcome name:The cumulative percentage of patients who develop extracapsular prostate cancer Measure:The cumulative percentage of patients who develop extracapsular prostate cancer will be lower in patients treated with rofecoxib 25 mg / day than in patients treated with placebo. Timepoints:3 month"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

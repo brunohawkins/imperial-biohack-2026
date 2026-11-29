@@ -1,0 +1,137 @@
+{
+ "core": "genecore",
+ "query": "ATG16L1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_1wiAg50WQZx3FMoQdipzavBuBEv",
+    "ensemblGeneId": "ENSG00000085978",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21498",
+    "symbol": "ATG16L1",
+    "name": "autophagy related 16 like 1",
+    "synonyms": [
+     "WDR30",
+     "FLJ10035",
+     "ATG16A",
+     "APG16L",
+     "ATG16L",
+     "UNQ9393/PRO34307",
+     "IBD10"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is part of a large protein complex that is necessary for autophagy, the major process by which intracellular components are targeted to lysosomes for degradation. Defects in this gene are a cause of susceptibility to inflammatory bowel disease type 10 (IBD10). Several transcript variants encoding different isoforms have been found for this gene.[provided by RefSeq, Jun 2010]",
+    "location": "2q37.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "55054",
+    "hgncId": "HGNC:21498",
+    "uniprotIds": [
+     "Q676U5"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "362",
+      "name": "WD repeat domain containing"
+     },
+     {
+      "id": "1022",
+      "name": "Autophagy related"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000392017.9",
+     "NM_030803.7"
+    ],
+    "omimId": [
+     "610767"
+    ],
+    "orphanet": "235213",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 301,
+      "expected": 280.97,
+      "oe": 1.0713,
+      "oeLower": 0.9752,
+      "oeUpper": 1.1786,
+      "constraintZ": -0.7132
+     },
+     "missense": {
+      "observed": 554,
+      "expected": 752.77,
+      "oe": 0.7359,
+      "oeLower": 0.6866,
+      "oeUpper": 0.7895,
+      "constraintZ": 3.0898
+     },
+     "lossOfFunction": {
+      "observed": 37,
+      "expected": 88.462,
+      "oe": 0.4183,
+      "oeLower": 0.3217,
+      "oeUpper": 0.5502,
+      "loeuf": 0.5502,
+      "pli": 0.1294,
+      "loeufDecile": 2,
+      "loeufRank": 3932
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 2,
+     "meanGeneEffect": -0.0206,
+     "medianGeneEffect": -0.0181,
+     "minGeneEffect": -0.5406,
+     "topDependencies": [
+      {
+       "cellLineName": "WM3211",
+       "depmapId": "ACH-002508",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.5406,
+       "expression": 3.2877
+      },
+      {
+       "cellLineName": "WM3211",
+       "depmapId": "ACH-002508",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.5406,
+       "expression": 3.2879
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-06",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

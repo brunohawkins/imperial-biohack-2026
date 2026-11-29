@@ -1,0 +1,134 @@
+{
+ "core": "genecore",
+ "query": "TNFSF4",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_2W9eB3efhaCuESYkdbSeaNpiW8H",
+    "ensemblGeneId": "ENSG00000117586",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11934",
+    "symbol": "TNFSF4",
+    "name": "TNF superfamily member 4",
+    "synonyms": [
+     "OX-40L",
+     "gp34",
+     "CD252",
+     "TXGP1",
+     "OX40L",
+     "CD134L",
+     "GP34",
+     "OX4OL",
+     "TNLG2B"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a cytokine of the tumor necrosis factor (TNF) ligand family. The encoded protein functions in T cell antigen-presenting cell (APC) interactions and mediates adhesion of activated T cells to endothelial cells. Polymorphisms in this gene have been associated with Sjogren's syndrome and systemic lupus erythematosus. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Jul 2014]",
+    "location": "1q25.1",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "7292",
+    "hgncId": "HGNC:11934",
+    "uniprotIds": [
+     "P23510"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "781",
+      "name": "Tumor necrosis factor superfamily"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000281834.4",
+     "NM_003326.5"
+    ],
+    "omimId": [
+     "603594"
+    ],
+    "orphanet": "369265",
+    "iuphar": "HGNC:11934",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Secreted protein"
+     ],
+     "leafChemblClassId": 3
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 76,
+      "expected": 83.671,
+      "oe": 0.9083,
+      "oeLower": 0.7548,
+      "oeUpper": 1.0993,
+      "constraintZ": 0.5004
+     },
+     "missense": {
+      "observed": 181,
+      "expected": 208.78,
+      "oe": 0.8669,
+      "oeLower": 0.7682,
+      "oeUpper": 0.9807,
+      "constraintZ": 0.82
+     },
+     "lossOfFunction": {
+      "observed": 4,
+      "expected": 7.3145,
+      "oe": 0.5469,
+      "oeLower": 0.2693,
+      "oeUpper": 1.2514,
+      "loeuf": 1.2514,
+      "pli": 0.116,
+      "loeufDecile": 7,
+      "loeufRank": 14358
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.0299,
+     "medianGeneEffect": 0.0289,
+     "minGeneEffect": -0.5361,
+     "topDependencies": [
+      {
+       "cellLineName": "MJ",
+       "depmapId": "ACH-000077",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.5361,
+       "expression": 5.2648
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

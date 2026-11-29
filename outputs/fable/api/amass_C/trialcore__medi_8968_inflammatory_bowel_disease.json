@@ -1,0 +1,1035 @@
+{
+ "core": "trialcore",
+ "query": "medi-8968 inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CQYlfZe4grNPZLnk4Tr8qvmGW32",
+    "nctId": "NCT01448850",
+    "registryId": "NCT01448850",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01448850",
+    "url": "https://clinicaltrials.gov/study/NCT01448850",
+    "briefTitle": "A Study to Evaluate the Efficacy of MEDI8968 in Chronic Obstructive Pulmonary Disease",
+    "officialTitle": "A Phase 2 Double-blind, Placebo-controlled Study to Evaluate the Efficacy of MEDI8968 in Chronic Obstructive Pulmonary Disease",
+    "briefSummary": "The purpose of this study is to evaluate the effect of MEDI8968 on the rate of moderate or severe acute exacerbations of chronic obstructive pulmonary disease (AECOPD) in adult subjects with symptomatic, moderate to very severe COPD (Global Initiative for Chronic Obstructive Lung Disease - GOLD stage II-IV) receiving standard maintenance therapy for the underlying disease condition.",
+    "acronym": "SPRING",
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-11-30",
+    "primaryCompletionDate": "2014-02-28",
+    "completionDate": "2014-02-28",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 464,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "MedImmune LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "MedImmune LLC",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Chronic Obstructive Pulmonary Disease"
+    ],
+    "conditionMeshTerms": [
+     "Pulmonary Disease, Chronic Obstructive"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "MEDI8968 600 mg IV, 300 mg SC",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "HU",
+     "PL",
+     "CZ",
+     "GB",
+     "LV",
+     "PH",
+     "UA",
+     "LT",
+     "BG"
+    ],
+    "keywords": [
+     "Chronic Obstructive Pulmonary Disease (COPD)",
+     "MEDI8968"
+    ],
+    "orgStudyId": "CD-RI-MEDI8968-1103",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Mean Rate of Moderate or Severe Acute Exacerbations of Chronic Obstructive Pulmonary Disease (AECOPD)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Body Mass Index, Airflow Obstruction, Dyspnea, and Exercise Capacity (BODE) Score at Week 53",
+     "Change From Baseline in COPD-Specific Saint George's Respiratory Questionnaire (SGRQ-C) Total and Subscales Scores at Week 53",
+     "Mean Rate of Severe Acute Exacerbations of Chronic Obstructive Pulmonary Disease (AECOPD)",
+     "Number of Participants Exhibiting Anti-Drug Antibodies for MEDI8968 at Any Visit",
+     "Number of Participants Reporting Treatment-Emergent Adverse Events (TEAEs) and Treatment-Emergent Serious Adverse Events (TESAEs)",
+     "Observed Serum Concentrations of MEDI8968",
+     "Percentage of Participants With Improvement in Body Mass Index, Airflow Obstruction, Dyspnea, and Exercise Capacity (BODE) Score",
+     "Percentage of Participants With Improvement in COPD-Specific Saint George's Respiratory Questionnaire (SGRQ-C) Total Score",
+     "Time to First Moderate or Severe Acute Exacerbations of Chronic Obstructive Pulmonary Disease (AECOPD)"
+    ],
+    "minAgeYears": 45,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": "2017-01-30",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MEDI8968 600 mg IV, 300 mg SC",
+      "description": "MEDI8968 600 milligram (mg) as intravenous (IV) infusion on Day 1 followed by 300 mg injection subcutaneously (SC) every 4 weeks up to Week 53."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo matched to MEDI8968 as IV infusion on Day 1 followed by SC injection every 4 weeks up to Week 53."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_SAyOiDbGBFzRiK7qOqU59oy1DJY",
+    "nctId": "NCT01838499",
+    "registryId": "NCT01838499",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01838499",
+    "url": "https://clinicaltrials.gov/study/NCT01838499",
+    "briefTitle": "Assessment of the Safety, Tolerability and Efficacy of MEDI8968 in Subjects With Moderate to Severe Hidradenitis Suppurativa",
+    "officialTitle": "A Phase IIa Randomized, Double-Blind, Placebo-controlled, Multicenter Study to Assess the Safety, Tolerability and Preliminary Efficacy of MEDI8968 in Subjects With Moderate to Severe Hidradenitis Suppurativa",
+    "briefSummary": "The purpose of this study is to gain initial evidence for the safety, tolerability and efficacy of MEDI8968 for the treatment of subjects with moderate to severe hidradenitis suppurativa",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-05-31",
+    "primaryCompletionDate": "2014-10-31",
+    "completionDate": "2014-10-31",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 224,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AstraZeneca",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Covance",
+     "ICON plc",
+     "PHT Corporation"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "AstraZeneca",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Covance",
+      "organization": {
+       "amassId": "AMOC_4KRr4mboIe7qVvtWQa1BWgkMBAb",
+       "name": "Covance (United States)",
+       "rorId": "02hhsqf45",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ICON plc",
+      "organization": {
+       "amassId": "AMOC_SNlSq883DBZ5O9EWH9vUYY6bHPw",
+       "name": "Icon (United States)",
+       "rorId": "0188v8a70",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "PHT Corporation",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Hidradenitis Suppurativa"
+    ],
+    "conditionMeshTerms": [
+     "Hidradenitis Suppurativa"
+    ],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "MEDI8968",
+     "Saline"
+    ],
+    "interventionMeshTerms": [
+     "Sodium Chloride"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "D5440C00001",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1) Percentage of Subjects Achieving a Clinically Relevant Response in Physician Global Assessment (PGA), With Score 0,1 or 2 From Baseline to 12 Weeks"
+    ],
+    "secondaryOutcomeMeasures": [
+     "2) Subject's Global Impression of Change Reported on PGIC Scale (1-7 Point Scale Ranging From 1 Very Much Improved to 7 Very Much Worse)",
+     "Change From Baseline to 12 Weeks in Numerical Assessment Scale Numerical Rating Scale for Pain"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2016-09-01",
+    "whyStopped": "At the planned IA for decision making, no evidence was demonstrated of MEDI8968 activity in reducing (HS) severity or pain over that seen with placebo.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MEDI8968",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Saline",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_7okrPHGpgSKcJtcHR3gFJ2FOP2W",
+    "nctId": "NCT02255019",
+    "registryId": "NCT02255019",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02255019",
+    "url": "https://clinicaltrials.gov/study/NCT02255019",
+    "briefTitle": "MRI in Patients With Inflammatory Bowel Disease",
+    "officialTitle": "MRI in Patients With Inflammatory Bowel Disease",
+    "briefSummary": "The aim of this study is to find an optimal magnetic resonance imaging (MRI) method to examine patients with inflammatory bowel disease (IBD). Patients should furthermore avoid being exposed to unnecessary X-rays and invasive examination.\nIt is the investigators expectation that this study will benefit to future patients, as they will be offered MRI as the first choice. Hereby, the patients avoid the risks and discomfort associated with x-ray examinations. The aim is that patients with IBD achieve better and earlier treatment and if this is achieved it both benefits patient and public health. An earlier treatment leads to fewer hospitalizations and thereby saving the community money.\nThe investigators hope is that the investigators study will show that MRI is one of the best tool to examine patients with IBD and that this in future leads MRI to be the first choice in contrary to all examinations with x-ray exposer, unless there is any contraindication to MRI.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-05-31",
+    "primaryCompletionDate": "2013-06-30",
+    "completionDate": "2013-06-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 125,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Copenhagen University Hospital at Herlev",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Copenhagen University Hospital at Herlev",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_5emJfoxE55fb3kejmCjpauZxtxV",
+      "name": "Herlev Hospital",
+      "rorId": "00wys9y90",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DK"
+    ],
+    "keywords": [],
+    "orgStudyId": "H-2-2010-149",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Inflammation changes in gastrointestinal tract in MRI.",
+     "evaluate MRI using faecal calprotectin (fC) as a reference standard."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "IBD, CD, UC",
+      "description": "All patients should either have a known IBD diagnose or suspect of having IBD."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_D3wKgRd0qzfbL1hju2dY2TKEDRF",
+    "nctId": "NCT03833310",
+    "registryId": "NCT03833310",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03833310",
+    "url": "https://clinicaltrials.gov/study/NCT03833310",
+    "briefTitle": "Novel Biomarkers in Inflammatory Bowel Disease",
+    "officialTitle": "Novel Biomarkers in Diagnosis of Inflammatory Bowel Disease",
+    "briefSummary": "The inflammatory bowel diseases represent a heterogeneous group of chronic , relapsing- inflammatory disorders of the gastrointestinal tract. Crohn's disease and ulcerative colitis are the two major clinical forms. Considerable effort has been devoted to the development of an accurate ,noninvasive biomarkers that have increased diagnostic sensitivity and specificity .\nOsteoprotegerin is a member of the Tumor Necrosis Factor Receptor superfamily of proteins. I is of particular importance in bone metabolism, inflammation , tumorigenesis, and other processes where cell differentiation, survival, and death are controlled.\nSoluble Receptor activator of nuclear factor kappa-\u0392 ligand is known as a type II membrane protein and as a member of tumor necrosis factor superfamily . Soluble Receptor activator of nuclear factor kappa-\u0392 ligand has been identified to affect the immune system and a binding partner of ( Osteoprotegerin ), and controls cell proliferation.\nNF-\u03baB is a transcription factor that activates inhibitor of kappa B kinase in the cytosol upon being stimulated by inflammatory stimuli with subsequent signaling pathways via canonical or non-canonical lead to migration of NF-\u03baB toward the nucleus and hence initiates the targeting gene such as pro-inflammatory cells.\nTFF3 is predominantly expressed in the goblet cells of the small intestine and colon . Trefoil factor 3 has a key role in mucosal defense and restitution in the gastrointestinal mucosa. It has an anti-apoptotic effect on intestinal epithelial cells. Moreover, it contributes to the stabilization and maintenance of the intestinal epithelial barrier function by simulating the recovery of tight junction proteins .",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-11-01",
+    "primaryCompletionDate": "2021-01-01",
+    "completionDate": "2021-04-15",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 70,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assiut University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assiut University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WGLoP564xRmAVOZwdBZkTPbeakL",
+      "name": "Assiut University",
+      "rorId": "01jaj8n65",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIAGNOSTIC_TEST"
+    ],
+    "interventionNames": [
+     "Osteoprotegerin, sRANKL, NfKB and TFF3 markers in serum in inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "EG"
+    ],
+    "keywords": [],
+    "orgStudyId": "vosrd",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "level of Osteoprotegerin, sRANKL, NF kappaB and TFF3 in newly diagnosed patients with inflammatory bowel disease"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JlNUhBcA86Xcojdc58I11kj6p82",
+    "nctId": "NCT04507932",
+    "registryId": "NCT04507932",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04507932",
+    "url": "https://clinicaltrials.gov/study/NCT04507932",
+    "briefTitle": "Characterizing Inflammatory Bowel Disease With 68Ga-FAPI PET/CT",
+    "officialTitle": "Characterizing Inflammatory Bowel Disease With 68Ga-FAPI PET/CT",
+    "briefSummary": "68Ga-FAPI has been developed as a tumor-targeting agent as fibroblast activation protein is overexpressed in cancer-associated fibroblasts and some inflammation,such as inflammatory bowel disease. And it might be more sensitive than FDG in detecting a certain type of inflammations according to our preliminary research. Thus this prospective study is going to investigate whether 68Ga-FAPI PET/CT may be superior for diagnosis, therapy response assessment and follow-up of inflammatory bowel disease than 18F-FDG PET/CT.",
+    "acronym": null,
+    "phase": "EARLY_PHASE1",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-08-01",
+    "primaryCompletionDate": "2022-01-01",
+    "completionDate": "2022-12-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Peking Union Medical College Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Peking Union Medical College Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8nbXN4YFo3DZEjNGmN3m9ILL1AK",
+      "name": "Peking Union Medical College Hospital",
+      "rorId": "04jztag35",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "68Ga-FAPI"
+    ],
+    "interventionMeshTerms": [
+     "68Ga-FAPI"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "PekingUMCHFAPIIBD",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Diagnostic value"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Disease burden assessement",
+     "FAPI expression and SUV",
+     "Metabolic parameters",
+     "therapy response"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "DIAGNOSTIC",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "68Ga-FAPI, PET/CT",
+      "description": "Inject 68Ga-FAPI and then perform PET/CT scan."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_HAXa52SnmxLJJHRVBfYkUM4GG2B",
+    "nctId": "NCT02139709",
+    "registryId": "NCT02139709",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02139709",
+    "url": "https://clinicaltrials.gov/study/NCT02139709",
+    "briefTitle": "Milk-derived Gangliosides for Inflammatory Bowel Disease",
+    "officialTitle": "Milk-derived Gangliosides as Novel Anti-inflammatory Therapy for Inflammatory Bowel Disease",
+    "briefSummary": "The overall objective of this study is to demonstrate how dietary ganglioside may protect the gut attenuate inflammatory signals in the intestinal mucosa.\nGangliosides are dietary fats found in milk and are important constituents of intestinal cells. Our previous studies have shown that inflamed intestinal mucosal cells have reduced ganglioside content compared to normal mucosal cells. Gangliosides are glycolipids found on the surface of the intestinal mucosa and in lipid rafts in enterocytes and lymphocytes. Gangliosides influence microbial attachment, cell division, differentiation, signaling and mucosal integrity. Preclinical studies show that provision of ganglioside in cell culture and in animal diets increase ganglioside content in mucosal cells and down regulates signals caused by pro-inflammatory stimuli. In subjects with active Crohn's disease, consumption of ganglioside remarkably improved the Crohn's Disease Activity Index. In healthy control subjects, dietary ganglioside improved intestinal permeability and decreased production of pro-inflammatory prostaglandin E2.\nIt is proposed that ganglioside degradation is elevated in the inflamed gut of IBD patients. Provision of ganglioside in the diet replaces ganglioside in the gut, consequently restoring proper structure and function to the diseased intestine and inducing disease remission. Insight into diet-based treatment would allow IBD patients to live healthy and happy lives. The main research objective is to characterize how ganglioside catabolism is associated with increased signaling from pro-inflammatory mediators and how reduction in ganglioside levels can be ameliorated by ganglioside supplementation during active inflammatory disease. This study will assess molecular mechanisms by which ganglioside alters gut permeability, inflammatory mediators and cell signaling.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-01-31",
+    "primaryCompletionDate": "2015-08-31",
+    "completionDate": "2015-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Alberta",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Alberta",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NnF131A8KhPjlWHJVRiwpWcWN1Z",
+      "name": "University of Alberta",
+      "rorId": "0160cpw27",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIETARY_SUPPLEMENT"
+    ],
+    "interventionNames": [
+     "Ganglioside",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Gangliosides"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "Pro00001371",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Percent change in intestinal permeability"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in inflammatory markers"
+    ],
+    "minAgeYears": 17,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "REB Approval expired.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ganglioside",
+      "description": "1.0 gram ZETA dairy lipid powder (Fonterra NZ)"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "1.0 gram milk fat fraction void of ganglioside"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_DJi8nM39qh1aQHBnCR88T67Yxwk",
+    "nctId": "NCT02791854",
+    "registryId": "NCT02791854",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02791854",
+    "url": "https://clinicaltrials.gov/study/NCT02791854",
+    "briefTitle": "Improving the Quality of Care for Adults With Inflammatory Bowel Disease",
+    "officialTitle": "Improving the Quality of Care for Adults With Inflammatory Bowel Disease",
+    "briefSummary": "Innovative programs exist that suggest that care for people with chronic conditions is optimized when patients and providers have the information they need at the point of care and over time, to engage in shared planning and execution of treatment goals and care plans. This project aims to build an Inflammatory Bowel Disease Learning Health System, a shared information environment, that highlights collaboration among patients, clinicians and care team members, and researchers; for effective use of data for guiding care, value, improvement, and research.",
+    "acronym": "IBD:QORUS",
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2016-02-26",
+    "primaryCompletionDate": "2030-12-31",
+    "completionDate": "2030-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10000,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Dartmouth-Hitchcock Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Cedars-Sinai Medical Center",
+     "Crohn's and Colitis Foundation",
+     "Dartmouth College"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Dartmouth-Hitchcock Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_6Ebvex5JndveAVDgc3ictCKjqL1",
+      "name": "Dartmouth\u2013Hitchcock Medical Center",
+      "rorId": "00d1dhh09",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Cedars-Sinai Medical Center",
+      "organization": {
+       "amassId": "AMOC_FVh1c9qmGjocyNDaa8P9p9uiVqN",
+       "name": "Cedars-Sinai Medical Center",
+       "rorId": "02pammg90",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Crohn's and Colitis Foundation",
+      "organization": {
+       "amassId": "AMOC_D96y4E0gd3BJJcxJlb3FCtXNPq9",
+       "name": "Crohn's and Colitis Foundation",
+       "rorId": "05f2xbq60",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Dartmouth College",
+      "organization": {
+       "amassId": "AMOC_qKZxv6bOu6Z9Ezf4Z37Y9Zo7WB",
+       "name": "Dartmouth College",
+       "rorId": "049s0rh22",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease",
+     "Inflammatory Bowel Diseases",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "OSP#510516 D16124",
+    "secondaryIds": [
+     "Award#P01193"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of patients enrolled"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Proportion of patients admitted into the Emergency Room",
+     "Proportion of patients hospitalized",
+     "Proportion of patients in remission",
+     "Proportion of patients on steroids",
+     "Proportion of patients with anemia",
+     "Proportion of patients with malnutrition"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Registry participant",
+      "description": "This is a registry study, the same information is collected from all participants."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_JOVVSkrkNA5F6RYymRUCIoijVvA",
+    "nctId": "NCT05973500",
+    "registryId": "NCT05973500",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05973500",
+    "url": "https://clinicaltrials.gov/study/NCT05973500",
+    "briefTitle": "Effect of Mediterranean Diet in Inflammatory Bowel Disease",
+    "officialTitle": "Implementing Metabolomics Informed Diet on Inflammatory Bowel Disease Patients",
+    "briefSummary": "The effects of diet on inflammatory bowel disease is an under-studied area of research. The investigators are interested in further investigating the role that diet contributes to inflammatory bowel disease severity. The investigators will collect blood and stool samples from patients with inflammatory bowel disease (IBD) before and after diet changes. The stool samples will be analyzed using metabolomics and microbiome analysis to determine changes after the new diet has been implemented. The investigators will then compare changes in the patient's overall disease state by measuring markers of inflammation including C-reactive protein (CRP) and fecal calprotectin to determine how this diet affects the disease state.",
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-09-01",
+    "primaryCompletionDate": "2028-08-01",
+    "completionDate": "2028-08-01",
+    "lastUpdateDate": "2026-11-08",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 90,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of California, San Diego",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of California, San Diego",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_pwD9gxznlku402tJEv3rjkKNrz",
+      "name": "University of California San Diego",
+      "rorId": "0168r3w48",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIETARY_SUPPLEMENT"
+    ],
+    "interventionNames": [
+     "Mediterranean Diet"
+    ],
+    "interventionMeshTerms": [
+     "Diet, Mediterranean"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "800805",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "short Crohn's Disease Activity Index (sCDAI)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Mediterranean Diet",
+      "description": "Mediterranean Diet for 42 Days"
+     }
+    ],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

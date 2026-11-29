@@ -1,0 +1,298 @@
+{
+ "core": "biomedcore",
+ "query": "USP34 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_FRnSaqEn95p9uWF5YpNTSfzMXeP",
+    "pmid": "32363724",
+    "pmcid": null,
+    "doi": "10.1111/eos.12696",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32363724/",
+    "title": "The role of USP34 in the fixation of titanium implants in murine models",
+    "abstract": "Ubiquitin-specific protease 34 (USP34), a member of the ubiquitin-specific protease family, regulates osteogenic differentiation of bone marrow mesenchymal stem cells via bone morphogenetic protein signaling. This study aimed to investigate the role of USP34 in fixation of titanium implants in mouse models. Eight-week-old Usp34-knockout (Prx1-Cre;Usp34f/f ) mice and their Usp34 wild-type (Usp34f/f ) control littermates were used. Experimental titanium implants were inserted into the distal ends of femurs and the edentulous area of maxillae. Two and four weeks after surgery, samples of femur and maxilla were obtained, and micro-computed tomography scanning, histomorphometric analyses, and push-in tests were performed on the samples. Compared with controls, Prx1-Cre;Usp34f/f mice showed reduced bone volume for both femurs and maxillae; a decreased femoral bone-implant contact ratio (BIC) at 2 wk [mean (standard error of the mean): 62.17% (2.15%) vs. 44.06% (3.45%)] and 4 wk [72.46% (1.61%) vs. 64.53% (1.93%)]; decreases in femoral bone volume fraction (BV/TV) and push-in resistance; and lower BIC and BV/TV of the maxillae. Taken together, our data demonstrate that specific deletion of Usp34 in mesenchymal stem cells impairs fixation of titanium implants in mice.",
+    "authors": [
+     "Hanxiao Xue",
+     "Yuchen Guo",
+     "Shiwen Zhang",
+     "Tong Xu",
+     "Junru Wen",
+     "Kang Ning",
+     "Quan Yuan"
+    ],
+    "journal": "European journal of oral sciences",
+    "issn": "0909-8836",
+    "volumeIssue": "128(3)",
+    "language": "eng",
+    "publicationDate": "2020-05-04",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 6,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Dental Implants",
+     "Disease Models, Animal",
+     "Mice",
+     "Osseointegration",
+     "Osteogenesis",
+     "Titanium",
+     "Ubiquitin-Specific Proteases",
+     "X-Ray Microtomography"
+    ],
+    "keywords": [
+     "femur",
+     "maxilla",
+     "mice",
+     "osseointegration",
+     "ubiquitin"
+    ],
+    "substances": [
+     "Dental Implants",
+     "Titanium",
+     "USP34 protein, mouse",
+     "Ubiquitin-Specific Proteases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_L640FSwFWWHMoNMdMpBNt66WYwK",
+    "pmid": "28499884",
+    "pmcid": null,
+    "doi": "10.1016/j.cellsig.2017.05.009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28499884/",
+    "title": "Inhibition of ubiquitin-specific protease 34 (USP34) induces epithelial-mesenchymal transition and promotes stemness in mammary epithelial cells",
+    "abstract": "Ubiquitin-specific protease 34 (USP34) is a deubiquitinating enzyme that regulates Axin stability and plays a critical role in Wnt/\u03b2-catenin signaling. We sought to investigate the role of USP34 on epithelial-mesenchymal (EMT) induction and its effects on mammary epithelial stem cells. USP34 expression levels were relatively lower in MDA-MB-231 and 4T1 mesenchymal-like cells when compared to epithelial-like cells. Inhibition of USP34 in NMuMG cells induced EMT, as evidenced by the upregulation of EMT markers including N-cadherin, phospho-Smad3, Snail and active-\u03b2-catenin, as well as the downregulation of Axin 1 and E-cadherin. USP34 knockdown (KD) in these cells also resulted in the acquisition of invasive behavior, and promoted stemness as indicated by enhanced mammosphere-forming ability, concomitant with the upregulation of Nanog, Oct4 and Sox2 mRNA expression. Endogenous USP34 expression was observed to be at low levels in virgin mouse mammary glands in vivo. When USP34-KD cells were transplanted into the cleared mammary fat pads (CFP) of mice, these cells reconstituted the mammary gland with ductal tree development within 3months. Our findings suggest a previously unknown role for USP34 in mammary gland development.",
+    "authors": [
+     "Eunhye Oh",
+     "Ji Young Kim",
+     "Daeil Sung",
+     "Youngkwan Cho",
+     "Na\u2010Hyun Lee",
+     "Hyunsook An",
+     "Yoon Jae Kim",
+     "Tae-Min Cho",
+     "Jae Hong Seo"
+    ],
+    "journal": "Cellular signalling",
+    "issn": "0898-6568",
+    "volumeIssue": "36",
+    "language": "eng",
+    "publicationDate": "2017-05-10",
+    "lastUpdateDate": "2026-03-11",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 23,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Cell Line, Tumor",
+     "Cell Self Renewal",
+     "Down-Regulation",
+     "Epithelial Cells",
+     "Epithelial-Mesenchymal Transition",
+     "Female",
+     "Gene Knockdown Techniques",
+     "Humans",
+     "Mammary Glands, Animal",
+     "Mammary Glands, Human",
+     "Mice",
+     "Neoplasm Invasiveness",
+     "RNA, Messenger",
+     "Spheroids, Cellular",
+     "Stem Cells",
+     "Transcription Factors",
+     "Transforming Growth Factor beta",
+     "Ubiquitin-Specific Proteases"
+    ],
+    "keywords": [
+     "EMT",
+     "Mammary gland development",
+     "Stemness",
+     "USP34"
+    ],
+    "substances": [
+     "RNA, Messenger",
+     "Transcription Factors",
+     "Transforming Growth Factor beta",
+     "USP34 protein, human",
+     "USP34 protein, mouse",
+     "Ubiquitin-Specific Proteases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_C4XD3fIXTGXoZlI1CaK9yIS60Xd",
+    "pmid": "41631201",
+    "pmcid": "PMC12861080",
+    "doi": "10.1093/jbmrpl/ziag004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41631201/",
+    "title": "USP34 attenuates cartilage degradation in temporomandibular joint osteoarthritis by ANT1-mediated mitophagy",
+    "abstract": "The pain and dysfunction caused by temporomandibular joint osteoarthritis (TMJ OA) can be debilitating. However, effective disease-modifying medicine for TMJ OA remains an unfulfilled need. While progressive cartilage degradation represents the hallmark of TMJ OA, the underlying molecular mechanisms remain incompletely understood. Here, we identify ubiquitin-specific protease 34 (USP34) as a key regulator of mitochondrial quality control in TMJ chondrocytes through its stabilization of adenine nucleotide translocase 1 (ANT1). Using chondrocyte-specific Usp34 KO (Usp34icKO ) mice, we first demonstrated age-dependent TMJ OA development characterized by cartilage destruction. Subsequent unilateral bite-raising experiments revealed that USP34 deficiency exacerbated mechanical stress-induced TMJ degeneration. Our results disclosed the dual protective role of USP34 against both age-related and mechanical stress-related TMJ degeneration. Mechanistically, we define the USP34-ANT1 axis as a component upstream of the PINK1-Parkin pathway. USP34 deubiquitinates and stabilizes ANT1, thereby promoting the initiation of Parkin-dependent mitophagy. Additionally, USP34 overexpression confers protection to chondrocytes against cellular injury. These findings establish USP34 as a critical node linking ubiquitin signaling to mitochondrial homeostasis in TMJ chondrocytes and propose targeting USP34 or ANT1 as a potential disease-modifying strategy.",
+    "authors": [
+     "Shuang Jiang",
+     "Danling Chen",
+     "Rui Sheng",
+     "Quan Yuan",
+     "Jian Pan",
+     "Yuchen Guo"
+    ],
+    "journal": "JBMR plus",
+    "issn": "2473-4039",
+    "volumeIssue": "10(3)",
+    "language": "eng",
+    "publicationDate": "2026-01-12",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-09-21",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 1,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "cell signaling",
+     "chondrocytes",
+     "deubiquitinating enzymes",
+     "osteoarthritis",
+     "temporomandibular joint disorders"
+    ],
+    "substances": [],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Q5ORD75xqugw90SMxSZj9MG9rgw",
+    "pmid": "37043976",
+    "pmcid": null,
+    "doi": "10.1016/j.imbio.2023.152383",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37043976/",
+    "title": "Ubiquitin-specific protease 34 in macrophages limits CD8 T cell-mediated onset of vitiligo in mice",
+    "abstract": "As an autoimmune disorder, vitiligo is characterized by depigmented skin macules. CD8+T cells and macrophages enrichment promote the onset of vitiligo, while the role of macrophages to CD8+T is not well deciphered. To develop a mouse model of vitiligo with prominent epidermal depigmentation, Krt14-Kitl* transgenic mice containing an elevated number of melanocytes in the epidermis with membrane-bound Kit ligand (Kitl*) were adoptively transferred with premelanosome protein (PMEL) CD8+ T cells. On the other hand, Krt14-Kitl* mice were mated with ubiquitin-specific protease 34 (USP34)MKO mice to decipher the role of USP34 in vitiligo. Vitiligo scores and PMEL CD8+ T cell enrichment were detected with flow cytometry. Human peripheral blood mononuclear cells (PBMCs) or mice bone marrow-derived macrophages (BMDMs) were incubated with lipopolysaccharide (LPS), CpG, or co-incubated with KU-55933, an ataxia telangiectasia-mutated (ATM) inhibitor. Chemokine (C-C motif) ligand 2 (CCL2), Ccl5, and interleukin (Il)-12\u03b1 expression was assayed with real-time PCR, and p-IKK\u03b1/\u03b2 was assayed with Western blots. USP34 was up-regulated in the PBMCs of vitiligo patients and LPS-stimulated BMDMs. USP34 deficiency did not affect the differentiation of CD11b+F4/80+ macrophages in the bone marrow. Immunoprecipitation demonstrated the interaction between USP34 and ATM. USP34 deficiency or KU-55933 administration promoted the induction of Ccl2, Ccl5, Il12\u03b1, and p-IKK\u03b1/\u03b2 in LPS or CpG stimulated BMDMs; KU-55933 administration could not affect the expression of the above molecules in USP34 deficient BMDMs. It further revealed that USP34 deficiency promoted the development of vitiligo with increased PMEL CD8+ T cell enrichment, which was not affected by KU-55933 administration. USP34 deficiency in macrophages promotes the onset of vitiligo with increased PMEL CD8+ T cell enrichment, and USP34/ATM complex can be considered as a therapy target.",
+    "authors": [
+     "He Li",
+     "Xiaoqing Li",
+     "Yinghui Kong",
+     "Weiguo Sun"
+    ],
+    "journal": "Immunobiology",
+    "issn": "0171-2985",
+    "volumeIssue": "228(3)",
+    "language": "eng",
+    "publicationDate": "2023-04-08",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 3,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Mice",
+     "Animals",
+     "Vitiligo",
+     "CD8-Positive T-Lymphocytes",
+     "I-kappa B Kinase",
+     "Leukocytes, Mononuclear",
+     "Lipopolysaccharides",
+     "Mice, Transgenic",
+     "Ubiquitin-Specific Proteases"
+    ],
+    "keywords": [
+     "ATM",
+     "CD8(+) T",
+     "Macrophages",
+     "USP34",
+     "Vitiligo"
+    ],
+    "substances": [
+     "I-kappa B Kinase",
+     "Lipopolysaccharides",
+     "Ubiquitin-Specific Proteases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_EfcTRmjL0NsrjdxRbQCIhgKF2fQ",
+    "pmid": "30181118",
+    "pmcid": "PMC6187217",
+    "doi": "10.15252/embj.201899398",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30181118/",
+    "title": "Ubiquitin-specific protease USP34 controls osteogenic differentiation and bone formation by regulating BMP2 signaling",
+    "abstract": "The osteogenic differentiation of mesenchymal stem cells (MSCs) is governed by multiple mechanisms. Growing evidence indicates that ubiquitin-dependent protein degradation is critical for the differentiation of MSCs and bone formation; however, the function of ubiquitin-specific proteases, the largest subfamily of deubiquitylases, remains unclear. Here, we identify USP34 as a previously unknown regulator of osteogenesis. The expression of USP34 in human MSCs increases after osteogenic induction while depletion of USP34 inhibits osteogenic differentiation. Conditional knockout of Usp34 from MSCs or pre-osteoblasts leads to low bone mass in mice. Deletion of Usp34 also blunts BMP2-induced responses and impairs bone regeneration. Mechanically, we demonstrate that USP34 stabilizes both Smad1 and RUNX2 and that depletion of Smurf1 restores the osteogenic potential of Usp34-deficient MSCs in vitro Taken together, our data indicate that USP34 is required for osteogenic differentiation and bone formation.",
+    "authors": [
+     "Yu\u2010chen Guo",
+     "Mengyuan Wang",
+     "Shi\u2010wen Zhang",
+     "Yunshu Wu",
+     "Chenchen Zhou",
+     "Rixin Zheng",
+     "Bin Shao",
+     "Yuan Wang",
+     "Liang Xie",
+     "Wei\u2010qing Liu",
+     "Ningyuan Sun",
+     "Junjun Jing",
+     "Ling Ye",
+     "Qianming Chen",
+     "Quan Yuan"
+    ],
+    "journal": "The EMBO journal",
+    "issn": "0261-4189",
+    "volumeIssue": "37(20)",
+    "language": "eng",
+    "publicationDate": "2018-09-04",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 85,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Bone Morphogenetic Protein 2",
+     "Bone Regeneration",
+     "Cell Differentiation",
+     "Gene Knockdown Techniques",
+     "Humans",
+     "Mesenchymal Stem Cells",
+     "Mice",
+     "Mice, Knockout",
+     "Osteoblasts",
+     "Osteogenesis",
+     "Signal Transduction",
+     "Ubiquitin-Specific Proteases"
+    ],
+    "keywords": [
+     "bone formation",
+     "mesenchymal stem cells",
+     "osteogenic differentiation",
+     "ubiquitin\u2010specific protease 34"
+    ],
+    "substances": [
+     "BMP2 protein, human",
+     "Bmp2 protein, mouse",
+     "Bone Morphogenetic Protein 2",
+     "USP34 protein, human",
+     "USP34 protein, mouse",
+     "Ubiquitin-Specific Proteases"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

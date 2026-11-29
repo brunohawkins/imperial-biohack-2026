@@ -1,0 +1,1866 @@
+{
+ "core": "trialcore",
+ "query": "afimkibart OR RVT-3101 OR PF-06480605",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_33zkNVK13YSrx3Is8M9ttZM7dWM",
+    "nctId": "NCT04090411",
+    "registryId": "NCT04090411",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04090411",
+    "url": "https://clinicaltrials.gov/study/NCT04090411",
+    "briefTitle": "A Study to Evaluate the Efficacy and Safety of PF-06480605 in Adults With Moderate to Severe Ulcerative Colitis",
+    "officialTitle": "A Phase 2B, Multicenter, Randomized, Double-Blind, Placebo-Controlled Dose-Ranging Study to Evaluate The Efficacy, Safety, and Pharmacokinetics of PF-06480605 in Adult Participants With Moderate To Severe Ulcerative Colitis",
+    "briefSummary": "This phase 2b study is designed to have all subjects go into a 12 week induction period to compare different doses of study drug against placebo. After induction is complete all subjects will receive active therapy for 40 weeks, followed by a 12 week follow up period.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-19",
+    "primaryCompletionDate": "2022-10-25",
+    "completionDate": "2022-10-25",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 246,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Pfizer"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Pfizer",
+      "organization": {
+       "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+       "name": "Pfizer (United States)",
+       "rorId": "01xdqrp08",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Moderate to Severe Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "OTHER",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Induction- Placebo SC Q4W",
+     "Chronic- PF-06480605 150 mg SC Q4W",
+     "Chronic- PF-06480605 450 mg SC Q4W",
+     "Chronic- PF-06480605 50 mg SC Q4W",
+     "Induction- PF-06480605 150 mg SC Q4W",
+     "Induction- PF-06480605 450 mg SC Q4W",
+     "Induction- PF-06480605 50 mg SC Q4W"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU",
+     "HU",
+     "FR",
+     "IN",
+     "TH",
+     "DE",
+     "PL",
+     "ZA",
+     "US",
+     "RO",
+     "JP",
+     "IT",
+     "GB",
+     "ES",
+     "MX",
+     "TR",
+     "UA",
+     "RS",
+     "BE",
+     "CO",
+     "RU",
+     "SK",
+     "BG"
+    ],
+    "keywords": [],
+    "orgStudyId": "XA45397",
+    "secondaryIds": [
+     "2019-002698-74",
+     "B7541007",
+     "TL1A",
+     "Tuscany 2"
+    ],
+    "primaryOutcomeMeasures": [
+     "Chronic Period: Number of Participants With AEs or SAEs Leading to Discontinuation",
+     "Chronic Period: Number of Participants With SAEs",
+     "Chronic Period: Number of Participants With TEAEs",
+     "Induction Period: Number of Participants With AEs or SAEs Leading to Discontinuation",
+     "Induction Period: Number of Participants With Serious Adverse Events (SAEs)",
+     "Induction Period: Number of Participants With Treatment-Emergent Adverse Events (TEAEs)",
+     "Induction Period: Percentage of Participants Who Achieved Clinical Remission at Week 14"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Fecal Calprotectin Through the End of Study",
+     "Change From Baseline in Serum sTL1A Through the End of Study",
+     "Change From Baseline in hsCRP Through the End of Study",
+     "Chronic Period: Change From Week 14 in Serum sTL1A",
+     "Chronic Period: Change From Week 14 in hsCRP",
+     "Chronic Period: Change From Week 16 in Fecal Calprotectin",
+     "Chronic Period: Number of Participants With ADA and NAbs to PF-06480605",
+     "Chronic Period: Percentage of Participants Who Achieved Clinical Remission",
+     "Chronic Period: Percentage of Participants Who Achieved Sustained Clinical Remission",
+     "Chronic Period: Percentage of Participants Who Achieved Sustained Endoscopic Improvement",
+     "Chronic Period: Percentage of Participants Who Achieved Sustained Endoscopic Remission",
+     "Chronic Period: Percentage of Participants Who Achieved Sustained Remission as Per FDA Definition 1 (Modified Remission 1)",
+     "Chronic Period: Percentage of Participants Who Achieved Sustained Remission as Per FDA Definition 2 (Modified Remission 2)",
+     "Induction Period: Change From Baseline in Fecal Calprotectin",
+     "Induction Period: Change From Baseline in High Sensitivity C-reactive Protein (hsCRP)",
+     "Induction Period: Change From Baseline in Serum Soluble TL1A (sTL1A)",
+     "Induction Period: Number of Participants With Anti-drug Antibodies (ADAs) and Neutralizing Antibodies (NAb) to PF-06480605",
+     "Induction and Chronic: Percentage of Participants Who Achieved Endoscopic Improvement",
+     "Induction and Chronic: Percentage of Participants Who Achieved Endoscopic Remission",
+     "Induction and Chronic: Percentage of Participants Who Achieved Remission as Per FDA Definition 2 (Modified Remission 2)",
+     "Induction and Chronic: Percentage of Participants Who Achieved Remission as Per Food and Drug Administration (FDA) Definition 1 (Modified Remission 1)",
+     "Induction and Chronic: Trough Concentration (Ctrough) of PF-06480605"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2025-12-16",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 1",
+      "description": "Induction - Placebo SC Q4W, (sub-cutaneous every 4 weeks) Chronic- PF-06480605 50 mg SC Q4W"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 2",
+      "description": "Induction - Placebo SC Q4W, Chronic- PF-06480605 150 mg SC Q4W"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 3",
+      "description": "Induction - Placebo SC Q4W, Chronic- PF-06480605 450 mg SC Q4W"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 6",
+      "description": "Induction- PF-06480605 150 mg SC Q4W, Chronic- PF-06480605 150 mg SC Q4W"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 5",
+      "description": "Induction- PF-06480605 150 mg SC Q4W, Chronic- PF-06480605 50 mg SC Q4W"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 8",
+      "description": "Induction- PF-06480605 450 mg SC Q4W, Chronic- PF-06480605 150 mg SC Q4W"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 9",
+      "description": "Induction- PF-06480605 450 mg SC Q4W, Chronic- PF-06480605 450 mg SC Q4W"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 7",
+      "description": "Induction- PF-06480605 450 mg SC Q4W, Chronic- PF-06480605 50 mg SC Q4W"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Cohort 4",
+      "description": "Induction- PF-06480605 50 mg SC Q4W, Chronic- PF-06480605 50 mg SC Q4W"
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JR8rZbb4B3faMSwkvlcWGB94gM8",
+    "nctId": "NCT02840721",
+    "registryId": "NCT02840721",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02840721",
+    "url": "https://clinicaltrials.gov/study/NCT02840721",
+    "briefTitle": "Safety, Efficacy, and Tolerability Study of PF-06480605 in Subjects With Moderate to Severe Ulcerative Colitis.",
+    "officialTitle": "A PHASE 2A, MULTICENTER, SINGLE ARM, OPEN- LABEL, TWO-STAGE, STUDY TO EVALUATE THE EFFICACY, SAFETY, TOLERABILITY AND PHARMACOKINETICS OF PF-06480605 IN SUBJECTS WITH MODERATE TO SEVERE ULCERATIVE COLITIS",
+    "briefSummary": "The purpose of this study is to evaluate the safety, tolerability, and efficacy of PF-06480605 in subjects with moderate to severe ulcerative colitis.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-10-26",
+    "primaryCompletionDate": "2018-05-31",
+    "completionDate": "2018-08-30",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Telavant, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Pfizer"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Telavant, Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Pfizer",
+      "organization": {
+       "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+       "name": "Pfizer (United States)",
+       "rorId": "01xdqrp08",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Colitis, Ulcerative"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "PF-06480605"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL",
+     "US",
+     "PL",
+     "IT",
+     "BE",
+     "KR"
+    ],
+    "keywords": [],
+    "orgStudyId": "B7541002",
+    "secondaryIds": [
+     "2016-001158-16",
+     "TUSCANY"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants With Electrocardiogram (ECG) Data Meeting Pre-specified Criteria",
+     "Number of Participants With Laboratory Abnormalities",
+     "Number of Participants With Treatment-Emergent Adverse Events, Serious Adverse Events, and Who Withdrew Due to Adverse Events",
+     "Number of Participants With Vital Signs Data Meeting Pre-specified Criteria",
+     "Percentage of Participants Achieving Endoscopic Improvement at Week 14, Based on Uniformly Minimum-Variance Unbiased Estimator (UMVUE) - Per Protocol Analysis Set"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Area Under the Concentration-time Profile From Time Zero to Time Tau (AUCtau) of PF-06480605",
+     "Average Serum Concentration (Cav) of PF-06480605",
+     "Change From Baseline in Fecal Calprotectin",
+     "Change From Baseline in High Sensitivity C-reactive Protein (HsCRP)",
+     "Change From Baseline in Serum Total Soluable Tumor Necrosis Factor-like Ligand 1A (sTL1A)",
+     "Lowest Serum Concentration (Cmin) of PF-06480605",
+     "Maximum Serum Concentration (Cmax) of PF-06480605",
+     "Percentage of Participants Achieving Endoscopic Remission at Week 14 - Full Analysis Set",
+     "Percentage of Participants Achieving Remission at Week 14 - Full Analysis Set",
+     "Percentage of Participants Achieving Remission at Week 14 - Per Protocol Analysis Set",
+     "Percentage of Participants Who Developed Anti-drug Antibodies (ADAs) and Neutralizing Antibodies (NAbs)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2019-06-19",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "PF-06480605",
+      "description": "PF-06480605 500 mg IV Q2W X 7 doses"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_1jEBjLHMiw25ezIXRg2AcXjSYEQ",
+    "nctId": "NCT01989143",
+    "registryId": "NCT01989143",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01989143",
+    "url": "https://clinicaltrials.gov/study/NCT01989143",
+    "briefTitle": "Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of Single Intravenous and Multiple Subcutaneous and Intravenous Doses of PF-06480605 in Healthy Subjects.",
+    "officialTitle": "A Phase 1, Randomzied, Double-blind, Third-party Open Placebo-controlled, Dose Escalating Study To Evaluate The Safety, Tolerability, Pharmacokinetics And Pharmacodynamics Of Single Intravenous And Multiple Subcutaneous And Intravenous Doses Of Pf-06480605 In Healthy Subjects",
+    "briefSummary": "This single and multiple ascending dose study is a first in human assessment of PF-06480605. The goal is to study the safety, tolerability, pharmacokinetics and pharmacodynamics.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-12-31",
+    "primaryCompletionDate": "2015-03-31",
+    "completionDate": "2015-03-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 92,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Telavant, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Pfizer"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Telavant, Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Pfizer",
+      "organization": {
+       "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+       "name": "Pfizer (United States)",
+       "rorId": "01xdqrp08",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Healthy"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "PF-06480605",
+     "Placebo",
+     "PF-06480605",
+     "Placebo",
+     "PF-06480605",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Dose escalating",
+     "Double-blind",
+     "PF-06480605",
+     "Phase 1",
+     "PK/PD",
+     "Placebo-controlled",
+     "Randomized",
+     "Safety",
+     "Single and Multiple doses",
+     "Tolerability"
+    ],
+    "orgStudyId": "B7541001",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Abnormal and clinically relevant changes in vital signs, blood pressure (BP) and electrocardiogram (ECG) parameters.",
+     "Incidence and magnitude of abnormal laboratory findings.",
+     "Incidence of dose limiting or intolerability treatment related adverse events (AEs).",
+     "Incidence, severity and causal relationship of treatment emergent AEs (TEAEs) and withdrawals due to treatment emergent adverse events."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Apparent Volume of Distribution (Vz/F)",
+     "Immunogenicity for both Single Ascending Dose and Multiple Ascending Dose: Development of anti-drug antibodies (ADA)",
+     "Multiple Ascending Dose Additional Parameter: estimate of bioavailability (F) for subcutaneous administration at the corresponding intravenous dose",
+     "Multiple Ascending Dose First Dose: Apparent Oral Clearance (CL/F)",
+     "Multiple Ascending Dose First Dose: Area under the plasma concentration-time profile from time zero to time \u03c4, the dosing interval where \u03c4=2 weeks (AUC\u03c4)",
+     "Multiple Ascending Dose First Dose: Dose normalized Area under the plasma concentration-time profile from time zero to time \u03c4, the dosing interval where \u03c4=2 weeks (AUC\u03c4 [dn])",
+     "Multiple Ascending Dose First Dose: Dose normalized maximum plasma concentration (Cmax[dn])",
+     "Multiple Ascending Dose First Dose: Maximum Observed Plasma Concentration (Cmax)",
+     "Multiple Ascending Dose First Dose: Mean residence time (MRT)",
+     "Multiple Ascending Dose First Dose: Systemic Clearance (CL)",
+     "Multiple Ascending Dose First Dose: Time to Reach Maximum Observed Plasma Concentration (Tmax)",
+     "Multiple Ascending Dose First Dose: Volume of Distribution at Steady State (Vss)",
+     "Multiple Ascending Dose Multiple Dose: Apparent Oral Clearance (CL/F)",
+     "Multiple Ascending Dose Multiple Dose: Apparent Volume of Distribution (Vz/F)",
+     "Multiple Ascending Dose Multiple Dose: Area under the plasma concentration-time profile from time zero to time \u03c4, the dosing interval where \u03c4=2 weeks (AUC\u03c4)",
+     "Multiple Ascending Dose Multiple Dose: Average concentration at steady state (Cav)",
+     "Multiple Ascending Dose Multiple Dose: Dose normalized Area under the plasma concentration-time profile from time zero to time \u03c4, the dosing interval where \u03c4=2 weeks (AUC\u03c4 [dn])",
+     "Multiple Ascending Dose Multiple Dose: Dose normalized maximum plasma concentration (Cmax[dn])",
+     "Multiple Ascending Dose Multiple Dose: Maximum Observed Plasma Concentration (Cmax)",
+     "Multiple Ascending Dose Multiple Dose: Minimum Observed Plasma Trough Concentration (Cmin)",
+     "Multiple Ascending Dose Multiple Dose: Observed accumulation ratio (Rac)",
+     "Multiple Ascending Dose Multiple Dose: Peak to trough fluctuation (PTF)",
+     "Multiple Ascending Dose Multiple Dose: Plasma Decay Half-Life (t1/2)",
+     "Multiple Ascending Dose Multiple Dose: Systemic Clearance (CL)",
+     "Multiple Ascending Dose Multiple Dose: Time to Reach Maximum Observed Plasma Concentration (Tmax)",
+     "Multiple Ascending Dose Multiple Dose: Volume of Distribution at Steady State (Vss)",
+     "Plasma Decay Half-Life (t1/2)",
+     "Single Ascending Dose: Area under the plasma concentration-time profile from time zero extrapolated to infinite time (AUCinf)",
+     "Single Ascending Dose: Area under the plasma concentration-time profile from time zero to 14 days (AUC14 days)",
+     "Single Ascending Dose: Area under the plasma concentration-time profile from time zero to the time of last quantifiable concentration (AUClast)",
+     "Single Ascending Dose: Dose normalized area under the plasma concentration-time profile from time zero extrapolated to infinite time (AUCinf[dn])",
+     "Single Ascending Dose: Dose normalized area under the plasma concentration-time profile from time zero to the time of last quantifiable concentration (AUClast[dn])",
+     "Single Ascending Dose: Dose normalized maximum plasma concentration (Cmax[dn])",
+     "Single Ascending Dose: Maximum Observed Plasma Concentration (Cmax)",
+     "Single Ascending Dose: Mean residence time(MRT)",
+     "Single Ascending Dose: Plasma Decay Half-Life (t1/2)",
+     "Single Ascending Dose: Systemic Clearance (CL)",
+     "Single Ascending Dose: Time to Reach Maximum Observed Plasma Concentration (Tmax)",
+     "Single Ascending Dose: Volume of Distribution at Steady State (Vss)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "BASIC_SCIENCE",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MAD Cohort 12 Experimental Arm",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MAD Cohorts 9-11 Experimental Arm",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "SAD Cohorts 1-8 Experimental Arm",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "MAD Cohort 12 Placebo Arm",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "MAD Cohorts 9-11 Placebo Arm",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "SAD Cohorts 1-8 Placebo Arm",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Bzd1mIfVRmUpgeYIzxWsYZ0nRhZ",
+    "nctId": "NCT04269538",
+    "registryId": "NCT04269538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04269538",
+    "url": "https://clinicaltrials.gov/study/NCT04269538",
+    "briefTitle": "Evaluation of Safety, Tolerability and Pharmacokinetics of Single Dose of PF-06480605 in Japanese Healthy Participants",
+    "officialTitle": "A PHASE 1, RANDOMIZED, DOUBLE-BLIND, THIRD-PARTY OPEN, PLACEBO-CONTROLLED, DOSE ESCALATING STUDY TO EVALUATE THE SAFETY, TOLERABILITY, PHARMACOKINETICS AND PHARMACODYNAMICS FOLLOWING SINGLE SUBCUTANEOUS DOSE OF PF-06480605 IN JAPANESE HEALTHY PARTICIPANTS",
+    "briefSummary": "This is a Phase 1, randomized, double-blind, third-party open (ie, participant-blind, investigator-blind and sponsor-open), placebo-controlled, dose escalating clinical study to evaluate the safety, tolerability, immunogenicity, PK and PD of PF-06480605 in Japanese healthy adult participants.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-02-19",
+    "primaryCompletionDate": "2020-11-11",
+    "completionDate": "2020-11-11",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 16,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Telavant, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Pfizer"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Telavant, Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Pfizer",
+      "organization": {
+       "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+       "name": "Pfizer (United States)",
+       "rorId": "01xdqrp08",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Healthy"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "PF-06480605",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": "B7541006",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Incidence and magnitude of abnormal laboratory findings.",
+     "Incidence of abnormal and clinically relevant changes in electrocardiogram",
+     "Incidence of abnormal and clinically relevant changes in pulse rate",
+     "Incidence of abnormal and clinically relevant changes in supine blood pressure",
+     "Incidence of abnormal and clinically relevant changes in temperature",
+     "Incidence of treatment related adverse events (AEs).",
+     "Incidence, severity and causal relationship of treatment emergent AEs (TEAEs) and withdrawals due to treatment emergent adverse events."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Apparent total body clearance (CL/F)",
+     "Apparent volume of distribution (Vz/F)",
+     "Area under the serum concentration-time profile from time zero to 14 days (AUC14 days)",
+     "Immunogenicity of PF-06480605",
+     "Maximum observed serum concentration (Cmax)",
+     "Terminal elimination half-life (t1/2)",
+     "Time to reach maximum observed serum concentration (Tmax)"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "SAD Cohorts 1-2 Experimental Arm",
+      "description": "Experimental Arm Active drug 150 mg and 450 mg SC dosing"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "SAD Cohorts 1-2 Placebo Arm",
+      "description": "Placebo Arm"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_533hjrSjLMUvA9cftF3W4KNUeA",
+    "nctId": "NCT07620392",
+    "registryId": "NCT07620392",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07620392",
+    "url": "https://clinicaltrials.gov/study/NCT07620392",
+    "briefTitle": "An Extension Study to Assess Long-Term Safety and Efficacy of Afimkibart in Participants With Rheumatoid Arthritis",
+    "officialTitle": "An Extension Study to Evaluate the Long-term Safety and Efficacy of Afimkibart (RO7790121) in Patients With Rheumatoid Arthritis Who Participated in Previous Afimkibart Clinical Trials",
+    "briefSummary": "The study will evaluate the long-term safety and efficacy of Afimkibart (also known as RO7790121) in participants with moderate to severe Rheumatoid Arthritis (RA) who have an inadequate response or intolerance to tumor necrosis factor (TNF) and/or Janus kinase (JAK) inhibitors, and who were previously treated with Afimkibart.",
+    "acronym": "dRAvite-LTE",
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-06-03",
+    "primaryCompletionDate": "2033-07-08",
+    "completionDate": "2033-07-08",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Afimkibart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "PL",
+     "BR",
+     "US",
+     "ES"
+    ],
+    "keywords": [],
+    "orgStudyId": "WA46440",
+    "secondaryIds": [
+     "2025-523579-47-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Adverse Events (AEs)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Disease Activity Score-28 for Rheumatoid Arthritis With C-Reactive Protein (DAS28-CRP)",
+     "Change from baseline in Individual Components of ACR",
+     "Percentage of Participants Achieving Clinical Remission (CR) Based on CDAI Score",
+     "Percentage of Participants Achieving Clinical Remission (CR) Based on DAS28-CRP Score",
+     "Percentage of Participants Achieving Clinical Remission (CR) Based on DAS28-ESR Score",
+     "Percentage of Participants Achieving Clinical Remission (CR) Based on SDAI Score",
+     "Percentage of Participants Achieving LDA Based Clinical Disease Activity Index (CDAI) Score",
+     "Percentage of Participants Achieving Low Disease Activity (LDA) Based on DAS28-CRP Score",
+     "Percentage of Participants Achieving an American College of Rheumatology 20 Percent (%), 50% or 70% Improvement (ACR20/ACR50/ACR70)",
+     "Percentage of Participants LDA Achieving Based on Disease Activity Score-28 for Rheumatoid Arthritis With Erythrocyte Sedimentation (DAS28-ESR) Score",
+     "Percentage of Participants with Anti-Drug Antibodies (ADAs) to Afimkibart at Baseline and with ADAs to Afimkibart During the Study",
+     "Percentage of Participants with Neutralizing Antibody (NAb) to Afimkibart",
+     "Serum Concentration of Afimkibart"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Group II",
+      "description": "Participants will receive Afimkibart as SC injection."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Group I",
+      "description": "Participants will recieve Afimkibart as subcutaneous (SC) injection."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_UtoypG7yVTfw10nF9sOq0lwD12L",
+    "nctId": "NCT07223697",
+    "registryId": "NCT07223697",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07223697",
+    "url": "https://clinicaltrials.gov/study/NCT07223697",
+    "briefTitle": "A Long Term Extension Study to Evaluate the Safety and Efficacy of Afimkibart (RO7790121) in Participants With Atopic Dermatitis",
+    "officialTitle": "An Extension Study To Evaluate the Long-Term Safety and Efficacy of Afimkibart (RO7790121) in Patients With Atopic Dermatitis Who Participated in Previous Afimkibart Clinical Trials",
+    "briefSummary": "This study will assess long-term safety and efficacy of Afimkibart (also known as RO7790121) in participants with Atopic Dermatitis (AD) who participated in previous afimkibart clinical trials.",
+    "acronym": "Velarite-LTE",
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-01-08",
+    "primaryCompletionDate": "2033-03-01",
+    "completionDate": "2033-03-01",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Atopic Dermatitis"
+    ],
+    "conditionMeshTerms": [
+     "Dermatitis, Atopic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Afimkibart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "IT",
+     "DE",
+     "BR",
+     "ES",
+     "PL",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "CS45943",
+    "secondaryIds": [
+     "2025-520771-59-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants with Adverse Events"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline (in Parent Study) in Eczema Area and Severity Index (EASI) Score at Each Visit",
+     "Change from Baseline (in the parent study) in Dermatology Life Quality Index (DLQI) at Each Visit",
+     "Change from Baseline (in the parent study) in Participant-Oriented Eczema Measure (POEM) at Each Visit",
+     "Percent Change From Baseline (in Parent Study) in EASI Score at Each Visit",
+     "Percentage of Participants With EASI-50 at Each Visit",
+     "Percentage of Participants who Achieve Validated Investigator Global Assessment Scale for Atopic Dermatitis (vIGA-AD) of Clear (0) or Almost clear (1) at Each Visit",
+     "Percentage of Participants with Anti-Drug Antibodies (ADAs) to Afimkibart",
+     "Percentage of Participants with EASI-75 at Each Visit",
+     "Percentage of Participants with EASI-90 at Each Visit",
+     "Percentage of Participants with Neutralizing Antibody (NAb) to Afimkibart",
+     "Serum Concentration of Afimkibart at Specified Timepoints"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Group II",
+      "description": "Participants will receive Afimkibart as SC injection."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Group I",
+      "description": "Participants will receive Afimkibart as subcutaneous (SC) injection."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_L9t76Evrcehkv5mFSIivk8W4gx6",
+    "nctId": "NCT07846683",
+    "registryId": "NCT07846683",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07846683",
+    "url": "https://clinicaltrials.gov/study/NCT07846683",
+    "briefTitle": "A Study to Assess the Efficacy and Safety of Subcutaneous Induction Therapy With Afimkibart in Participants With Moderately to Severely Active Ulcerative Colitis",
+    "officialTitle": "A Phase III, Multicenter, Double-Blind Placebo-Controlled Study to Assess the Efficacy and Safety of Subcutaneous Induction Therapy With Afimkibart in Patients With Moderately to Severely Active Ulcerative Colitis",
+    "briefSummary": "The purpose of this study is to assess the efficacy and safety of subcutaneous induction with afimkibart in participants with moderately to severely active ulcerative colitis (UC).",
+    "acronym": "AMETRINE-SC",
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-11-15",
+    "primaryCompletionDate": "2028-05-31",
+    "completionDate": "2030-12-31",
+    "lastUpdateDate": "2026-10-28",
+    "createDate": "2026-10-01",
+    "hasResults": false,
+    "enrollment": 350,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Chugai Pharmaceutical",
+     "Pfizer"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Chugai Pharmaceutical",
+      "organization": {
+       "amassId": "AMOC_CvxXjAL2q8MCsmtywKNNTrWZfkY",
+       "name": "Chugai Pharmaceutical Co., Ltd. (Japan)",
+       "rorId": "01v743b94",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Pfizer",
+      "organization": {
+       "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+       "name": "Pfizer (United States)",
+       "rorId": "01xdqrp08",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Moderately to Severely Active Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Afimkibart",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "CA46523",
+    "secondaryIds": [
+     "2026-526684-37-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Clinical Remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Abdominal Pain",
+     "Change From Baseline in Bowel Urgency",
+     "Change From Baseline in Fatigue",
+     "Change From Baseline in Health-Related Quality of Life",
+     "Change From Baseline in Overall Severity in UC Symptoms",
+     "Change From Baseline in Overall UC Symptoms",
+     "Change From Baseline in Rectal Bleeding Subscore (RBS)",
+     "Change From Baseline in Stool Frequency Subscore (SFS)",
+     "Incidence and Severity of Adverse Events (AEs)",
+     "Percentage of Participants With Clinical Remission",
+     "Percentage of Participants With Clinical Response",
+     "Percentage of Participants With Endoscopic Improvement",
+     "Percentage of Participants With Endoscopic Remission",
+     "Percentage of Participants With Histologic Improvement",
+     "Percentage of Participants With Histologic-Endoscopic Mucosal Improvement",
+     "Percentage of Participants With Maintenance of Remission",
+     "Percentage of Participants With Symptomatic Response"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart",
+      "description": "Participants will receive afimkibart administered as subcutaneous (SC) injection."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants will receive placebo adminsitered as SC injection."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_TtVCIyVOxQY6Z5TZB8ofeW8fCaB",
+    "nctId": "NCT07158242",
+    "registryId": "NCT07158242",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07158242",
+    "url": "https://clinicaltrials.gov/study/NCT07158242",
+    "briefTitle": "A Study to Evaluate the Pharmacokinetics, Safety and Efficacy of Afimkibart (RO7790121) in Children With Moderately to Severely Active Ulcerative Colitis",
+    "officialTitle": "A Phase III Randomized Double-Blind Multi-Center Treat-Through Study to Evaluate the Pharmacokinetics, Safety and Efficacy of Induction and Maintenance Therapy With Afimkibart (RO7790121) in Children Aged 2 - 17 Years With Moderately to Severely Active Ulcerative Colitis",
+    "briefSummary": "This Phase III, randomized, double-blind, multicenter, induction and maintenance study will evaluate the safety and efficacy of Afimkibart (RO7790121) in pediatric participants with moderate to severe active ulcerative colitis (UC).",
+    "acronym": "AMETRINE-PEDS",
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-04-15",
+    "primaryCompletionDate": "2030-03-31",
+    "completionDate": "2031-03-31",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderately to Severely Active Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Afimkibart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "TH",
+     "GB",
+     "ZA",
+     "CN",
+     "BR",
+     "AU",
+     "TW",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "CA45905",
+    "secondaryIds": [
+     "2025-522518-22-01"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Clinical Remission at Week 52"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in PUCAI Response at Week 52",
+     "Change From Baseline in Pediatric Ulcerative Colitis Activity Index (PUCAI) Response",
+     "Change From Baseline in TUMMY-UC Scores",
+     "Change From Baseline in Tummy Ulcerative Colitis (TUMMY-UC) Scores",
+     "Partial Modified Mayo Score (pmMS)",
+     "Percentage of Participants With Adverse Events (AEs)",
+     "Percentage of Participants With Clinical Remission Without the use of Corticosteroids",
+     "Percentage of Participants With Endoscopic Improvement",
+     "Percentage of Participants With Endoscopic Remission",
+     "Percentage of Participants With Histologic Improvement",
+     "Percentage of Participants With Histologic-endoscopic Mucosal Improvement",
+     "Percentage of Participants With Histologic-endoscopic Mucosal Remission",
+     "Percentage of Participants With PUCAI Remission at Week 52",
+     "Percentage of Participants With PUCAI Remission",
+     "Percentage of Participants With Symptomatic Remission",
+     "Percentage of Participants With Symptomatic Response",
+     "Serum Concentration of Afimkibart"
+    ],
+    "minAgeYears": 2,
+    "maxAgeYears": 17,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Dose B",
+      "description": "Participants will receive Afimkibart IV followed by Afimkibart SC."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Dose A",
+      "description": "Participants will receive Afimkibart intravenously (IV) followed by Afimkibart subcutaneous (SC) injection."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_QQQkWk4Ogsu26nEh7k9ybuUi5KP",
+    "nctId": "NCT07298421",
+    "registryId": "NCT07298421",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07298421",
+    "url": "https://clinicaltrials.gov/study/NCT07298421",
+    "briefTitle": "A Study to Assess the Pharmacokinetics, Effectiveness and Safety of Afimkibart for Induction and Maintenance Therapy in Children With Moderately to Severely Active Crohn's Disease",
+    "officialTitle": "A Phase III Randomized Double-Blind Multi-Center Treat-Through Study to Evaluate the Pharmacokinetics, Safety and Efficacy of Induction and Maintenance Therapy With Afimkibart (RO7790121) in Children Aged 2-17 Years With Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "This phase III, double-blind, multi-center treat-through study will evaluate the efficacy and safety of Afimkibart (also known as RO7790121) in children with moderately to severely active Crohn's Disease (CD).",
+    "acronym": "SIBERITE-PEDS",
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-08-18",
+    "primaryCompletionDate": "2030-05-31",
+    "completionDate": "2031-05-30",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderately to Severely Active Crohns Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Afimkibart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "TH",
+     "GB",
+     "ZA",
+     "US",
+     "BR",
+     "MX",
+     "AU",
+     "TW"
+    ],
+    "keywords": [],
+    "orgStudyId": "CP45906",
+    "secondaryIds": [
+     "2025-523318-96-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants With Clinical Remission per Pediatric Crohn's Disease Activity Index (PCDAI)",
+     "Percentage of Participants With Endoscopic Response"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Fecal Calprotectin",
+     "Change From Baseline in Mucosal Inflammation Noninvasive Index (MINI) Score",
+     "Incidence and Severity of Adverse Events (AEs)",
+     "Percentage of Participants With CDAI Remission",
+     "Percentage of Participants With Clinical Remission",
+     "Percentage of Participants With Clinical Response",
+     "Percentage of Participants With Corticosteroid-Free Clinical Remission",
+     "Percentage of Participants With Endoscopic Remission",
+     "Percentage of Participants With Histologic Improvement",
+     "Percentage of Participants With Ulcer-Free Endoscopy",
+     "Percentage of Participants with Maintenance of Remission",
+     "Serum Concentration of Afimkibart"
+    ],
+    "minAgeYears": 2,
+    "maxAgeYears": 17,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Dose B",
+      "description": "Participants will receive Afimkibart IV followed by Afimkibart SC."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Dose A",
+      "description": "Participants will receive Afimkibart intravenously (IV) followed by Afimkibart subcutaneous (SC) injection."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_2jHsdRmWJgTW7pG7pF47NMMnEvE",
+    "nctId": "NCT07665723",
+    "registryId": "NCT07665723",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07665723",
+    "url": "https://clinicaltrials.gov/study/NCT07665723",
+    "briefTitle": "An Early-Stage Study in Multiple Clinics of How Afimkibart May Affect the Body's Processing of Medicines That Rely on Cytochrome P450 Enzymes in Participants With Ulcerative Colitis",
+    "officialTitle": "A Phase I, Multicenter, Open-Label, Single-Agent Study to Assess the Pharmacokinetics of Cytochrome P450 Substrates After Treatment With Afimkibart in Participants With Moderately to Severely Active Ulcerative Colitis",
+    "briefSummary": "The purpose of this study is to evaluate the disease-drug-drug interaction (DDDI) potential of afimkibart (also known as RO7790121). This will be assessed by the characterization of the pharmacokinetics (PK) of cytochrome P450 (CYP) enzyme substrates alone and after administration of afimkibart in participants with moderately to severely active ulcerative colitis (UC).",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-06-29",
+    "primaryCompletionDate": "2027-07-31",
+    "completionDate": "2030-12-31",
+    "lastUpdateDate": "2026-11-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 25,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Active Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Afimkibart",
+     "Caffeine",
+     "Dextromethorphan",
+     "Midazolam",
+     "Omeprazole",
+     "Vitamin K",
+     "Warfarin"
+    ],
+    "interventionMeshTerms": [
+     "Caffeine",
+     "Dextromethorphan",
+     "Midazolam",
+     "Omeprazole",
+     "Vitamin K",
+     "Warfarin"
+    ],
+    "facilityCountries": [
+     "DE",
+     "PL",
+     "US",
+     "BE",
+     "GB"
+    ],
+    "keywords": [],
+    "orgStudyId": "GA46438",
+    "secondaryIds": [
+     "2025-524060-38-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Area Under the Plasma Concentration-time Curve Extrapolated to Infinity (AUCinf) of CYP Probe Substrates (Midazolam, 1-OH-Midazolam, Omeprazole, 5-OH-Omeprazole, Dextromethorphan, Dextrorphan, R-Warfarin, S-Warfarin, Caffeine, and Paraxanthine)",
+     "Area Under the Plasma Concentration-time Curve Up to Time t (AUC0-t [AUC last]) of CYP Probe Substrates (Midazolam, 1-OH-Midazolam, Omeprazole, 5-OH-Omeprazole, Dextromethorphan, Dextrorphan, R-Warfarin, S-Warfarin, Caffeine, and Paraxanthine)",
+     "Elimination Half-life (T1/2) of CYP Probe Substrates (Midazolam, 1-OH-Midazolam, Omeprazole, 5-OH-Omeprazole, Dextromethorphan, Dextrorphan, R-Warfarin, S-Warfarin, Caffeine, and Paraxanthine)",
+     "Maximum Plasma Concentration (Cmax) of CYP Probe Substrates (Midazolam, 1-OH-Midazolam, Omeprazole, 5-OH-Omeprazole, Dextromethorphan, Dextrorphan, R-Warfarin, S-Warfarin, Caffeine, and Paraxanthine)",
+     "Metabolite-to-parent Area Under the Concentration-time Curve from Time 0 to Infinity (AUC0-inf) Ratio for CYP Probe Substrates (Midazolam and 1-OH-Midazolam, Omeprazole and 5-OH-Omeprazole, Dextromethorphan and Dextrorphan, and Caffeine and Paraxanthine)",
+     "Metabolite-to-parent Area Under the Curve From Time 0 (AUC0-t) Ratio for CYP Probe Substrates (Midazolam and 1-OH-Midazolam, Omeprazole and 5-OH-Omeprazole, Dextromethorphan and Dextrorphan, and Caffeine and Paraxanthine)",
+     "Metabolite-to-parent Concentration of CYP Probe Substrates (Midazolam and 1-OH-Midazolam, Omeprazole and 5-OH-Omeprazole, Dextromethorphan and Dextrorphan, and Caffeine and Paraxanthine)",
+     "Time to Maximum Concentration (Tmax) of CYP Probe Substrates (Midazolam, 1-OH-Midazolam, Omeprazole, 5-OH-Omeprazole, Dextromethorphan, Dextrorphan, R-Warfarin, S-Warfarin, Caffeine, and Paraxanthine)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants with Adverse Events (AEs)",
+     "Predose and Peak Serum Concentration of Afimkibart"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 60,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Treatment and CYP Cocktail Group",
+      "description": "Participants will receive doses of a CYP cocktail and doses of afimkibart in the DDDI phase, followed by an optional long-term extension phase."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_SiQNTzdupcPTS1TL3ez14jgCQyz",
+    "nctId": "NCT05107492",
+    "registryId": "NCT05107492",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05107492",
+    "url": "https://clinicaltrials.gov/study/NCT05107492",
+    "briefTitle": "Evaluation of the Pharmacokinetics, Safety and Tolerability of Single Dose of PF-06480605 in Chinese Healthy Participants",
+    "officialTitle": "A PHASE 1, RANDOMIZED, DOUBLE-BLIND, THIRD-PARTY OPEN, PLACEBO-CONTROLLED STUDY TO EVALUATE THE PHARMACOKINETICS, SAFETY AND TOLERABILITY FOLLOWING SINGLE SUBCUTANEOUS DOSE OF PF-06480605 IN CHINESE HEALTHY PARTICIPANTS",
+    "briefSummary": "This is a Phase 1, single-center, randomized, double-blind, third-party open (ie, participant blind, investigator blind and sponsor open), placebo controlled study to investigate PK, safety, tolerability, immunogenicity, and PD of PF 06480605 following a single subcutaneous dose of PF-06480605 450 mg and 150 mg (if needed) in Chinese healthy adult participants.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2021-11-19",
+    "primaryCompletionDate": "2022-04-09",
+    "completionDate": "2022-04-09",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Pfizer",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Pfizer",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+      "name": "Pfizer (United States)",
+      "rorId": "01xdqrp08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "150mg",
+     "450mg",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [
+     "IBD",
+     "PK"
+    ],
+    "orgStudyId": "B7541013",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Area Under the Curve From Time 0 to End of Dosing Interval (AUC14day) of PF-06480605",
+     "Area Under the Plasma Concentration Time Profile From Time 0 Extrapolated to Infinite Time (AUCinf) of PF-06480605",
+     "Maximum Observed Concentration (Cmax) of PF-06480605",
+     "Terminal Half-life (t1/2) of PF-06480605",
+     "Time for Cmax (Tmax) of PF-06480605"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Apparent Oral Clearance (CL/F) of PF-06480605",
+     "Apparent Volume of Distribution (Vz/F) of PF-06480605",
+     "Area Under the Plasma Concentration-time Profile From Time 0 to the Time of the Last Quantifiable Concentration (AUClast) of PF-06480605",
+     "Number of Participants With Change From Baseline in Electrocardiogram (ECG) Data Meeting the Pre-defined Categorical Summarization Criteria",
+     "Number of Participants With Change From Baseline in Vital Signs Data Meeting the Pre-defined Categorical Summarization Criteria",
+     "Number of Participants With Clinical Laboratory Abnormalities (Without Regard to Baseline Abnormality)",
+     "Number of Participants With Neutralizing Antibody (NAb) Against PF-06480605",
+     "Number of Participants With Positivie Anti-drug Antibody (ADA) Against PF-06480605",
+     "Number of Participants With Treatment Emergent Adverse Events (TEAEs)",
+     "Total Soluble Tumor Necrosis Factor Like Ligand 1A (sTL1A) Protein Concentration in Serum"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 45,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "OTHER",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2024-03-21",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 2",
+      "description": "12 participants will be randomly assigned at an allocation ratio of 3:1 to the active treatment 150mg and placebo arms."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 1",
+      "description": "12 participants will be randomly assigned at an allocation ratio of 3:1 to the active treatment 450mg and placebo arms."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_R622lPqwyMCWTNJpWp8RKxdIT1P",
+    "nctId": "NCT05910528",
+    "registryId": "NCT05910528",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05910528",
+    "url": "https://clinicaltrials.gov/study/NCT05910528",
+    "briefTitle": "Afimkibart (RO7790121) for the Treatment of Moderate to Severe Active Crohn's Disease",
+    "officialTitle": "A Phase 2, Multicenter, Double-blind, Two-arm Study of Subcutaneous RO7790121 for the Treatment of Subjects With Moderate to Severe Active Crohn's Disease",
+    "briefSummary": "This Phase 2, randomized, double-blind, multicenter, induction and maintenance study is designed to evaluate the safety and efficacy of Afimkibart (RO7790121, RVT-3101) in adult participants with moderate to severe active Crohn's disease.",
+    "acronym": "TAHOE",
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-07-24",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 21,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohns Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Afimkibart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "FR",
+     "BE",
+     "PL"
+    ],
+    "keywords": [
+     "Crohns Disease"
+    ],
+    "orgStudyId": "NCT06370858",
+    "secondaryIds": [
+     "GA45392",
+     "2023-504265-23-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Incidence of Treatment-Emergent Adverse Events (TEAE), Serious Adverse Events (SAE) and AE Leading to Discontinuation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Proportion of Participants Achieving Clinical Remission by Crohn's Disease Activity Index (CDAI)",
+     "Proportion of Participants Achieving Clinical Remission by Patient Reported Outcome 2 (PRO2)",
+     "Proportion of Participants Achieving Endoscopic Response",
+     "Trough Concentration (Ctrough)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment Sequence A; Drug: Afimkibart (RO7790121) Induction dose A, Maintenance dose and OLE dose",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment Sequence B; Drug: Afimkibart (RO7790121) Induction dose B, Maintenance dose and OLE dose",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_SCz7mlc9ZQUmJEMA2qvrA8rp1pf",
+    "nctId": "NCT05471492",
+    "registryId": "NCT05471492",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05471492",
+    "url": "https://clinicaltrials.gov/study/NCT05471492",
+    "briefTitle": "Study to Evaluate the Efficacy and Safety of PF-06480605 in Adult Participants With Moderate to Severe Crohn's Disease",
+    "officialTitle": "A PHASE 2A, MULTICENTER, RANDOMIZED, DOUBLE-BLIND, PLACEBO-CONTROLLED STUDY WITH AN OPEN LABEL CHRONIC TREATMENT PERIOD TO EVALUATE THE EFFICACY, SAFETY, AND PHARMACOKINETICS OF PF-06480605 IN ADULT PARTICIPANTS WITH MODERATE TO SEVERE CROHN'S DISEASE",
+    "briefSummary": "This Phase 2a, multicenter, randomized, double-blind, placebo-controlled study examines subcutaneous dose of PF-06480605 150 mg administered every 4 weeks in participants with moderate to severe active Crohn's Disease to characterize safety, efficacy, pharmacokinetics, and immunogenicity",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-07-30",
+    "primaryCompletionDate": "2026-08-15",
+    "completionDate": "2026-08-15",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Telavant, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Pfizer"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Telavant, Inc.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Pfizer",
+      "organization": {
+       "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+       "name": "Pfizer (United States)",
+       "rorId": "01xdqrp08",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Anemia, Dyserythropoietic, Congenital",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Investigational Product",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [
+     "Crohn Disease, PF-06480605, SES-CD, CDAI,"
+    ],
+    "orgStudyId": "B7541009",
+    "secondaryIds": [
+     "2022-001259-18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Proportion of participants with endoscopic response 50"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Incidence of AEs or SAEs including events leading to withdrawal due to abnormalities in laboratory, vital signs, and ECG.",
+     "Incidence of development of severe and serious infections",
+     "Proportion of participants achieving PRO2 clinical remission",
+     "Proportion of participants achieving Patient Reported Outcome 2 (PRO2) clinical response",
+     "Proportion of participants achieving endoscopic mucosal healing",
+     "Proportion of participants achieving endoscopic mucosal healing",
+     "Proportion of participants achieving endoscopic remission",
+     "Proportion of participants achieving endoscopic remission",
+     "Proportion of participants achieving endoscopic response",
+     "Proportion of participants with a CDAI clinical remission",
+     "Proportion of participants with a CDAI clinical remission",
+     "Proportion of participants with a CDAI clinical response",
+     "Proportion of participants with a Crohn's Disease Activity Index (CDAI) clinical remission",
+     "The proportion of participants with Inflammatory Bowel Disease Questioners (IBDQ) total score \u2265170"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Trial not started; change in Sponsor, a new trial to be registered by the new Sponsor",
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment Group 1",
+      "description": "PF-06480605 150 mg"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Treatment Group 2",
+      "description": "Placebo"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_6zm8yThhj01cUkjmvTEPyvPSrjw",
+    "nctId": "NCT07137598",
+    "registryId": "NCT07137598",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07137598",
+    "url": "https://clinicaltrials.gov/study/NCT07137598",
+    "briefTitle": "A Study to Assess the Efficacy and Safety of RO7790121 in Participants With Moderate to Severe Rheumatoid Arthritis Who Have Not Responded to or Who Cannot Tolerate Tumor Necrosis Factor (TNF) and/or Janus Kinase (JAK Inhibitors)",
+    "officialTitle": "A Phase II, Multicenter, Double-Blind, Placebo-Controlled Study to Assess the Efficacy and Safety of RO7790121 in Participants With Moderate to Severe Rheumatoid Arthritis Who Have an Inadequate Response or Intolerance to TNF and/or JAK Inhibitors",
+    "briefSummary": "This study will assess the efficacy and safety of Afimkibart (also known as RO7790121) compared with placebo in participants with moderate to severe rheumatoid arthritis (RA) who have an inadequate response or intolerance to TNF and/or JAK inhibitors.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-12-05",
+    "primaryCompletionDate": "2027-04-17",
+    "completionDate": "2027-10-02",
+    "lastUpdateDate": "2026-11-19",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 160,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Afimkibart",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "GB",
+     "BR",
+     "BE",
+     "AR",
+     "PL",
+     "MX",
+     "DE",
+     "DK",
+     "ES",
+     "FR",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": "WA45846",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change from Baseline in Disease Activity Score-28 for Rheumatoid Arthritis with C-Reactive Protein (DAS28-CRP)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in the ACR Core Set - Health Assessment Questionnaire- Disability Index (HAQ-DI)",
+     "Change From Baseline in the ACR Core Set - High-sensitivity C-reactive Protein (hsCRP)",
+     "Change From Baseline in the ACR Core Set - Patient's Global Assessment of Arthritis Pain-Visual Analog Scale (PGA Arthritis Pain-VAS)",
+     "Change From Baseline in the ACR Core Set - Patient's Global Assessment of Disease Activity-Visual Analog Scale (PaGADA-VAS)",
+     "Change From Baseline in the ACR Core Set - Physician's Global Assessment of Disease Activity-Visual Analog Scale (PhGADA-VAS)",
+     "Change From Baseline in the ACR Core Set - Swollen Joint Count (SJC)",
+     "Change From Baseline in the ACR Core Set - Tender Joint Count (TJC)",
+     "Change from Baseline Disease Activity Score-28 for Rheumatoid Arthritis with C-Reactive Protein (DAS28-CRP) Score",
+     "Change from Baseline Disease Activity Score-28 for Rheumatoid Arthritis with Erythrocyte Sedimentation Rate (DAS28-ESR) Score",
+     "Change from Baseline in ACR20, ACR50 and ACR70 Response Rate",
+     "Change from Baseline in Clinical Disease Activity Index (CDAI) Score",
+     "Change from Baseline in Short Form-36 Health Survey (SF-36) Score",
+     "Change from Baseline in Simplified Disease Activity Index (SDAI) Score",
+     "Percentage of Participants Achieving an American College of Rheumatology 20 Percent (%), 50% or 70% Improvement (ACR20/ACR50/ACR70)",
+     "Percentage of Participants With Adverse Events (AEs)",
+     "Percentage of Participants With Anti-Drug Antibodies",
+     "Serum Concentration of RO7790121 at Specified Timepoints"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants will receive afimkibart matched placebo via SC injection."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Group II",
+      "description": "Participants will receive afimkibart via SC injection."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Group I",
+      "description": "Participants will receive afimkibart via subcutaneous (SC) injection."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Xh3xYTkv0ZRQGN4L1PUFP0WlLFM",
+    "nctId": "NCT06863961",
+    "registryId": "NCT06863961",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06863961",
+    "url": "https://clinicaltrials.gov/study/NCT06863961",
+    "briefTitle": "A Study to Assess the Efficacy and Safety of Afimkibart (RO7790121) in Participants With Moderate to Severe Atopic Dermatitis",
+    "officialTitle": "A Phase II, Multicenter, Double-Blind, Placebo-Controlled Study to Assess the Efficacy and Safety of RO7790121 in Patients With Moderate to Severe Atopic Dermatitis",
+    "briefSummary": "The purpose of this study is to assess the efficacy and safety of Afimkibart (also known as RO7790121) in participants with moderate to severe atopic dermatitis (AD).",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-04-01",
+    "primaryCompletionDate": "2026-07-22",
+    "completionDate": "2027-01-30",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 162,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Atopic Dermatitis"
+    ],
+    "conditionMeshTerms": [
+     "Dermatitis, Atopic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Afimkibart",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "IT",
+     "DE",
+     "BR",
+     "ES",
+     "FR",
+     "PL",
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "CS45570",
+    "secondaryIds": [
+     "2024-515494-95-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants who Achieve Eczema Area and Severity Index-75 (EASI-75) Response (>= 75% Improvement from Baseline) at Week 16"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change from Baseline in Dermatology Quality of Life Index at Week 16, Week 32 and by Visit",
+     "Percent Change from Baseline in EASI by Visit",
+     "Percent Change from Baseline in Peak Pruritus Numerical Rating Scale (NRS) Score by Visit",
+     "Percentage of EASI-75 Responders at Week 16",
+     "Percentage of Participants who Achieve EASI-75 Response at Week 32",
+     "Percentage of Participants who Achieve EASI-90 Response at Week 16 and Week 32",
+     "Percentage of Participants who Achieve Investigator Global Assessment (IGA) Score of Clear (0) or Almost Clear (1) with >= 2-Grade Improvement at Week 16 and Week 32",
+     "Percentage of Participants with Adverse Events",
+     "Serum Concentration of Afimkibart at Specified Timepoints"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "TRIPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Group II",
+      "description": "Participants will receive afimkibart via SC injection."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Group III",
+      "description": "Participants will receive afimkibart via SC injection."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Afimkibart Group I",
+      "description": "Participants will receive afimkibart via subcutaneous (SC) injection."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Participants will receive placebo via SC injection."
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "core": "biomedcore",
+ "query": "OSMR colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_RHdT4Ec71CITK2ZWaTEWLUrnIBK",
+    "pmid": "37961653",
+    "pmcid": "PMC10634921",
+    "doi": "10.1101/2023.10.27.564474",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37961653/",
+    "title": "Characterization of an Osmr Conditional Knockout Mouse Model",
+    "abstract": "Oncostatin M (OSM) is a member of the interleukin-6 (IL-6) family of cytokines and has been found to have distinct anti-inflammatory and pro-inflammatory properties in various cellular and disease contexts. OSM signals through two receptor complexes, one of which includes OSMR\u03b2. To investigate OSM-OSMR\u03b2 signaling in adult hematopoiesis, we utilized the readily available conditional Osmrfl/fl mouse model B6;129-Osmrtm1.1Nat/J, which is poorly characterized in the literature. This model contains loxP sites flanking exon 2 of the Osmr gene. We crossed Osmrfl/fl mice to interferon-inducible Mx1-Cre, which is robustly induced in adult hematopoietic cells. We observed complete recombination of the Osmrfl allele and loss of exon 2 in hematopoietic (bone marrow) as well as non-hematopoietic (liver, lung, kidney) tissues. Using a TaqMan assay with probes downstream of exon 2, Osmr transcript was lower in the kidney but equivalent in bone marrow, lung, and liver from Osmrfl/fl Mx1-Cre versus Mx1-Cre control mice, suggesting that transcript is being produced despite loss of this exon. Western blots show that liver cells from Osmrfl/fl Mx1-Cre mice had complete loss of OSMR protein, while bone marrow, kidney, and lung cells had reduced OSMR protein at varying levels. RNA-seq analysis of a subpopulation of bone marrow cells (hematopoietic stem cells) finds that some OSM-stimulated genes, but not all, are suppressed in Osmrfl/fl Mx1-Cre cells. Together, our data suggest that the B6;129-Osmrtm1.1Nat/J model should be utilized with caution as loss of Osmr exon 2 has variable and tissue-dependent impact on mRNA and protein expression.",
+    "authors": [
+     "Logan S. Schwartz",
+     "Ruth L. Saxl",
+     "Timothy M. Stearns",
+     "Jennifer J. Trowbridge"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "issn": "2692-8205",
+    "volumeIssue": "",
+    "language": "eng",
+    "publicationDate": "2023-11-01",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Preprint",
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EebW3MTsLD3oxVldtYhF8PcqqUK",
+    "pmid": "32379547",
+    "pmcid": null,
+    "doi": "10.1089/sur.2019.193",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32379547/",
+    "title": "Oncostatin M Plays a Critical Role in Survival after Acute Intestinal Ischemia: Reperfusion Injury",
+    "abstract": "Background: Acute intestinal ischemia-reperfusion injury (AIIRI) is a devastating clinical condition relevant to multiple diseases processes, including sepsis, trauma, transplantation, and burns. An AIIRI is a contributor to the development of multiple organ dysfunction syndrome (MODS). Oncostatin M (OSM)/oncostatin M receptor (OSMR) signaling is an unrecognized and novel candidate pathway for the mediation of MODS. In this study, we hypothesized that OSM mediates the injury mechanism of AIIRI leading to MODS. Methods: Wild-type (WT) and OSMR-knockout (OSMR-/-) C57BL/6 mice underwent AIIRI using a well-established model of selective occlusion of the superior mesenteric artery (SMA). Serum cytokine concentrations were measured using a multiplex detection system. Further tissue analysis was conducted with polymerase chain reaction, enzyme-linked immunosorbent assay, Western blots, and histologic review. Results: Survival was significantly higher in WT than in OSMR-/- groups at 30 minutes of ischemia with 2 hours of reperfusion (100% versus 42.9%; P = 0.015). No significant differences in the degree of local intestinal injury was seen in the two groups. In contrast, the degree of lung injury, as evidenced by myeloperixodase activity, was lower in OSMR-/- animals in the early AIIRI groups. There was a greater degree of renal dysfunction in OSMR-/- mice. Oncostatin M mediated interleukin (IL)-10 upregulation, with WT animals having significantly lower IL-10 concentrations (52.04 \u00b1 23.06 pg/mL versus 324.37 \u00b1 140.35 pg/mL; P = 0.046). Conclusion: Oncostatin M signalling is essential during acute intestinal ischemia-reperfusion injury. An OSMR deficiency results in decreased early lung injury but increased renal dysfunction. There was a significantly increased mortality rate after AIIRI in mice with OSMR deficiency. Augmentation of OSM may be a novel immunomodulatory strategy for AIIRI.",
+    "authors": [
+     "Pang Y. Young",
+     "Thomas Mueller",
+     "B. Sis",
+     "Thomas A. Churchill",
+     "Rachel G. Khadaroo"
+    ],
+    "journal": "Surgical infections",
+    "issn": "1096-2964",
+    "volumeIssue": "21(9)",
+    "language": "eng",
+    "publicationDate": "2020-05-05",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 10,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Multiple Organ Failure",
+     "Oncostatin M",
+     "Receptors, Oncostatin M",
+     "Reperfusion Injury",
+     "Sepsis",
+     "Signal Transduction"
+    ],
+    "keywords": [
+     "cytokines",
+     "intestines",
+     "multiple organ dysfuction syndrome",
+     "oncostatin M",
+     "reperfusion injury",
+     "sepsis"
+    ],
+    "substances": [
+     "Receptors, Oncostatin M",
+     "Oncostatin M"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_ALZ2cr5O8QDf9GJ7SGKkLZ1mlwr",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/ecco-jcc/jjae190.1193",
+    "url": "https://doi.org/10.1093/ecco-jcc/jjae190.1193",
+    "title": "P1019 Role of Oncostatin M (Osm)-Osmr signaling in colonic inflammation and host defense during citrobacter rodentium infection",
+    "abstract": "Abstract Background Elevated Oncostatin M (OSM) and its receptor (OSMR) are linked to the pathology of inflammatory bowel disease (IBD), particularly in severe, treatment-refractory cases. While anti-OSM therapies hold potential for IBD management, their impact on susceptibility to acute enteric infections remains unclear. This study aims to clarify the role of Osm-Osmr signaling in the context of Citrobacter rodentium infection, a murine model mimicking acute colonic inflammation. Methods Temporal studies were conducted on C57BL/6J mice infected with C. rodentium, assessing gene expression, bacterial load, and immune dynamics at days 3, 7, 14, and 21 post-infection. Histological analysis and flow cytometry were performed to evaluate inflammation and immune infiltration. Additionally, Osm knockout (KO) and Osmr conditional KO mice were utilized to investigate the role of OSM signaling in pathogen control and immune responses. Results Colonic expression of Osm and Osmr peaked at day 14, concurrent with increased levels of Il-22, IFN-g, and antimicrobial peptides (Reg3b, Reg3g), indicating robust immune activation and epithelial repair. ELISA confirmed elevated OSM protein levels. Histology at day 14 revealed severe colonic inflammation, with high Osm/Osmr expression correlating with inflammation scores (p < 0.0001). Flow cytometry showed increased CD45\u207a immune cells, including neutrophils, monocytes, and memory T cells. Notably, OSM signaling was dispensable for bacterial clearance, as Osm knockout mice displayed comparable bacterial loads to wild-type controls despite similar inflammatory responses, suggesting that OSM\u2019s role may be more focused on modulating inflammation and tissue repair rather than direct pathogen control. Conclusion Osm-Osmr signaling plays a key role in modulating inflammation and epithelial repair during C. rodentium infection. The coordinated upregulation of OSM and OSMR enhances immune responses and supports epithelial integrity, highlighting potential therapeutic implications for IBD. Further research is needed to assess the impact of anti-OSM therapies on balancing inflammation control and host defense against infections.",
+    "authors": [
+     "Yanyan Luo",
+     "Roodline Cineus",
+     "Diana B\u00f6sel",
+     "C Cancino",
+     "L V Blazquez",
+     "Allan Konopka",
+     "Ahmed N. Hegazy"
+    ],
+    "journal": "Journal of Crohn s and Colitis",
+    "issn": "1873-9946",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2025-01-01",
+    "lastUpdateDate": "2026-09-17",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Citrobacter rodentium",
+     "Oncostatin M",
+     "Medicine",
+     "Inflammation",
+     "Immunology",
+     "Host (biology)",
+     "Interleukin 6",
+     "Microbiology",
+     "Biology",
+     "Ecology"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_3cvJKFNoVUuaDqWNCEzTFkfHOPr",
+    "pmid": "20956341",
+    "pmcid": null,
+    "doi": "10.4049/jimmunol.0902769",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20956341/",
+    "title": "IL-31 receptor (IL-31RA) knockout mice exhibit elevated responsiveness to oncostatin M",
+    "abstract": "IL-31 signals through the heterodimeric receptor IL-31RA and oncostatin M receptor (OSMR), and has been linked with the development of atopic dermatitis, a Th2 cytokine-associated disease in humans. However, recent studies of IL-31RA knockout (KO) mice have suggested that IL-31 signaling may be required to negatively regulate Th2 type responses rather than exacerbate them. Because those studies were performed on genetically modified mice, we examined whether neutralizing IL-31 with a specific mAb would give similar results to IL-31RA KO mice in two Th2 cytokine-associated immune models. We report no difference in lymphocyte Th2-type cytokine production after Ag immunization between IL-31RA KO mice, mice treated with the IL-31 mAb, or control animals. Second, we tested whether the absence of the IL-31RA subunit in IL-31RA KO mice may allow for increased pairing of the OSMR subunit with another cytokine receptor, gp130, resulting in overrepresentation of the heterodimeric receptor for OSM and increased responsiveness to OSM protein. We found that intranasal OSM challenge of IL-31RA KO mice resulted in increased IL-6 and vascular endothelial growth factor production in the lung compared with wild-type littermate control animals. Moreover, PBS-challenged IL-31RA KO mice already had increased levels of vascular endothelial growth factor, which were further increased by OSM challenge. These data imply that IL-31RA-deficient mice produce increased levels of OSM-inducible cytokines during airway sensitization and challenge, which may be the driving force behind the apparent exacerbation of Th2-type inflammatory responses previously observed in these mice.",
+    "authors": [
+     "Janine Bilsborough",
+     "Sherri Mudri",
+     "Eric Chadwick",
+     "Brandon Harder",
+     "Stacey R. Dillon"
+    ],
+    "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+    "issn": "0022-1767",
+    "volumeIssue": "185(10)",
+    "language": "eng",
+    "publicationDate": "2010-10-18",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 47,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Cytokines",
+     "Enzyme-Linked Immunosorbent Assay",
+     "Inflammation",
+     "Mice",
+     "Mice, Inbred BALB C",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Oncostatin M",
+     "Receptors, Interleukin",
+     "Receptors, Oncostatin M",
+     "Th2 Cells"
+    ],
+    "keywords": [],
+    "substances": [
+     "Cytokines",
+     "Il31ra protein, mouse",
+     "Receptors, Interleukin",
+     "Receptors, Oncostatin M",
+     "Oncostatin M"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_IFMym2FZ356n5QyaOTpgHXuzOXY",
+    "pmid": "36831019",
+    "pmcid": "PMC9953488",
+    "doi": "10.3390/biomedicines11020483",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36831019/",
+    "title": "Oncostatin M Receptor Type II Knockout Mitigates Inflammation and Improves Survival from Sepsis in Mice",
+    "abstract": "Sepsis remains one of the leading causes of death worldwide. Oncostatin M (OSM), an interleukin (IL)-6 family cytokine, can be found at high levels in septic patients. However, little is known about its role in sepsis. This study aimed to determine if the genetic knockout of OSM receptor (OSMR) type II signaling would improve survival in a murine model of sepsis. Aged (>50 weeks) OSMR type II knockout (KO) mice and wild-type (WT) littermates received an intraperitoneal injection of fecal slurry (FS) or vehicle. The KO mice had better survival 48 h after the injection of FS than the WT mice (p = 0.005). Eighteen hours post-FS injection, the KO mice had reduced peritoneal, serum, and tissue cytokine levels (including IL-1\u03b2, IL-6, TNF\u03b1, KG/GRO, and IL-10) compared to the WT mice (p < 0.001 for all). Flow cytometry revealed decreased recruitment of CD11b+ F4/80+ Ly6chigh+ macrophages in the peritoneum of KO mice compared to WT mice (34 \u00b1 6 vs. 4 \u00b1 3%, PInt = 0.005). Isolated peritoneal macrophages from aged KO mice had better live E. coli killing capacity than those from WT mice (p < 0.001). Peritoneal lavage revealed greater bacterial counts in KO mice than in WT mice (KO: 305 \u00b1 22 vs. 116 \u00b1 6 CFU (\u00d7109)/mL; p < 0.001). In summary, deficiency in OSMR type II receptor signaling provided a survival benefit in the progression of sepsis. This coincided with reduced serum levels of pro-inflammatory (IL-1\u03b2, TNF\u03b1, and KC/GRO) and anti-inflammatory markers (IL-10), increased bacterial killing ability of macrophages, and reduced macrophage infiltration into to site of infection.",
+    "authors": [
+     "Saad Y. Salim",
+     "Nour AlMalki",
+     "Kimberly F. Macala",
+     "Alyssa Wiedemeyer",
+     "Thomas Mueller",
+     "Thomas A. Churchill",
+     "Stephane L. Bourque",
+     "Rachel G. Khadaroo"
+    ],
+    "journal": "Biomedicines",
+    "issn": "2227-9059",
+    "volumeIssue": "11(2)",
+    "language": "eng",
+    "publicationDate": "2023-02-08",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 10,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "bacterial clearance",
+     "fecal slurry induced peritonitis",
+     "inflammation",
+     "knockout mice",
+     "macrophage recruitment"
+    ],
+    "substances": [],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "core": "biomedcore",
+ "query": "IL37 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_NDLTLmRwZRD9zs2wshcnfnkt8Fd",
+    "pmid": "31781119",
+    "pmcid": "PMC6857648",
+    "doi": "10.3389/fimmu.2019.02632",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31781119/",
+    "title": "Interleukin-37 Inhibits Colon Carcinogensis During Chronic Colitis",
+    "abstract": "Inflammatory bowel disease increases the risk of developing colon cancer. Interleukin (IL-) 37 is a fundamental inhibitor of innate immunity by reducing systemic and local inflammation. IL-37 protein is expressed in healthy and diseased bowel and liver tissue. Here, we tested whether transgenic expression of human IL-37 protects IL-10 deficient (IL-10KO) mice from chronic colitis. IL-37tg mice were crossbred with IL-10KO mice. Homozygous IL-10KO/IL-37tg and IL10KO drank 2% dextran sulfate sodium (DSS) in water for 5 days to induce mild colitis. Colon carcinogenesis was triggered by intragastric administration of celecoxib. Endpoints were clinical parameters of colitis, cytokine responses in LPS-stimulated whole blood and explanted colon specimen and qPCR analysis of colon biopsies. Colon inflammation and number of adenoma-carcinoma were analyzed by histology. During the DSS-induction phase IL-10KO and IL-10KO/IL-37tg mice had a similar weight loss due to mild acute colitis. From day 115 there was a significantly improved weight gain in IL-10KO/IL37-tg mice, though colon length was similar. After ex vivo LPS stimulation whole blood of IL-10KO/IL-37tg compared to IL-10KO mice released less IL-6, IL-17, IFN\u03b3, and TNF\u03b1 and ex vivo colon cultures showed reduced IL-6 production both indicative of reduced inflammatory conditions under the influence of IL-37. Six out of 10 IL-10KO mice developed colon adenoma and carcinoma. Only one adenoma but no carcinoma was detected in colons of IL-10KO/IL-37tg mice. In conclusion, IL-37 transgene expression protects IL-10KO mice from colon carcinogenesis. It remains unclear whether IL-37 has direct tumor suppressing properties.",
+    "authors": [
+     "Steffeni Mountford",
+     "Andrea Ringleb",
+     "Rahel Schwaiger",
+     "Doris Mayr",
+     "Sebastian Kobold",
+     "Charles A. Dinarello",
+     "Philip Bufler"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "10",
+    "language": "eng",
+    "publicationDate": "2019-11-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 13,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Chronic Disease",
+     "Colitis",
+     "Colon",
+     "Dextran Sulfate",
+     "Interleukin-1",
+     "Interleukin-10",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Mice, Transgenic",
+     "Transgenes"
+    ],
+    "keywords": [
+     "IL-37",
+     "carcinogenesis",
+     "chronic colitis",
+     "cytokines",
+     "inflammation"
+    ],
+    "substances": [
+     "IL37 protein, human",
+     "Interleukin-1",
+     "Interleukin-10",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Lg9C9646Mx0ZdKZHjcw8d1TjRwP",
+    "pmid": "27060871",
+    "pmcid": "PMC5003108",
+    "doi": "10.1002/eji.201545828",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27060871/",
+    "title": "Suppression of innate inflammation and immunity by interleukin-37",
+    "abstract": "IL-37 is unique in the IL-1 family in that unlike other members of the family, IL-37 broadly suppresses innate immunity. IL-37 can be elevated in humans with inflammatory and autoimmune diseases where it likely functions to limit inflammation. Transgenic mice expressing human IL-37 (IL37-tg) exhibit less severe inflammation in models of endotoxin shock, colitis, myocardial infarction, lung, and spinal cord injury. IL37-tg mice have reduced antigen-specific responses and dendritic cells (DCs) from these mice exhibit characteristics of tolerogenic DCs. Compared to aging wild-type (WT) mice, aging IL37-tg mice are protected against B-cell leukemogenesis and heart failure. Treatment of WT mice with recombinant human IL-37 has been shown to be protective in several models of inflammation and injury. IL-37 binds to the IL-18 receptor but then recruits the orphan IL-1R8 (formerly TIR8 or SIGIRR) in order to function as an inhibitor. Here, we review the discovery of IL-37, its production, release, and mechanisms by which IL-37 reduces inflammation and suppresses immune responses. The data reviewed here suggest a therapeutic potential for IL-37.",
+    "authors": [
+     "Charles A. Dinarello",
+     "Claudia A. Nold\u2010Petry",
+     "Marcel F. Nold",
+     "Mayumi Fujita",
+     "Suzhao Li",
+     "Soohyun Kim",
+     "Philip Bufler"
+    ],
+    "journal": "European journal of immunology",
+    "issn": "0014-2980",
+    "volumeIssue": "46(5)",
+    "language": "eng",
+    "publicationDate": "2016-05-01",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 218,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Caspase 1",
+     "Dendritic Cells",
+     "Humans",
+     "Immunity, Innate",
+     "Inflammation",
+     "Interleukin-1",
+     "Mice",
+     "Mice, Transgenic",
+     "Receptors, Interleukin-1",
+     "Signal Transduction",
+     "Toll-Like Receptors"
+    ],
+    "keywords": [
+     "Autoinflammation",
+     "Caspase-1",
+     "IL-1 family",
+     "Toll receptors"
+    ],
+    "substances": [
+     "IL37 protein, human",
+     "Interleukin-1",
+     "Receptors, Interleukin-1",
+     "Toll-Like Receptors",
+     "Caspase 1"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_55EtKfykhlDFfTfqxak06SH75N6",
+    "pmid": "33746950",
+    "pmcid": "PMC7970756",
+    "doi": "10.3389/fimmu.2021.603649",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33746950/",
+    "title": "Modulation of Liver Inflammation and Fibrosis by Interleukin-37",
+    "abstract": "Background and Aims: Chronic inflammation induces liver fibrosis, cirrhosis and potentially liver cancer. Kupffer cells modulate hepatic stellate cells by secreting immunologically active proteins as TGF-\u03b2. TGF-\u03b2 promotes liver fibrosis via the activation of Sma- and Mad-related protein 3. IL-37 broadly suppresses innate and adaptive immune responses. Intracellular IL-37 interacts with Smad3. We hypothesize that IL-37 downregulates the activation of hepatic Kupffer and stellate cells and interferes with the TGF-\u03b2 signaling cascade to modulate liver fibrogenesis. Methods: The role of IL-37 on liver inflammation and fibrogenesis was assessed in three mouse models as well as isolated Kupffer- and stellate cells. Serum IL-37 was tested by ELISA in a clinical cohort and correlated with liver disease severity. Results: Transgene expression of IL-37 in mice extends survival, reduces hepatic damage, expression of early markers of fibrosis and histologically assessed liver fibrosis after bile duct ligation. IL-37tg mice were protected against CCl4-induced liver inflammation. Colitis-associated liver inflammation and fibrosis was less severe in IL-10 knockout IL-37tg mice. Spontaneous and LPS/TGF-\u03b2-induced cytokine release and profibrogenic gene expression was lower in HSC and KC isolated from IL-37tg mice and IL-37 overexpressing, IL-1\u03b2 stimulated human LX-2 stellate cells. However, administration of recombinant human IL-37 did not modulate fibrosis pathways after BDL in mice, LX2 cells or murine HSCs. In a large clinical cohort, we observed a positive correlation of serum IL-37 levels with disease severity in liver cirrhosis. Conclusions: Predominantly intracellular IL-37 downregulates liver inflammation and fibrosis. The correlation of serum IL-37 with disease severity in cirrhosis suggests its potential as a novel target modulating the course of liver fibrosis.",
+    "authors": [
+     "Steffeni Mountford",
+     "Maria Effenberger",
+     "Heidi Noll\u2010Puchta",
+     "Lucas Griessmair",
+     "Andrea Ringleb",
+     "Sonja Haas",
+     "Gerald Denk",
+     "Florian P. Reiter",
+     "Doris Mayr",
+     "Charles A. Dinarello",
+     "Herbert Tilg",
+     "Philip Bufler"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "12",
+    "language": "eng",
+    "publicationDate": "2021-03-04",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 54,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Disease Models, Animal",
+     "Hepatitis",
+     "Humans",
+     "Inflammation",
+     "Interleukin-1",
+     "Kupffer Cells",
+     "Liver Cirrhosis",
+     "Mice",
+     "Mice, Knockout",
+     "Transforming Growth Factor beta"
+    ],
+    "keywords": [
+     "IL-37",
+     "Smad3",
+     "TGF-\u03b2",
+     "liver inflammation",
+     "serum levels"
+    ],
+    "substances": [
+     "IL37 protein, human",
+     "Interleukin-1",
+     "Transforming Growth Factor beta"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_RiTTUHsrKRJpvVz0DQZJKwTTTKN",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1093/jcag/gwz006.008",
+    "url": "https://doi.org/10.1093/jcag/gwz006.008",
+    "title": "A9 IL37 SIGNALING THROUGH SIGIRR: A NOVEL APPROACH TO SUPPRESS INTESTINAL INFLAMMATION",
+    "abstract": "Inflammatory bowel diseases (IBD) are chronic inflammatory diseases affecting 1 in every 150 Canadians. In contrast to healthy individuals, IBD patients develop exaggerated inflammatory responses against their resident microbiota, at the level of the single layer of epithelial cells (IEC) lining the intestinal tract. Typically, the innate immune hypo-responsiveness of IEC prevents such maladaptive responses, in part due to their strong expression of Single Ig IL-1 related receptor (SIGIRR), a negative regulator of interleukin (IL)-1 and toll-like receptor signaling. Its expression is reduced in IBD patients with active disease and in mouse models of colitis; its complete loss leads to necrotizing enterocolitis. Despite the importance of SIGIRR, its designation as an orphan receptor has limited its therapeutic potential to suppress inflammation. Recently however, IL-37, a newly recognized anti-inflammatory cytokine has been shown to signal through a receptor complex of SIGIRR and IL-18 receptor, to inhibit inflammatory signaling. Several studies have demonstrated that IL-37 inhibits innate signaling in cells expressing SIGIRR, thereby suppressing various forms of inflammation in mice. Study IL-37/SIGIRR effects on IEC innate signaling and infectious colitis. Using human IEC lines and human/mice derived intestinal organoids, we assessed the ability of IL37 to suppress innate signaling in IEC. IL37 transgenic mice and wildtype C57BL/6 mice injected with IL37 were used to define the in vivo effect of IL37 on gut inflammation during a bacterial (Salmonella typhimurium) driven colitis. Colitis severity was determined by macroscopic/histological scoring. qPCR, ELISA and Western blot measured cytokine, chemokine and antimicrobial peptide production; immunostaining quantified inflammatory cell recruitment. We found that IL-37 suppress innate immune signalling (NFkB activation; production of IL-8, CCL20 chemokine) in human IEC stimulated by bacteria and cytokines. Using organoids derived from wildtype and Sigirr-/- mice, we demonstrated that IL-37 suppress innate IEC responses (Il-6, Cxcl1 and TNF\u03b1 mRNA transcription; NFkB activation) in a SIGIRR dependent manner. Using S. typhimuriuminfection, we showed that the responsiveness of wildtype mice to IL37 treatment protected them from S. typhimurium infection by reducing luminal and intracellular pathogen burdens, intestinal tissue pathology and inflammation in concert with reducing cytokine and chemokine secretion by IEC. Taken together, our studies show that IL37 offers potential to suppress intestinal inflammation, through it signal on SIGIRR expressing IEC. Further investigations will determine the ability of IL37 to control microbial dysbiosis, as the therapeutic potential of IL37/SIGIRR to promote gut health by suppressing IEC inflammatory/antimicrobial responses. CAG, CCC, CIHRMSFHR",
+    "authors": [
+     "Joannie M. Allaire",
+     "Shauna M. Crowley",
+     "Xiurui Han",
+     "Art F. Y. Poon",
+     "Bruce A. Vallance"
+    ],
+    "journal": "Journal of the Canadian Association of Gastroenterology",
+    "issn": "2515-2084",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2019-03-01",
+    "lastUpdateDate": "2026-09-21",
+    "createDate": "2026-09-21",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 1,
+    "journalQualityJufo": 0,
+    "meshTerms": [],
+    "keywords": [
+     "Inflammation",
+     "Innate immune system",
+     "Immunology",
+     "Innate lymphoid cell",
+     "Colitis",
+     "Inflammatory bowel disease",
+     "Receptor",
+     "Cytokine",
+     "Biology",
+     "Signal transduction",
+     "Medicine",
+     "Immune system",
+     "Disease",
+     "Cell biology",
+     "Internal medicine"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_DC5lCzlzCdNAIMMHV6Qk1Z6CCWI",
+    "pmid": "37799712",
+    "pmcid": "PMC10548260",
+    "doi": "10.3389/fimmu.2023.1261666",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37799712/",
+    "title": "Modulation of intestinal IL-37 expression and its impact on the epithelial innate immune response and barrier integrity",
+    "abstract": "Background and Aims: \nIntestinal epithelial cells separate the luminal flora from lamina propria immune cells and regulate innate immune responses in the gut. An imbalance of the mucosal immune response and disrupted intestinal barrier integrity contribute to the evolution of inflammatory bowel diseases. Interleukin (IL)-37 has broad anti- inflammatory activity and is expressed by the human intestinal epithelium. Mice ectopically expressing human IL-37 show reduced epithelial damage and inflammation after DSS-induced colitis. Here, we investigated the impact of IL-37 on the innate immune response and tight junction protein expression of mouse intestinal organoids and the modulation of IL37 expression in human intestinal organoids.\nMethods: \nMurine intestinal organoids were generated from IL-37tg and wildtype mice. Human ileal organoids were generated from healthy young donors.\nResults: \nExpression of transgene IL-37 or recombinant IL-37 protein did not significantly reduce overall proinflammatory cytokine mRNA expression in murine intestinal organoids. However, higher IL37 expression correlated with a reduced proinflammatory cytokine response in murine colonic organoids. IL37 mRNA expression in human ileal organoids was modulated by proinflammatory cytokines showing an increased expression upon TNF-\u03b1-stimulation and decreased expression upon IFN-gamma stimulation. Transgene IL-37 expression did not rescue TNF-\u03b1-induced changes in morphology as well as ZO-1, occludin, claudin-2, and E-cadherin expression patterns of murine jejunal organoids.\nConclusions: \nWe speculate that the anti-inflammatory activity of IL-37 in the intestine is mainly mediated by lamina propria immune cells protecting intestinal epithelial integrity.",
+    "authors": [
+     "Laura Kr\u00f6hn",
+     "Aline Azabdaftari",
+     "Julian Heuberger",
+     "Christian Hudert",
+     "Matthias Zilbauer",
+     "Tilman Breiderhoff",
+     "Philip Bufler"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "14",
+    "language": "eng",
+    "publicationDate": "2023-09-20",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 5,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Humans",
+     "Mice",
+     "Animals",
+     "Tumor Necrosis Factor-alpha",
+     "Intestinal Mucosa",
+     "Immunity, Innate",
+     "Cytokines",
+     "RNA, Messenger",
+     "Interleukin-1"
+    ],
+    "keywords": [
+     "IL-37",
+     "cytokines",
+     "inflammatory bowel disease",
+     "innate immune response",
+     "intestinal barrier",
+     "intestinal organoid",
+     "tight junctions"
+    ],
+    "substances": [
+     "Tumor Necrosis Factor-alpha",
+     "Cytokines",
+     "RNA, Messenger",
+     "IL37 protein, human",
+     "Interleukin-1"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

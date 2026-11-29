@@ -1,0 +1,650 @@
+{
+ "core": "trialcore",
+ "query": "JAK1 inhibitor Crohn's disease OR ulcerative colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_2YAwWLFS5qoT0ghPv3PppwHaqYL",
+    "nctId": null,
+    "registryId": "ACTRN12625000861459",
+    "sourceRegistry": "anzctr",
+    "sourceUrl": "https://anzctr.org.au/ACTRN12625000861459.aspx",
+    "url": "https://anzctr.org.au/ACTRN12625000861459.aspx",
+    "briefTitle": "Upadacitinib versus Oral Corticosteroid for Induction of Transmural Remission in Moderate to Severe Ulcerative Colitis and Crohn\u2019s Disease Flares - INDUCE",
+    "officialTitle": "Upadacitinib versus Oral Corticosteroid for Induction of Transmural Remission in Moderate to Severe Ulcerative Colitis and Crohn\u2019s Disease Flares - INDUCE",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-10-02",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 80,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Mater Misericordiae Ltd",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Mater Misericordiae Ltd",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_IchLgf02L51Z0QJqJ4plpwAaSji",
+      "name": "Mater Misericordiae Hospital",
+      "rorId": "01k4cfw02",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease",
+     "Ulcerative Colitis",
+     "Crohn's Disease",
+     "Oral and Gastrointestinal - Inflammatory bowel disease",
+     "Oral and Gastrointestinal - Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Participants in this study will be adults attending hospital for inpatient or outpatient care with moderate to severely active Ulcerative Colitis or Crohn's Disease flares. Follow up with clinical, biochemical and intestinal ultrasound will occur at week 0, 2 and 6 with safety follow-up at week 12. The interventional arm (randomised) will be upadacitinib for a 6 week period for flare management. Upadacitinib will be dosed at 45mg oral tablet once daily."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AU"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Nil known"
+    ],
+    "primaryOutcomeMeasures": [
+     "1. Proportion of participants with Ulcerative Colitis who meet criteria for clinical remission at week 6 post-randomisation [Clinical remission defined by PRO-2 score. Clinical remission in UC \u2013 PRO-2 score less than or equal to 1 with a rectal bleeding subscore of 0 The primary outcome of clinical remission will be assessed at week 6 post randomisation.]",
+     "2. Proportion of participants with Crohn's Disease who meet criteria for clinical remission at week 6 post-randomisation[Clinical remission defined by PRO-2 score. Clinical remission in CD - PRO-2 score less than or equal to 1 The primary outcome of clinical remission will be assessed at week 6 post-randomisation.]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1. Proportion of participants with Ulcerative Colitis or Crohn's Disease who meet criteria for Clinical remission at week 2 post-randomisation [Clinical remission defined by PRO-2 score. Clinical remission in UC \u2013 PRO-2 score less than or equal to 1 with a rectal bleeding subscore of 0 Clinical remission in CD - PRO-2 score less than or equal to 1 Week 2 post-randomisation]",
+     "2. Proportion of patients with Ulcerative Colitis or Crohn's Disease who meet criteria for Clinical Response at week 2 post-randomisation[Rate of clinical response defined by PRO-2 score. Definition - A decrease in PRO-2 score of more than or equal to 50% Week 2 post-randomisation]",
+     "3. Proportion of patients with Ulcerative Colitis or Crohn's Disease who meet criteria for Clinical Response at week 6 post-randomisation[Rate of clinical response defined by PRO-2 score. Definition - A decrease in PRO-2 score of more than or equal to 50% Week 6 post-randomisation]",
+     "4. Proportion of patients with Ulcerative Colitis or Crohn's Disease who meet criteria for Biochemical Remission at week 2 post-randomisation[Biochemical remission \u2013 CRP <5 and FCP <150 Week 2 post-randomisation]",
+     "5. Proportion of patients with Ulcerative Colitis or Crohn's Disease who meet criteria for Biochemical Remission at week 6 post-randomisation[Biochemical remission \u2013 CRP <5 and FCP <150 Week 6 post-randomisation]",
+     "6. Proportion of patients with Ulcerative Colitis or Crohn's Disease who meet criteria for Biochemical Remission at week 6 post-randomisation[Composite Endpoint a.Endoscopic remission in UC \u2013 UCEIS less than or equal to 1 b.Endoscopic remission in CD \u2013 SES-CD less than or equal to 3 Week 6 post randomisation]",
+     "7. Proportion of patients with Ulcerative Colitis or Crohn's Disease who meet criteria for Transmural response by Intestinal Ultrasound (IUS) at week 2 post-randomisation[Transmural Response is defined as: i. Reduction in Bowel Wall Thickness (BWT) of greater than 25% OR ii. BWT decrease of greater than 2mm OR iii. BWT decrease of greater than 1mm with reduction in Limberg score of 1 for doppler signal Week 2 post randomisation]",
+     "8. Proportion of patients with Ulcerative Colitis or Crohn's Disease who meet criteria for Transmural response by IUS at week 6 post-randomisation[Transmural Response defined as: i. Reduction in Bowel Wall Thickness (BWT) of greater than 25% OR ii. BWT decrease of greater than 2mm OR iii. BWT decrease of greater than 1mm with reduction in Limberg score of 1 for doppler signal Week 6 post-randomisation]",
+     "9. Proportion of patients with Ulcerative Colitis or Crohn's Disease who meet criteria for Transmural remission by IUS at week 2 post-randomisation[Transmural remission \u2013 BWT less tham 3mm in all bowel segments with no doppler signal Week 2 post-randomisation]",
+     "10. Proportion of patients with Ulcerative Colitis or Crohn's Disease who meet criteria for Transmural remission by IUS at week 6 post-randomisation[Transmural remission \u2013 BWT less than 3mm in all bowel segments with no doppler signal Week 6 post-randomisation]",
+     "11. Rate of adverse events [Self-reported adverse events by study-specific questionnaire: i) any adverse event ii) serious adverse event (SAE) - requiring hospitalisation or cessation of trial medication iii) adverse event of interest - venous thromboembolism, malignancy, cardiovascular event Week 12 post-randomisation]",
+     "12. Change in quality of life using Short Inflammatory Bowel Disease Questionnaire (SIBDQ) tool at week 2 post-randomisation[Validated quality of life questionnaire SIBDQ Week 2 post-randomisation]",
+     "13. Change in quality of life using Short Inflammatory Bowel Disease Questionnaire (SIBDQ) tool at week 6 post-randomisation[Validated quality of life questionnaire SIBDQ Week 6 post-randomisation]",
+     "14. Change in quality of life using Short Inflammatory Bowel Disease Questionnaire (SIBDQ) tool at week 12 post-randomisation[Validated quality of life questionnaire SIBDQ Week 12 post-randomisation]",
+     "15. Change in quality of life using Depression, Anxiety and Stress Scale (DASS) tool at week 2 post-randomisation[Validated quality of life questionnaire DASS Week 2 post-randomisation]",
+     "16. Change in quality of life using Depression, Anxiety and Stress Scale (DASS) tool at week 6 post-randomisation[Validated quality of life questionnaire DASS Week 6 post-randomisation]",
+     "17. Change in quality of life using Depression, Anxiety and Stress Scale (DASS) tool at week 12 post-randomisation[Validated quality of life questionnaire DASS Week 12 post-randomisation]",
+     "18. Change in quality of life using Functional Assessment of Chronic Illness Therapy - Fatigue (FACIT-F) tool at week 2 post-randomisation[Validated quality of life questionnaire FACIT-F Week 2 post-randomisation]",
+     "19. Change in quality of life using Functional Assessment of Chronic Illness Therapy - Fatigue (FACIT-F) tool at week 6 post-randomisation[Validated quality of life questionnaire FACIT-F Week 6 post-randomisation]",
+     "18. Change in quality of life using Functional Assessment of Chronic Illness Therapy - Fatigue (FACIT-F) tool at week 12 post-randomisation[Validated quality of life questionnaire FACIT-F Week 12 post-randomisation]",
+     "21. Feasibility of expanding this study to a larger multi-centre trial[Successful completion of study -audit of study withdrawal and enrolment logs Week 12 post-randomisation]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_68VpqjiQTPDbOfAStCKMXvudjmg",
+    "nctId": "NCT06459297",
+    "registryId": "NCT06459297",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06459297",
+    "url": "https://clinicaltrials.gov/study/NCT06459297",
+    "briefTitle": "Study of Oral Upadacitinib to Assess Change in Disease Activity and Adverse Events in Adult Participants With Ulcerative Colitis or Crohn's Disease",
+    "officialTitle": "Post-marketing Surveillance to Evaluate the Safety and Effectiveness of Upadacitinib (RINVOQ) in Korean Adult Patients With Ulcerative Colitis or Crohn's Disease",
+    "briefSummary": "Ulcerative colitis (UC) is an idiopathic, chronic, inflammatory disease affecting the colon. Crohn's disease (CD) is an incurable chronic inflammatory disorder of the gastrointestinal tract. This study will assess how safe and effective upadacitinib is in treating adult participants with moderate to severe ulcerative colitis and Crohn's disease. Adverse events and change in disease activity will be assessed.\nUpadacitinib is an approved drug for treating Atopic dermatitis (AD), psoriatic arthritis (PsA), ankylosing spondylitis (AS), non-radiographic axial spondyloarthritis (nr-axSpA), ulcerative colitis (UC), and Crohn's disease (CD). Approximately 600 adult participants who are prescribed Upadacitinib by their physician in accordance with local label will be enrolled in Korea.\nUpadacitinib will be administered in accordance with the terms of the local marketing authorization, and treatment of participants will be determined solely by the investigator. Participants in the study will be followed for up to 52 weeks.\nThere is expected to be no additional burden for participants in this trial. Participants will attend regular visits during the study at a hospital or clinic according to their routine clinical practice.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2024-06-24",
+    "primaryCompletionDate": "2025-12-09",
+    "completionDate": "2025-12-09",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 105,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "AbbVie",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AbbVie",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+      "name": "AbbVie (United States)",
+      "rorId": "02g5p4n58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "KR"
+    ],
+    "keywords": [
+     "Crohn's Disease",
+     "Inflammatory Bowel Diseases",
+     "RINVOQ",
+     "Ulcerative colitis",
+     "Upadacitinib"
+    ],
+    "orgStudyId": "P24-081",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Percentage of participants who reported Serious Adverse Drug Reaction",
+     "Percentage of participants who reported Serious Adverse Event",
+     "Percentage of participants who reported known (labeled) Adverse Drug Reaction",
+     "Percentage of participants who reported non-serious Adverse Event/Adverse Drug Reaction",
+     "Percentage of participants who reported the events related to important identified risks/important potential risks/missing information",
+     "Percentage of participants who reported unexpected (not reflected in the latest approved label) Adverse Events/Adverse Drug Reaction"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 19,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Upadacitinib",
+      "description": "Participants will receive upadacitinib as prescribed by their physician according to local label."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_DUATJE9yFvx8BHXHKvVG6qmk9y8",
+    "nctId": "NCT07697456",
+    "registryId": "NCT07697456",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07697456",
+    "url": "https://clinicaltrials.gov/study/NCT07697456",
+    "briefTitle": "Study of Advanced Therapies for the Treatment of Adult Participants With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+    "officialTitle": "A Phase 2 Platform Basket Study Evaluating Advanced Therapies in Subjects With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+    "briefSummary": "Crohn's disease (CD) and Ulcerative colitis (UC) are 2 types of inflammatory bowel diseases which cause long-lasting, severe inflammation (redness, swelling) in the digestive tract. CD can affect any part of the digestive tract causing many different symptoms including belly pain, diarrhea, tiredness, and weight loss. UC affects the lining of the rectum and colon (large intestine) and can cause bleeding, belly pain, and diarrhea. This platform basket study will evaluate how safe and effective advanced therapies are in adults with moderately to severely active Crohn's Disease (CD) or Ulcerative Colitis (UC).\nThis study currently includes 2 substudies evaluating different treatments in participants with CD or UC. Substudy 1 will evaluate the combination of risankizumab and trosunilimab (ABBV-466) and Substudy 2 will evaluate the combination of risankizumab and ABBV-701 (ABBV-7066). When adult participants with moderately to severely active CD or UC join the study, they will undergo a 2-step randomization within CD and UC substudies, respectively. The first unblinded randomization will assign participants into a substudy, and the second blinded randomization will assign participants to a treatment arm within the assigned substudy. Approximately 100 adult participants will be enrolled per treatment arm across both substudies at approximately 400 sites worldwide.\nThere may be higher treatment burden for participants in this trial compared to their standard of care treatment without participating in this study. Participants will attend regular visits during the study at a hospital or clinic. The effect of the treatment will be checked by medical assessments, blood tests, stool tests, endoscopies, checking for side effects and completing questionnaires and a daily diary.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-07-31",
+    "primaryCompletionDate": "2031-10-31",
+    "completionDate": "2031-10-31",
+    "lastUpdateDate": "2026-10-29",
+    "createDate": null,
+    "hasResults": false,
+    "enrollment": 2000,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "AbbVie",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AbbVie",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Y9Fypkjei0rwxHjYYYPjS0xc3Nj",
+      "name": "AbbVie (United States)",
+      "rorId": "02g5p4n58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "ABBV-701",
+     "Risankizumab",
+     "Trosunilimab"
+    ],
+    "interventionMeshTerms": [
+     "risankizumab"
+    ],
+    "facilityCountries": [
+     "US",
+     "IL",
+     "TW",
+     "JP",
+     "CA"
+    ],
+    "keywords": [
+     "ABBV-466",
+     "ABBV-701",
+     "ABBV-7066",
+     "Crohn's disease",
+     "Risankizumab",
+     "Trosunilimab",
+     "Ulcerative colitis"
+    ],
+    "orgStudyId": "M26-266",
+    "secondaryIds": [
+     "2026-525959-86-00",
+     "2026-525960-16-00"
+    ],
+    "primaryOutcomeMeasures": [
+     "Crohn's Disease Specific: Percentage of Participants Achieving Endoscopic Remission",
+     "Number of Participants with Adverse Events (AEs)",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Endoscopic Remission"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Crohn's Disease Specific: Percentage of Participants Achieving CDAI Clinical Remission",
+     "Crohn's Disease Specific: Percentage of Participants Achieving CDAI Clinical Remission",
+     "Crohn's Disease Specific: Percentage of Participants With Clinical Remission Per Stool Frequency/Abdominal Pain Score (SF/APS)",
+     "Crohn's Disease Specific: Percentage of Participants With Clinical Remission Per Stool Frequency/Abdominal Pain Score (SF/APS)",
+     "Crohn's Disease Specific: Percentage of Participants who Achieve Endoscopic Remission",
+     "Crohn's Disease Specific: Percentage of Participants who Achieve Endoscopic Response",
+     "Crohn's Disease Specific: Percentage of Participants who Achieve Endoscopic Response",
+     "Ulcerative Colitis Specific: Percentage of Participants Achieving Endoscopic Improvement",
+     "Ulcerative Colitis Specific: Percentage of Participants Achieving Endoscopic Improvement",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Clinical Response Per mMS",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Clinical Response Per mMS",
+     "Ulcerative Colitis Specific: Percentage of Participants who Achieve Endoscopic Remission",
+     "Ulcerative Colitis Specific: Percentage of Participants with Clinical Remission per mMS",
+     "Ulcerative Colitis Specific: Percentage of Participants with Clinical Remission per modified Mayo Score (mMS)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 2 ABBV-701 monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive ABBV-701 Dose B as induction treatment and Dose D maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 3 ABBV-701 monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive ABBV-701 Dose F as induction treatment and Dose H maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 1 Risankizumab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Risankizumab Dose B as induction treatment followed by Risankizumab Dose D as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 1 Risankizumab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Risankizumab Dose B as induction treatment followed by Risankizumab Dose D as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 2 Trosunilimab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Trosunilimab Dose B as induction treatment followed by Trosunilimab Dose D as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 3 Trosunilimab monotherapy",
+      "description": "Crohn's Disease (CD) participants will receive Trosunilimab Dose F as induction treatment followed by Trosunilimab Dose H as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 4 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Crohn's Disease (CD) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose B followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose D"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: CD Arm 5 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Crohn's Disease (CD) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose F followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose H"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 6 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Crohn's Disease (CD) participants will receive induction treatment of ABBV-7066 (Risankizumab/ ABBV-701) combination Dose K followed by maintenance treatment of ABBV-7066 (Risankizumab/ ABBV-701) combination Dose L"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 4 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Crohn's Disease (CD) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose B followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose D."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: CD Arm 5 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Crohn's Disease (CD) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose F followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose H."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 2 ABBV-701 monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive ABBV-701 Dose A as induction treatment and Dose C maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 3 ABBV-701 monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive ABBV-701 Dose E as induction treatment and Dose G maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 1 Risankizumab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Risankizumab Dose A as induction treatment followed by Risankizumab Dose C as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 1 Risankizumab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Risankizumab Dose A as induction treatment followed by Risankizumab Dose C as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 2 Trosunilimab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Trosunilimab Dose A as induction treatment followed by Trosunilimab Dose C as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 3 Trosunilimab monotherapy",
+      "description": "Ulcerative Colitis (UC) participants will receive Trosunilimab Dose E as induction treatment followed by Trosunilimab Dose G as maintenance treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 4 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Ulcerative Colitis (UC) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose A followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose C"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 1: UC Arm 5 ABBV-466 (Risankizumab/Trosunilimab)",
+      "description": "Ulcerative Colitis (UC) participants will receive a combination induction treatment of ABBV-466 (Risankizumab/Trosunilimab) combo Dose E followed by a combination maintenance (Risankizumab/Trosunilimab) combo Dose G"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 4 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Ulcerative Colitis (UC) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose A followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose C."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 5 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Ulcerative Colitis (UC) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose E followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose G."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Substudy 2: UC Arm 6 ABBV-7066 (Risankizumab/ABBV-701)",
+      "description": "Ulcerative Colitis (UC) participants will receive induction treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose I followed by maintenance treatment of ABBV-7066 (Risankizumab/ABBV-701) combination Dose J"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_8X1owGeBE6cBGIgzSlgIFu4a4KT",
+    "nctId": "NCT07483073",
+    "registryId": "NCT07483073",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07483073",
+    "url": "https://clinicaltrials.gov/study/NCT07483073",
+    "briefTitle": "A Master Protocol (IIBD): A Study of Multiple Drugs in Adults With Ulcerative Colitis or Crohn's Disease",
+    "officialTitle": "A Master Protocol for Phase 2, Randomized, Controlled Studies of Multiple Interventions for the Treatment of Adults With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease",
+    "briefSummary": "Study IIBD is a master protocol that will support a collection of individual sub studies that share key design components. Participants will be assigned to the appropriate study prior to randomization to a treatment group. The studies aim to evaluate the efficacy and safety of new treatments in adults with moderately to severely active ulcerative colitis or Crohn's disease and will last at least 62 weeks.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-05-04",
+    "primaryCompletionDate": "2027-06-30",
+    "completionDate": "2028-03-31",
+    "lastUpdateDate": "2026-11-26",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Eli Lilly and Company",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Eli Lilly and Company",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+      "name": "Eli Lilly (United States)",
+      "rorId": "01qat3289",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Mirikizumab - Intravenous (IV)",
+     "Mirikizumab - Subcutaneous (SC)",
+     "LY4395089"
+    ],
+    "interventionMeshTerms": [
+     "mirikizumab"
+    ],
+    "facilityCountries": [
+     "IL",
+     "US",
+     "DE",
+     "HU",
+     "BR",
+     "CN",
+     "IT",
+     "BE",
+     "CA",
+     "PL"
+    ],
+    "keywords": [],
+    "orgStudyId": "27807",
+    "secondaryIds": [
+     "2025-524112-11-00",
+     "J6Z-MC-CD01",
+     "J6Z-MC-IIBD"
+    ],
+    "primaryOutcomeMeasures": [
+     "Number of Participants Allocated to Each of the Intervention-Specific Appendices (ISA)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "LY4395089 and Mirikizumab Co-Administration",
+      "description": "Study Period 1: Co-administration of LY4395089 administered orally and mirikizumab administered IV. Study Period 2: Responders will stop LY4395089 and receive mirikizumab SC."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Mirikizumab",
+      "description": "Study Period 1: mirikizumab administered via IV. Study Period 2: Responders will receive mirikizumab SC."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_A66MdL5g2NZei9VKO0iViIpEfrg",
+    "nctId": "NCT06922331",
+    "registryId": "NCT06922331",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06922331",
+    "url": "https://clinicaltrials.gov/study/NCT06922331",
+    "briefTitle": "Upadacitinib for Refractory IBD in Asian Children and Elderly: Age-Stratified Analysis",
+    "officialTitle": "Age-Stratified Efficacy of Upadacitinib in Refractory Inflammatory Bowel Disease Among Asian Populations: Pediatric Crohn's Disease Versus Elderly Ulcerative Colitis Cohort Analysis",
+    "briefSummary": "This single-center, retrospective study aims to evaluate the effectiveness and safety of upadacitinib (UPA) in Asian pediatric patients with refractory Crohn's disease (CD) and elderly patients with refractory ulcerative colitis (UC). The study will analyze data from 21 patients (11 children aged 9-17 with CD and 10 adults aged 60 and older with UC) treated at the Sixth Affiliated Hospital of Sun Yat-sen University between January 2023 and December 2024. The primary objective is to assess the clinical remission rate and endoscopic response rate in both groups. Secondary objectives include comparing treatment outcomes between the two age groups, exploring the impact of immunosenescence on UPA efficacy in elderly UC patients, and analyzing the correlation between laboratory markers (CRP, albumin) and clinical outcomes. This study is the first in Asia to investigate the age-stratified efficacy of upadacitinib in pediatric CD and elderly UC patients. The findings will provide crucial real-world evidence to inform individualized treatment strategies for these specific populations. Patients included in this study will have previously failed at least two biological therapies. Data collected will include demographics, disease characteristics, prior treatment history, UPA dosage and duration, clinical and endoscopic scores (PCDAI/Mayo, SES-CD/UCEIS), imaging results, laboratory values, and adverse events. The study is registered on ClinicalTrials.gov (NCT06274996). Ethical considerations will be addressed through data anonymization and a waiver of informed consent due to the retrospective nature of the study.",
+    "acronym": "UPA-AGE",
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-01-01",
+    "primaryCompletionDate": "2024-12-31",
+    "completionDate": "2025-03-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 21,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Sixth Affiliated Hospital, Sun Yat-sen University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sixth Affiliated Hospital, Sun Yat-sen University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_9VfTXUyWjPfJbanzXhaR2n7cgzv",
+      "name": "Sixth Affiliated Hospital of Sun Yat-sen University",
+      "rorId": "005pe1772",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn&#39;s Disease (CD)",
+     "Geriatric Ulcerative Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Pediatric Crohn&#39;s Disease",
+     "Refractory Crohn&#39;s Disease",
+     "Refractory Ulcerative Colitis",
+     "Ulcerative Colitis (UC)"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Upadacitinib"
+    ],
+    "interventionMeshTerms": [
+     "upadacitinib"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "2025ZSLYEC-149",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical Remission Rate at Week 12",
+     "Endoscopic Response Rate at Week 12"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in CRP from Baseline to Week 12",
+     "Clinical Response Rate at Week 12"
+    ],
+    "minAgeYears": 9,
+    "maxAgeYears": 99,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Elderly Ulcerative Colitis (UC) Group",
+      "description": "Patients aged 60 years or older diagnosed with refractory ulcerative colitis who received upadacitinib treatment."
+     },
+     {
+      "type": null,
+      "title": "Pediatric Crohn's Disease (CD) Group",
+      "description": "Patients aged 9-17 years diagnosed with refractory Crohn's disease who received upadacitinib treatment."
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

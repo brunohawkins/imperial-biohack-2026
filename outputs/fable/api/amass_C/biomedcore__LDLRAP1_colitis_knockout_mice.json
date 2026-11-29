@@ -1,0 +1,264 @@
+{
+ "core": "biomedcore",
+ "query": "LDLRAP1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_BeGEB5O9XpRWXTBkj3tD4RaTeSD",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1161/circ.144.suppl_1.13123",
+    "url": "https://doi.org/10.1161/circ.144.suppl_1.13123",
+    "title": "Global Knockout of LDLRAP1 Regulates Atherosclerosis, Adipose Metabolism, and Insulin Resistance",
+    "abstract": "Introduction: Atherosclerotic vascular syndromes account for 50% of all deaths in the United States, and are a considerable medical and socioeconomic problem contributing to mortality of several conditions, including myocardial infarction and stroke. It is accepted that atherosclerosis and symptoms of metabolic syndrome, such as obesity, insulin resistance, and hypercholesterolemia often coincide with and exacerbate one another, however the molecular events in common with these conditions are not yet fully understood. One event that may link these two disorders is lipid receptor trafficking and signaling of the LDL receptor (LDLR), which plays a key role in LDL uptake and regulation of plasma LDL concentration. Low-density lipoprotein receptor adaptor protein 1 (LDLRAP1) is a cytosolic adaptor protein which interacts with the cytoplasmic tail of the LDLR, mediating internalization of the LDL-LDLR complex and connecting it to the cell\u2019s endocytic machinery. The purpose of this study was to characterize the effects of LDLRAP1 global knockout on atherogenesis and metabolic function in order to gain a better understanding of the molecular mechanisms that interconnect atherosclerosis and metabolic syndrome. Results: LDLRAP1 global knockout mice fed a high-fat western diet (HFD) for 16 weeks displayed increased atherosclerotic plaque burden (p<0.0001), serum cholesterol (p<0.0001) and triglyceride levels (p<0.01), and expression of lipid receptors SR-A1 and CD36 (p<0.05), and gained significantly more weight compared to controls (p<0.0001). LDLRAP1 -/- adipose also displayed decreased glucose uptake (p<0.01) and pAKT and AKT protein levels (p<0.05). Both before and after a HFD, LDLRAP1 -/- mice were also significantly insulin resistant (p<0.01) with concomitant dysregulated insulin signaling in adipose tissue, and displayed metabolic differences as quantified by metabolic cage analysis (p<0.05). Conclusions: These data suggest that in addition to a function in cholesterol internalization, LDLRAP1 participates in regulating adipose metabolism and insulin sensitivity. This implicates LDLRAP1 as a key molecule and potential therapeutic target in treatment of diseases which constitute metabolic syndrome.",
+    "authors": [
+     "Tani Leigh",
+     "Tatsuo Kawai",
+     "Sheri Kelemen",
+     "Rachael Okune",
+     "Cali Corbett",
+     "Amanda St. Paul",
+     "Jun Yu",
+     "Rosario Scalia",
+     "Michael V. Autieri"
+    ],
+    "journal": "Circulation",
+    "issn": "0009-7322",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2021-11-16",
+    "lastUpdateDate": "2026-09-17",
+    "createDate": "2026-09-17",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [],
+    "keywords": [
+     "Medicine",
+     "Insulin resistance",
+     "Adipose tissue",
+     "Internal medicine",
+     "Knockout mouse",
+     "Endocrinology",
+     "Insulin",
+     "Receptor"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_1OSPBxfR0nTN9txHiQexCnA2StJ",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1096/fasebj.2019.33.1_supplement.496.51",
+    "url": "https://doi.org/10.1096/fasebj.2019.33.1_supplement.496.51",
+    "title": "Global Knockout of LDLRAP1 Regulates Atherosclerosis, Insulin Resistance, and VSMC Foam Cell Formation",
+    "abstract": "Introduction Atherosclerotic vascular syndromes account for 50% of all mortality in the United States, and are a considerable medical and socioeconomic problem contributing to mortality of many conditions including myocardial infarction, stroke, renal failure, and peripheral vascular disease. Recent studies have implicated that as many as 70% of all cells in atherosclerotic lesions are vascular smooth muscle cell (VSMC)\u2010derived. VSMC express lipid receptors and can uptake oxidized\u2010LDL to form foam cells, affecting the size and lipid content of atherosclerotic plaques. Low\u2010Density Lipoprotein Receptor Adaptor Protein 1 (LDLRAP1) is a cytosolic adaptor protein which interacts with the cytoplasmic tail of the LDL receptor, internalizing the receptor when it engages with LDL. Mutations in this gene lead to LDL receptor malfunction and cause Autosomal Recessive Hypercholesterolemia (ARH) in humans. The hypercholesterolemia is assumed to be a result of impaired LDL internalization by hepatocytes. Surprisingly, no investigation into a function for LDLRAP1 in lipid internalization in VSMC, or ramifications on atherogenesis in mice lacking LDLRAP1 has been reported. The purpose of this study was to test the hypothesis that while hepatic expression of LDLRAP1 is beneficial, LDLRAP1 expression in VSMC leads to VSMC foam cell formation and increased atherosclerosis. Results siRNA knockdown of LDLRAP1 in human primary VSMC leads to significantly reduced lipid uptake quantified by flow cytometry (p<0.01). Foam cell formation was quantitated in LDLRAP1\u2212/\u2212 VSMC \u2013 similar to human VSMC, VSMC excised and cultured from aortas of LDLRAP1\u2212/\u2212 mice had reduced lipid uptake compared with wild\u2010type controls (p<0.01). VSMC proliferation is also a key step in atherosclerotic plaque formation, and LDLRAP1\u2212/\u2212 VSMC proliferated more slowly than wild\u2010type controls over a 7\u2010day period (p<0.05). LDLRAP1\u2212/\u2212 mice fed a high\u2010fat western diet (HFD) for 15 weeks had increased plaque burden compared with wild\u2010type controls (p<0.01). Unexpectedly, LDLRAP1\u2212/\u2212 mice gained significantly more weight on HFD compared with wild\u2010type control mice (25.72 \u00b1 1.07 vs. 10.95 \u00b1 0.7 grams). Obesity is associated with insulin resistance, and insulin tolerance tests indicated that LDLRAP1\u2212/\u2212 mice are insulin resistant. Summary and conclusions These data are the first to suggest that lack of LDLRAP1 directly leads to atherosclerosis in mice. LDLRAP1 may play an important role in VSMC foam cell formation, and an unexpected role in metabolism. These data are a first step and imply that knocking out LDLRAP1 specifically in vascular smooth muscle cells may provide a novel approach to reduce vascular smooth muscle foam cell formation and subsequently atherogenesis without inducing the hypercholesterolemia associated with a global knockout. Support or Funding Information NIH\u2010NHLBI This abstract is from the Experimental Biology 2019 Meeting. There is no full text article associated with this abstract published in The FASEB Journal .",
+    "authors": [
+     "Rachael Okune",
+     "Tani Leigh",
+     "Christine Vrakas",
+     "Allison B. Herman",
+     "Sheri Kelemen",
+     "Gavin Landesberg",
+     "Rosario Scalia",
+     "Michael V. Autieri"
+    ],
+    "journal": "The FASEB Journal",
+    "issn": "0892-6638",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2019-04-01",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Foam cell",
+     "Vascular smooth muscle",
+     "LDL receptor",
+     "Receptor",
+     "Internal medicine",
+     "Internalization",
+     "Endocrinology",
+     "Gene knockdown",
+     "LRP1",
+     "Chemistry",
+     "Lipoprotein",
+     "Cell biology",
+     "Biology",
+     "Medicine",
+     "Cholesterol",
+     "Apoptosis",
+     "Biochemistry",
+     "Smooth muscle"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_IN4p7RTWlh1QiUe2JQHSNy9pltu",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1096/fasebj.2022.36.s1.r5079",
+    "url": "https://doi.org/10.1096/fasebj.2022.36.s1.r5079",
+    "title": "Deletion of LDLRAP1 Induces Atherosclerotic Plaque Formation, Insulin Resistance, and Dysregulated Insulin Response in Adipose Tissue",
+    "abstract": "Hypercholesterolemia, vascular inflammation, obesity, and insulin resistance often overlap and exacerbate each other. Mutations in low density lipoprotein receptor adaptor protein\u20101 (LDLRAP1) lead to LDL receptor malfunction and are associated with the Autosomal Recessive Hypercholesterolemia (ARH) disorder in humans; however, direct causality on atherogenesis in a defined pre\u2010clinical model has not been reported. The objective of this study was to test the hypothesis that deletion of LDLRAP1 will lead to hypercholesteremia and atherosclerosis. LDLRAP1 \u2010/\u2010 mice fed a high\u2010fat western diet (HFD) had significantly increased plasma cholesterol and triglyceride concentrations (p<0.001), accompanied with significantly increased plaque burden compared with wild\u2010type controls. Unexpectedly, LDLRAP1 \u2010/\u2010 mice gained significantly more weight compared with controls (p<0.001), and even on a chow diet, LDLRAP1 \u2010/\u2010 mice are insulin resistant, and calorimetric studies suggests an altered metabolic profile. We determined that LDLRAP1 is highly expressed in white adipose tissue (VAT), and LDLRAP1 \u2010/\u2010 adipocytes are significantly larger (p<0.01), and have reduced glucose uptake and AKT phosphorylation, but increased CD36 expression. VAT from LDLRAP1 \u2010/\u2010 mice is hypoxic and has gene expression signatures of dysregulated lipid storage and energy homeostasis. These data are the first to indicate that lack of LDLRAP1 directly leads to atherosclerosis in mice and also plays an unanticipated metabolic regulatory role in adipose tissue. LDLRAP1 may link atherosclerosis and hypercholesterolemia with common co\u2010morbidities of obesity and insulin resistance.",
+    "authors": [
+     "Tani Leigh",
+     "Tatsuo Kawai",
+     "Sheri Kelemen",
+     "Rachael Okune",
+     "Kyle Preston",
+     "Amanda St. Paul",
+     "Cali Corbett",
+     "Jun Yu",
+     "Rosario Scalia",
+     "Michael V. Autieri"
+    ],
+    "journal": "The FASEB Journal",
+    "issn": "0892-6638",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2022-05-01",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [
+     "Insulin resistance",
+     "Adipose tissue",
+     "Insulin",
+     "Internal medicine",
+     "Endocrinology",
+     "Medicine"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_Djam8CqboSqVxIYtRiJV2vyBFFZ",
+    "pmid": "35460615",
+    "pmcid": "PMC9253916",
+    "doi": "10.1016/j.ajpath.2022.03.014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35460615/",
+    "title": "Deletion of LDLRAP1 Induces Atherosclerotic Plaque Formation, Insulin Resistance, and Dysregulated Insulin Response in Adipose Tissue",
+    "abstract": "Dyslipidemia, vascular inflammation, obesity, and insulin resistance often overlap and exacerbate each other. Mutations in low density lipoprotein receptor adaptor protein-1 (LDLRAP1) lead to LDLR malfunction and are associated with the autosomal recessive hypercholesterolemia disorder in humans. However, direct causality on atherogenesis in a defined preclinical model has not been reported. The objective of this study was to test the hypothesis that deletion of LDLRAP1 will lead to hypercholesteremia and atherosclerosis. LDLRAP1-/- mice fed a high-fat Western diet had significantly increased plasma cholesterol and triglyceride concentrations accompanied with significantly increased plaque burden compared with wild-type controls. Unexpectedly, LDLRAP1-/- mice gained significantly more weight compared with controls. Even on a chow diet, LDLRAP1-/- mice were insulin-resistant, and calorimetric studies suggested an altered metabolic profile. The study showed that LDLRAP1 is highly expressed in visceral adipose tissue, and LDLRAP1-/- adipocytes are significantly larger, have reduced glucose uptake and AKT phosphorylation, but have increased CD36 expression. Visceral adipose tissue from LDLRAP1-/- mice was hypoxic and had gene expression signatures of dysregulated lipid storage and energy homeostasis. These data are the first to indicate that lack of LDLRAP1 directly leads to atherosclerosis in mice and also plays an unanticipated metabolic regulatory role in adipose tissue. LDLRAP1 may link atherosclerosis and hypercholesterolemia with common comorbidities of obesity and insulin resistance.",
+    "authors": [
+     "Tani Leigh",
+     "Tatsuo Kawai",
+     "Kyle Preston",
+     "Sheri Kelemen",
+     "Rachael Okune",
+     "Amanda St. Paul",
+     "Cali Corbett",
+     "Amanda Peluzzo",
+     "Jun Yu",
+     "Rosario Scalia",
+     "Michael V. Autieri"
+    ],
+    "journal": "The American journal of pathology",
+    "issn": "0002-9440",
+    "volumeIssue": "192(7)",
+    "language": "eng",
+    "publicationDate": "2022-04-20",
+    "lastUpdateDate": "2026-03-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 5,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adipose Tissue",
+     "Animals",
+     "Atherosclerosis",
+     "Diet, High-Fat",
+     "Hyperlipidemias",
+     "Insulin",
+     "Insulin Resistance",
+     "Mice",
+     "Mice, Knockout",
+     "Obesity",
+     "Plaque, Atherosclerotic",
+     "Receptors, LDL"
+    ],
+    "keywords": [],
+    "substances": [
+     "Insulin",
+     "Receptors, LDL"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_HRWLYV9TIl1Au5B8J7hmBqsWgp8",
+    "pmid": "33938231",
+    "pmcid": null,
+    "doi": "10.1089/scd.2020.0199",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33938231/",
+    "title": "Patient-Specific Induced Pluripotent Stem Cell-Derived Hepatocyte-Like Cells as a Model to Study Autosomal Recessive Hypercholesterolemia",
+    "abstract": "Autosomal recessive hypercholesterolemia (ARH) is a rare monogenic disorder caused by pathogenic variants in the low-density lipoprotein receptor (LDLR) adaptor protein 1 (LDLRAP1) gene, encoding for the LDLRAP1 protein, which impairs internalization of hepatic LDLR. There are variable responses of ARH patients to treatment and the pathophysiological mechanism(s) for this variability remains unclear. This is in part caused by absence of reliable cellular models to evaluate the effect of LDLRAP1 mutations on the LDLRAP1 protein function and its role in LDLR internalization. Here, we aimed to validate patient-specific induced pluripotent stem cell (iPSC)-derived hepatocyte-like cells (HLCs) as an appropriate tool to model ARH disease. Fibroblasts from an ARH patient carrying the recently reported nonsense mutation, c.649G>T, were reprogrammed into hiPSCs using Sendai viral vectors. In addition, we used clustered regularly interspaced short palindromic repeats (CRISPR)/CRISPR-associated protein 9 (Cas9) to create an LDLRAP1 gene (also known as ARH) knockout in two different human iPSC lines. ARH patient-derived iPSCs, ARH-knockout iPSC lines, and control iPSCs were efficiently differentiated into HLCs. Western blot analysis demonstrated the absence of LDLRAP1 in HLCs derived from patient and knockout iPSCs, and this was associated with a decreased low-density lipoprotein cholesterol (LDL-C) uptake in ARH-mutant/knockout HLCs compared to control HLCs. In conclusion, we determined that the recently described c.649G>T point mutation in LDLRAP1 induces absence of the LDLRAP1 protein, similar to what is seen following LDLRAP1 knockout. This causes a decreased, although not fully absent, LDL-uptake in ARH-mutant/knockout HLCs. As knockout of LDLRAP1 or presence of the c.649G>T point mutation results in absence of LDLRAP1 protein, residual LDL uptake might be regulated by LDLRAP1-independent internalization mechanisms. Patient-specific iPSC-derived HLCs can therefore be a powerful tool to further decipher LDLRAP1 mutations and function of the protein.",
+    "authors": [
+     "Parisa Nikasa",
+     "Tine Tricot",
+     "Nejat Mahdieh",
+     "Hossein Baharvand",
+     "Mehdi Totonchi",
+     "Mohammad Saeid Hejazi",
+     "Catherine M. Verfaillie"
+    ],
+    "journal": "Stem cells and development",
+    "issn": "1547-3287",
+    "volumeIssue": "30(14)",
+    "language": "eng",
+    "publicationDate": "2021-06-08",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 11,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Adaptor Proteins, Signal Transducing",
+     "Hepatocytes",
+     "Homozygous Familial Hypercholesterolemia",
+     "Humans",
+     "Hypercholesterolemia",
+     "Induced Pluripotent Stem Cells",
+     "Receptors, LDL"
+    ],
+    "keywords": [
+     "LDL uptake",
+     "LDLRAP1",
+     "autosomal recessive hypercholesterolemia",
+     "disease modeling",
+     "hepatocyte-like cells",
+     "induced pluripotent stem cell"
+    ],
+    "substances": [
+     "Adaptor Proteins, Signal Transducing",
+     "Receptors, LDL"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

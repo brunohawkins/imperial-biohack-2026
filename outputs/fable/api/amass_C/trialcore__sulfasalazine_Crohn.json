@@ -1,0 +1,914 @@
+{
+ "core": "trialcore",
+ "query": "sulfasalazine Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_RpfSrWe7CLQ2rDXYkDWJBsu3ozu",
+    "nctId": "NCT06060301",
+    "registryId": "NCT06060301",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06060301",
+    "url": "https://clinicaltrials.gov/study/NCT06060301",
+    "briefTitle": "Topical Sulfasalazine and Oral Lichen Planus",
+    "officialTitle": "Adjunctive Effect of Topical Sulfasalazine for Oral Lichen Planus Management: A Randomized Clinical Trial",
+    "briefSummary": "Oral lichen planus (OLP) is a chronic in\ufb02ammatory disease that affects the mucosal membrane. T-cell mediated damage against the mucosal epithelial cells is implicated in the pathogenesis of OLP, although the exact mechanism is unknown.\nSulfasalazine is extensively used in in\ufb02ammatory bowel disease and is effective on immune-related in\ufb02ammatory disease such as Crohn's disease, rheumatoid arthritis, and Behcet's disease. In spite of its effectiveness, the anti-in\ufb02ammatory mechanism is not clearly understood.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "ACTIVE_NOT_RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-03-01",
+    "primaryCompletionDate": "2024-09-01",
+    "completionDate": "2024-10-20",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 46,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Cairo University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Cairo University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_ZWDrHR9B4QwbvK2NpvvHpefkoEz",
+      "name": "Cairo University",
+      "rorId": "03q21mh05",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Corticosteroids",
+     "Oral Lichen Planus",
+     "Topical Sulfasalazine"
+    ],
+    "conditionMeshTerms": [
+     "Lichen Planus, Oral"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "corticosteroids",
+     "sulfasalazine 500 MG"
+    ],
+    "interventionMeshTerms": [
+     "Adrenal Cortex Hormones",
+     "Orabase",
+     "Sulfasalazine"
+    ],
+    "facilityCountries": [
+     "EG"
+    ],
+    "keywords": [],
+    "orgStudyId": "Faculty of Dentistry, Cairo",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "NAS",
+     "sign scoring scale of Thongprasom"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 30,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Control group (C group)",
+      "description": "The 23 patients categorized as control group (C group) will receive topical corticosteroids gel only 4 times per day. The treatment regimen will be continued for 4 weeks."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "study group (S group)",
+      "description": "The patients will use topical sulfasalazine prepared by dissolving one tablet of commercially available in 100 ml of distilled water 4 times per day as a mouth wash combined with topical corticosteroids 4 times per day as a topical gel in an alternate sequence."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_LKSHnOFyjvcZM4QxyJgAS1jFgtI",
+    "nctId": "NCT06293378",
+    "registryId": "NCT06293378",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06293378",
+    "url": "https://clinicaltrials.gov/study/NCT06293378",
+    "briefTitle": "Safety and Effectiveness of Sulfasalazine in the Treatment of Liver Fibrosis/Cirrhosis.",
+    "officialTitle": "Safety and Effectiveness of Sulfasalazine in the Treatment of Liver Fibrosis/Cirrhosis.",
+    "briefSummary": "This is a controlled, observational clinical study initiated by investigators to investigate the efficacy and safety of sulfasalazine in the treatment of cirrhosis in patients with cirrhosis. Four cohorts were planned: primary biliary cirrhosis, hepatitis B and C cirrhosis, and alcoholic cirrhosis. The four groups were divided into experimental group and control group, and the experimental group: each group of patients was orally treated sulfasalazine for 12 months, taken three times a day, each time taking 0.5g. The control group did not take sulfasalazine. After 12 months, Observe changes in patients' biochemical and imaging indicators, liver stiffness values, fecal microbiota, and metabolites before and after the use of sulfasalazine.",
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-02-01",
+    "primaryCompletionDate": "2028-10-10",
+    "completionDate": "2028-10-10",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 330,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "The Second Affiliated Hospital of Chongqing Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The Second Affiliated Hospital of Chongqing Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Px7XNOJGBnOZVjNItJgWjeS3koN",
+      "name": "Second Affiliated Hospital of Chongqing Medical University",
+      "rorId": "00r67fz39",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Cirrhosis, Liver",
+     "Fibrosis, Liver"
+    ],
+    "conditionMeshTerms": [
+     "Liver Cirrhosis"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Sulfasalazine enteric-coated tablets",
+     "Sulfasalazine enteric-coated tablets",
+     "Sulfasalazine enteric-coated tablets",
+     "Sulfasalazine enteric-coated tablets"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "Pengmingli",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Hepatic fibrosis",
+     "Serum \u03b3-glutamyl transpeptidase (GGT)",
+     "Serum alanine aminotransferase (ALT)",
+     "Serum alkaline phosphatase (ALP)",
+     "Serum aspartate aminotransferase(AST)",
+     "Serum bile acids",
+     "Serum bilirubin"
+    ],
+    "secondaryOutcomeMeasures": [
+     "The gut microbiota and metabolites."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort D\uff1aPatients with alcoholic liver fibrosis/cirrhosis were treated with sulfasalazine",
+      "description": "60 cases with alcoholic cirrhosis were collected , 30 cases continued the current treatment and 30 patients were taking sulfasalazine for 12 months of follow-up observation. During 12 months of treatment at the time of enrollment and the 1st/3rd/6th/9th/12th months, the liver function, fecal flora, liver fibrosis and immune related indexes were detected."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort B\uff1aPatients with HBV were treated with sulfasalazine",
+      "description": "Cohort B: 60 cases with hepatitis B cirrhosis were collected , 30 cases continued the current treatment(people with hepatitis B cirrhosis continue to take antivirals), and 30 patients were taking sulfasalazine for 12 months of follow-up observation. During 12 months of treatment, at the time of enrollment and the 1st/3rd/6th/9th/12th months, the liver function, fecal flora, liver fibrosis and immune related indexes were detected."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort C\uff1aPatients with HCV were treated with sulfasalazine",
+      "description": "Cohort C: 60 cases with hepatitis C cirrhosis were collected\uff0c30 cases continued the current treatment(people with hepatitis C cirrhosis continue to take antivirals), and30 patients were taking sulfasalazine for 12 months of follow-up observation. During 12 months of treatment, at the time of enrollment and the 1st/3rd/6th/9th/12th months, the liver function, fecal flora, liver fibrosis and immune related indexes were detected."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort A\uff1aPatients with PBC were treated with sulfasalazine",
+      "description": "PBC treatment group:\n1. PBC patients with poor response to UDCA after treatment: 30 patients continued to take UDCA 13-15mg/kg , 30 patients took UDCA 13-15mg/kg +SASP (0.5g orally three times a day), 30 patients took SASP (0.5g orally three times a day) for 12 months of follow-up observation. During 12 months of treatment, at the time of enrollment and the 1st/3rd/6th/9th/12th months, the liver function, fecal flora, liver fibrosis and immune related indexes were detected.\n2. Newly treated PBC patients: 30 patients took UDCA 13-15mg/kg and 30 patients took UDCA 13-15mg/kg +SASP (0.5g orally three times a day) for 12 months of follow-up observation. During 12 months of treatment, at the time of enrollment and the 1st/3rd/6th/9th/12th months, the liver function, fecal flora, liver fibrosis and immune related indexes were detected."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_VF0sdpWTV2w5d2BqRmhn76V4aHM",
+    "nctId": "NCT06134388",
+    "registryId": "NCT06134388",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06134388",
+    "url": "https://clinicaltrials.gov/study/NCT06134388",
+    "briefTitle": "Sulfasalazine in Patients With Metastatic Colorectal Cancer",
+    "officialTitle": "Clinical Study Evaluating the Efficacy and Safety of Sulfasalazine in Patients With Metastatic Colorectal Cancer",
+    "briefSummary": "The aim of this study is to evaluate the potential efficacy and safety of sulfasalazine in patients with metastatic colorectal cancer.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-09-01",
+    "primaryCompletionDate": "2025-09-30",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tanta University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tanta University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_1p1En1EsETLPu1weyB3oJNTukmJ",
+      "name": "Tanta University",
+      "rorId": "016jp5b92",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Metastatic Colorectal Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Colorectal Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Sulfasalazine"
+    ],
+    "interventionMeshTerms": [
+     "Sulfasalazine"
+    ],
+    "facilityCountries": [
+     "EG"
+    ],
+    "keywords": [
+     "mCRC",
+     "Sulfasalazine"
+    ],
+    "orgStudyId": "Sulfasalazine 2023",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Evaluating the change in the serum level of Bcl-2 associated X protein (Bax)",
+     "Evaluating the change in the serum level of Ferritin",
+     "Evaluating the change in the serum level of Nuclear factor-kappa B (NF-kB)",
+     "Evaluating the change in the serum level of Superoxide dismutase (SOD)",
+     "Investigating the possible efficacy of sulfasalazine through evaluation of its impact on disease control rate (DCR).",
+     "Investigating the possible efficacy of sulfasalazine through evaluation of its impact on overall response rate (ORR)."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Evaluating the one-year overall survival (1-year OS)",
+     "Evaluating the progression free survival (PFS)",
+     "Evaluating the safety and tolerability of sulfasalazine through investigating Hematological parameters (hemoglobin (mg/dL), erythrocytes (cells/\u03bcL), leukocytes (cells/\u03bcL), platelets (cells/\u03bcL) and absolute neutrophil count (cells/\u03bcL)).",
+     "Evaluating the safety and tolerability of sulfasalazine through investigating Liver function test.",
+     "Evaluating the safety and tolerability of sulfasalazine through investigating Renal function test (serum creatinine (mg/dL), blood urea nitrogen (mg/dL) and creatinine clearance (mL/min))."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "NO_INTERVENTION",
+      "title": "Control Group",
+      "description": "This group will include 25 patients who will be scheduled to receive 6 cycles of 5-Fluorouracil and Oxaliplatin- based regimens every 2 weeks for 3 months."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Sulfasalazine Group",
+      "description": "This group will include 25 patients who will be scheduled to receive 6 cycles of 5-Fluorouracil and Oxaliplatin- based regimens every 2 weeks plus sulfasalazine (1 gram orally twice daily) for 3 months."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PKHQDqHNFmxPmau6Tyd27ePh73c",
+    "nctId": null,
+    "registryId": "EUCTR2004-004083-77-CZ",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2004-004083-77",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2004-004083-77",
+    "briefTitle": "A Randomised, International, Multicenter Study to assess the Efficacy and Safety of Mesalazine EC tablets 500 mg (4.5g/daily) and Salofalk\u00ae tablets 500 mg (4.5 g/daily) in the Treatment of Moderate Active Crohn disease",
+    "officialTitle": "A Randomised, International, Multicenter Study to assess the Efficacy and Safety of Mesalazine EC tablets 500 mg (4.5g/daily) and Salofalk\u00ae tablets 500 mg (4.5 g/daily) in the Treatment of Moderate Active Crohn disease",
+    "briefSummary": "Main Objective: To determine if the study drug (Mesalazine EC tablets 500 mg) is at least as effective (non-inferiority testing) as the comparative medication (Salofalk\u00ae tablets 500 mg) in the common dose regimen 3\u00d7 3 tbl (= 4.5 g/daily) based on remission rate in both groups.\n\nSecondary Objective: To determine the safety and tolerability of Mesalazine EC tablets 500 mg.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2004-12-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 436,
+    "enrollmentType": null,
+    "sponsorName": "Disphar International B.V.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Disphar International B.V.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_21EtARSwhZCfClx18bEqIPK3Vlg",
+      "name": "Disphar International (Netherlands)",
+      "rorId": "02ts4qr04",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderate active Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Mesalazine EC 500 mg",
+     "mesalazine",
+     "Salofalk 500 mg"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CZ"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NO 002 CS 001"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Proportions of patients considered to have achieved clinical remission (final CDAI score < 150 points)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2SziujmZohhnR3340XeVU50WDN8",
+    "nctId": null,
+    "registryId": "EUCTR2005-001186-34-ES",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2005-001186-34",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2005-001186-34",
+    "briefTitle": "Utilidad del tratamiento precoz con azatioprina en la enfermedad de Crohn (EC). Impacto en el mantenimiento de la remisi\u00f3n de la EC y en la prevenci\u00f3n del desarrollo de un fenotipo fistulizante. - AZTEC",
+    "officialTitle": "Utilidad del tratamiento precoz con azatioprina en la enfermedad de Crohn (EC). Impacto en el mantenimiento de la remisi\u00f3n de la EC y en la prevenci\u00f3n del desarrollo de un fenotipo fistulizante. - AZTEC",
+    "briefSummary": "Main Objective: Evaluar la utilidad del uso precoz de azatioprina, tras el diagn\u00f3stico de EC, para prevenir la aparici\u00f3n de recidivas y evitar el desarrollo de un fenotipo fistulizante.\n\nSecondary Objective:",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2005-11-17",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 260,
+    "enrollmentType": null,
+    "sponsorName": "Julian Pan\u00e9s",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Julian Pan\u00e9s",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Utilidad del tratamiento precoz con azatioprina en la enfermedad de Crohn (EC). Impacto en el mantenimiento de la remisi\u00f3n de la EC y en la prevenci\u00f3n del desarrollo de un fenotipo fistulizante"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Imurel",
+     "Azatioprina"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "AZTEC"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): El objetivo principal del estudio es evaluar la utilidad del uso precoz de azatioprina tras el diagn\u00f3stico para mantener la remisi\u00f3n de la EC, as\u00ed como tambi\u00e9n para evitar el desarrollo de un fenotipo fistulizante, reducir la utilizaci\u00f3n de esteroides, disminuir el n\u00famero de ingresos hospitalarios, disminuir la necesidad de realizar tratamiento quir\u00fargico y mejorar la calidad de vida de estos pacientes. Variables primarias de eficacia: Se establece de antemano una variable primaria de eficacia: Porcentaje de pacientes que, una vez inducida la remisi\u00f3n tras el brote inicial de la EC, se mantienen en remisi\u00f3n libre de esteroides al finalizar el estudio. Variables secundarias de eficacia: 1)Porcentaje de pacientes que mantienen un fenotipo no fistulizante (seg\u00fan la clasificaci\u00f3n de Viena) al finalizar el estudio. 2)Porcentaje de pacientes que mantienen un fenotipo no fistulizante (seg\u00fan la clasificaci\u00f3n de Viena) al finalizar el estudio, en el subgrupo de pacientes que poseen un genotipo 4G/4G del PAI-1, as\u00ed como en subgrupos de pacientes portadores de otros marcadores gen\u00e9ticos asociados a un mayor riesgo de desarrollar un fenotipo fistulizante. 3)Tiempo transcurrido hasta la aparici\u00f3n de la primera recidiva, una vez inducida la remisi\u00f3n tras el brote inicial de la EC. 4)Porcentaje de pacientes que, una vez inducida la remisi\u00f3n tras el brote inicial de la EC, se mantienen en remisi\u00f3n a los 6, 12 y 18 meses de iniciar el estudio, en cada rama de tratamiento. 5)N\u00famero recidivas ocurridas a lo largo del estudio, en cada rama de tratamiento. 6)Porcentaje de pacientes que requieren esteroides a lo largo del estudio, en cada rama de tratamiento. 7)Dosis media de prednisona (o esteroide equivalente) acumulada a lo largo del estudio, en cada rama de tratamiento. 8)Porcentaje de pacientes que presentan criterios de corticodependencia a lo largo del estudio, en cada rama de tratamiento. 9)Porcentaje de pacientes que requieren hospitalizaci\u00f3n a lo largo del estudio, en cada rama de tratamiento. 10)N\u00famero de hospitalizaciones a lo largo del estudio, en cada rama de tratamiento. 11)Porcentaje de pacientes que requieren cirug\u00eda a lo largo del estudio, en cada rama de tratamiento. 12)N\u00famero de intervenciones quir\u00fargicas necesarias a lo largo del estudio, en cada rama de tratamiento. 13)Mejora en la calidad de vida (medida mediante los \u00edndices IBDQ-36 y EuroQoL), observada a los 6, 12 y 18 meses de iniciar el estudio, en cada rama de tratamiento. Variable primaria de seguridad: 1) N\u00famero de pacientes que han presentado un efecto adverso grave a lo largo del estudio. Variables secundarias de seguridad: 1)N\u00famero de pacientes que han presentado anemia macroc\u00edtica, leucopenia o plaquetopenia a lo largo del estudio. 2)N\u00famero de pacientes que han presentado una elevaci\u00f3n significativa de las transaminasas (superior al doble de los valores normales) a lo largo del estudio. 3)N\u00famero de pacientes que han presentado una elevaci\u00f3n significativa de los enzimas de colestasis (superior al doble de los valores normales) a lo largo del estudio. 4)N\u00famero de pacientes que han presentado una pancreatitis aguda a lo largo del estudio. 5)N\u00famero total de efectos adversos aparecidos en cada grupo de tratamiento. 6)N\u00famero de pacientes que abandonan precozmente el estudio debido a la aparici\u00f3n de efectos adversos relacionados con el tratamiento."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_MXs35HzZD7ulosbmpsUhXq2P2LZ",
+    "nctId": null,
+    "registryId": "IRCT20180620040164N74",
+    "sourceRegistry": "irct",
+    "sourceUrl": "https://irct.behdasht.gov.ir/trial/81131",
+    "url": "https://irct.behdasht.gov.ir/trial/81131",
+    "briefTitle": "Comparative in vivo evaluation of 2 Sulfasalazine 500 mg Tablet formulations.",
+    "officialTitle": "Comparative bioequivalence study of Sulfasalazine 500 Tablet of Tehran Darou Pharmamaveutical Co. and Sulfasalazine \u00ae of Hexal as reference in 24 healthy male under fasting.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-01-31",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 24,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tehran Darou Pharmaceutical Co.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tehran Darou Pharmaceutical Co.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Other long term (current) drug therapy"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Intervention 1: Intervention group 1: Sulfasalazine 500 mg Tablet, produced by Tehran Darou is the test product. In each period, 12 of 24 subjects will be given a single oral dose of this product. After 7-day wash-out period the intervention 2 will be given to these subjects. Intervention 2: Intervention group 2: Sulfasalazine 500 mg Tablet, produced by Hexal is the reference product. In each period, 12 of 24 subjects will be given a single oral dose of this product. After 7-day wash-out period the intervention 1will be given to these subjects."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Peak Plasma Concentration (Cmax). (Timepoint: 14 blood samples will be withdrawn pre-dose and at 1, 2, 2.5, 3, 3.5, 4, 4.5, 5, 6, 7, 8, 11, 24 and 48 hours after intervention. Method of measurement: using non-compartmental model of Win-Nonlin Professional software version 3.2.A (Pharsight Corporation, USA).)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "AUC (Area Under the Concentration-Time Curve). (Timepoint: 14 blood samples will be withdrawn pre-dose and at 1, 2, 2.5, 3, 3.5, 4, 4.5, 5, 6, 7, 8, 11, 24 and 48 hours after intervention. Method of measurement: using non-compartmental model of Win-Nonlin Professional software version 3.2.A (Pharsight Corporation, USA).)"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": 45,
+    "sex": "MALE",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_3pclB3JqgjBgab02jGNeUXJi2hK",
+    "nctId": null,
+    "registryId": "ChiCTR2600116822",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=303593",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=303593",
+    "briefTitle": "Sulfasalazine combined with fruquintinib and sintilimab? for ?third-line or later treatment of advanced pMMR/MSS colorectal cancer: an open-label, single-arm, exploratory study.",
+    "officialTitle": "Sulfasalazine combined with fruquintinib and sintilimab? for ?third-line or later treatment of advanced pMMR/MSS colorectal cancer: an open-label, single-arm, exploratory study.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-01-15",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-10-24",
+    "hasResults": false,
+    "enrollment": 37,
+    "enrollmentType": null,
+    "sponsorName": "The First Afliated Hospital of Anhui Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The First Afliated Hospital of Anhui Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_rKIS7enaGeXbgqGZtPZfVVeccC",
+      "name": "Anhui Medical University",
+      "rorId": "03xb04968",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Colorectal cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Sulfasalazine combined with fruquintinib and sintilimab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Objective Response Rate (ORR)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Overall survival period",
+     "Duration of relief",
+     "Disease control rate",
+     "Progression-free survival period"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_4IDL8gRTGuhofrv9YXin1DG4zzG",
+    "nctId": null,
+    "registryId": "NL-OMON45688",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/45688",
+    "url": "https://onderzoekmetmensen.nl/en/trial/45688",
+    "briefTitle": "Diet as add on therapy for active Crohn*s disease",
+    "officialTitle": "Diet as add on therapy for active Crohn*s disease - Diet and Crohn*s disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-05-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Leids Universitair Medisch Centrum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Leids Universitair Medisch Centrum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NKASvLgQosWvZRkIVGbjEtaTmW2",
+      "name": "Leiden University Medical Center",
+      "rorId": "05xvt9f17",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Crohn",
+     "diet"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL60573.058.17"
+    ],
+    "primaryOutcomeMeasures": [
+     "The study period will last for 6 months, and the primary outcome measure will be adherence to the diet and diet related quality of life."
+    ],
+    "secondaryOutcomeMeasures": [
+     "* Symptoms (CDAI) (standard medical care) * Fecal calprotectin at baseline, 3 and 6 months (standard medical care) * C-reactive protein at baseline, 3 and 6 months (standard medical care) * Health related quality of life, as measured using sIBDQ * Nutritional status and anthropometry (body weight, hand grip strength) * Diet quality (MDS-score) and food intake (3-day food diary) * Fibroscan analysis to assess effect of the diet on liver fat content * Waist hip ratio (as a marker for visceral adiposity) * Fitmate analysis to make a personalized metabolic expenditure estimation * BIVA analysis (baseline en 6 maanden) * AGE reader (baseline en 6 maanden)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_XBSexwkwMGXAj6OSu5i5TGBzxLr",
+    "nctId": null,
+    "registryId": "CTRI/2020/03/024181",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=40679",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=40679",
+    "briefTitle": "Effect of Sulfasalazine On Seminal Parameters",
+    "officialTitle": "Effect of sulfasalazine on seminal parameters - an observational study",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-03-24",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "Dr Debasis Bisoi",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Dr Debasis Bisoi",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid arthritis with rheumatoid factor, unspecified",
+     "Spondylopathy in diseases classified elsewhere",
+     "Ulcerative colitis, unspecified",
+     "Unspecified inflammatory spondylopathy"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Sulfasalazine tablets",
+     "methotrexate",
+     "etanercept injection",
+     "Infliximab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NIL"
+    ],
+    "primaryOutcomeMeasures": [
+     "1. Change in seminal parameters from the baseline at the end of the study i.e. 3 months in patients with spondyloarthritis , rheumatoid arthritis, ulcerative colitis. 2. Adverse reactions reported in patients with spondyloarthritis , rheumatoid arthritis, ulcerative colitis (Timepoint: at baseline and at 90 days)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in complete blood count parameters from baseline to the end of study in patients with spondyloarthritis , rheumatoid arthritis, ulcerative colitis . (Timepoint: baseline and at 3 months)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

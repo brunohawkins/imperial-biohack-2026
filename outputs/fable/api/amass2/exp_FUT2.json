@@ -1,0 +1,268 @@
+{
+ "core": "biomedcore",
+ "query": "FUT2 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_DjFGzyZTCAkm0uQAeykol8r6W64",
+    "pmid": "38897123",
+    "pmcid": null,
+    "doi": "10.1016/j.intimp.2024.112512",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38897123/",
+    "title": "Fut2 deficiency aggravates chronic colitis through 2-oxindole-AHR mediated cGAS-STING pathway",
+    "abstract": "OBJECTIVE: \nThis study aims to disclose how loss of fucosyltransferase 2 (Fut2) impacts intestinal inflammation through cGAS-STING pathway that is closely associated with gut microbiota, and which microbial metabolite improves colitis in Fut2 deficiency.\nMETHODS: \nChronic colitis was induced in intestinal epithelial Fut2 knock out mice (Fut2\u25b3IEC), whose intestinal inflammation and activity of cGAS-STING pathway were evaluated. 16S rRNA sequencing and metabolomics were performed using intestinal samples. 2-oxindole was used to treat RAW264.7 cells and Fut2\u25b3IEC mice with colitis (Fut2\u25b3IEC-DSS) to investigate the effect of 2-oxindole on cGAS-STING response and intestinal inflammation.\nRESULTS: \nFut2 loss exacerbated chronic colitis in mice, manifested by declined body weight, reduced colon length, increased disease activity index (DAI) and more colon injury in Fut2\u25b3IEC-DSS mice compared with WT-DSS (wild type mice with colitis). Lack of Fut2 promoted activation of cGAS-STING pathway. Fut2 deficiency had a primary impact on colonic microbiota, as shown by alteration of microbial diversity and structure, as well as decreased Lactobacillus. Metabolic structure and tryptophan metabolism in colonic luminal microbiota were also influenced by Fut2 loss. Fut2 deficiency also led to decreased levels of aryl hydrocarbon receptor (AHR) and its ligand 2-oxindole derived from tryptophan metabolism. 2-oxindole compromised cGAS-STING response through activating AHR in macrophages, and protected against intestinal inflammation and overactive cGAS-STING pathway in Fut2\u25b3IEC-DSS mice.\nCONCLUSION: \nFut2 deficiency promotes cGAS-STING pathway through suppressing 2-oxindole-AHR axis, ultimately facilitating the susceptibility to chronic colitis.",
+    "authors": [
+     "Gaichao Hong",
+     "Yajuan Zhao",
+     "Qingyuan Li",
+     "Side Liu"
+    ],
+    "journal": "International immunopharmacology",
+    "issn": "1567-5769",
+    "volumeIssue": "137",
+    "language": "eng",
+    "publicationDate": "2024-06-18",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 6,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Humans",
+     "Male",
+     "Mice",
+     "Chronic Disease",
+     "Colitis",
+     "Colon",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Fucosyltransferases",
+     "Gastrointestinal Microbiome",
+     "Membrane Proteins",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Nucleotidyltransferases",
+     "Oxindoles",
+     "RAW 264.7 Cells",
+     "Receptors, Aryl Hydrocarbon",
+     "Signal Transduction",
+     "Cyclic Guanosine Monophosphate-Adenosine Monophosphate Synthase",
+     "STING Protein",
+     "Galactoside 2-alpha-L-fucosyltransferase"
+    ],
+    "keywords": [
+     "2-oxindole",
+     "AHR",
+     "Chronic colitis",
+     "Fut2",
+     "cGAS-STING"
+    ],
+    "substances": [
+     "Dextran Sulfate",
+     "Fucosyltransferases",
+     "Membrane Proteins",
+     "Nucleotidyltransferases",
+     "Oxindoles",
+     "Receptors, Aryl Hydrocarbon",
+     "cGAS protein, mouse",
+     "Cyclic Guanosine Monophosphate-Adenosine Monophosphate Synthase",
+     "Sting1 protein, mouse",
+     "STING Protein",
+     "Fut2 protein, mouse",
+     "Galactoside 2-alpha-L-fucosyltransferase"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_Wl8rZw2qwGWUcoESSXAKy5rPGwM",
+    "pmid": "33722220",
+    "pmcid": "PMC7958775",
+    "doi": "10.1186/s12929-021-00711-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33722220/",
+    "title": "Gut microbiota-mediated lysophosphatidylcholine generation promotes colitis in intestinal epithelium-specific Fut2 deficiency",
+    "abstract": "BACKGROUND AND AIMS: \nPrevious study disclosed Fucosyltransferase 2 (Fut2) gene as a IBD risk locus. This study aimed to explore the mechanism of Fut2 in IBD susceptibility and to propose a new strategy for the treatment of IBD.\nMETHODS: \nIntestinal epithelium-specific Fut2 knockout (Fut2\u25b3IEC) mice was used. Colitis was induced by dextran sulfate sodium (DSS). The composition and diversity of gut microbiota were assessed via 16S rRNA analysis and the metabolomic findings was obtained from mice feces via metabolite profiling. The fecal microbiota transplantation (FMT) experiment was performed to confirm the association of gut microbiota and LPC. WT mice were treated with Lysophosphatidylcholine (LPC) to verify its impact on colitis.\nRESULTS: \nThe expression of Fut2 and \u03b1-1,2-fucosylation in colonic tissues were decreased in patients with UC (UC vs. control, P = 0.036) and CD (CD vs. control, P = 0.031). When treated with DSS, in comparison to WT mice, more severe intestinal inflammation and destructive barrier functions in Fut2\u25b3IEC mice was noted. Lower gut microbiota diversity was observed in Fut2\u25b3IEC mice compared with WT mice (p < 0.001). When exposed to DSS, gut bacterial diversity and composition altered obviously in Fut2\u25b3IEC mice and the fecal concentration of LPC was increased. FMT experiment revealed that mice received the fecal microbiota from Fut2\u25b3IEC mice exhibited more severe colitis and higher fecal LPC concentration. Correlation analysis showed that the concentration of LPC was positively correlated with four bacteria-Escherichia, Bilophila, Enterorhabdus and Gordonibacter. Furthermore, LPC was proved to promote the release of pro-inflammatory cytokines and damage epithelial barrier in vitro and in vivo.\nCONCLUSION: \nFut2 and \u03b1-1,2-fucosylation in colon were decreased not only in CD but also in UC patients. Gut microbiota in Fut2\u25b3IEC mice is altered structurally and functionally, promoting generation of LPC which was proved to promote inflammation and damage epithelial barrier.",
+    "authors": [
+     "Xuelian Tang",
+     "Weijun Wang",
+     "Gaichao Hong",
+     "Caihan Duan",
+     "Siran Zhu",
+     "Yuen Tian",
+     "Chaoqun Han",
+     "Wei Qian",
+     "Rong Lin",
+     "Xiaohua Hou"
+    ],
+    "journal": "Journal of biomedical science",
+    "issn": "1021-7770",
+    "volumeIssue": "28(1)",
+    "language": "eng",
+    "publicationDate": "2021-03-15",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 165,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Bacteria",
+     "Colitis",
+     "Fucosyltransferases",
+     "Gastrointestinal Microbiome",
+     "Humans",
+     "Intestinal Mucosa",
+     "Lysophosphatidylcholines",
+     "Mice",
+     "Mice, Transgenic",
+     "Galactoside 2-alpha-L-fucosyltransferase"
+    ],
+    "keywords": [
+     "Fut2",
+     "Gut microbiota",
+     "IBD",
+     "LPC"
+    ],
+    "substances": [
+     "Fucosyltransferases",
+     "Lysophosphatidylcholines",
+     "Galactoside 2-alpha-L-fucosyltransferase"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_VECDkQQDlQTetW05yWj6yxPCUdI",
+    "pmid": "36739428",
+    "pmcid": "PMC9899399",
+    "doi": "10.1186/s12967-023-03906-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36739428/",
+    "title": "Intestinal epithelium-specific Fut2 deficiency promotes colorectal cancer through down-regulating fucosylation of MCAM",
+    "abstract": "BACKGROUND: \nOur previous study showed that fucosyltransferase 2 (Fut2) deficiency is closely related to colitis. Colitis increases the risk for the development of colorectal cancer (CRC). This study aimed to investigate the effect and underlying mechanism of action of Fut2 in CRC.\nMETHODS: \nIntestinal epithelium-specific Fut2 knockout (Fut2\u25b3IEC) mice were used in this study. CRC was induced using azoxymethane (AOM) and dextran sulfate sodium (DSS). Immunofluorescence was used to examine the fucosylation levels. Proteomics and N-glycoproteomics analyses, Ulex Europaeus Agglutinin I (UEA-I) affinity chromatography, immunoprecipitation, and rescue assay were used to investigate the mechanism of Fut2 in CRC.\nRESULTS: \nThe expression of Fut2 and \u03b1-1,2-fucosylation was lower in colorectal tumor tissues than in the adjacent normal tissues of AOM/DSS-induced CRC mice. More colorectal tumors were detected in Fut2\u25b3IEC mice than in control mice, and significant downregulation of melanoma cell adhesion molecule (MCAM) fucosylation was detected in the colorectal tumor tissues of Fut2\u25b3IEC mice. Overexpression of Fut2 inhibited cell proliferation, invasion and tumor metastasis in vivo and in vitro in SW480 and HCT116 cells. Moreover, fucosylation of MCAM may be a mediator of Fut2 in CRC. Peracetylated 2-F-Fuc, a fucosyltransferase inhibitor, repressed fucosylation modification of MCAM and reversed the inhibitory effects of Fut2 overexpression on SW480 cell proliferation, migration, and invasion. Our results indicate that Fut2 deficiency in the intestinal epithelium promotes CRC by downregulating the fucosylation of MCAM.\nCONCLUSIONS: \nThe regulation of fucosylation may be an potential therapy for CRC, especially in patients with Fut2 gene defects.",
+    "authors": [
+     "Weijun Wang",
+     "Xuelian Tang",
+     "Caihan Duan",
+     "Shuxin Tian",
+     "Chaoqun Han",
+     "Wei Qian",
+     "Xin Jiang",
+     "Xiaohua Hou",
+     "Rong Lin"
+    ],
+    "journal": "Journal of translational medicine",
+    "issn": "1479-5876",
+    "volumeIssue": "21(1)",
+    "language": "eng",
+    "publicationDate": "2023-02-04",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 15,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Mice",
+     "Colitis",
+     "Colorectal Neoplasms",
+     "Dextran Sulfate",
+     "Fucosyltransferases",
+     "Intestinal Mucosa",
+     "Galactoside 2-alpha-L-fucosyltransferase",
+     "CD146 Antigen"
+    ],
+    "keywords": [
+     "CRC",
+     "Colorectal cancer",
+     "Fucosylation",
+     "Fut2",
+     "MCAM"
+    ],
+    "substances": [
+     "Dextran Sulfate",
+     "Fucosyltransferases",
+     "Galactoside 2-alpha-L-fucosyltransferase",
+     "Mcam protein, mouse",
+     "CD146 Antigen"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_HpWTsvqQeJRVoggzEHZI1bmaia2",
+    "pmid": "39690194",
+    "pmcid": "PMC12515383",
+    "doi": "10.1038/s41564-024-01873-w",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39690194/",
+    "title": "Bacterial and host fucosylation maintain IgA homeostasis to limit intestinal inflammation in mice",
+    "abstract": "Inflammatory bowel disease is associated with several genetic risk loci. Loss-of-function mutation in the \u03b11,2-fucosyltransferase (fut2) gene, which alters fucosylation on the surface of intestinal epithelial cells, is one example. However, whether bacterial fucosylation can contribute to gut inflammation is unclear. Here we show that host fucosylation status influences fucosylation biosynthesis by gut commensal bacteria. Mice colonized with faecal microbiota of Fut2 knockout mice or Bacteroides fragilis with lower surface fucosylation are predisposed to colitis. This was supported by human cohort data showing that bacterial fucosylation levels decrease in patients with inflammatory bowel disease and correlate with intestinal inflammation. Using a mouse model for Bacteroides fragilis to explore the role of fucosylation in gut immunity, we show that the fucosylation status of epithelial cells and bacteria is critical for maintaining B cell responses in the gut. Host-derived and dietary fucose mediate immunoglobulin A (IgA) recognition of gut microbiota, and this interaction facilitates the translocation of commensals to Peyer's patches and alters the immune landscape of Peyer's patches with increased germinal centre B cells and IgA-secreting antigen-specific B cells. Finally, dietary fucose enhances the IgA response against Salmonella and protects against systemic bacterial dissemination. This highlights the role of host and bacterial fucosylation in maintaining IgA homeostasis and immune escape mechanisms.",
+    "authors": [
+     "Chao Lei",
+     "Chao Luo",
+     "Zhishan Xu",
+     "Shu Ding",
+     "Mukesh K. Sriwastva",
+     "Gerald W. Dryden",
+     "Ting Wang",
+     "Manman Xu",
+     "Yi Han Tan",
+     "Qilong Wang",
+     "Xiaozhong Yang",
+     "Craig J. McClain",
+     "Zhongbin Deng"
+    ],
+    "journal": "Nature microbiology",
+    "issn": "2058-5276",
+    "volumeIssue": "10(1)",
+    "language": "eng",
+    "publicationDate": "2024-12-17",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-04-08",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 16,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Mice",
+     "Immunoglobulin A",
+     "Fucosyltransferases",
+     "Fucose",
+     "Gastrointestinal Microbiome",
+     "Homeostasis",
+     "Bacteroides fragilis",
+     "Mice, Knockout",
+     "Humans",
+     "Galactoside 2-alpha-L-fucosyltransferase",
+     "B-Lymphocytes",
+     "Inflammatory Bowel Diseases",
+     "Mice, Inbred C57BL",
+     "Disease Models, Animal",
+     "Intestinal Mucosa",
+     "Colitis",
+     "Peyer's Patches",
+     "Inflammation",
+     "Female"
+    ],
+    "keywords": [],
+    "substances": [
+     "Immunoglobulin A",
+     "Fucosyltransferases",
+     "Fucose",
+     "Galactoside 2-alpha-L-fucosyltransferase"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

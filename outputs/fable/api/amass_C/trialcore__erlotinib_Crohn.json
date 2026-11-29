@@ -1,0 +1,1111 @@
+{
+ "core": "trialcore",
+ "query": "erlotinib Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_4rhCYAscWJuJ4iio1XHnK5MVYSV",
+    "nctId": "NCT01470599",
+    "registryId": "NCT01470599",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01470599",
+    "url": "https://clinicaltrials.gov/study/NCT01470599",
+    "briefTitle": "A Open-Label Study Of CP-690,550 As Long-Term Therapy (48 Weeks) In Subjects With Crohn's Disease",
+    "officialTitle": "A Open-Label Extension Study Of CP-690,550 As Maintenance Therapy In Patients With Crohn's Disease",
+    "briefSummary": "The study hypothesis is to establish the safety and tolerability of long-term open-label (OL) CP-690,550 therapy in subjects with Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-04-30",
+    "primaryCompletionDate": "2016-07-31",
+    "completionDate": "2016-07-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 150,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Pfizer",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Pfizer",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+      "name": "Pfizer (United States)",
+      "rorId": "01xdqrp08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "CP-690,550",
+     "CP-690,550"
+    ],
+    "interventionMeshTerms": [
+     "tofacitinib"
+    ],
+    "facilityCountries": [
+     "NL",
+     "US",
+     "ES",
+     "DE",
+     "HU",
+     "JP",
+     "AU",
+     "ZA",
+     "CZ",
+     "IL",
+     "GR",
+     "FR",
+     "CA",
+     "UA",
+     "KR",
+     "BG",
+     "AT"
+    ],
+    "keywords": [],
+    "orgStudyId": "A3921086",
+    "secondaryIds": [
+     "2011-003622-27"
+    ],
+    "primaryOutcomeMeasures": [
+     "Adjudicated Gastrointestinal (GI) Perforation Events",
+     "Adjudicated Hepatic Injury Events",
+     "Adjudicated Interstitial Lung Disease (ILD) Events",
+     "Adjudicated Malignancy Events",
+     "Adjudicated Opportunistic Infection Events",
+     "Adjudicated Potential Cardiovascular Events"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline EQ-5D Utility Scores at Week 48/ET Visit",
+     "Change From Baseline EQ-5D VAS Scores at Week 8/ET Visit",
+     "Change From Baseline IBDQ Total Score and Domain Scores (Bowel Function, Emotional Status, Systemic Symptoms, and Social Function) at Week 48/ET Visit",
+     "Change From Baseline Observed CDAI Score by Week",
+     "Change From Baseline SF-36 Component and Domain Scores at Week 48/ET Visit",
+     "Corticosteroid Use Over Time",
+     "EQ-5D Visual Analogue Scale (VAS) Scores at Baseline and Week 8/ET Visit",
+     "EuroQoL 5 Dimensions Questionnaire (EQ-5D) Utility Scores at Baseline and Week 48/ET Visit",
+     "Inflammatory Bowel Disease Questionnaire (IBDQ) Total Score and Domain Scores (Bowel Function, Emotional Status, Systemic Symptoms, and Social Function) at Baseline and Week 48/ET Visit",
+     "Length of Hospitalizations Due to Crohn's Disease",
+     "Observed CDAI Score by Week",
+     "Observed Change From Baseline in Fecal Calprotectin by Week",
+     "Observed Change From Baseline in High Sensitivity C-reactive Protein (CRP) by Week",
+     "Percentage of Participants Achieving a Steroid-Free Clinical Remission at Week 48 - Among Subjects on Steroids at A3921086 Baseline",
+     "Percentage of Participants Hospitalized Due to Crohn's Disease",
+     "Percentage of Participants Switching From 5 mg BID to 10 mg BID or 10 mg BID to 5 mg BID After Initial Assignment by Visit",
+     "Percentage of Participants With a Response to the Patient-Reported Treatment Impact (PRTI) Assessment at Week 48/ET Visit by Category",
+     "Percentage of Participants With an IBDQ Total Score of Greater Than or Equal to (\u2265) 170 at Week 48/ET Visit",
+     "Percentage of Participants in Clinical Remission and Sustained Clinical Remission Among Participants in Clinical Remission at Baseline of This Study",
+     "Percentage of Participants in Clinical Remission and Sustained Clinical Remission Among Participants in Clinical Response (CDAI-100 Response) or Clinical Remission at Baseline of This Study",
+     "Percentage of Participants in Clinical Remission and Sustained Clinical Remission at Week 48",
+     "Short Form 36 Health Survey (SF-36) Component and Domain Scores at Baseline and Week 48/ET Visit",
+     "Time to Relapse Among Participants in Clinical Remission at Baseline"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 76,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2017-10-16",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "10mg BID",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "5mg BID",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_Gg2IbLraFNKjvzECMsPHY08aAlz",
+    "nctId": null,
+    "registryId": "EUCTR2008-003571-45-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-003571-45",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-003571-45",
+    "briefTitle": "A RANDOMIZED, DOUBLE-BLIND, PLACEBO-CONTROLLED, PARALLEL GROUP, MULTI-CENTER STUDY TO INVESTIGATE THE SAFETY AND EFFICACY OF CP-690,550 IN SUBJECTS WITH MODERATE TO SEVERE CROHN?S DISEASE - ND",
+    "officialTitle": "A RANDOMIZED, DOUBLE-BLIND, PLACEBO-CONTROLLED, PARALLEL GROUP, MULTI-CENTER STUDY TO INVESTIGATE THE SAFETY AND EFFICACY OF CP-690,550 IN SUBJECTS WITH MODERATE TO SEVERE CROHN?S DISEASE - ND",
+    "briefSummary": "Main Objective: The primary objective is to demonstrate efficacy of CP-690,550 in inducing a clinical response in subjects with moderate-to-severe Crohn?s disease.\n\nSecondary Objective: 1. To evaluate the safety and tolerability of oral CP-690,550 in subjects with active Crohn?s disease. 2. To further evaluate the efficacy of CP-690,550 in inducing clinical remission and to characterize the time to response and remission in subjects with active Crohn?s disease. 3. To characterize the pharmacokinetics of CP-690,550 in subjects with active Crohn?s disease. 4. To evaluate the effect of treatment of CP-690,550 on Quality Of Life in subjects with active Crohn?s disease. 5. To demonstrate the change from baseline in following biomarkers: CRP, fecal calprotectin.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-11-18",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 136,
+    "enrollmentType": null,
+    "sponsorName": "PFIZER",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "PFIZER",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_QUWEH9XQdI9hdnqNUPxoDS182LF",
+      "name": "Pfizer (United States)",
+      "rorId": "01xdqrp08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "CP-690,550 is being developed for the treatment of patients with moderate-to-severe Crohn?s disease, as defined by a baseline Crohn?s Disease Activity Index (CDAI) score of 220 to 450 inclusive",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "CP-690,550"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "HU",
+     "CZ",
+     "GB",
+     "NL",
+     "BE",
+     "FR",
+     "ES",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "A3921043",
+     "2008-003571-45-BE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Clinical response (Week 4) defined by a decrease in the Crohn?s disease activity index (CDAI) score (Appendix 1) of at least 70 points from baseline."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_QCnjL87irAAMxRPqYLBdicuJi4o",
+    "nctId": "NCT00032123",
+    "registryId": "NCT00032123",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00032123",
+    "url": "https://clinicaltrials.gov/study/NCT00032123",
+    "briefTitle": "Erlotinib in Treating Patients With Locally Advanced or Metastatic Stomach Cancer or Gastroesophageal Junction Cancer",
+    "officialTitle": "A Phase II Study Of OSI-774 (NSC 718781) In Unresectable Or Metastatic Adenocarcinoma Of The Stomach And Gastroesophageal Junction",
+    "briefSummary": "RATIONALE: Biological therapies such as erlotinib may interfere with the growth of tumor cells and slow the growth of the tumor.\nPURPOSE: Phase II trial to study the effectiveness of erlotinib in treating patients who have locally advanced or metastatic stomach cancer or cancer of the gastroesophageal junction.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2002-06-30",
+    "primaryCompletionDate": null,
+    "completionDate": "2006-05-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "SWOG Cancer Research Network",
+    "sponsorType": "NETWORK",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "SWOG Cancer Research Network",
+     "type": "NETWORK",
+     "organization": {
+      "amassId": "AMOC_SY6RLcfUCMR114qnAFf94CerU2A",
+      "name": "SWOG Cancer Research Network",
+      "rorId": "05n6zrm60",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Esophageal Cancer",
+     "Gastric Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Adenocarcinoma Of Esophagus",
+     "Esophageal Neoplasms",
+     "Stomach Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "erlotinib hydrochloride"
+    ],
+    "interventionMeshTerms": [
+     "Erlotinib Hydrochloride"
+    ],
+    "facilityCountries": [
+     "US",
+     "CA"
+    ],
+    "keywords": [
+     "adenocarcinoma of the esophagus",
+     "adenocarcinoma of the stomach",
+     "recurrent esophageal cancer",
+     "recurrent gastric cancer",
+     "stage IV esophageal cancer",
+     "stage IV gastric cancer"
+    ],
+    "orgStudyId": "CDR0000069259",
+    "secondaryIds": [
+     "SWOG-S0127"
+    ],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_SSBNIiONn7nemaJ65i9p7zx1CrK",
+    "nctId": "NCT00042055",
+    "registryId": "NCT00042055",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00042055",
+    "url": "https://clinicaltrials.gov/study/NCT00042055",
+    "briefTitle": "CP-461 for the Treatment of Crohn's Disease",
+    "officialTitle": "A Phase II Pilot Study of CP-461 in the Treatment of Moderately to Severely Active Crohn's Disease",
+    "briefSummary": "Patients with moderately to severely active Crohn's disease will be treated with oral CP-461 200 mg (2 x 100 mg capsules) twice-daily for 8 weeks.\nThe purpose of this study is to see if CP-461 improves the symptoms of Crohn's disease and/or the patient's quality of life. Patient's safety will be monitored throughout the study.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2002-07-31",
+    "primaryCompletionDate": null,
+    "completionDate": "2003-09-30",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Astellas Pharma Inc",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [
+     "Cell Pathways",
+     "OSI Pharmaceuticals"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Astellas Pharma Inc",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_2XXFGtOc8musQXSmRafFjybLtMb",
+      "name": "Astellas Pharma (Japan)",
+      "rorId": "01cjash87",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Cell Pathways",
+      "organization": null
+     },
+     {
+      "nameRaw": "OSI Pharmaceuticals",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "CP-461"
+    ],
+    "interventionMeshTerms": [
+     "(5-fluoro-2-methyl-1-(4-pyridyl)methylene-3-(N-benzyl)-indene)-acetamide hydrochloride"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "Crohn's Disease",
+     "Inflammatory Bowel Disease"
+    ],
+    "orgStudyId": "OSI-461-012",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_E45Q3pJpa7OqJY5Fl6ayveZqdOc",
+    "nctId": "NCT04172779",
+    "registryId": "NCT04172779",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT04172779",
+    "url": "https://clinicaltrials.gov/study/NCT04172779",
+    "briefTitle": "Erlotinib for Hepatocellular Carcinoma Chemoprevention",
+    "officialTitle": "Phase II Clinical Trial of Low-dose Erlotinib for Hepatocellular Carcinoma Chemoprevention",
+    "briefSummary": "This phase II randomized placebo-controlled trial studies low-dose erlotinib treatment to assess its efficacy and safety to prevent development of hepatocellular carcinoma in patients with advanced liver fibrosis or cirrhosis.",
+    "acronym": "ECHO-B",
+    "phase": "PHASE2",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2026-12-31",
+    "primaryCompletionDate": "2030-06-30",
+    "completionDate": "2030-08-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Texas Southwestern Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of Texas Southwestern Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_iSlsbWeOjzXRjxCt92ekrqmuyc",
+      "name": "The University of Texas Southwestern Medical Center",
+      "rorId": "05byvp690",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Advanced Liver Fibrosis",
+     "Cirrhosis, Liver"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Hepatocellular",
+     "Liver Cirrhosis"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "erlotinib hydrochloride",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Erlotinib Hydrochloride"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "chemoprevention",
+     "hepatocellular carcinoma"
+    ],
+    "orgStudyId": "STU-2019-1515",
+    "secondaryIds": [
+     "P50CA295495"
+    ],
+    "primaryOutcomeMeasures": [
+     "Modulation of serum protein signature associated with hepatocellular carcinoma (HCC) risk"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in quality of life (QOL)",
+     "Overall adverse event profile for erlotinib hydrochloride"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "PREVENTION",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Erlotinib treatment",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_WbQ6TIrfIAPQxyBr5SqMrGEKPNT",
+    "nctId": "NCT00072631",
+    "registryId": "NCT00072631",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00072631",
+    "url": "https://clinicaltrials.gov/study/NCT00072631",
+    "briefTitle": "Erlotinib (Tarceva (Trademark), OSI-774) in Treating Patients With Advanced Non-Small Cell Lung Cancer",
+    "officialTitle": "A Phase II, Open-label, Intra-patient Dose-escalation Study of Erlotinib in Patients With Advanced Non-small Cell Lung Cancer Who Have Failed Prior Chemotherapy",
+    "briefSummary": "The purpose of this study is to determine if erlotinib will improve disease at doses that produce its characteristic rash in patients with advanced Non-Small Cell Lung Cancer.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2003-11-05",
+    "primaryCompletionDate": "2007-03-14",
+    "completionDate": "2007-03-14",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 43,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "OSI Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "OSI Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Advanced Non Small Cell Lung Cancer",
+     "Failed Prior Chemotherapy"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Tarceva (Trademark) (erlotinib HCl, OSI-774)"
+    ],
+    "interventionMeshTerms": [
+     "Erlotinib Hydrochloride",
+     "Patents as Topic"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "EGFR",
+     "erlotinib",
+     "Non-Small Cell Lung Cancer",
+     "NSCLC",
+     "OSI-774",
+     "Tarceva"
+    ],
+    "orgStudyId": "OSI-774-202",
+    "secondaryIds": [
+     "Dose to Rash"
+    ],
+    "primaryOutcomeMeasures": [
+     "Feasibility of intrapatient dose escalation of erlotinib HCI to introduce a characteristic, target rash, and evaluate the effect on objective response rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Feasibility of correlating objective response rate and duration of response to grade of rash"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "1 erlotinib",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_QEuwnzWpBK09raeq3Nmv7CwgIqm",
+    "nctId": null,
+    "registryId": "EUCTR2008-005999-28-FR",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-005999-28",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-005999-28",
+    "briefTitle": "PHASE I-II TRIAL OF ERLOTINIB IN HIGHER RISK MYELODYSPLASTIC SYNDROME - GFM-Erlotinib-08",
+    "officialTitle": "PHASE I-II TRIAL OF ERLOTINIB IN HIGHER RISK MYELODYSPLASTIC SYNDROME - GFM-Erlotinib-08",
+    "briefSummary": "Main Objective: The Main objective of the trial is to estimate the overall response rate (CR, PR, mCR and HI according to the IWG 2000 and 2006 criteria) in patients treated with erlotinib.\n\nSecondary Objective: The secondary objectives are: \u2022response duration \u2022survival \u2022correlation of prognostic parameters, response and survival, with the assessed biological parameters (NPM, p14 etc, for details see \u201cbiological studies\u201d) \u2022treatment-related toxicity",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-02-04",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Groupe Francophone des My\u00e9lodysplasies (GFM)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Groupe Francophone des My\u00e9lodysplasies (GFM)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ZoFhAnfCUounotstVeDglKEmKDr",
+      "name": "Groupe Francophone des My\u00e9lodysplasies",
+      "rorId": "04db0ec72",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "HIGH-RISK MYELODYSPLASTIC SYNDROME (MDS)",
+     "Myelodysplastic syndrome"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "ERLOTINIB / TARCEVA\u00ae"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "GFM-Erlotinib-08"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Primary end point: The evaluation of the efficiency will be achieved by evaluating the response rate (CR, PR, mCR and HI) according to the IWG 2000 and 2006 criteria"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_MVLyIVn1oGS27vvarMYak3Esl7S",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000007307",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000008618",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000008618",
+    "briefTitle": "The randomized phaseII study about the skin hazard mitigation in the Erlotinib + oral steroid agent combined therapy and Erlotinib to non-small cell lung cancer patients",
+    "officialTitle": "The randomized phaseII study about the skin hazard mitigation in the Erlotinib + oral steroid agent combined therapy and Erlotinib to non-small cell lung cancer patients - The randomized phaseII study about the skin hazard mitigation in the Erlotinib + oral steroid agent combined therapy and Erlotinib to non-small cell lung cancer patients",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2014-03-01",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 80,
+    "enrollmentType": null,
+    "sponsorName": "Respiratory Medicine, Second Division, Department of Internal Medicine, Hamamatsu University School of Medicine.",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Iwata City Hospital"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Respiratory Medicine, Second Division, Department of Internal Medicine, Hamamatsu University School of Medicine.",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_P0FGYL1FQw7XHx88qbxTBuTCiF5",
+      "name": "Hamamatsu University School of Medicine",
+      "rorId": "00ndx3g44",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Iwata City Hospital",
+      "organization": {
+       "amassId": "AMOC_6jut03HgtAcYVFbOZuPB7DUyUAy",
+       "name": "Iwata City Hospital",
+       "rorId": "01xdjhe59",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Non-small cell lung cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "erlotinib 150mg/day prednisolone 10mg/ day 4weeks erlotinib 150mg/day"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "A two or more-Grade skin adverse event rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse events Skin adverse event rate and revelation time A two or more-Grade skin adverse event revelation time Erlotinib administration rate QOL(EuroQol Group EQ-5D-3L)"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PUdq6wIxfrrjwTaMMYVoQc2V14u",
+    "nctId": "NCT00030498",
+    "registryId": "NCT00030498",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00030498",
+    "url": "https://clinicaltrials.gov/study/NCT00030498",
+    "briefTitle": "Erlotinib in Treating Patients With Solid Tumors and Liver or Kidney Dysfunction",
+    "officialTitle": "Phase I Study of OSI-774 (NSC 718781) for Solid Tumors in Patients With Hepatic or Renal Dysfunction",
+    "briefSummary": "Phase I trial to study the effectiveness of erlotinib in treating patients who have metastatic or unresectable solid tumors and liver or kidney dysfunction. Biological therapies such as erlotinib may interfere with the growth of tumor cells and slow the growth of the tumor",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2001-12-31",
+    "primaryCompletionDate": "2007-07-31",
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 75,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "National Cancer Institute (NCI)",
+    "sponsorType": "NIH",
+    "collaborators": [
+     "Cancer and Leukemia Group B",
+     "Alliance for Clinical Trials in Oncology"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "National Cancer Institute (NCI)",
+     "type": "NIH",
+     "organization": {
+      "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+      "name": "National Cancer Institute",
+      "rorId": "040gcmg81",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Cancer and Leukemia Group B",
+      "organization": null
+     },
+     {
+      "nameRaw": "Alliance for Clinical Trials in Oncology",
+      "organization": {
+       "amassId": "AMOC_XqiV6jmJhZ9YbmALZ2qCiol6twm",
+       "name": "Alliance for Clinical Trials in Oncology",
+       "rorId": "0009ha653",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Adult Anaplastic Astrocytoma",
+     "Adult Anaplastic Ependymoma",
+     "Adult Anaplastic Oligodendroglioma",
+     "Adult Brain Stem Glioma",
+     "Adult Diffuse Astrocytoma",
+     "Adult Ependymoblastoma",
+     "Adult Giant Cell Glioblastoma",
+     "Adult Glioblastoma",
+     "Adult Gliosarcoma",
+     "Adult Mixed Glioma",
+     "Adult Myxopapillary Ependymoma",
+     "Adult Oligodendroglioma",
+     "Adult Pilocytic Astrocytoma",
+     "Adult Primary Hepatocellular Carcinoma",
+     "Adult Subependymoma",
+     "Advanced Adult Primary Liver Cancer",
+     "Advanced Malignant Mesothelioma",
+     "Male Breast Cancer",
+     "Recurrent Adenoid Cystic Carcinoma of the Oral Cavity",
+     "Recurrent Adult Brain Tumor",
+     "Recurrent Adult Primary Liver Cancer",
+     "Recurrent Anal Cancer",
+     "Recurrent Basal Cell Carcinoma of the Lip",
+     "Recurrent Bladder Cancer",
+     "Recurrent Breast Cancer",
+     "Recurrent Cervical Cancer",
+     "Recurrent Colon Cancer",
+     "Recurrent Esophageal Cancer",
+     "Recurrent Esthesioneuroblastoma of the Paranasal Sinus and Nasal Cavity",
+     "Recurrent Inverted Papilloma of the Paranasal Sinus and Nasal Cavity",
+     "Recurrent Lymphoepithelioma of the Nasopharynx",
+     "Recurrent Lymphoepithelioma of the Oropharynx",
+     "Recurrent Malignant Mesothelioma",
+     "Recurrent Metastatic Squamous Neck Cancer With Occult Primary",
+     "Recurrent Midline Lethal Granuloma of the Paranasal Sinus and Nasal Cavity",
+     "Recurrent Mucoepidermoid Carcinoma of the Oral Cavity",
+     "Recurrent Non-small Cell Lung Cancer",
+     "Recurrent Ovarian Epithelial Cancer",
+     "Recurrent Pancreatic Cancer",
+     "Recurrent Prostate Cancer",
+     "Recurrent Rectal Cancer",
+     "Recurrent Salivary Gland Cancer",
+     "Recurrent Squamous Cell Carcinoma of the Hypopharynx",
+     "Recurrent Squamous Cell Carcinoma of the Larynx",
+     "Recurrent Squamous Cell Carcinoma of the Lip and Oral Cavity",
+     "Recurrent Squamous Cell Carcinoma of the Nasopharynx",
+     "Recurrent Squamous Cell Carcinoma of the Oropharynx",
+     "Recurrent Squamous Cell Carcinoma of the Paranasal Sinus and Nasal Cavity",
+     "Recurrent Verrucous Carcinoma of the Larynx",
+     "Recurrent Verrucous Carcinoma of the Oral Cavity",
+     "Stage II Esophageal Cancer",
+     "Stage II Pancreatic Cancer",
+     "Stage III Esophageal Cancer",
+     "Stage III Pancreatic Cancer",
+     "Stage IIIB Non-small Cell Lung Cancer",
+     "Stage IV Adenoid Cystic Carcinoma of the Oral Cavity",
+     "Stage IV Anal Cancer",
+     "Stage IV Basal Cell Carcinoma of the Lip",
+     "Stage IV Bladder Cancer",
+     "Stage IV Breast Cancer",
+     "Stage IV Colon Cancer",
+     "Stage IV Esophageal Cancer",
+     "Stage IV Esthesioneuroblastoma of the Paranasal Sinus and Nasal Cavity",
+     "Stage IV Inverted Papilloma of the Paranasal Sinus and Nasal Cavity",
+     "Stage IV Lymphoepithelioma of the Nasopharynx",
+     "Stage IV Lymphoepithelioma of the Oropharynx",
+     "Stage IV Midline Lethal Granuloma of the Paranasal Sinus and Nasal Cavity",
+     "Stage IV Mucoepidermoid Carcinoma of the Oral Cavity",
+     "Stage IV Non-small Cell Lung Cancer",
+     "Stage IV Ovarian Epithelial Cancer",
+     "Stage IV Pancreatic Cancer",
+     "Stage IV Prostate Cancer",
+     "Stage IV Rectal Cancer",
+     "Stage IV Salivary Gland Cancer",
+     "Stage IV Squamous Cell Carcinoma of the Hypopharynx",
+     "Stage IV Squamous Cell Carcinoma of the Larynx",
+     "Stage IV Squamous Cell Carcinoma of the Lip and Oral Cavity",
+     "Stage IV Squamous Cell Carcinoma of the Nasopharynx",
+     "Stage IV Squamous Cell Carcinoma of the Oropharynx",
+     "Stage IV Squamous Cell Carcinoma of the Paranasal Sinus and Nasal Cavity",
+     "Stage IV Verrucous Carcinoma of the Larynx",
+     "Stage IV Verrucous Carcinoma of the Oral Cavity",
+     "Stage IVA Cervical Cancer",
+     "Stage IVB Cervical Cancer",
+     "Unspecified Adult Solid Tumor, Protocol Specific",
+     "Untreated Metastatic Squamous Neck Cancer With Occult Primary"
+    ],
+    "conditionMeshTerms": [
+     "Anus Neoplasms",
+     "Astrocytoma",
+     "Brain Neoplasms",
+     "Breast Neoplasms",
+     "Breast Neoplasms, Male",
+     "Carcinoma, Hepatocellular",
+     "Carcinoma, Non-Small-Cell Lung",
+     "Carcinoma, Ovarian Epithelial",
+     "Colonic Neoplasms",
+     "Ependymoma",
+     "Esophageal Neoplasms",
+     "Esthesioneuroblastoma, Olfactory",
+     "Glioblastoma",
+     "Glioma",
+     "Glioma, Subependymal",
+     "Gliosarcoma",
+     "Mesothelioma, Malignant",
+     "Neuroectodermal Tumors, Primitive",
+     "Oligodendroglioma",
+     "Pancreatic Neoplasms",
+     "Prostatic Neoplasms",
+     "Rectal Neoplasms",
+     "Salivary Gland Neoplasms",
+     "Squamous Cell Carcinoma of Head and Neck",
+     "Urinary Bladder Neoplasms",
+     "Uterine Cervical Neoplasms"
+    ],
+    "interventionTypes": [
+     "OTHER",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "laboratory biomarker analysis",
+     "erlotinib hydrochloride"
+    ],
+    "interventionMeshTerms": [
+     "Erlotinib Hydrochloride"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "NCI-2012-01868",
+    "secondaryIds": [
+     "U10CA031946",
+     "CDR0000069170",
+     "CALGB-60101"
+    ],
+    "primaryOutcomeMeasures": [
+     "Maximum tolerated dose (MTD) of OSI-774 determined by dose-limiting toxicities"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Treatment (erlotinib hydrochloride)",
+      "description": "Patients receive oral erlotinib once daily. Treatment continues in the absence of disease progression or unacceptable toxicity."
+     }
+    ],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

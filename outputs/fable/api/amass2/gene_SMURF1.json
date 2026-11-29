@@ -1,0 +1,512 @@
+{
+ "core": "genecore",
+ "query": "SMURF1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_3eiRABncsLnmce30RVfjEg3gnLI",
+    "ensemblGeneId": "ENSG00000198742",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:16807",
+    "symbol": "SMURF1",
+    "name": "SMAD specific E3 ubiquitin protein ligase 1",
+    "synonyms": [
+     "KIAA1625",
+     "hSMURF1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a ubiquitin ligase that is specific for receptor-regulated SMAD proteins in the bone morphogenetic protein (BMP) pathway. This protein plays a key roll in the regulation of cell motility, cell signalling, and cell polarity. Alternative splicing results in multiple transcript variants encoding different isoforms.[provided by RefSeq, Dec 2010]",
+    "location": "7q22.1",
+    "chromosome": "7",
+    "strand": "-",
+    "entrezGeneId": "57154",
+    "hgncId": "HGNC:16807",
+    "uniprotIds": [
+     "Q9HCE7"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "3743",
+      "name": "Nedd4 family E3 ubiquitin protein ligases"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000361368.7",
+     "NM_181349.3"
+    ],
+    "omimId": [
+     "605568"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Enzyme",
+      "Transferase"
+     ],
+     "leafChemblClassId": 643
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 396,
+      "expected": 374.86,
+      "oe": 1.0564,
+      "oeLower": 0.9732,
+      "oeUpper": 1.148,
+      "constraintZ": -0.6515
+     },
+     "missense": {
+      "observed": 687,
+      "expected": 938.35,
+      "oe": 0.7321,
+      "oeLower": 0.6878,
+      "oeUpper": 0.7798,
+      "constraintZ": 3.4995
+     },
+     "lossOfFunction": {
+      "observed": 44,
+      "expected": 97.989,
+      "oe": 0.449,
+      "oeLower": 0.3527,
+      "oeUpper": 0.5773,
+      "loeuf": 0.5773,
+      "pli": 0.0032,
+      "loeufDecile": 2,
+      "loeufRank": 4305
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 23,
+     "meanGeneEffect": -0.1354,
+     "medianGeneEffect": -0.1222,
+     "minGeneEffect": -0.9717,
+     "topDependencies": [
+      {
+       "cellLineName": "Mac-2A",
+       "depmapId": "ACH-001119",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -0.9717,
+       "expression": 2.3963
+      },
+      {
+       "cellLineName": "NCI-H2004 RT",
+       "depmapId": "ACH-000533",
+       "tissue": "kidney",
+       "disease": "Rhabdoid Cancer",
+       "geneEffect": -0.8415,
+       "expression": 3.6275
+      },
+      {
+       "cellLineName": "OE21",
+       "depmapId": "ACH-000544",
+       "tissue": "subdivision of digestive tract",
+       "disease": "Esophageal Squamous Cell Carcinoma",
+       "geneEffect": -0.7699,
+       "expression": 4.593
+      },
+      {
+       "cellLineName": "NRH-OS4",
+       "depmapId": "ACH-003185",
+       "tissue": "bone tissue",
+       "disease": "Osteosarcoma",
+       "geneEffect": -0.7451,
+       "expression": 3.4825
+      },
+      {
+       "cellLineName": "CL-40",
+       "depmapId": "ACH-000798",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.725,
+       "expression": 3.2631
+      },
+      {
+       "cellLineName": "CADO-ES1",
+       "depmapId": "ACH-000210",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.6763,
+       "expression": 3.484
+      },
+      {
+       "cellLineName": "AsPC-1",
+       "depmapId": "ACH-000222",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -0.6629,
+       "expression": 8.0495
+      },
+      {
+       "cellLineName": "EM-2",
+       "depmapId": "ACH-000295",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -0.6215,
+       "expression": 2.7427
+      },
+      {
+       "cellLineName": "MONO-MAC-1",
+       "depmapId": "ACH-001129",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.6102,
+       "expression": 3.5617
+      },
+      {
+       "cellLineName": "EBC-1",
+       "depmapId": "ACH-000563",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.6071,
+       "expression": 6.7708
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_5w9MHBqtO4piOaQvIlSIUhzoKg5",
+    "ensemblGeneId": "ENSG00000136280",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:21708",
+    "symbol": "CCM2",
+    "name": "CCM2 scaffold protein",
+    "synonyms": [
+     "MGC4607",
+     "OSM",
+     "C7orf22",
+     "PP10187"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a scaffold protein that functions in the stress-activated p38 Mitogen-activated protein kinase (MAPK) signaling cascade. The protein interacts with SMAD specific E3 ubiquitin protein ligase 1 (also known as SMURF1) via a phosphotyrosine binding domain to promote RhoA degradation. The protein is required for normal cytoskeletal structure, cell-cell interactions, and lumen formation in endothelial cells. Mutations in this gene result in cerebral cavernous malformations. Multiple transcript variants encoding different isoforms have been found for this gene.[provided by RefSeq, Nov 2009]",
+    "location": "7p13",
+    "chromosome": "7",
+    "strand": "+",
+    "entrezGeneId": "83605",
+    "hgncId": "HGNC:21708",
+    "uniprotIds": [
+     "Q9BSQ5"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1940",
+      "name": "CCM adhesion complex"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000258781.11",
+     "NM_031443.4"
+    ],
+    "omimId": [
+     "607929"
+    ],
+    "orphanet": "119213",
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 219,
+      "expected": 241.11,
+      "oe": 0.9083,
+      "oeLower": 0.8137,
+      "oeUpper": 1.0159,
+      "constraintZ": 0.8497
+     },
+     "missense": {
+      "observed": 481,
+      "expected": 580.65,
+      "oe": 0.8284,
+      "oeLower": 0.7689,
+      "oeUpper": 0.8932,
+      "constraintZ": 1.7638
+     },
+     "lossOfFunction": {
+      "observed": 25,
+      "expected": 44.898,
+      "oe": 0.5568,
+      "oeLower": 0.4058,
+      "oeUpper": 0.7777,
+      "loeuf": 0.7777,
+      "pli": 0.0001,
+      "loeufDecile": 3,
+      "loeufRank": 6973
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 20,
+     "meanGeneEffect": -0.0497,
+     "medianGeneEffect": -0.041,
+     "minGeneEffect": -0.9185,
+     "topDependencies": [
+      {
+       "cellLineName": "KMS-27",
+       "depmapId": "ACH-000576",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.9185,
+       "expression": 5.3216
+      },
+      {
+       "cellLineName": "OCI-My7",
+       "depmapId": "ACH-000436",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.8647,
+       "expression": 5.7157
+      },
+      {
+       "cellLineName": "COV434",
+       "depmapId": "ACH-000123",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.8637,
+       "expression": 4.2609
+      },
+      {
+       "cellLineName": "RPE1-ss119",
+       "depmapId": "ACH-002465",
+       "tissue": "eye",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.8318,
+       "expression": 4.7503
+      },
+      {
+       "cellLineName": "OCI-LY18",
+       "depmapId": "ACH-001616",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.8202,
+       "expression": 4.5848
+      },
+      {
+       "cellLineName": "SHI-1",
+       "depmapId": "ACH-001647",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.7588,
+       "expression": 4.911
+      },
+      {
+       "cellLineName": "RPE1-ss48",
+       "depmapId": "ACH-002462",
+       "tissue": "eye",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.7425,
+       "expression": 5.0421
+      },
+      {
+       "cellLineName": "OPM-2",
+       "depmapId": "ACH-000024",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.6325,
+       "expression": 4.7612
+      },
+      {
+       "cellLineName": "NRH-LS3",
+       "depmapId": "ACH-003189",
+       "tissue": "external soft tissue zone",
+       "disease": "Liposarcoma",
+       "geneEffect": -0.6277,
+       "expression": 5.1199
+      },
+      {
+       "cellLineName": "JHU-029",
+       "depmapId": "ACH-002251",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.6227,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_7QK24C5DlhPy0KT9k9fgJQQUVrL",
+    "ensemblGeneId": "ENSG00000170365",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6767",
+    "symbol": "SMAD1",
+    "name": "SMAD family member 1",
+    "synonyms": [
+     "MADR1",
+     "JV4-1",
+     "MADH1",
+     "SMAD 1",
+     "hSMAD1",
+     "MAD homolog 1",
+     "Mothers against DPP homolog 1",
+     "BSP-1",
+     "BSP1",
+     "JV41"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene belongs to the SMAD, a family of proteins similar to the gene products of the Drosophila gene 'mothers against decapentaplegic' (Mad) and the C. elegans gene Sma. SMAD proteins are signal transducers and transcriptional modulators that mediate multiple signaling pathways. This protein mediates the signals of the bone morphogenetic proteins (BMPs), which are involved in a range of biological activities including cell growth, apoptosis, morphogenesis, development and immune responses. In response to BMP ligands, this protein can be phosphorylated and activated by the BMP receptor kinase. The phosphorylated form of this protein forms a complex with SMAD4, which is important for its function in the transcription regulation. This protein is a target for SMAD-specific E3 ubiquitin ligases, such as SMURF1 and SMURF2, and undergoes ubiquitination and proteasome-mediated degradation. Alternatively spliced transcript variants encoding the same protein have been observed. [provided by RefSeq, Jul 2008]",
+    "location": "4q31.21",
+    "chromosome": "4",
+    "strand": "+",
+    "entrezGeneId": "4086",
+    "hgncId": "HGNC:6767",
+    "uniprotIds": [
+     "Q15797"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "750",
+      "name": "SMAD family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000302085.9",
+     "NM_005900.3"
+    ],
+    "omimId": [
+     "601595"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Pocket"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "regulation of transcription factor activity",
+      "datasource": "ToxCast",
+      "url": "https://www.epa.gov/chemical-research/exploring-toxcast-data-downloadable-data",
+      "effects": [],
+      "biosamples": [
+       "HepG2"
+      ],
+      "sources": [
+       {
+        "name": "ATG_BRE_CIS_dn",
+        "type": "cell-based"
+       },
+       {
+        "name": "ATG_BRE_CIS_up",
+        "type": "cell-based"
+       }
+      ]
+     }
+    ],
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 206,
+      "expected": 203.24,
+      "oe": 1.0136,
+      "oeLower": 0.9049,
+      "oeUpper": 1.1376,
+      "constraintZ": -0.1153
+     },
+     "missense": {
+      "observed": 379,
+      "expected": 582.62,
+      "oe": 0.6505,
+      "oeLower": 0.5982,
+      "oeUpper": 0.7082,
+      "constraintZ": 3.5978
+     },
+     "lossOfFunction": {
+      "observed": 6,
+      "expected": 41.621,
+      "oe": 0.1442,
+      "oeLower": 0.0789,
+      "oeUpper": 0.2845,
+      "loeuf": 0.2845,
+      "pli": 1,
+      "loeufDecile": 0,
+      "loeufRank": 1111
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1224,
+     "medianGeneEffect": 0.1211,
+     "minGeneEffect": -0.4729,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

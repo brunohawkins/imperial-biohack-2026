@@ -1,0 +1,130 @@
+{
+ "core": "genecore",
+ "query": "S1PR5",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_YZZSKXiIIlktkAUPQ3uMaxJtPsC",
+    "ensemblGeneId": "ENSG00000180739",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:14299",
+    "symbol": "S1PR5",
+    "name": "sphingosine-1-phosphate receptor 5",
+    "synonyms": [
+     "Edg-8",
+     "EDG8",
+     "S1P receptor 5",
+     "S1P5",
+     "S1P receptor Edg-8",
+     "SPPR-1",
+     "SPPR-2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The lysosphingolipid sphingosine 1-phosphate (S1P) regulates cell proliferation, apoptosis, motility, and neurite retraction. Its actions may be both intracellular as a second messenger and extracellular as a receptor ligand. S1P and the structurally related lysolipid mediator lysophosphatidic acid (LPA) signal cells through a set of G protein-coupled receptors known as EDG receptors. Some EDG receptors (e.g., EDG1; MIM 601974) are S1P receptors; others (e.g., EDG2; MIM 602282) are LPA receptors.[supplied by OMIM, Mar 2008]",
+    "location": "19p13.2",
+    "chromosome": "19",
+    "strand": "-",
+    "entrezGeneId": "53637",
+    "hgncId": "HGNC:14299",
+    "uniprotIds": [
+     "Q9H228"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "206",
+      "name": "Sphingosine 1-phosphate receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000333430.6",
+     "NM_030760.5"
+    ],
+    "omimId": [
+     "605146"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:14299",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor",
+      "Family A G protein-coupled receptor",
+      "Small molecule receptor (family A GPCR)",
+      "Lipid-like ligand receptor (family A GPCR)",
+      "EDG receptor"
+     ],
+     "leafChemblClassId": 549
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 307,
+      "expected": 284.74,
+      "oe": 1.0782,
+      "oeLower": 0.9824,
+      "oeUpper": 1.185,
+      "constraintZ": -0.7873
+     },
+     "missense": {
+      "observed": 583,
+      "expected": 571.72,
+      "oe": 1.0197,
+      "oeLower": 0.953,
+      "oeUpper": 1.092,
+      "constraintZ": -0.2013
+     },
+     "lossOfFunction": {
+      "observed": null,
+      "expected": null,
+      "oe": null,
+      "oeLower": null,
+      "oeUpper": null,
+      "loeuf": null,
+      "pli": null,
+      "loeufDecile": null,
+      "loeufRank": null
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1255,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.0473,
+     "medianGeneEffect": 0.0495,
+     "minGeneEffect": -0.4618,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "core": "drugcore",
+ "query": "EGFR",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_PU0oQDVPewYdUEJk8K2QWsEh7UT",
+    "chemblId": "CHEMBL2107861",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107861",
+    "name": "ZALUTUMUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 3 (across all indications), with 4 investigational indications.",
+    "synonyms": [
+     "2F8",
+     "HUMAX-EGFR, 2F8",
+     "HUMAX-EGFR-2F8",
+     "HuMax-EGFr",
+     "Zalutumumab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "ANTAGONIST",
+      "mechanismOfAction": "Epidermal growth factor receptor erbB1 antagonist",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000146648",
+        "symbol": "EGFR",
+        "name": "epidermal growth factor receptor",
+        "synonyms": [
+         "ERBB1",
+         "ERRP",
+         "ERBB",
+         "HER1",
+         "NISBD2",
+         "NNCIS",
+         "PIG61",
+         "mENA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_8iM97oVcin6tH97t1kTB729RFPK",
+    "chemblId": "CHEMBL2087361",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2087361",
+    "name": "ICOTINIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 4 approved and 16 investigational indications.",
+    "synonyms": [
+     "Bpi-2009",
+     "Icotinib",
+     "egfr-tki",
+     "egfr-tkis"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "QQLKULDARVNMAL-UHFFFAOYSA-N",
+    "canonicalSmiles": "C#Cc1cccc(Nc2ncnc3cc4c(cc23)OCCOCCOCCO4)c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Epidermal growth factor receptor erbB1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000146648",
+        "symbol": "EGFR",
+        "name": "epidermal growth factor receptor",
+        "synonyms": [
+         "ERBB1",
+         "ERRP",
+         "ERBB",
+         "HER1",
+         "NISBD2",
+         "NNCIS",
+         "PIG61",
+         "mENA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_15fKX47YhY4cnkyuzBoVIFgdt8i",
+    "chemblId": "CHEMBL3707294",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3707294",
+    "name": "DEPATUXIZUMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+    "synonyms": [
+     "ABT-806",
+     "Anti-egfr mab abt-806",
+     "Anti-egfr moab abt-806",
+     "Depatuxizumab"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Epidermal growth factor receptor erbB1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000146648",
+        "symbol": "EGFR",
+        "name": "epidermal growth factor receptor",
+        "synonyms": [
+         "ERBB1",
+         "ERRP",
+         "ERBB",
+         "HER1",
+         "NISBD2",
+         "NNCIS",
+         "PIG61",
+         "mENA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_aGKYkSN930BXR8UVxfidjm89owo",
+    "chemblId": "CHEMBL6068210",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6068210",
+    "name": "BECOTATUG VEDOTIN",
+    "description": "Antibody drug conjugate drug with a maximum clinical stage of Phase 3 (across all indications), with 25 investigational indications.",
+    "synonyms": [
+     "Anti-egfr adc mrg003",
+     "Becotatug vedotin",
+     "Becotatug vedotina",
+     "Becotatug vedotine",
+     "Mrg 003",
+     "Mrg-003",
+     "Mrg003",
+     "egfr-adc"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY_DRUG_CONJUGATE",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_HRceXWDDJS1aDwSfImDebOs5UiS",
+    "chemblId": "CHEMBL5315000",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5315000",
+    "name": "TAK-186",
+    "description": "Unknown drug with a maximum clinical stage of Phase 1 2 (across all indications), with 3 investigational indications.",
+    "synonyms": [
+     "Tak-186",
+     "Tak-186 egfr targeted tce cobra"
+    ],
+    "tradeNames": [],
+    "drugType": "UNKNOWN",
+    "maxClinicalStage": "PHASE1/PHASE2",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_XzW9b7P3nO60UlQpjgNV0nE5v0p",
+    "chemblId": "CHEMBL3989970",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989970",
+    "name": "MAVELERTINIB",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 1 2, with 1 investigational indication.",
+    "synonyms": [
+     "Egfr t790m inhibitor pf-06747775",
+     "Mavelertinib",
+     "PF-06747775"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE1/PHASE2",
+    "inchiKey": "JYIUNVOCEFIUIU-GHMZBOCLSA-N",
+    "canonicalSmiles": "C=CC(=O)N[C@@H]1CN(c2nc(Nc3cn(C)nc3OC)c3ncn(C)c3n2)C[C@H]1F",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Epidermal growth factor receptor erbB1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000146648",
+        "symbol": "EGFR",
+        "name": "epidermal growth factor receptor",
+        "synonyms": [
+         "ERBB1",
+         "ERRP",
+         "ERBB",
+         "HER1",
+         "NISBD2",
+         "NNCIS",
+         "PIG61",
+         "mENA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_VmrGs0tulXluDiATIP3tppknaou",
+    "chemblId": "CHEMBL3353410",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3353410",
+    "name": "OSIMERTINIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for neoplasm and non-small cell lung carcinoma and 24 investigational indications.",
+    "synonyms": [
+     "AZD-9291",
+     "AZD-9291 FREE BASE",
+     "AZD9291",
+     "Azd-9291",
+     "Mereletinib",
+     "Osimertinib",
+     "egfr-tki",
+     "osimertinib mesylate tablets",
+     "third-generation egfr-tki"
+    ],
+    "tradeNames": [
+     "Tagrisso"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "DUYJMQONPNNFPI-UHFFFAOYSA-N",
+    "canonicalSmiles": "C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Epidermal growth factor receptor erbB1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000146648",
+        "symbol": "EGFR",
+        "name": "epidermal growth factor receptor",
+        "synonyms": [
+         "ERBB1",
+         "ERRP",
+         "ERBB",
+         "HER1",
+         "NISBD2",
+         "NNCIS",
+         "PIG61",
+         "mENA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_2HoJAaWLqPZwYuFsbowlcLWrvYO",
+    "chemblId": "CHEMBL553",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL553",
+    "name": "ERLOTINIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 10 approved and 91 investigational indications.",
+    "synonyms": [
+     "CP-358,774",
+     "CP-358774",
+     "CP-35877401",
+     "Erlotinib",
+     "R-1415",
+     "RG-1415",
+     "Ro-508231",
+     "egfr-tki",
+     "egfr-tkis",
+     "nsc 718781",
+     "osi 774",
+     "tarcevatm",
+     "tki"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+    "canonicalSmiles": "C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Epidermal growth factor receptor erbB1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000146648",
+        "symbol": "EGFR",
+        "name": "epidermal growth factor receptor",
+        "synonyms": [
+         "ERBB1",
+         "ERRP",
+         "ERBB",
+         "HER1",
+         "NISBD2",
+         "NNCIS",
+         "PIG61",
+         "mENA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_EtLhqxeqmAqOjlGoHQH7vPKxXk0",
+    "chemblId": "CHEMBL5095384",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5095384",
+    "name": "IZALONTAMAB",
+    "description": "Antibody drug with a maximum clinical stage of Phase 3 (across all indications), with 8 investigational indications.",
+    "synonyms": [
+     "Her3 x egfr si-b001",
+     "Izalontamab",
+     "SI-B001",
+     "Si b001"
+    ],
+    "tradeNames": [],
+    "drugType": "ANTIBODY",
+    "maxClinicalStage": "PHASE3",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_CxfDhgWhCJSbzcNDPsm7mwtQiXz",
+    "chemblId": "CHEMBL4761468",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4761468",
+    "name": "AUMOLERTINIB",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for neoplasm and non-small cell lung carcinoma and 5 investigational indications.",
+    "synonyms": [
+     "Almonertinib",
+     "Ameile",
+     "Amerol",
+     "Aumolertinib",
+     "EQ-143",
+     "EQ143",
+     "Egfr t790m inhibitor hs-10296",
+     "HS-10206",
+     "HS-10296",
+     "Hs 10296",
+     "Hs-10296",
+     "third-generation egfr-tki"
+    ],
+    "tradeNames": [
+     "Ameile",
+     "Amerol"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "DOEOECWDNSEFDN-UHFFFAOYSA-N",
+    "canonicalSmiles": "C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C4CC4)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Epidermal growth factor receptor erbB1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000146648",
+        "symbol": "EGFR",
+        "name": "epidermal growth factor receptor",
+        "synonyms": [
+         "ERBB1",
+         "ERRP",
+         "ERBB",
+         "HER1",
+         "NISBD2",
+         "NNCIS",
+         "PIG61",
+         "mENA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-20",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

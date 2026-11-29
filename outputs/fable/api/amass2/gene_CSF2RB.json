@@ -1,0 +1,219 @@
+{
+ "core": "genecore",
+ "query": "CSF2RB",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_UaWAmFSPDR2zLyuJ4Thokljel8S",
+    "ensemblGeneId": "ENSG00000100368",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2436",
+    "symbol": "CSF2RB",
+    "name": "colony stimulating factor 2 receptor subunit beta",
+    "synonyms": [
+     "IL5RB",
+     "CD131",
+     "betaGMR",
+     "IL3RB",
+     "CDw131",
+     "SMDP5"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is the common beta chain of the high affinity receptor for IL-3, IL-5 and CSF. Defects in this gene have been reported to be associated with protein alveolar proteinosis (PAP). [provided by RefSeq, Jul 2008]",
+    "location": "22q12.3",
+    "chromosome": "22",
+    "strand": "+",
+    "entrezGeneId": "1439",
+    "hgncId": "HGNC:2436",
+    "uniprotIds": [
+     "P32927"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "555",
+      "name": "Fibronectin type III domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000403662.8",
+     "NM_000395.3"
+    ],
+    "omimId": [
+     "138981"
+    ],
+    "orphanet": "120855",
+    "iuphar": "HGNC:2436",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "High-Quality Pocket"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 507,
+      "expected": 482.9,
+      "oe": 1.0499,
+      "oeLower": 0.9764,
+      "oeUpper": 1.1299,
+      "constraintZ": -0.6543
+     },
+     "missense": {
+      "observed": 1113,
+      "expected": 1174.5,
+      "oe": 0.9477,
+      "oeLower": 0.9023,
+      "oeUpper": 0.9958,
+      "constraintZ": 0.7647
+     },
+     "lossOfFunction": {
+      "observed": 22,
+      "expected": 67.15,
+      "oe": 0.3276,
+      "oeLower": 0.2341,
+      "oeUpper": 0.4678,
+      "loeuf": 0.4678,
+      "pli": 0.9972,
+      "loeufDecile": 1,
+      "loeufRank": 2983
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1250,
+     "dependentCellLines": 8,
+     "meanGeneEffect": -0.0847,
+     "medianGeneEffect": -0.0736,
+     "minGeneEffect": -1.7163,
+     "topDependencies": [
+      {
+       "cellLineName": "CMS",
+       "depmapId": "ACH-002709",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.7163,
+       "expression": 5.2454
+      },
+      {
+       "cellLineName": "SKNO-1",
+       "depmapId": "ACH-001656",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.6298,
+       "expression": 3.6739
+      },
+      {
+       "cellLineName": "TF-1",
+       "depmapId": "ACH-000387",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.5782,
+       "expression": 5.9628
+      },
+      {
+       "cellLineName": "M-07e",
+       "depmapId": "ACH-000602",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.4144,
+       "expression": 6.4854
+      },
+      {
+       "cellLineName": "CMK-11-5",
+       "depmapId": "ACH-001036",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.3313,
+       "expression": 8.9552
+      },
+      {
+       "cellLineName": "MUTZ-8",
+       "depmapId": "ACH-001577",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.3079,
+       "expression": 7.2596
+      },
+      {
+       "cellLineName": "Set-2",
+       "depmapId": "ACH-000195",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.8157,
+       "expression": 8.1543
+      },
+      {
+       "cellLineName": "OCI-AML4",
+       "depmapId": "ACH-001613",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.5411,
+       "expression": 4.2935
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_3EEuey0AbvJfgj3qb3sMnOivIJt",
+    "ensemblGeneId": "ENSG00000232254",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2437",
+    "symbol": "CSF2RBP1",
+    "name": "CSF2RB pseudogene 1",
+    "synonyms": [
+     "CSF2RB2",
+     "fF45C1.2"
+    ],
+    "geneType": "PSEUDO",
+    "summary": null,
+    "location": "22q12.3",
+    "chromosome": "22",
+    "strand": "-",
+    "entrezGeneId": "23772",
+    "hgncId": "HGNC:2437",
+    "uniprotIds": [],
+    "hgncGeneGroups": [],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

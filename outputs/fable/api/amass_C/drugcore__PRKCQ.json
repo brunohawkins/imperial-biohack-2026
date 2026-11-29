@@ -1,0 +1,1561 @@
+{
+ "core": "drugcore",
+ "query": "PRKCQ",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_ZLV1ncQxalLlWWhCrfAbCBSZbwp",
+    "chemblId": "CHEMBL565612",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL565612",
+    "name": "SOTRASTAURIN",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 9 investigational indications.",
+    "synonyms": [
+     "AEB-071",
+     "AEB071",
+     "Aeb-071",
+     "NVP-AEB071",
+     "Sotrastaurin",
+     "Sotrastaurina",
+     "Sotrastaurine"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "OAVGBZOFDPFGPJ-UHFFFAOYSA-N",
+    "canonicalSmiles": "CN1CCN(c2nc(C3=C(c4c[nH]c5ccccc45)C(=O)NC3=O)c3ccccc3n2)CC1",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Protein kinase C (PKC) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115825",
+        "symbol": "PRKD3",
+        "name": "protein kinase D3",
+        "synonyms": [
+         "PKD3",
+         "EPK2",
+         "PRKCN",
+         "PKC-NU",
+         "nPKC-NU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163558",
+        "symbol": "PRKCI",
+        "name": "protein kinase C iota",
+        "synonyms": [
+         "PKC\u03bb/\u03b9",
+         "PKC\u03bb",
+         "PKC\u03b9",
+         "PKCI",
+         "DXS1179E",
+         "PRKC-lambda/iota",
+         "aPKC-lambda/iota",
+         "nPKC-iota"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000154229",
+        "symbol": "PRKCA",
+        "name": "protein kinase C alpha",
+        "synonyms": [
+         "PKC\u03b1",
+         "PKCA",
+         "PKC-A",
+         "PKC-alpha",
+         "PRKACA",
+         "AAG6",
+         "PKCI+/-",
+         "PKCalpha"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000126583",
+        "symbol": "PRKCG",
+        "name": "protein kinase C gamma",
+        "synonyms": [
+         "PKCC",
+         "MGC57564",
+         "PKC\u03b3",
+         "PKCG",
+         "SCA14",
+         "PKC-gamma",
+         "PKCI(3)",
+         "PKCgamma"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163932",
+        "symbol": "PRKCD",
+        "name": "protein kinase C delta",
+        "synonyms": [
+         "PKC\u03b4",
+         "SDK1",
+         "PKCD",
+         "ALPS3",
+         "CVID9",
+         "MAY1",
+         "nPKC-delta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166501",
+        "symbol": "PRKCB",
+        "name": "protein kinase C beta",
+        "synonyms": [
+         "PKC\u03b2",
+         "PRKCB2",
+         "PKCB",
+         "PRKCB1",
+         "PKC-B",
+         "PKC-beta",
+         "PKCI(2)",
+         "PKCbeta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000067606",
+        "symbol": "PRKCZ",
+        "name": "protein kinase C zeta",
+        "synonyms": [
+         "PKC\u03b6",
+         "PKC2",
+         "PKC-ZETA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171132",
+        "symbol": "PRKCE",
+        "name": "protein kinase C epsilon",
+        "synonyms": [
+         "PKC\u03b5",
+         "PKCE",
+         "nPKC-epsilon"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000027075",
+        "symbol": "PRKCH",
+        "name": "protein kinase C eta",
+        "synonyms": [
+         "PKC\u03b7",
+         "PKC-L",
+         "PKCL",
+         "PRKCL",
+         "uORF2",
+         "nPKC-eta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184304",
+        "symbol": "PRKD1",
+        "name": "protein kinase D1",
+        "synonyms": [
+         "PKD1",
+         "PKCM",
+         "PKD",
+         "PKC-mu",
+         "PRKCM",
+         "CHDED",
+         "PKC-MU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000065675",
+        "symbol": "PRKCQ",
+        "name": "protein kinase C theta",
+        "synonyms": [
+         "PKC\u03b8",
+         "PRKCT",
+         "nPKC-theta"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_1BlD8kCBdcVB4EHyVRM7hCJUvOf",
+    "chemblId": "CHEMBL574737",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL574737",
+    "name": "UCN-01",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 23 investigational indications.",
+    "synonyms": [
+     "7-hydroxystaurosporine",
+     "KRX-0601",
+     "KW-2401",
+     "NSC-638850",
+     "UCN-01",
+     "UCN-02",
+     "Ucn 01",
+     "Ucn-01",
+     "nsc 638850"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE2",
+    "inchiKey": "PBCZSGKMGDDXIJ-KRUBCLEUSA-N",
+    "canonicalSmiles": "CN[C@@H]1C[C@H]2O[C@@](C)([C@@H]1OC)n1c3ccccc3c3c4c(c5c6ccccc6n2c5c31)C(=O)N[C@H]4O",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclin-dependent kinase 2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000123374",
+        "symbol": "CDK2",
+        "name": "cyclin dependent kinase 2",
+        "synonyms": [
+         "CDKN2",
+         "p33(CDK2)"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclin-dependent kinase 4 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000135446",
+        "symbol": "CDK4",
+        "name": "cyclin dependent kinase 4",
+        "synonyms": [
+         "PSK-J3",
+         "CMM3",
+         "MCPH31"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Cyclin-dependent kinase 6 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000105810",
+        "symbol": "CDK6",
+        "name": "cyclin dependent kinase 6",
+        "synonyms": [
+         "PLSTIRE",
+         "CDKN6",
+         "MCPH12"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Serine/threonine-protein kinase Chk1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000149554",
+        "symbol": "CHEK1",
+        "name": "checkpoint kinase 1",
+        "synonyms": [
+         "CHK1",
+         "OZEMA21"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "3-phosphoinositide dependent protein kinase-1 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000140992",
+        "symbol": "PDPK1",
+        "name": "3-phosphoinositide dependent protein kinase 1",
+        "synonyms": [
+         "PDK1",
+         "hPDK1",
+         "PRO0461"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Protein kinase C (PKC) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115825",
+        "symbol": "PRKD3",
+        "name": "protein kinase D3",
+        "synonyms": [
+         "PKD3",
+         "EPK2",
+         "PRKCN",
+         "PKC-NU",
+         "nPKC-NU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163558",
+        "symbol": "PRKCI",
+        "name": "protein kinase C iota",
+        "synonyms": [
+         "PKC\u03bb/\u03b9",
+         "PKC\u03bb",
+         "PKC\u03b9",
+         "PKCI",
+         "DXS1179E",
+         "PRKC-lambda/iota",
+         "aPKC-lambda/iota",
+         "nPKC-iota"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000154229",
+        "symbol": "PRKCA",
+        "name": "protein kinase C alpha",
+        "synonyms": [
+         "PKC\u03b1",
+         "PKCA",
+         "PKC-A",
+         "PKC-alpha",
+         "PRKACA",
+         "AAG6",
+         "PKCI+/-",
+         "PKCalpha"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000126583",
+        "symbol": "PRKCG",
+        "name": "protein kinase C gamma",
+        "synonyms": [
+         "PKCC",
+         "MGC57564",
+         "PKC\u03b3",
+         "PKCG",
+         "SCA14",
+         "PKC-gamma",
+         "PKCI(3)",
+         "PKCgamma"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163932",
+        "symbol": "PRKCD",
+        "name": "protein kinase C delta",
+        "synonyms": [
+         "PKC\u03b4",
+         "SDK1",
+         "PKCD",
+         "ALPS3",
+         "CVID9",
+         "MAY1",
+         "nPKC-delta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166501",
+        "symbol": "PRKCB",
+        "name": "protein kinase C beta",
+        "synonyms": [
+         "PKC\u03b2",
+         "PRKCB2",
+         "PKCB",
+         "PRKCB1",
+         "PKC-B",
+         "PKC-beta",
+         "PKCI(2)",
+         "PKCbeta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000067606",
+        "symbol": "PRKCZ",
+        "name": "protein kinase C zeta",
+        "synonyms": [
+         "PKC\u03b6",
+         "PKC2",
+         "PKC-ZETA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171132",
+        "symbol": "PRKCE",
+        "name": "protein kinase C epsilon",
+        "synonyms": [
+         "PKC\u03b5",
+         "PKCE",
+         "nPKC-epsilon"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000027075",
+        "symbol": "PRKCH",
+        "name": "protein kinase C eta",
+        "synonyms": [
+         "PKC\u03b7",
+         "PKC-L",
+         "PKCL",
+         "PRKCL",
+         "uORF2",
+         "nPKC-eta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184304",
+        "symbol": "PRKD1",
+        "name": "protein kinase D1",
+        "synonyms": [
+         "PKD1",
+         "PKCM",
+         "PKD",
+         "PKC-mu",
+         "PRKCM",
+         "CHDED",
+         "PKC-MU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000065675",
+        "symbol": "PRKCQ",
+        "name": "protein kinase C theta",
+        "synonyms": [
+         "PKC\u03b8",
+         "PRKCT",
+         "nPKC-theta"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Rm1EAcscsRObJJa9NMwrvxQldZW",
+    "chemblId": "CHEMBL494089",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL494089",
+    "name": "GSK-690693",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 1 (across all indications), with 2 investigational indications.",
+    "synonyms": [
+     "GSK 690693",
+     "GSK690693",
+     "Gsk-690693"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE1",
+    "inchiKey": "KGPGFQWBCSZGEL-ZDUSSCGKSA-N",
+    "canonicalSmiles": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OC[C@H]3CCCNC3)c21",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Serine/threonine-protein kinase AKT inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000105221",
+        "symbol": "AKT2",
+        "name": "AKT serine/threonine kinase 2",
+        "synonyms": [
+         "PKB\u03b2",
+         "PKB beta",
+         "RAC-PK-beta",
+         "HIHGHH",
+         "PKBB",
+         "PKBBETA",
+         "PRKBB",
+         "RAC-BETA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000117020",
+        "symbol": "AKT3",
+        "name": "AKT serine/threonine kinase 3",
+        "synonyms": [
+         "PKBG",
+         "RAC-gamma",
+         "PRKBG",
+         "PKB gamma",
+         "MPPH",
+         "MPPH2",
+         "PKB-GAMMA",
+         "RAC-PK-gamma",
+         "STK-2"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000142208",
+        "symbol": "AKT1",
+        "name": "AKT serine/threonine kinase 1",
+        "synonyms": [
+         "RAC",
+         "PKB",
+         "PRKBA",
+         "AKT",
+         "RAC-alpha",
+         "PKB alpha",
+         "PKB-ALPHA",
+         "RAC-ALPHA"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "cAMP-dependent protein kinase (PKA) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000142875",
+        "symbol": "PRKACB",
+        "name": "protein kinase cAMP-activated catalytic subunit beta",
+        "synonyms": [
+         "PKACb",
+         "PKA C-beta",
+         "CAFD2",
+         "PKACB"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000072062",
+        "symbol": "PRKACA",
+        "name": "protein kinase cAMP-activated catalytic subunit alpha",
+        "synonyms": [
+         "PKACa",
+         "PKA C-alpha",
+         "PKACA",
+         "CAFD1",
+         "PPNAD4"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000165059",
+        "symbol": "PRKACG",
+        "name": "protein kinase cAMP-activated catalytic subunit gamma",
+        "synonyms": [
+         "PKACg",
+         "PKA C-gamma",
+         "BDPLT19",
+         "KAPG"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Protein kinase C (PKC) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115825",
+        "symbol": "PRKD3",
+        "name": "protein kinase D3",
+        "synonyms": [
+         "PKD3",
+         "EPK2",
+         "PRKCN",
+         "PKC-NU",
+         "nPKC-NU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163558",
+        "symbol": "PRKCI",
+        "name": "protein kinase C iota",
+        "synonyms": [
+         "PKC\u03bb/\u03b9",
+         "PKC\u03bb",
+         "PKC\u03b9",
+         "PKCI",
+         "DXS1179E",
+         "PRKC-lambda/iota",
+         "aPKC-lambda/iota",
+         "nPKC-iota"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000154229",
+        "symbol": "PRKCA",
+        "name": "protein kinase C alpha",
+        "synonyms": [
+         "PKC\u03b1",
+         "PKCA",
+         "PKC-A",
+         "PKC-alpha",
+         "PRKACA",
+         "AAG6",
+         "PKCI+/-",
+         "PKCalpha"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000126583",
+        "symbol": "PRKCG",
+        "name": "protein kinase C gamma",
+        "synonyms": [
+         "PKCC",
+         "MGC57564",
+         "PKC\u03b3",
+         "PKCG",
+         "SCA14",
+         "PKC-gamma",
+         "PKCI(3)",
+         "PKCgamma"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163932",
+        "symbol": "PRKCD",
+        "name": "protein kinase C delta",
+        "synonyms": [
+         "PKC\u03b4",
+         "SDK1",
+         "PKCD",
+         "ALPS3",
+         "CVID9",
+         "MAY1",
+         "nPKC-delta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166501",
+        "symbol": "PRKCB",
+        "name": "protein kinase C beta",
+        "synonyms": [
+         "PKC\u03b2",
+         "PRKCB2",
+         "PKCB",
+         "PRKCB1",
+         "PKC-B",
+         "PKC-beta",
+         "PKCI(2)",
+         "PKCbeta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000067606",
+        "symbol": "PRKCZ",
+        "name": "protein kinase C zeta",
+        "synonyms": [
+         "PKC\u03b6",
+         "PKC2",
+         "PKC-ZETA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171132",
+        "symbol": "PRKCE",
+        "name": "protein kinase C epsilon",
+        "synonyms": [
+         "PKC\u03b5",
+         "PKCE",
+         "nPKC-epsilon"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000027075",
+        "symbol": "PRKCH",
+        "name": "protein kinase C eta",
+        "synonyms": [
+         "PKC\u03b7",
+         "PKC-L",
+         "PKCL",
+         "PRKCL",
+         "uORF2",
+         "nPKC-eta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184304",
+        "symbol": "PRKD1",
+        "name": "protein kinase D1",
+        "synonyms": [
+         "PKD1",
+         "PKCM",
+         "PKD",
+         "PKC-mu",
+         "PRKCM",
+         "CHDED",
+         "PKC-MU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000065675",
+        "symbol": "PRKCQ",
+        "name": "protein kinase C theta",
+        "synonyms": [
+         "PKC\u03b8",
+         "PRKCT",
+         "nPKC-theta"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_6l6k6G1vgl1ut5jOxnysIWpVYl9",
+    "chemblId": "CHEMBL6067987",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067987",
+    "name": "CEP-2563 DIHYDROCHLORIDE",
+    "description": "Small molecule drug.",
+    "synonyms": [
+     "CEP-2563 DIHYDROCHLORIDE",
+     "Cep-2563",
+     "KT-8391"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "UNKNOWN",
+    "inchiKey": "PBEVPBFDKPJIOM-HQKLUXGTSA-N",
+    "canonicalSmiles": "CO[C@]1(COC(=O)CCNC(=O)[C@@H](N)CCCCN)C[C@H]2O[C@]1(C)n1c3ccccc3c3c4c(c5c6ccccc6n2c5c31)C(=O)NC4.Cl.Cl",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000198400",
+        "symbol": "NTRK1",
+        "name": "neurotrophic receptor tyrosine kinase 1",
+        "synonyms": [
+         "TRK",
+         "TRKA",
+         "MTC",
+         "Trk-A",
+         "TRK1",
+         "p140-TrkA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000148053",
+        "symbol": "NTRK2",
+        "name": "neurotrophic receptor tyrosine kinase 2",
+        "synonyms": [
+         "TRKB",
+         "Trk-B",
+         "DEE58",
+         "EIEE58",
+         "GP145-TrkB",
+         "OBHD",
+         "trk-B"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000140538",
+        "symbol": "NTRK3",
+        "name": "neurotrophic receptor tyrosine kinase 3",
+        "synonyms": [
+         "TRKC",
+         "Trk-C",
+         "GP145-TrkC",
+         "gp145(trkC)"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Protein kinase C (PKC) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115825",
+        "symbol": "PRKD3",
+        "name": "protein kinase D3",
+        "synonyms": [
+         "PKD3",
+         "EPK2",
+         "PRKCN",
+         "PKC-NU",
+         "nPKC-NU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163558",
+        "symbol": "PRKCI",
+        "name": "protein kinase C iota",
+        "synonyms": [
+         "PKC\u03bb/\u03b9",
+         "PKC\u03bb",
+         "PKC\u03b9",
+         "PKCI",
+         "DXS1179E",
+         "PRKC-lambda/iota",
+         "aPKC-lambda/iota",
+         "nPKC-iota"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000154229",
+        "symbol": "PRKCA",
+        "name": "protein kinase C alpha",
+        "synonyms": [
+         "PKC\u03b1",
+         "PKCA",
+         "PKC-A",
+         "PKC-alpha",
+         "PRKACA",
+         "AAG6",
+         "PKCI+/-",
+         "PKCalpha"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000126583",
+        "symbol": "PRKCG",
+        "name": "protein kinase C gamma",
+        "synonyms": [
+         "PKCC",
+         "MGC57564",
+         "PKC\u03b3",
+         "PKCG",
+         "SCA14",
+         "PKC-gamma",
+         "PKCI(3)",
+         "PKCgamma"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163932",
+        "symbol": "PRKCD",
+        "name": "protein kinase C delta",
+        "synonyms": [
+         "PKC\u03b4",
+         "SDK1",
+         "PKCD",
+         "ALPS3",
+         "CVID9",
+         "MAY1",
+         "nPKC-delta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166501",
+        "symbol": "PRKCB",
+        "name": "protein kinase C beta",
+        "synonyms": [
+         "PKC\u03b2",
+         "PRKCB2",
+         "PKCB",
+         "PRKCB1",
+         "PKC-B",
+         "PKC-beta",
+         "PKCI(2)",
+         "PKCbeta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000067606",
+        "symbol": "PRKCZ",
+        "name": "protein kinase C zeta",
+        "synonyms": [
+         "PKC\u03b6",
+         "PKC2",
+         "PKC-ZETA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171132",
+        "symbol": "PRKCE",
+        "name": "protein kinase C epsilon",
+        "synonyms": [
+         "PKC\u03b5",
+         "PKCE",
+         "nPKC-epsilon"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000027075",
+        "symbol": "PRKCH",
+        "name": "protein kinase C eta",
+        "synonyms": [
+         "PKC\u03b7",
+         "PKC-L",
+         "PKCL",
+         "PRKCL",
+         "uORF2",
+         "nPKC-eta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184304",
+        "symbol": "PRKD1",
+        "name": "protein kinase D1",
+        "synonyms": [
+         "PKD1",
+         "PKCM",
+         "PKD",
+         "PKC-mu",
+         "PRKCM",
+         "CHDED",
+         "PKC-MU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000065675",
+        "symbol": "PRKCQ",
+        "name": "protein kinase C theta",
+        "synonyms": [
+         "PKC\u03b8",
+         "PRKCT",
+         "nPKC-theta"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165731",
+        "symbol": "RET",
+        "name": "ret proto-oncogene",
+        "synonyms": [
+         "PTC",
+         "CDHF12",
+         "RET51",
+         "CDHR16",
+         "HSCR1",
+         "MEN2A",
+         "MTC1",
+         "MEN2B",
+         "RET-ELE1"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000113721",
+        "symbol": "PDGFRB",
+        "name": "platelet derived growth factor receptor beta",
+        "synonyms": [
+         "JTK12",
+         "CD140b",
+         "PDGFR1",
+         "PDGFR",
+         "PDGF-R-beta",
+         "PDGFR-beta",
+         "PDGFR-1",
+         "CD140B",
+         "IBGC4",
+         "IMF1",
+         "KOGS",
+         "OPDKD",
+         "PENTT"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000122025",
+        "symbol": "FLT3",
+        "name": "fms related receptor tyrosine kinase 3",
+        "synonyms": [
+         "STK1",
+         "FLK2",
+         "CD135",
+         "FLK-2",
+         "FLT-3",
+         "STK-1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_SRziSBHcUlbKkUuNuOdXM2JAK20",
+    "chemblId": "CHEMBL6069183",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6069183",
+    "name": "CEP-2563",
+    "description": "Small molecule drug with a maximum clinical stage of Phase 1.",
+    "synonyms": [
+     "Kt-8391 free base"
+    ],
+    "tradeNames": [],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "PHASE1",
+    "inchiKey": "GFNQJZFJGAULCC-NXDQBUHDSA-N",
+    "canonicalSmiles": "CO[C@]1(COC(=O)CCNC(=O)[C@@H](N)CCCCN)C[C@H]2O[C@]1(C)n1c3ccccc3c3c4c(c5c6ccccc6n2c5c31)C(=O)NC4",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Neurotrophic tyrosine kinase receptor inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000198400",
+        "symbol": "NTRK1",
+        "name": "neurotrophic receptor tyrosine kinase 1",
+        "synonyms": [
+         "TRK",
+         "TRKA",
+         "MTC",
+         "Trk-A",
+         "TRK1",
+         "p140-TrkA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000148053",
+        "symbol": "NTRK2",
+        "name": "neurotrophic receptor tyrosine kinase 2",
+        "synonyms": [
+         "TRKB",
+         "Trk-B",
+         "DEE58",
+         "EIEE58",
+         "GP145-TrkB",
+         "OBHD",
+         "trk-B"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000140538",
+        "symbol": "NTRK3",
+        "name": "neurotrophic receptor tyrosine kinase 3",
+        "synonyms": [
+         "TRKC",
+         "Trk-C",
+         "GP145-TrkC",
+         "gp145(trkC)"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Protein kinase C (PKC) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115825",
+        "symbol": "PRKD3",
+        "name": "protein kinase D3",
+        "synonyms": [
+         "PKD3",
+         "EPK2",
+         "PRKCN",
+         "PKC-NU",
+         "nPKC-NU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163558",
+        "symbol": "PRKCI",
+        "name": "protein kinase C iota",
+        "synonyms": [
+         "PKC\u03bb/\u03b9",
+         "PKC\u03bb",
+         "PKC\u03b9",
+         "PKCI",
+         "DXS1179E",
+         "PRKC-lambda/iota",
+         "aPKC-lambda/iota",
+         "nPKC-iota"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000154229",
+        "symbol": "PRKCA",
+        "name": "protein kinase C alpha",
+        "synonyms": [
+         "PKC\u03b1",
+         "PKCA",
+         "PKC-A",
+         "PKC-alpha",
+         "PRKACA",
+         "AAG6",
+         "PKCI+/-",
+         "PKCalpha"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000126583",
+        "symbol": "PRKCG",
+        "name": "protein kinase C gamma",
+        "synonyms": [
+         "PKCC",
+         "MGC57564",
+         "PKC\u03b3",
+         "PKCG",
+         "SCA14",
+         "PKC-gamma",
+         "PKCI(3)",
+         "PKCgamma"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163932",
+        "symbol": "PRKCD",
+        "name": "protein kinase C delta",
+        "synonyms": [
+         "PKC\u03b4",
+         "SDK1",
+         "PKCD",
+         "ALPS3",
+         "CVID9",
+         "MAY1",
+         "nPKC-delta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166501",
+        "symbol": "PRKCB",
+        "name": "protein kinase C beta",
+        "synonyms": [
+         "PKC\u03b2",
+         "PRKCB2",
+         "PKCB",
+         "PRKCB1",
+         "PKC-B",
+         "PKC-beta",
+         "PKCI(2)",
+         "PKCbeta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000067606",
+        "symbol": "PRKCZ",
+        "name": "protein kinase C zeta",
+        "synonyms": [
+         "PKC\u03b6",
+         "PKC2",
+         "PKC-ZETA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171132",
+        "symbol": "PRKCE",
+        "name": "protein kinase C epsilon",
+        "synonyms": [
+         "PKC\u03b5",
+         "PKCE",
+         "nPKC-epsilon"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000027075",
+        "symbol": "PRKCH",
+        "name": "protein kinase C eta",
+        "synonyms": [
+         "PKC\u03b7",
+         "PKC-L",
+         "PKCL",
+         "PRKCL",
+         "uORF2",
+         "nPKC-eta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184304",
+        "symbol": "PRKD1",
+        "name": "protein kinase D1",
+        "synonyms": [
+         "PKD1",
+         "PKCM",
+         "PKD",
+         "PKC-mu",
+         "PRKCM",
+         "CHDED",
+         "PKC-MU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000065675",
+        "symbol": "PRKCQ",
+        "name": "protein kinase C theta",
+        "synonyms": [
+         "PKC\u03b8",
+         "PRKCT",
+         "nPKC-theta"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase receptor RET inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000165731",
+        "symbol": "RET",
+        "name": "ret proto-oncogene",
+        "synonyms": [
+         "PTC",
+         "CDHF12",
+         "RET51",
+         "CDHR16",
+         "HSCR1",
+         "MEN2A",
+         "MTC1",
+         "MEN2B",
+         "RET-ELE1"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Platelet-derived growth factor receptor beta inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000113721",
+        "symbol": "PDGFRB",
+        "name": "platelet derived growth factor receptor beta",
+        "synonyms": [
+         "JTK12",
+         "CD140b",
+         "PDGFR1",
+         "PDGFR",
+         "PDGF-R-beta",
+         "PDGFR-beta",
+         "PDGFR-1",
+         "CD140B",
+         "IBGC4",
+         "IMF1",
+         "KOGS",
+         "OPDKD",
+         "PENTT"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000122025",
+        "symbol": "FLT3",
+        "name": "fms related receptor tyrosine kinase 3",
+        "synonyms": [
+         "STK1",
+         "FLK2",
+         "CD135",
+         "FLK-2",
+         "FLT-3",
+         "STK-1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-10-19",
+    "createDate": "2026-05-21"
+   },
+   {
+    "amassId": "AMDC_Zw6etnAfSczPkvaN246FywP26iw",
+    "chemblId": "CHEMBL608533",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL608533",
+    "name": "MIDOSTAURIN",
+    "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 6 approved and 14 investigational indications.",
+    "synonyms": [
+     "CGP 41251",
+     "CGP-41251",
+     "Midostaurin",
+     "Midostaurina",
+     "Midostaurine",
+     "N-benzoylstaurosporine",
+     "NSC-656576",
+     "NVP-PKC412",
+     "PKC 412",
+     "PKC-412",
+     "Pkc-412",
+     "pkc412"
+    ],
+    "tradeNames": [
+     "Rydapt"
+    ],
+    "drugType": "SMALL_MOLECULE",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": "BMGQWWVMWDBQGC-IIFHNQTCSA-N",
+    "canonicalSmiles": "CO[C@@H]1[C@H](N(C)C(=O)c2ccccc2)C[C@H]2O[C@]1(C)n1c3ccccc3c3c4c(c5c6ccccc6n2c5c31)C(=O)NC4",
+    "mechanismsOfAction": [
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Tyrosine-protein kinase receptor FLT3 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000122025",
+        "symbol": "FLT3",
+        "name": "fms related receptor tyrosine kinase 3",
+        "synonyms": [
+         "STK1",
+         "FLK2",
+         "CD135",
+         "FLK-2",
+         "FLT-3",
+         "STK-1"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Stem cell growth factor receptor inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000157404",
+        "symbol": "KIT",
+        "name": "KIT proto-oncogene, receptor tyrosine kinase",
+        "synonyms": [
+         "CD117",
+         "SCFR",
+         "C-Kit",
+         "PBT",
+         "MASTC"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Platelet-derived growth factor receptor inhibitor",
+      "targetType": "protein complex",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000113721",
+        "symbol": "PDGFRB",
+        "name": "platelet derived growth factor receptor beta",
+        "synonyms": [
+         "JTK12",
+         "CD140b",
+         "PDGFR1",
+         "PDGFR",
+         "PDGF-R-beta",
+         "PDGFR-beta",
+         "PDGFR-1",
+         "CD140B",
+         "IBGC4",
+         "IMF1",
+         "KOGS",
+         "OPDKD",
+         "PENTT"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000134853",
+        "symbol": "PDGFRA",
+        "name": "platelet derived growth factor receptor alpha",
+        "synonyms": [
+         "CD140a",
+         "PDGFR2",
+         "GAS9",
+         "PDGF-R-alpha",
+         "PDGFR-alpha",
+         "PDGFR-2",
+         "RHEPDGFRA",
+         "CD140A"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Protein kinase C (PKC) inhibitor",
+      "targetType": "protein family",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000115825",
+        "symbol": "PRKD3",
+        "name": "protein kinase D3",
+        "synonyms": [
+         "PKD3",
+         "EPK2",
+         "PRKCN",
+         "PKC-NU",
+         "nPKC-NU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163558",
+        "symbol": "PRKCI",
+        "name": "protein kinase C iota",
+        "synonyms": [
+         "PKC\u03bb/\u03b9",
+         "PKC\u03bb",
+         "PKC\u03b9",
+         "PKCI",
+         "DXS1179E",
+         "PRKC-lambda/iota",
+         "aPKC-lambda/iota",
+         "nPKC-iota"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000154229",
+        "symbol": "PRKCA",
+        "name": "protein kinase C alpha",
+        "synonyms": [
+         "PKC\u03b1",
+         "PKCA",
+         "PKC-A",
+         "PKC-alpha",
+         "PRKACA",
+         "AAG6",
+         "PKCI+/-",
+         "PKCalpha"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000126583",
+        "symbol": "PRKCG",
+        "name": "protein kinase C gamma",
+        "synonyms": [
+         "PKCC",
+         "MGC57564",
+         "PKC\u03b3",
+         "PKCG",
+         "SCA14",
+         "PKC-gamma",
+         "PKCI(3)",
+         "PKCgamma"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000163932",
+        "symbol": "PRKCD",
+        "name": "protein kinase C delta",
+        "synonyms": [
+         "PKC\u03b4",
+         "SDK1",
+         "PKCD",
+         "ALPS3",
+         "CVID9",
+         "MAY1",
+         "nPKC-delta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000166501",
+        "symbol": "PRKCB",
+        "name": "protein kinase C beta",
+        "synonyms": [
+         "PKC\u03b2",
+         "PRKCB2",
+         "PKCB",
+         "PRKCB1",
+         "PKC-B",
+         "PKC-beta",
+         "PKCI(2)",
+         "PKCbeta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000067606",
+        "symbol": "PRKCZ",
+        "name": "protein kinase C zeta",
+        "synonyms": [
+         "PKC\u03b6",
+         "PKC2",
+         "PKC-ZETA"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000171132",
+        "symbol": "PRKCE",
+        "name": "protein kinase C epsilon",
+        "synonyms": [
+         "PKC\u03b5",
+         "PKCE",
+         "nPKC-epsilon"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000027075",
+        "symbol": "PRKCH",
+        "name": "protein kinase C eta",
+        "synonyms": [
+         "PKC\u03b7",
+         "PKC-L",
+         "PKCL",
+         "PRKCL",
+         "uORF2",
+         "nPKC-eta"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000184304",
+        "symbol": "PRKD1",
+        "name": "protein kinase D1",
+        "synonyms": [
+         "PKD1",
+         "PKCM",
+         "PKD",
+         "PKC-mu",
+         "PRKCM",
+         "CHDED",
+         "PKC-MU"
+        ]
+       },
+       {
+        "ensemblId": "ENSG00000065675",
+        "symbol": "PRKCQ",
+        "name": "protein kinase C theta",
+        "synonyms": [
+         "PKC\u03b8",
+         "PRKCT",
+         "nPKC-theta"
+        ]
+       }
+      ]
+     },
+     {
+      "actionType": "INHIBITOR",
+      "mechanismOfAction": "Vascular endothelial growth factor receptor 2 inhibitor",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000128052",
+        "symbol": "KDR",
+        "name": "kinase insert domain receptor",
+        "synonyms": [
+         "FLK1",
+         "VEGFR",
+         "VEGFR2",
+         "CD309",
+         "VEGFR-2",
+         "FLK-1"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

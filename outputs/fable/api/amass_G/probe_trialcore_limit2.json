@@ -1,0 +1,230 @@
+{
+ "core": "trialcore",
+ "query": "Crohn's disease phase 3",
+ "params": {
+  "limit": 2
+ },
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_ZnkBaQDVt7D4dT6vcxFcPB240bS",
+    "nctId": "NCT02038920",
+    "registryId": "NCT02038920",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02038920",
+    "url": "https://clinicaltrials.gov/study/NCT02038920",
+    "briefTitle": "Phase III Study of MLN0002 (300 mg) in Treatment of Crohn's Disease",
+    "officialTitle": "Phase III, Multicenter, Randomized, Double-blinded, Placebo-controlled, Parallel-group Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Intravenous MLN0002 (300 mg) Infusion in Induction and Maintenance Therapy in Japanese Subjects With Moderate or Severe Crohn's Disease",
+    "briefSummary": "This study is a phase 3, multicenter, randomized, double-blinded, placebo-controlled, parallel-group study to examine the efficacy, safety, and pharmacokinetics of vedolizumab (MLN0002) in induction and maintenance therapy in Japanese participants with moderately or severely active Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2014-01-28",
+    "primaryCompletionDate": "2019-01-25",
+    "completionDate": "2019-05-21",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 157,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Takeda",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Takeda",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_DtU0hwQh5vXbRJDoLKMOObAtHd",
+      "name": "Takeda (Japan)",
+      "rorId": "04hjbmv12",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Vedolizumab",
+     "Vedolizumab placebo"
+    ],
+    "interventionMeshTerms": [
+     "vedolizumab"
+    ],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [
+     "Drug Therapy"
+    ],
+    "orgStudyId": "MLN0002/CCT-001",
+    "secondaryIds": [
+     "U1111-1150-2688",
+     "JapicCTI-142402"
+    ],
+    "primaryOutcomeMeasures": [
+     "Induction Phase: Percentage of Participants With Crohn's Disease Activity Index (CDAI)-100 Response",
+     "Maintenance Phase: Percentage of Participants With Clinical Remission",
+     "Number of Participants Who Experienced at Least One or More Treatment-Emergent Adverse Events (TEAEs)",
+     "Number of Participants With Markedly Abnormal Values of Laboratory Parameters Values",
+     "Number of Participants With TEAE Related to Body Weight (Weight Decreased)",
+     "Number of Participants With TEAE Related to Electrocardiogram (ECG) [Bundle Branch Block Right]",
+     "Number of Participants With TEAE Related to Vital Signs"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Induction Phase: Change From Baseline in C-reactive Protein (CRP) Values",
+     "Induction Phase: Percentage of Participants With Clinical Remission",
+     "Maintenance Phase: Percentage of Participants With Corticosteroid-free Clinical Remission",
+     "Maintenance Phase: Percentage of Participants With Crohn's Disease Activity Index (CDAI)-100 Response",
+     "Maintenance Phase: Percentage of Participants With Durable Clinical Remission",
+     "Number of Participants With Anti-vedolizumab Antibodies (AVA) in Induction Phase",
+     "Number of Participants With Anti-vedolizumab Antibodies (AVA) in Maintenance Phase",
+     "Number of Participants With Anti-vedolizumab Antibodies (AVA) in Open Label Cohort",
+     "Number of Participants With Neutralizing Anti-vedolizumab Antibodies (AVA) in Induction Phase",
+     "Number of Participants With Neutralizing Anti-vedolizumab Antibodies (AVA) in Maintenance Phase",
+     "Number of Participants With Neutralizing Anti-vedolizumab Antibodies (AVA) in Open Label Cohort",
+     "Serum Vedolizumab Concentration in Induction Phase",
+     "Serum Vedolizumab Concentration in Maintenance Phase"
+    ],
+    "minAgeYears": 15,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2019-12-09",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Open-Label: Vedolizumab 300 mg",
+      "description": "Vedolizumab 300 mg, IV infusion, once at Weeks 0, 2 and 6 and then every 8 weeks thereafter up to Week 94 as a maximum duration in open-label phase."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Induction Phase: Vedolizumab, 300 mg",
+      "description": "Vedolizumab 300 mg, intravenous (IV) infusion, once at Weeks 0, 2 and 6 in the induction phase."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Induction Phase: Placebo",
+      "description": "Vedolizumab placebo-matching IV infusion once at Weeks 0, 2 and 6 in the induction phase."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Maintenance Phase: Placebo",
+      "description": "Vedolizumab placebo-matching, IV infusion, once at Weeks 14, 22, 30, 38, 46 and 54 in maintenance phase. Participants received vedolizumab in induction phase and achieved CDAI-70 response at Week 10 and were randomized to receive placebo in maintenance phase."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Maintenance Phase: Vedolizumab 300 mg",
+      "description": "Vedolizumab placebo-matching, IV infusion, once at Weeks 14, 22, 30, 38, 46 and 54 in maintenance phase. Participants received vedolizumab in induction phase and achieved Crohn's Disease Activity Index (CDAI)-70 response at Week 10 and were randomized to receive vedolizumab in maintenance phase."
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Maintenance Phase: Placebo Continuation",
+      "description": "Vedolizumab placebo-matching, IV infusion, once at Weeks 14, 22, 30, 38, 46 and 54 in maintenance phase. Participants received vedolizumab placebo-matching in induction phase and achieved CDAI-70 response at Week 10 received placebo in maintenance phase without randomization."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_85WGdVe4GFtuaEdA7C8ZZimH5xL",
+    "nctId": null,
+    "registryId": "NL-OMON30746",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/30746",
+    "url": "https://onderzoekmetmensen.nl/en/trial/30746",
+    "briefTitle": "A phase 3, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate the Clinical Efficacy and Safety of Induction and Maintenance Therapy with Abatacept in Subjects with Active Crohn's Disease (CD) who have had an Inadequate Clinical Response and/or Intolerance to Medical Therapy",
+    "officialTitle": "A phase 3, Multi-Center, Randomized, Placebo-Controlled Study to Evaluate the Clinical Efficacy and Safety of Induction and Maintenance Therapy with Abatacept in Subjects with Active Crohn's Disease (CD) who have had an Inadequate Clinical Response and/or Intolerance to Medical Therapy - IM101-084",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-03-15",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 16,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Bristol-Myers Squibb",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Bristol-Myers Squibb",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_KWiYabjz8HaA34njTPxGukIg0G5",
+      "name": "Bristol-Myers Squibb (United States)",
+      "rorId": "00gtmwv55",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Abatacept will be administered IV. Induction Period: Days IP-1 and IP-15, subjects assigned to abatacept will receive 3 mg/kg (fixed dose), ~10 mg/kg dose (weight-tiered), or 30 mg/kg doses (fixed dose). On Days IP-29 and IP-57, subjects assigned to receive abatacept will receive 3 mg/kg or ~10 mg/kg dose. After entering the Maintenance Period, subjects assigned to abatacept, will receive ~10mg/kg every 28 days up to and including Day MP-337. In the Open-label Extension, all subjects receive open-label ~10mg/kg every 28 days."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2006-003371-13-NL",
+     "NL15361.058.07"
+    ],
+    "primaryOutcomeMeasures": [
+     "Placebo-controlled Induction Period: Compare the proportion of subjects who have a clinical response (as defined by a reduction in Crohn*s Disease Activity Index (CDAI) >= 100 or an absolute CDAI score abatacept and placebo treatment regimens. Maintenance Period: Compare the proportion of subjects who are in clinical remission (as defined by a CDAI treatment regimens. Open-Label Extension Phase: Assess the long-term clinical safety and tolerability of abatacept treatment during the Open-label Extension Phase."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary Objectives: Placebo-controlled Induction Period 1) Compare the proportion of subjects who are in clinical remission (as defined by an absolute CDAI score abatacept and placebo treatment regimens. 2) Evaluate the dose-response relationship by comparing the proportions of subjects who have a clinical response at both Day IP-57 and Day IP-85 induced by placebo and abatacept in increasing doses (3 mg/kg, ~10 mg/kg, 30/~10 mg/kg). 3) Assess improvements in quality of life at Day IP-85 and using the Inflammatory Bowel Disease Questionnaire (IBDQ) in abatacept vs. placebo treated subjects. 4) Assess the tolerability and safety of abatacept in subjects with CD. 5) Assess the immunogenicity of abatacept in subjects with CD. 6) Evaluate in subjects who have had an inadequate response and/or intolerance to anti-TNF therapy, the dose-response relationship by comparing the proportions of subjects in clinical response at Day IP-85 induced by placebo and abatacept in increasing doses (3 mg/kg, ~10 mg/kg, 30/~10 mg/kg). 7) Assess in abatacept vs placebo treated subjects who have had an inadequate response and/or intolerance to anti-TNF therapy, a) the proportion in clinical response, and b) the proportion in clinical remission, at both Day IP-57 and Day IP-85. For the Secondary Objectives for the Maintenance Period and Open-Label Extension Phase, please refer to pages 26-28 of the protocol."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

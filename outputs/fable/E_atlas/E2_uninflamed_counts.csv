@@ -1,0 +1,8 @@
+label,n_padj_unin_lt_0.05,n_up,n_down,n_genes_tested_nonNA_padj_unin
+Fibroblasts,1,1,0,11723
+Macrophages CCL3/4+ CXCL9/10+,1,0,1,7769
+Macrophages CD163-hi,224,122,102,6984
+Macrophages CD163-lo,1,0,1,6116
+Macrophages ITGA4+,18,15,3,12208
+Monocytes S100A8/9+,0,0,0,3885
+Monocytes SOD2+,0,0,0,1577

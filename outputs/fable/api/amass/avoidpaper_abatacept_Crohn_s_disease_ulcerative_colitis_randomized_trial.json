@@ -1,0 +1,218 @@
+{
+ "core": "biomedcore",
+ "query": "abatacept Crohn's disease ulcerative colitis randomized trial",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_PoSWG8btIEMBKQLCjPImj7Xp7Wv",
+    "pmid": "22504093",
+    "pmcid": null,
+    "doi": "10.1053/j.gastro.2012.04.010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22504093/",
+    "title": "Abatacept for Crohn's disease and ulcerative colitis",
+    "abstract": "BACKGROUND & AIMS: \nThe efficacy of abatacept, a selective costimulation modulator, in Crohn's disease (CD) and ulcerative colitis (UC) is unknown.\nMETHODS: \nFour placebo-controlled trials evaluated the efficacy and safety of abatacept as induction (IP) and maintenance (MP) therapy in adults with active, moderate-to-severe CD (CD-IP; CD-MP) and UC (UC-IP1; UC-MP). In CD-IP and UC-IP1, 451 patients with CD and 490 patients with UC were randomized to abatacept 30, 10, or 3 mg/kg (according to body weight) or placebo, and dosed at weeks 0, 2, 4, and 8. In MP, 90 patients with CD and 131 patients with UC who responded to abatacept at week 12 in the induction trials were randomized to abatacept 10 mg/kg or placebo every 4 weeks through week 52.\nRESULTS: \nIn CD-IP, 17.2%, 10.2%, and 15.5% of patients receiving abatacept 30, 10, and 3 mg/kg achieved a clinical response at weeks 8 and 12, vs 14.4% receiving placebo (P = .611, P = .311, and P = .812, respectively). In UC-IP1, 21.4%, 19.0%, and 20.3% of patients receiving abatacept 30, 10, and 3 mg/kg achieved a clinical response at week 12, vs 29.5% receiving placebo (P = .124, P = .043, and P = .158, respectively). In CD-MP, 23.8% vs 11.1% of abatacept vs placebo patients were in remission at week 52. In UC-MP, 12.5% vs 14.1% of patients receiving abatacept vs placebo were in remission at week 52. Safety generally was comparable between groups.\nCONCLUSIONS: \nThe studies showed that abatacept is not efficacious for the treatment of moderate-to-severe CD or UC.",
+    "authors": [
+     "William J. Sandborn",
+     "Jean\u2010Fr\u00e9d\u00e9ric Colombel",
+     "Bruce E. Sands",
+     "Paul Rutgeerts",
+     "Stephan R. Targan",
+     "Remo Panaccione",
+     "Brian Bressler",
+     "K. Geboes",
+     "Stefan Schreiber",
+     "Richard Aranda",
+     "Sheila Gujrathi",
+     "Allison Luo",
+     "Yun Peng",
+     "Luisa Salter\u2013Cid",
+     "Stephen B. Hanauer"
+    ],
+    "journal": "Gastroenterology",
+    "issn": "0016-5085",
+    "volumeIssue": "143(1)",
+    "language": "eng",
+    "publicationDate": "2012-04-12",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Randomized Controlled Trial",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 139,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Abatacept",
+     "Adult",
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Female",
+     "Humans",
+     "Immunoconjugates",
+     "Immunosuppressive Agents",
+     "Male",
+     "Middle Aged"
+    ],
+    "keywords": [],
+    "substances": [
+     "Immunoconjugates",
+     "Immunosuppressive Agents",
+     "Abatacept"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_JRhRlM5z67QzZrFGiiVDPZabPd7",
+    "pmid": "24502344",
+    "pmcid": null,
+    "doi": "10.1517/14712598.2014.885945",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24502344/",
+    "title": "New biologic therapeutics for ulcerative colitis and Crohn's disease",
+    "abstract": "INTRODUCTION: \nSome inflammatory bowel disease (IBD) patients especially those with refractory Crohn's disease (CD) or relapsing ulcerative colitis (UC) do not respond to current therapies. The newly introduced biological drugs have got some interest due to their specificity and selectivity in modulation of inflammatory elements.\nAREAS COVERED: \nIn 46 included randomized, placebo-controlled clinical trials, the efficacy and safety of different biologic drugs have been evaluated in moderately to severely active CD or UC patients. Current investigated drugs include new anti-TNF drugs (adalimumab, certolizumab pegol, etanercept, onercept and golimumab), anti-CD20 (rituximab), T-cell inhibitors (abatacept) and anti-\u03b14 integrins (natalizumab and vedolizumab). Adalimumab, certolizumab, and golimumab showed significant efficacy in induction of remission and maintenance in CD and UC patients with a rate of adverse events similar to placebo in the major trials. Natalizumab and vedolizumab were effective in the treatment of moderately to severely active CD and UC patients. However, vedolizumab caused less adverse effects than natalizumab. onercept, etanercept, rituximab and abatacept were all well tolerated but were not effective in CD or UC patients.\nEXPERT OPINION: \nAnti-TNF drugs, except for onercept and etanercept, and anti-\u03b14 integrins exhibit beneficial therapeutic effects. Although they were all well tolerated, the incidence of progressive multifocal leukoencephalopathy associated with natalizumab should not be missed.",
+    "authors": [
+     "Shilan Mozaffari",
+     "Shekoufeh Nikfar",
+     "Amir Hossein Abdolghaffari",
+     "Mohammad Abdollah\u0131"
+    ],
+    "journal": "Expert opinion on biological therapy",
+    "issn": "1471-2598",
+    "volumeIssue": "14(5)",
+    "language": "eng",
+    "publicationDate": "2014-02-06",
+    "lastUpdateDate": "2026-03-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 58,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Biological Products",
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Humans"
+    ],
+    "keywords": [],
+    "substances": [
+     "Biological Products"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_AHVan4BrnoiJfmrvkHGabKGgDp9",
+    "pmid": "21423259",
+    "pmcid": null,
+    "doi": "10.1038/nrgastro.2011.48",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21423259/",
+    "title": "IBD: Adalimumab for ulcerative colitis\u2014 is the glass half empty or half full?",
+    "abstract": "Antibodies that target tumor necrosis factor are effective at inducing and maintaining remission in both Crohn's disease (infliximab, adalimumab and certolizumab) and ulcerative colitis (infliximab). The results of a randomized controlled trial of adalimumab for inducing remission in moderately to severely active ulcerative colitis have now been published.",
+    "authors": [
+     "Alessandro Armuzzi",
+     "Daniela Pugliese"
+    ],
+    "journal": "Nature reviews. Gastroenterology & hepatology",
+    "issn": "1759-5045",
+    "volumeIssue": "8(5)",
+    "language": "eng",
+    "publicationDate": "2011-05-01",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Comment",
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 2,
+    "journalQualityJufo": 2,
+    "meshTerms": [],
+    "keywords": [],
+    "substances": [],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_aJjZGVmNHAfaE2PO3UJLtIBNoTR",
+    "pmid": "19786766",
+    "pmcid": null,
+    "doi": "10.1159/000228575",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19786766/",
+    "title": "Beyond tumor necrosis factor: next-generation biologic therapy for inflammatory bowel disease",
+    "abstract": "Even as further refinements of anti-TNF continue to emerge, new biologics targeting alternative mechanisms are progressing through clinical development programs and offer the opportunity for categorically new therapeutics in the years ahead. Several of these target regulatory cytokines occupy important nodal positions in the intricate pathways mediating immune and inflammatory injury. A number of agents which antagonize the IL-12/IL-23 axis appear to offer promise. The apparent efficacy of these anti-cytokine agents has served as a stimulus for development of therapeutics that inhibits the signaling pathway common to their action. In addition to the focus of new biologic development on additional components of the cytokine network, other biologics target mechanisms of recruitment of various key cell populations to mucosa involved in inflammatory bowel disease. Natalizumab is already approved for clinical use and targets alpha4 with proven efficacy in Crohn's disease. A more specific antibody designated finds alpha4beta7 (also known as MAdCAM) trials has had efficacy in ulcerative colitis and probable efficacy in Crohn's disease. Efforts continue to exploit increasing understanding of the mechanisms necessary for T cell activation, and most especially co-stimulatory molecules to intervene in immune-related injury. A chimeric protein encompassing CTLA4 and an immunoglobulin tail (abatacept) has yielded promising results. Another mechanistic strategy to intervene with recruitment of key leukocytes to sites of disease activity has focused on members of the chemokine family that appear to be especially critical to the intestinal mucosa. In summary, the expanding knowledge of mechanisms that contribute to the pathogenesis of inflammatory bowel diseases has yielded a wealth of new potential targets and the results of the variety of agents currently being developed offer promise for a rich mix of next-generation biologics.",
+    "authors": [
+     "Daniel K. Podolsky"
+    ],
+    "journal": "Digestive diseases (Basel, Switzerland)",
+    "issn": "0257-2753",
+    "volumeIssue": "27(3)",
+    "language": "eng",
+    "publicationDate": "2009-09-24",
+    "lastUpdateDate": "2026-03-09",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 8,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Biological Factors",
+     "Biological Therapy",
+     "Genome-Wide Association Study",
+     "Humans",
+     "Immunity",
+     "Inflammatory Bowel Diseases",
+     "Tumor Necrosis Factor-alpha"
+    ],
+    "keywords": [],
+    "substances": [
+     "Biological Factors",
+     "Tumor Necrosis Factor-alpha"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_a4ME0rtvbMfEpMasmgaW9gokRlv",
+    "pmid": "20926878",
+    "pmcid": null,
+    "doi": "10.1159/000320408",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20926878/",
+    "title": "The role of biologics in ulcerative colitis",
+    "abstract": "Since the introduction of anti-TNF agents for the treatment of Crohn's disease there has been interest in the potential for treating ulcerative colitis with biological therapies. Early observational series suggested a benefit in the setting of severe, hospitalized patients. However, the recent completion of two large multi-center, double-blind placebo-controlled trials confirmed a role for infliximab for outpatients with refractory, moderate-severe disease with evidence for clinical remissions, mucosal healing, and a reduction in colectomies. Despite this evidence, there are numerous questions remaining regarding the optimal positioning in the setting of moderate-severe disease, potential benefits of concomitant immune suppression and the need for maintenance treatment after induction therapy. Additional clinical trials have demonstrated a less profound benefit for adalimumab at similar doses that are used in Crohn's disease. Other biological agents that have targeted T cells such as visiluzimab and abatacept were not demonstrated to be effective in controlled trials.",
+    "authors": [
+     "Stephen B. Hanauer"
+    ],
+    "journal": "Digestive diseases (Basel, Switzerland)",
+    "issn": "0257-2753",
+    "volumeIssue": "28(3)",
+    "language": "eng",
+    "publicationDate": "2010-09-30",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 3,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Biological Products",
+     "Clinical Trials as Topic",
+     "Colitis, Ulcerative",
+     "Humans",
+     "Tumor Necrosis Factor-alpha"
+    ],
+    "keywords": [],
+    "substances": [
+     "Biological Products",
+     "Tumor Necrosis Factor-alpha"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

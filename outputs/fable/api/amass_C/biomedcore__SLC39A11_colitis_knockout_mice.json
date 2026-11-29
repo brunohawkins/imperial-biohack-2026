@@ -1,0 +1,301 @@
+{
+ "core": "biomedcore",
+ "query": "SLC39A11 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_1wsTiui7UDa48xRx52Lh9reKSe2",
+    "pmid": "41966325",
+    "pmcid": null,
+    "doi": "10.1016/j.jgg.2026.04.003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41966325/",
+    "title": "Sex-specific regulation of SLC39A11 in the murine liver",
+    "abstract": "Sex differences in health and disease are evident in humans and many other animal species. However, the sex-related determinants are less understood, and the underlying mechanisms remain elusive. By analyzing the RNA-seq data, we unexpectedly find that Slc39a11 is significantly associated with the non-alcoholic fatty liver disease pathway only in female mice, revealing a sex-specific role of Slc39a11 in liver metabolism. We then generate tissue-specific SLC39A11 knock-in and Slc39a11 knockout mice and find that female but not male SLC39A11-liver conditional overexpression (LKI) mice develop more severe cholestasis and liver injury compared to controls when fed a methionine/choline-deficient (MCD) diet. In contrast, female Slc39a11-liver conditional knockout (LKO) mice exhibit attenuated liver injury under MCD feeding. Ovariectomy in female mice largely reversed these phenotypes. Interestingly, female SLC39A11-intestine-specific overexpression (IKI) mice show alleviated liver damage, whereas female Slc39a11-intestine-specific knockout (IKO) mice develop exacerbated liver injury under MCD feeding; these effects are not observed in male SLC39A11-IKI or Slc39a11-IKO mice. This study reveals that SLC39A11 regulates liver metabolism both intrinsically and via the gut-liver axis through an evolutionarily conserved, sexual dimorphism mechanism, partially involving estrogen signaling and manganese metabolism, suggesting SLC39A11 is a potential target for the diagnosis and treatment of hepatobiliary diseases.",
+    "authors": [
+     "Xiaopeng Li",
+     "Yanhan Feng",
+     "Biyao Tang",
+     "Enjun Xie",
+     "Jiaming Wang",
+     "Junxia Min",
+     "Fudi Wang",
+     "Zhidan Xia"
+    ],
+    "journal": "Journal of genetics and genomics = Yi chuan xue bao",
+    "issn": "1673-8527",
+    "volumeIssue": "53(9)",
+    "language": "eng",
+    "publicationDate": "2026-04-09",
+    "lastUpdateDate": "2026-09-13",
+    "createDate": "2026-09-06",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Female",
+     "Male",
+     "Liver",
+     "Mice",
+     "Cation Transport Proteins",
+     "Mice, Knockout",
+     "Sex Characteristics",
+     "Methionine",
+     "Sex Factors",
+     "Non-alcoholic Fatty Liver Disease",
+     "Gene Expression Regulation"
+    ],
+    "keywords": [
+     "Cholestasis",
+     "Conditional knock-in",
+     "Conditional knockout",
+     "Gender difference",
+     "Liver injury",
+     "Manganese",
+     "SLC39A11"
+    ],
+    "substances": [
+     "Cation Transport Proteins",
+     "Methionine"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_ZWHcr6iIpN4EQOj1MYPnpBERb3D",
+    "pmid": "24089422",
+    "pmcid": "PMC3827636",
+    "doi": "10.3945/jn.113.184457",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24089422/",
+    "title": "Gastric and colonic zinc transporter ZIP11 (Slc39a11) in mice responds to dietary zinc and exhibits nuclear localization",
+    "abstract": "Zinc transporters have been characterized to further understand the absorption and metabolism of dietary zinc. Our goal was to characterize zinc transporter Slc39a11 (ZIP11) expression and its subcellular localization within cells of the murine gastrointestinal tract of mice and to determine if dietary zinc regulates ZIP11. The greatest ZIP11 expression was in the stomach, cecum, and colon. Both Zip11 mRNA and ZIP11 protein were shown to be downregulated during dietary zinc restriction (<1 mg Zn/kg) in the murine stomach tissue but were unaffected in the colon. Acute repletion with zinc did not restore Zip11 mRNA levels in the stomach. Immunohistochemistry (IHC) revealed high ZIP11 levels in the lower regions of gastric glands and parietal cells of the stomach. IHC analysis of the colon showed a marked ZIP11 abundance within the cytoplasm of the colonic epithelial cells. IHC also showed an increase in ZIP11 expression in the colon during zinc restriction. There is a robust abundance of ZIP11 in the nuclei of cells of both stomach and colon. Our experiments suggest that when dietary zinc intake is compromised, the colon may increase zinc transporter expression to improve the efficiency for absorption via increased expression of specific zinc transporters, including ZIP11 and also zinc transporter Slc39a4. In conclusion, ZIP11 is highly expressed within the murine stomach and colon and appears to be partially regulated by dietary zinc intake within these tissues. ZIP11 may play a specialized role in zinc homeostasis within these tissues, helping to maintain mucosal integrity and function. ",
+    "authors": [
+     "Alyssa B Martin",
+     "Tolunay Beker Aydemir",
+     "Gregory J Guthrie",
+     "Don A Samuelson",
+     "Shou-Mei Chang",
+     "Robert J Cousins"
+    ],
+    "journal": "The Journal of nutrition",
+    "issn": "0022-3166",
+    "volumeIssue": "143(12)",
+    "language": "eng",
+    "publicationDate": "2013-10-02",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 59,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Base Sequence",
+     "Cation Transport Proteins",
+     "Cell Nucleus",
+     "Colon",
+     "DNA Primers",
+     "Gastric Mucosa",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Polymerase Chain Reaction",
+     "RNA, Messenger",
+     "Zinc"
+    ],
+    "keywords": [],
+    "substances": [
+     "Cation Transport Proteins",
+     "DNA Primers",
+     "RNA, Messenger",
+     "Zip11 protein, mouse",
+     "Zinc"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_SyrNCsApMScHn5QLc2KOCG21eoa",
+    "pmid": "32184453",
+    "pmcid": "PMC7078201",
+    "doi": "10.1038/s41598-020-61775-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32184453/",
+    "title": "Slco2a1 deficiency exacerbates experimental colitis via inflammasome activation in macrophages: a possible mechanism of chronic enteropathy associated with SLCO2A1 gene",
+    "abstract": "Loss-of-function mutations in the solute carrier organic anion transporter family, member 2a1 gene (SLCO2A1), which encodes a prostaglandin (PG) transporter, have been identified as causes of chronic nonspecific multiple ulcers in the small intestine; however, the underlying mechanisms have not been revealed. We, therefore, evaluated the effects of systemic knockout of Slco2a1 (Slco2a1-/-) and conditional knockout in intestinal epithelial cells (Slco2a1\u0394IEC) and macrophages (Slco2a1\u0394MP) in mice with dextran sodium sulphate (DSS)-induced acute colitis. Slco2a-/- mice were more susceptible to DSS-induced colitis than wild-type (WT) mice, but did not spontaneously develop enteritis or colitis. The nucleotide-binding domain, leucine-rich repeats containing family, pyrin domain-containing-3 (NLRP3) inflammasome was more strongly upregulated in colon tissues of Slco2a-/- mice administered DSS and in macrophages isolated from Slco2a1-/- mice than in the WT counterparts. Slco2a1\u0394MP, but not Slco2a1\u0394IEC mice, were more susceptible to DSS-induced colitis than WT mice, partly phenocopying Slco2a-/- mice. Concentrations of PGE2 in colon tissues and macrophages from Slco2a1-/- mice were significantly higher than those of WT mice. Blockade of inflammasome activation suppressed the exacerbation of colitis. These results indicated that Slco2a1-deficiency increases the PGE2 concentration, resulting in NLRP3 inflammasome activation in macrophages, thus exacerbating intestinal inflammation.",
+    "authors": [
+     "Rieko Nakata",
+     "Yoshinobu Nakamura",
+     "Shuhei Hosomi",
+     "Hiroaki Okuda",
+     "Yu Nishida",
+     "Naoko Sugita",
+     "Shigehiro Itani",
+     "Yuji Nadatani",
+     "Koji Otani",
+     "Fumio Tanaka",
+     "Noriko Kamata",
+     "Koichi Taira",
+     "Yasuaki Nagami",
+     "Tetsuya Tanigawa",
+     "Toshio Watanabe",
+     "Hirokazu Yamagami",
+     "Takeo Nakanishi",
+     "Yasuhiro Fujiwara"
+    ],
+    "journal": "Scientific reports",
+    "issn": "2045-2322",
+    "volumeIssue": "10(1)",
+    "language": "eng",
+    "publicationDate": "2020-03-17",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 32,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Blotting, Western",
+     "Cells, Cultured",
+     "Colitis",
+     "Dextran Sulfate",
+     "Enterocolitis",
+     "Enzyme-Linked Immunosorbent Assay",
+     "Inflammasomes",
+     "Macrophages",
+     "Mice",
+     "Models, Theoretical",
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "Organic Anion Transporters",
+     "Reverse Transcriptase Polymerase Chain Reaction"
+    ],
+    "keywords": [],
+    "substances": [
+     "Inflammasomes",
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "Nlrp3 protein, mouse",
+     "Organic Anion Transporters",
+     "Slco2a1 protein, mouse",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_6YfGSfNVM0fwRreBpUGWGDgyu3s",
+    "pmid": "23643525",
+    "pmcid": null,
+    "doi": "10.1016/j.jnutbio.2013.02.010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23643525/",
+    "title": "Characterization of the GufA subfamily member SLC39A11/Zip11 as a zinc transporter",
+    "abstract": "Cellular zinc influx and efflux are maintained by two major transporter families, the ZIP (SLC39A) and ZnT (SLC30A or CDF) molecules. The functions of one molecule in this class, ZIP11/SLC39A11, remain unclear. Bioinformatics analysis of the distribution and evolutionary relationships of different ZIP members in eukaryotes and prokaryotes indicated that Zip11, the sole member of gufA subfamily, is an ancient ZIP family member that might have originated in early eukaryotic ancestors. Murine Zip11 mRNA is abundantly expressed in testes and the digestive system including stomach, ileum and cecum. Analysis of cellular zinc content, metallothionein levels, and cell viability under high or low zinc conditions in cells transfected with a murine Zip11 expression plasmid, suggest that Zip11 is a zinc importer. Further, cellular zinc concentrations and metallothionein levels decreased when Zip11 was knocked down. In mice supplemented with zinc, both mRNA and protein levels of Zip11 were slightly up-regulated in several tissues. The metal response element sequences (MREs) upstream of the first exon of Zip11 responded to elevated extracellular zinc concentrations, as assessed by luciferase reporter assays. Mutagenic analysis showed that several of the MREs could regulate Zip11 promoter activity, and metal-responsive transcription factor-1 (MTF-1) was shown to be involved in this process. Collectively, these data suggest that Zip11 has unique protein sequence and structure features, it functions as a cellular zinc transporter, and its expression is at least partially regulated by zinc via hMTF-1 binding to MREs of the Zip11 promoter. ",
+    "authors": [
+     "Yu Yu",
+     "Aimin Wu",
+     "Zhuzhen Zhang",
+     "Guang Yan",
+     "Fan Zhang",
+     "Lihong Zhang",
+     "Xiaoyun Shen",
+     "Ronggui Hu",
+     "Yan Zhang",
+     "Keying Zhang",
+     "Fudi Wang"
+    ],
+    "journal": "The Journal of nutritional biochemistry",
+    "issn": "0955-2863",
+    "volumeIssue": "24(10)",
+    "language": "eng",
+    "publicationDate": "2013-05-02",
+    "lastUpdateDate": "2026-03-11",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 72,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Cation Transport Proteins",
+     "Dogs",
+     "Gene Knockdown Techniques",
+     "HEK293 Cells",
+     "Humans",
+     "Madin Darby Canine Kidney Cells",
+     "Male",
+     "Metallothionein",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Promoter Regions, Genetic",
+     "Zinc"
+    ],
+    "keywords": [
+     "MRE",
+     "MTF-1",
+     "SLC39A11/ZIP11",
+     "ZIP family",
+     "Zinc homeostasis",
+     "Zinc transporter"
+    ],
+    "substances": [
+     "Cation Transport Proteins",
+     "SLC39A11 protein, human",
+     "Zip11 protein, mouse",
+     "Metallothionein",
+     "Zinc"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_YSjynp0IO5vKMoXNMxcXd1TFoYq",
+    "pmid": "42531133",
+    "pmcid": null,
+    "doi": "10.1016/j.celrep.2026.117781",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42531133/",
+    "title": "SLC39A11 mediates intracellular manganese partitioning and adaptive iron transport",
+    "abstract": "Zrt/Irt-like protein (ZIP) family members typically mediate zinc transport into the cytoplasm. Here, we characterize SLC39A11(ZIP11)-an evolutionarily conserved ZIP homologous to Escherichia coli metal ZupT-revealing its context-dependent role in metal homeostasis. ZIP11 could remove Fe2+ from the endoplasmic reticulum (ER)/Golgi to the cytosol when ER/Golgi Fe2+ rises. This is relevant to fibrosis, where ZIP13 upregulation supports collagen synthesis and ZIP11 mitigates iron overload. Significantly, AAV8-mediated ZIP11 expression drastically suppresses CCl4-induced liver fibrosis in mice, highlighting therapeutic potential. However, ZIP11 normally regulates Mn2+ partitioning between ER/Golgi and cytosol: its loss reduces ER/Golgi Mn2+, increases cytosolic Mn2+, and enhances manganese toxicity. ZIP11 and Mn2+ transporter TMEM165 double deficiency exacerbates Mn2+ sensitivity, indicating synergy between them. We therefore establish ZIP11 as an ER/Golgi Mn2+ transporter with Fe2+ transport plasticity and as an ER/Golgi-to-cytosol iron transporter that acts oppositely to ZIP13 to maintain optimal ER/Golgi iron levels.",
+    "authors": [
+     "Yanmei Cui",
+     "Fan Du",
+     "Juan Wang",
+     "Bing Zhou"
+    ],
+    "journal": "Cell reports",
+    "issn": null,
+    "volumeIssue": "45(8)",
+    "language": "eng",
+    "publicationDate": "2026-07-30",
+    "lastUpdateDate": "2026-08-02",
+    "createDate": "2026-08-01",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [],
+    "keywords": [
+     "CG13189/ZIP48C",
+     "CP: cell biology",
+     "CP: metabolism",
+     "Drosophila",
+     "ZIP11",
+     "ZIP13",
+     "iron",
+     "liver fibrosis",
+     "manganese"
+    ],
+    "substances": [],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

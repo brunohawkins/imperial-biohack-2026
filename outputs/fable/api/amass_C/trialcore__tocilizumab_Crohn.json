@@ -1,0 +1,916 @@
+{
+ "core": "trialcore",
+ "query": "tocilizumab Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_B05vYzc6WQnjc0Bm1o7c0uSFcLP",
+    "nctId": "NCT00862758",
+    "registryId": "NCT00862758",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00862758",
+    "url": "https://clinicaltrials.gov/study/NCT00862758",
+    "briefTitle": "Request for Single Patient IND for Compassionate/Emergency Use of Tocilizumab",
+    "officialTitle": "Emergency IND for Provision of Tocilizumab",
+    "briefSummary": "Application for Compassionate Use of Tocilizumab in a Boy with Severe Polyarticular Juvenile Idiopathic Arthritis (JIA) Unresponsive to All Licensed Medications.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "NO_LONGER_AVAILABLE",
+    "lastKnownStatus": null,
+    "studyType": "EXPANDED_ACCESS",
+    "startDate": "2009-02-28",
+    "primaryCompletionDate": "2010-10-31",
+    "completionDate": "2010-10-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "University of Oklahoma",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Hoffmann-La Roche"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of Oklahoma",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8EUyoUeVhfjCVo9BEdaZla9ehu8",
+      "name": "University of Oklahoma",
+      "rorId": "02aqsxs83",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Hoffmann-La Roche",
+      "organization": {
+       "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+       "name": "F. Hoffmann-La Roche AG",
+       "rorId": "00by1q217",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Juvenile Idiopathic Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Juvenile"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Tocilizumab"
+    ],
+    "interventionMeshTerms": [
+     "tocilizumab"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "juvenile idiopathic arthritis"
+    ],
+    "orgStudyId": "14524",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 11,
+    "maxAgeYears": 12,
+    "sex": "MALE",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Z0ln33Nw3QWr8tSPsXlk9yMMgUu",
+    "nctId": null,
+    "registryId": "CTRI/2024/09/073894",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=100811",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=100811",
+    "briefTitle": "A study to evaluate to compare the pharmacokinetic, pharmacodynamics, safety and immunogenicity for three formulations of Tocilizumab",
+    "officialTitle": "A randomized phase 1, double-blind, single dose, three-arm, parallel group comparativePharmacokinetic, Pharmacodynamic, safety, and immunogenicity assessment of BP08 (Tocilizumab) versus US licensed Actemra\u00ae and EU approved RoActemra\u00ae administration through the Intravenous infusion route in healthy adult male subjects. - NIL",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-09-23",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 114,
+    "enrollmentType": null,
+    "sponsorName": "CuraTeQ Biologics Private Ltd.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "CuraTeQ Biologics Private Ltd.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "BP08 (Tocilizumab)",
+     "ACTEMRA\u00ae (Tocilizumab)",
+     "RoActemra\u00ae(Tocilizumab)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "23-VIN-0347 Version No. 01 dated 16 Aug 2023"
+    ],
+    "primaryOutcomeMeasures": [
+     "Pharmacokinetics : Cmax and AUC0-inf (Timepoint: Various timepoints from day 1 to day 50)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Immunogenicity endpoints : Anti-drug antibody, & neutralizing antibody to BP08 (Tocilizumab) , US licensed -Actemra\u00ae & EU-approved RoActemra (Timepoint: Various timepoints from day 1 to day 50)",
+     "Pharmacodynamic endpoints : IL6 levels (Timepoint: Various timepoints from day 1 to day 50)",
+     "Pharmacokinetic endpoints : AUC0-t, Tmax, t\u00bd, ?z, & CL (Timepoint: Various timepoints from day 1 to day 50)",
+     "Safety endpoints: Adverse events, clinical laboratory values, vital signs, physical examinations, & ECG (Timepoint: Throughout study duration)"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_YMQ6s6TX0xeMmtgki9L52ZidDpW",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000011242",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000013175",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000013175",
+    "briefTitle": "Efficacy and safety of tocilizumab monotherapy in patients with microscopic polyangiitis",
+    "officialTitle": "Efficacy and safety of tocilizumab monotherapy in patients with microscopic polyangiitis - Tocilizumab mono-therapy for microscopic polyangiitis",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2015-10-30",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 10,
+    "enrollmentType": null,
+    "sponsorName": "Saitama Medical Center, Saitama Medical University Department of Rheumatology and Clinical Immunology",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Saitama Medical Center, Saitama Medical University Department of Rheumatology and Clinical Immunology",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_FSQTPqDAdTLNZkdF4Qu50MAGJKE",
+      "name": "Social Insurance Saitama Chuo Hospital",
+      "rorId": "04vqzd428",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Microscopic polyangiitis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "tocilizumab monotherapy"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Improvement of major clinical signs and symptoms at week 24. (MPO-ANCA or PR3-ANCA, serum CRP and ESR, BVAS2003, VDI)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Improvement of major clinical signs and symptoms at week 52 Exacerbation of major clinical signs and symptoms at week 104"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": 80,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_J9oUqMc8e4ipBxl0BO1nydIYwWd",
+    "nctId": null,
+    "registryId": "CTRI/2022/03/041200",
+    "sourceRegistry": "ctri",
+    "sourceUrl": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=61745",
+    "url": "http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=61745",
+    "briefTitle": "A comparative study to conduct in Normal Healthy Volunteers to establish similarity for 3 products of Tocilizumab: Dr.Reddy's Tocilizumab/RoActemra(Tocilizumab)/Actemra (Tocilizumab).",
+    "officialTitle": "A Phase I, Double Blind, Randomized, Parallel-group, Single dose, Three arm, Comparative Pharmacokinetic and Pharmacodynamic Study of Dr. Reddy's Tocilizumab (DRL_TC), USA sourced reference Tocilizumab (Actemra) and EU sourced reference Tocilizumab (RoActemra) administered by the Intravenous route to Normal Healthy Male Vounteers",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2022-03-22",
+    "primaryCompletionDate": null,
+    "completionDate": "2022-09-02",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 141,
+    "enrollmentType": null,
+    "sponsorName": "Dr Reddys Laboratories Ltd",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Dr Reddys Laboratories Ltd",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_FSFtj7lltYlYBm9XXg9b37SxAWD",
+      "name": "Dr. Reddy's Laboratories (India)",
+      "rorId": "01rkxa860",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "DRL_TC",
+     "Tocilizumab (Actemra\u00ae/RoActemra\u00ae)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "TC-01-001, version 2.0 dated 26 Nov 2019"
+    ],
+    "primaryOutcomeMeasures": [
+     "To demonstrate pharmacokinetic similarity of DRL_TC (Timepoint: A total of 20 blood samples (3.5 mL each) will be collected from each subject during the study for PK assessment. Pre-dose (0.00) and the post dose samples will be collected at 0.50 h after start of infusion (SOI), 1.00 h, and at 2.00 h, 3.00 h, 5.00 h, 13.00 h and, 25.00 h after SOI and on days 3 (49.00h), 5 (97.00h), 8 (169.00h), 11 (241.00h), 15 (337.00h), 22 (505.00h), 29 (673.00h), 36 (841.00h), 43 (1009.00h), 50 (1177.00h), 57 (1345.00h) and 64(1513.00h) post study drug SOI)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "To evaluate pharmacodynamics (PD), safety, tolerability and immunogenicity (Timepoint: \u00e2?\u00a2Pharmacokinetic parameters: AUC(0-infinity), Cmax, tmax, terminal elimination rate constant Kel, volume of distribution at steady state Vss and CL)",
+     "AUC%extrap will be reported to ensure proper coverage of AUC by the sampling schedule. \u00e2?\u00a2Pharmacodynamic parameters of IL-6 (calculated by standard non-compartmental methods): maximum effect (Emax) with and without baseline correction and area under the effect curve (AUEC) (effect is value minus baseline, thus baseline correction implicit)."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_63BfOoOWK4NGZB7rAKnJJ2B5Er6",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000018414",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000021318",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000021318",
+    "briefTitle": "Tocilizumab long-term extension trial in patients with adult onset still",
+    "officialTitle": "Tocilizumab long-term extension trial in patients with adult onset still - Tocilizumab long-term extension trial in patients with adult onset still",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-06-30",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 34,
+    "enrollmentType": null,
+    "sponsorName": "Division of Rheumatology, Department of Internal Medicine, Keio University School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Division of Rheumatology, Department of Internal Medicine, Keio University School of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Adult onset still disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Tocilizumab"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Onset frequency of Adverse even and side effect Changes of proportion of patient discontinued corticosteroid Changes of ACR 20%, 50% and 70% improvement criteria Change of ACR core set"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_YFL1MjfN77njEcuE1eiDpcDrjqM",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012987",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000015169",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000015169",
+    "briefTitle": "Clinical trial of Tocilizumab for adult onset still disease",
+    "officialTitle": "Clinical trial of Tocilizumab for adult onset still disease - Clinical trial of Tocilizumab for adult onset still disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 34,
+    "enrollmentType": null,
+    "sponsorName": "Division of Rheumatology, Department of Internal Medicine, Keio University School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Division of Rheumatology, Department of Internal Medicine, Keio University School of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Adult onset still diseas"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Tocilizumab Placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "[Double blind phase(Part1,2)] Part1:Proportion of Patients who achieved ACR 50% improvement at 4 weeks. Part2:Proportion of Patients who achieved ACR 50% improvement at 12 weeks [Open phase (part3)] Proportion of Patients who achieved ACR 50% improvement and whose corticosteroid level is 5mg/day or less at least 7 days before 52 weeks"
+    ],
+    "secondaryOutcomeMeasures": [
+     "[Efficacy] (Double blind phase(Part1,2)) *Decrease rate of corticosteroid at 12 weeks *Change of ACR20% and 50%, 70% improvement until 12 weeks *Change of SFS until 12 weeks *Change of ACR core set until 12 weeks *Absence of fever until 12 weeks *Absence of rash until 12 weeks *Change of serum ferritin until 12 weeks *Proportion of patients who achieved ACR 50% improvement and do not have fever at 12 weeks, and whose dose of corticosteroid decreased by over 20% *Proportion of patients with over 2-point decrease in SFS including a decrease in at least 1 of clinical variables at 4 weeks *Proportion of patients with over 2-point decrease in SFS including a decrease in at least 1 of clinical variables at 12 weeks (Open phase(part3)) *Proportion of patients with over 2-point decrease in SFS including a decrease in at least 1 of clinical variables at 52 weeks *Proportion of patients who achieved discontinuation of corticosteroid at 52 weeks *Changes of ACR 20%, 50% and 70% improvement at 52 weeks *Change of SFS at 52 weeks *Change of ACR core set at 52 weeks *Absence of fever at 52 weeks *Absence of rash at 52 weeks *Change of serum ferritin at 52 weeks *Decrease rate of and change in dose of corticosteroid at 52 weeks [Safety] Adverse event [PK] Serum Tocilizumab level, CRP, ESR, sIL-6 receptor"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Sfda0Mm4Rfy0GS4M9s8T3oNFYRX",
+    "nctId": "NCT02809833",
+    "registryId": "NCT02809833",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02809833",
+    "url": "https://clinicaltrials.gov/study/NCT02809833",
+    "briefTitle": "Use of Tocilizumab for Rheumatoid Arthritis (RA) in Daily Routine",
+    "officialTitle": "Tocilizumab for the Treatment of Rheumatoid Arthritis: Findings on The Use of Tocilizumab in Daily Clinical Routine",
+    "briefSummary": "This prospective, multicenter, non-interventional study will enroll participants from routine clinical practice in Germany who are receiving tocilizumab for RA. The objective of the study is systematic collection of data on use of tocilizumab in daily routine with special emphasis on treatment decision by the prescriber, compliance with Summary of Product Characteristics (SmPC), and documentation of relevant activity scores and adverse drug reactions (ADRs). The maximum observation period will be 12 months per participant.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2009-01-31",
+    "primaryCompletionDate": "2012-03-31",
+    "completionDate": "2012-03-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 850,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Tocilizumab"
+    ],
+    "interventionMeshTerms": [
+     "tocilizumab"
+    ],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "ML22734",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "28-Joint Disease Activity Score (DAS28) at Baseline",
+     "Change in DAS28 From Baseline to Week 12",
+     "Change in DAS28 From Baseline to Week 16",
+     "Change in DAS28 From Baseline to Week 20",
+     "Change in DAS28 From Baseline to Week 24",
+     "Change in DAS28 From Baseline to Week 28",
+     "Change in DAS28 From Baseline to Week 32",
+     "Change in DAS28 From Baseline to Week 36",
+     "Change in DAS28 From Baseline to Week 4",
+     "Change in DAS28 From Baseline to Week 40",
+     "Change in DAS28 From Baseline to Week 44",
+     "Change in DAS28 From Baseline to Week 48",
+     "Change in DAS28 From Baseline to Week 52",
+     "Change in DAS28 From Baseline to Week 8",
+     "Change in SJC From Baseline to Week 12",
+     "Change in SJC From Baseline to Week 24",
+     "Change in SJC From Baseline to Week 36",
+     "Change in SJC From Baseline to Week 52",
+     "Change in TJC From Baseline to Week 12",
+     "Change in TJC From Baseline to Week 24",
+     "Change in TJC From Baseline to Week 36",
+     "Change in TJC From Baseline to Week 52",
+     "Change in VAS Score of Participant-Assessed Disease Activity From Baseline to Week 12",
+     "Change in VAS Score of Participant-Assessed Disease Activity From Baseline to Week 24",
+     "Change in VAS Score of Participant-Assessed Disease Activity From Baseline to Week 36",
+     "Change in VAS Score of Participant-Assessed Disease Activity From Baseline to Week 52",
+     "Change in VAS Score of Physician-Assessed Disease Activity From Baseline to Week 12",
+     "Change in VAS Score of Physician-Assessed Disease Activity From Baseline to Week 24",
+     "Change in VAS Score of Physician-Assessed Disease Activity From Baseline to Week 36",
+     "Change in VAS Score of Physician-Assessed Disease Activity From Baseline to Week 52",
+     "Percentage of Participants With Categorized Laboratory Data Available at Baseline",
+     "Percentage of Participants With Categorized Laboratory Data Available at Week 24",
+     "Percentage of Participants With Categorized Laboratory Data Available at Week 52",
+     "Percentage of Participants With EULAR Response at Week 12",
+     "Percentage of Participants With EULAR Response at Week 24",
+     "Percentage of Participants With EULAR Response at Week 36",
+     "Percentage of Participants With EULAR Response at Week 52",
+     "Percentage of Participants With European League Against Rheumatism (EULAR) Response at Week 4",
+     "Percentage of Participants With LDAS According to DAS28 at Week 12",
+     "Percentage of Participants With LDAS According to DAS28 at Week 24",
+     "Percentage of Participants With LDAS According to DAS28 at Week 36",
+     "Percentage of Participants With LDAS According to DAS28 at Week 52",
+     "Percentage of Participants With Low Disease Activity Score (LDAS) According to DAS28 at Baseline",
+     "Percentage of Participants With MCII According to DAS28 at Week 24",
+     "Percentage of Participants With MCII According to DAS28 at Week 36",
+     "Percentage of Participants With MCII According to DAS28 at Week 52",
+     "Percentage of Participants With Minimum Clinically Important Improvement (MCII) According to DAS28 at Week 12",
+     "Percentage of Participants With Remission According to DAS28 at Baseline",
+     "Percentage of Participants With Remission According to DAS28 at Week 12",
+     "Percentage of Participants With Remission According to DAS28 at Week 24",
+     "Percentage of Participants With Remission According to DAS28 at Week 36",
+     "Percentage of Participants With Remission According to DAS28 at Week 52",
+     "Percentage of Participants With Tocilizumab Dose Adjustments by Reason",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 12",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 16",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 20",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 24",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 28",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 32",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 36",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 4",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 40",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 44",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 48",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 52",
+     "Percentage of Participants With or Without Tocilizumab Dose Adjustment or Interruption at Week 8",
+     "SJC at Baseline",
+     "TJC at Baseline",
+     "VAS Score of Participant-Assessed Disease Activity at Baseline",
+     "VAS Score of Physician-Assessed Disease Activity at Baseline"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Percentage of Participants With AEs Considered Causally Related to Tocilizumab"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": "2016-10-24",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Tocilizumab for RA in Routine Practice",
+      "description": "Participants from routine clinical practice in Germany who are receiving tocilizumab for RA according to SmPC are eligible."
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_24Js0cwYTYXhDQ4MDZQhnJNXPNw",
+    "nctId": "NCT01562327",
+    "registryId": "NCT01562327",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01562327",
+    "url": "https://clinicaltrials.gov/study/NCT01562327",
+    "briefTitle": "A Non-interventional Study of RoActemra/Actemra (Tocilizumab) in Patients With Rheumatoid Arthritis",
+    "officialTitle": "A Multi-national, Multi-center Non-interventional Study in Rheumatoid Arthritis (RA) Patients Treated With Tocilizumab Actemra",
+    "briefSummary": "This multi-center, observational study will evaluate the clinical practice patterns, efficacy and safety of RoActemra/Actemra (tocilizumab) in participants with moderate to severe rheumatoid arthritis. Data will be collected from each eligible participant initiated on RoActemra/Actemra treatment by their treating physician according to local label for 6 months from start of treatment.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2012-02-29",
+    "primaryCompletionDate": "2014-03-31",
+    "completionDate": "2014-03-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Tocilizumab"
+    ],
+    "interventionMeshTerms": [
+     "tocilizumab"
+    ],
+    "facilityCountries": [
+     "AR"
+    ],
+    "keywords": [],
+    "orgStudyId": "ML28142",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Percentage of Participants on Tocilizumab Treatment at 6 Months After Treatment Initiation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change From Baseline in Patient's Global Assessment of Disease Activity at Month 3 and Month 6",
+     "Change From Baseline in Patient's Global Assessment of Fatigue at Month 3 and Month 6",
+     "Change From Baseline in Patient's Global Assessment of Pain at Month 3 and Month 6",
+     "Change From Baseline in Patient's Severity of Morning Stiffness at Month 3 and Month 6",
+     "Change From Baseline in Physician Global Assessment of Disease Activity at Month 3 and Month 6",
+     "Change From Baseline in Swollen Joint Count (SJC) at Month 3 and Month 6",
+     "Change From Baseline in Tender Joint Count (TJC) at Month 3 and Month 6",
+     "Clinical Disease Activity Index (CDAI) Response Classification at Month 3 and Month 6",
+     "Disease Activity Score-28 (DAS 28) Response Classification at Month 3 and Moth 6",
+     "European League Against Rheumatism (EULAR) Response",
+     "Number of Participants Who Stopped Biologic Agents Prior to Start of Tocilizumab",
+     "Number of Participants Who Stopped Disease-Modifying Antirheumatic Drugs (DMARDs) Prior to Start of Tocilizumab",
+     "Percentage of Participants Who Discontinued From Tocilizumab for Safety Versus Efficacy",
+     "Percentage of Participants Who Previously Received Biologic Agents",
+     "Percentage of Participants Who Previously Received DMARDs",
+     "Percentage of Participants With American College of Rheumatology (ACR) Response at Month 3 and Month 6",
+     "Percentage of Participants With Clinical Remission in Health Assessment Questionnaire Disability Index (HAQ-DI)",
+     "Percentage of Participants With Systemic Manifestations of RA at Baseline",
+     "Percentage of Participants With an Adverse Event (AE)",
+     "Percentage of Participants on Tocilizumab as Monotherapy or Combination Therapy",
+     "Reason for Biologic Agent Withdrawal at Baseline",
+     "Reason for DMARDs Withdrawal at Baseline",
+     "Reasons for Dose Modifications",
+     "Simplified Disease Activity (SDAI) Response Classification"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": "2016-10-18",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Tocilizumab",
+      "description": "Participants with moderate to severe rheumatoid arthritis (RA) received Tocilizumab according to individualized physician-prescribed regimens."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_6tZViSOZ2fAZ8LRNL9dkdK3wui3",
+    "nctId": null,
+    "registryId": "ChiCTR2300075487",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=200656",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=200656",
+    "briefTitle": "A randomised, double-blind, single dose, parallel two-arm study of the pharmacokinetics and safety of BAT1806 subcutaneous injection versus ACTEMRA\u00ae in healthy male subjects in China",
+    "officialTitle": "A randomised, double-blind, single dose, parallel two-arm study of the pharmacokinetics and safety of BAT1806 subcutaneous injection versus ACTEMRA\u00ae in healthy male subjects in China",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-09-28",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 150,
+    "enrollmentType": null,
+    "sponsorName": "Drug Clinical Trial Research Center, The Second Affiliated Hospital of Anhui Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Drug Clinical Trial Research Center, The Second Affiliated Hospital of Anhui Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_j7KtcXij27rwe4ZMSsnQVJVu5i",
+      "name": "Second Affiliated Hospital of Anhui Medical University",
+      "rorId": "047aw1y82",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid arthritis"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "BAT1806 subcutaneous injection group",
+     "ACTEMRA (EU) group"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "PK outcome (Plasma concentration)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Immunogenicity outcome (ADA/nAb)",
+     "Safety outcome (Adverse events, vital signs, physical examination, routine blood test, urinanalysis, blood biochemistry, Coagulation function, 12-lead ECG )"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "MALE",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Kc6sqLNFGVajgroAA4uSzG8bu4V",
+    "nctId": "NCT02010216",
+    "registryId": "NCT02010216",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02010216",
+    "url": "https://clinicaltrials.gov/study/NCT02010216",
+    "briefTitle": "A Study of RoActemra/Actemra (Tocilizumab) in Adult Patients With Rheumatoid Arthritis (SVOBODA Programme)",
+    "officialTitle": "Non-Randomized Phase IV Trial on Efficacy and Safety of Actemra in the Treatment of Adult Patients With Rheumatoid Arthritis",
+    "briefSummary": "This open-label, single arm study evaluated the efficacy and safety of RoActemra/Actemra (tocilizumab) in patients with rheumatoid arthritis. Patients received RoActemra/Actemra 8 mg/kg intravenously every 4 weeks, alone or in combination with standard anti-rheumatic therapy, for 12 weeks.",
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-03-31",
+    "primaryCompletionDate": "2010-07-31",
+    "completionDate": "2010-07-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 23,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "tocilizumab [RoActemra/Actemra]"
+    ],
+    "interventionMeshTerms": [
+     "tocilizumab"
+    ],
+    "facilityCountries": [
+     "KZ"
+    ],
+    "keywords": [],
+    "orgStudyId": "ML23037",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change From Baseline in Disease Activity 28 (DAS28) Score",
+     "Percentage of Participants Achieving ACR20/50/70 Responses After the Third Infusion Categorized by Highest Response Achieved",
+     "Safety: Number of Participants With Adverse Events (AEs) or Serious Adverse Events (SAEs)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2014-09-25",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "tocilizumab [RoActemra/Actemra]",
+      "description": "Participants received tocilizumab 8 mg/kg by intravenous infusion every 4 weeks for 12 weeks (3 cycles)."
+     }
+    ],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

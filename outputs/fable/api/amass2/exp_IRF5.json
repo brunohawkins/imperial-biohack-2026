@@ -1,0 +1,216 @@
+{
+ "core": "biomedcore",
+ "query": "IRF5 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_60gKbC26VGaTYJfDtrE0albPm6B",
+    "pmid": "42759276",
+    "pmcid": null,
+    "doi": "10.1016/j.bbrc.2026.154597",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42759276/",
+    "title": "IRF5 promotes the progression of ulcerative colitis by regulating macrophage polarization and Toll-like receptor signaling pathway",
+    "abstract": "Interferon regulatory factor 5 (IRF5) is genetically linked to ulcerative colitis (UC) susceptibility, yet its role in intestinal inflammation remains poorly understood. Here, we detected IRF5 expression in intestinal tissues from 29 UC patients and 10 healthy controls via immunohistochemistry and immunofluorescence. We constructed DSS-induced acute colitis models in IRF5-knockout (IRF5-/-) and wild-type (IRF5+/+) mice and analyzed the transcriptome of IRF5-knockdown macrophages. IRF5 was highly upregulated in inflamed intestinal tissues of UC patients and DSS-treated mice, primarily in CD68+ macrophages. Compared with wild-type mice, IRF5-/- mice exhibited attenuated colitis, with reduced weight loss, lower disease activity index scores and milder colon shortening. Moreover, IRF5 deletion increased anti-inflammatory cytokines (IL-1rn, IL-10, IL-13, IL-17) and decreased pro-inflammatory cytokines (IL-1\u03b2, TNF). Transcriptome analysis revealed that IRF5 knockdown suppressed M1 pro-inflammatory genes (Ido1, Il12b) and upregulated the M2 marker MRC2. It also markedly inhibited TLR signaling and actin cytoskeleton regulation. Additionally, IRF5 downregulation reduced Tlr2 expression, indicating a positive feedback loop between IRF5 and TLR signaling. In summary, IRF5 exacerbates intestinal inflammation by promoting M1 macrophage polarization and activating TLR signaling, making it a promising therapeutic target for UC.",
+    "authors": [
+     "Liming Shao",
+     "Yi Chen",
+     "Lunpo Wu",
+     "Jing Zhong"
+    ],
+    "journal": "Biochemical and biophysical research communications",
+    "issn": "0006-291X",
+    "volumeIssue": "837",
+    "language": "eng",
+    "publicationDate": "2026-09-17",
+    "lastUpdateDate": "2026-09-20",
+    "createDate": "2026-09-20",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 1,
+    "meshTerms": [],
+    "keywords": [
+     "Interferon regulatory factor 5",
+     "Macrophage polarization",
+     "Toll-like receptors",
+     "Ulcerative colitis"
+    ],
+    "substances": [],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_30lAfsAyGpPg7qTEQP26Ye9vzdz",
+    "pmid": "31053739",
+    "pmcid": "PMC6688861",
+    "doi": "10.1038/s41385-019-0165-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31053739/",
+    "title": "Reducing IRF5 expression attenuates colitis in mice, but impairs the clearance of intestinal pathogens",
+    "abstract": "IRF5 genetic variants leading to decreased IRF5 expression reduce risk for ulcerative colitis. However, how IRF5 regulates intestinal inflammation and contributes to the balance between defenses against intestinal pathogens and inflammation in vivo, and the cells mediating this balance, are not known. We found that deleting IRF5 in mice led to reduced intestinal inflammation in the T cell transfer colitis model, with reduced Th1 and Th17, and increased Th2 cytokines. However, with orally-administered invasive S. Typhimurium, IRF5-/- mice demonstrated an increased bacterial burden in the context of reduced Th1 and Th17 cytokines. IRF5 in macrophages was required for PDK1-dependent phagocytosis and for NF\u03baB-dependent pathways mediating intracellular bacterial clearance. Despite reduced bacterial clearance pathways, in IRF5-/- mice exposed to high levels of resident intestinal bacteria after DSS-induced injury, the lower levels of inflammatory cytokines were associated with reduced intestinal permeability, and in turn, reduced bacterial translocation and intestinal inflammation. Consistent with the myeloid cell-intrinsic roles for IRF5 in vitro, mice with IRF5 deleted from myeloid cells demonstrated outcomes similar to those observed in IRF5-/- mice. While these data suggest that inhibition of IRF5 may be therapeutic in colitis, this needs to be balanced with the identified IRF5 role in protecting against intestinal pathogens.",
+    "authors": [
+     "Surya Pandey",
+     "Jie Yan",
+     "Jerrold R. Turner",
+     "Clara Abraham"
+    ],
+    "journal": "Mucosal immunology",
+    "issn": "1933-0219",
+    "volumeIssue": "12(4)",
+    "language": "eng",
+    "publicationDate": "2019-05-03",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 22,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Biomarkers",
+     "Colitis",
+     "Cytokines",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Expression Regulation",
+     "Interferon Regulatory Factors",
+     "Intestinal Mucosa",
+     "Macrophages",
+     "Mice",
+     "Reactive Oxygen Species",
+     "Signal Transduction"
+    ],
+    "keywords": [],
+    "substances": [
+     "Biomarkers",
+     "Cytokines",
+     "Interferon Regulatory Factors",
+     "Irf5 protein, mouse",
+     "Reactive Oxygen Species",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_SukktTqyxWfvMpdBhVJQVZNpWuf",
+    "pmid": "42055497",
+    "pmcid": null,
+    "doi": "10.1016/j.intimp.2026.116733",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42055497/",
+    "title": "Targeting IRF5 enhances S100A9-mediated granulocytic MDSC accumulation and suppressive function: a novel therapeutic strategy for ulcerative colitis",
+    "abstract": "BACKGROUND: \nUlcerative colitis (UC) progression involves dysregulated immune interactions. Myeloid-derived suppressor cells (MDSCs) exhibit therapeutic potential in inflammatory bowel disease, yet the mechanisms underlying their differentiation remain unclear. This study investigates the regulation of granulocytic MDSCs (G-MDSCs) by interferon regulatory factor 5 (IRF5).\nMETHODS: \nDextran sulfate sodium (DSS)-induced murine colitis models were employed to evaluate IRF5 function, incorporating cellular analyses from IRF5 knockout (KO) and wild-type mice. Clinical relevance was assessed using peripheral blood and intestinal specimens from UC patients.\nRESULTS: \nIRF5 expression was elevated in G-MDSCs from colitic mice. IRF5 deficiency markedly increased G-MDSC frequency and immunosuppressive activity, while monocytic MDSCs (M-MDSCs) remained unaffected. Rescue experiments confirmed that IRF5 KO-derived G-MDSCs alleviated colitis severity. Mechanistically, ChIP-qPCR, luciferase reporter assays, and western blotting demonstrate that IRF5 represses S100A9 transcriptionally, thereby limiting G-MDSC accumulation. S100A9 is a Ca2+-binding protein that is critical for MDSC expansion. Clinically, UC patients demonstrated elevated IRF5 expression, which inversely correlated with circulating G-MDSC levels.\nCONCLUSIONS: \nIRF5 acts as a transcriptional brake on G-MDSC development through S100A9 signaling, establishing the IRF5/G-MDSC axis as a novel pharmacological target for UC therapy.",
+    "authors": [
+     "Yi-Mei Chen",
+     "Qi-Wen Xiao",
+     "Yong-Jie Shi",
+     "Shao-Na Zeng",
+     "Hongyun Jia",
+     "Xun Zheng",
+     "Si-Cong Huang"
+    ],
+    "journal": "International immunopharmacology",
+    "issn": "1567-5769",
+    "volumeIssue": "181",
+    "language": "eng",
+    "publicationDate": "2026-04-28",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-07-17",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Interferon Regulatory Factors",
+     "Colitis, Ulcerative",
+     "Myeloid-Derived Suppressor Cells",
+     "Humans",
+     "Calgranulin B",
+     "Mice, Knockout",
+     "Mice",
+     "Dextran Sulfate",
+     "Mice, Inbred C57BL",
+     "Male",
+     "Disease Models, Animal",
+     "Female"
+    ],
+    "keywords": [
+     "Immunosuppressive cells",
+     "Interferon regulatory factor 5",
+     "Myeloid-derived suppressor cells",
+     "S100 calcium-binding protein A9",
+     "Ulcerative colitis"
+    ],
+    "substances": [
+     "Interferon Regulatory Factors",
+     "Calgranulin B",
+     "Irf5 protein, mouse",
+     "Dextran Sulfate",
+     "IRF5 protein, human",
+     "S100A9 protein, mouse",
+     "S100A9 protein, human"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_O2IVJS4IfvRfjIUeYGNn7ht67Ig",
+    "pmid": "32444476",
+    "pmcid": "PMC7611075",
+    "doi": "10.1126/sciimmunol.aax6085",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32444476/",
+    "title": "IRF5 guides monocytes toward an inflammatory CD11c+ macrophage phenotype and promotes intestinal inflammation",
+    "abstract": "Mononuclear phagocytes (MNPs) are vital for maintaining intestinal homeostasis but, in response to acute microbial stimulation, can also trigger immunopathology, accelerating recruitment of Ly6Chi monocytes to the gut. The regulators that control monocyte tissue adaptation in the gut remain poorly understood. Interferon regulatory factor 5 (IRF5) is a transcription factor previously shown to play a key role in maintaining the inflammatory phenotype of macrophages. Here, we investigate the impact of IRF5 on the MNP system and physiology of the gut at homeostasis and during inflammation. We demonstrate that IRF5 deficiency has a limited impact on colon physiology at steady state but ameliorates immunopathology during Helicobacter hepaticus-induced colitis. Inhibition of IRF5 activity in MNPs phenocopies global IRF5 deficiency. Using a combination of bone marrow chimera and single-cell RNA-sequencing approaches, we examined the intrinsic role of IRF5 in controlling colonic MNP development. We demonstrate that IRF5 promotes differentiation of Ly6Chi monocytes into CD11c+ macrophages and controls the production of antimicrobial and inflammatory mediators by these cells. Thus, we identify IRF5 as a key transcriptional regulator of the colonic MNP system during intestinal inflammation.",
+    "authors": [
+     "Alastair Corbin",
+     "Maria Gomez-Vazquez",
+     "Doroth\u00e9e L. Berthold",
+     "Moustafa Attar",
+     "Isabelle C. Arnold",
+     "Fiona Powrie",
+     "Stephen N. Sansom",
+     "Irina A. Udalova"
+    ],
+    "journal": "Science immunology",
+    "issn": "2470-9468",
+    "volumeIssue": "5(47)",
+    "language": "eng",
+    "publicationDate": "2020-05-22",
+    "lastUpdateDate": "2026-08-17",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 87,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "CD11 Antigens",
+     "Helicobacter hepaticus",
+     "Inflammation",
+     "Interferon Regulatory Factors",
+     "Macrophages",
+     "Mice",
+     "Mice, Knockout",
+     "Monocytes",
+     "Phenotype"
+    ],
+    "keywords": [],
+    "substances": [
+     "CD11 Antigens",
+     "Interferon Regulatory Factors",
+     "Irf5 protein, mouse",
+     "Itgax protein, mouse"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

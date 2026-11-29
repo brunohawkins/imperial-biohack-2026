@@ -1,0 +1,437 @@
+{
+ "core": "genecore",
+ "query": "SP140",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_BUYggj6I9UzhFUynNSAobze7RDd",
+    "ensemblGeneId": "ENSG00000079263",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:17133",
+    "symbol": "SP140",
+    "name": "SP140 nuclear body protein",
+    "synonyms": [
+     "LYSP100-B",
+     "LYSP100-A",
+     "LYSp100",
+     "LYSP100"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a member of the SP100 family of proteins, which are share common domains including an N-terminal homogeneously staining region domain followed by a SP100/autoimmune regulator/NucP41/P75/deformed epidermal autoregulatory factor domain, a plant homeobox zinc finger, and a bromodomain. The encoded protein is interferon-inducible and is expressed at high levels in the nuclei of leukocytes. Variants of this gene have been associated with multiple sclerosis, Crohn's disease, and chronic lymphocytic leukemia. Alternative splicing results in multiple variants. [provided by RefSeq, Aug 2016]",
+    "location": "2q37.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "11262",
+    "hgncId": "HGNC:17133",
+    "uniprotIds": [
+     "Q13342"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "88",
+      "name": "PHD finger proteins"
+     },
+     {
+      "id": "1232",
+      "name": "Bromodomain containing"
+     },
+     {
+      "id": "3515",
+      "name": "SAND domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000392045.8",
+     "NM_007237.5"
+    ],
+    "omimId": [
+     "608602"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:17133",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Epigenetic regulator",
+      "Reader",
+      "Bromodomain"
+     ],
+     "leafChemblClassId": 857
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 312,
+      "expected": 353.97,
+      "oe": 0.8814,
+      "oeLower": 0.8037,
+      "oeUpper": 0.968,
+      "constraintZ": 1.3312
+     },
+     "missense": {
+      "observed": 858,
+      "expected": 1037,
+      "oe": 0.8274,
+      "oeLower": 0.7824,
+      "oeUpper": 0.8754,
+      "constraintZ": 2.3704
+     },
+     "lossOfFunction": {
+      "observed": 81,
+      "expected": 124.96,
+      "oe": 0.6482,
+      "oeLower": 0.5417,
+      "oeUpper": 0.7798,
+      "loeuf": 0.7798,
+      "pli": 0,
+      "loeufDecile": 3,
+      "loeufRank": 7003
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1253,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1095,
+     "medianGeneEffect": 0.1112,
+     "minGeneEffect": -0.3678,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_Ui5MF6qkWAUcvKpvJD7K8H3p8Hc",
+    "ensemblGeneId": "ENSG00000185404",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:25105",
+    "symbol": "SP140L",
+    "name": "SP140 like nuclear body protein",
+    "synonyms": [],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Predicted to enable DNA-binding transcription factor activity, RNA polymerase II-specific. Predicted to be involved in regulation of transcription by RNA polymerase II. Predicted to be active in nucleus. [provided by Alliance of Genome Resources, Oct 2026]",
+    "location": "2q37.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "93349",
+    "hgncId": "HGNC:25105",
+    "uniprotIds": [
+     "Q9H930"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "88",
+      "name": "PHD finger proteins"
+     },
+     {
+      "id": "1232",
+      "name": "Bromodomain containing"
+     },
+     {
+      "id": "3515",
+      "name": "SAND domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000415673.7",
+     "NM_138402.6"
+    ],
+    "omimId": [
+     "617747"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:25105",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Epigenetic regulator",
+      "Reader",
+      "Bromodomain"
+     ],
+     "leafChemblClassId": 857
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 242,
+      "expected": 236.92,
+      "oe": 1.0214,
+      "oeLower": 0.9199,
+      "oeUpper": 1.1362,
+      "constraintZ": -0.1968
+     },
+     "missense": {
+      "observed": 628,
+      "expected": 692.52,
+      "oe": 0.9068,
+      "oeLower": 0.8495,
+      "oeUpper": 0.9687,
+      "constraintZ": 1.0456
+     },
+     "lossOfFunction": {
+      "observed": 64,
+      "expected": 84.281,
+      "oe": 0.7594,
+      "oeLower": 0.6209,
+      "oeUpper": 0.935,
+      "loeuf": 0.935,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 9501
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1256,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1017,
+     "medianGeneEffect": 0.1015,
+     "minGeneEffect": -0.4233,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_SvjWx0l4VPhzTSNOdcirTHyKGxe",
+    "ensemblGeneId": "ENSG00000135899",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5401",
+    "symbol": "SP110",
+    "name": "SP110 nuclear body protein",
+    "synonyms": [
+     "IFI41",
+     "IFI75",
+     "IPR1",
+     "VODI"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The nuclear body is a multiprotein complex that may have a role in the regulation of gene transcription. This gene is a member of the SP100/SP140 family of nuclear body proteins and encodes a leukocyte-specific nuclear body component. The protein can function as an activator of gene transcription and may serve as a nuclear hormone receptor coactivator. In addition, it has been suggested that the protein may play a role in ribosome biogenesis and in the induction of myeloid cell differentiation. Alternative splicing has been observed for this gene and three transcript variants, encoding distinct isoforms, have been identified. [provided by RefSeq, Jul 2008]",
+    "location": "2q37.1",
+    "chromosome": "2",
+    "strand": "-",
+    "entrezGeneId": "3431",
+    "hgncId": "HGNC:5401",
+    "uniprotIds": [
+     "Q9HB58"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "88",
+      "name": "PHD finger proteins"
+     },
+     {
+      "id": "870",
+      "name": "Minor histocompatibility antigens"
+     },
+     {
+      "id": "1232",
+      "name": "Bromodomain containing"
+     },
+     {
+      "id": "3515",
+      "name": "SAND domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000258381.11",
+     "NM_080424.4"
+    ],
+    "omimId": [
+     "604457"
+    ],
+    "orphanet": "119797",
+    "iuphar": "HGNC:5401",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Unclassified protein"
+     ],
+     "leafChemblClassId": 601
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 273,
+      "expected": 305.29,
+      "oe": 0.8942,
+      "oeLower": 0.8102,
+      "oeUpper": 0.9885,
+      "constraintZ": 1.1025
+     },
+     "missense": {
+      "observed": 793,
+      "expected": 863.85,
+      "oe": 0.918,
+      "oeLower": 0.8662,
+      "oeUpper": 0.9735,
+      "constraintZ": 1.0281
+     },
+     "lossOfFunction": {
+      "observed": 62,
+      "expected": 92.68,
+      "oe": 0.669,
+      "oeLower": 0.5453,
+      "oeUpper": 0.8265,
+      "loeuf": 0.8265,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 7740
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 20,
+     "meanGeneEffect": -0.0264,
+     "medianGeneEffect": -0.0081,
+     "minGeneEffect": -1.094,
+     "topDependencies": [
+      {
+       "cellLineName": "Ki-JK",
+       "depmapId": "ACH-000773",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -1.094,
+       "expression": 5.4467
+      },
+      {
+       "cellLineName": "SCC-9",
+       "depmapId": "ACH-000181",
+       "tissue": "craniocervical region",
+       "disease": "Head and Neck Squamous Cell Carcinoma",
+       "geneEffect": -0.9746,
+       "expression": 4.663
+      },
+      {
+       "cellLineName": "MOG-G-UVW",
+       "depmapId": "ACH-001126",
+       "tissue": "other",
+       "disease": "Adult-Type Diffuse Glioma",
+       "geneEffect": -0.907,
+       "expression": null
+      },
+      {
+       "cellLineName": "TYK-nu",
+       "depmapId": "ACH-000430",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -0.8146,
+       "expression": 4.4081
+      },
+      {
+       "cellLineName": "ARH-77",
+       "depmapId": "ACH-002210",
+       "tissue": "hematopoietic tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.7535,
+       "expression": null
+      },
+      {
+       "cellLineName": "CI",
+       "depmapId": "ACH-001484",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature B-Cell Neoplasms",
+       "geneEffect": -0.7356,
+       "expression": 5.1381
+      },
+      {
+       "cellLineName": "KARPAS-299",
+       "depmapId": "ACH-000053",
+       "tissue": "lymphoid tissue",
+       "disease": "Mature T and NK Neoplasms",
+       "geneEffect": -0.6998,
+       "expression": 5.4625
+      },
+      {
+       "cellLineName": "SK-MEL-30",
+       "depmapId": "ACH-000810",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -0.6986,
+       "expression": 3.6959
+      },
+      {
+       "cellLineName": "MJ",
+       "depmapId": "ACH-000077",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.6614,
+       "expression": 4.9095
+      },
+      {
+       "cellLineName": "SMZ-1",
+       "depmapId": "ACH-001197",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -0.6548,
+       "expression": 4.9847
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

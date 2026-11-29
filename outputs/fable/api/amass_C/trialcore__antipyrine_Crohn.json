@@ -1,0 +1,828 @@
+{
+ "core": "trialcore",
+ "query": "antipyrine Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_D9ud2GtEHbBd95DKtXLVeq90wgL",
+    "nctId": null,
+    "registryId": "ChiCTR2500106175",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=279774",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=279774",
+    "briefTitle": "A Multicenter, Single-arm Study to Evaluate the Efficacy and Safety of Anjianning\u00ae in Adult Patients with Moderately to Severely Active Crohn 's Disease in the Real-world",
+    "officialTitle": "A Multicenter, Single-arm Study to Evaluate the Efficacy and Safety of Anjianning\u00ae in Adult Patients with Moderately to Severely Active Crohn 's Disease in the Real-world",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-08-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "The Second Affiliated Hospital of AFMU",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The Second Affiliated Hospital of AFMU",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn 's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Adalimumab Solution for Injection"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Proportion of CD patients achieving clinical remission and clinical response",
+     "Proportion of subjects who discontinue corticosteroids and achieve clinical remission"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_YCWx4dALyqn4aPnUwIpF23lIWB",
+    "nctId": null,
+    "registryId": "EUCTR2012-004098-26-ES",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2012-004098-26",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2012-004098-26",
+    "briefTitle": "Evaluation of efficacy and safety of MEDI2070 in patients with active, moderate-to-severe Crohn\u00b4s disease.",
+    "officialTitle": "A Phase 2a Study to Evaluate the Efficacy and Safety of MEDI2070 in Subjects with Moderate to Severe Crohn\u00b4s Disease Who Have Failed or Are Intolerant to Anti-tumor Necrosis Factor-alpha Therapy",
+    "briefSummary": "Main Objective: To evaluate the efficacy of MEDI2070 versus placebo to induce a clinical effect (defined as at least a 100-point reduction in Crohn\u00b4s Disease Activity Index [CDAI] from baseline) or remission at Week 8 in subjects with moderate to severe Crohn\u00b4s disease.\n\nSecondary Objective: To evaluate the efficacy of MEDI2070 versus placebo in achieving CDAI remission (defined as CDAI To evaluate the effect of MEDI2070 versus placebo in achieving at least a CDAI 100-point reduction from baseline at Week 8 To evaluate the effect of MEDI2070 versus placebo in achieving at least a CDAI 70-point reduction from baseline at Week 8 To evaluate the effect of MEDI2070 versus placebo in achieving CDAI remission or at least a CDAI 100-point reduction from baseline at Week 12 To evaluate the effect of MEDI2070 versus placebo on the change from baseline in CDAI at Week 8 To evaluate the safety and tolerability of MEDI2070 To evaluate the pharmacokinetics (PK) and immunogenicity (IM) of MEDI2070",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-01-28",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": null,
+    "sponsorName": "AstraZeneca AB",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "AstraZeneca AB",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_ssbD5EC7GwxP4eV2jaZywIqtB7",
+      "name": "AstraZeneca (United Kingdom)",
+      "rorId": "04r9x1a08",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u00b4s Disease",
+     "Crohn's disease",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "MEDI2070",
+     "Anti-IL-23 monoclonal antibody"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "US",
+     "HU",
+     "CZ",
+     "CA",
+     "PL",
+     "ES",
+     "DE",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CD-IA-MEDI2070-1147/D5170C00001",
+     "2012-004098-26-DE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary endpoint of the study is CDAI response at Week 8, defined by either a CDAI score of < 150 or a CDAI reduction from baseline of at least 100 points",
+     "Timepoint(s) of evaluation of this end point: Week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): 1- CDAI remission at Week 8, as defined by a CDAI score of 2- A reduction of at least 100 points from baseline in CDAI at Week 8 3- A reduction of at least 70 points from baseline in CDAI at Week 8 4- CDAI response (either remission defined by CDAI 5- Change from baseline CDAI at Week 8 6- Pharmacokinetic (PK) evaluation of Multiple Doses of MEDI2070 7- Immunogenicity (IM) evaluation of Multiple Doses of MEDI2070",
+     "Timepoint(s) of evaluation of this end point: secondary endpoint 1, 2, 3 and 5 - Week 8 secondary endpoint 4 - week 12 secondary endpoint 6 - Week 0(Visit 3), Week 4 (Visit 5), Week 8 (Visit 6) predose",
+     "Week 0(Visit 3), Week 4 (Visit 5) postdose secondary endpoint 7 - Week 0(Visit 3), Week 8 (Visit 6) postdose"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_PKHQDqHNFmxPmau6Tyd27ePh73c",
+    "nctId": null,
+    "registryId": "EUCTR2004-004083-77-CZ",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2004-004083-77",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2004-004083-77",
+    "briefTitle": "A Randomised, International, Multicenter Study to assess the Efficacy and Safety of Mesalazine EC tablets 500 mg (4.5g/daily) and Salofalk\u00ae tablets 500 mg (4.5 g/daily) in the Treatment of Moderate Active Crohn disease",
+    "officialTitle": "A Randomised, International, Multicenter Study to assess the Efficacy and Safety of Mesalazine EC tablets 500 mg (4.5g/daily) and Salofalk\u00ae tablets 500 mg (4.5 g/daily) in the Treatment of Moderate Active Crohn disease",
+    "briefSummary": "Main Objective: To determine if the study drug (Mesalazine EC tablets 500 mg) is at least as effective (non-inferiority testing) as the comparative medication (Salofalk\u00ae tablets 500 mg) in the common dose regimen 3\u00d7 3 tbl (= 4.5 g/daily) based on remission rate in both groups.\n\nSecondary Objective: To determine the safety and tolerability of Mesalazine EC tablets 500 mg.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2004-12-13",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 436,
+    "enrollmentType": null,
+    "sponsorName": "Disphar International B.V.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Disphar International B.V.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_21EtARSwhZCfClx18bEqIPK3Vlg",
+      "name": "Disphar International (Netherlands)",
+      "rorId": "02ts4qr04",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderate active Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Mesalazine EC 500 mg",
+     "mesalazine",
+     "Salofalk 500 mg"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CZ"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NO 002 CS 001"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Proportions of patients considered to have achieved clinical remission (final CDAI score < 150 points)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K1fyJamnbnclYcOWf583OkLiBdj",
+    "nctId": null,
+    "registryId": "EUCTR2008-002784-14-ES",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-002784-14",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-002784-14",
+    "briefTitle": "A Phase 3, Open-label Study to Determine the Long-Term Safety and Efficacy of MLN0002 in Patients with Ulcerative Colitis and Crohn?s DiseaseEstudio abierto, de fase 3 para determinar la eficacia y la seguridad a largo plazo de MLN0002 en los pacientes con colitis ulcerosa (CU) y enfermedad de Crohn (EC)",
+    "officialTitle": "A Phase 3, Open-label Study to Determine the Long-Term Safety and Efficacy of MLN0002 in Patients with Ulcerative Colitis and Crohn?s DiseaseEstudio abierto, de fase 3 para determinar la eficacia y la seguridad a largo plazo de MLN0002 en los pacientes con colitis ulcerosa (CU) y enfermedad de Crohn (EC)",
+    "briefSummary": "Main Objective: Primary Objective ? To determine the safety profile of long-term MLN0002 treatment\n\nSecondary Objective: Resource Utilization and Patient Reported Outcome Objectives ? To determine the effect of long-term MLN0002 treatment on time to major IBD-related events (hospitalizations, surgeries, and IBD-related procedures) ? To determine the effect of long-term MLN0002 treatment on health-related quality of life (QOL) measurements Exploratory Objective ? To obtain data regarding the effect of long-term MLN0002 treatment on maintaining clinical response and remission",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2009-04-02",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 1508,
+    "enrollmentType": null,
+    "sponsorName": "Millennium Pharmaceuticals, Inc.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Millennium Pharmaceuticals, Inc.",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Aw0joRgIHthMgvZUTuy2fAIn4FO",
+      "name": "Takeda Oncology (United States)",
+      "rorId": "05vm7p871",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Ulcerative Colitis and Crohn?s DiseaseColitis ulcerosa (CU) y enfermedad de Crohn (EC)",
+     "Ulcerative colitis",
+     "Disease Crohns"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "VEDOLIZUMAB"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "PT",
+     "EE",
+     "SK",
+     "GR",
+     "ES",
+     "IE",
+     "AT",
+     "MT",
+     "GB",
+     "IT",
+     "FR",
+     "HU",
+     "CZ",
+     "BE",
+     "BG",
+     "DE",
+     "LV",
+     "NL",
+     "IS",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "C13008",
+     "2008-002784-14-EE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Primary Endpoints ? SAEs, AEs, vital signs, standard laboratory tests (clinical chemistry, hematology, coagulation, urinalysis, and HAHA), and electrocardiograms (ECGs)"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Qf8I8z7SFdfHTNMqliu72uhJd3g",
+    "nctId": "NCT05940558",
+    "registryId": "NCT05940558",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05940558",
+    "url": "https://clinicaltrials.gov/study/NCT05940558",
+    "briefTitle": "Safety and Efficacy of MBF-118 in Patients with Crohn Disease",
+    "officialTitle": "A Phase IIa, Open Label, Single-centre Study to Assess the Initial Antifibrotic Efficacy, Safety, Tolerability, Pharmacokinetic and Pharmacodynamic Profile of MBF-118 in Crohn's Disease Patients with Stenosis",
+    "briefSummary": "This is a Phase IIa (proof of concept), single center clinical trial to evaluate the safety and efficacy of daily MBF-118 oral treatment during 28 days in Crohn's disease patients on top of standard of care.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-04-12",
+    "primaryCompletionDate": "2024-09-10",
+    "completionDate": "2024-09-10",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Medibiofarma S.L.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Medibiofarma S.L.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "MBF-118 oral capsules"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES"
+    ],
+    "keywords": [],
+    "orgStudyId": "MBF-118CT-02",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Adverse events"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MBF-118 100mg oral multiple dose",
+      "description": "Drug: MBF-118 100mg oral capsules. Single daily dose. One hard gelatin capsules during 28 days.\nSubjects who have previously completed 28 days treatment with 100 mg MBF-118 and did not show any serious adverse effects will have the option to participate to a 90-day treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MBF-118 200mg oral multiple dose",
+      "description": "Drug: MBF-118 100mg oral capsules. Single daily dose. Two hard gelatin capsules during 28 days"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_7qJPIFJ4FQLFMa6lJ7oL4FzNs6a",
+    "nctId": null,
+    "registryId": "EUCTR2005-004313-15-BE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2005-004313-15",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2005-004313-15",
+    "briefTitle": "A Phase I/IIa, Double-blind, Randomized, Placebo-controlled, Dose-Escalation Study of NI-0401 in Patients with Moderate to Severe Active Crohn\u00b4s Disease",
+    "officialTitle": "A Phase I/IIa, Double-blind, Randomized, Placebo-controlled, Dose-Escalation Study of NI-0401 in Patients with Moderate to Severe Active Crohn\u00b4s Disease",
+    "briefSummary": "Main Objective: To assess the safety and tolerability of daily intravenous NI-0401 treatment for five consecutive days, in patients with moderate to severe active Crohn\u2019s disease, compared to matching placebo To assess the ability of NI-0401 to modulate the CD3 complex on T-cells, measured as the percent change in CD3 complex modulation at Study Day 8.\n\nSecondary Objective: To assess therapeutic responses to NI-0401 over time, compared to matching placebo, including the induction of clinical response and clinical remission over time, the maintenance of response and remission, and the time to clinical response and remission, compared to matching placebo and as assessed by changes in the CDAI To assess the effect of NI-0401 on mucosal health as assessed by the Rutgeerts and CDEIS scores, compared to matching placebo To assess the pharmacokinetics and pharmacodynamics of NI-0401 administered intravenously for 5 consecutive days in patients with moderate to severe active Crohn\u2019s disease To assess the effect of NI-0401 on T-cell function, as assessed by the evaluation of markers of T-cell function, including FACS analysis of cell surface antigens To assess the effect of NI-0401 on the plasma viral load of the EBV, CMV, and JC viruses during the study period, compared to matching placebo",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-07-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "NovImmune S.A.",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "NovImmune S.A.",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_YQFtNVs6nn5NOEWxZGXcQxLHsCm",
+      "name": "Light Chain Bioscience (Switzerland)",
+      "rorId": "03a17f132",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderate to Severe Active Crohn\u00b4s Disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "NI-0401"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "BE",
+     "GB"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NI-0401-01"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): 1. Safety and tolerability of a 5-day treatment course of intravenous NI-0401 in patients with moderate to severe active CD. Adverse Events (AEs) and Serious Adverse Events (SAEs) will be documented throughout the study period (24 weeks) and will be characterized according to their incidence, severity and relationship to the study drug. Specific assessments will be made to evaluate the incidence and severity of a Cytokine Release Syndrome (CRS) and effects on immunological parameters including T-cell number and function. 2. Immunological response defined as the percent change in the modulation of the CD3 complex on T-cells"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_BwZpTryJONfzTLPdlxYU26dfzWN",
+    "nctId": null,
+    "registryId": "NL-OMON53395",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/53395",
+    "url": "https://onderzoekmetmensen.nl/en/trial/53395",
+    "briefTitle": "Prospective rAndomized controlled tRial of Crohn*s diseAse exclusion Diet vs corticosteroIds in patientS with activE Crohn*s disease",
+    "officialTitle": "Prospective rAndomized controlled tRial of Crohn*s diseAse exclusion Diet vs corticosteroIds in patientS with activE Crohn*s disease - PARADISE",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2024-04-09",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 25,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assistance Publique \u2013 H\u00f4pitaux de Paris (AP-HP)",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assistance Publique \u2013 H\u00f4pitaux de Paris (AP-HP)",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_8YPoufps73aNwJxLqVC6zynFpaI",
+      "name": "Assistance Publique \u2013 H\u00f4pitaux de Paris",
+      "rorId": "00pg5jh14",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Groep 1 ontvangt het Crohns Disease Exclusie Dieet plus drinkvoeding Groep 2 ontvangt corticosteroiden en kan daarna voor het Crohns Disease Exclusie Dieet kiezen."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL",
+     "FR",
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2021-A01995-36",
+     "NL82030.018.22",
+     "NL-007159"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary endpoint: endoscopic response at week 16, without corticosteroids or further therapeutic intervention, assessed by a centralized, anonymous and blinded, double lecture panel of panenteric PillCam Crohn*s Capsule (PCC). Endoscopic response is defined by a decrease of at least 50% in the Lewis score for patients with small bowel CD, decrease of SES-CD of at least 50% in patients with colonic CD and both of these in patients with small bowel and colonic CD, compared to baseline"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Compare between the 2 arms of the trial: - (Steroid-free) clinical remission (HBI least 3 points in HBI) - (Steroid-free) clinical remission (CDAI least 70 points in CDAI) - Need for further therapeutic intervention (i.e., steroids, immunosuppressants, new biologic or surgery) - Decrease of fecal calprotectin of at least 50%, off steroids. - Fecal calprotectin of less than 250 \u00b5g/g, less than 100 \u00b5g/g and less than 50 \u00b5g/g - CRP serum level - Median HBI, calprotectin and CRP - Endoscopic remission as defined as Lewis score SES-CD=0-2 in the colon, without further therapeutic intervention (surgery, biologics or dietary intervention) - Endoscopic response and remission graded by Eliakim scores - Segmental endoscopic response and remission - Body weight, arterial pressure and fasting serum glucose - Gut microbiota composition (PCR 16s, PCR 18S for fungi and protists, metabolomics and shotgun metagenomics) at baseline, week 6 and week 16 - Complianceto corticosteroid treatment: Medication Adherence Report Scale - Compliance to CDED: - o Dietary habits questionnaires - o 72-H food diaries - Safety will be assessed by the adverse events, either severe or not, and the SUSARQuality of life will be assessed by short IBDQ - Work productivity and activity will be assessed by the WPAI questionnaire"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_XGZ6iK3h2MyPK2q5k0s1FmWdlTb",
+    "nctId": null,
+    "registryId": "EUCTR2007-001014-17-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-001014-17",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-001014-17",
+    "briefTitle": "A Phase II, multicentre, double-blind, randomized, dose range finding placebo controlled study of Rifaximin- EIR tablet: clinical effectiveness and tolerability in the treatment of moderate, active Crohn?s disease - RETIC/03/06",
+    "officialTitle": "A Phase II, multicentre, double-blind, randomized, dose range finding placebo controlled study of Rifaximin- EIR tablet: clinical effectiveness and tolerability in the treatment of moderate, active Crohn?s disease - RETIC/03/06",
+    "briefSummary": "Main Objective: To evaluate the efficacy (remission induction) and safety of 3 doses of RIfaximin-EIR vs placebo in the treatment of moderate active Crohn's disease\n\nSecondary Objective: not applicable",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-07-26",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 424,
+    "enrollmentType": null,
+    "sponsorName": "ALFA WASSERMANN",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "ALFA WASSERMANN",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_P6iPXKMYfPlXr3hLaVcAAGxZO0H",
+      "name": "Alfa Wassermann (Poland)",
+      "rorId": "04bv91s44",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "moderate active Crohn disease",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "NORMIX*AD 12CPR RIV 200MG",
+     "Rifaximin"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "HU",
+     "DE",
+     "FR",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "RETIC/03/06",
+     "2007-001014-17-FR"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): clinical remission afetr 12 weeks of treatment"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

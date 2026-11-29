@@ -1,0 +1,241 @@
+{
+ "core": "biomedcore",
+ "query": "GPSM1 colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_3JxlcQ9pn9jy6QsrtiTvOvkmuxk",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.2337/db26-2556-p",
+    "url": "https://doi.org/10.2337/db26-2556-p",
+    "title": "2556-P: GPSM1 in Adipose Endothelium Drives Obesity-Associated Metabolic Dysfunction via cAMP/PKA/ERK-Mediated EndMT",
+    "abstract": "Introduction and Objective: G-protein signaling 1 (GPSM1) regulates macrophages and Treg cells in metabolic disorders, this study investigates its unexplored role in adipose tissue microvascular endothelium in obesity. Methods: Endothelial-specific GPSM1 knockout (GPSM1CKO) mice were generated. Endothelial function was evaluated via vascular permeability, microvascular density, and endothelialtomesenchymal transition (EndMT). In vitro, GPSM1 was knocked down or overexpressed in human aortic endothelial cells to analyze its regulation of EndMT.The GPSM1 antagonist AN465/42243987 was administered for in vivo validation. Results: GPSM1 was upregulated in adipose microvascular endothelium in both obese mice and humans. GPSM1CKO mice exhibited resistance to obesity, accompanied by improved insulin sensitivity, increased body energy expenditure and alleviated hepatic steatosis. These beneficial metabolic effects were attributed to the attenuation of EndMT, a finding demonstrated both in vivo and in vitro, which in turn preserved endothelial barrier integrity. Mechanistically, GPSM1 activated the cAMP/PKA/ERK axis to drive EndMT. Pharmacological GPSM1 inhibition improved vascular integrity and metabolic health in HFD-fed mice. Conclusion: Adipose endothelial GPSM1 drives obesity-associated metabolic dysfunction via the cAMP/PKA/ERK-mediated EndMT pathway, establishing GPSM1 inhibition as a promising therapeutic target for obesity. Disclosure J. Song: None. C. Zhou: None. X. Ji: None. L. Yao: None. R. Qi: None. J. Yan: None. C. Hu: None. Funding Noncommunicable Chronic Diseases-National Science and Technology Major Project (2025ZD0549400), the Special Care Program for Obesity in Pudong Health Bureau of Shanghai (PWYq2025-01) and Academic Leaders Training Program of Pudong Health Bureau of Shanghai (PWRd2023-03)",
+    "authors": [
+     "JUN SONG",
+     "Chenxia Zhou",
+     "XINNAN JI",
+     "LIJUN YAO",
+     "RUIBING QI",
+     "JING YAN",
+     "CHENG HU"
+    ],
+    "journal": "Diabetes",
+    "issn": "0012-1797",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2026-06-05",
+    "lastUpdateDate": "2026-11-20",
+    "createDate": "2026-09-21",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [],
+    "keywords": [
+     "endothelial-to-mesenchymal transition",
+     "obesity",
+     "endothelial barrier integrity",
+     "hepatic steatosis",
+     "insulin sensitivity",
+     "energy expenditure",
+     "endothelial-specific knockout mice"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_EOd6Z7SpRbfSB2dZAI3CD3V2Noj",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.2337/db26-2522-p",
+    "url": "https://doi.org/10.2337/db26-2522-p",
+    "title": "2522-P: GPSM1 Controls Metabolism and Motor Function in Obesity via cAMP/PKA/YAP/TAZ-Mediated Mitochondrial Biogenesis",
+    "abstract": "Introduction and Objective: The type 2 diabetes susceptibility gene GPSM1 is linked to impaired muscle function in patients, though its molecular mechanisms remain unknown. This study explores how GPSM1 regulates skeletal muscle metabolism and motor performance. Methods: Skeletal muscle-specific GPSM1 knockout (GPSM1 MKO) mice were generated and maintained on either a standard chow or high-fat diet (HFD), with body weight and composition monitored. Metabolic and motor phenotypes were assessed through glucose and insulin tolerance tests, grip strength and treadmill assays, respectively. Primary myotubes were cultured to investigate mitochondrial and molecular mechanisms, with mitochondrial respiration assessed by Seahorse assays and key pathways analyzed through RNA-seq, qPCR, and western blotting. Results: GPSM1 MKO mice exhibited impaired systemic metabolism and motor function in both feeding patterns, manifesting as reduced insulin sensitivity, glucose intolerance, decreased grip strength, and reduced exercise endurance, without affecting body weight. In cultured primary myotubes, GPSM1 KO impaired mitochondrial respiration, while GPSM1 overexpression enhanced mitochondrial function. Mechanistically, GPSM1 regulated mitochondrial biogenesis through the cAMP/PKA/ YAP/TAZ axis by suppressing PKA phosphorylation to activate YAP/TAZ, which subsequently stimulated the AMPK/PGC-1\u03b1 pathway. Conclusion: Our study identifies GPSM1 as a key regulator of skeletal muscle mitochondrial content, thereby affecting metabolic and motor function and offering a potential therapeutic target for metabolic disorders. Disclosure L. You: None. L. Yao: None. X. Lyu: None. R. Qi: None. X. Ji: None. J. Yan: None. C. Hu: None. Funding Noncommunicable Chronic Diseases-National Science and Technology Major Project (2025ZD0549400)",
+    "authors": [
+     "LINGXIN YOU",
+     "LIJUN YAO",
+     "Xiaorui Lyu",
+     "RUIBING QI",
+     "XINNAN JI",
+     "JING YAN",
+     "CHENG HU"
+    ],
+    "journal": "Diabetes",
+    "issn": "0012-1797",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2026-06-05",
+    "lastUpdateDate": "2026-10-09",
+    "createDate": "2026-09-21",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [],
+    "keywords": [
+     "skeletal muscle metabolism",
+     "motor function",
+     "mitochondrial biogenesis",
+     "cAMP/PKA signaling",
+     "YAP/TAZ",
+     "AMPK/PGC-1\u03b1 pathway",
+     "insulin resistance",
+     "impaired glucose tolerance",
+     "obesity",
+     "high-fat diet",
+     "mitochondrial respiration",
+     "muscle-specific knockout mice"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_QwLwctZJ6dDG4igSjeMB7VibUhN",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.2337/db24-1537-p",
+    "url": "https://doi.org/10.2337/db24-1537-p",
+    "title": "1537-P: GPSM1-Mediated Astroctyte-Secreted IGFBP5 Regulates Glucose Metabolism via AgRP Neurons",
+    "abstract": "Genome-wide association studies (GWASs) have identified that genetic variations in G-protein-signaling modulator 1 (GPSM1) are strongly associated with type 2 diabetes mellitus (T2DM) in Asians, but the specific mechanism remains largely unknown. Here, we found that GPSM1 is abundantly expressed in the hypothalamus, and its expression in astrocytes is significantly increased in HFD-fed mice. Mice with astrocyte-specific GPSM1 knockout (KO) protect against high-fat diet-induced glucose dysfunction by regulating whole-body glucose uptake and production, while mice with GPSM1 overexpression in astrocytes exhibit glucose and insulin intolerance. Mechanistically, GPSM1 in astrocytes promotes IGFBP5 secretion via the mTOR-HIF1\u03b1 pathway. Subsequently, IGFBP5 blocks the effects of IGF1 on decreasing AgRP neuron activity, leading to sustained activation of AgRP neurons and ultimately resulting in T2DM. Disclosure Y. Zhang: None. C. Hu: None.",
+    "authors": [
+     "Yi Zhang",
+     "Cheng Hu"
+    ],
+    "journal": "Diabetes",
+    "issn": "0012-1797",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2024-06-14",
+    "lastUpdateDate": "2026-09-21",
+    "createDate": "2026-09-21",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [],
+    "keywords": [
+     "Internal medicine",
+     "Endocrinology",
+     "Astrocyte",
+     "Hypothalamus",
+     "Biology",
+     "Secretion",
+     "Carbohydrate metabolism",
+     "Type 2 Diabetes Mellitus",
+     "Diabetes mellitus",
+     "Type 2 diabetes",
+     "Neuron",
+     "PI3K/AKT/mTOR pathway",
+     "Signal transduction",
+     "Cell biology",
+     "Central nervous system",
+     "Medicine",
+     "Neuroscience"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_QxSG7ByXgf5VT2wWHfCMQYposFA",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.2337/db25-1718-p",
+    "url": "https://doi.org/10.2337/db25-1718-p",
+    "title": "1718-P: GPSM1 Impairs Adipose Cd103+Cd73+ Treg Cell Subset and Metabolic Homeostasis during Obesity",
+    "abstract": "Introduction and Objective: Regulatory T (Treg) cells serve as important regulator of adipose tissue functions and metabolic homeostasis. However, the regulatory mechanisms remain unclear. Here, we explore the role of G-protein-signaling modulator 1 (GPSM1) in Treg cell homeostasis and metabolic disorders. Methods: CD4+ T cells from peripheral blood and visceral fat of persons with obesity were isolated to elucidate the correlation of GPSM1 with human obesity. CD4+ and Treg cell-specific GPSM1 KO mice were generated to monitor immune and metabolic phenotype. SnRNA-seq, FCM, and primary cell culture were performed to reveal the underlying mechanisms. Results: GPSM1 expression is positively correlated with BMI and HOMA-IR in human. CD4+ and Treg cell-specific GPSM1 KO in mice sustain numbers and characteristics of adipose Treg cells, thus ameliorating diet-induced obesity and insulin resistance. A new CD103+CD73+ Treg subset in scWAT, which exhibits enhanced anti-inflammatory and pro-thermogenic capacity, are more accumulated in GPSM1-KO mice. Mechanistically, GPSM1 deficiency regulates CD103-RhoA axis that causes the downregulation of yap1/taz nuclear translocation, resulting in expansion of Treg cells. Finally, one small compound we identified could promote Treg cell homeostasis. Conclusion: We reveal GPSM1 is a novel therapeutic target against obesity by regulating Treg cell homeostasis. Disclosure X. Lyu: None. Y. Hua: None. R. Qi: None. Y. Shu: None. J. Yan: None. C. Hu: None. W. Jia: None. Funding Shanghai High level Expert Support Special Fund for 2022 (22YS1400500)",
+    "authors": [
+     "XIAORUI LYU",
+     "YANLI HUA",
+     "RUIBING QI",
+     "YUXIN SHU",
+     "Jing Yan",
+     "CHENG HU",
+     "Weiping Jia"
+    ],
+    "journal": "Diabetes",
+    "issn": "0012-1797",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2025-06-13",
+    "lastUpdateDate": "2026-10-09",
+    "createDate": "2026-09-21",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [],
+    "keywords": [
+     "regulatory T cells",
+     "obesity",
+     "adipose tissue",
+     "insulin resistance",
+     "metabolic homeostasis",
+     "visceral white adipose tissue",
+     "Treg cell expansion",
+     "therapeutic target"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_O6VVqadRRK5fiTd7DquYQgeFonM",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.2337/db24-49-or",
+    "url": "https://doi.org/10.2337/db24-49-or",
+    "title": "49-OR: GPSM1 Regulates Atherosclerosis Progression by Controlling Macrophage Chemotaxis through PKA/KLF4/PMP22-MAPK Pathway",
+    "abstract": "Introduction & Objective: The infiltration of macrophages into the vessel walls are the central part of atherosclerosis-one kind of macrovascular complication of diabetes. However, the detailed mechanisms remain unclear. We aim to determine whether myeloid cell G-protein-signaling modulator 1 (GPSM1) regulates atherosclerosis and macrophage chemotaxis. Methods: We used myeloid-specific GPSM1 ablation mice on Apoe-/- background, and GPSM1 overexpression/deficient mice with an AAV-PCSK9 injection to explore function of GPSM1 in atherosclerosis. BMDMs and THP-1 cells were used to access mechanism of GPSM1 in regulating macrophage chemotaxis. Apoe-/- mice were injected with a small-molecule compound, AN-465 that countered GPSM1 function to evaluate potential therapeutic effects of GPSM1 on atherogenesis. Results: Myeloid-specific GPSM1 ablation protects mice against atherosclerosis and reduces atherosclerotic plaque formation and aortic inflammation, both in Apoe-/- double knockout mice and an AAV-PCSK9 injection model. In contrast, myeloid-restricted overexpression of GPSM1 induces promotes atherosclerosis development in mice. Particularly, GPSM1 deficiency suppresses oxidized low-density lipoprotein (oxLDL)-burdened monocytes priming and macrophages chemotaxis and migration, thereby alleviating pro-inflammatory responses within atherosclerotic plaque. Mechanistically, GPSM1 loss inhibits P38/ERK MAPK pathway through cAMP/PKA/KLF4/PMP22 axis in macrophages, ultimately resulting in impaired macrophage chemotaxis and migration. Finally, pharmacological inhibition of GPSM1 with AN-465 reduces plaque formation and macrophage infiltration, suggesting that targeting GPSM1 would be an approach for the treatment of macrovascular complication of diabetes. Conclusion: Our findings establish that GPSM1 is a new regulator of atherosclerosis and suggest GPSM1 as a potential therapeutic target for atherosclerosis. Disclosure Y. Zhang: None. C. Hu: None.",
+    "authors": [
+     "YUEMEI ZHANG",
+     "Cheng Hu"
+    ],
+    "journal": "Diabetes",
+    "issn": "0012-1797",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2024-06-14",
+    "lastUpdateDate": "2026-09-21",
+    "createDate": "2026-09-21",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [],
+    "keywords": [
+     "Chemotaxis",
+     "KLF4",
+     "Inflammation",
+     "Cancer research",
+     "Macrophage",
+     "MAPK/ERK pathway",
+     "Foam cell",
+     "Myeloid",
+     "Cell biology",
+     "Apolipoprotein E",
+     "Immunology",
+     "Downregulation and upregulation",
+     "Medicine",
+     "Signal transduction",
+     "Biology",
+     "Internal medicine",
+     "Receptor",
+     "Lipoprotein",
+     "Cholesterol"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,1217 @@
+{
+ "core": "trialcore",
+ "query": "nnc0114-0006 inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_YXg8AvwN9UCcV4xHxRUniXlPWnO",
+    "nctId": "NCT01751152",
+    "registryId": "NCT01751152",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01751152",
+    "url": "https://clinicaltrials.gov/study/NCT01751152",
+    "briefTitle": "A Randomised, Double-blind, Placebo-controlled, Parallel-group Trial to Assess Clinical Efficacy and Safety of NNC0114-0006 in Subjects With Active Crohn's Disease",
+    "officialTitle": "A Randomised, Double-blind, Placebo-controlled, Parallel-group Trial to Assess Clinical Efficacy and Safety of NNC0114-0006 in Subjects With Active Crohn's Disease",
+    "briefSummary": "This trial is conducted in Europe and the United States of America (USA). The aim of the trial is to assess clinical efficacy and safety of NNC0114-0006 in subjects with active Crohn's disease.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-02-28",
+    "primaryCompletionDate": "2014-12-31",
+    "completionDate": "2014-12-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 53,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novo Nordisk A/S",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novo Nordisk A/S",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_H6aL1aF5omtKrfzxUlrhtXteroA",
+      "name": "Novo Nordisk (Denmark)",
+      "rorId": "0435rc536",
+      "root": {
+       "amassId": "AMOC_XziUSuS1Yh1Dubc6ln5QjWCcGOX",
+       "name": "Novo Holdings (Denmark)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Inflammation"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammation"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "NNC0114-0006",
+     "placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "SK",
+     "ES",
+     "US",
+     "PL",
+     "CZ",
+     "BG"
+    ],
+    "keywords": [],
+    "orgStudyId": "NN8828-4004",
+    "secondaryIds": [
+     "2012-002432-93",
+     "U1111-1130-8441"
+    ],
+    "primaryOutcomeMeasures": [
+     "Change in Crohn's disease activity index (CDAI)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in CDAI",
+     "Change in the inflammatory bowel disease questionnaire (IBDQ) score",
+     "Changes in the Short Form Health Survey (SF-36v2) physical and mental component scores",
+     "Clinical remission, defined as CDAI of less than 150",
+     "Incidence of adverse events (AEs)",
+     "Incidence of anti-NNC0114-0006 antibodies"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "NNC0114-0006",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_CW87K1RzYG6K3An9PsPo8ndBcoF",
+    "nctId": "NCT01565408",
+    "registryId": "NCT01565408",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01565408",
+    "url": "https://clinicaltrials.gov/study/NCT01565408",
+    "briefTitle": "Safety and Tolerability of NNC0114-0006 at Increasing Dose Levels in Subjects With Rheumatoid Arthritis",
+    "officialTitle": "Safety and Tolerability of NNC0114-0006 Following Multiple s.c. Dosing at Escalating Dose Levels in Subjects With Rheumatoid Arthritis",
+    "briefSummary": "This trial is conducted in Europe. The aim of this dose-escalating trial is to assess the safety and tolerability of multiple doses of NNC0114-0006 in subjects with rheumatoid arthritis (RA).",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-03-31",
+    "primaryCompletionDate": "2013-10-31",
+    "completionDate": "2013-10-31",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 32,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novo Nordisk A/S",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novo Nordisk A/S",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_H6aL1aF5omtKrfzxUlrhtXteroA",
+      "name": "Novo Nordisk (Denmark)",
+      "rorId": "0435rc536",
+      "root": {
+       "amassId": "AMOC_XziUSuS1Yh1Dubc6ln5QjWCcGOX",
+       "name": "Novo Holdings (Denmark)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammation",
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid",
+     "Inflammation"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "NNC0114-0006",
+     "placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE",
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "NN8828-3841",
+    "secondaryIds": [
+     "2011-003037-33",
+     "U1111-1122-4067"
+    ],
+    "primaryOutcomeMeasures": [
+     "Incidence of adverse events (AEs)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in disease activity score 28 calculated using C-reactive protein (DAS28-CRP)",
+     "Change in serum levels of total IL-21 from first administration of trial product"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "NNC0114-0006",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_JPl3Nb4PGUfjv40Fu7GMt8XVexg",
+    "nctId": "NCT01689025",
+    "registryId": "NCT01689025",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01689025",
+    "url": "https://clinicaltrials.gov/study/NCT01689025",
+    "briefTitle": "An Investigation of Safety and Tolerability of NNC0114-0006 in Subjects With Systemic Lupus Erythematosus (SLE)",
+    "officialTitle": "A Randomised, Placebo-controlled, Double-blind, Multiple-dose, Dose-escalation Trial Investigating the Safety and Tolerability of NNC0114-0006 in Subjects With Systemic Lupus Erythematosus",
+    "briefSummary": "This trial is conducted in Europe and the United States of America (USA). The aim of the trial is to investigate the safety and tolerability of NNC0114-0006 in subjects with systemic lupus erythematosus (SLE) concomitantly treated with stable background therapies.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-09-30",
+    "primaryCompletionDate": "2014-02-28",
+    "completionDate": "2014-02-28",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novo Nordisk A/S",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novo Nordisk A/S",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_H6aL1aF5omtKrfzxUlrhtXteroA",
+      "name": "Novo Nordisk (Denmark)",
+      "rorId": "0435rc536",
+      "root": {
+       "amassId": "AMOC_XziUSuS1Yh1Dubc6ln5QjWCcGOX",
+       "name": "Novo Holdings (Denmark)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammation",
+     "Systemic Lupus Erythematosus"
+    ],
+    "conditionMeshTerms": [
+     "Inflammation",
+     "Lupus Erythematosus, Systemic"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "NNC0114-0006",
+     "placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "RS",
+     "US",
+     "PL",
+     "HU"
+    ],
+    "keywords": [],
+    "orgStudyId": "NN8828-4002",
+    "secondaryIds": [
+     "2011-005699-41",
+     "U1111-1125-9646"
+    ],
+    "primaryOutcomeMeasures": [
+     "Incidence of Adverse Events (AEs)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in corticosteroid usage",
+     "Change in disease activity (SELENA-SLEDAI)",
+     "Change in serum levels of total IL-21 (Interleukin-21)",
+     "PK endpoint from serum NNC0114-0006: Accumulation based on the concentration",
+     "PK endpoint from serum NNC0114-0006: Terminal elimination half-life (t\u00bd)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "NNC0114-0006",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_8W2m3Q2RAqo1F1tkFzPQMjreEJP",
+    "nctId": "NCT01647451",
+    "registryId": "NCT01647451",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01647451",
+    "url": "https://clinicaltrials.gov/study/NCT01647451",
+    "briefTitle": "A Randomised, Double-blind, Placebo-controlled, Parallel-group Trial to Assess Clinical Efficacy of NNC0114-0006 in Subjects With Active Rheumatoid Arthritis",
+    "officialTitle": "A Randomised, Double-blind, Placebo-controlled, Parallel-group Trial to Assess Clinical Efficacy of NNC0114-0006 in Subjects With Active Rheumatoid Arthritis",
+    "briefSummary": "This trial is conducted in Europe. The aim of the trial is to evaluate the change in disease activity following intravenous (i.v.) administration of two doses of NNC0114-0006 compared to placebo in subjects with active rheumatoid arthritis (RA) on background methotrexate (MTX) therapy.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-09-30",
+    "primaryCompletionDate": "2013-08-31",
+    "completionDate": "2013-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 62,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novo Nordisk A/S",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novo Nordisk A/S",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_H6aL1aF5omtKrfzxUlrhtXteroA",
+      "name": "Novo Nordisk (Denmark)",
+      "rorId": "0435rc536",
+      "root": {
+       "amassId": "AMOC_XziUSuS1Yh1Dubc6ln5QjWCcGOX",
+       "name": "Novo Holdings (Denmark)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammation",
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid",
+     "Inflammation"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "NNC0114-0006",
+     "placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES",
+     "RS",
+     "PL",
+     "HU",
+     "RU",
+     "BG",
+     "LV"
+    ],
+    "keywords": [],
+    "orgStudyId": "NN8828-3842",
+    "secondaryIds": [
+     "2011-005376-42",
+     "U1111-1125-6552"
+    ],
+    "primaryOutcomeMeasures": [
+     "Change in disease activity score based on 28 joints and c-reactive protein (DAS28-CRP)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "ACR20/50/70 (20%, 50% or 70% improvement of ACR (American College of Rheumatology) score from baseline)",
+     "Change in Health Assessment Questionnaire - Disability Index score (HAQ-DI)",
+     "Change in serum levels of total interleukin-21 (IL-21)",
+     "Incidence of adverse events (AEs)",
+     "Incidence of antibodies against NNC0114-0006",
+     "Terminal serum half-life (t\u00bd)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Active",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Eo9kXTy2FR8yw01bIJqpueFNIqR",
+    "nctId": "NCT02443155",
+    "registryId": "NCT02443155",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02443155",
+    "url": "https://clinicaltrials.gov/study/NCT02443155",
+    "briefTitle": "A Clinical Proof-of-principle Trial in Adult Subjects With Newly Diagnosed Type 1 Diabetes Mellitus Investigating the Effect of NNC0114-0006 and Liraglutide on Preservation of Beta-cell Function",
+    "officialTitle": "A Randomised, Double-blind, Double-dummy, Placebo-controlled, Parallel-group Multi-centre Clinical Proof-of-principle Trial in Adult Subjects With Newly Diagnosed Type 1 Diabetes Mellitus Investigating the Effect of NNC0114-0006 and Liraglutide on Preservation of Beta-cell Function",
+    "briefSummary": "This trial is conducted globally. The aim of this trial is to assess the clinical proof-of-principle of NNC0114-0006 and liraglutide on preservation of beta-cell function in adult subjects with newly diagnosed type 1 diabetes mellitus.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-11-10",
+    "primaryCompletionDate": "2018-08-31",
+    "completionDate": "2019-02-27",
+    "lastUpdateDate": "2026-11-22",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 308,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novo Nordisk A/S",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novo Nordisk A/S",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_H6aL1aF5omtKrfzxUlrhtXteroA",
+      "name": "Novo Nordisk (Denmark)",
+      "rorId": "0435rc536",
+      "root": {
+       "amassId": "AMOC_XziUSuS1Yh1Dubc6ln5QjWCcGOX",
+       "name": "Novo Holdings (Denmark)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Diabetes Mellitus, Type 1",
+     "Diabetes"
+    ],
+    "conditionMeshTerms": [
+     "Diabetes Mellitus",
+     "Diabetes Mellitus, Type 1"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "liraglutide",
+     "NNC0114-0006",
+     "placebo"
+    ],
+    "interventionMeshTerms": [
+     "Liraglutide"
+    ],
+    "facilityCountries": [
+     "DK",
+     "PT",
+     "RU",
+     "US",
+     "ES",
+     "GB",
+     "RS",
+     "IT",
+     "BE",
+     "IE",
+     "CA",
+     "PL",
+     "SE",
+     "AT",
+     "FI",
+     "IL",
+     "UA",
+     "NO"
+    ],
+    "keywords": [],
+    "orgStudyId": "NN9828-4150",
+    "secondaryIds": [
+     "2014-001215-39",
+     "U1111-1154-7172",
+     "REec-2015-1768"
+    ],
+    "primaryOutcomeMeasures": [
+     "Area Under the Concentration-time Curve (AUC) 0-4h of Mixed Meal Tolerance Test (MMTT) Stimulated C-peptide at Week 54 Relative to Baseline"
+    ],
+    "secondaryOutcomeMeasures": [
+     "7-point SMPG Profiles",
+     "AUC0-2h of C-peptide at Week 54 Relative to Baseline",
+     "AUC0-2h of C-peptide at Week 80 Relative to Baseline",
+     "AUC0-2h of Glucose at Week 54 Relative to Baseline",
+     "AUC0-2h of Glucose at Week 80 Relative to Baseline",
+     "AUC0-4h of Glucose at Week 54 Relative to Baseline",
+     "AUC0-4h of Glucose at Week 80 Relative to Baseline",
+     "Accumulation Ratio of NNC114-0006 (RA,AUC, NNC0114-0006)",
+     "Apparent Volume of Distribution of NNC0114-0006 at Steadystate (Vss, NNC0114-0006)",
+     "Area Under the Concentration-time Curve (AUC) 0-4h of Mixed Meal Tolerance Test (MMTT) Stimulated C-peptide at Week 80 Relative to Baseline",
+     "Area Under the NNC0114-0006 Concentration-time Curve Over a Dosing Interval at Steady State (AUCtau, NNC0114-0006)",
+     "Autoantibodies Against Glutamic Acid Decarboxylase (GAD)",
+     "Autoantibodies Against Insulin Autoantibodies (IAA)",
+     "Autoantibodies Against Islet Antigen-2 (IA2)",
+     "Autoantibodies Against Zinc-transporter 8 (ZnT8)",
+     "Before Breakfast 7- Points Self Measured Plasma Glucose (SMPG)",
+     "Change in 7- Points Self-measured Plasma Glucose (SMPG) Postprandial Glucose /Prandial Increment (Average Over the Three Meals)",
+     "Change in 7- Points Self-measured Plasma Glucose (SMPG) Postprandial Glucose /Prandial Increment: Breakfast, Lunch, Dinner",
+     "Change in Biochemistry: Alanine Aminotransferase (ALAT)",
+     "Change in Biochemistry: Albumin",
+     "Change in Biochemistry: Alkaline Phosphatase (ALP)",
+     "Change in Biochemistry: Amylase",
+     "Change in Biochemistry: Aspartate Aminotransferase (ASAT)",
+     "Change in Biochemistry: Blood Urea Nitrogen Serum",
+     "Change in Biochemistry: C-reactive Protein Serum",
+     "Change in Biochemistry: Calcium Corrected",
+     "Change in Biochemistry: Chloride",
+     "Change in Biochemistry: Creatine Kinase",
+     "Change in Biochemistry: Creatinine",
+     "Change in Biochemistry: Gamma-glutamyl Transferase (GGT)",
+     "Change in Biochemistry: Lactate Dehydrogenase",
+     "Change in Biochemistry: Lipase",
+     "Change in Biochemistry: Magnesium",
+     "Change in Biochemistry: Phosphate",
+     "Change in Biochemistry: Potassium",
+     "Change in Biochemistry: Sodium",
+     "Change in Biochemistry: Total Bilirubin",
+     "Change in Biochemistry: Total Protein",
+     "Change in Biochemistry: Uric Acid",
+     "Change in Biomarker: Immune Phenotyping- B Cell Panel",
+     "Change in Biomarker: Immune Phenotyping- Myeloid Cell Panel",
+     "Change in Biomarker: Immune Phenotyping- Natural Killer (NK) Cell Panel",
+     "Change in Biomarker: Immune Phenotyping- T Cell Panel",
+     "Change in Biomarker: Immune Phenotyping- T Follicular Helper (TfH) Cell Panel",
+     "Change in Biomarker: Serum Vitamin D (1,25 Dehydroxy-calciferol)",
+     "Change in Biomarker: Total Interleukin-21 (IL-21)",
+     "Change in Body Temperature",
+     "Change in Body Weight (kg)",
+     "Change in Cytokines- Interleukin (IL)-10",
+     "Change in Cytokines: Interferon (IFN) Gamma",
+     "Change in Cytokines: Interleukin (IL)-17",
+     "Change in Cytokines: Interleukin (IL)-6",
+     "Change in Cytokines: TNF-alpha",
+     "Change in D-Dimer",
+     "Change in Diabetes Treatment Satisfaction Questionnaire (DTSQ)",
+     "Change in Electrocardiogram (ECG)",
+     "Change in Experience of Treatment Benefits and Barriers (ETBB)",
+     "Change in Eye-examination",
+     "Change in Fasting C-peptide- Ratio to Baseline",
+     "Change in Fasting Glucagon- Ratio to Baseline",
+     "Change in Fasting Plasma Glucose",
+     "Change in Haematology: Basophils",
+     "Change in Haematology: Eosinophil",
+     "Change in Haematology: Erythrocytes",
+     "Change in Haematology: Haematocrit",
+     "Change in Haematology: Haemoglobin",
+     "Change in Haematology: Leukocytes",
+     "Change in Haematology: Lymphocytes",
+     "Change in Haematology: Mean Corpuscular Hemoglobin Concentration",
+     "Change in Haematology: Mean Corpuscular Hemoglobin",
+     "Change in Haematology: Mean Corpuscular Volume",
+     "Change in Haematology: Monocytes",
+     "Change in Haematology: Neutrophils",
+     "Change in Haematology: Thrombocytes",
+     "Change in HbA1c",
+     "Change in Hormone Level: Calcitonin",
+     "Change in Hormone Level: Thyroid Stimulating Hormone (TSH)",
+     "Change in Insulin Dose",
+     "Change in International Normalised Ratio (INR)",
+     "Change in Lipids: Free Fatty Acids (Ratio to Baseline)",
+     "Change in Lipids: HDL Cholesterol (Ratio to Baseline)",
+     "Change in Lipids: LDL Cholesterol (Ratio to Baseline)",
+     "Change in Lipids: Total Cholesterol (Ratio to Baseline)",
+     "Change in Lipids: Triglycerides (TG) (Ratio to Baseline)",
+     "Change in Mean of 7-point Profiles",
+     "Change in Number of Insulin Injections",
+     "Change in Physical Examination",
+     "Change in Pulse",
+     "Change in Respiratory Rate",
+     "Change in Short Form 36 Health Survey (SF-36)",
+     "Change in Systolic and Diastolic Blood Pressure",
+     "Change in Total Immunoglobulin E (IgE)",
+     "Change in Urinalysis: Urine Dipsticks",
+     "Clearance of NNC0114-0006 at Steady State (CLss, NNC0114-0006)",
+     "Cmax of C-peptide at Week 54 Relative to Baseline",
+     "Cmax of C-peptide at Week 80 Relative to Baseline",
+     "Cmax of Glucose at Week 54 Relative to Baseline",
+     "Cmax of Glucose at Week 80 Relative to Baseline",
+     "Diabetes Retinopathy",
+     "Estimated Glomerular Filtration Rate (eGFR)- Ratio to Baseline",
+     "Liraglutide Concentration at Steady State (C Liraglutide)",
+     "Mean Residence Time of NNC0114-0006 (MRT, NNC0114-0006)",
+     "Number of Participants Experiencing Treatment Emergent Injection/Infusion Site Reactions Caused by NNC0114-0006/Liraglutide/Placebo Injection/Infusion",
+     "Number of Treatment Emergent Adverse Events",
+     "Number of Treatment Emergent Episodes of Diabetic Ketoacidosis",
+     "Number of Treatment Emergent Hyperglycaemic Episodes",
+     "Number of Treatment Emergent Hypoglycaemic Episodes According to Novo Nordisk Definitions",
+     "Number of Treatment Emergent Hypoglycaemic Episodes According to the American Diabetes Association (ADA)",
+     "Number of Weeks Off Bolus Insulin",
+     "Observed NNC0114-0006 Concentration 1 Hour After Dosing of NNC0114-0006 at Steady State (C1h, NNC0114-0006)",
+     "Observed NNC0114-0006 Concentration Prior to Dosing of NNC0114-0006 at Steady State (Ctrough, NNC0114-0006)",
+     "Occurrence of Anti-NNC0114-0006 Antibodies",
+     "Occurrence of Anti-liraglutide Antibodies",
+     "Terminal Half-life (t\u00bd) After Last Dose of NNC0114-0006"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 45,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": "2021-01-11",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Liraglutide + Placebo",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "NNC0114-0006 + Liraglutide",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "NNC0114-0006 + Placebo",
+      "description": null
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_URTmP7j3SuufjoVFQDWsfxq9YUC",
+    "nctId": "NCT01208506",
+    "registryId": "NCT01208506",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01208506",
+    "url": "https://clinicaltrials.gov/study/NCT01208506",
+    "briefTitle": "First-in-Man Trial of NNC114-0005 in Healthy Subjects and Subjects With Rheumatoid Arthritis",
+    "officialTitle": "First Human Dose Trial of NNC0114-0000-0005 in Healthy Subjects and Subjects With Rheumatoid Arthritis",
+    "briefSummary": "This trial is conducted in Europe. The aim of this trial is to investigate the safety, tolerability, pharmacokinetic (the effect of the body on the investigated drug), pharmacodynamic biomarkers (biomarkers related to anti-IL-21 expected mode of action) and signs of clinical efficacy of increasing single doses, at 9 i.v. (into the vein) dose levels in Healthy Subjects , at 3 i.v. dose levels in subjects with rheumatoid arthritis (RA) and at 3 s.c. dose levels in Healthy Subjects.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-09-30",
+    "primaryCompletionDate": "2012-02-29",
+    "completionDate": "2012-02-29",
+    "lastUpdateDate": "2026-11-07",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 64,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Novo Nordisk A/S",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Novo Nordisk A/S",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_H6aL1aF5omtKrfzxUlrhtXteroA",
+      "name": "Novo Nordisk (Denmark)",
+      "rorId": "0435rc536",
+      "root": {
+       "amassId": "AMOC_XziUSuS1Yh1Dubc6ln5QjWCcGOX",
+       "name": "Novo Holdings (Denmark)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Healthy",
+     "Inflammation",
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid",
+     "Inflammation"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "NNC0114-0000-0005",
+     "NNC0114-0000-0005",
+     "NNC0114-0000-0005",
+     "NNC0114-0000-0005",
+     "NNC0114-0000-0005",
+     "placebo"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "NN8828-3837",
+    "secondaryIds": [
+     "2010-018347-33",
+     "U1111-1116-2585"
+    ],
+    "primaryOutcomeMeasures": [
+     "Incidence of adverse events"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Area under the serum concentration-time curve",
+     "Change in Disease Activity Score 28 (DAS28)-C-reactive protein (CRP) in subjects with RA",
+     "Maximum level of free IL-21 and maximum level of bound IL-21 in peripheral blood"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose level 1",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose level 2",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose level 3",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose level 4",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose level 5",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose level 6",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose level 7",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Dose level 8",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_JbYbKQ5egwVd3aW89R6CzN39Wzh",
+    "nctId": "NCT01266538",
+    "registryId": "NCT01266538",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01266538",
+    "url": "https://clinicaltrials.gov/study/NCT01266538",
+    "briefTitle": "Inflammatory Bowel Disease(IBD)Database",
+    "officialTitle": "Epidemiologic, Clinical, Endoscopic and Histological Database of Patients With Inflammatory Bowel Disease (IBD)",
+    "briefSummary": "This will be a comprehensive epidemiological, clinical, endoscopic and histological database for inflammatory bowel diseases patients in our medical center that will further provide clinical and basic investigations.",
+    "acronym": "IBD",
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2011-01-31",
+    "primaryCompletionDate": "2026-12-31",
+    "completionDate": "2026-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 2500,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Tel-Aviv Sourasky Medical Center",
+    "sponsorType": "OTHER_GOV",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tel-Aviv Sourasky Medical Center",
+     "type": "OTHER_GOV",
+     "organization": {
+      "amassId": "AMOC_9YRf4HOhhH1Tg3sRJJsIpvm5V30",
+      "name": "Tel Aviv Sourasky Medical Center",
+      "rorId": "04nd58p63",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "IL"
+    ],
+    "keywords": [],
+    "orgStudyId": "TASMC-10-ID-467-CTIL",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "flactuations in gastrointestinal inflammation"
+    ],
+    "secondaryOutcomeMeasures": [
+     "development of IBD-related morbidity and complications over time"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Control group",
+      "description": "Family members of IBD patients, Patients with Irritable Bowel Syndrome (IBS), Fap (familial polyposis)patients after a large bowel resection, Patient performing screening endoscopy"
+     },
+     {
+      "type": null,
+      "title": "patients after a Large Bowel Resection",
+      "description": "Patients after a Large Bowel Resection, with or without a pouch."
+     },
+     {
+      "type": null,
+      "title": "IBD patients",
+      "description": "Patients diagnosed with Inflammatory Bowel Disease (IBD)"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_GEqZ2rZsBNuQL9aHnlaXIJHmDgC",
+    "nctId": null,
+    "registryId": "ChiCTR2300074686",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=197950",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=197950",
+    "briefTitle": "Study of extra-intestinal manifestations of inflammatory bowel disease",
+    "officialTitle": "Study of extra-intestinal manifestations of inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-08-14",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 2000,
+    "enrollmentType": null,
+    "sponsorName": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sir Run Run Shaw Hospital, Zhejiang University School of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WYwxCL3DEUOmd9c9JTn92hht0B6",
+      "name": "Sir Run Run Shaw Hospital",
+      "rorId": "00ka6rp58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Prevalence and type of extraintestinal manifestations in inflammatory bowel disease populations"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Gender",
+     "Age at diagnosis",
+     "Duration of disease in years",
+     "Disease characteristics of inflammatory bowel disease (subtype, location, behavior)",
+     "Family history of inflammatory bowel disease",
+     "Surgery history of inflammatory bowel disease",
+     "Medication of patients with inflammatory bowel disease"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_JRXZB3e4ySazmj2eGbDrFRFmMDt",
+    "nctId": "NCT07400211",
+    "registryId": "NCT07400211",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07400211",
+    "url": "https://clinicaltrials.gov/study/NCT07400211",
+    "briefTitle": "Diagnosis of Inflammatory Bowel Disease",
+    "officialTitle": "Non-invasive Molecular Diagnostics for Inflammatory Bowel Disease : A Genetic and Biomarkers Study",
+    "briefSummary": "* To quantify the expression of Nuclear enriched abundant transcript 1 (NEAT1) and Anti-sense Non RNA in the INLK4 locus (ANRIL) to determine their potential role as non invasive diagnostic biomarkers in inflammatory bowel disease.\n* To evaluate the correlation between the studied biomarkers and both the clinical presentation of the patients and the inflammatory mediators like Nuclear factor \u03baB (NF-KB) signaling pathway.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2026-04-01",
+    "primaryCompletionDate": "2028-04-01",
+    "completionDate": "2028-06-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 62,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Assiut University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assiut University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WGLoP564xRmAVOZwdBZkTPbeakL",
+      "name": "Assiut University",
+      "rorId": "01jaj8n65",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease (IBD)"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "Non-invasive diagnosis of IBD",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To quantify the expression of NEAT1 and ANRIL to determine their potential role as non invasive diagnostic biomarkers in inflammatory bowel disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "To evaluate the correlation between the studied biomarkers among the studied groups explored and both their clinical presentations and the inflammatory mediators like NF-KB signaling pathway."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 60,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Healthy normal persons",
+      "description": null
+     },
+     {
+      "type": null,
+      "title": "Patients with inflammatory bowel disease",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

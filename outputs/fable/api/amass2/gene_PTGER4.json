@@ -1,0 +1,200 @@
+{
+ "core": "genecore",
+ "query": "PTGER4",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_6Wc9DHEVQkQWfsMxndHTdFpv6Qp",
+    "ensemblGeneId": "ENSG00000171522",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9596",
+    "symbol": "PTGER4",
+    "name": "prostaglandin E receptor 4",
+    "synonyms": [
+     "EP4",
+     "PGE receptor EP4 subtype",
+     "PGE2 receptor EP4 subtype",
+     "PTGER2",
+     "EP4R"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the G-protein coupled receptor family. This protein is one of four receptors identified for prostaglandin E2 (PGE2). This receptor can activate T-cell factor signaling. It has been shown to mediate PGE2 induced expression of early growth response 1 (EGR1), regulate the level and stability of cyclooxygenase-2 mRNA, and lead to the phosphorylation of glycogen synthase kinase-3. Knockout studies in mice suggest that this receptor may be involved in the neonatal adaptation of circulatory system, osteoporosis, as well as initiation of skin immune responses. [provided by RefSeq, Jul 2008]",
+    "location": "5p13.1",
+    "chromosome": "5",
+    "strand": "+",
+    "entrezGeneId": "5734",
+    "hgncId": "HGNC:9596",
+    "uniprotIds": [
+     "P35408"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "207",
+      "name": "Prostaglandin receptors"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000302472.4",
+     "NM_000958.3"
+    ],
+    "omimId": [
+     "601586"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:9596",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt loc med conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": [
+     {
+      "event": "gastrointestinal toxicities",
+      "datasource": "ClinPGx",
+      "url": "https://www.clinpgx.org/search?query=ENSG00000171522",
+      "effects": [],
+      "biosamples": [],
+      "sources": [
+       {
+        "name": "celecoxib induced effect",
+        "type": "clinical"
+       }
+      ]
+     }
+    ],
+    "targetClass": {
+     "path": [
+      "Membrane receptor",
+      "Family A G protein-coupled receptor",
+      "Small molecule receptor (family A GPCR)",
+      "Lipid-like ligand receptor (family A GPCR)",
+      "Prostanoid receptor"
+     ],
+     "leafChemblClassId": 565
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 275,
+      "expected": 281.51,
+      "oe": 0.9769,
+      "oeLower": 0.8854,
+      "oeUpper": 1.0795,
+      "constraintZ": 0.2316
+     },
+     "missense": {
+      "observed": 481,
+      "expected": 650.21,
+      "oe": 0.7398,
+      "oeLower": 0.6866,
+      "oeUpper": 0.7977,
+      "constraintZ": 2.8301
+     },
+     "lossOfFunction": {
+      "observed": 11,
+      "expected": 33.195,
+      "oe": 0.3314,
+      "oeLower": 0.2086,
+      "oeUpper": 0.5485,
+      "loeuf": 0.5485,
+      "pli": 0.9179,
+      "loeufDecile": 2,
+      "loeufRank": 3914
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1257,
+     "dependentCellLines": 7,
+     "meanGeneEffect": -0.0249,
+     "medianGeneEffect": -0.0192,
+     "minGeneEffect": -1.5365,
+     "topDependencies": [
+      {
+       "cellLineName": "MJ",
+       "depmapId": "ACH-000077",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Hodgkin Lymphoma",
+       "geneEffect": -1.5365,
+       "expression": 6.2388
+      },
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -1.5326,
+       "expression": 5.4822
+      },
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -1.5326,
+       "expression": 6.199
+      },
+      {
+       "cellLineName": "OCUB-M",
+       "depmapId": "ACH-002179",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -0.8104,
+       "expression": null
+      },
+      {
+       "cellLineName": "COR-L279",
+       "depmapId": "ACH-000257",
+       "tissue": "lung",
+       "disease": "Lung Neuroendocrine Tumor",
+       "geneEffect": -0.6352,
+       "expression": 0.192
+      },
+      {
+       "cellLineName": "CCC-5",
+       "depmapId": "ACH-002647",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -0.6046,
+       "expression": 5.6986
+      },
+      {
+       "cellLineName": "22Rv1",
+       "depmapId": "ACH-000956",
+       "tissue": "prostate gland",
+       "disease": "Prostate Adenocarcinoma",
+       "geneEffect": -0.5299,
+       "expression": 1.5296
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

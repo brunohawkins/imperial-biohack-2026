@@ -1,0 +1,35 @@
+ot_crohn_rank_order,gene,amass_gene_id,target_class,tractability_clinical,sm_predictive,ab_predictive,n_drugs,best_drug_stage,drugs,n_safety_liabilities,lof_oe_upper,essential,verdict
+1,TAGAP,AMGC_Sui5XYY2wfd7KaFTAnfaa44JWIS,,,0,0,0,,,0,0.6755,False,no drug route
+2,RUNX3,AMGC_JhYOqCdrFqk7xKlwg6aQzjWaXx1,,,0,0,0,,,0,0.6113,False,no drug route
+3,IL27,AMGC_XQWhiaYOmu7YqC3trNTptOH8ZNL,,,0,3,0,,,0,0.6732,False,tractable (predicted)
+4,SP140,AMGC_BUYggj6I9UzhFUynNSAobze7RDd,Epigenetic regulator/Reader/Bromodomain,,1,0,0,,,0,0.7798,False,no drug route
+5,IMPDH1,AMGC_3YszMODNJXf72jtOAYdIm8UHRAg,Enzyme/Oxidoreductase,Approved Drug,4,1,9,APPROVAL,MERIMEPODIB (APPROVAL); RIBAVIRIN (APPROVAL); MYCOPHENOLATE MOFETIL HYDROCHLORIDE (APPROVAL); AVN-944 (PHASE2); MYCOPHENOLATE MOFETIL (APPROVAL),3,0.7237,False,drug-backed
+6,CCL2,AMGC_I71x7sav0ll0LBj8yI6ijZS3H7e,Secreted protein,Advanced Clinical,1,3,1,PHASE2,CARLUMAB (PHASE2),1,0.9438,False,drug-backed
+7,IL12RB2,AMGC_yQ7IG47LMloe18oi0HCxTVLo6k,,,0,3,0,,,0,1.1026,False,tractable (predicted)
+8,TNFSF8,AMGC_Eqx5dpuWOXAhEsqvmOwXGwQV617,,,0,2,0,,,0,0.4157,False,tractable (predicted)
+9,KSR1,AMGC_5IRUod5jf3Po9frkmrGLfibyFBU,Enzyme/Kinase/Protein Kinase/TKL protein kinase group,,3,3,0,,,0,0.4997,False,tractable (predicted)
+10,BANK1,AMGC_1rYlbI2rKpYUR4CG0sa61t2gqyb,,,0,1,0,,,0,1.1917,False,no drug route
+11,BCL2L11,AMGC_sN1YTQIZfYgbC7rlBNqo9IQWfU,Ion channel/Other ion channel/Miscellaneous ion channel/Bcl-2 family,,2,1,0,,,3,1.119,False,no drug route
+12,KLF3,AMGC_2Y00shtP0grs66id2JAXkDG7Bds,,,0,0,0,,,0,0.3622,False,no drug route
+13,CCDC122,AMGC_3cBOVkT8FbvXjJ60S0j7dC6UjRt,,,0,0,0,,,0,1.3466,False,no drug route
+14,SNX20,AMGC_87MElXWuhFzm9l541bBRX7TaIQr,,,0,2,0,,,0,1.2324,False,tractable (predicted)
+15,RSPO3,AMGC_TPHLKYJk04OWW3dgCGtZP7T8gPe,,Advanced Clinical,0,3,1,PHASE1,ROSMANTUZUMAB (PHASE1),0,0.6987,False,drug-backed
+16,ELMO1,AMGC_NhW6fqKf3sERAyWMMztfHP0oVQe,Unclassified protein,,1,2,0,,,0,0.3648,False,tractable (predicted)
+17,PPP5C,AMGC_2nkREhz3TRWC7eapvHbPhRyfr45,Enzyme/Phosphatase/Protein Phosphatase/Serine/threonine protein phosphatase,Advanced Clinical,4,2,1,PHASE2,LB-100 (PHASE2),0,0.4531,False,drug-backed
+18,SLC7A10,AMGC_ZCWpWvKgjPlucxB2senwV7R2y9w,,,1,3,0,,,0,0.7726,False,tractable (predicted)
+19,PUS10,AMGC_HZO5n2FHqSBYJfJaImgKGp8Y59Q,,,1,0,0,,,0,0.9766,False,no drug route
+20,GCKR,AMGC_9ll6J7I2bD1ElZ3yTZxznSiqKHk,Enzyme,,0,0,0,,,1,1.0693,False,no drug route
+21,SETBP1,AMGC_KODD7DbZ91jlpQeMRBjMriFWQNe,,,0,0,0,,,0,0.1555,False,no drug route
+22,BIRC3,AMGC_XnaA1Lp43zZvz9mgBqxlSdON3JS,Enzyme,Advanced Clinical,2,0,1,PHASE2,BIRINAPANT (PHASE2),0,0.612,False,drug-backed
+23,CELA3B,AMGC_dw0TZyvwwYPcPQ2uDeDpvR4Za0,,,0,1,0,,,0,1.218,False,no drug route
+24,SBNO2,AMGC_6sF7a1CfHYNFNdcM0GaYK6IIMK3,,,0,0,0,,,0,0.7254,False,no drug route
+25,ELF1,AMGC_XLMFOmnIrb1IBP44oZEgJJYE4pL,,,0,0,0,,,0,0.5639,False,no drug route
+26,C1orf141,AMGC_MFgolr1ZKSWw6LFVJrXnPP8P3NC,,,0,0,0,,,1,1.2004,False,no drug route
+27,IRF1,AMGC_QZAAisIBFy5GbH7Q42TTRo8r82g,,,0,0,0,,,1,0.4726,False,no drug route
+28,TNRC18,AMGC_SNnRcBdmfZOUard0gH4lDo71H1b,,,0,0,0,,,0,0.3719,False,no drug route
+29,TNFSF4,AMGC_2W9eB3efhaCuESYkdbSeaNpiW8H,Secreted protein,Advanced Clinical,0,2,2,PHASE3,OXELUMAB (PHASE2); AMLITELIMAB (PHASE3),0,1.2514,False,drug-backed
+30,CYLD,AMGC_Vxj0kyXylVBOBWrYRzb2kNAAnXl,Enzyme/Hydrolase,,1,2,0,,,0,0.3451,False,tractable (predicted)
+31,PTPRC,AMGC_DXkT56fVwyRQ8lO9ehy9oWV9fRP,Enzyme/Phosphatase/Protein Phosphatase/Tyrosine protein phosphatase,Advanced Clinical,3,3,2,PHASE2,AHN-12 (PHASE1); BC8 131I (PHASE2),1,0.3628,False,drug-backed
+32,SPRED2,AMGC_VxJPjWsWmsbjlhOLvYchG1NvkLj,,,1,3,0,,,0,1.3951,False,tractable (predicted)
+33,TSPAN14,AMGC_Z5ARIsJYHHmNwlS4o3xsrR3ERnv,,,0,3,0,,,0,0.6642,False,tractable (predicted)
+34,ADCY3,AMGC_KD8yf0bYeOha99sMSYCpMbklfju,Enzyme/Lyase,,1,3,0,,,0,0.7152,False,tractable (predicted)

@@ -1,0 +1,426 @@
+{
+ "core": "genecore",
+ "query": "NOD2",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_YfFedCKErGkww3uV6C2RfW8R6oD",
+    "ensemblGeneId": "ENSG00000167207",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5331",
+    "symbol": "NOD2",
+    "name": "nucleotide binding oligomerization domain containing 2",
+    "synonyms": [
+     "BLAU",
+     "CD",
+     "PSORAS1",
+     "CLR16.3",
+     "NLRC2",
+     "IBD1",
+     "CARD15",
+     "ACUG",
+     "BLAUS",
+     "NOD2B",
+     "YAOS"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene is a member of the Nod1/Apaf-1 family and encodes a protein with two caspase recruitment (CARD) domains and six leucine-rich repeats (LRRs). The protein is primarily expressed in the peripheral blood leukocytes. It plays a role in the immune response to intracellular bacterial lipopolysaccharides (LPS) by recognizing the muramyl dipeptide (MDP) derived from them and activating the NFKB protein. Mutations in this gene have been associated with Crohn disease and Blau syndrome. Alternatively spliced transcript variants encoding distinct isoforms have been found for this gene. [provided by RefSeq, Jun 2014]",
+    "location": "16q12.1",
+    "chromosome": "16",
+    "strand": "+",
+    "entrezGeneId": "64127",
+    "hgncId": "HGNC:5331",
+    "uniprotIds": [
+     "Q9HC29"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "666",
+      "name": "NLR family"
+     },
+     {
+      "id": "959",
+      "name": "Caspase recruitment domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000647318.2",
+     "NM_001370466.1"
+    ],
+    "omimId": [
+     "605956"
+    ],
+    "orphanet": "123845",
+    "iuphar": "HGNC:5331",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "UniProt Ubiquitination",
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Unclassified protein"
+     ],
+     "leafChemblClassId": 601
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 581,
+      "expected": 554.63,
+      "oe": 1.0475,
+      "oeLower": 0.9788,
+      "oeUpper": 1.1219,
+      "constraintZ": -0.668
+     },
+     "missense": {
+      "observed": 1238,
+      "expected": 1283.8,
+      "oe": 0.9643,
+      "oeLower": 0.9204,
+      "oeUpper": 1.0106,
+      "constraintZ": 0.5454
+     },
+     "lossOfFunction": {
+      "observed": 86,
+      "expected": 90.895,
+      "oe": 0.9461,
+      "oeLower": 0.7948,
+      "oeUpper": 1.132,
+      "loeuf": 1.132,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 12799
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1254,
+     "dependentCellLines": 0,
+     "meanGeneEffect": 0.1069,
+     "medianGeneEffect": 0.1034,
+     "minGeneEffect": -0.3772,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_C4S8AJjDYNU1HHKGCGXylR059r9",
+    "ensemblGeneId": "ENSG00000137802",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:29536",
+    "symbol": "MAPKBP1",
+    "name": "mitogen-activated protein kinase binding protein 1",
+    "synonyms": [
+     "KIAA0596",
+     "NPHP20",
+     "JNKBP-1",
+     "JNKBP1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a scaffold protein that regulates the JNK (c-Jun N-terminal kinase) and NOD2 (nucleotide-binding oligomerization domain-containing protein 2) signaling pathways. The encoded protein interacts with another related JNK pathway scaffold protein, WDR62, via a conserved dimerization domain, and enhances JNK signaling. This protein may play a role in bacterial immunity by binding to the NOD2 receptor and negatively regulating downstream antibacterial and pro-inflammatory signaling. Mutations in this gene that impair cellular localization of the encoded protein cause a form of nephronophthisis, an autosomal-recessive kidney disorder, in human patients. [provided by RefSeq, May 2017]",
+    "location": "15q15.1",
+    "chromosome": "15",
+    "strand": "+",
+    "entrezGeneId": "23005",
+    "hgncId": "HGNC:29536",
+    "uniprotIds": [
+     "O60336"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "362",
+      "name": "WD repeat domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000457542.7",
+     "NM_014994.3"
+    ],
+    "omimId": [
+     "616786"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 719,
+      "expected": 757.9,
+      "oe": 0.9487,
+      "oeLower": 0.8925,
+      "oeUpper": 1.009,
+      "constraintZ": 0.8431
+     },
+     "missense": {
+      "observed": 1598,
+      "expected": 1933,
+      "oe": 0.8267,
+      "oeLower": 0.7935,
+      "oeUpper": 0.8615,
+      "constraintZ": 3.2497
+     },
+     "lossOfFunction": {
+      "observed": 71,
+      "expected": 170.49,
+      "oe": 0.4164,
+      "oeLower": 0.3439,
+      "oeUpper": 0.5074,
+      "loeuf": 0.5074,
+      "pli": 0.0636,
+      "loeufDecile": 1,
+      "loeufRank": 3433
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 1,
+     "meanGeneEffect": -0.0386,
+     "medianGeneEffect": -0.0376,
+     "minGeneEffect": -0.5169,
+     "topDependencies": [
+      {
+       "cellLineName": "JURKAT",
+       "depmapId": "ACH-000995",
+       "tissue": "lymphoid tissue",
+       "disease": "T-Lymphoblastic Leukemia/Lymphoma",
+       "geneEffect": -0.5169,
+       "expression": 4.2861
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_KoYiubixHudMpfWE4Etb9pqYLhg",
+    "ensemblGeneId": "ENSG00000155393",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:26087",
+    "symbol": "HEATR3",
+    "name": "HEAT repeat containing 3",
+    "synonyms": [
+     "FLJ20718",
+     "hsSyo1",
+     "DBA21",
+     "SYO1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene plays a role in ribosomal protein transport and in the assembly of the 5S ribonucleoprotein particle (5S RNP). The encoded protein also may be involved in NOD2-mediated NF-kappaB signaling. [provided by RefSeq, Jul 2016]",
+    "location": "16q12.1",
+    "chromosome": "16",
+    "strand": "+",
+    "entrezGeneId": "55027",
+    "hgncId": "HGNC:26087",
+    "uniprotIds": [
+     "Q7Z4Q2"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1492",
+      "name": "Armadillo like helical domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000299192.8",
+     "NM_182922.4"
+    ],
+    "omimId": [
+     "614951"
+    ],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": []
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 331,
+      "expected": 318.1,
+      "oe": 1.0405,
+      "oeLower": 0.9513,
+      "oeUpper": 1.1397,
+      "constraintZ": -0.4315
+     },
+     "missense": {
+      "observed": 747,
+      "expected": 831.41,
+      "oe": 0.8985,
+      "oeLower": 0.8463,
+      "oeUpper": 0.9545,
+      "constraintZ": 1.2485
+     },
+     "lossOfFunction": {
+      "observed": 56,
+      "expected": 72.765,
+      "oe": 0.7696,
+      "oeLower": 0.6208,
+      "oeUpper": 0.9614,
+      "loeuf": 0.9614,
+      "pli": 0,
+      "loeufDecile": 5,
+      "loeufRank": 9947
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1258,
+     "dependentCellLines": 319,
+     "meanGeneEffect": -0.3029,
+     "medianGeneEffect": -0.2698,
+     "minGeneEffect": -2.1977,
+     "topDependencies": [
+      {
+       "cellLineName": "NB7",
+       "depmapId": "ACH-002285",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -2.1977,
+       "expression": null
+      },
+      {
+       "cellLineName": "TYK-nu",
+       "depmapId": "ACH-000430",
+       "tissue": "internal female genitalia",
+       "disease": "Ovarian Epithelial Tumor",
+       "geneEffect": -1.7841,
+       "expression": 3.7811
+      },
+      {
+       "cellLineName": "CHRF-288-11",
+       "depmapId": "ACH-003273",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -1.6751,
+       "expression": 3.3428
+      },
+      {
+       "cellLineName": "Reh",
+       "depmapId": "ACH-000960",
+       "tissue": "lymphoid tissue",
+       "disease": "B-Cell Acute Lymphoblastic Leukemia",
+       "geneEffect": -1.473,
+       "expression": 3.7295
+      },
+      {
+       "cellLineName": "NB69",
+       "depmapId": "ACH-002083",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -1.4226,
+       "expression": null
+      },
+      {
+       "cellLineName": "NB5",
+       "depmapId": "ACH-002283",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -1.4036,
+       "expression": 2.6541
+      },
+      {
+       "cellLineName": "MM576",
+       "depmapId": "ACH-001975",
+       "tissue": "skin of body",
+       "disease": "Melanoma",
+       "geneEffect": -1.3657,
+       "expression": 3.3214
+      },
+      {
+       "cellLineName": "CHP-134",
+       "depmapId": "ACH-001338",
+       "tissue": "Peripheral Nervous System",
+       "disease": "Neuroblastoma",
+       "geneEffect": -1.3098,
+       "expression": 3.6121
+      },
+      {
+       "cellLineName": "JIMT-1",
+       "depmapId": "ACH-000711",
+       "tissue": "breast",
+       "disease": "Invasive Breast Carcinoma",
+       "geneEffect": -1.3031,
+       "expression": 2.8292
+      },
+      {
+       "cellLineName": "PA-TU-8988T",
+       "depmapId": "ACH-000023",
+       "tissue": "pancreas",
+       "disease": "Pancreatic Adenocarcinoma",
+       "geneEffect": -1.2932,
+       "expression": 4.5816
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "core": "genecore",
+ "query": "ITGB7",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_RS8GwQPC6dUOGohECUq2X88bO21",
+    "ensemblGeneId": "ENSG00000139626",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6162",
+    "symbol": "ITGB7",
+    "name": "integrin subunit beta 7",
+    "synonyms": [],
+    "geneType": "PROTEIN_CODING",
+    "summary": "This gene encodes a protein that is a member of the integrin superfamily. Members of this family are adhesion receptors that function in signaling from the extracellular matrix to the cell. Integrins are heterodimeric integral membrane proteins composed of an alpha chain and a beta chain. The encoded protein forms dimers with an alpha4 chain or an alphaE chain and plays a role in leukocyte adhesion. Dimerization with alpha4 forms a homing receptor for migration of lymphocytes to the intestinal mucosa and Peyer's patches. Dimerization with alphaE permits binding to the ligand epithelial cadherin, a calcium-dependent adhesion molecule. Alternate splicing results in multiple transcript variants. Additional alternatively spliced transcript variants of this gene have been described, but their full-length nature is not known. [provided by RefSeq, Sep 2013]",
+    "location": "12q13.13",
+    "chromosome": "12",
+    "strand": "-",
+    "entrezGeneId": "3695",
+    "hgncId": "HGNC:6162",
+    "uniprotIds": [
+     "P26010"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "1159",
+      "name": "Integrin beta subunits"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000267082.10",
+     "NM_000889.3"
+    ],
+    "omimId": [
+     "147559"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:6162",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM",
+       "Human Protein Atlas loc"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor"
+     ],
+     "leafChemblClassId": 11
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 454,
+      "expected": 423.56,
+      "oe": 1.0719,
+      "oeLower": 0.9927,
+      "oeUpper": 1.1584,
+      "constraintZ": -0.8824
+     },
+     "missense": {
+      "observed": 921,
+      "expected": 1046.7,
+      "oe": 0.8799,
+      "oeLower": 0.8337,
+      "oeUpper": 0.9292,
+      "constraintZ": 1.6565
+     },
+     "lossOfFunction": {
+      "observed": 55,
+      "expected": 83.424,
+      "oe": 0.6593,
+      "oeLower": 0.5308,
+      "oeUpper": 0.8253,
+      "loeuf": 0.8253,
+      "pli": 0,
+      "loeufDecile": 4,
+      "loeufRank": 7720
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1255,
+     "dependentCellLines": 14,
+     "meanGeneEffect": -0.1089,
+     "medianGeneEffect": -0.1048,
+     "minGeneEffect": -0.7693,
+     "topDependencies": [
+      {
+       "cellLineName": "CCC-5",
+       "depmapId": "ACH-002647",
+       "tissue": "bile duct",
+       "disease": "Intraductal Papillary Neoplasm of the Bile Duct",
+       "geneEffect": -0.7693,
+       "expression": 0.7964
+      },
+      {
+       "cellLineName": "NCI-H2087",
+       "depmapId": "ACH-000841",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.755,
+       "expression": 1.0506
+      },
+      {
+       "cellLineName": "HAP1",
+       "depmapId": "ACH-002475",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -0.7477,
+       "expression": 0.018
+      },
+      {
+       "cellLineName": "HAP1",
+       "depmapId": "ACH-002475",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -0.7477,
+       "expression": 0.0252
+      },
+      {
+       "cellLineName": "HAP1",
+       "depmapId": "ACH-002475",
+       "tissue": "hematopoietic tissue",
+       "disease": "Myeloproliferative Neoplasms",
+       "geneEffect": -0.7477,
+       "expression": 0.0143
+      },
+      {
+       "cellLineName": "BT-16",
+       "depmapId": "ACH-001020",
+       "tissue": "other",
+       "disease": "Embryonal Tumor",
+       "geneEffect": -0.6958,
+       "expression": 0.1703
+      },
+      {
+       "cellLineName": "NCI-H650",
+       "depmapId": "ACH-000945",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.6951,
+       "expression": 1.3987
+      },
+      {
+       "cellLineName": "SW 156",
+       "depmapId": "ACH-001398",
+       "tissue": "kidney",
+       "disease": "Renal Cell Carcinoma",
+       "geneEffect": -0.6167,
+       "expression": 0.3049
+      },
+      {
+       "cellLineName": "ES5",
+       "depmapId": "ACH-002106",
+       "tissue": "bone tissue",
+       "disease": "Ewing Sarcoma",
+       "geneEffect": -0.6044,
+       "expression": null
+      },
+      {
+       "cellLineName": "KO52",
+       "depmapId": "ACH-000498",
+       "tissue": "hematopoietic tissue",
+       "disease": "Acute Myeloid Leukemia",
+       "geneEffect": -0.5708,
+       "expression": 4.5196
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

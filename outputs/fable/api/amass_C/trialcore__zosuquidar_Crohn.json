@@ -1,0 +1,988 @@
+{
+ "core": "trialcore",
+ "query": "zosuquidar Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_BSsufBLeDRx301h9e04vXbTHfVH",
+    "nctId": "NCT00046930",
+    "registryId": "NCT00046930",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00046930",
+    "url": "https://clinicaltrials.gov/study/NCT00046930",
+    "briefTitle": "Daunorubicin & Cytarabine +/- Zosuquidar inTreating Older Patients With Newly Diagnosed Acute Myeloid Leukemia or Refractory Anemia",
+    "officialTitle": "A Randomized, Placebo-Controlled, Double Blind, Trial of the Administration of the MDR Modulator, Zosuquidar Trihydrochloride (LY335979), During Conventional Induction and Post-Remission Therapy in Patients Greater Than 60 Years of Age With Newly Diagnosed Acute Myeloid Leukemia, Refractory Anemia With Excess Blasts in Transformation or High-Risk Refractory Anemia With Excess Blasts",
+    "briefSummary": "RATIONALE: Drugs used in chemotherapy use different ways to stop cancer cells from dividing so they stop growing or die. Zosuquidar trihydrochloride, a modulator of multidrug resistance (MDR), may help daunorubicin and cytarabine kill more cancer cells by making cancer cells more sensitive to the drugs. It is not yet known whether daunorubicin and cytarabine are more effective with or without zosuquidar trihydrochloride in treating acute myeloid leukemia or anemia.\nPURPOSE: This randomized phase III trial is studying how well giving zosuquidar trihydrochloride together with daunorubicin and cytarabine works compared to daunorubicin and cytarabine alone in treating older patients with newly diagnosed acute myeloid leukemia or anemia that has not responded to previous treatment.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2002-09-17",
+    "primaryCompletionDate": "2009-06-30",
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 449,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Eastern Cooperative Oncology Group",
+    "sponsorType": "NETWORK",
+    "collaborators": [
+     "Eli Lilly and Company",
+     "Kanisa Pharmaceuticals",
+     "National Cancer Institute (NCI)",
+     "ECOG-ACRIN Cancer Research Group"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Eastern Cooperative Oncology Group",
+     "type": "NETWORK",
+     "organization": {
+      "amassId": "AMOC_9A78zovACtEuCdVGC9tQXvkkJTA",
+      "name": "Eastern Cooperative Oncology Group",
+      "rorId": "01hfgte37",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Eli Lilly and Company",
+      "organization": {
+       "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+       "name": "Eli Lilly (United States)",
+       "rorId": "01qat3289",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "Kanisa Pharmaceuticals",
+      "organization": null
+     },
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ECOG-ACRIN Cancer Research Group",
+      "organization": {
+       "amassId": "AMOC_75lqCRkFTYF9ZSBgUDok68P3yce",
+       "name": "ECOG-ACRIN Cancer Research Group",
+       "rorId": "00d3km654",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Leukemia",
+     "Myelodysplastic Syndromes"
+    ],
+    "conditionMeshTerms": [
+     "Anemia, Refractory, with Excess of Blasts",
+     "Congenital Abnormalities",
+     "Leukemia",
+     "Leukemia, Erythroblastic, Acute",
+     "Leukemia, Megakaryoblastic, Acute",
+     "Leukemia, Monocytic, Acute",
+     "Leukemia, Myeloid, Acute",
+     "Leukemia, Myelomonocytic, Acute",
+     "Myelodysplastic Syndromes"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "cytarabine",
+     "filgrastim",
+     "daunorubicin hydrochloride",
+     "sargramostim",
+     "Placebo",
+     "zosuquidar trihydrochloride"
+    ],
+    "interventionMeshTerms": [
+     "Colony-Stimulating Factors",
+     "Cytarabine",
+     "Daunorubicin",
+     "Filgrastim",
+     "Granulocyte Colony-Stimulating Factor",
+     "sargramostim",
+     "zosuquidar trihydrochloride"
+    ],
+    "facilityCountries": [
+     "US",
+     "IL"
+    ],
+    "keywords": [
+     "adult acute erythroid leukemia (M6)",
+     "adult acute megakaryoblastic leukemia (M7)",
+     "adult acute minimally differentiated myeloid leukemia (M0)",
+     "adult acute monoblastic leukemia (M5a)",
+     "adult acute monocytic leukemia (M5b)",
+     "adult acute myeloblastic leukemia with maturation (M2)",
+     "adult acute myeloblastic leukemia without maturation (M1)",
+     "adult acute myeloid leukemia with 11q23 (MLL) abnormalities",
+     "adult acute myeloid leukemia with inv(16)(p13;q22)",
+     "adult acute myeloid leukemia with t(16;16)(p13;q22)",
+     "adult acute myeloid leukemia with t(8;21)(q22;q22)",
+     "adult acute myelomonocytic leukemia (M4)",
+     "de novo myelodysplastic syndromes",
+     "refractory anemia with excess blasts in transformation",
+     "refractory anemia with excess blasts",
+     "secondary acute myeloid leukemia",
+     "untreated adult acute myeloid leukemia"
+    ],
+    "orgStudyId": "NCT00046046",
+    "secondaryIds": [
+     "CDR0000257122",
+     "U10CA021115",
+     "E3999"
+    ],
+    "primaryOutcomeMeasures": [
+     "Overall Survival (OS)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Progression-free Survival (PFS)",
+     "Response"
+    ],
+    "minAgeYears": 60,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "QUADRUPLE",
+    "resultsFirstPostDate": "2010-09-06",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Placebo",
+      "description": "Induction treatment with daunorubicin, cytarabine and placebo (details provided in Intervention section), followed by consolidation with Cytarabine (1500 mg/m2 every 12 hours for 6 days), then additional consolidation with the same regimen as received during induction."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Zosuquidar",
+      "description": "Induction treatment with daunorubicin, cytarabine and zosuquidar (details provided in Intervention section), followed by consolidation with Cytarabine (1500 mg/m2 every 12 hours for 6 days), then additional consolidation with the same regimen as received during induction."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_ZULBI7iZYhKkEjTsyYAjWi8YAiQ",
+    "nctId": "NCT00129168",
+    "registryId": "NCT00129168",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00129168",
+    "url": "https://clinicaltrials.gov/study/NCT00129168",
+    "briefTitle": "Zosuquidar in Combination With Daunorubicin and Cytarabine in Patients Ages 55-75 With Newly Diagnosed Acute Myeloid Leukemia (AML)",
+    "officialTitle": "An Open-Label, Phase I/II, Multicenter Dose Escalation Study of Zosuquidar, Daunorubicin, and Cytarabine in Patients Ages 55-75 With Newly Diagnosed Acute Myeloid Leukemia",
+    "briefSummary": "Chemotherapy drugs use different ways to stop cancer cells from dividing so they stop growing or die. Zosuquidar may help daunorubicin and cytarabine kill more cancer cells by making cancer cells more sensitive to the drugs. It is not yet known whether daunorubicin and cytarabine are more effective with or without zosuquidar in treating acute myeloid leukemia.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2005-08-31",
+    "primaryCompletionDate": "2008-03-31",
+    "completionDate": "2008-03-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Kanisa Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kanisa Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Leukemia, Myeloid"
+    ],
+    "conditionMeshTerms": [
+     "Leukemia, Myeloid",
+     "Leukemia, Myeloid, Acute",
+     "Recurrence"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Cytarabine",
+     "Daunorubicin",
+     "Zosuquidar"
+    ],
+    "interventionMeshTerms": [
+     "Cytarabine",
+     "Daunorubicin",
+     "zosuquidar trihydrochloride"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "Acute",
+     "Adult AML",
+     "AML",
+     "Chemotherapy",
+     "Cytarabine",
+     "Daunorubicin",
+     "Leukemia, Myeloid",
+     "Relapse",
+     "Zosuquidar"
+    ],
+    "orgStudyId": "KAN-979-01",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 55,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Fki9M3Up0prYu1WnAcmNYe70waz",
+    "nctId": "NCT00233909",
+    "registryId": "NCT00233909",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00233909",
+    "url": "https://clinicaltrials.gov/study/NCT00233909",
+    "briefTitle": "A Trial of Gemtuzumab Ozogamicin (GO) in Combination With Zosuquidar in Patients With CD33 Positive Acute Myeloid Leukemia",
+    "officialTitle": "An Open-Label, Phase I/II Trial of Gemtuzumab Ozogamicin (GO) in Combination With Zosuquidar in Patients With CD33 Positive Acute Myeloid Leukemia",
+    "briefSummary": "Chemotherapy drugs use different ways to stop cancer cells from dividing so they stop growing or die. Zosuquidar may help Gemtuzumab Ozogamicin (GO) kill more cancer cells by making cancer cells more sensitive to the drug. It is not known whether Gemtuzumab Ozogamicin (GO) is more effective with or without zosuquidar in treating acute myeloid leukemia.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2005-10-31",
+    "primaryCompletionDate": "2008-03-31",
+    "completionDate": "2008-03-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 55,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Kanisa Pharmaceuticals",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kanisa Pharmaceuticals",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Leukemia, Myeloid"
+    ],
+    "conditionMeshTerms": [
+     "Leukemia, Myeloid",
+     "Recurrence"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Zosuquidar",
+     "gemtuzumab ozogamicin"
+    ],
+    "interventionMeshTerms": [
+     "Gemtuzumab",
+     "zosuquidar trihydrochloride"
+    ],
+    "facilityCountries": [],
+    "keywords": [
+     "Chemotherapy",
+     "gemtuzumab ozogamicin (GO)",
+     "Leukemia, Myeloid",
+     "Relapse",
+     "Zosuquidar"
+    ],
+    "orgStudyId": "KAN-979-02",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_8lefSty0Saw3M9Y5rAZwLHVfr2Q",
+    "nctId": null,
+    "registryId": "EUCTR2008-003167-39-BE",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-003167-39",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2008-003167-39",
+    "briefTitle": "Effet du fluconazole sur le taux d'anticorps anti-Saccharomyces cerevisiae (ASCSA) apr\u00e8s r\u00e9section chirurgicale pour maladie de Crohn.",
+    "officialTitle": "Effet du fluconazole sur le taux d'anticorps anti-Saccharomyces cerevisiae (ASCSA) apr\u00e8s r\u00e9section chirurgicale pour maladie de Crohn.",
+    "briefSummary": "Main Objective: L\u2019objectif principal de l\u2019\u00e9tude est d\u2019\u00e9valuer les effets d\u2019un traitement antifongique par fluconazole, administr\u00e9 \u00e0 la dose de 200 mg/jour par voie orale pendant six mois, sur le taux des ASCA \u00e0 6 mois chez des malades ayant \u00e9t\u00e9 op\u00e9r\u00e9s d\u2019une r\u00e9section il\u00e9ale, il\u00e9o-colique pour MC\n\nSecondary Objective: identifier la r\u00e9cidive endoscopique et clinique apr\u00e8s un traitement antifongique par fluconazole, administr\u00e9 \u00e0 la dose de 200 mg/jour par voie orale pendant six mois chez des malades ayant \u00e9t\u00e9 op\u00e9r\u00e9s d\u2019une r\u00e9section il\u00e9ale, il\u00e9o-colique pour MC",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-09-17",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "Cliniques Universitaires Saint Luc",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Cliniques Universitaires Saint Luc",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_PhyBgKQSbx6SSr3h9KBFsnmBQfV",
+      "name": "Cliniques Universitaires Saint-Luc",
+      "rorId": "03s4khd80",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn' disease",
+     "Crohn's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "diflucan",
+     "FLUCONAZOLE"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "BE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "ASCA1"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Le crit\u00e8re principal visant \u00e0 d\u00e9montrer l\u2019implication potentielle de C. albicans concernera l\u2019\u00e9volution du taux des ASCA. En effet, non seulement ces anticorps semblent pr\u00e9exister \u00e0 la MC mais encore leur stabilit\u00e9 a \u00e9t\u00e9 rapport\u00e9e dans de tr\u00e8s nombreuses publications, y compris apr\u00e8s intervention chirurgicale. Une telle stabilit\u00e9 ne se con\u00e7oit qu\u2019en regard d\u2019une stimulation antig\u00e9nique continue. Dans l\u2019hypoth\u00e8se o\u00f9 cette stimulation \u00e9manerait de C. albicans, un traitement antifongique devrait la r\u00e9duire, permettant ainsi d\u2019\u00e9tablir pour la premi\u00e8re fois un lien causal entre cette levure endog\u00e8ne et un marqueur de la MC. Dans cet objectif, le crit\u00e8re principal de jugement vise \u00e0 \u00e9valuer la diminution \u00e0 6 mois des taux des ASCA d\u2019au moins 7 unit\u00e9s arbitraires par rapport aux taux mesur\u00e9s \u00e0 la visite de pr\u00e9-inclusion"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_4YNxZEyhLJIyCcUYxOPvf7jACvP",
+    "nctId": null,
+    "registryId": "NL-OMON56255",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/56255",
+    "url": "https://onderzoekmetmensen.nl/en/trial/56255",
+    "briefTitle": "A Phase 3, Multicenter, Open-Label Extension Study of Oral Ozanimod for Moderately to Severely Active Crohn*s Disease",
+    "officialTitle": "A Phase 3, Multicenter, Open-Label Extension Study of Oral Ozanimod for Moderately to Severely Active Crohn*s Disease - Open-Label Extension Study of Ozanimod in patients with Crohn*s Disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2020-03-05",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 12,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Celgene International II S\u00e0rl",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene International II S\u00e0rl",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "bowel disease",
+     "immune-mediated inflammatory disease of the gastrointestinal tract"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Subjects entering the study from RPC01-2201 will continue to receive ozanimod 0.92 mg/day (equivalent to ozanimod HCl 1 mg). Subjects entering the study from RPC01-3201, RPC01-3202, or RPC01-3203 will initiate ozanimod treatment in accordance with a 7-day dose escalation regimen starting with ozanimod 0.23 mg (equivalent to ozanimod HCl 0.25 mg) on Days 1 to 4, followed by ozanimod 0.46 mg (administered as two 0.23 mg capsules, equivalent to ozanimod HCl 0.5 mg) on Days 5 to 7, and reaching the final dose level, 0.92 mg, on Day 8. Subjects will then receive ozanimod at 0.92 mg/day for the duration of their participation in the study."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CTIS2024-511553-22-00",
+     "EUCTR2017-004295-55-NL",
+     "NL65022.028.18"
+    ],
+    "primaryOutcomeMeasures": [
+     "Key Efficacy Endpoints: \u2022 Proportion of subjects with a CDAI score of \u2022 Proportion of subjects with a simple endoscopy score (SES-CD) decrease from baseline of >= 50% \u2022 Proportion of subjects with average daily abdominal pain score point, and average daily stool frequency stool frequency no worse than baseline \u2022 Proportion of subjects with CDAI reduction from baseline of >= 100 points or CDAI score of \u2022 Proportion of subjects with absence of ulcers >= 0.5 cm with no segment with any ulcerated surface >= 10% \u2022 Proportion of subjects with CDAI reduction from baseline of >= 70 points \u2022 Change from baseline in CDAI \u2022 Proportion of subjects with CDAI reduction from baseline of >= 100 points or CDAI score of =50% \u2022 Proportion of subjects with CDAI score of SES CD decrease >= 2 points \u2022 Proportion of subjects with average daily abdominal pain score average daily stool frequency no worse than baseline and SES-CD =2 points \u2022 Proportion of subjects with SES-CD = 2 points \u2022 Proportion of subjects with a CDAI score \u2022 Proportion of subjects with a Crohn's Disease Endoscopic Index of Severity (CDEIS) decrease from baseline of >= 50%"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Exploratory Endpoints: * Proportion of subjects with average daily abdominal pain score average daily stool frequency frequency no worse than baseline, and SES-CD decrease from baseline >= 50% * Efficacy in subjects (clinical response, clinical remission, and endoscopic improvement) as a function of baseline and change from baseline in biomarkers (eg, C-reactive protein, fecal calprotectin, high-density lipoprotein, IgA, IL-7, collagen fragments) \u2022 To assess impact of SARS-CoV-2 serologic status on subjects receiving ozanimod and CD and to support health authority requests. - Exploratory measurements of SARS-CoV-2 serology (anti-SARS-CoV-2 total or IgG), from serum samples collected at W48 and annually thereafter."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_GpGDeQ4DBwRwNMSezL3TmbvVBLg",
+    "nctId": null,
+    "registryId": "EUCTR2017-004293-33-PT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2017-004293-33",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2017-004293-33",
+    "briefTitle": "Multicenter Study of Oral Ozanimod as Induction Therapy in patients with Moderately to Severely Active Crohn\u00bfs Disease",
+    "officialTitle": "Induction Study #2 - A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of Oral Ozanimod as Induction Therapy for Moderately to Severely Active Crohn\u00bfs Disease",
+    "briefSummary": "Main Objective: Demonstrate the efficacy of ozanimod compared to placebo on the induction of clinical remission\n\nSecondary Objective: - Demonstrate the efficacy of ozanimod compared to placebo on induction of clinical response, endoscopic response, endoscopic remission, and histologic improvement - Evaluate the efficacy of ozanimod compared to placebo, in subjects who had previously received biologic therapy (eg, anti-IL-12, anti-IL-23, anti-TNF, or anti-integrin therapy) - Demonstrate the efficacy of ozanimod compared to placebo on the induction of clinical remission and clinical response in adolescent subjects (aged 12 to 17 years, inclusive) - Characterize the population pharmacokinetics (PK) and PK/pharmacodynamics (PD) relationship of ozanimod - Demonstrate the safety and tolerability of ozanimod as induction therapy",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-08-06",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 600,
+    "enrollmentType": null,
+    "sponsorName": "Celgene International II S\u00e0rl",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Celgene International II S\u00e0rl",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Moderately to Severely Active Crohn\u00bfs Disease",
+     "Crohn's disease",
+     "Digestive System Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "ozanimod"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "RU",
+     "SG",
+     "HK",
+     "US",
+     "PT",
+     "GR",
+     "SA",
+     "AT",
+     "NL",
+     "SE",
+     "CN",
+     "KR",
+     "PL",
+     "SK",
+     "SI",
+     "BG",
+     "FR",
+     "LT",
+     "RS",
+     "HU",
+     "UA",
+     "ES",
+     "CA",
+     "TR",
+     "FI",
+     "MX",
+     "ZA",
+     "GE",
+     "IL",
+     "AU",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "RPC01-3202",
+     "2017-004293-33-HU"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Proportion of subjects with a CDAI score < 150 at Week 12",
+     "Timepoint(s) of evaluation of this end point: Subjects will be deemed a responder with respect to this endpoint if they meet the definition for CDAI Clinical Remission at Week 12."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): Major Secondary Endpoints: - Proportion of subjects with average daily abdominal pain score \u00bf 1 point, and average daily stool frequency score \u00bf 3 points with abdominal pain and stool frequency no worse than baseline at Week 12 - Proportion of subjects with a Simple Endoscopic Score for Crohn\u00bfs Disease (SES-CD) score decrease from baseline of \u00bf 50% at Week 12 - Proportion of subjects with CDAI reduction from baseline of \u00bf 100 points or CDAI score - Proportion of subjects with CDAI reduction from baseline of \u00bf 100 points or CDAI score < 150 and SES-CD decrease from baseline of \u00bf 50% at Week 12",
+     "Timepoint(s) of evaluation of this end point: at Week 12"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Qf8I8z7SFdfHTNMqliu72uhJd3g",
+    "nctId": "NCT05940558",
+    "registryId": "NCT05940558",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT05940558",
+    "url": "https://clinicaltrials.gov/study/NCT05940558",
+    "briefTitle": "Safety and Efficacy of MBF-118 in Patients with Crohn Disease",
+    "officialTitle": "A Phase IIa, Open Label, Single-centre Study to Assess the Initial Antifibrotic Efficacy, Safety, Tolerability, Pharmacokinetic and Pharmacodynamic Profile of MBF-118 in Crohn's Disease Patients with Stenosis",
+    "briefSummary": "This is a Phase IIa (proof of concept), single center clinical trial to evaluate the safety and efficacy of daily MBF-118 oral treatment during 28 days in Crohn's disease patients on top of standard of care.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-04-12",
+    "primaryCompletionDate": "2024-09-10",
+    "completionDate": "2024-09-10",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Medibiofarma S.L.",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Medibiofarma S.L.",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "MBF-118 oral capsules"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES"
+    ],
+    "keywords": [],
+    "orgStudyId": "MBF-118CT-02",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of Adverse events"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NON_RANDOMIZED",
+    "designInterventionModel": "SEQUENTIAL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MBF-118 100mg oral multiple dose",
+      "description": "Drug: MBF-118 100mg oral capsules. Single daily dose. One hard gelatin capsules during 28 days.\nSubjects who have previously completed 28 days treatment with 100 mg MBF-118 and did not show any serious adverse effects will have the option to participate to a 90-day treatment."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "MBF-118 200mg oral multiple dose",
+      "description": "Drug: MBF-118 100mg oral capsules. Single daily dose. Two hard gelatin capsules during 28 days"
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}

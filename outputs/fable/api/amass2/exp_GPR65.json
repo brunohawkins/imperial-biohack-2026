@@ -1,0 +1,264 @@
+{
+ "core": "biomedcore",
+ "query": "GPR65 knockout OR deficient mice colitis",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_H31fyYHOfOBg0DXsOethPFTWNuw",
+    "pmid": "34628032",
+    "pmcid": "PMC8629932",
+    "doi": "10.1016/j.bbadis.2021.166288",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34628032/",
+    "title": "GPR65 (TDAG8) inhibits intestinal inflammation and colitis-associated colorectal cancer development in experimental mouse models",
+    "abstract": "GPR65 (TDAG8) is a proton-sensing G protein-coupled receptor predominantly expressed in immune cells. Genome-wide association studies (GWAS) have identified GPR65 gene polymorphisms as an emerging risk factor for the development of inflammatory bowel disease (IBD). Patients with IBD have an elevated risk of developing colorectal cancer when compared to the general population. To study the role of GPR65 in intestinal inflammation and colitis-associated colorectal cancer (CAC), colitis and CAC were induced in GPR65 knockout (KO) and wild-type (WT) mice using dextran sulfate sodium (DSS) and azoxymethane (AOM)/DSS, respectively. Disease severity parameters such as fecal score, colon shortening, histopathology, and mesenteric lymph node enlargement were aggravated in GPR65 KO mice compared to WT mice treated with DSS. Elevated leukocyte infiltration and fibrosis were observed in the inflamed colon of GPR65 KO when compared to WT mice which may represent a cellular mechanism for the observed exacerbation of intestinal inflammation. In line with high expression of GPR65 in infiltrated leukocytes, GPR65 gene expression was increased in inflamed intestinal tissue samples of IBD patients compared to normal intestinal tissues. Moreover, colitis-associated colorectal cancer development was higher in GPR65 KO mice than WT mice when treated with AOM/DSS. Altogether, our data demonstrate that GPR65 suppresses intestinal inflammation and colitis-associated tumor development in murine colitis and CAC models, suggesting potentiation of GPR65 with agonists may have an anti-inflammatory therapeutic effect in IBD and reduce the risk of developing colitis-associated colorectal cancer.",
+    "authors": [
+     "Mona A. Marie",
+     "Edward J. Sanderlin",
+     "Swati Satturwar",
+     "Heng Hong",
+     "Kvin Lertpiriyapong",
+     "Deepak Donthi",
+     "Li V. Yang"
+    ],
+    "journal": "Biochimica et biophysica acta. Molecular basis of disease",
+    "issn": "0925-4439",
+    "volumeIssue": "1868(1)",
+    "language": "eng",
+    "publicationDate": "2021-10-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 36,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Azoxymethane",
+     "Colitis",
+     "Colitis-Associated Neoplasms",
+     "Colon",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Fibrosis",
+     "Gene Expression Regulation",
+     "Humans",
+     "Inflammation",
+     "Inflammatory Bowel Diseases",
+     "Leukocytes",
+     "Mice",
+     "Mice, Knockout",
+     "Receptors, G-Protein-Coupled",
+     "Severity of Illness Index"
+    ],
+    "keywords": [
+     "Colorectal cancer",
+     "GPR65 (TDAG8)",
+     "Inflammatory bowel disease (IBD)"
+    ],
+    "substances": [
+     "GPR65 protein, mouse",
+     "Receptors, G-Protein-Coupled",
+     "Dextran Sulfate",
+     "Azoxymethane"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_AYMNUWvQG20TR5KT9x0nO0trtR",
+    "pmid": "35343079",
+    "pmcid": "PMC8958354",
+    "doi": "10.1002/ctm2.771",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35343079/",
+    "title": "GPR65 promotes intestinal mucosal Th1 and Th17 cell differentiation and gut inflammation through downregulating NUAK2",
+    "abstract": "G protein-coupled receptor 65 (GPR65), a susceptibility gene for inflammatory bowel diseases (IBD), has been identified to promote Th17 cell pathogenicity and induce T cell apoptosis. However, the potential role of GPR65 in modulating CD4+ T cell immune responses in the pathogenesis of IBD stills not entirely understood. Here, we displayed that GPR65 expression was increased in inflamed intestinal mucosa of IBD patients and positively associated with disease activity. It was expressed in CD4+ T cells and robustly upregulated through the TNF-\u03b1-caspase 3/8 signalling pathway. Ectopic expression of GPR65 significantly promoted the differentiation of peripheral blood (PB) CD4+ T cells from IBD patients and HC to Th1 and Th17 cells in vitro. Importantly, conditional knockout of Gpr65 in CD4+ T cells ameliorated trinitrobenzene sulfonic acid (TNBS)-induced acute murine colitis and a chronic colitis in Rag1-/- mice reconstituted with CD45RBhigh CD4+ T cells in vivo, characterised by attenuated Th1 and Th17 cell immune response in colon mucosa and decreased infiltration of CD4+ T cells, neutrophils and macrophages. RNA-seq analysis of Gpr65\u0394CD4 and Gpr65flx/flx CD4+ T cells revealed that NUAK family kinase 2 (Nuak2) acts as a functional target of Gpr65 to restrict Th1 and Th17 cell immune response. Mechanistically, GPR65 deficiency promoted NUAK2 expression via the cAMP-PKA-C-Raf-ERK1/2-LKB1-mediated signalling pathway. Consistently, silencing of Nuak2 facilitated the differentiation of Gpr65\u0394CD4 and Gpr65flx/flx CD4+ T cells into Th1 and Th17 cells. Therefore, our data point out that GPR65 promotes Th1 and Th17 cell immune response and intestinal mucosal inflammation by suppressing NUAK2 expression, and that targeting GPR65 and NUAK2 in CD4+ T cells may represent a novel therapeutic approach for IBD.",
+    "authors": [
+     "Ritian Lin",
+     "Wei Wu",
+     "Huimin Chen",
+     "Han Gao",
+     "Xiaohan Wu",
+     "Gengfeng Li",
+     "Qiong He",
+     "Huiying Lu",
+     "Mingming Sun",
+     "Zhanju Liu"
+    ],
+    "journal": "Clinical and translational medicine",
+    "issn": "2001-1326",
+    "volumeIssue": "12(3)",
+    "language": "eng",
+    "publicationDate": "2022-03-01",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 58,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Cell Differentiation",
+     "Humans",
+     "Inflammation",
+     "Intestinal Mucosa",
+     "Mice",
+     "Protein Serine-Threonine Kinases",
+     "Receptors, G-Protein-Coupled",
+     "Th1 Cells",
+     "Th17 Cells"
+    ],
+    "keywords": [
+     "GPR65",
+     "Th1 cells",
+     "Th17 cells",
+     "inflammatory bowel diseases"
+    ],
+    "substances": [
+     "GPR65 protein, human",
+     "GPR65 protein, mouse",
+     "Receptors, G-Protein-Coupled",
+     "NUAK2 protein, human",
+     "Protein Serine-Threonine Kinases"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_3FYLagWd4Yma35OLCbWysTEB6sq",
+    "pmid": "37749885",
+    "pmcid": "PMC10524779",
+    "doi": "10.1080/19490976.2023.2257269",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37749885/",
+    "title": "Intestinal epithelial pH-sensing receptor GPR65 maintains mucosal homeostasis via regulating antimicrobial defense and restrains gut inflammation in inflammatory bowel disease",
+    "abstract": "Intestinal epithelial cell (IEC) regulation of barrier function and mucosal homeostasis enables the establishment of a harmonious gut microenvironment. However, host-derived regulatory networks that modulate intestinal antimicrobial defenses have not been fully defined. Herein we generated mice with IEC-specific deletion of Gpr65 (Gpr65\u0394IEC) and investigated the role of epithelial GPR65 using DSS- and C. rodentium-induced murine colitis models. RNA sequencing analysis was conducted on colonic IECs from Gpr65fl/fl and Gpr65\u0394IEC mice, and colonoids and colonic epithelial cell lines were used to evaluate the pH-sensing effect of GPR65. The expression of GPR65 was determined in IECs from patients with inflammatory bowel disease (IBD) and DSS colitis mice by qRT-PCR, Western blot, and immunohistochemistry, respectively. We observed that the absence of GPR65 in IECs abrogated homeostatic antimicrobial programs, including the production of antimicrobial peptides (AMPs) and defense response-associated proteins. Gpr65\u0394IEC mice displayed dysbiosis of the gut microbiota and were prone to DSS- and C. rodentium-induced colitis, as characterized by significantly disrupted epithelial antimicrobial responses, pathogen invasion, and increased inflammatory infiltrates in the inflamed colon. RNA sequencing analysis revealed that deletion of GPR65 in IECs provoked dramatic transcriptome changes with respect to the downregulation of immune and defense responses to bacteria. Forced AMP induction assays conducted in vivo or in ex vivo colonoids revealed that IEC-intrinsic GPR65 signaling drove antimicrobial defense. Mechanistically, GPR65 signaling promoted STAT3 phosphorylation to optimize mucosal defense responses. Epithelial cell line and colonoid assays further confirmed that epithelial GPR65 sensing pH synergized with IL-22 to facilitate antimicrobial responses. Finally, the expression of GPR65 was markedly decreased in the inflamed epithelia of IBD patients and DSS colitis mice. Our findings define an important role of epithelial GPR65 in regulating intestinal homeostasis and mucosal inflammation and point toward a potential therapeutic approach by targeting GPR65 in the treatment of IBD.",
+    "authors": [
+     "Gengfeng Li",
+     "Jian Lin",
+     "Xiang Gao",
+     "Huiling Su",
+     "Ritian Lin",
+     "Han Gao",
+     "Zhongsheng Feng",
+     "Huili Wu",
+     "Bai\u2013Sui Feng",
+     "Keqiang Zuo",
+     "Yingchuan Li",
+     "Wei Wu",
+     "Leilei Fang",
+     "Zhanju Liu"
+    ],
+    "journal": "Gut microbes",
+    "issn": "1949-0976",
+    "volumeIssue": "15(2)",
+    "language": "eng",
+    "publicationDate": "2023-09-25",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Humans",
+     "Mice",
+     "Colitis",
+     "Gastrointestinal Microbiome",
+     "Hydrogen-Ion Concentration",
+     "Inflammation",
+     "Inflammatory Bowel Diseases",
+     "Receptors, G-Protein-Coupled"
+    ],
+    "keywords": [
+     "GPR65",
+     "antimicrobial defense",
+     "antimicrobial peptide",
+     "inflammatory bowel disease",
+     "intestinal epithelial cell"
+    ],
+    "substances": [
+     "GPR65 protein, human",
+     "GPR65 protein, mouse",
+     "Receptors, G-Protein-Coupled"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_LPVScDjvXlguqUCc0vNdbT71H0O",
+    "pmid": "27287411",
+    "pmcid": "PMC4936415",
+    "doi": "10.1016/j.immuni.2016.05.007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27287411/",
+    "title": "Genetic Coding Variant in GPR65 Alters Lysosomal pH and Links Lysosomal Dysfunction with Colitis Risk",
+    "abstract": "Although numerous polymorphisms have been associated with inflammatory bowel disease (IBD), identifying the function of these genetic factors has proved challenging. Here we identified a role for nine genes in IBD susceptibility loci in antibacterial autophagy and characterized a role for one of these genes, GPR65, in maintaining lysosome function. Mice lacking Gpr65, a proton-sensing G protein-coupled receptor, showed increased susceptibly to bacteria-induced colitis. Epithelial cells and macrophages lacking GPR65 exhibited impaired clearance of intracellular bacteria and accumulation of aberrant lysosomes. Similarly, IBD patient cells and epithelial cells expressing an IBD-associated missense variant, GPR65 I231L, displayed aberrant lysosomal pH resulting in lysosomal dysfunction, impaired bacterial restriction, and altered lipid droplet formation. The GPR65 I231L polymorphism was sufficient to confer decreased GPR65 signaling. Collectively, these data establish a role for GPR65 in IBD susceptibility and identify lysosomal dysfunction as a potentially causative element in IBD pathogenesis with effects on cellular homeostasis and defense.",
+    "authors": [
+     "Kara G. Lassen",
+     "Craig I. McKenzie",
+     "Muriel Mari",
+     "Tatsuro Murano",
+     "Jakob Begun",
+     "Leigh A. Baxt",
+     "Gautam Goel",
+     "Eduardo J. Villablanca",
+     "Szu-Yu Kuo",
+     "Hailiang Huang",
+     "Laurence Macia",
+     "Atul K. Bhan",
+     "Marcel Batten",
+     "Mark J. Daly",
+     "Fulvio Reggiori",
+     "Charles R. Mackay",
+     "Ramnik J. Xavier"
+    ],
+    "journal": "Immunity",
+    "issn": "1074-7613",
+    "volumeIssue": "44(6)",
+    "language": "eng",
+    "publicationDate": "2016-06-07",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 140,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Epithelial Cells",
+     "Genetic Predisposition to Disease",
+     "HeLa Cells",
+     "Humans",
+     "Inflammatory Bowel Diseases",
+     "Lysosomes",
+     "Mice",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Phagosomes",
+     "Polymorphism, Genetic",
+     "Receptors, G-Protein-Coupled",
+     "Risk",
+     "Salmonella Infections",
+     "Salmonella enterica",
+     "Salmonella typhimurium"
+    ],
+    "keywords": [],
+    "substances": [
+     "GPR65 protein, human",
+     "Receptors, G-Protein-Coupled"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

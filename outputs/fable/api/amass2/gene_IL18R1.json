@@ -1,0 +1,371 @@
+{
+ "core": "genecore",
+ "query": "IL18R1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_XdKDXalP78mcNRzkJ8DhTsUlZg0",
+    "ensemblGeneId": "ENSG00000115604",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5988",
+    "symbol": "IL18R1",
+    "name": "interleukin 18 receptor 1",
+    "synonyms": [
+     "IL-18R",
+     "IL1RRP",
+     "IL-1Rrp",
+     "CD218a",
+     "IL-18R-1",
+     "IL-18R1",
+     "IL1R-rp",
+     "IL-18R-alpha",
+     "IL-18Ralpha",
+     "CDw218a",
+     "IL18RA",
+     "IL18Ralpha2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a cytokine receptor that belongs to the interleukin 1 receptor family. This receptor specifically binds interleukin 18 (IL18), and is essential for IL18 mediated signal transduction. IFN-alpha and IL12 are reported to induce the expression of this receptor in NK and T cells. This gene along with four other members of the interleukin 1 receptor family, including IL1R2, IL1R1, ILRL2 (IL-1Rrp2), and IL1RL1 (T1/ST2), form a gene cluster on chromosome 2q. Alternatively spliced transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Sep 2013]",
+    "location": "2q12.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "8809",
+    "hgncId": "HGNC:5988",
+    "uniprotIds": [
+     "Q13478"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "471",
+      "name": "CD molecules"
+     },
+     {
+      "id": "594",
+      "name": "Immunoglobulin like domain containing"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     },
+     {
+      "id": "1296",
+      "name": "TIR domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000233957.7",
+     "NM_003855.5"
+    ],
+    "omimId": [
+     "604494"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:5988",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Half-life Data"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [
+       "Advanced Clinical"
+      ],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 232,
+      "expected": 225.92,
+      "oe": 1.0269,
+      "oeLower": 0.9228,
+      "oeUpper": 1.1449,
+      "constraintZ": -0.2414
+     },
+     "missense": {
+      "observed": 596,
+      "expected": 633.68,
+      "oe": 0.9405,
+      "oeLower": 0.8796,
+      "oeUpper": 1.0064,
+      "constraintZ": 0.6383
+     },
+     "lossOfFunction": {
+      "observed": 40,
+      "expected": 48.512,
+      "oe": 0.8245,
+      "oeLower": 0.6404,
+      "oeUpper": 1.0733,
+      "loeuf": 1.0733,
+      "pli": 0,
+      "loeufDecile": 6,
+      "loeufRank": 11888
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1248,
+     "dependentCellLines": 2,
+     "meanGeneEffect": 0.0254,
+     "medianGeneEffect": 0.0258,
+     "minGeneEffect": -0.9285,
+     "topDependencies": [
+      {
+       "cellLineName": "HT-1197",
+       "depmapId": "ACH-000547",
+       "tissue": "renal system",
+       "disease": "Bladder Urothelial Carcinoma",
+       "geneEffect": -0.9285,
+       "expression": 0.2307
+      },
+      {
+       "cellLineName": "LPS510",
+       "depmapId": "ACH-001804",
+       "tissue": "external soft tissue zone",
+       "disease": "Liposarcoma",
+       "geneEffect": -0.6715,
+       "expression": 0.6109
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_PAK7IR8Yj0WxTCTNA8IwWQnPOzf",
+    "ensemblGeneId": "ENSG00000115598",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5999",
+    "symbol": "IL36R",
+    "name": "interleukin 36 receptor",
+    "synonyms": [
+     "IL1R-rp2",
+     "IL1RRP2",
+     "IL-36R",
+     "IL1RL2",
+     "IL-1Rrp2"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the interleukin 1 receptor family. An experiment with transient gene expression demonstrated that this receptor was incapable of binding to interleukin 1 alpha and interleukin 1 beta with high affinity. This gene and four other interleukin 1 receptor family genes, including interleukin 1 receptor, type I (IL1R1), interleukin 1 receptor, type II (IL1R2), interleukin 1 receptor-like 1 (IL1RL1), and interleukin 18 receptor 1 (IL18R1), form a cytokine receptor gene cluster in a region mapped to chromosome 2q12. [provided by RefSeq, Jul 2008]",
+    "location": "2q12.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "8808",
+    "hgncId": "HGNC:5999",
+    "uniprotIds": [
+     "Q9HB29"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "594",
+      "name": "Immunoglobulin like domain containing"
+     },
+     {
+      "id": "602",
+      "name": "Interleukin receptors"
+     },
+     {
+      "id": "1296",
+      "name": "TIR domain containing"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000264257.7",
+     "NM_003854.4"
+    ],
+    "omimId": [
+     "604512"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:5999",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Structure with Ligand"
+      ]
+     },
+     "antibody": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 305,
+      "expected": 264.58,
+      "oe": 1.1528,
+      "oeLower": 1.05,
+      "oeUpper": 1.2674,
+      "constraintZ": -1.4828
+     },
+     "missense": {
+      "observed": 729,
+      "expected": 709.26,
+      "oe": 1.0278,
+      "oeLower": 0.9674,
+      "oeUpper": 1.0927,
+      "constraintZ": -0.3161
+     },
+     "lossOfFunction": {
+      "observed": 68,
+      "expected": 66.756,
+      "oe": 1.0186,
+      "oeLower": 0.8378,
+      "oeUpper": 1.2464,
+      "loeuf": 1.2464,
+      "pli": 0,
+      "loeufDecile": 7,
+      "loeufRank": 14288
+     }
+    },
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_QuPmzDmb7Ts9LvQdAy6ZrCEvt2n",
+    "ensemblGeneId": "ENSG00000125571",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15563",
+    "symbol": "IL37",
+    "name": "interleukin 37",
+    "synonyms": [
+     "FIL1",
+     "FIL1Z",
+     "FIL1(ZETA)",
+     "IL-1H4",
+     "IL-1RP1",
+     "IL-1F7",
+     "IL1F7",
+     "IL-37",
+     "IL-1H",
+     "IL-1 zeta",
+     "IL1H4",
+     "IL1RP1",
+     "IL-23"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is a member of the interleukin 1 cytokine family. This cytokine can bind to, and may be a ligand for interleukin 18 receptor (IL18R1/IL-1Rrp). This cytokine also binds to interleukin 18 binding protein (IL18BP), an inhibitory binding protein of interleukin 18 (IL18), and subsequently forms a complex with IL18 receptor beta subunit, and through which it inhibits the activity of IL18. This gene along with eight other interleukin 1 family genes form a cytokine gene cluster on chromosome 2. Five alternatively spliced transcript variants encoding distinct isoforms have been reported. [provided by RefSeq, Jul 2008]",
+    "location": "2q14.1",
+    "chromosome": "2",
+    "strand": "+",
+    "entrezGeneId": "27178",
+    "hgncId": "HGNC:15563",
+    "uniprotIds": [
+     "Q9NZH6"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "601",
+      "name": "Interleukins"
+     },
+     {
+      "id": "3613",
+      "name": "Interleukin 1 family"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000263326.8",
+     "NM_014439.4"
+    ],
+    "omimId": [
+     "605510"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:15563",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": []
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": []
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 98,
+      "expected": 97.449,
+      "oe": 1.0057,
+      "oeLower": 0.854,
+      "oeUpper": 1.1895,
+      "constraintZ": -0.0333
+     },
+     "missense": {
+      "observed": 269,
+      "expected": 261.72,
+      "oe": 1.0278,
+      "oeLower": 0.9306,
+      "oeUpper": 1.137,
+      "constraintZ": -0.1918
+     },
+     "lossOfFunction": {
+      "observed": 15,
+      "expected": 15.373,
+      "oe": 0.9757,
+      "oeLower": 0.6528,
+      "oeUpper": 1.5024,
+      "loeuf": 1.5024,
+      "pli": 0,
+      "loeufDecile": 8,
+      "loeufRank": 16342
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1243,
+     "dependentCellLines": 0,
+     "meanGeneEffect": -0.0331,
+     "medianGeneEffect": -0.0327,
+     "minGeneEffect": -0.4765,
+     "topDependencies": []
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

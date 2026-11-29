@@ -1,0 +1,323 @@
+{
+ "core": "biomedcore",
+ "query": "IRGM colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_ACEnNlleP03ojhcahVMCrBEVOnW",
+    "pmid": "38788802",
+    "pmcid": null,
+    "doi": "10.1016/j.imlet.2024.106869",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38788802/",
+    "title": "N-ethyl-N-nitrosourea (ENU)-induced C-terminal truncation of Runx3 results in autoimmune colitis associated with Th17/Treg imbalance",
+    "abstract": "Inflammatory bowel disease (IBD) is a chronic and progressive inflammatory intestinal disease that affects people around the world. The primary cause of IBD is an imbalance in the host immune response to intestinal flora. Several human genes, including IL10, STAT3, IRGM, ATG16L1, NOD2 and RUNX3, are associated with inappropriate immune responses in IBD. It has been reported that homozygous Runx3-knockout (ko) mice spontaneously develop colitis. However, the high mortality rate in these mice within the first two weeks makes it challenging to study the role of Runx3 in colitis. To address this issue, a spontaneous colitis (SC) mouse model carrying a C-terminal truncated form of Runx3 with Tyr319stop point mutation has been generated. After weaning, SC mice developed spontaneous diarrhea and exhibited prominent enlargement of the colon, accompanied by severe inflammatory cell infiltration. Results of immunofluorescence staining showed massive CD4+ T cell infiltration in the inflammatory colon of SC mice. Colonic IL-17A mRNA expression and serum IL-17A level were increased in SC mice. CD4+ T cells from SC mice produced stronger IL-17A than those from wildtype mice in Th17-skewing conditions in vitro. In addition, the percentages of Foxp3+ Treg cells as well as the ROR\u03b3t+Foxp3+ Treg subset, known for its role in suppressing Th17 response in the gut, were notably lower in colon lamina propria of SC mice than those in WT mice. Furthermore, transfer of total CD4+ T cells from SC mice, but not from wildtype mice, into Rag1-ko host mice resulted in severe autoimmune colitis. In conclusion, the C-terminal truncated Runx3 caused autoimmune colitis associated with Th17/Treg imbalance. The SC mouse model is a feasible approach to investigate the effect of immune response on spontaneous colitis.",
+    "authors": [
+     "Yi\u2010Ting Chen",
+     "Yi-Mei Chang",
+     "Yuling Chen",
+     "Yu-Hsuan Su",
+     "Chia-Chi Liao",
+     "Tien-Huang Chiang",
+     "W. S. Chen",
+     "Yu\u2010Chia Su"
+    ],
+    "journal": "Immunology letters",
+    "issn": "0165-2478",
+    "volumeIssue": "268",
+    "language": "eng",
+    "publicationDate": "2024-05-22",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 2,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Th17 Cells",
+     "T-Lymphocytes, Regulatory",
+     "Mice",
+     "Colitis",
+     "Core Binding Factor Alpha 3 Subunit",
+     "Disease Models, Animal",
+     "Mice, Knockout",
+     "Humans",
+     "Autoimmune Diseases",
+     "Mice, Inbred C57BL",
+     "Interleukin-17",
+     "Colon"
+    ],
+    "keywords": [
+     "Autoimmune colitis",
+     "Runx3",
+     "Th17",
+     "Treg"
+    ],
+    "substances": [
+     "Core Binding Factor Alpha 3 Subunit",
+     "Runx3 protein, mouse",
+     "Interleukin-17"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_GDfq7TdbHYHogb6L34LB3Q7GNFn",
+    "pmid": "30831321",
+    "pmcid": "PMC6476813",
+    "doi": "10.1016/j.jcmgh.2019.01.009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30831321/",
+    "title": "Mouse Model of Mutated in Colorectal Cancer Gene Deletion Reveals Novel Pathways in Inflammation and Cancer",
+    "abstract": "BACKGROUND & AIMS: \nThe early events by which inflammation promotes cancer are still not fully defined. The MCC gene is silenced by promoter methylation in colitis-associated and sporadic colon tumors, but its functional significance in precancerous lesions or polyps is not known. Here, we aimed to determine the impact of Mcc deletion on the cellular pathways and carcinogenesis associated with inflammation in the mouse proximal colon.\nMETHODS: \nWe generated knockout mice with deletion of Mcc in the colonic/intestinal epithelial cells (Mcc\u0394IEC) or in the whole body (Mcc\u0394/\u0394). Drug-induced lesions were analyzed by transcriptome profiling (at 10 weeks) and histopathology (at 20 weeks). Cell-cycle phases and DNA damage proteins were analyzed by flow cytometry and Western blot of hydrogen peroxide-treated mouse embryo fibroblasts.\nRESULTS: \nTranscriptome profiling of the lesions showed a strong response to colon barrier destruction, such as up-regulation of key inflammation and cancer-associated genes as well as 28 interferon \u03b3-induced guanosine triphosphatase genes, including the homologs of Crohn's disease susceptibility gene IRGM. These features were shared by both Mcc-expressing and Mcc-deficient mice and many of the altered gene expression pathways were similar to the mesenchymal colorectal cancer subtype known as consensus molecular subtype 4 (CMS4). However, Mcc deletion was required for increased carcinogenesis in the lesions, with adenocarcinoma in 59% of Mcc\u0394IEC compared with 19% of Mcc-expressing mice (P = .002). This was not accompanied by hyperactivation of \u03b2-catenin, but Mcc deletion caused down-regulation of DNA repair genes and a disruption of DNA damage signaling.\nCONCLUSIONS: \nLoss of Mcc may promote cancer through a failure to repair inflammation-induced DNA damage. We provide a comprehensive transcriptome data set of early colorectal lesions and evidence for the in vivo significance of MCC silencing in colorectal cancer.",
+    "authors": [
+     "Nicola Currey",
+     "Zeenat Jahan",
+     "C. Elizabeth Caldon",
+     "Phuong Tran",
+     "Fahad Benthani",
+     "Penelope De Lacavalerie",
+     "Daniel Roden",
+     "Brian Gloss",
+     "Cl\u00e1udia Campos",
+     "Elaine Bean",
+     "Amanda Bullman",
+     "Saskia Reibe-Pal",
+     "Marcel E. Dinger",
+     "Mark A. Febbraio",
+     "Stephen Clarke",
+     "Jane E. Dahlstrom",
+     "Maija R.J. Kohonen\u2010Corish"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "7(4)",
+    "language": "eng",
+    "publicationDate": "2019-03-02",
+    "lastUpdateDate": "2026-08-18",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 14,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Cadherins",
+     "Colon",
+     "Colorectal Neoplasms",
+     "DNA Repair",
+     "Disease Models, Animal",
+     "Down-Regulation",
+     "Female",
+     "GTP Phosphohydrolases",
+     "Gene Deletion",
+     "Gene Expression Regulation, Neoplastic",
+     "Genes, MCC",
+     "Inflammation",
+     "Interferon-gamma",
+     "Male",
+     "Mice, Inbred C57BL",
+     "Mice, Knockout",
+     "Up-Regulation",
+     "beta Catenin"
+    ],
+    "keywords": [
+     "CMS4",
+     "DNA Repair",
+     "E2F Targets",
+     "IFN\u03b3-Induced GTPases"
+    ],
+    "substances": [
+     "Cadherins",
+     "beta Catenin",
+     "Interferon-gamma",
+     "GTP Phosphohydrolases"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_RozI0iFKTBMfXMKK12iAmIzumaX",
+    "pmid": "32453761",
+    "pmcid": "PMC7274479",
+    "doi": "10.1371/journal.ppat.1008553",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32453761/",
+    "title": "Irgm1-deficiency leads to myeloid dysfunction in colon lamina propria and susceptibility to the intestinal pathogen Citrobacter rodentium",
+    "abstract": "IRGM and its mouse orthologue Irgm1 are dynamin-like proteins that regulate vesicular remodeling, intracellular microbial killing, and pathogen immunity. IRGM dysfunction is linked to inflammatory bowel disease (IBD), and while it is thought that defective intracellular killing of microbes underscores IBD susceptibility, studies have yet to address how IRGM/Irgm1 regulates immunity to microbes relevant to intestinal inflammation. Here we find that loss of Irgm1 confers marked susceptibility to Citrobacter rodentium, a noninvasive intestinal pathogen that models inflammatory responses to intestinal bacteria. Irgm1-deficient mice fail to control C. rodentium outgrowth in the intestine, leading to systemic pathogen spread and host mortality. Surprisingly, susceptibility due to loss of Irgm1 function was not linked to defective intracellular killing of C. rodentium or exaggerated inflammation, but was instead linked to failure to remodel specific colon lamina propria (C-LP) myeloid cells that expand in response to C. rodentium infection and are essential for C. rodentium immunity. Defective immune remodeling was most striking in C-LP monocytes, which were successfully recruited to the infected C-LP, but subsequently underwent apoptosis. Apoptotic susceptibility was induced by C. rodentium infection and was specific to this setting of pathogen infection, and was not apparent in other settings of intestinal inflammation. These studies reveal a novel role for Irgm1 in host defense and suggest that deficiencies in survival and remodeling of C-LP myeloid cells that control inflammatory intestinal bacteria may underpin IBD pathogenesis linked to IRGM dysfunction.",
+    "authors": [
+     "Gregory A. Taylor",
+     "Hsin-I Huang",
+     "Brian E. Fee",
+     "Nourhan Youssef",
+     "Mark L. Jewell",
+     "Viviana Cantillana",
+     "Alexi A. Schoenborn",
+     "Allison R. Rogala",
+     "Anne F. Buckley",
+     "Carl G. Feng",
+     "Bruce A. Vallance",
+     "Ajay Gulati",
+     "Gianna Hammer"
+    ],
+    "journal": "PLoS pathogens",
+    "issn": "1553-7366",
+    "volumeIssue": "16(5)",
+    "language": "eng",
+    "publicationDate": "2020-05-26",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "isRetracted": false,
+    "citationCount": 20,
+    "journalQualityJufo": 3,
+    "meshTerms": [
+     "Animals",
+     "Citrobacter rodentium",
+     "Colon",
+     "Enterobacteriaceae Infections",
+     "GTP-Binding Proteins",
+     "Inflammatory Bowel Diseases",
+     "Mice",
+     "Mice, Knockout",
+     "Monocytes",
+     "Mucous Membrane"
+    ],
+    "keywords": [],
+    "substances": [
+     "Ifi1 protein, mouse",
+     "GTP-Binding Proteins"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EjGnBNEcSEMPck8cELaLrxO6pxd",
+    "pmid": "41906618",
+    "pmcid": "PMC13078172",
+    "doi": "10.1002/eji.70113",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41906618/",
+    "title": "Irgm1 Restrains CD8+ T Cell Cytokine Production and Apoptosis via Cell-Extrinsic Regulation of Type I Interferon Signaling",
+    "abstract": "Immunity-related GTPases (IRGs) are a family of proteins that maintain cellular homeostasis by promoting autophagy and mitophagy. Mutations in human IRGM and genetic deletion of mouse Irgm1 have been linked to increased severity of inflammatory bowel disease, cancer, sepsis, and various infections. While IRGM/Irgm1 are known cell-intrinsic regulators of inflammation, their roles in T cell function remain poorly understood. We previously demonstrated that Irgm1 deficiency leads to increased production of proinflammatory mediators, including Granzyme B and interferon-\u03b3, and increased apoptosis in CD8+ T cells. Here, we show that Irgm1 deficiency also alters Granzyme B production and impairs virus-specific CD8+ T cell responses during lymphocytic choriomeningitis virus (LCMV) infection. Using T cell-specific Irgm1 knockout mice and adoptive transfer experiments, we unexpectedly found that Irgm1 regulates CD8+ T cell responses through a cell-extrinsic mechanism. Transcriptomic and genetic analyses identified type I interferons (IFNs) as key mediators of this effect. These findings reveal a previously unrecognized, cell-extrinsic role for Irgm1 in regulating CD8+ T cell survival and function by modulating the inflammatory environment. Our results suggest that IRGM/Irgm1 acts as a critical immune rheostat, restraining pathological inflammation and modulating T cell responses in infection and autoimmunity.",
+    "authors": [
+     "Caitlyn T. Molloy",
+     "Yazan Alwarawrah",
+     "Jonathan A. Cohen",
+     "Brian E. Fee",
+     "Jason K. Whitmire",
+     "Gregory Alan Taylor",
+     "Nancie J. MacIver"
+    ],
+    "journal": "European journal of immunology",
+    "issn": "0014-2980",
+    "volumeIssue": "56(4)",
+    "language": "eng",
+    "publicationDate": "2026-04-01",
+    "lastUpdateDate": "2026-11-23",
+    "createDate": "2026-09-07",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 0,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "CD8-Positive T-Lymphocytes",
+     "Apoptosis",
+     "Mice",
+     "Mice, Knockout",
+     "Signal Transduction",
+     "GTP-Binding Proteins",
+     "Interferon Type I",
+     "Lymphocytic choriomeningitis virus",
+     "Lymphocytic Choriomeningitis",
+     "Mice, Inbred C57BL",
+     "Cytokines"
+    ],
+    "keywords": [
+     "CD8+ T cells",
+     "apoptosis",
+     "immunity\u2010related GTPase M1 (Irgm1)",
+     "inflammation",
+     "type I interferon"
+    ],
+    "substances": [
+     "GTP-Binding Proteins",
+     "Interferon Type I",
+     "Ifi1 protein, mouse",
+     "Cytokines"
+    ],
+    "hasFulltext": false
+   },
+   {
+    "amassId": "AMBC_7wE0kiWpzz84oSNzzVjkqmCtBY8",
+    "pmid": "31177914",
+    "pmcid": "PMC6693461",
+    "doi": "10.1080/15548627.2019.1628544",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31177914/",
+    "title": "IRGM restrains NLRP3 inflammasome activation by mediating its SQSTM1/p62-dependent selective autophagy",
+    "abstract": "IRGM is an established genetic risk factor for Crohn disease (CD) and several other inflammatory disorders. However, the mechanisms employed by IRGM to restrain the inflammation are not known. In our recent study, we showed that IRGM negatively regulates NLRP3 inflammasome activation. IRGM employs 2 parallel approaches to constrain inflammasome activation. First, IRGM directly interacts with NLRP3 and PYCARD/ASC, and mediates their SQSTM1/p62-dependent macroautophagic/autophagic degradation. Second, IRGM impedes inflammasome assembly by blocking the polymerization of NLRP3 and PYCARD. We also found that IRGM suppresses NLRP3-mediated exacerbated outcomes of dextran sodium sulfate (DSS)-induced colitis in a mouse model. Taken together, this study presents evidence that IRGM can directly regulate inflammation and protect from inflammatory diseases.",
+    "authors": [
+     "Subhash Mehto",
+     "Swati Chauhan",
+     "Kautilya Kumar Jena",
+     "Nishant Ranjan Chauhan",
+     "Parej Nath",
+     "Rinku Sahu",
+     "Kollori Dhar",
+     "Saroj Kumar Das",
+     "Santosh Chauhan"
+    ],
+    "journal": "Autophagy",
+    "issn": "1554-8627",
+    "volumeIssue": "15(9)",
+    "language": "eng",
+    "publicationDate": "2019-06-20",
+    "lastUpdateDate": "2026-08-04",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Comment"
+    ],
+    "isRetracted": false,
+    "citationCount": 48,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Animals",
+     "Autophagy",
+     "Dextran Sulfate",
+     "Inflammasomes",
+     "Mice",
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "Sequestosome-1 Protein"
+    ],
+    "keywords": [
+     "Autophagy",
+     "Crohn disease",
+     "IRGM",
+     "IRGM1",
+     "NLRP3 inflammasome",
+     "inflammatory bowel disease"
+    ],
+    "substances": [
+     "Inflammasomes",
+     "NLR Family, Pyrin Domain-Containing 3 Protein",
+     "Nlrp3 protein, mouse",
+     "Sequestosome-1 Protein",
+     "Sqstm1 protein, mouse",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+,value
+n_inflamed,48.0
+rho_signature_vs_inflmyeloid,0.696
+null_median_rho,0.018
+null_95pct_rho,0.269
+empirical_p,0.0
+rho_severity_vs_inflmyeloid,-0.115
+rho_severity_vs_signature,0.02
+partial_rho_given_severity,0.703
+partial_p,2.589887454262335e-08
+rho_epithelial_vs_inflmyeloid,-0.634
+rho_epithelial_vs_signature,-0.686
+partial_rho_given_epithelial,0.463
+partial_p_epithelial,0.0009086374878657634

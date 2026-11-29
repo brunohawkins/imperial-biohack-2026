@@ -1,0 +1,876 @@
+{
+ "core": "trialcore",
+ "query": "zosuquidar inflammatory bowel disease",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_Qb5Z2OKLm3TCkAiUbBSaIM7o6Nv",
+    "nctId": "NCT01171872",
+    "registryId": "NCT01171872",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01171872",
+    "url": "https://clinicaltrials.gov/study/NCT01171872",
+    "briefTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "officialTitle": "Gene Expression in Inflammatory Bowel Disease",
+    "briefSummary": "Inflammatory bowel disease (IBD), including Crohn's disease (CD) and ulcerative colitis (UC), is a idiopathic, chronic and frequently disabling inflammatory disorder of the intestines characterized by a dysregulated mucosal immune response that affect more than a million Americans. This protocol is aimed at obtaining tissue samples to test for expression of genes associated with IBD and to better understand the pathogenesis of IBD with the study of genetics, proteomics, physiologic processes and microbiomes (microbiology).",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "ENROLLING_BY_INVITATION",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "1999-11-30",
+    "primaryCompletionDate": "2032-12-31",
+    "completionDate": "2032-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1100,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "National Institute of Allergy and Infectious Diseases (NIAID)",
+     "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+     "National Institutes of Health (NIH)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "organization": {
+       "amassId": "AMOC_Bd65GLo210qSckPPaaKMCN8rZIZ",
+       "name": "National Institute of Allergy and Infectious Diseases",
+       "rorId": "043z4tv69",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "organization": {
+       "amassId": "AMOC_IsaJ6oGxqi5TX4aDFvFKckyNDPy",
+       "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+       "rorId": "00adh9b73",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Institutes of Health (NIH)",
+      "organization": {
+       "amassId": "AMOC_H49YNqLffSjViclQiWMR4Dr1bMb",
+       "name": "National Institutes of Health",
+       "rorId": "01cwqze88",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Colitis, Ulcerative",
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "CD",
+     "Crohn's Disease",
+     "IBD",
+     "IC",
+     "Indeterminate Colitis",
+     "Inflammatory Bowel Disease (IBD)",
+     "Inflammatory Bowel Disease",
+     "UC",
+     "Ulcerative Colitis"
+    ],
+    "orgStudyId": "NA_00038329",
+    "secondaryIds": [
+     "P01AI125181",
+     "R24DK099803",
+     "U01DK062431"
+    ],
+    "primaryOutcomeMeasures": [
+     "Gene Expression in IBD"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 7,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Unaffected",
+      "description": "Individuals who do not have IBD"
+     },
+     {
+      "type": null,
+      "title": "Affected",
+      "description": "Individuals who have IBD"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_HAXa52SnmxLJJHRVBfYkUM4GG2B",
+    "nctId": "NCT02139709",
+    "registryId": "NCT02139709",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02139709",
+    "url": "https://clinicaltrials.gov/study/NCT02139709",
+    "briefTitle": "Milk-derived Gangliosides for Inflammatory Bowel Disease",
+    "officialTitle": "Milk-derived Gangliosides as Novel Anti-inflammatory Therapy for Inflammatory Bowel Disease",
+    "briefSummary": "The overall objective of this study is to demonstrate how dietary ganglioside may protect the gut attenuate inflammatory signals in the intestinal mucosa.\nGangliosides are dietary fats found in milk and are important constituents of intestinal cells. Our previous studies have shown that inflamed intestinal mucosal cells have reduced ganglioside content compared to normal mucosal cells. Gangliosides are glycolipids found on the surface of the intestinal mucosa and in lipid rafts in enterocytes and lymphocytes. Gangliosides influence microbial attachment, cell division, differentiation, signaling and mucosal integrity. Preclinical studies show that provision of ganglioside in cell culture and in animal diets increase ganglioside content in mucosal cells and down regulates signals caused by pro-inflammatory stimuli. In subjects with active Crohn's disease, consumption of ganglioside remarkably improved the Crohn's Disease Activity Index. In healthy control subjects, dietary ganglioside improved intestinal permeability and decreased production of pro-inflammatory prostaglandin E2.\nIt is proposed that ganglioside degradation is elevated in the inflamed gut of IBD patients. Provision of ganglioside in the diet replaces ganglioside in the gut, consequently restoring proper structure and function to the diseased intestine and inducing disease remission. Insight into diet-based treatment would allow IBD patients to live healthy and happy lives. The main research objective is to characterize how ganglioside catabolism is associated with increased signaling from pro-inflammatory mediators and how reduction in ganglioside levels can be ameliorated by ganglioside supplementation during active inflammatory disease. This study will assess molecular mechanisms by which ganglioside alters gut permeability, inflammatory mediators and cell signaling.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2007-01-31",
+    "primaryCompletionDate": "2015-08-31",
+    "completionDate": "2015-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Alberta",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Alberta",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NnF131A8KhPjlWHJVRiwpWcWN1Z",
+      "name": "University of Alberta",
+      "rorId": "0160cpw27",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIETARY_SUPPLEMENT"
+    ],
+    "interventionNames": [
+     "Ganglioside",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "Gangliosides"
+    ],
+    "facilityCountries": [
+     "CA"
+    ],
+    "keywords": [],
+    "orgStudyId": "Pro00001371",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Percent change in intestinal permeability"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change in inflammatory markers"
+    ],
+    "minAgeYears": 17,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "REB Approval expired.",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Ganglioside",
+      "description": "1.0 gram ZETA dairy lipid powder (Fonterra NZ)"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "1.0 gram milk fat fraction void of ganglioside"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_Bq0yQZ7Dwc9UlKOV4HUTbasEutx",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000013889",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000016136",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000016136",
+    "briefTitle": "Fact-finding of sleep disorder in the inflammatory bowel disease patient",
+    "officialTitle": "Fact-finding of sleep disorder in the inflammatory bowel disease patient - Sleep disorder and inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2021-11-10",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 700,
+    "enrollmentType": null,
+    "sponsorName": "Molecular Gastroenterology and Hepatology, Kyoto Prefectural University of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Molecular Gastroenterology and Hepatology, Kyoto Prefectural University of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_XEitdKrcBXaBrfm88um2Z86rT90",
+      "name": "Kyoto Prefectural University of Medicine",
+      "rorId": "028vxwa22",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To perform the investigation in the question vote entry about having sleep disorder and shift working or not, and examine the relation to clinical course, and disease severity of IBD."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 20,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HPnClhWTMxrmBBkeuC29Y5cWKZ",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000028089",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000032158",
+    "briefTitle": "Prospective cohort study of medication for inflammatory bowel disease",
+    "officialTitle": "Prospective cohort study of medication for inflammatory bowel disease - Prospective cohort study of medication for inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 600,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The rate of clinical efficacy at 8 weeks after initiation of treatment"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 16,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_Dg7ZMl7Kg4ULCGz3nm5qE49zA8Q",
+    "nctId": "NCT01854242",
+    "registryId": "NCT01854242",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01854242",
+    "url": "https://clinicaltrials.gov/study/NCT01854242",
+    "briefTitle": "Study of the Relationship Between Glycogen Storage Disease Type Ia and Inflammatory Bowel Disease",
+    "officialTitle": "Glycogen Storage Disease Type Ia and Inflammatory Bowel Disease: A New Comorbidity or Secondary Consequence",
+    "briefSummary": "The purpose of this research study is to understand the relationship between inflammatory bowel disease (IBD) and Glycogen storage disease (GSD)type Ia. GSD type Ib has been established to have an association with IBD with clinical and histologic features that mirror those of Crohn disease. Development of the disease seems to be related to the defect of neutrophil function in individuals with GSD type Ib and subsequent colonic inflammation. In the last decade, it has become a standard for patients with GSD type Ib and gastrointestinal symptoms to be evaluated for IBD. Patients with GSD type Ia were not recognized to have similar gastrointestinal symptoms until recently. The prevalence of IBD is greater in patients with GSD type Ia versus the general population.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2013-11-30",
+    "primaryCompletionDate": "2014-10-31",
+    "completionDate": "2014-10-31",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 50,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Florida",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Prometheus Laboratories"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "University of Florida",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_EhlaNU6hcnlPOSbeEaQ9DfGLA2k",
+      "name": "University of Florida",
+      "rorId": "02y3ad647",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Prometheus Laboratories",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Glycogen Storage Disease Type Ia",
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Hepatorenal form of glycogen storage disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "OTHER"
+    ],
+    "interventionNames": [
+     "Glycogen Storage Disease type Ia patients"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": "IRB201300312",
+    "secondaryIds": [
+     "COL13IBD01"
+    ],
+    "primaryOutcomeMeasures": [
+     "Serologic, Genetic and Inflammatory Markers Consistent With Inflammatory Bowel Disease"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": "2014-12-18",
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Glycogen Storage Disease type Ia patients",
+      "description": "The participants will have one blood draw for this study. The test will be performed on the blood."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_7I8dxxbCgZJ7NRGnBSdFBdE8XSx",
+    "nctId": null,
+    "registryId": "ACTRN12613001292763",
+    "sourceRegistry": "anzctr",
+    "sourceUrl": "https://anzctr.org.au/ACTRN12613001292763.aspx",
+    "url": "https://anzctr.org.au/ACTRN12613001292763.aspx",
+    "briefTitle": "Predicting response to biologics in inflammatory bowel disease",
+    "officialTitle": "Predicting response to biologics in inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2013-10-01",
+    "primaryCompletionDate": null,
+    "completionDate": "2014-12-16",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 160,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Otago Christchurch",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Otago Christchurch",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Pk7yPhfbWB3u2BS5Jxj4SGt3O9L",
+      "name": "University of Otago",
+      "rorId": "01jmxt844",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease",
+     "Oral and Gastrointestinal - Inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "This is an observational study. Patients receiving biologic therapy for treatment of inflammatory bowel disease will be recruited. Disease activity will be recorded prior to therapy and during therapy. Blood samples will be collected just prior to a dose to measure concentrations of biologic drug and anti-drug antibodies, and both will be correlated with disease activity. This includes CDAI, HBI and SCCAI. Patients will be seen for blood samples and to record disease activity on between 1 or 3 occasions after starting therapy, after at least 12 weeks of therapy, when they are failing therapy and again if they change to a second biologic drug, after at least 12 weeks."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NZ"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "Nil"
+    ],
+    "primaryOutcomeMeasures": [
+     "Response to biologic as determined by disease activity index is correlated with biologic trough concentration.[ During treatment, at least 12 weeks after commencing treatment, compared to baseline.]"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Response to biologic as determined by disease activity index, correlated with anti-drug antibody concentration[ At least 12 weeks after commencing treatment, compared to baseline]"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_D3wKgRd0qzfbL1hju2dY2TKEDRF",
+    "nctId": "NCT03833310",
+    "registryId": "NCT03833310",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03833310",
+    "url": "https://clinicaltrials.gov/study/NCT03833310",
+    "briefTitle": "Novel Biomarkers in Inflammatory Bowel Disease",
+    "officialTitle": "Novel Biomarkers in Diagnosis of Inflammatory Bowel Disease",
+    "briefSummary": "The inflammatory bowel diseases represent a heterogeneous group of chronic , relapsing- inflammatory disorders of the gastrointestinal tract. Crohn's disease and ulcerative colitis are the two major clinical forms. Considerable effort has been devoted to the development of an accurate ,noninvasive biomarkers that have increased diagnostic sensitivity and specificity .\nOsteoprotegerin is a member of the Tumor Necrosis Factor Receptor superfamily of proteins. I is of particular importance in bone metabolism, inflammation , tumorigenesis, and other processes where cell differentiation, survival, and death are controlled.\nSoluble Receptor activator of nuclear factor kappa-\u0392 ligand is known as a type II membrane protein and as a member of tumor necrosis factor superfamily . Soluble Receptor activator of nuclear factor kappa-\u0392 ligand has been identified to affect the immune system and a binding partner of ( Osteoprotegerin ), and controls cell proliferation.\nNF-\u03baB is a transcription factor that activates inhibitor of kappa B kinase in the cytosol upon being stimulated by inflammatory stimuli with subsequent signaling pathways via canonical or non-canonical lead to migration of NF-\u03baB toward the nucleus and hence initiates the targeting gene such as pro-inflammatory cells.\nTFF3 is predominantly expressed in the goblet cells of the small intestine and colon . Trefoil factor 3 has a key role in mucosal defense and restitution in the gastrointestinal mucosa. It has an anti-apoptotic effect on intestinal epithelial cells. Moreover, it contributes to the stabilization and maintenance of the intestinal epithelial barrier function by simulating the recovery of tight junction proteins .",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-11-01",
+    "primaryCompletionDate": "2021-01-01",
+    "completionDate": "2021-04-15",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 70,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Assiut University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Assiut University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_WGLoP564xRmAVOZwdBZkTPbeakL",
+      "name": "Assiut University",
+      "rorId": "01jaj8n65",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DIAGNOSTIC_TEST"
+    ],
+    "interventionNames": [
+     "Osteoprotegerin, sRANKL, NfKB and TFF3 markers in serum in inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "EG"
+    ],
+    "keywords": [],
+    "orgStudyId": "vosrd",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "level of Osteoprotegerin, sRANKL, NF kappaB and TFF3 in newly diagnosed patients with inflammatory bowel disease"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_2fE8g9kDfTgVQXSmVKHh2xSkUyq",
+    "nctId": null,
+    "registryId": "ChiCTR2000040371",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=62790",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=62790",
+    "briefTitle": "Risk of heart diseases in Inflammatory bowel disease",
+    "officialTitle": "Risk of cardiovascular disease in patients with Inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2018-08-25",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 2000,
+    "enrollmentType": null,
+    "sponsorName": "Shanghai Tenth People's Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shanghai Tenth People's Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_IzMDGpFvGj3aVD2Dh54bBnNlZ7k",
+      "name": "Shanghai Tenth People's Hospital",
+      "rorId": "03vjkf643",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "cardiovascular events"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 72,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ChIvSOLhBnsVKoZPP5e3SfV9q71",
+    "nctId": "NCT00833170",
+    "registryId": "NCT00833170",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00833170",
+    "url": "https://clinicaltrials.gov/study/NCT00833170",
+    "briefTitle": "Pediatric Inflammatory Bowel Disease Collaborative Research Group Registry",
+    "officialTitle": "Pediatric Inflammatory Bowel Disease Collaborative Research Group Registry",
+    "briefSummary": "The purpose of the Pediatric Inflammatory Bowel Disease Collaborative Research Group Registry is to study the contemporary natural history of children \\<16 years of age newly diagnosed with inflammatory bowel disease. The project follows these children quarterly from diagnosis examining clinical, laboratory, and humanistic outcomes. Genetic and serologic monitoring is performed on the study population.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2002-01-28",
+    "primaryCompletionDate": "2014-06-01",
+    "completionDate": "2014-06-01",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1600,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Connecticut Children's Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Centocor, Inc."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Connecticut Children's Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_EnYEszLmIYNm3Cuk0hHl4fdhP2l",
+      "name": "Connecticut Children's Medical Center",
+      "rorId": "01a1jjn24",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Centocor, Inc.",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Inflammatory Bowel Disease"
+    ],
+    "conditionMeshTerms": [
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "US",
+     "CA"
+    ],
+    "keywords": [
+     "multiple site study",
+     "pediatric inflammatory bowel disease"
+    ],
+    "orgStudyId": "PIBDCRG1",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Clinical activity following biologic and immunomodulatory therapy"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 0,
+    "maxAgeYears": 16,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_E6wxKZ7YfeymR9HzOV4c2ZR5zqQ",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000006915",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000008170",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000008170",
+    "briefTitle": "Randomized controlled trial for the management of osteoporosis in inflammatory bowel disease",
+    "officialTitle": "Randomized controlled trial for the management of osteoporosis in inflammatory bowel disease - The management of osteoporosis in inflammatory bowel disease",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 24,
+    "enrollmentType": null,
+    "sponsorName": "Department of Gastroenterology, Osaka University Graduate School of Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Department of Gastroenterology, Osaka University Graduate School of Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Xieuo5noJdoAXKjanpiMdKv6fwJ",
+      "name": "The University of Osaka",
+      "rorId": "035t8zc32",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Bisphosphonate (risedoronate) Vitamin K (menatetrenone)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Bone mineral density 12 months after the treatment"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Bone mineral density 12 months after the treatment. Bone markers, disease activity, side effects."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

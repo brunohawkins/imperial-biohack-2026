@@ -1,0 +1,58 @@
+{
+ "core": "drugcore",
+ "query": "PLAU",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMDC_JgAGTzrnKQjqJrDnsOoll7KKRo0",
+    "chemblId": "CHEMBL1201420",
+    "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201420",
+    "name": "UROKINASE",
+    "description": "Enzyme drug with a maximum clinical stage of Approval (across all indications), with 5 approved and 6 investigational indications.",
+    "synonyms": [
+     "Kinase (enzyme-activating), uro-",
+     "Urinary plasminogen activator",
+     "Urokinase",
+     "Uroquinasa",
+     "uk"
+    ],
+    "tradeNames": [
+     "Abbokinase",
+     "Kinlytic",
+     "Ukidan"
+    ],
+    "drugType": "ENZYME",
+    "maxClinicalStage": "APPROVAL",
+    "inchiKey": null,
+    "canonicalSmiles": null,
+    "mechanismsOfAction": [
+     {
+      "actionType": "EXOGENOUS PROTEIN",
+      "mechanismOfAction": "Urokinase-type plasminogen activator exogenous protein",
+      "targetType": "single protein",
+      "targets": [
+       {
+        "ensemblId": "ENSG00000122861",
+        "symbol": "PLAU",
+        "name": "plasminogen activator, urokinase",
+        "synonyms": [
+         "URK",
+         "UPA",
+         "U-plasminogen activator",
+         "Urokinase",
+         "uPA",
+         "ATF",
+         "BDPLT5",
+         "QPD",
+         "u-PA"
+        ]
+       }
+      ]
+     }
+    ],
+    "lastUpdateDate": "2026-11-13",
+    "createDate": "2026-05-21"
+   }
+  ]
+ }
+}

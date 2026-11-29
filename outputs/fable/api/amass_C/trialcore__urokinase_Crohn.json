@@ -1,0 +1,894 @@
+{
+ "core": "trialcore",
+ "query": "urokinase Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_Z1xhgcajv7uqQfYsqSBWwwcbEmo",
+    "nctId": null,
+    "registryId": "JPRN-jRCTs031180292",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCTs031180292",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCTs031180292",
+    "briefTitle": "Fibrinolytic therapy with urokinase",
+    "officialTitle": "Intrapleural fibrinolytic therapy with urokinase",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-10-19",
+    "primaryCompletionDate": null,
+    "completionDate": "2020-12-04",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 30,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Yajima Toshiki",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Yajima Toshiki",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Refractory intrathoracic infection",
+     "Refractory intrathoracic infection, urokinase, fibrinolytic therapy"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Intrapleural injection of 60,000 to 120,000 units of urokinase per day. Injection 1 to 3 days"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "UMIN000031102"
+    ],
+    "primaryOutcomeMeasures": [
+     "Ratio of patients that were cured without surgical intervention during hospitalization"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Ratio of serious adverse events"
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_qR6GClE16lm3OdEEtHHrPXKr72",
+    "nctId": null,
+    "registryId": "EUCTR2015-002161-27-NL",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-002161-27",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2015-002161-27",
+    "briefTitle": "Study in which ultrasound in combination with 2 different doses of declotting medicine (Urokinase) in patients with acute obstructed arteries or bypasses in the legs will be compared.",
+    "officialTitle": "Dutch randomized trial comparing Ultrasound-accElerated Thrombolysis with standard dose Urokinase versus half dose Urokinase for thrombo-embolic infra-inguinal arterial disease (DUET II) - DUET II",
+    "briefSummary": "Secondary Objective: Effectiveness of lower dose Urokinase, also compared to duration of treatment and the total units of Urokinase needed to treat.\n\nMain Objective: To demonstrate that the use of US-accelerated catheter-directed thrombolysis (EKOS EndoWave\u2122) in patients with acute and sub-acute (less than 7 weeks) thrombosed infra-inguinal bypass grafts or native arteries with half the dose urokinase (50.000 I.U./h) will significantly reduce hemorrhagic complication rate compared with US-accelerated catheter-directed thrombolysis with the standard dose urokinase (100.000 I.U. /h) with comparable technical success rates.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-04-15",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": null,
+    "enrollmentType": null,
+    "sponsorName": "Sint Antonius Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Sint Antonius Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_LZ93X5TZSeTRaii0w0tSb10h01Z",
+      "name": "St. Antonius Ziekenhuis",
+      "rorId": "01jvpb595",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Acute thrombo-embolic occlusion of one of the infra-inguinal arteries",
+     "Cardiovascular Diseases"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Urokinase",
+     "Medacinase"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "DUETII01"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Thrombolysis induced hemorrhagic complications.",
+     "Timepoint(s) of evaluation of this end point: During treatment"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary end point(s): 1. Technical success defined as >95% lysis of thrombus within 48 hours 2. Duration of catheter-derived thrombolysis needed for uninterrupted flow in the thrombosed infra-inguinal bypass graft with outflow via at least one crural artery 3. Amount of Urokinase (in IU) needed for uninterrupted flow 4. 30-day mortality 5. 30-day patency of the target artery or bypass, as evidenced by Colour Flow Doppler Ultrasound (Duplex) 6. Conversion to open surgery 7. Distal thrombo-embolic complications",
+     "Timepoint(s) of evaluation of this end point: during the treatment and at follow-up visit 30 days after treatment."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_7OUJCwLjNSVJ66aRwzZsKrAK8gI",
+    "nctId": "NCT00823225",
+    "registryId": "NCT00823225",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00823225",
+    "url": "https://clinicaltrials.gov/study/NCT00823225",
+    "briefTitle": "Urokinase Therapy in Patients With Diabetic Foot Syndrome",
+    "officialTitle": "Low Dose Urokinase Therapy in Patients With Diabetic Foot Syndrome and Critical Limb Ischemia Versus Conventional Standard Therapy",
+    "briefSummary": "The purpose of this study is to determine whether the additional therapy with low dose urokinase is more effective than only a conventional standard therapy concerning ulcer-healing, rate of major amputation and survival.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-06-30",
+    "primaryCompletionDate": "2009-06-30",
+    "completionDate": "2009-06-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 5,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "medac GmbH",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "medac GmbH",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_M3vqKriQePcRpnSkegyvFNfYpfV",
+      "name": "Medac (Germany)",
+      "rorId": "05e0gzh77",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Arterial Occlusive Disease",
+     "Diabetic Foot",
+     "Ischemia"
+    ],
+    "conditionMeshTerms": [
+     "Arterial Occlusive Diseases",
+     "Diabetes Mellitus",
+     "Diabetic Foot",
+     "Ischemia"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "Urokinase",
+     "standard therapy"
+    ],
+    "interventionMeshTerms": [
+     "Standard of Care",
+     "Urokinase-Type Plasminogen Activator"
+    ],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [
+     "Diabetes",
+     "major amputation",
+     "survival",
+     "ulcer healing",
+     "urokinase"
+    ],
+    "orgStudyId": "MC-UK.3/AVK",
+    "secondaryIds": [
+     "EudraCT number 2007-005916-15"
+    ],
+    "primaryOutcomeMeasures": [
+     "Major amputation free survival"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Total survival, major amputation rate, rate of complete ulcer healing, rate of adverse events"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Insufficient recruitment of study patients",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "B: Urokinase",
+      "description": null
+     },
+     {
+      "type": "OTHER",
+      "title": "A: Standard therapy",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_DD4jDvqVvd0aXRgWw9YuO0Uck0l",
+    "nctId": null,
+    "registryId": "NL-OMON26468",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/26468",
+    "url": "https://onderzoekmetmensen.nl/en/trial/26468",
+    "briefTitle": "Prevention of coagulase-negative staphylococcal central venous catheter-related infection using urokinase rinses. A randomised double-blind controlled trial in patients with haematological malignancies.",
+    "officialTitle": "Prevention of coagulase-negative staphylococcal central venous catheter-related infection using urokinase rinses. A randomised double-blind controlled trial in patients with haematological malignancies.",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "1996-01-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 161,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Dept of Hematology LUMC",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Dept of Hematology LUMC",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "1. Central vein catheter",
+     "2. hematological malignancy",
+     "3. urokinase"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Urokinase rinses of central vein catheter three times weekly (25,000 IU, 5 ml of 5,000 IU/ml)"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "NL660",
+     "NTR911",
+     ": N/A",
+     "ISRCTN72245261"
+    ],
+    "primaryOutcomeMeasures": [
+     "The main endpoints of the study were the occurrence of any CVC-related infection by CoNS. According to previously described criteria these infections were classified as local CVC related infection (insertion site infection or significant CVC colonization) and systemic CVC \u00adrelated infections."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Secondary endpoints in this study were CVC-related infections caused by other microbial pathogens, premature CVC removal, secondary CVC-related complications (metastatic infection, CVC-related thrombosis), non-CVC related septicaemia bleeding and death."
+    ],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_5LayZL7awfylPneJq0lWDyN05Sx",
+    "nctId": "NCT00537498",
+    "registryId": "NCT00537498",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00537498",
+    "url": "https://clinicaltrials.gov/study/NCT00537498",
+    "briefTitle": "Urokinase Therapy in Diabetic Foot Syndrome",
+    "officialTitle": "Phase II Study of Urokinase Therapy for Treatment of Angiopathic or Angioneuropathic Diabetic Foot Syndrome",
+    "briefSummary": "The purpose of this study is to evaluate whether a treatment with urokinase (500 000 or 1 000 000 IU) can lead to ulcer-healing, lower rate of major amputation, and prolonged survival in patients with diabetic foot syndrome.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2002-02-28",
+    "primaryCompletionDate": null,
+    "completionDate": "2006-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 77,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "medac GmbH",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "medac GmbH",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_M3vqKriQePcRpnSkegyvFNfYpfV",
+      "name": "Medac (Germany)",
+      "rorId": "05e0gzh77",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Arterial Occlusive Disease",
+     "Diabetic Foot",
+     "Ischemia"
+    ],
+    "conditionMeshTerms": [
+     "Arterial Occlusive Diseases",
+     "Diabetes Mellitus",
+     "Diabetic Foot",
+     "Ischemia"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Urokinase"
+    ],
+    "interventionMeshTerms": [
+     "Urokinase-Type Plasminogen Activator"
+    ],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [
+     "urokinase, diabetes, wound healing, major amputation"
+    ],
+    "orgStudyId": "MC-UK.2/AVK",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of patients being alive, having no major amputation and healed ulceration"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Each of overall survival, major amputation rate, survival free of major amputation rate, rate of ulcer healing, and safety"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "1",
+      "description": "Interventional group"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_21BZ4OEEUJl848c1CYuQ6vXZ8ZF",
+    "nctId": "NCT01638585",
+    "registryId": "NCT01638585",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01638585",
+    "url": "https://clinicaltrials.gov/study/NCT01638585",
+    "briefTitle": "Safety and Efficacy Study of Urokinase for the Treatment of Diabetic Foot Syndrome and Critical Limb Ischemia",
+    "officialTitle": "Patients With Diabetic Foot Syndrome and Critical Limb Ischemia - a Randomized Clinical Trial With Urokinase",
+    "briefSummary": "In this randomized clinical trial (RCT) the investigators are trying to find out whether a low-dose therapy with daily short infusions of urokinase using 10 to 21 doses over a maximum of 30 days is capable of prolonging the survival time without major amputation.",
+    "acronym": "August2",
+    "phase": "PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-06-30",
+    "primaryCompletionDate": "2012-11-30",
+    "completionDate": "2012-11-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 34,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GWT-TUD GmbH",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GWT-TUD GmbH",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Vp47pFKBsmlMoxLbLic7JZEyEoz",
+      "name": "GWT-TUD GmbH (Germany)",
+      "rorId": "049ag6g97",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Critical Limb Ischemia",
+     "Diabetic Foot"
+    ],
+    "conditionMeshTerms": [
+     "Chronic Limb-Threatening Ischemia",
+     "Diabetic Foot"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "urokinase"
+    ],
+    "interventionMeshTerms": [
+     "Urokinase-Type Plasminogen Activator"
+    ],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "August 2",
+    "secondaryIds": [
+     "2010-023426-20"
+    ],
+    "primaryOutcomeMeasures": [
+     "Duration of survival without major amputation in urokinase group compared to group with standard therapy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Necessity for parenteral therapy with vasoactive substances",
+     "Number of necessary revisions in case of minor amputation",
+     "cardiovascular events",
+     "complete healing of targeted lesion",
+     "duration of hospital stay",
+     "efficacy in dialysis patients",
+     "incidence and type of bleeding events",
+     "incidence and type of other adverse events",
+     "minor amputation",
+     "new lesions on previously affected leg",
+     "new lesions on the contralateral leg",
+     "re-hospitalization after dismissal following end of therapy with urokinase",
+     "total mortality"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "recruition number was not reached",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "NO_INTERVENTION",
+      "title": "standard therapy",
+      "description": "patients receiving standard therapy for diabetic foot syndrome with critical limb ischemia, i. e. structured therapy of lesions with antibiosis, pressure relief and therapy of risk factors according to the relevant guidelines."
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "urokinase",
+      "description": "patients receiving urokinase short infusions in addition to standard therapy"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_7ysvIP1Zp69e2OdtsST8CErZnsL",
+    "nctId": "NCT06194968",
+    "registryId": "NCT06194968",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT06194968",
+    "url": "https://clinicaltrials.gov/study/NCT06194968",
+    "briefTitle": "Treatment of Acute Ischemic StroKe With Intravenous UroKinase Real-world Research: a Multicenter, Prospective Study",
+    "officialTitle": "Treatment of Acute Ischemic StroKe With Intravenous UroKinase Real-world Research: a Multicenter, Prospective Study (TASK-UK)",
+    "briefSummary": "The purpose of this study is to to compare the safety and effectiveness of IV urokinase with IV alteplase in the treatment of AIS in patients up to 6 hours from symptom onset.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2023-12-30",
+    "primaryCompletionDate": "2025-11-01",
+    "completionDate": "2026-12-01",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 1800,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "The First Affiliated Hospital of Zhengzhou University",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Techpool Bio-Pharma Co., Ltd."
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "The First Affiliated Hospital of Zhengzhou University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_XRwH3fxdfs4XdSCNewQXuwr86Ze",
+      "name": "First Affiliated Hospital of Zhengzhou University",
+      "rorId": "056swr059",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Techpool Bio-Pharma Co., Ltd.",
+      "organization": {
+       "amassId": "AMOC_XzhW2xcP9Li1nhbB5GK17WDaqis",
+       "name": "Guangdong Techpool Bio-Pharma Co., Ltd. (China)",
+       "rorId": "03j0jgk36",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Acute Ischemic Stroke"
+    ],
+    "conditionMeshTerms": [
+     "Ischemic Stroke"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Alteplase",
+     "Urokinase"
+    ],
+    "interventionMeshTerms": [
+     "Tissue Plasminogen Activator",
+     "Urokinase-Type Plasminogen Activator"
+    ],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": "UK-S001",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "modified Rankin scale (mRS) 0-2 (good functional outcome) at day 90"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": null,
+      "title": "Active Comparator: Alteplase",
+      "description": null
+     },
+     {
+      "type": null,
+      "title": "Experimental: Urokinase",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_5P9CDQSe4C35kmifLAel046ABmQ",
+    "nctId": "NCT07047326",
+    "registryId": "NCT07047326",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT07047326",
+    "url": "https://clinicaltrials.gov/study/NCT07047326",
+    "briefTitle": "Urokinase for Thrombolysis in Acute Ischemic Stroke",
+    "officialTitle": "A Dose-Escalation Safety Study of Urokinase for Thrombolysis in Patients With Acute Ischemic Stroke",
+    "briefSummary": "According to the Chinese Guidelines for the Diagnosis and Treatment of Ischemic Stroke, intravenous thrombolysis with urokinase, administered at doses of 1-1.5 million IU within 6 hours of symptom onset, has been shown to be both safe and effective for patients with acute ischemic stroke. Compared to alteplase, urokinase offers considerable cost advantages while maintaining comparable therapeutic efficacy. However, current dosing protocols in clinical practice largely rely on the empirical judgment of physicians rather than evidence-based standardization. Therefore, the development of a weight-adjusted dosing regimen for urokinase is of significant clinical importance in optimizing treatment outcomes and ensuring patient safety. The purpose of this study is to determine the maximum tolerated dose of urokinase thrombolytic treatment in patients with acute ischemic stroke and to develop an optimal weight-adjusted dosing regimen.",
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-10-01",
+    "primaryCompletionDate": "2026-10-02",
+    "completionDate": "2027-01-02",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 24,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Capital Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Capital Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_9uKWvNyWXFwt4f9D6bMErtwqdet",
+      "name": "Capital Medical University",
+      "rorId": "013xs5b60",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Acute Ischemic Stroke"
+    ],
+    "conditionMeshTerms": [
+     "Ischemic Stroke"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Urokinase thrombolysis"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [
+     "Acute ischemic stroke",
+     "Intravenous thrombolysis",
+     "Urokinase"
+    ],
+    "orgStudyId": "OUTSET",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of participants with major response"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Intravenous urokinase group",
+      "description": "The safety and tolerability of urokinase will be investigated using a rolling six-dose escalation trial design."
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_8IsotjKlOfqg96dXVTqP12r87o",
+    "nctId": null,
+    "registryId": "ChiCTR-TRC-13004389",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=5181",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=5181",
+    "briefTitle": "Clinical study of the effect of Urokinase and heparin sodium used alternately to seal tube alternately on hemodialysis patients with a permanent catheter",
+    "officialTitle": "Clinical study of the effect of Urokinase and heparin sodium used alternately to seal tube alternately on hemodialysis patients with a permanent catheter",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-08-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 50,
+    "enrollmentType": null,
+    "sponsorName": "Department of Nephrology, Zhongda Hospital Affiliated to Southeast University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Department of Nephrology, Zhongda Hospital Affiliated to Southeast University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_Ls6k0IEkXCOv1TjG9GMTyTel0dC",
+      "name": "Zhongda Hospital Southeast University",
+      "rorId": "01k3hq685",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Hemodialysis patient with a permanent catheter"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Urokinase heparin alternating sealed tube",
+     "Heparin sealed tube"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "PT",
+     "APTT",
+     "PLT",
+     "Catheter dysfunction occurrence"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 30,
+    "maxAgeYears": 90,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_U8uoWJ8YklKNCjSvTZbZrs4fj2r",
+    "nctId": null,
+    "registryId": "ChiCTR1900024108",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "http://www.chictr.org.cn/showproj.aspx?proj=40437",
+    "url": "http://www.chictr.org.cn/showproj.aspx?proj=40437",
+    "briefTitle": "The Clinical Observations and Possible Mechanisms of Broadened Therapeutic Window for Acute Cerebral Ischemia with Urokinase Injection",
+    "officialTitle": "The Clinical Observations and Possible Mechanisms of Broadened Therapeutic Window for Acute Cerebral Ischemia with Urokinase Injection",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2019-06-24",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 120,
+    "enrollmentType": null,
+    "sponsorName": "Shandong University Qianfoshan Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Shandong University Qianfoshan Hospital",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "cerebral ischemia stroke"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Basic treatment + Urokinase",
+     "Basic treatment"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "NIHSS",
+     "mRS",
+     "Barthel"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

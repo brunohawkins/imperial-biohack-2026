@@ -1,0 +1,910 @@
+{
+ "core": "trialcore",
+ "query": "pemetrexed Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_S0pX1wJQnkepsUEgFIn2Gn2TwhT",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000012635",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014778",
+    "briefTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease.",
+    "officialTitle": "Exploratory study evaluating efficacy, safety and mechanism of Daikenchuto on abdominal pain or bloating accompanied by Crohn disease. - CD DKT trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 30,
+    "enrollmentType": null,
+    "sponsorName": "Kurume university",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kurume university",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_I1w177qyYzHBNP6YgOEdeiBko20",
+      "name": "Kurume University",
+      "rorId": "057xtrt18",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Subjects with quiescent Crohn disease having abdominal pain or bloating"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Administered group: Oral administration of Daikenchuto 15g/day for 24 weeks in addition to ordinary treatment for Crohn disease Non-administered group: Ordinary treatment for Crohn disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "1 Abdominal pain (The questionnaire item in CDAI: Abdominal pain in the past week) 2 Abdominal bloating (Question 17 and 20 in Japanese version of IBDQ)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 CDAI 2 Japanese version of IBDQ 3 Serum concentrations and blood mRNA levels of following substances Adrenomedullin, CGRP, Receptors for adrenomedullin or CGRP and Cytokines 4 Protein and mRNA levels of following substances in peripheral mononuclear cells Adrenomedullin, CGRP, Cytokines and their receptors 5 Discontinuance rate of study"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_ToSu77nehsGEBa42JNrChVd4VPX",
+    "nctId": null,
+    "registryId": "NL-OMON47567",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "url": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "briefTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144",
+    "officialTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144 - ETRO-GA29145",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-07-08",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 23,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease",
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Every 4 weeks an SC-injections with etrolizumab",
+     "Crohn\u007fs disease",
+     "Etrolizumab",
+     "inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "AU",
+     "AT",
+     "BE",
+     "BR",
+     "BG",
+     "CA",
+     "HR",
+     "CZ",
+     "EE",
+     "FR",
+     "DE",
+     "HU",
+     "IL",
+     "IT",
+     "KR",
+     "LV",
+     "LT",
+     "MX",
+     "NL",
+     "NZ",
+     "PL",
+     "RO",
+     "RU",
+     "RS",
+     "SK",
+     "ZA",
+     "ES",
+     "SE",
+     "CH",
+     "TR",
+     "UA",
+     "GB",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2014-003855-76",
+     "NL52292.018.15"
+    ],
+    "primaryOutcomeMeasures": [
+     "The efficacy outcome measures for this study are as follows: \u2022 CDAI remission assessed at 12-week intervals during Part 1 (OLE) \u2022 PRO2 remission assessed at 12-week intervals during Part 1 (OLE) The safety outcome measures for Part 1 of this study are as follows: \u2022 Incidence and severity of adverse events \u2022 Incidence of serious adverse events \u2022 Incidence, rate per subject-year, and severity of infection-related adverse events \u2022 Incidence of serious infection-related adverse events \u2022 Incidence and severity of injection-site reactions \u2022 Incidence of adverse events leading to etrolizumab discontinuation \u2022 Incidence of laboratory abnormalities \u2022 Incidence and rate per subject-year of malignancies \u2022 Incidence of ATAs to etrolizumab \u2022 Incidence and severity of hypersensitivity reactions The safety outcome measure for Part 2 of this study is as follows: \u2022 Incidence of suspected or confirmed PML events"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_HBRmWj7men8Dlz3unbAkois9sM5",
+    "nctId": "NCT01102855",
+    "registryId": "NCT01102855",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01102855",
+    "url": "https://clinicaltrials.gov/study/NCT01102855",
+    "briefTitle": "Endomicroscopy and Crohn\u00b4s Disease",
+    "officialTitle": "Confocal Laser Endomicroscopy in Patients With Crohn\u00b4s Disease",
+    "briefSummary": "Purpose:\nThe main objective of this study is to determine endomicroscopic features of Crohn\u00b4s disease.\nBackground:\nCrohn\u00b4s disease is an inflammatory disease of the intestines that may affect any part of the gastrointestinal tract from anus to mouth, causing a wide variety of symptoms. Diagnosis is based on several histologic features including transmural pattern of inflammation, crypt abscesses and granulomas. Confocal laser endomicroscopy (CLE) is rapidly emerging as a valuable tool for gastrointestinal endoscopic imaging, enabling the endoscopist to obtain an optical biopsy of the gastrointestinal mucosa during the endoscopic procedure.\nScope:\nIn patients with Crohn\u00b4s disease.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2009-10-31",
+    "primaryCompletionDate": "2011-08-31",
+    "completionDate": "2011-08-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 40,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "University of Erlangen-N\u00fcrnberg Medical School",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Erlangen-N\u00fcrnberg Medical School",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_7VDouupGiB2rCEPhElbarNsn6xQ",
+      "name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "rorId": "00f7hpc57",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn\u00b4s Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [],
+    "interventionNames": [],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": "HN-0002",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "To determine endomicroscopic features of Crohn\u00b4s disease."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Comparison of CLE findings with conventional histology."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 85,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_WAXgBpZcMBgGRxbnvCUHtpide9f",
+    "nctId": null,
+    "registryId": "EUCTR2007-004950-10-ES",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-004950-10",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2007-004950-10",
+    "briefTitle": "Pemetrexed con suplemento simplificado de folato y dexametasona frente a pemetrexed con suplemento est\u00e1ndar como segunda l\u00ednea de quimioterapia en pacientes con c\u00e1ncer de pulm\u00f3n no microc\u00edtico Pemetrexed with simplified folate and dexamethasone supplementation versus pemetrexed with standard supplementation as second-line chemotherapy for patients with non-small cell lung cancer",
+    "officialTitle": "Pemetrexed con suplemento simplificado de folato y dexametasona frente a pemetrexed con suplemento est\u00e1ndar como segunda l\u00ednea de quimioterapia en pacientes con c\u00e1ncer de pulm\u00f3n no microc\u00edtico Pemetrexed with simplified folate and dexamethasone supplementation versus pemetrexed with standard supplementation as second-line chemotherapy for patients with non-small cell lung cancer",
+    "briefSummary": "Main Objective: El objetivo principal de este estudio es comparar la proporci\u00f3n de pacientes que experimentan toxicidad relacionada con el f\u00e1rmaco de grado 3 \u00f3 4 cuando se les trata con pemetrexed y un esquema simplificado de administraci\u00f3n de vitaminas y esteroides versus pemetrexed junto con el esquema est\u00e1ndar de administraci\u00f3n de vitaminas y esteroides, en pacientes con CPNM avanzado que han sido tratados previamente con quimioterapia.\n\nSecondary Objective: \u2022 Comparar tasa de respuesta tumoral entre pacientes que reciben pemetrexed con esquema simplificado de admin de vitaminas y esteroides, y aquellos que reciben pemetrexed con esquema est\u00e1ndar de admin de vitaminas/esteroides. \u2022 Comparar supervivencia global y supervivencia libre de progresi\u00f3n \u2022 Comparar variables de tiempo hasta los diferentes acontecimientos: - tiempo hasta 1\u00ba Acontecimientos Adversos (AA) de gravedad 3/4 relacionado con el f\u00e1rmaco. - tiempo hasta 1\u00ba AA de gravedad 3/4 una vez recibido el tratamiento. - tiempo hasta 1\u00ba AA hematol\u00f3gico de gravedad 3/4 relacionado con el f\u00e1rmaco. - tiempo hasta 1\u00ba AA hematol\u00f3gico de gravedad 3/4 una vez recibido el tratamiento. - tiempo hasta 1\u00ba AA no hematol\u00f3gico de gravedad 3/4 relacionado con f\u00e1rmaco. - tiempo hasta 1\u00ba AA no hematol\u00f3gico de gravedad 3/4 una vez recibido el tratamiento.- tiempo hasta 1\u00ba aparici\u00f3n de rush grado 3/4 tras recibir tratamiento \u2022Evaluar relaci\u00f3n entre toxicidad y posibles factores pron\u00f3sticos.",
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-01-28",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 110,
+    "enrollmentType": null,
+    "sponsorName": "Lilly S.A.",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Lilly S.A.",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_9WtZ029inO6XWCER0zbsFisjhvn",
+      "name": "Eli Lilly (Spain)",
+      "rorId": "033911096",
+      "root": {
+       "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+       "name": "Eli Lilly (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Pacientes con cancer de pulmon no microcitico con enfermedad localmente avanzada o metast\u00e1sica (estadios IIIA, IIIB o IV)",
+     "Non-small cell lung cancer stage IIIA",
+     "Non-small cell lung cancer stage IIIB",
+     "Non-small cell lung cancer stage IV"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Alimta",
+     "pemetrexed"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES",
+     "IT"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "H3E-CR-S111"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): El objetivo principal del estudio es comparar la proporci\u00f3n de pacientes que experimenta una toxicidad de grado 3 \u00f3 4, surgida durante el tratamiento, en el esquema simplificado de administraci\u00f3n de vitaminas y esteroides, frente al esquema est\u00e1ndar de administraci\u00f3n. En un estudio previo en el que no se proporcionaba ning\u00fan tipo de suplemento a los pacientes, se observ\u00f3 una reducci\u00f3n significativa en la proporci\u00f3n de pacientes que experimentaba toxicidad hematol\u00f3gica de grado 4 y toxicidad no hematol\u00f3gica de grado 3/4, en el grupo de pacientes que recib\u00edan un suplemento (12%), en comparaci\u00f3n con el grupo de pacientes al que no se le administraba dicho suplemento (33%) (V\u00e9ase la tabla S111.1), resultando en una diferencia del 21% (con un intervalo de confianza al 95% de 14-27%)."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_8TD31m8RPCly0PZAWshiToPTIh4",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000015226",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000017699",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000017699",
+    "briefTitle": "A phase 2 study of cisplatin plus pemetrexed followed by maintenance pemetrexed in unresectable malignant pleural mesothelioma",
+    "officialTitle": "A phase 2 study of cisplatin plus pemetrexed followed by maintenance pemetrexed in unresectable malignant pleural mesothelioma - Cisplatin plus pemetrexed followed by maintenance pemetrexed in unresectable malignant pleural mesothelioma",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 45,
+    "enrollmentType": null,
+    "sponsorName": "Kyoto Thoracic Oncology Research Group",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Kyoto Thoracic Oncology Research Group",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "malignant pleural mesothelioma"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "induction therapy: cisplatin plus pemetrexed maintenance therapy: pemetrexed"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "progression free survival from induction therapy"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 20,
+    "maxAgeYears": 75,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_ZuuGmJrwvoUvfQNcEyOJgBvBjq4",
+    "nctId": null,
+    "registryId": "EUCTR2005-005535-10-ES",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2005-005535-10",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2005-005535-10",
+    "briefTitle": "Estudio fase 2 de pemetrexed para el tratamiento de pacientes con tumores s\u00f3lidos y acumulaci\u00f3n l\u00edquida estable en el tercer espacioA Phase 2 study of ALIMTA in solid tumor patients with stable third-space fluid",
+    "officialTitle": "Estudio fase 2 de pemetrexed para el tratamiento de pacientes con tumores s\u00f3lidos y acumulaci\u00f3n l\u00edquida estable en el tercer espacioA Phase 2 study of ALIMTA in solid tumor patients with stable third-space fluid",
+    "briefSummary": "Main Objective: El objetivo principal de este estudio de fase 2 consiste en evaluar la seguridad y la farmacocin\u00e9tica de pemetrexed en pacientes con l\u00edquido en el tercer espacio (derrame pleural o ascitis).\n\nSecondary Objective: \u2022Identificar los aumentos en la toxicidad de pemetrexed en pacientes con l\u00edquido en el tercer espacio conforme a la escala CTC (criterios comunes de toxicidad), en su versi\u00f3n 2.0 (NCI 1998). \u2022Evaluar la relevancia cl\u00ednica de cualquier cambio en la farmacocin\u00e9tica de pemetrexed en pacientes con l\u00edquido en el tercer espacio. \u2022Aportar recomendaciones para dosificar pemetrexed en los pacientes con l\u00edquido en el tercer espacio.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2006-03-27",
+    "primaryCompletionDate": null,
+    "completionDate": "2009-03-11",
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 48,
+    "enrollmentType": null,
+    "sponsorName": "Lilly S.A",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Lilly S.A",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_9WtZ029inO6XWCER0zbsFisjhvn",
+      "name": "Eli Lilly (Spain)",
+      "rorId": "033911096",
+      "root": {
+       "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+       "name": "Eli Lilly (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Pacientes con c\u00e1ncer pulmonar no microc\u00edtico avanzado y/o metast\u00e1sico recidivado (estadio III o IV) 24 pacientes, que muestren acumulaciones de l\u00edquido en el tercer espacio.Pacientes con c\u00e1ncer ov\u00e1rico avanzado, resistente al platino, que muestren acumulaciones de l\u00edquido en el tercer espacio.24 pacientes"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Alimta",
+     "pemetrexed"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "ES",
+     "DK",
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "H3E-MC-JMHX",
+     "2005-005535-10-DE"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): Los par\u00e1metros farmacocin\u00e9ticos que se determinar\u00e1n en funci\u00f3n de los datos de la concentraci\u00f3n plasm\u00e1tica frente al tiempo son: Cm\u00e1x, t1/2, AUC desde el tiempo 0 hasta el infinito (AUC[0-?]), Vss y aclaramiento plasm\u00e1tico total (CLP). En el estudio se han incorporado dos cruces independientes, de una sola secuencia, para investigar los posibles cambios en la farmacocin\u00e9tica de pemetrexed entre pacientes con derrame pleural o ascitis.. En este ensayo se reclutar\u00e1n a unos 48 pacientes, repartidos en 4 grupos de 12 seg\u00fan el tipo de enfermedad y el drenaje, o no, del l\u00edquido del tercer espacio antes del segundo ciclo de tratamiento (v\u00e9ase secci\u00f3n 3.1). En total, se drenar\u00e1 el l\u00edquido del tercer espacio de 12 pacientes con CPNM y de otros 12 con c\u00e1ncer ov\u00e1rico a los 21 d\u00edas de la administraci\u00f3n de pemetrexed en el primer ciclo y se proceder\u00e1 al an\u00e1lisis farmacocin\u00e9tico. El n\u00famero de 12 pacientes da una probabilidad m\u00ednima del 90% para detectar un cambio del 30% en el CL o en el Vss de pemetrexed con un valor de significaci\u00f3n del 5%. Este c\u00e1lculo se basa en un coeficiente de variaci\u00f3n (CV) intraindividual m\u00e1ximo del 20% de los par\u00e1metros farmacocin\u00e9ticos examinados."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_U10cEBxwvsjkcEQ7057BT8vHBiE",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000004876",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000005804",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000005804",
+    "briefTitle": "Randomized phase II study of pemetrexed plus cisplatin or carboplatin followed by pemetrexed in chemotherapy-naive patients with non-squamous non-small cell lung cancer",
+    "officialTitle": "Randomized phase II study of pemetrexed plus cisplatin or carboplatin followed by pemetrexed in chemotherapy-naive patients with non-squamous non-small cell lung cancer - Randomized phase II study of pemetrexed plus cisplatin or carboplatin followed by pemetrexed in chemotherapy-naive patients with non-squamous non-small cell lung cancer",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2023-06-01",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 100,
+    "enrollmentType": null,
+    "sponsorName": "Tokyo Medical University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Tokyo Medical University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_O1sKDrm17z1FlFNTXZwoXgjQNtF",
+      "name": "Tokyo Medical University",
+      "rorId": "00k5j5c86",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "non-squamous non-small cell lung cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Pemetrexed after induction therapy of pemetrexed plus cisplatin Pemetrexed after induction therapy of pemetrexed plus carboplatin"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "PFS: progression free survival It verifies that PFS is 4.5 months or more in each arm."
+    ],
+    "secondaryOutcomeMeasures": [
+     "QOL: quality of life RR: response rate DCR: disease control rate OS: overall survival Maintenance treatment shift rate AE: adverse events"
+    ],
+    "minAgeYears": 20,
+    "maxAgeYears": 75,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_6qkxRAFIWWNZZcUFDyWmc0QUCWU",
+    "nctId": "NCT00087087",
+    "registryId": "NCT00087087",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00087087",
+    "url": "https://clinicaltrials.gov/study/NCT00087087",
+    "briefTitle": "Pemetrexed Disodium in Treating Patients With Ovarian Epithelial Cancer or Primary Peritoneal Cancer",
+    "officialTitle": "A Phase II Evaluation Of Pemetrexed (ALIMTA LY231514, IND #40061) In The Treatment Of Recurrent Or Persistent Platinum-Resistant Ovarian Or Primary Peritoneal Carcinoma",
+    "briefSummary": "RATIONALE: Drugs used in chemotherapy, such as pemetrexed disodium, work in different ways to stop tumor cells from dividing so they stop growing or die.\nPURPOSE: This phase II trial is studying how well pemetrexed disodium works in treating patients with recurrent or persistent ovarian epithelial cancer or primary peritoneal cancer.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2004-07-31",
+    "primaryCompletionDate": "2006-12-31",
+    "completionDate": null,
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 51,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Gynecologic Oncology Group",
+    "sponsorType": "NETWORK",
+    "collaborators": [
+     "Eli Lilly and Company",
+     "National Cancer Institute (NCI)"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Gynecologic Oncology Group",
+     "type": "NETWORK",
+     "organization": {
+      "amassId": "AMOC_BT2aLFDFpTx2ujCA0rX4mrHbDhE",
+      "name": "Gynecologic Oncology Group",
+      "rorId": "04x187e69",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Eli Lilly and Company",
+      "organization": {
+       "amassId": "AMOC_VU9CfgSUNnYMRChUI66xpaZwwf8",
+       "name": "Eli Lilly (United States)",
+       "rorId": "01qat3289",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "National Cancer Institute (NCI)",
+      "organization": {
+       "amassId": "AMOC_9iabiCdjZGz1h22JQnG0j6z5F3t",
+       "name": "National Cancer Institute",
+       "rorId": "040gcmg81",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Primary Peritoneal Cavity Cancer"
+    ],
+    "conditionMeshTerms": [
+     "Carcinoma, Ovarian Epithelial",
+     "Ovarian Neoplasms"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "pemetrexed disodium"
+    ],
+    "interventionMeshTerms": [
+     "Pemetrexed"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "primary peritoneal cavity cancer",
+     "recurrent ovarian epithelial cancer"
+    ],
+    "orgStudyId": "GOG-0126Q",
+    "secondaryIds": [
+     "CDR0000372919",
+     "LILLY-H3E-US-JMGP"
+    ],
+    "primaryOutcomeMeasures": [
+     "Antitumor activity",
+     "Toxicity"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "FEMALE",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_2ss7wxnZeqdd8YmH7dX0LXhV0xJ",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000006912",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000008168",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000008168",
+    "briefTitle": "A Randomized Phase II Trial of Pemetrexed or Pemetrexed/Bevacizumab in the First-Line Treatment of Elderly Patients with Advanced Non-squamous Non-small Cell Lung Cancer",
+    "officialTitle": "A Randomized Phase II Trial of Pemetrexed or Pemetrexed/Bevacizumab in the First-Line Treatment of Elderly Patients with Advanced Non-squamous Non-small Cell Lung Cancer - A randomized phase II trial of pemetrexed or pemetrexed/bevacizumab in elderly NSCLC patients",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "NA",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "Hokuriku Thoracic Oncology Group",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hokuriku Thoracic Oncology Group",
+     "type": null,
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Non-squamous Non-small cell lung cancer"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "pemterexed therapy pemetrexed and bevacizumab combination therapy"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "response rate"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Progression-free survival, Disease-control rate Overall survival Safety"
+    ],
+    "minAgeYears": 70,
+    "maxAgeYears": null,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

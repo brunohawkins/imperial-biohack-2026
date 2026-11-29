@@ -1,0 +1,198 @@
+{
+ "core": "genecore",
+ "query": "S1PR1",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_SWzghunqbkbWd0gBI2MonLIdZFU",
+    "ensemblGeneId": "ENSG00000170989",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3165",
+    "symbol": "S1PR1",
+    "name": "sphingosine-1-phosphate receptor 1",
+    "synonyms": [
+     "edg-1",
+     "D1S3362",
+     "CD363",
+     "EDG1",
+     "S1P receptor 1",
+     "S1P1",
+     "S1P receptor Edg-1",
+     "CHEDG1",
+     "ECGF1",
+     "EDG-1"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "The protein encoded by this gene is structurally similar to G protein-coupled receptors and is highly expressed in endothelial cells. It binds the ligand sphingosine-1-phosphate with high affinity and high specificity, and suggested to be involved in the processes that regulate the differentiation of endothelial cells. Activation of this receptor induces cell-cell adhesion. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Mar 2016]",
+    "location": "1p21.2",
+    "chromosome": "1",
+    "strand": "+",
+    "entrezGeneId": "1901",
+    "hgncId": "HGNC:3165",
+    "uniprotIds": [
+     "P21453"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "206",
+      "name": "Sphingosine 1-phosphate receptors"
+     },
+     {
+      "id": "471",
+      "name": "CD molecules"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000305352.7",
+     "NM_001400.5"
+    ],
+    "omimId": [
+     "601974"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:3165",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [
+       "Approved Drug"
+      ],
+      "predictive": [
+       "Structure with Ligand",
+       "High-Quality Ligand",
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Database Ubiquitination",
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor",
+      "Family A G protein-coupled receptor",
+      "Small molecule receptor (family A GPCR)",
+      "Lipid-like ligand receptor (family A GPCR)",
+      "EDG receptor"
+     ],
+     "leafChemblClassId": 549
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 222,
+      "expected": 211.2,
+      "oe": 1.0512,
+      "oeLower": 0.9423,
+      "oeUpper": 1.1748,
+      "constraintZ": -0.4435
+     },
+     "missense": {
+      "observed": 335,
+      "expected": 493.77,
+      "oe": 0.6784,
+      "oeLower": 0.6206,
+      "oeUpper": 0.7427,
+      "constraintZ": 3.0473
+     },
+     "lossOfFunction": {
+      "observed": 2,
+      "expected": 18.344,
+      "oe": 0.109,
+      "oeLower": 0.0446,
+      "oeUpper": 0.3432,
+      "loeuf": 0.3432,
+      "pli": 0.9976,
+      "loeufDecile": 0,
+      "loeufRank": 1652
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1255,
+     "dependentCellLines": 3,
+     "meanGeneEffect": -0.0002,
+     "medianGeneEffect": 0.0044,
+     "minGeneEffect": -0.6457,
+     "topDependencies": [
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.6457,
+       "expression": 4.4165
+      },
+      {
+       "cellLineName": "C8166",
+       "depmapId": "ACH-000206",
+       "tissue": "lymphoid tissue",
+       "disease": "Non-Cancerous",
+       "geneEffect": -0.6457,
+       "expression": 4.3204
+      },
+      {
+       "cellLineName": "LCAM1",
+       "depmapId": "ACH-002035",
+       "tissue": "lung",
+       "disease": "Non-Small Cell Lung Cancer",
+       "geneEffect": -0.6011,
+       "expression": 6.1275
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   },
+   {
+    "amassId": "AMGC_XL4G4AjR4rBZ6LLYJX5kuNhLw98",
+    "ensemblGeneId": "ENSG00000225938",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:55842",
+    "symbol": "S1PR1-DT",
+    "name": "S1PR1 divergent transcript",
+    "synonyms": [
+     "LISPR1"
+    ],
+    "geneType": "NCRNA",
+    "summary": null,
+    "location": "1p21.2",
+    "chromosome": "1",
+    "strand": "-",
+    "entrezGeneId": "101928370",
+    "hgncId": "HGNC:55842",
+    "uniprotIds": [],
+    "hgncGeneGroups": [
+     {
+      "id": "1990",
+      "name": "Divergent transcripts"
+     }
+    ],
+    "maneSelect": [],
+    "omimId": [],
+    "orphanet": null,
+    "iuphar": null,
+    "tractability": null,
+    "safetyLiabilities": null,
+    "targetClass": null,
+    "gnomadConstraint": null,
+    "depmapEssentiality": null,
+    "lastUpdateDate": "2026-07-23",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

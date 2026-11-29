@@ -1,0 +1,292 @@
+{
+ "core": "biomedcore",
+ "query": "APOBR colitis knockout mice",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMBC_RXqluZJ1wsymRVQJKn2iKhJx5iW",
+    "pmid": null,
+    "pmcid": null,
+    "doi": "10.1016/s0016-5085(10)61199-7",
+    "url": "https://doi.org/10.1016/s0016-5085(10)61199-7",
+    "title": "S1729 Colitis-Associated Cancer in Mice Lacking the RNA-Binding Protein APOBEC-1",
+    "abstract": null,
+    "authors": [
+     "Thomas A. Kerr",
+     "Yan Xie",
+     "Val\u00e9rie Blanc",
+     "Hitoshi Matsumoto",
+     "Rodney D. Newberry",
+     "Matthew A. Ciorba",
+     "Susan Kennedy",
+     "Jianyang Luo",
+     "Nicholas O. Davidson"
+    ],
+    "journal": "Gastroenterology",
+    "issn": "0016-5085",
+    "volumeIssue": null,
+    "language": "en",
+    "publicationDate": "2010-04-28",
+    "lastUpdateDate": "2026-09-18",
+    "createDate": "2026-09-18",
+    "publicationTypes": [
+     "Conference"
+    ],
+    "isRetracted": null,
+    "citationCount": 0,
+    "journalQualityJufo": 3,
+    "meshTerms": [],
+    "keywords": [
+     "Farnesoid X receptor",
+     "Colitis",
+     "Bile acid",
+     "Inflammatory bowel disease",
+     "Azoxymethane",
+     "Internal medicine",
+     "Intestinal permeability",
+     "Chenodeoxycholic acid",
+     "Gene expression",
+     "Chemistry",
+     "Endocrinology",
+     "Nuclear receptor",
+     "Colorectal cancer",
+     "Medicine",
+     "Biochemistry",
+     "Transcription factor",
+     "Gene",
+     "Cancer"
+    ],
+    "substances": [],
+    "hasFulltext": null
+   },
+   {
+    "amassId": "AMBC_P9cUlfEh2tdQOI6IrJyyLj6Xf36",
+    "pmid": "22721840",
+    "pmcid": "PMC3436952",
+    "doi": "10.1016/j.dld.2012.05.013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22721840/",
+    "title": "A(2B)AR expression in non-immune cells plays an important role in the development of murine colitis",
+    "abstract": "BACKGROUND: \nAdenosine, an endogenous purine nucleoside, is involved in several physiological functions. We have previously shown that A(2B)AR plays a pro-inflammatory role during colitis.\nAIMS: \nOur goals were to determine if A(2B)AR expression was necessary on immune cells/non-immune cells during colitis and if A(2B)AR was a suitable target for treating intestinal inflammation.\nMETHODS: \nWild-type and A(2B)AR knockout mice were utilized in bone marrow transplants to explore the importance of immune/non-immune A(2B)AR expression during the development of colitis. Additionally, a T-cell transfer model of colitis was used in Rag1 knockout or A(2B)AR/RAG1 double knockout recipients. Finally, A(2B)AR small interfering RNA nanoparticles were administered to dextran sodium sulphate-treated mice.\nRESULTS: \nWild-type mice receiving wild-type or knockout bone marrow developed severe colitis after dextran sodium sulphate treatment, whereas colitis was significantly attenuated in knockout mice receiving wild-type or knockout bone marrow. Colitis induced in Rag1 knockout animals was attenuated in A(2B)AR/RAG1 double knockout recipients. Animals receiving nanoparticles exhibited attenuated parameters of colitis severity compared to mice receiving control nanoparticles.\nCONCLUSIONS: \nOur results suggest that A(2B)AR on non-immune cells plays an important role for the induction of colitis and targeting A(2B)AR expression during colitis may be useful for alleviating symptoms of intestinal inflammation.",
+    "authors": [
+     "Sarah Ingersoll",
+     "Hamed Laroui",
+     "Vasantha L. Kolachala",
+     "Lixin Wang",
+     "Pallavi Garg",
+     "Timothy L. Denning",
+     "Andrew T. Gewirtz",
+     "Didier Merlin",
+     "Shanthi V. Sitaraman"
+    ],
+    "journal": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver",
+    "issn": "1590-8658",
+    "volumeIssue": "44(10)",
+    "language": "eng",
+    "publicationDate": "2012-06-19",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural"
+    ],
+    "isRetracted": false,
+    "citationCount": 10,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Bone Marrow Transplantation",
+     "Colitis",
+     "Colon",
+     "Cytokines",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Drug Delivery Systems",
+     "Inflammation",
+     "Mice",
+     "Mice, Knockout",
+     "Nanoparticles",
+     "RNA, Messenger",
+     "Receptor, Adenosine A2B"
+    ],
+    "keywords": [],
+    "substances": [
+     "Cytokines",
+     "RNA, Messenger",
+     "Receptor, Adenosine A2B",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_EsUt3APuQW6EToH5PxeBUU4kfXx",
+    "pmid": "32634481",
+    "pmcid": "PMC7498954",
+    "doi": "10.1016/j.jcmgh.2020.07.001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32634481/",
+    "title": "A New Model of Spontaneous Colitis in Mice Induced by Deletion of an RNA m6A Methyltransferase Component METTL14 in T Cells",
+    "abstract": "BACKGROUND AND AIMS: \nMouse models of colitis have been used to study the pathogenesis of inflammatory bowel disease (IBD) and for pre-clinical development of therapeutic agents. Various epigenetic pathways have been shown to play important regulatory roles in IBD. Reversible N6-methyladenosine (m6A) methylation represents a new layer of post-transcriptional gene regulation that affects a variety of biological processes. We aim to study how deletion of a critical component of m6A writer complex, METTL14, in T cells affects the development of colitis.\nMETHODS: \nConditional Mettl14 was lineage specifically deleted with CD4-regulated Cre in T cells. Colitis phenotype was determined by H&E staining, colon weight-to-length ratio and cytokine expression. We additionally utilized T cell transfer model of colitis and adoptive transfer of regulatory T cells. Mice were treated with antibiotics to determine if the colitis could be attenuated.\nRESULTS: \nMETTL14 deficiency in T cells induced spontaneous colitis in mice. This was characterized by increased inflammatory cell infiltration, increased colonic weight-to-length ratio and increased Th1 and Th17 cytokines. The colitis development was due to dysfunctional regulatory T (Treg) cells, as adoptive transfer of WT Treg cells attenuated the colitis phenotype. The METTL14-deficient Treg cells have decreased ROR\u03b3t expression compared with WT controls. METTL14 deficiency caused impaired induction of nai\u0308ve T cells into induced Treg cells. Antibiotic treatment notably attenuated the colitis development.\nCONCLUSION: \nHere we report a new mouse model of spontaneous colitis based on perturbation of RNA methylation in T cells. The colitis is T cell-mediated and dependent on the microbiome. This model represents a new tool for elucidating pathogenic pathways, studying the contribution of intestinal microbiome and preclinical testing of therapeutic agents for inflammatory bowel disease.",
+    "authors": [
+     "Thomas X. Lu",
+     "Zhong Zheng",
+     "Linda Zhang",
+     "Hui\u2010Lung Sun",
+     "Marc Bissonnette",
+     "Haochu Huang",
+     "Chuan He"
+    ],
+    "journal": "Cellular and molecular gastroenterology and hepatology",
+    "issn": "2352-345X",
+    "volumeIssue": "10(4)",
+    "language": "eng",
+    "publicationDate": "2020-07-04",
+    "lastUpdateDate": "2026-10-31",
+    "createDate": "2026-04-01",
+    "publicationTypes": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "isRetracted": false,
+    "citationCount": 132,
+    "journalQualityJufo": 2,
+    "meshTerms": [
+     "Adenosine",
+     "Animals",
+     "Colitis",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Methyltransferases",
+     "Mice",
+     "Mice, Knockout",
+     "T-Lymphocytes"
+    ],
+    "keywords": [
+     "Inflammatory Bowel Disease",
+     "Mouse Colitis Model",
+     "RNA m(6)A Methylation",
+     "Regulatory T Cells"
+    ],
+    "substances": [
+     "N-methyladenosine",
+     "Methyltransferases",
+     "Mettl14 protein, mouse",
+     "Adenosine"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_RYXtl7e0GYY4uXC0GsZrMrmxdX3",
+    "pmid": "26646243",
+    "pmcid": "PMC4884658",
+    "doi": "10.1007/s12031-015-0688-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26646243/",
+    "title": "The Role of Neuropeptides in Mouse Models of Colitis",
+    "abstract": "Inflammatory bowel disease (IBD) constitutes an important clinically significant condition that results in morbidity and mortality. IBD can be generally classified into either ulcerative colitis (UC) or Crohn's disease (CD) that differs in the clinical and histopathology. The role of neuropeptides in the pathogenesis of these conditions is becoming increasingly recognized for their importance in modulating the inflammatory state. Animal models provide the greatest insight to better understand the pathophysiology of both disorders which will hopefully allow for improved treatment strategies. This review will provide a better understanding of the role of murine models for studying colitis. ",
+    "authors": [
+     "David Padua",
+     "John P. Vu",
+     "Patrizia M. Germano",
+     "Joseph R. Pisegna"
+    ],
+    "journal": "Journal of molecular neuroscience : MN",
+    "issn": "0895-8696",
+    "volumeIssue": "59(2)",
+    "language": "eng",
+    "publicationDate": "2015-12-08",
+    "lastUpdateDate": "2026-08-10",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article",
+     "Review"
+    ],
+    "isRetracted": false,
+    "citationCount": 26,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis, Ulcerative",
+     "Dextran Sulfate",
+     "Disease Models, Animal",
+     "Gene Deletion",
+     "Intestinal Mucosa",
+     "Mice",
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid"
+    ],
+    "keywords": [
+     "Gastric acid secretion",
+     "Gastrin",
+     "Gastrointestinal hormones",
+     "Pituitary adenylate cyclase-activating polypeptide (PACAP)",
+     "Vasoactive intestinal polypeptide (VIP)"
+    ],
+    "substances": [
+     "Neuropeptides",
+     "Trinitrobenzenesulfonic Acid",
+     "Dextran Sulfate"
+    ],
+    "hasFulltext": true
+   },
+   {
+    "amassId": "AMBC_Ff49ETjjIQEb8v6DpeC4dHZ4N36",
+    "pmid": "36189321",
+    "pmcid": "PMC9520914",
+    "doi": "10.3389/fimmu.2022.966881",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36189321/",
+    "title": "CSE/H2S ameliorates colitis in mice via protection of enteric glial cells and inhibition of the RhoA/ROCK pathway",
+    "abstract": "The enteric glial cells (EGCs) participate in the homeostasis of the gastrointestinal tract, and RhoA/ROCK signaling pathway plays a vital role in colonic tight junctions. Hydrogen sulfide (H2S) has been reported to alleviate colitis. However, the effect and mechanism of endogenous H2S on colitis remain unclear. This study established a Cystathionine-\u03b3-lyase (CSE) knockout mouse model, a significant source of H2S production in the gut. The role of CSE-produced H2S on EGCs and the RhoA/ROCK signaling pathway was investigated in experimental colitis using CSE knockout (KO) and wild-type (WT) mice. CSE gene knockout animals presented with disease progression, more deteriorated clinical scores, colon shortening, and histological damage. EGCs dysfunction, characterized by decreased expression of the glial fibrillary acidic protein (GFAP), C3, and S100A10, was observed in the colon of WT and KO mice, especially in KO mice. RhoA/ROCK pathway was significantly upregulated in colon of colitis mice, which was more evident in KO mice. Pretreatment with NaHS, an exogenous H2S donor, significantly ameliorated mucosal injury and inhibited the expression of proinflammatory factors. Furthermore, we found that NaHS promoted the transformation of EGCs from \"A1\" to \"A2\" type, with decreased expression of C3 and increased expression of S100A10. These findings suggest that CSE/H2S protects mice from colon inflammation, which may be associated with preserving EGCs function by promoting EGCs transformation and inhibiting the RhoA/ROCK pathway.",
+    "authors": [
+     "Song Wang",
+     "Yanyu Ding",
+     "Wenjun Jiang"
+    ],
+    "journal": "Frontiers in immunology",
+    "issn": "1664-3224",
+    "volumeIssue": "13",
+    "language": "eng",
+    "publicationDate": "2022-09-15",
+    "lastUpdateDate": "2026-09-30",
+    "createDate": "2026-03-03",
+    "publicationTypes": [
+     "Journal Article"
+    ],
+    "isRetracted": false,
+    "citationCount": 6,
+    "journalQualityJufo": 1,
+    "meshTerms": [
+     "Animals",
+     "Colitis",
+     "Cystathionine",
+     "Cystathionine gamma-Lyase",
+     "Glial Fibrillary Acidic Protein",
+     "Hydrogen Sulfide",
+     "Mice",
+     "Mice, Knockout",
+     "Neuroglia",
+     "Sulfides",
+     "rho-Associated Kinases",
+     "rhoA GTP-Binding Protein"
+    ],
+    "keywords": [
+     "animal model",
+     "colitis",
+     "cystathionine gamma-lyase",
+     "enteric nervous system",
+     "hydrogen sulfide",
+     "rho-associated kinases"
+    ],
+    "substances": [
+     "Glial Fibrillary Acidic Protein",
+     "Sulfides",
+     "Cystathionine",
+     "rho-Associated Kinases",
+     "rhoA GTP-Binding Protein",
+     "Cystathionine gamma-Lyase",
+     "sodium bisulfide",
+     "Hydrogen Sulfide"
+    ],
+    "hasFulltext": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "core": "genecore",
+ "query": "GPR65",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMGC_L4vzIlZtogS4fXC74S3tb1GZCWr",
+    "ensemblGeneId": "ENSG00000140030",
+    "url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4517",
+    "symbol": "GPR65",
+    "name": "G protein-coupled receptor 65",
+    "synonyms": [
+     "hTDAG8",
+     "TDAG8"
+    ],
+    "geneType": "PROTEIN_CODING",
+    "summary": "Enables G protein-coupled receptor activity. Involved in adenylate cyclase-activating G protein-coupled receptor signaling pathway; cellular response to acidic pH; and positive regulation of stress fiber assembly. Located in early endosome membrane and late endosome membrane. Is active in plasma membrane. [provided by Alliance of Genome Resources, Oct 2026]",
+    "location": "14q31.3",
+    "chromosome": "14",
+    "strand": "+",
+    "entrezGeneId": "8477",
+    "hgncId": "HGNC:4517",
+    "uniprotIds": [
+     "Q8IYL9"
+    ],
+    "hgncGeneGroups": [
+     {
+      "id": "262",
+      "name": "G protein-coupled receptors, Class A orphans"
+     }
+    ],
+    "maneSelect": [
+     "ENST00000267549.5",
+     "NM_003608.4"
+    ],
+    "omimId": [
+     "604620"
+    ],
+    "orphanet": null,
+    "iuphar": "HGNC:4517",
+    "tractability": {
+     "smallMolecule": {
+      "clinical": [],
+      "predictive": [
+       "Druggable Family"
+      ]
+     },
+     "antibody": {
+      "clinical": [],
+      "predictive": [
+       "UniProt loc high conf",
+       "GO CC high conf",
+       "UniProt SigP or TMHMM"
+      ]
+     },
+     "protac": {
+      "clinical": [],
+      "predictive": [
+       "Small Molecule Binder"
+      ]
+     },
+     "otherClinical": {
+      "clinical": [],
+      "predictive": []
+     }
+    },
+    "safetyLiabilities": null,
+    "targetClass": {
+     "path": [
+      "Membrane receptor",
+      "Family A G protein-coupled receptor"
+     ],
+     "leafChemblClassId": 1020
+    },
+    "gnomadConstraint": {
+     "synonymous": {
+      "observed": 128,
+      "expected": 146.51,
+      "oe": 0.8737,
+      "oeLower": 0.757,
+      "oeUpper": 1.0118,
+      "constraintZ": 0.9123
+     },
+     "missense": {
+      "observed": 379,
+      "expected": 399.36,
+      "oe": 0.949,
+      "oeLower": 0.8727,
+      "oeUpper": 1.0332,
+      "constraintZ": 0.4345
+     },
+     "lossOfFunction": {
+      "observed": 2,
+      "expected": 0.7061,
+      "oe": 2.8326,
+      "oeLower": 1.1581,
+      "oeUpper": 8.9167,
+      "loeuf": 8.9167,
+      "pli": 0.0423,
+      "loeufDecile": 9,
+      "loeufRank": 18219
+     }
+    },
+    "depmapEssentiality": {
+     "isEssential": false,
+     "cellLinesTested": 1236,
+     "dependentCellLines": 1,
+     "meanGeneEffect": 0.108,
+     "medianGeneEffect": 0.1103,
+     "minGeneEffect": -0.6466,
+     "topDependencies": [
+      {
+       "cellLineName": "COLO 205",
+       "depmapId": "ACH-001039",
+       "tissue": "intestine",
+       "disease": "Colorectal Adenocarcinoma",
+       "geneEffect": -0.6466,
+       "expression": null
+      }
+     ]
+    },
+    "lastUpdateDate": "2026-11-27",
+    "createDate": "2026-07-23"
+   }
+  ]
+ }
+}

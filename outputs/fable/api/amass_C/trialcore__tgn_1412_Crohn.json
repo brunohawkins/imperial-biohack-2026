@@ -1,0 +1,897 @@
+{
+ "core": "trialcore",
+ "query": "tgn-1412 Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_VslyqJdLyCBtVszhwFJ410PaoX0",
+    "nctId": "NCT03006029",
+    "registryId": "NCT03006029",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03006029",
+    "url": "https://clinicaltrials.gov/study/NCT03006029",
+    "briefTitle": "Dose Escalation Study of TAB08 in Patients With Advanced Solid Neoplasms",
+    "officialTitle": "A Phase 1b Multiple Dose Escalation Study of TAB08 in Patients With Advanced Solid Neoplasms",
+    "briefSummary": "The purpose of this study is to determine the maximum tolerated dose (MTD) and recommended Phase 2 dose of TAB08 when administered intravenously (i.v.) to patients with advanced solid malignancies.",
+    "acronym": "TAB08",
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2017-02-08",
+    "primaryCompletionDate": "2019-05-14",
+    "completionDate": "2019-08-13",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 12,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Solid Tumors"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "TAB08"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "TAB08-ONC-01",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of cases of the Dose-limiting toxicity (DLT)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse events (including local reactions) frequency, seriousness and severity",
+     "Change of T-lymphocytes subsets in absolute count (number of cells per mL) in peripheral blood at designated timepoints comparing to Baseline.",
+     "Change of T-lymphocytes subsets in percent in peripheral blood at designated timepoints comparing to Baseline.",
+     "Change of cytokines concentrations (in micrograms/mL) in peripheral blood at designated timepoints comparing to Baseline.",
+     "TAB08 concentrations in peripheral blood",
+     "Tumor response to TAB08 according to immune-related Response Criteria in Solid Tumors (irRECIST)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "OTHER",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08( Theralizumab)",
+      "description": "TAB08 will be administered i.v. over 1 hour weekly for 3 weeks followed by 3 weeks of no treatment; with 6 weeks interval between start of each treatment cycle."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_G35a8JSInNkPn6PaejfDBN9Xr8Y",
+    "nctId": "NCT01885624",
+    "registryId": "NCT01885624",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01885624",
+    "url": "https://clinicaltrials.gov/study/NCT01885624",
+    "briefTitle": "Open Label Phase 1 Pharmacokinetics and Tolerability Study of Single TAB08 Administration in Healthy Volunteers",
+    "officialTitle": "Open Label Phase 1 Pharmacokinetics and Tolerability Study of Single TAB08 Administration in Healthy Volunteers",
+    "briefSummary": "The purpose of this study is to assess safety and tolerability of ascending dosed of TAB08 after single i.v. infusion to the adult healthy volunteers. Additionally were assessed infusion speed tolerability, pharmacokinetics and pharmacodynamics of TAB08 after single i.v. infusion and to explore TAB mechanism-of-action biomarkers.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-11-30",
+    "primaryCompletionDate": "2013-05-31",
+    "completionDate": "2013-06-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 31,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Adult Healthy Volunteers"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "BIOLOGICAL"
+    ],
+    "interventionNames": [
+     "TAB08"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [
+     "healthy volunteers",
+     "TAB08"
+    ],
+    "orgStudyId": "TAB08/HS/R1",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Incidence of dose-limiting toxicity in every dose cohort"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 40,
+    "sex": "MALE",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "OTHER",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08",
+      "description": "Single TAB08 i.v. infusion"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_8l4e4fczR7Xirgo06BiT4LfkRwZ",
+    "nctId": "NCT01990157",
+    "registryId": "NCT01990157",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01990157",
+    "url": "https://clinicaltrials.gov/study/NCT01990157",
+    "briefTitle": "Safety, Tolerability, Pharmacodynamics and Efficacy Study of TAB08 in Patients With Rheumatoid Arthritis",
+    "officialTitle": "Safety, Tolerability, Pharmacodynamics and Efficacy Study of TAB08 in Patients With Rheumatoid Arthritis in Which Methotrexate (MTX) Treatment is Not Effective",
+    "briefSummary": "This study is in two stages:\nStage 1 purpose is to assess safety, tolerability, and efficacy of multiple TAB08 doses in patients with active Rheumatoid Arthritis in which methotrexate (MTX) treatment is not enough effective.\nStage 2 purpose is to assess efficacy parameters (ACR criteria) of at least one selected TAB08 dose in extended patient population with active Rheumatoid Arthritis in which methotrexate (MTX) treatment with at least 10 mg/week is not enough effective.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-11-30",
+    "primaryCompletionDate": "2015-12-31",
+    "completionDate": "2017-02-28",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 18,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ],
+    "conditionMeshTerms": [
+     "Arthritis, Rheumatoid"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "TAB08"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "TAB08_RA01",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Incidence of dose-limiting toxicity in every dose cohort"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Number of adverse events"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08",
+      "description": "Multiple TAB08 administrations as intravenous infusions."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_9h3aA8i2yDISfiCKmCGp9brVfFG",
+    "nctId": "NCT02796053",
+    "registryId": "NCT02796053",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02796053",
+    "url": "https://clinicaltrials.gov/study/NCT02796053",
+    "briefTitle": "TAB08 in Patients With Psoriasis Vulgaris, Not Adequately Controlled With Current Treatment",
+    "officialTitle": "Study to Assess Pharmacodynamics, Clinical Effects, Safety and Pharmacokinetics of TAB08 in Patients With Psoriasis Vulgaris, Not Adequately Controlled With Current Concomitant Therapy",
+    "briefSummary": "Study to assess Pharmacodynamics, Safety, Pharmacokinetics and clinical effects of TAB08 during 12 weeks of treatment in patients with Psoriasis Vulgaris, not adequately controlled with current therapy.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-04-30",
+    "primaryCompletionDate": "2016-12-31",
+    "completionDate": "2016-12-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 9,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Psoriasis Vulgaris"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "OTHER",
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Placebo",
+     "TAB08"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "TAB08-PSO-01",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change of T-lymphocytes subsets (in percent) in peripheral blood at Weeks 2, 3, 4, 8 and 12 comparing to Baseline.",
+     "Change of T-lymphocytes subsets in absolute count (number of cells per mL) in peripheral blood at Weeks 2, 3, 4, 8 and 12 comparing to Baseline.",
+     "Change of cytokines concentrations (in micrograms/mL) in peripheral blood at Weeks 2, 3, 4, 8 and 12 comparing to Baseline.",
+     "Change of cytokines concentrations (in percent) in peripheral blood at Weeks 2, 3, 4, 8 and 12 comparing to Baseline."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Adverse events frequency, seriousness and severity",
+     "Investigator Global Assessment (IGA)",
+     "Patient-reported health outcome assessed by Short Form - Dermatology Quality of Life Index (DLQI)",
+     "Psoriasis Area Severity Index (PASI)",
+     "TAB08 concentrations in peripheral blood"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08 Dose 1",
+      "description": "Drug: TAB08 biologic"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo to TAB08"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_4JUfyVoYEOuvvePykfMfEQbzXaC",
+    "nctId": "NCT02711813",
+    "registryId": "NCT02711813",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT02711813",
+    "url": "https://clinicaltrials.gov/study/NCT02711813",
+    "briefTitle": "TAB08 in Patients With Systemic Lupus Erythematosus (SLE), Not Adequately Controlled With Current Treatment",
+    "officialTitle": "Study to Assess Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of TAB08 in Patients With Systemic Lupus Erythematosus, Not Adequately Controlled With Current Concomitant Therapy",
+    "briefSummary": "The purpose of this study is to assess whether TAB08 may be beneficial compared to placebo in patients with active Systemic Lupus Erythematosus, not adequately controlled with current concomitant treatment. Secondary purpose is to assess efficacy, safety, pharmacokinetic and pharmacodynamic parameters in this study population.",
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-03-31",
+    "primaryCompletionDate": "2018-05-31",
+    "completionDate": "2018-05-31",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Theramab LLC",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Theramab LLC",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Lupus Erythematosus, Systemic"
+    ],
+    "conditionMeshTerms": [
+     "Lupus Erythematosus, Systemic"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "OTHER"
+    ],
+    "interventionNames": [
+     "TAB08",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "TGN-1412"
+    ],
+    "facilityCountries": [
+     "RU"
+    ],
+    "keywords": [],
+    "orgStudyId": "TAB08-SLE-01",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse Events",
+     "Number and proportion of treatment responders per SLE Responder Index (SRI)"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Area and severity of SLE skin damage by Cutaneous Lupus Erythematosus Disease Area and Severity Index (CLASI)",
+     "Patient-reportet health outcome assessed by Short Form - 36 questionnaire (SF-36)"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 60,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "DOUBLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Administrative reasons",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Placebo to TAB08"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08 Dose 1",
+      "description": null
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "TAB08 Dose 2",
+      "description": null
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_ToSu77nehsGEBa42JNrChVd4VPX",
+    "nctId": null,
+    "registryId": "NL-OMON47567",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "url": "https://onderzoekmetmensen.nl/en/trial/47567",
+    "briefTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144",
+    "officialTitle": "AN OPEN-LABEL EXTENSION AND SAFETY MONITORING STUDY OF PATIENTS WITH MODERATELY TO SEVERELY ACTIVE CROHN*S DISEASE PREVIOUSLY ENROLLED IN THE ETROLIZUMAB PHASE III PROTOCOL GA29144 - ETRO-GA29145",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2016-07-08",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 23,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Hoffmann-La Roche",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Hoffmann-La Roche",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_E65Y4gW5aiQ7DPEODgde44rFzsL",
+      "name": "F. Hoffmann-La Roche AG",
+      "rorId": "00by1q217",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's disease",
+     "inflammatory bowel disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Every 4 weeks an SC-injections with etrolizumab",
+     "Crohn\u007fs disease",
+     "Etrolizumab",
+     "inflammatory bowel disease"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "AR",
+     "AU",
+     "AT",
+     "BE",
+     "BR",
+     "BG",
+     "CA",
+     "HR",
+     "CZ",
+     "EE",
+     "FR",
+     "DE",
+     "HU",
+     "IL",
+     "IT",
+     "KR",
+     "LV",
+     "LT",
+     "MX",
+     "NL",
+     "NZ",
+     "PL",
+     "RO",
+     "RU",
+     "RS",
+     "SK",
+     "ZA",
+     "ES",
+     "SE",
+     "CH",
+     "TR",
+     "UA",
+     "GB",
+     "US"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "2014-003855-76",
+     "NL52292.018.15"
+    ],
+    "primaryOutcomeMeasures": [
+     "The efficacy outcome measures for this study are as follows: \u2022 CDAI remission assessed at 12-week intervals during Part 1 (OLE) \u2022 PRO2 remission assessed at 12-week intervals during Part 1 (OLE) The safety outcome measures for Part 1 of this study are as follows: \u2022 Incidence and severity of adverse events \u2022 Incidence of serious adverse events \u2022 Incidence, rate per subject-year, and severity of infection-related adverse events \u2022 Incidence of serious infection-related adverse events \u2022 Incidence and severity of injection-site reactions \u2022 Incidence of adverse events leading to etrolizumab discontinuation \u2022 Incidence of laboratory abnormalities \u2022 Incidence and rate per subject-year of malignancies \u2022 Incidence of ATAs to etrolizumab \u2022 Incidence and severity of hypersensitivity reactions The safety outcome measure for Part 2 of this study is as follows: \u2022 Incidence of suspected or confirmed PML events"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 64,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_7k3kzIDMznDbw1nbUhDS8XvkjZv",
+    "nctId": null,
+    "registryId": "NL-OMON53768",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/53768",
+    "url": "https://onderzoekmetmensen.nl/en/trial/53768",
+    "briefTitle": "A Phase 3, Randomized, Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Efficacy and Safety of Guselkumab in Participants with Fistulizing, Perianal Crohn*s Disease",
+    "officialTitle": "A Phase 3, Randomized, Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Efficacy and Safety of Guselkumab in Participants with Fistulizing, Perianal Crohn*s Disease - FUZION",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2023-11-27",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 11,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Janssen-Cilag",
+    "sponsorType": null,
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Janssen-Cilag",
+     "type": null,
+     "organization": {
+      "amassId": "AMOC_KmuMOIpznfHdKDqsVfezBzq5CiC",
+      "name": "Cilag (Switzerland)",
+      "rorId": "02fe4h741",
+      "root": {
+       "amassId": "AMOC_CXnywkpFJ7bT9xOqjLbxDI4IRg1",
+       "name": "Johnson & Johnson (United States)"
+      }
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn",
+     "inflammatory bowel disease (IBD)"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "INTERVENTION GROUPS AND DURATION Participants enrolled in the study will be randomized (2:2:1) to one of 3 treatment groups: Group 1: A total of 112 participants will receive guselkumab 200 mg IV at Weeks 0, 4 and 8. At Week 12, participants will switch to guselkumab 200 mg SC q4w through to Week 48. Group 2: A total of 112 participants will receive guselkumab 200 mg IV at Weeks 0, 4 and 8. At Week 16, participants will switch to guselkumab 100 mg SC q8w through to Week 48. Group 3: A total of 56 participants will receive placebo IV at Weeks 0, 4 and 8. At Week 12, participants will switch to placebo SC q4w through to Week 20. At Week 24, the participants* fistula status will be clinically assessed, and participants receiving placebo will continue treatment in the study based on their clinically assessed fistula response status: * Placebo responders: Continue placebo SC q4w from Week 24 through to Week 48. * Placebo non-responders: Receive guselkumab 400 mg SC q4w from Week 24 through Week 32. At Week 36, participants will switch to guselkumab 200 mg SC q4w through to Week 48. Placebo non-responders will be analyzed as failures. In addition, placebo administrations (IV and SC) will be given, as appropriate, to maintain the blind throughout the duration of the study. Clinically assessed fistula response is defined as a closure of at least 50% of all external openings that were draining at baseline. Participants in all treatment groups will be clinically assessed for their fistula response status at Week 24. No dose modifications are planned/permitted for participants in any of the study groups before assessment of the primary endpoint at Week 24. At Week 24, non-responders in"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "CTIS2023-504740-33-00",
+     "EUCTR2021-000491-10-NL",
+     "NL80774.028.22"
+    ],
+    "primaryOutcomeMeasures": [
+     "The primary endpoint of this study is the proportion of participants who achieve combined fistula remission at Week 2."
+    ],
+    "secondaryOutcomeMeasures": [
+     "-proportion of participants who achieve combined fistula remission at week 48 -proportion of participants who achieve clinically assessed fistula remission at week 24 -proportion of participants who achieve radiological fistula remission based on radiological findings assessed by MRI at week 24 -proportion of participants who achieve clinically assessed fistula response at week 24 -proportion of participants who achieve clinically assessed fistula response at week 12"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_FQX7IT3D3jwo4sDg0sPeOKac69v",
+    "nctId": null,
+    "registryId": "EUCTR2010-020137-10-IT",
+    "sourceRegistry": "euctr",
+    "sourceUrl": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020137-10",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=eudract_number:2010-020137-10",
+    "briefTitle": "An Open-Label, Multicenter, Efficacy and Safety Study to Evaluate Two Treatment Algorithms in Subjects with Moderate to Severe Crohn`s Disease. - CALM",
+    "officialTitle": "An Open-Label, Multicenter, Efficacy and Safety Study to Evaluate Two Treatment Algorithms in Subjects with Moderate to Severe Crohn`s Disease. - CALM",
+    "briefSummary": "Main Objective: To demonstrate that tight control of disease activity using stringent criteria based on CDAI, hs-CRP, fecal Calprotectin, and corticosteroid use improves the rate of mucosal healing at Week 56, as compared to management using less stringent criteria based on CDAI and corticosteroid use.\n\nSecondary Objective: To assess the pharmacokinetics (PK) of adalimumab following subcutaneous administration.",
+    "acronym": null,
+    "phase": "PHASE3",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2010-11-07",
+    "primaryCompletionDate": null,
+    "completionDate": "2017-01-05",
+    "lastUpdateDate": "2026-11-09",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 240,
+    "enrollmentType": null,
+    "sponsorName": "Abbott GmBH & Co. KG",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Abbott GmBH & Co. KG",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_Ljxfm4K2pWuXXC2CVqQCsXAdgdb",
+      "name": "Abbott (United States)",
+      "rorId": "0052svj16",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn`s disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "HUMIRA*SC 2SIR+F 40MG 0,8ML+2T",
+     "Adalimumab",
+     "Azathioprin-ratiopharm 25 mg",
+     "Azathioprine",
+     "Azathioprine - ratiopharm 50 mg",
+     "Decortin 5 mg",
+     "Prednisone",
+     "Decortin 20 mg"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "FR",
+     "HU",
+     "CZ",
+     "BE",
+     "ES",
+     "LT",
+     "AT",
+     "NL",
+     "DE",
+     "GB",
+     "IT",
+     "SE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "M11-271",
+     "2010-020137-10-GB"
+    ],
+    "primaryOutcomeMeasures": [
+     "Primary end point(s): The primary efficacy variable is the proportion of subjects with mucosal healing (CDEIS < 4) and no deep ulcerations on ileocolonoscopy (absence of all deep ulcerations in all segments explored in CDEIS) at Week 56."
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": null,
+    "maxAgeYears": null,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_D9ud2GtEHbBd95DKtXLVeq90wgL",
+    "nctId": null,
+    "registryId": "ChiCTR2500106175",
+    "sourceRegistry": "chictr",
+    "sourceUrl": "https://www.chictr.org.cn/showproj.html?proj=279774",
+    "url": "https://www.chictr.org.cn/showproj.html?proj=279774",
+    "briefTitle": "A Multicenter, Single-arm Study to Evaluate the Efficacy and Safety of Anjianning\u00ae in Adult Patients with Moderately to Severely Active Crohn 's Disease in the Real-world",
+    "officialTitle": "A Multicenter, Single-arm Study to Evaluate the Efficacy and Safety of Anjianning\u00ae in Adult Patients with Moderately to Severely Active Crohn 's Disease in the Real-world",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE4",
+    "overallStatus": "NOT_YET_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2025-08-01",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 60,
+    "enrollmentType": null,
+    "sponsorName": "The Second Affiliated Hospital of AFMU",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "The Second Affiliated Hospital of AFMU",
+     "type": "OTHER",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn 's disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Adalimumab Solution for Injection"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "CN"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Proportion of CD patients achieving clinical remission and clinical response",
+     "Proportion of subjects who discontinue corticosteroids and achieve clinical remission"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,1046 @@
+{
+ "core": "trialcore",
+ "query": "gsk-1995057 Crohn",
+ "response": {
+  "data": [
+   {
+    "amassId": "AMTC_2rTJj9IJjeZiBPkIEuocA2Q5liC",
+    "nctId": "NCT01587807",
+    "registryId": "NCT01587807",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01587807",
+    "url": "https://clinicaltrials.gov/study/NCT01587807",
+    "briefTitle": "A Study to Investigate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of Single Doses of Inhaled GSK1995057",
+    "officialTitle": "A Two-part, Randomised, Placebo-controlled Study to Investigatethe Safety, Tolerability, Pharmacokinetics and Pharmacodynamicsof Single Doses of Inhaled GSK1995057 in Healthy Subjects",
+    "briefSummary": "GSK1995057 is a fully human, single domain antibody directed against the TNFR1 receptor. The purpose of this study is to investigate the safety, tolerability and pharmacokinetics of inhaled GSK1995057 in healthy subjects. The study will be in two parts. Part 1 is a single-dose escalating design of 5 sequential cohorts of healthy subjects. Part 2 is a single-dose, parallel group design comprising 2 groups of healthy subjects assessing the effect of GSK1995057 on lung inflammation following inhaled LPS challenge. Actual dose administered in Part 2 will be determined from emerging safety and PK data from Part 1 and Study TFR110951.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2012-03-28",
+    "primaryCompletionDate": "2012-11-19",
+    "completionDate": "2012-11-19",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 53,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Respiratory Disorders"
+    ],
+    "conditionMeshTerms": [
+     "Infections",
+     "Lung Injury",
+     "Respiration Disorders"
+    ],
+    "interventionTypes": [
+     "DRUG",
+     "PROCEDURE"
+    ],
+    "interventionNames": [
+     "LPS",
+     "bronchoalveolar lavage",
+     "Placebo",
+     "GSK1995057"
+    ],
+    "interventionMeshTerms": [
+     "Bronchoalveolar Lavage",
+     "GSK1995057"
+    ],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [
+     "Infection, Quality of Life, lung injury"
+    ],
+    "orgStudyId": "116236",
+    "secondaryIds": [
+     "2011-005245-13"
+    ],
+    "primaryOutcomeMeasures": [
+     "Concentration of GSK1995057 in lung epithelial lining fluid after inhalation of a single dose",
+     "Effect of single inhaled doses of GSK1995057 on biomarkers in BAL",
+     "Effect of single inhaled doses of GSK1995057 on biomarkers",
+     "Levels and specificity of anti-GSK1995057 binding antibodies.",
+     "Plasma pharmacokinetics of ascending single inhaled doses of GSK1995057",
+     "Safety and tolerability of ascending single inhaled doses of GSK1995057",
+     "To explore the GSK1995057 PK-PD relationship",
+     "Urine pharmacokinetics of single inhaled doses of GSK1995057"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "OTHER",
+    "designMasking": "SINGLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 6",
+      "description": "high dose of GSK1995057 or placebo followed by an inhaled LPS challenge and BAL sampling procedure."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 5",
+      "description": "single inhaled dose GSK1995057 (dose 4) with bronchoalveolar lavage (BAL)sampling procedure conducted approximately 30 minutes post GSK1995057 dose"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 1",
+      "description": "single inhaled dose of GSK1995057 (dose 1) or placebo"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 2",
+      "description": "single inhaled dose of GSK1995057 (dose 2) or placebo"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 3",
+      "description": "single inhaled dose of GSK1995057 (dose 3) or placebo"
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Cohort 4",
+      "description": "single inhaled dose of GSK1995057 (dose 4) or placebo"
+     }
+    ],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_1NnAf7eKTLVyS6fKZMtfRYOcgZr",
+    "nctId": "NCT01476046",
+    "registryId": "NCT01476046",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01476046",
+    "url": "https://clinicaltrials.gov/study/NCT01476046",
+    "briefTitle": "Safety Study of GSK1995057 Given as Single and Repeat Intravenous Doses in Healthy Subjects.",
+    "officialTitle": "A Two-part, Randomised, Placebo-controlled Study to Investigate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamicsof Single and Repeat Doses of Intravenously Infused GSK1995057 in Healthy Subjects.",
+    "briefSummary": "The main purpose of the study is to see how safe GSK1995057 is and how well it is tolerated after dosing. The study will also investigate how GSK1995057 is taken up, metabolised (chemically broken down), distributed through the body and excreted, and what some of the effects of the study drug are.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2011-03-08",
+    "primaryCompletionDate": "2012-06-17",
+    "completionDate": "2012-06-17",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 56,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Respiratory Disorders"
+    ],
+    "conditionMeshTerms": [
+     "Acute Lung Injury",
+     "Respiration Disorders",
+     "Respiratory Distress Syndrome"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "GSK1995057 single dose",
+     "Placebo"
+    ],
+    "interventionMeshTerms": [
+     "GSK1995057"
+    ],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [
+     "Acute Lung Injury (ALI)",
+     "Acute Respiratory Distress Syndrome (ARDS)"
+    ],
+    "orgStudyId": "110951",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Change from baseline in blood pressure.",
+     "Change from baseline in body temperature.",
+     "Change from baseline in heart function",
+     "Change from baseline in heart function.",
+     "Change from baseline in heart function.",
+     "Change from baseline in heart rate.",
+     "Change from baseline in laboratory safety data.",
+     "Change from baseline in lung function.",
+     "Change from baseline in respiration rate.",
+     "Occurance of adverse events."
+    ],
+    "secondaryOutcomeMeasures": [
+     "Bronchoalveolar lavage fluid (BALF) (saline flushed into and then collected from a lung) pharmacokinetics.",
+     "Effect of GSK1995057 on host immunity and immunological function",
+     "Effects of GSK1995057 on host immunity and immunological function",
+     "Immunogenic effect of GSK1995057",
+     "Plasma pharmacokinetics of GSK1995057",
+     "Urine pharmacokinetics of GSK1995057"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 55,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "DIAGNOSTIC",
+    "designMasking": "SINGLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "GSK1995057",
+      "description": "Single intravenous dose"
+     },
+     {
+      "type": "PLACEBO_COMPARATOR",
+      "title": "Placebo",
+      "description": "Single intravenous dose"
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_SQzI2ePezh56GWs9ovU5MD8Mn6w",
+    "nctId": "NCT01818024",
+    "registryId": "NCT01818024",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01818024",
+    "url": "https://clinicaltrials.gov/study/NCT01818024",
+    "briefTitle": "A Study to Investigate the Safety Tolerability Pharmacokinetics, and Pharmacodynamics of Inhaled and Intravenous GSK2862277 in Healthy Volunteers",
+    "officialTitle": "A Three Part, Randomised, Placebo-controlled Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single and Repeat Doses of Inhaled and Intravenous GSK2862277 in Healthy Volunteers",
+    "briefSummary": "This will be a 3 part study to investigate the safety, tolerability, pharmacokinetics and pharmacodynamics of single and repeat doses of GSK2862277 administered via inhalation (IH) or intravenous (IV) routes in healthy subjects.\nPart 1 of this study will involve an initial assessment of safety, tolerability and pharmacokinetics of GSK286227, via single escalating intravenous doses, compared to a predecessor molecule, GSK1995057. After completion of Part 1 an interim data review will occur which will assess key comparability criteria to inform progression to Part 2 of the study.\nPart 2 of the study will involve single doses of GSK2862277 at a level predicted to be at or close to therapeutic dose levels. Part 2 will investigate both intravenous and inhaled routes of administration, in sequential manner, respectively. An interim data review will also occur after completion of Part 2, where all data accumulated previously will be assessed to examine appropriateness to progress to Part 3.\nPart 3 of the study will involve 5 days of repeat dosing via both inhaled and intravenous routes using the same dose administered in Part 2.",
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2013-02-22",
+    "primaryCompletionDate": "2013-10-25",
+    "completionDate": "2013-10-25",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 54,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "GlaxoSmithKline",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "GlaxoSmithKline",
+     "type": "INDUSTRY",
+     "organization": {
+      "amassId": "AMOC_OljGT72YmzifaKCdGn0b4arSqN9",
+      "name": "GlaxoSmithKline (United Kingdom)",
+      "rorId": "01xsqw823",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Respiratory Disorders"
+    ],
+    "conditionMeshTerms": [
+     "Lung Injury",
+     "Respiration Disorders"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "Repeat IH dose selected of GSK2862277 from Part 2",
+     "Single IH dose of GSK2862277",
+     "Repeat IV dose of GSK2862277",
+     "Single IV dose of GSK2862277",
+     "Matching placebo repeat dose IH",
+     "Matching placebo single dose IH",
+     "Matching placebo repeat dose IV infusion",
+     "Matching placebo single dose IV infusion"
+    ],
+    "interventionMeshTerms": [
+     "Infusions, Intravenous"
+    ],
+    "facilityCountries": [
+     "GB"
+    ],
+    "keywords": [
+     "domain antibody",
+     "healthy volunteer",
+     "Lung injury",
+     "TNFR1"
+    ],
+    "orgStudyId": "116343",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Immunogenicity in subjects receiving repeat IV or IH dose of GSK2862277 in Part 3",
+     "Immunogenicity in subjects receiving single IV or IH dose of GSK2862277 in Part 1 and Part 2",
+     "Safety and tolerability of repeat IV or IH dose of GSK2862277 as assessed by laboratory tests in Part 3",
+     "Safety and tolerability of repeat IV or IH dose of GSK2862277 assessed by ECG in Part 3",
+     "Safety and tolerability of repeat IV or IH dose of GSK2862277 assessed by number of subjects with AEs in Part 3",
+     "Safety and tolerability of repeat IV or IH dose of GSK2862277 assessed by spirometry monitoring in Part 3",
+     "Safety and tolerability of repeat IV or IH dose of GSK2862277 assessed by vital signs in Part 3",
+     "Safety and tolerability of single IV dose of GSK2862277 as assessed by measurement of plasma cytokines in Part 1",
+     "Safety and tolerability of single IV or IH dose of GSK2862277 assessed by ECG in Part 1 and Part 2",
+     "Safety and tolerability of single IV or IH dose of GSK2862277 assessed by laboratory tests in Part 1 and Part 2",
+     "Safety and tolerability of single IV or IH dose of GSK2862277 assessed by number of subjects with adverse events (AE)s in Part 1 and Part 2",
+     "Safety and tolerability of single IV or IH dose of GSK2862277 assessed by spirometry monitoring in Part 1 and Part 2",
+     "Safety and tolerability of single IV or IH dose of GSK2862277 assessed by vital signs in Part 1 and Part 2"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Change from baseline in IL-8 expression in ex vivo WBA in subjects receiving single IV 0.05 mg/kg dose of GSK2862277 in Part 1 in Cohort1c",
+     "Composite of urine parameters in subjects receiving single IV 2 mg/kg dose of GSK2862277 in Part 2 in Cohort 2a",
+     "PK parameters in subjects receiving repeat IH dose of GSK2862277 in Part 3 Cohort 3b",
+     "PK parameters in subjects receiving repeat IV dose of GSK2862277 in Part 3 Cohort 3a",
+     "PK parameters in subjects receiving single IV dose of GSK2862277 in Part 1",
+     "Pharmacodynamic and immune function biomarkers in serum of subjects receiving repeat IV or IH dose of GSK2862277in Part 3",
+     "Pharmacodynamic and immune function biomarkers in serum of subjects receiving single IV or IH dose of GSK2862277 in Part 1 and Part 2",
+     "Pharmacokinetic (PK) parameters in subjects receiving single IV or IH dose of GSK2862277 in Part 1 and Part 2"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 65,
+    "sex": "ALL",
+    "healthyVolunteers": true,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "SINGLE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 3: Cohort 3a GSK2862277",
+      "description": "IV dose of GSK2862277 (decided from Part 2) as a continuous infusion over 1 hour for daily 5 days."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 3: Cohort 3b Placebo",
+      "description": "Matching placebo will be administered as IH daily for 5 days."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 3: Cohort 3a Placebo",
+      "description": "Matching placebo will be administered as IV infusion over 1 hour daily for 5 days."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 2: Cohort 2a Placebo",
+      "description": "Matching placebo will be administered as a continuous IV infusion over 1 hour."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 2: Cohort 2b Placebo",
+      "description": "Matching placebo will be administered."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 3: Cohort 3b GSK2862277",
+      "description": "Repeat IH dose of GSK2862277 (decided from Part 2) daily for 5 days."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 2: Cohort 2b GSK2862277",
+      "description": "Single IH dose of GSK2862277."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 2: Cohort 2a GSK2862277",
+      "description": "Single IV dose of GSK2862277 as a continuous infusion over 1 hour."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 1: Cohort 1a",
+      "description": "Single IV dose of GSK2862277 as a continuous infusion over 2 hours."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 1: Cohort 1b",
+      "description": "Single IV dose of GSK2862277 as a continuous infusion over 3 hours."
+     },
+     {
+      "type": "EXPERIMENTAL",
+      "title": "Part 1: Cohort 1c",
+      "description": "Single IV dose of GSK2862277 as a continuous infusion over 3 hours."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_NSWRX54qnRtDEK5YTsOLKre7uoa",
+    "nctId": null,
+    "registryId": "JPRN-jRCT2080223890",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "url": "https://jrct.mhlw.go.jp/latest-detail/jRCT2080223890",
+    "briefTitle": "Phase 2a clinical trial for Crohn disease using adrenomedullin",
+    "officialTitle": "Effects of adrenomedullin in biologics-resistant patients with Crohn disease: randomized, double-blind, placebo-controlled phase 2a clinical trial",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE2",
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2018-05-23",
+    "primaryCompletionDate": null,
+    "completionDate": "2019-11-22",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 24,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "University of Miyazaki",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "University of Miyazaki",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_3fK1SrPKR7Sd1gA2VyVhlVby56Y",
+      "name": "University of Miyazaki",
+      "rorId": "0447kww10",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "investigational material(s) Generic name etc : adrenomedullin INN of investigational material : adrenomedullin Therapeutic category code : 249 Other hormone preparations (including antihormone preparations) Dosage and Administration for Investigational material : 8 hours infusion per day control material(s) Generic name etc : placebo INN of investigational material : placebo Therapeutic category code : --- Other Dosage and Administration for Investigational material : 8 hours infusion per day"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "JapicCTI-183947"
+    ],
+    "primaryOutcomeMeasures": [
+     "efficacy change of CDAI at week 8"
+    ],
+    "secondaryOutcomeMeasures": [
+     "safety efficacy change of CDAIat week 4 and 6 effective rate of CDAI at week 8 endoscopic evaluation (SESCD) at week 8 change of CRP at week 4 and 8 fecal immunochemical test and calprotectin at week 1"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 75,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_KasM0Iav6GvyBnNdFzFcNtx1Hkl",
+    "nctId": null,
+    "registryId": "NL-OMON31150",
+    "sourceRegistry": "ictrp_nl",
+    "sourceUrl": "https://onderzoekmetmensen.nl/en/trial/31150",
+    "url": "https://onderzoekmetmensen.nl/en/trial/31150",
+    "briefTitle": "Bone Marrow Derived Mesenchymal Stem Cells for the Treatment of Refractory Crohn*s Disease",
+    "officialTitle": "Bone Marrow Derived Mesenchymal Stem Cells for the Treatment of Refractory Crohn*s Disease - MSC and CD",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-01-28",
+    "primaryCompletionDate": null,
+    "completionDate": null,
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 10,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Leids Universitair Medisch Centrum",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Leids Universitair Medisch Centrum",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_NKASvLgQosWvZRkIVGbjEtaTmW2",
+      "name": "Leiden University Medical Center",
+      "rorId": "05xvt9f17",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn's Disease",
+     "morbus Crohn"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "MSC infusion: two doses of 2.0 x 106 MSCs per kilogram body weight, intravenously, 7 days apart"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [
+     "EUCTR2007-001655-18-NL",
+     "NL18873.000.07"
+    ],
+    "primaryOutcomeMeasures": [
+     "1 Safety: rate of (serious) adverse events in the study population 2 Feasibility: determination of the number of expanded MSCs in relation to the amount of bone marrow collected, number of passages required and time to reach study target doses."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1 Induction of clinical response (reduction of CDAI > 70) or clinical remission (CDAI below 150) at six weeks. 2 Mucosal healing at six weeks. 3 Biological response (CRP reduction) at six weeks."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 99,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_K03dSPoAHNBSFw5G8Zsb7nsyzvt",
+    "nctId": "NCT03917303",
+    "registryId": "NCT03917303",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT03917303",
+    "url": "https://clinicaltrials.gov/study/NCT03917303",
+    "briefTitle": "Control Crohn Safe Trial",
+    "officialTitle": "Control Crohn Safe With Episodic Adalimumab Monotherapy as First Line Treatment Study.",
+    "briefSummary": "Crohn's disease (CD) is a chronic disease with a heterogeneous clinical presentation, relapse rate and treatment response. Insufficient control of mucosal inflammation results in irreversible bowel damage and complications and at present no markers are available to predict such a complicated disease course at diagnosis. Therefore, to prevent overtreatment of low risk patients, step-up treatment with subsequent introduction of corticosteroids, thiopurines maintenance and TNF-blockers if a previous category fails is standard care. Combination treatment with thiopurines and a TNF-blocker is more effective than monotherapy but associated with a higher risk for infectious complications. Landmark studies convincingly showed an improved long-term outcome if the TNF-blocker infliximab is introduced early after diagnosis. The standard step-care approach thus prolongs steroid exposure and delays start of disease modifying biologicals in high risks patients. Given the higher efficacy of combination therapy with a thiopurine of infliximab and potential allergic reactions and lower response rates after re-initiation of this chimeric biological, temporary monotherapy with this TNF-blocker has not been studied as first line treatment before. Adalimumab is a humanised monoclonal antibody and subsequently, combination therapy of adalimumab + thiopurines has only a marginal effect on anti-drug anti-body formation. Furthermore, combination therapy with adalimumab does not enhance the clinical response. Therefore, periodic treatment with adalimumab in combination with close monitoring after drug-discontinuation, in newly diagnosed CD might improve outcome, reduce drug-related side effects while still preventing overtreatment.\nThe aim of this study is to compare the long-term efficacy and safety of periodic adalimumab as initial treatment in newly diagnosed CD patients compared to standard step-care with corticosteroid/budesonide as the initial treatment",
+    "acronym": "CoCroS",
+    "phase": "PHASE4",
+    "overallStatus": "UNKNOWN",
+    "lastKnownStatus": "RECRUITING",
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2019-12-23",
+    "primaryCompletionDate": "2024-05-31",
+    "completionDate": "2026-09-30",
+    "lastUpdateDate": "2026-10-21",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 158,
+    "enrollmentType": "ESTIMATED",
+    "sponsorName": "Maastricht University Medical Center",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Maastricht University",
+     "ZonMw: The Netherlands Organisation for Health Research and Development"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Maastricht University Medical Center",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_8tGtj8nOmmcMOEJQYHakE6jPeNR",
+      "name": "Maastricht University Medical Centre",
+      "rorId": "02d9ce178",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Maastricht University",
+      "organization": {
+       "amassId": "AMOC_76F86H2xqCiyUytXHDROzU3xBop",
+       "name": "Maastricht University",
+       "rorId": "02jz4aj89",
+       "root": null
+      }
+     },
+     {
+      "nameRaw": "ZonMw: The Netherlands Organisation for Health Research and Development",
+      "organization": {
+       "amassId": "AMOC_SoGsGpnfeH070dQTmdkQAjnBcs",
+       "name": "ZonMw, The Dutch Organisation for knowledge and innovation in health, healthcare and well-being",
+       "rorId": "01yaj9a77",
+       "root": null
+      }
+     }
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "standard step-up care",
+     "Adalimumab"
+    ],
+    "interventionMeshTerms": [
+     "Adalimumab"
+    ],
+    "facilityCountries": [
+     "NL"
+    ],
+    "keywords": [],
+    "orgStudyId": "NL64005.068.18",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Number of yearly-quarters of corticosteroid free remission as a measure of treatment efficacy"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Corticosteroid use",
+     "Cumulative structural bowel damage as a measure of disease progression",
+     "Endoscopic remission as assessed by SES-CD",
+     "Incidence of drug related serious adverse events",
+     "Incidence of serious disease related adverse events",
+     "Integer amount of direct health care costs (in \u20ac)",
+     "Integer amount of indirect health care costs (in \u20ac)",
+     "Quality of life as assessed by QoL EQ-5D-5L questionnaire",
+     "Time to remission"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 70,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "RANDOMIZED",
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "armGroups": [
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Adalimumab",
+      "description": "Episodic adalimumab monotherapy as first line treatment for 6 months"
+     },
+     {
+      "type": "ACTIVE_COMPARATOR",
+      "title": "Standard step-up care",
+      "description": "Step-up care as first line treatment, starting with corticosteroids."
+     }
+    ],
+    "oversightHasDmc": false
+   },
+   {
+    "amassId": "AMTC_CvhFx3N3E09kEHu8rdCB9axIWhm",
+    "nctId": null,
+    "registryId": "JPRN-UMIN000023525",
+    "sourceRegistry": "jprn",
+    "sourceUrl": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000027096",
+    "briefTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease",
+    "officialTitle": "Phase I/II clinical trial for aGalCer resembling medicine,OCH in patients with Crohn s disease - OCH NCNP1",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": "PHASE1",
+    "overallStatus": "ACTIVE_NOT_RECRUITING",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": null,
+    "primaryCompletionDate": null,
+    "completionDate": "2019-03-08",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": true,
+    "enrollment": 12,
+    "enrollmentType": null,
+    "sponsorName": "School of Medicine, Keio University Department of Internal Medicine",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "School of Medicine, Keio University Department of Internal Medicine",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_74cUysEMUBO2bv8pQDcwQU3hFjH",
+      "name": "Keio University",
+      "rorId": "02kn6nx58",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Cohort A (0.3mg daily) 4 cases Cohort B (3mg daily) 4 cases Cohort C (6mg daily) 4 cases"
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "JP"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Adverse event"
+    ],
+    "secondaryOutcomeMeasures": [
+     "Clinical efficacy Pharmacokinetics of OCH Pharmacodynamics of OCH"
+    ],
+    "minAgeYears": 16,
+    "maxAgeYears": 70,
+    "sex": null,
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": "PARALLEL",
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_60bpavkrFyx6MCFviDJOjMGFRVo",
+    "nctId": null,
+    "registryId": "DRKS00011811",
+    "sourceRegistry": "drks",
+    "sourceUrl": "http://drks.de/search/en/trial/DRKS00011811",
+    "url": "http://drks.de/search/en/trial/DRKS00011811",
+    "briefTitle": "Real World Effectiveness of Ustekinumab in Induction and Maintenance Therapy for Crohn\u00b4s Disease",
+    "officialTitle": "Real World Effectiveness of Ustekinumab in Induction and Maintenance Therapy for Crohn\u00b4s Disease - RUN-CD Study",
+    "briefSummary": null,
+    "acronym": null,
+    "phase": null,
+    "overallStatus": "COMPLETED",
+    "lastKnownStatus": null,
+    "studyType": "OBSERVATIONAL",
+    "startDate": "2017-04-05",
+    "primaryCompletionDate": null,
+    "completionDate": "2023-03-31",
+    "lastUpdateDate": "2026-11-04",
+    "createDate": "2026-07-02",
+    "hasResults": false,
+    "enrollment": 900,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "CED Service GmbH",
+    "sponsorType": "INDUSTRY",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "CED Service GmbH",
+     "type": "INDUSTRY",
+     "organization": null
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn disease [regional enteritis]"
+    ],
+    "conditionMeshTerms": [],
+    "interventionTypes": [],
+    "interventionNames": [
+     "Group 1: CD-patients (age at enrollment: 18-80 years) with initiation of new ustekinumab therapy in biologic-naive patients. The patients are observed within their normal treatment. Three years of data are raised to the medication, diagnosis and quality of life. Group 2: CD-patients (age at enrollment: 18-80 years) receiving a newly introduced Ustekinumab therapy. A prior therapy with 1 biologics is allowed. The patients are observed within their normal treatment. Three years of data are raised to the medication, diagnosis and quality of life. Group 3: CD-patients (age at enrollment: 18-80 years) receiving a newly introduced Ustekinumab therapy. A prior therapy with =2 biologic is allowed. The patients are observed within their normal treatment. Three years of data are raised to the medication, diagnosis and quality of life. Group 4: CD-patients (age at enrollment: 18-80 years) receiving a newly introduced biologics therapy other than Ustekinumab in biologic-naive patients. The patients are observed within their normal treatment. Three years of data are raised to the medication, diagnosis and quality of life. Group 5: CD-patients (age at enrollment: 18-80 years) receiving a newly introduced biologics therapy other than Ustekinumab. A prior therapy with with 1 biologic is allowed. The patients are observed within their normal treatment. Three years of data are raised to the medication, diagnosis and quality of life. Group 6: CD-patients (age at enrollment: 18-80 years) receiving a newly introduced biologics therapy other than Ustekinumab. A prior therapy with =2 biologics is allowed. The patients are observed within their normal treatment. Three years of data are raised to the medication, diagnosis and quality of life."
+    ],
+    "interventionMeshTerms": [],
+    "facilityCountries": [
+     "DE"
+    ],
+    "keywords": [],
+    "orgStudyId": null,
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Effectiveness of induction therapy (clinical remission HBI (Harvey-Bradshaw Index for assessment of disease activity) = 4) at week 16 in CD-patients treated with Ustekinumab."
+    ],
+    "secondaryOutcomeMeasures": [
+     "1.Effectiveness of induction therapy (clinical remission HBI (Harvey-Bradshaw Index for assessment of disease activity) = 4) at week 8 in CD-patients treated with Ustekinumab vs. anti-TNF/Vedolizumab. 2. Effectiveness of maintenance therapy up to 3 years in CD-patients treated with Ustekinumab vs. anti-TNF/Vedolizumab. 3. Effectiveness of Ustekinumab in different subpopulations, e.g. based on prior biologics therapy or clinical parameters/phenotype at baseline in comparison with the other biologics-group. 4. Identification of baseline predictors for clinical remission in induction and maintenance therapy in a multivariate analysis. 5. Descriptive analysis of disease course (disease activity, phenotype, use of indicator drugs (e.g. steroids), co-morbidities) and adverse events. 6. Generation of health economic and Quality of Life (QoL) data in a half-years rhythm within 3 years (hospitalizations, disability, cost of treatment, quality of life), and to compare groups of patients well-balanced for different parameters (HBI, age, previous therapies) in an additional subanalysis."
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 80,
+    "sex": "ALL",
+    "healthyVolunteers": null,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": null,
+    "designInterventionModel": null,
+    "designPrimaryPurpose": null,
+    "designMasking": null,
+    "resultsFirstPostDate": null,
+    "whyStopped": null,
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [],
+    "oversightHasDmc": null
+   },
+   {
+    "amassId": "AMTC_5SIhpfijj0BmGwksjh86aXNuyDE",
+    "nctId": "NCT01836289",
+    "registryId": "NCT01836289",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01836289",
+    "url": "https://clinicaltrials.gov/study/NCT01836289",
+    "briefTitle": "High-dose Cyclophosphamide for Severe Refractory Crohn Disease",
+    "officialTitle": "High-dose Cyclophosphamide for Severe Refractory Crohn Disease",
+    "briefSummary": "This research is being done to see if people with Crohn's disease who receive high-dose cyclophosphamide have an improvement of their disease, how long the benefit may last, and how safe cyclophosphamide is. This study is for patient with medically refractory disease that is not easily amenable to surgery.\nCyclophosphamide is an FDA-approved chemotherapy medication that is also frequently used to treat autoimmune illness; use of cyclophosphamide for autoimmune disease is not approved by the FDA. An autoimmune illness is when the immune system mistakenly attacks self, targeting the cells, tissues, and organs of a person's own body. There are many different autoimmune diseases and they can each affect the body is different ways. Crohn's disease is an autoimmune disease that primarily affects the small and large intestines. High dose-cyclophosphamide has been successfully used to treat Crohn's, primarily as part of a conditioning regimen for autologous stem cell transplantation. However, this therapy is limited in Crohn's because of it's serious infectious risks. This current study involves using high-dose cyclophosphamide without need for stem cell transplantation. This appears to be a safer approach in other autoimmune illnesses that have been studied.",
+    "acronym": null,
+    "phase": "PHASE1/PHASE2",
+    "overallStatus": "WITHDRAWN",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2015-03-31",
+    "primaryCompletionDate": "2018-03-31",
+    "completionDate": "2018-03-31",
+    "lastUpdateDate": "2026-10-27",
+    "createDate": "2026-04-15",
+    "hasResults": false,
+    "enrollment": 0,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Johns Hopkins University",
+    "sponsorType": "OTHER",
+    "collaborators": [],
+    "sponsorMetadata": {
+     "nameRaw": "Johns Hopkins University",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_N1dpI0zRnvCJzz703T6mrIBjzS0",
+      "name": "Johns Hopkins University",
+      "rorId": "00za53h95",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [],
+    "conditions": [
+     "Crohn Disease",
+     "Crohn's Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "High-dose Cyclophosphamide"
+    ],
+    "interventionMeshTerms": [
+     "Cyclophosphamide"
+    ],
+    "facilityCountries": [],
+    "keywords": [],
+    "orgStudyId": "NA_00052668",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "Evaluation of safety of the High-Dose Cyclophosphamide (HDC) protocol"
+    ],
+    "secondaryOutcomeMeasures": [
+     "HDC-Induced Mucosal Healing",
+     "HDC-Induced Steroid-free remission",
+     "Improvement in patient reported quality of life",
+     "Molecular Mechanisms of High-dose Cyclophosphamide (HiCy) Therapy"
+    ],
+    "minAgeYears": 18,
+    "maxAgeYears": 100,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "ADULT",
+     "OLDER_ADULT"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": null,
+    "whyStopped": "Too difficult to recruit given new Crohn's medications approved",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "High-dose Cyclophosphamide",
+      "description": "High-dose Cyclophosphamide"
+     }
+    ],
+    "oversightHasDmc": true
+   },
+   {
+    "amassId": "AMTC_IcCrLPK1YM9Pw9pdiwYtjaDCNrk",
+    "nctId": "NCT00764699",
+    "registryId": "NCT00764699",
+    "sourceRegistry": "clinicaltrials_gov",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT00764699",
+    "url": "https://clinicaltrials.gov/study/NCT00764699",
+    "briefTitle": "Effect of Increlex\u00ae on Children With Crohn Disease",
+    "officialTitle": "Effect of Increlex\u00ae on Children With Crohn Disease",
+    "briefSummary": "Patients with Crohn disease often have poor weight gain and short stature, yet the etiology of the poor growth is not well defined. Studies in chronically ill patients who do not have Crohn disease have suggested that inflammation causes IGF-1 deficiency due to inadequate IGF-1 generation. Previous studies of GH use in Crohn patients have demonstrated improvement in linear growth, weight and bone mineralization. However, GH can cause glucose intolerance in chronically ill children, particularly those who require treatment with corticosteroids. Recently the FDA has approved recombinant IGF-1 (rhIGF) for treatment of IGF-1 deficient short stature. This medication has not been studied in Crohn disease. The purpose of this study is to test the hypothesis that poor growth in Crohn disease is associated abnormal IGF-1 generation which leads to poor linear growth, decreased weight and osteoporosis and that replacement of IGF-1 with rhIGF will correct growth and improve bone density. To test our hypothesis we will recruit 20 patients with Crohn disease from our pediatric gastroenterology practice. Each will have been previously diagnosed with Crohn disease for a minimum of one year and will be studied at baseline and six month intervals for one year while on treatment with Increlex.",
+    "acronym": null,
+    "phase": "PHASE2/PHASE3",
+    "overallStatus": "TERMINATED",
+    "lastKnownStatus": null,
+    "studyType": "INTERVENTIONAL",
+    "startDate": "2008-10-31",
+    "primaryCompletionDate": "2010-05-31",
+    "completionDate": "2010-05-31",
+    "lastUpdateDate": "2026-11-12",
+    "createDate": "2026-04-15",
+    "hasResults": true,
+    "enrollment": 3,
+    "enrollmentType": "ACTUAL",
+    "sponsorName": "Nationwide Children's Hospital",
+    "sponsorType": "OTHER",
+    "collaborators": [
+     "Tercica"
+    ],
+    "sponsorMetadata": {
+     "nameRaw": "Nationwide Children's Hospital",
+     "type": "OTHER",
+     "organization": {
+      "amassId": "AMOC_9IvE6WCJR8KuVigXd78pes3JJs8",
+      "name": "Nationwide Children's Hospital",
+      "rorId": "003rfsp33",
+      "root": null
+     }
+    },
+    "collaboratorsMetadata": [
+     {
+      "nameRaw": "Tercica",
+      "organization": null
+     }
+    ],
+    "conditions": [
+     "Crohn Disease"
+    ],
+    "conditionMeshTerms": [
+     "Crohn Disease",
+     "Inflammatory Bowel Diseases"
+    ],
+    "interventionTypes": [
+     "DRUG"
+    ],
+    "interventionNames": [
+     "rhIGF (Increlex)"
+    ],
+    "interventionMeshTerms": [
+     "mecasermin"
+    ],
+    "facilityCountries": [
+     "US"
+    ],
+    "keywords": [
+     "inflammatory bowel disease",
+     "poor growth"
+    ],
+    "orgStudyId": "IRB08-00213",
+    "secondaryIds": [],
+    "primaryOutcomeMeasures": [
+     "The Primary Outcome Variable for the Monitoring Study (Baseline, Six Months and Disease Exacerbation) Will be Longitudinal Growth as Measured by Height Velocity"
+    ],
+    "secondaryOutcomeMeasures": [],
+    "minAgeYears": 5,
+    "maxAgeYears": 15,
+    "sex": "ALL",
+    "healthyVolunteers": false,
+    "ageGroups": [
+     "CHILD"
+    ],
+    "designAllocation": "NA",
+    "designInterventionModel": "SINGLE_GROUP",
+    "designPrimaryPurpose": "TREATMENT",
+    "designMasking": "NONE",
+    "resultsFirstPostDate": "2018-03-02",
+    "whyStopped": "PI left institution",
+    "isFdaRegulatedDrug": null,
+    "isFdaRegulatedDevice": null,
+    "armGroups": [
+     {
+      "type": "EXPERIMENTAL",
+      "title": "rhIGF",
+      "description": "Treatment with rhIGF (Increlex)"
+     }
+    ],
+    "oversightHasDmc": false
+   }
+  ]
+ }
+}
