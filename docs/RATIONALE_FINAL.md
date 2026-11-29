@@ -36,9 +36,11 @@ covers **all 29 Reactome top-level pathways**, so it cannot collapse onto cytoki
 usual failure mode of an association-led list.
 
 **Genes avoided.** We removed 228 of 6,497 genes by category (mitochondrial, ribosomal,
-histone, heat-shock, Ig and TCR segments, unnamed loci), flagged 957 as ambient-RNA contamination,
-and excluded pan-essential genes as untreatable; the filter also constrains the optimiser, which
-otherwise reached for ribosomal genes as cheap multi-pathway filler. Separately, we exclude genes on **direction** grounds. PTGS1 and PTGS2 rank 23rd and 16th of all
+histone, heat-shock, Ig and TCR segments, unnamed loci), and the same filter constrains the
+optimiser, which otherwise reached for ribosomal genes as cheap multi-pathway filler. Ambient-RNA
+(957 genes) and pan-essential flags discount *atlas* evidence rather than veto a gene: PPAT and
+DHFR stay on the list although every cell needs them, because DHFR is methotrexate's target and
+PPAT has tier-1 clinical precedence in IBD. Separately, we exclude genes on **direction** grounds. PTGS1 and PTGS2 rank 23rd and 16th of all
 IBD targets in Open Targets, with a clinical score of 0.99, yet the NSAIDs that block them
 precipitate relapse in about a fifth of patients (PMID 25314574), so inhibition is the wrong
 direction. Four more are blocked as guard-rails where trials failed, though none reached Open
