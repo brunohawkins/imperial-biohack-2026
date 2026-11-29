@@ -1,0 +1,6 @@
+variant,auroc_mean,auroc_sd,ap_mean
+druggability,0.6804,0.0050,0.1501
+druggability+expression,0.6822,0.0161,0.1605
+druggability+expression+knockout,0.6748,0.0120,0.1511
+druggability+expression+geneformer,0.6719,0.0150,0.1609
+druggability+expression+de+specificity,0.6678,0.0189,0.1592

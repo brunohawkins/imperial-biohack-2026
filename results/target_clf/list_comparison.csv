@@ -1,0 +1,7 @@
+list,proxy_hits_OTcrohn100,overlap,rank_quality,hit_recovery,pinnacle_positives,shared_with_v3,shared_with_v5_final,shared_with_OT_crohn_top100,shared_with_knockout_pca,shared_with_classifier_a,shared_with_classifier_b
+v3,49,17.15,10.00,27.15,36,100,59,49,8,8,44
+v5_final,75,26.25,12.87,39.12,17,59,100,75,8,10,24
+OT_crohn_top100,100,35.00,15.00,50.00,18,49,75,100,6,7,26
+knockout_pca,6,2.10,0.74,2.84,4,8,8,6,100,8,5
+classifier_a,7,2.45,1.40,3.85,10,8,10,7,8,100,10
+classifier_b,26,9.10,5.52,14.62,69,44,24,26,5,10,100

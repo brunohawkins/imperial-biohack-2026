@@ -1,0 +1,5 @@
+variant,null,observed_auroc,null_mean,null_sd,null_q95,p,n
+a,label,0.6372,0.4988,0.0326,0.5485,0.0050,200
+a,expression_matched,0.6372,0.4999,0.0323,0.5535,0.0050,200
+b,label,0.9734,0.4967,0.0341,0.5552,0.0050,200
+b,expression_matched,0.9734,0.4987,0.0315,0.5524,0.0050,200

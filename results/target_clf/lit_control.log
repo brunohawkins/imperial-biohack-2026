@@ -1,0 +1,51 @@
+  SF3A2      bystander       papers  0
+  SLC4A3     bystander       papers  0
+  ITGAV      strong biology  papers  6
+  CTHRC1     plausible       papers  4
+  XPO1       bystander       papers  0
+  TGFBI      plausible       papers  1
+  COX6C      bystander       papers  0
+  ABHD3      plausible       papers  1
+  EBP        strong biology  papers  7
+  PCYT1A     bystander       papers  0
+  HTT        bystander       papers  0
+  MT-CO1     bystander       papers  0
+  GPRC5A     plausible       papers  1
+  CYB5R3     bystander       papers  0
+  PSMB1      bystander       papers  0
+  PYGM       bystander       papers  0
+  FGF10      plausible       papers  1
+  TLK1       bystander       papers  0
+  MTHFD2     bystander       papers  0
+  MT1X       bystander       papers  0
+  PEBP1      plausible       papers  1
+  PCYT1B     bystander       papers  0
+  KLK1       plausible       papers  1
+  BAAT       plausible       papers  1
+  ACACB      bystander       papers  0
+  CD44       strong biology  papers 25
+  CKS1B      bystander       papers  0
+  SOCS1      strong biology  papers 21
+  MAPK1      strong biology  papers  6
+  KRT16      bystander       papers  0
+  GABRB1     bystander       papers  0
+  RFK        plausible       papers  1
+  OTUD3      strong biology  papers  6
+  DHCR7      plausible       papers  2
+  LY75       plausible       papers  2
+  PTH2R      bystander       papers  0
+  GABRA5     bystander       papers  0
+  APRT       bystander       papers  0
+  OGDH       plausible       papers  2
+  SGK1       strong biology  papers 10
+  ARHGAP22   bystander       papers  0
+  PRKAA1     bystander       papers  0
+  GLIPR2     bystander       papers  0
+  TNNI2      bystander       papers  0
+  STK38      plausible       papers  1
+  RHBDF2     strong biology  papers  3
+  APCS       bystander       papers  0
+  STK32A     bystander       papers  0
+  C8G        bystander       papers  0
+  MXI1       plausible       papers  1
+{'bystander': 28, 'plausible': 14, 'strong biology': 8}

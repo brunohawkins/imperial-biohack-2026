@@ -1,0 +1,37 @@
+1514 labelled genes in 650 groups (largest 80); Geneformer similarity on
+  a                      AUROC 0.660 ± 0.015  AP 0.158  (51 features)
+  a (logreg)             AUROC 0.703 ± 0.010
+  b                      AUROC 0.975 ± 0.003  AP 0.844  (76 features)
+  b (logreg)             AUROC 0.974 ± 0.003
+  expr_only              AUROC 0.599 ± 0.024  AP 0.140  (6 features)
+  knockout_only          AUROC 0.566 ± 0.006  AP 0.110  (23 features)
+  geneformer_only        AUROC 0.545 ± 0.016  AP 0.109  (15 features)
+  a_no_druggability      AUROC 0.590 ± 0.017  AP 0.129  (47 features)
+  a_plus_tract_clinical  AUROC 0.837 ± 0.005  AP 0.260  (55 features)
+  a_no_knockout          AUROC 0.661 ± 0.020  AP 0.161  (28 features)
+  null a/label: observed 0.637 vs null 0.499 ± 0.033 (q95 0.548), p = 0.0050
+  null a/expression_matched: observed 0.637 vs null 0.500 ± 0.032 (q95 0.554), p = 0.0050
+  null b/label: observed 0.973 vs null 0.497 ± 0.034 (q95 0.555), p = 0.0050
+  null b/expression_matched: observed 0.973 vs null 0.499 ± 0.031 (q95 0.552), p = 0.0050
+
+           list  proxy_hits_OTcrohn100  overlap  rank_quality  hit_recovery  pinnacle_positives
+             v3                     49    17.15     10.000990     27.150990                  36
+       v5_final                     75    26.25     12.873267     39.123267                  17
+OT_crohn_top100                    100    35.00     15.000000     50.000000                  18
+   knockout_pca                      6     2.10      0.742574      2.842574                   4
+   classifier_a                      7     2.45      1.399010      3.849010                  10
+   classifier_b                     26     9.10      5.521782     14.621782                  69
+
+variant    w  proxy_hits  hit_recovery  pinnacle_hits  n_changed_vs_v3
+      a 0.10          52     28.206931             33                8
+      a 0.25          51     27.901485             31               20
+      a 0.50          45     25.186634             25               35
+      a 1.00          35     18.428218             26               61
+      a 2.00          13      6.783663             13               84
+      b 0.10          51     27.865842             36                4
+      b 0.25          51     27.845050             42               12
+      b 0.50          49     26.705446             48               19
+      b 1.00          40     22.046535             57               37
+      b 2.00          31     17.646040             65               50
+
+success: (a) beats both nulls p<0.05: True; blend(a, w=0.5) keeps proxy hits vs v3 (49): False

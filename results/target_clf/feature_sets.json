@@ -1,0 +1,105 @@
+{
+ "honest": [
+  "knockout_pca",
+  "knockout_gf",
+  "gf_context",
+  "de",
+  "specificity",
+  "expression",
+  "druggability"
+ ],
+ "sets": {
+  "knockout_pca": [
+   "ko_pca_margin",
+   "ko_pca_z",
+   "ko_pca_p_null",
+   "ko_pca_mean_rel",
+   "ko_pca_mean_dp",
+   "ko_pca_mean_dlogodds",
+   "ko_pca_mean_flip",
+   "ko_pca_frac_toward_healthy",
+   "ko_pca_best_label_margin",
+   "ko_pca_frac_labels_positive",
+   "ko_pca_in_hvg",
+   "ko_pca_weight",
+   "ko_pca_abs_weight"
+  ],
+  "knockout_gf": [
+   "ko_gf_margin",
+   "ko_gf_z",
+   "ko_gf_p_null",
+   "ko_gf_mean_rel",
+   "ko_gf_mean_dp",
+   "ko_gf_mean_dlogodds",
+   "ko_gf_mean_flip",
+   "ko_gf_frac_toward_healthy",
+   "ko_gf_best_label_margin",
+   "ko_gf_frac_labels_positive"
+  ],
+  "gf_context": [
+   "gfctx_shift",
+   "gfctx_norm",
+   "gfctx_log_cells"
+  ],
+  "de": [
+   "de_best",
+   "de_n_celltypes_repl",
+   "de_best_lfc",
+   "de_up_any",
+   "de_max_stat",
+   "de_min_stat",
+   "de_max_score",
+   "de_n_replicated",
+   "de_max_lfc",
+   "de_neglog10_padj"
+  ],
+  "specificity": [
+   "spec_state_score",
+   "spec_state_log2",
+   "spec_tau_focus"
+  ],
+  "expression": [
+   "expr_log_max_cpm_inflamed",
+   "expr_log_mean_cpm_inflamed",
+   "expr_log_focus_max_cpm",
+   "expr_log_epi_plasma_cpm",
+   "expr_detection_inflamed",
+   "expr_mean_rank_pos"
+  ],
+  "druggability": [
+   "drug_sm_discovery",
+   "drug_ab_accessible",
+   "drug_is_secreted",
+   "drug_is_in_membrane"
+  ],
+  "tract_clinical": [
+   "tract_sm_clinical",
+   "tract_ab_clinical",
+   "tract_other_clinical",
+   "tract_score"
+  ],
+  "prior": [
+   "ot_overall",
+   "ot_genetic_association",
+   "ot_clinical",
+   "ot_literature",
+   "ot_animal_model",
+   "clin_score",
+   "paper_gwas",
+   "s_gen",
+   "s_clin",
+   "s_lr",
+   "coloc_pph4",
+   "s_prec",
+   "s_amass",
+   "ot_assoc_crohn_disease",
+   "ot_assoc_inflammatory_bowel_disease",
+   "ot_assoc_ulcerative_colitis",
+   "cd_ot_overall",
+   "cd_ot_genetic_association",
+   "cd_ot_clinical",
+   "cd_ot_literature",
+   "max_clinical_stage"
+  ]
+ }
+}

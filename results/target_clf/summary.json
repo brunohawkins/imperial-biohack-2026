@@ -1,0 +1,165 @@
+{
+ "n_labelled": 1514,
+ "n_positive": 137,
+ "n_groups": 650,
+ "universe": 2390,
+ "cv": [
+  {
+   "variant": "a",
+   "model": "hgb",
+   "n_features": 51,
+   "auroc_mean": 0.6600883121564387,
+   "auroc_sd": 0.01527923310217638,
+   "ap_mean": 0.15847171633730991,
+   "auroc_seed0": 0.6372310481370163,
+   "ap_seed0": 0.14570548590947108,
+   "prevalence": 0.0904887714663144
+  },
+  {
+   "variant": "a",
+   "model": "logreg",
+   "n_features": 51,
+   "auroc_mean": 0.7029170576043341,
+   "auroc_sd": 0.010494085977552395,
+   "ap_mean": 0.18137651292774576,
+   "auroc_seed0": 0.6897306638254113,
+   "ap_seed0": 0.17430212460602876,
+   "prevalence": 0.0904887714663144
+  },
+  {
+   "variant": "b",
+   "model": "hgb",
+   "n_features": 76,
+   "auroc_mean": 0.9751952037911679,
+   "auroc_sd": 0.003077395240155876,
+   "ap_mean": 0.8441933408131579,
+   "auroc_seed0": 0.9733897343744202,
+   "ap_seed0": 0.8394186548019933,
+   "prevalence": 0.0904887714663144
+  },
+  {
+   "variant": "b",
+   "model": "logreg",
+   "n_features": 76,
+   "auroc_mean": 0.9743555491945358,
+   "auroc_sd": 0.003030739031804713,
+   "ap_mean": 0.8499521842915543,
+   "auroc_seed0": 0.9691331520442726,
+   "ap_seed0": 0.8357887184581054,
+   "prevalence": 0.0904887714663144
+  },
+  {
+   "variant": "expr_only",
+   "model": "hgb",
+   "n_features": 6,
+   "auroc_mean": 0.5993416344640046,
+   "auroc_sd": 0.023505201685226185,
+   "ap_mean": 0.1404568797624401,
+   "auroc_seed0": 0.5927648702086945,
+   "ap_seed0": 0.14512826213735425,
+   "prevalence": 0.0904887714663144
+  },
+  {
+   "variant": "knockout_only",
+   "model": "hgb",
+   "n_features": 23,
+   "auroc_mean": 0.5659192468552708,
+   "auroc_sd": 0.005890542968602374,
+   "ap_mean": 0.10957192558850457,
+   "auroc_seed0": 0.5696001569051519,
+   "ap_seed0": 0.11524944795671793,
+   "prevalence": 0.0904887714663144
+  },
+  {
+   "variant": "geneformer_only",
+   "model": "hgb",
+   "n_features": 15,
+   "auroc_mean": 0.5445011635365149,
+   "auroc_sd": 0.015810156732053524,
+   "ap_mean": 0.10892254795106515,
+   "auroc_seed0": 0.5311822485144368,
+   "ap_seed0": 0.10129369174414565,
+   "prevalence": 0.0904887714663144
+  },
+  {
+   "variant": "a_no_druggability",
+   "model": "hgb",
+   "n_features": 47,
+   "auroc_mean": 0.5903105767854587,
+   "auroc_sd": 0.017076512603094948,
+   "ap_mean": 0.1287195340761383,
+   "auroc_seed0": 0.5764780094249108,
+   "ap_seed0": 0.11819744704691076,
+   "prevalence": 0.0904887714663144
+  },
+  {
+   "variant": "a_plus_tract_clinical",
+   "model": "hgb",
+   "n_features": 55,
+   "auroc_mean": 0.8371981828687138,
+   "auroc_sd": 0.005174943081519469,
+   "ap_mean": 0.25992361567768557,
+   "auroc_seed0": 0.8336434330423167,
+   "ap_seed0": 0.25498491878914625,
+   "prevalence": 0.0904887714663144
+  },
+  {
+   "variant": "a_no_knockout",
+   "model": "hgb",
+   "n_features": 28,
+   "auroc_mean": 0.6607604599017222,
+   "auroc_sd": 0.019868440811513007,
+   "ap_mean": 0.16107608379635083,
+   "auroc_seed0": 0.6409098378470068,
+   "ap_seed0": 0.1558747482221537,
+   "prevalence": 0.0904887714663144
+  }
+ ],
+ "nulls": [
+  {
+   "variant": "a",
+   "null": "label",
+   "observed_auroc": 0.6372310481370163,
+   "null_mean": 0.4988478338077594,
+   "null_sd": 0.03261599425824456,
+   "null_q95": 0.5484696446840428,
+   "p": 0.004975124378109453,
+   "n": 200
+  },
+  {
+   "variant": "a",
+   "null": "expression_matched",
+   "observed_auroc": 0.6372310481370163,
+   "null_mean": 0.4999248604551309,
+   "null_sd": 0.032319803899301114,
+   "null_q95": 0.5535497140191573,
+   "p": 0.004975124378109453,
+   "n": 200
+  },
+  {
+   "variant": "b",
+   "null": "label",
+   "observed_auroc": 0.9733897343744202,
+   "null_mean": 0.496733921197568,
+   "null_sd": 0.03414492886131334,
+   "null_q95": 0.5551958929016322,
+   "p": 0.004975124378109453,
+   "n": 200
+  },
+  {
+   "variant": "b",
+   "null": "expression_matched",
+   "observed_auroc": 0.9733897343744202,
+   "null_mean": 0.4986941356699479,
+   "null_sd": 0.031457241548451094,
+   "null_q95": 0.5523811416970139,
+   "p": 0.004975124378109453,
+   "n": 200
+  }
+ ],
+ "success_a_beats_null": true,
+ "success_blend_a_keeps_hits": false,
+ "v3_proxy_hits": 49,
+ "blend_a_proxy_hits": 45,
+ "blend_b_proxy_hits": 49
+}

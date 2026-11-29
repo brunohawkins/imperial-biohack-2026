@@ -1,0 +1,10 @@
+a                            expression_matched_2d  obs 0.637 (5-seed 0.660) null 0.547±0.032 q95 0.596 p=0.0100
+knockout_only                label                  obs 0.570 (5-seed 0.566) null 0.495±0.032 q95 0.550 p=0.0149
+knockout_pca_only            label                  obs 0.521 (5-seed 0.518) null 0.495±0.033 q95 0.548 p=0.2289
+knockout_gf_only             label                  obs 0.515 (5-seed 0.529) null 0.490±0.029 q95 0.542 p=0.1741
+geneformer_only              label                  obs 0.531 (5-seed 0.545) null 0.494±0.032 q95 0.545 p=0.1393
+gf_similarity_context_only   label                  obs 0.534 (5-seed 0.548) null 0.495±0.031 q95 0.542 p=0.1194
+expr_only                    label                  obs 0.593 (5-seed 0.599) null 0.504±0.034 q95 0.558 p=0.0100
+druggability_only            label                  obs 0.684 (5-seed 0.680) null 0.493±0.033 q95 0.545 p=0.0050
+a_no_druggability            label                  obs 0.576 (5-seed 0.590) null 0.501±0.034 q95 0.555 p=0.0249
+a_no_druggability            expression_matched_2d  obs 0.576 (5-seed 0.590) null 0.548±0.031 q95 0.601 p=0.1791

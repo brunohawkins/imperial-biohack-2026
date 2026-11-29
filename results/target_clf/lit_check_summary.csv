@@ -1,0 +1,4 @@
+group,validated,strong biology,plausible,bystander,n,validated_or_strong_%
+classifier_a,2,29,25,32,88,35.0
+classifier_b_only,14,12,9,12,47,55.0
+random_control,0,8,14,28,50,16.0

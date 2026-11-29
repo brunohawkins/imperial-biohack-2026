@@ -1,0 +1,139 @@
+135 genes to check; Amass credits 21380, budget 10000
+  MCTP1      plausible       papers  1  drugs  0  trials  0  PMID 42059218
+  CXCL9      strong biology  papers 31  drugs  0  trials  0  PMID 30393811, 26085826, 17584151, 43082721
+  CST7       plausible       papers  1  drugs  0  trials  0  PMID 41981777
+  GLP1R      strong biology  papers  3  drugs 17  trials  0  PMID 39793280, 42699172, 40041889
+  RNF144B    bystander       papers  0  drugs  0  trials  0  
+  IL1R2      strong biology  papers  7  drugs  0  trials  0  PMID 29366788, 40035289, 21300624, 21297633
+  CALHM6     bystander       papers  0  drugs  0  trials  0  
+  HTR6       bystander       papers  0  drugs 10  trials  0  
+  NCF1       strong biology  papers  4  drugs  0  trials  0  PMID 42921936, 15626894
+  MPL        strong biology  papers  3  drugs  9  trials  0  PMID 38113752, 38369112, 29361084
+  SCN10A     plausible       papers  2  drugs 20  trials  0  PMID 39729348, 30538988
+  B4GALT5    bystander       papers  0  drugs  0  trials  0  
+  HTR1B      bystander       papers  0  drugs 20  trials  0  
+  S100A9     strong biology  papers 20  drugs  0  trials  0  PMID 39073916, 38448514, 25795566, 41295942
+  LHCGR      bystander       papers  0  drugs  5  trials  0  
+  NPY2R      plausible       papers  1  drugs  1  trials  0  PMID 34613372
+  LRRK2      strong biology  papers 26  drugs  0  trials  0  PMID 22390486, 21983832, 38279762, 40606593
+  OPRM1      plausible       papers  2  drugs 20  trials  0  PMID 31627210, 19167252
+  BMPR1B     bystander       papers  0  drugs  2  trials  0  
+  HSD11B1    plausible       papers  2  drugs  7  trials  0  PMID 30686824, 42310554
+  CHRNA1     plausible       papers  1  drugs 20  trials  0  PMID 37055577
+  INHBA      plausible       papers  1  drugs  2  trials  0  PMID 29147967
+  TFPI2      strong biology  papers  4  drugs  0  trials  0  PMID 23546389, 32019290, 41270582
+  MEFV       strong biology  papers 22  drugs  0  trials  0  PMID 19784369, 29203393, 30457980, 22810105
+  KCNJ15     plausible       papers  2  drugs  0  trials  0  PMID 43094521, 37215183
+  IL1R1      strong biology  papers  5  drugs  3  trials  0  PMID 38674054, 28960206, 23634226, 41773807
+  CNR2       strong biology  papers  8  drugs  8  trials  0  PMID 25599774, 35631522, 42133571, 36835468
+  TIMP1      strong biology  papers 13  drugs  0  trials  0  PMID 40433374, 42592064, 42707758, 42404897
+  ENPP1      plausible       papers  1  drugs  0  trials  0  PMID 38633005
+  EPHX1      bystander       papers  0  drugs  0  trials  0  
+  S100A7     bystander       papers  0  drugs  0  trials  0  
+  IFI30      plausible       papers  1  drugs  0  trials  0  PMID 25243802
+  MPZL2      bystander       papers  0  drugs  0  trials  0  
+  GABRA6     bystander       papers  0  drugs 20  trials  0  
+  AVPR2      bystander       papers  0  drugs 14  trials  0  
+  GP9        bystander       papers  0  drugs  0  trials  0  
+  CSF2RA     validated       papers  1  drugs  2  trials  1  NCT00329537 (SARGRAMOSTIM, PHASE2)
+  LPA        strong biology  papers 15  drugs  2  trials  0  PMID 23478591, 41868092, 42142140, 27516465
+  RYR2       plausible       papers  1  drugs  0  trials  0  PMID 38099494
+  GHSR       strong biology  papers  4  drugs 13  trials  0  PMID 25825652, 35216335, 25634696
+  SCN1A      bystander       papers  0  drugs 20  trials  0  
+  CD72       bystander       papers  0  drugs  0  trials  0  
+  SLC22A11   bystander       papers  0  drugs  1  trials  0  
+  LDLRAD3    bystander       papers  0  drugs  0  trials  0  
+  CD274      strong biology  papers 11  drugs 13  trials  0  PMID 42644485, 38684864, 41307839, 41030199
+  CHRNA4     bystander       papers  0  drugs 18  trials  0  
+  ATP4A      plausible       papers  1  drugs 17  trials  0  PMID 33889580
+  IL21R      plausible       papers  1  drugs  0  trials  0  PMID 37843347
+  TEK        bystander       papers  0  drugs  8  trials  0  
+  STEAP1     bystander       papers  0  drugs  1  trials  0  
+  FLNA       strong biology  papers  5  drugs  1  trials  0  PMID 40471139, 38971342, 40701122
+  CDC42EP3   bystander       papers  0  drugs  0  trials  0  
+  NOD1       strong biology  papers 20  drugs  0  trials  0  PMID 19401779, 21277849, 22186610, 20818820
+  VAC14      bystander       papers  0  drugs  0  trials  0  
+  SGIP1      bystander       papers  0  drugs  0  trials  0  
+  FOLH1      strong biology  papers  7  drugs  9  trials  0  PMID 27536732, 31749072, 28159515, 22606341
+  MYO1G      plausible       papers  1  drugs  0  trials  0  PMID 41521457
+  SRD5A2     bystander       papers  0  drugs  3  trials  0  
+  IL18R1     plausible       papers  5  drugs  1  trials  0  PMID 41308126, 39414629, 41088581
+  ADGRE2     plausible       papers  1  drugs  0  trials  0  PMID 39400547
+  TNFRSF1B   strong biology  papers  9  drugs  0  trials  0  PMID 40414945, 34268386, 11904678, 15842589
+  SLC1A2     bystander       papers  0  drugs  0  trials  0  
+  CD33       strong biology  papers  6  drugs  6  trials  0  PMID 15030527, 28276713, 11743249, 22101184
+  IL1A       validated       papers  2  drugs  2  trials  1  NCT06257875 (LUTIKIZUMAB, PHASE2)
+  PDCD1LG2   plausible       papers  2  drugs  1  trials  0  PMID 29038297, 37047025
+  HPSE       strong biology  papers  3  drugs  1  trials  0  PMID 32445051, 17041566, 21490396
+  TREM1      strong biology  papers  8  drugs  1  trials  0  PMID 41254622, 29543509
+  KCNA4      bystander       papers  0  drugs  7  trials  0  
+  PIM1       plausible       papers  3  drugs  3  trials  0  PMID 39372407, 39027246, 40776401
+  SUCNR1     strong biology  papers 14  drugs  0  trials  0  PMID 35327334, 30279517, 40549551, 32365557
+  RGS2       bystander       papers  0  drugs  0  trials  0  
+  VEGFA      strong biology  papers  5  drugs 15  trials  0  PMID 34795595, 34497510, 34794219, 38955027
+  F9         plausible       papers  2  drugs 12  trials  0  PMID 29945876, 35297699
+  MERTK      plausible       papers  2  drugs  1  trials  0  PMID 42025057, 28727830
+  CYP2C9     strong biology  papers  8  drugs  0  trials  0  PMID 29842871, 33767225, 42610655
+  GRIA3      bystander       papers  0  drugs 15  trials  0  
+  HRH4       plausible       papers  1  drugs  3  trials  0  PMID 42853997
+  ADAM19     plausible       papers  1  drugs  0  trials  0  PMID 23429442
+  FAM20A     bystander       papers  0  drugs  0  trials  0  
+  CD28       strong biology  papers 24  drugs  2  trials  0  PMID 42845579, 12974764, 19555671, 11837936
+  ATP1A2     bystander       papers  0  drugs  6  trials  0  
+  BMP7       strong biology  papers  6  drugs  0  trials  0  PMID 22361727, 37530654, 27410685
+  DYSF       plausible       papers  2  drugs  0  trials  0  PMID 38186585, 42650131
+  PRKCH      bystander       papers  0  drugs  6  trials  0  
+  PTGER2     plausible       papers  1  drugs  7  trials  0  PMID 29259703
+  STK10      bystander       papers  0  drugs  0  trials  0  
+  LEPR       strong biology  papers  5  drugs  2  trials  0  PMID 19052144, 15194645, 35888062, 24166957
+  CSF1R      strong biology  papers  6  drugs 20  trials  0  PMID 25896238, 39978590, 30192846, 42938422
+  PIKFYVE    bystander       papers  0  drugs  3  trials  0  
+  RRM2B      bystander       papers  0  drugs 10  trials  0  
+  FKBP1A     validated       papers  0  drugs  8  trials 18  NCT00643071 (TACROLIMUS, PHASE3); NCT00347048 (TACROLIMUS, PHASE3); JP
+  HRH1       plausible       papers  1  drugs 20  trials  0  PMID 30462522
+  NCBP2      validated       papers  0  drugs  1  trials  6  CTRI/2023/05/053176 (OBEFAZIMOD, PHASE3); CTRI/2023/05/053075 (OBEFAZI
+  PDE4C      bystander       papers  0  drugs 20  trials  1  
+  MAPK14     strong biology  papers  9  drugs 20  trials  0  PMID 25217523, 22828150, 33647259, 38570588
+  CD52       strong biology  papers  5  drugs  2  trials  0  PMID 25087772, 24160470, 29899181, 21538714
+  IL13       validated       papers  9  drugs  7  trials  1  NCT01482884 (TRALOKINUMAB, PHASE2)
+  BTK        strong biology  papers  6  drugs 19  trials  0  PMID 33931590, 31895698, 15117762, 40666956
+  IL1RAP     validated       papers  0  drugs  3  trials  7  NCT03648541 (SPESOLIMAB, PHASE2); NCT03482635 (SPESOLIMAB, PHASE2/PHAS
+  ADORA2B    strong biology  papers  5  drugs 15  trials  1  PMID 19253308, 23638125, 18536750, 22038827
+  CD3E       plausible       papers  1  drugs 20  trials  0  PMID 40021664
+  PRKCZ      plausible       papers  1  drugs  6  trials  0  PMID 39978659
+  S1PR3      strong biology  papers  4  drugs  5  trials  0  PMID 41712781, 42917892, 41996212
+  CCL11      validated       papers 16  drugs  1  trials  1  NCT01671956 (BERTILIMUMAB, PHASE2)
+  SLC6A2     bystander       papers  0  drugs 20  trials  0  
+  TLR9       validated       papers 27  drugs 11  trials  4  NCT05119140 (HYDROXYCHLOROQUINE SULFATE, PHASE1/PHASE2); NCT01783106 (
+  HTR2C      bystander       papers  0  drugs 20  trials  0  
+  CD86       validated       papers 20  drugs  2  trials  4  NCT00410410 (ABATACEPT, PHASE3); NCT00406653 (ABATACEPT, PHASE3)
+  GPD2       plausible       papers  2  drugs  2  trials  5  PMID 29027377, 42625051
+  S1PR2      strong biology  papers  9  drugs  5  trials  0  PMID 35707833, 35537530, 42628143, 29854830
+  CNR1       strong biology  papers  6  drugs 13  trials  0  PMID 16574988, 20195480
+  GHR        strong biology  papers  3  drugs  6  trials  0  PMID 28486400, 28946616, 15887111
+  SCN5A      bystander       papers  0  drugs 20  trials  0  
+  IFNAR2     validated       papers  0  drugs 11  trials  8  NCT00048347 (INTERFERON ALFA-2A, PHASE2); NCT00616434 (INTERFERON ALFA
+  IL2RG      validated       papers  3  drugs  8  trials  6  NCT00073047 (DACLIZUMAB, PHASE2); EUCTR2006-006319-54-CZ (BASILIXIMAB,
+  PPARA      validated       papers  4  drugs 20  trials  2  NCT05753267 (FENOFIBRATE, PHASE2/PHASE3); NCT05781698 (FENOFIBRATE, PH
+  ELANE      strong biology  papers  4  drugs  4  trials  0  PMID 41409609, 32415172, 38797378, 42488649
+  TXK        plausible       papers  1  drugs  2  trials  4  PMID 27886173
+  IL4R       strong biology  papers  4  drugs  2  trials  0  PMID 20176658, 10663555
+  SCN8A      bystander       papers  0  drugs 20  trials  0  
+  CD40LG     strong biology  papers 17  drugs  6  trials  0  PMID 17075342, 10491009, 29909694, 32988867
+  OPRD1      bystander       papers  0  drugs 20  trials  0  
+  RBX1       plausible       papers  1  drugs  5  trials  8  PMID 22936669
+  IFNAR1     validated       papers  5  drugs 12  trials  4  NCT00048347 (INTERFERON ALFA-2A, PHASE2); NCT00616434 (INTERFERON ALFA
+  PDE6G      bystander       papers  0  drugs  2  trials  3  
+  CD14       validated       papers 33  drugs  2  trials  2  NCT01839214 (VB-201, PHASE2)
+  PDE7B      plausible       papers  1  drugs  4  trials  3  PMID 42708970
+  PPIA       validated       papers  1  drugs  3  trials  2  NCT00542152 (CYCLOSPORINE, PHASE4)
+  REN        bystander       papers  0  drugs  5  trials  0  
+  TEC        strong biology  papers  4  drugs  2  trials  4  PMID 42233177, 38722267
+  SCN11A     plausible       papers  1  drugs 20  trials  0  PMID 30538988
+  GLP2R      validated       papers  1  drugs  3  trials  7  NCT00308438 (TEDUGLUTIDE, PHASE2); NCT00072839 (TEDUGLUTIDE, PHASE2); 
+  PRKCD      plausible       papers  1  drugs  7  trials  0  PMID 25052149
+  NDUFA7     bystander       papers  0  drugs  4  trials  5  
+  SCN7A      bystander       papers  0  drugs 20  trials  0  
+
+{'bystander': 44, 'strong biology': 41, 'plausible': 34, 'validated': 16}
+Amass credits spent: 0
