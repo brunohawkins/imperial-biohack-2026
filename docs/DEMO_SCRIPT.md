@@ -1,6 +1,6 @@
 # Demo voiceover — Team Nodal
 
-**About 2:56, 9 slides.** Read calmly. Slow down on every number.
+**About 2:52, 9 slides.** Read calmly. Slow down on every number.
 
 **→** = press the right arrow once.
 
@@ -61,7 +61,7 @@ On average, no — PCA scored 0.73, the best model 0.71.
 
 But on the two rarest cell states, TranscriptFormer won — 0.81 to 0.76 on the CXCL9/10 macrophages.
 
-Small margins, so a hint — but that’s where we’d point these models next.
+Small margins — but that’s where we’d point these models next.
 
 **→ next slide**
 
@@ -71,7 +71,7 @@ Small margins, so a hint — but that’s where we’d point these models next.
 
 We also ran an in-silico knockout screen: 399 genes, each scored against decoys matched for expression.
 
-Only two cleared the bar in two of three models, so the screen failed its own test, and ranks nothing.
+Only two cleared the bar, so the screen failed its own test and ranks nothing.
 
 **→ next slide**
 
@@ -101,7 +101,7 @@ All 29 Reactome pathway families are covered, so the list can’t collapse onto 
 
 **→**
 
-And there’s no single definition of a top IBD target: our first leaderboard result fits fourteen, so instead of betting on one, we optimised across all of them.
+There’s no single definition of a top IBD target: our first leaderboard result fits fourteen, so we optimised across all of them.
 
 **→ next slide**
 
@@ -127,7 +127,7 @@ Tulisokibart hit its primary endpoint in a phase 2 UC trial, and afimkibart is n
 
 The list leans on public evidence, and we say so.
 
-What we add is a system that tests its own models honestly, catches targets that would hurt patients, and doesn’t bet everything on one definition.
+What we add is a system that tests its own models honestly, catches targets that would hurt patients, and doesn’t bet on one definition.
 
 *Hold two seconds, then stop recording.*
 
