@@ -38,10 +38,11 @@ usual failure mode of an association-led list.
 **Genes avoided.** We removed 228 of 6,497 genes by category (mitochondrial, ribosomal,
 histone, heat-shock, Ig and TCR segments, unnamed loci), flagged 957 as ambient-RNA contamination,
 and excluded pan-essential genes as untreatable; the filter also constrains the optimiser, which
-otherwise reached for ribosomal genes as cheap multi-pathway filler. Separately, six genes were
-excluded on **direction** grounds despite strong association scores, because the association is
-often the drug's own harm: PTGS1 and PTGS2, where the Crohn's signal is NSAID-precipitated disease (~20%
-relapse, PMID 25314574); IL17A and IL17RA, where anti-IL-17 worsened Crohn's (PMIDs 22595313,
+otherwise reached for ribosomal genes as cheap multi-pathway filler. Separately, we exclude genes on **direction** grounds. PTGS1 and PTGS2 rank 23rd and 16th of all
+IBD targets in Open Targets, with a clinical score of 0.99, yet the NSAIDs that block them
+precipitate relapse in about a fifth of patients (PMID 25314574), so inhibition is the wrong
+direction. Four more are blocked as guard-rails where trials failed, though none reached Open
+Targets' top 500 for Crohn's: IL17A and IL17RA, where anti-IL-17 worsened Crohn's (PMIDs 22595313,
 27481309); IFNG, where fontolizumab missed its primary endpoint (PMID 19637334); and CTLA4, where
 abatacept — which binds CD80/CD86 — failed in both CD and UC. The same check flipped PPARG
 (rank 43) from inhibit to activate, after it fell rather than rose in inflamed UC.
