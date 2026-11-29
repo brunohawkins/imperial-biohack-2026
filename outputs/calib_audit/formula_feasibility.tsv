@@ -1,0 +1,14 @@
+	teams_feasible_of_15
+linear (101 - rank), over all 100 ranks	15
+1 / rank, over all 100 ranks	15
+1 / log2(rank + 1), over all 100 ranks	9
+linear (101 - rank), over ideal for own hits	15
+1 / rank, over ideal for own hits	15
+1 / log2(rank + 1), over ideal for own hits	3
+mean precision@k	15
+average precision / 100	2
+average precision / own hits	15
+precision@10	15
+precision@20	15
+precision@25	15
+precision@50	15
