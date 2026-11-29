@@ -1,0 +1,53 @@
+50 genes; Amass credits 20285, budget 3000
+    1 JCHAIN     bystander       papers  0 drugs  0  
+    2 STAT1      strong biology  papers 28 drugs  0  PMID 12171960, 34141714, 14517348, 24818101
+    3 B2M        plausible       papers  3 drugs  0  PMID 6765402, 32424999, 24859296
+    4 MT-CO2     bystander       papers  0 drugs  0  
+    5 VIM        strong biology  papers  6 drugs  1  PMID 23304436, 35399505, 33509285, 21418395
+    6 MT-CO3     bystander       papers  0 drugs  0  
+    7 PIGR       strong biology  papers 11 drugs  0  PMID 16911679, 22466883, 31853059, 42107777
+    8 MT-ATP6    bystander       papers  0 drugs  0  
+    9 RBP2       bystander       papers  0 drugs  0  
+   10 MT-CO1     bystander       papers  0 drugs  0  
+   11 TMSB4X     plausible       papers  1 drugs  0  PMID 42606759
+   12 SLC16A10   bystander       papers  0 drugs  0  
+   13 GPX2       strong biology  papers  9 drugs  0  PMID 18467915, 26115075, 36934554, 40428318
+   15 FTH1       strong biology  papers 14 drugs  0  PMID 36745026, 40609203, 32540488, 40822452
+   16 TSPAN8     bystander       papers  0 drugs  0  
+   17 OLFM4      strong biology  papers 15 drugs  0  PMID 29740203, 35487976, 31179321, 39075283
+   18 CXCR4      strong biology  papers 23 drugs  8  PMID 42222980, 18716065, 34791293, 29218082
+   19 S100A6     bystander       papers  0 drugs  0  
+   20 FABP5      plausible       papers  2 drugs  0  PMID 38081366, 40074327
+   21 ASS1       plausible       papers  2 drugs  0  PMID 40739098, 42011575
+   22 KLF5       strong biology  papers  7 drugs  0  PMID 22675454, 42993374, 35393949, 41972123
+   23 RETN       strong biology  papers  6 drugs  0  PMID 19084112, 19201890, 18467915, 27166517
+   24 LEF1       plausible       papers  1 drugs  0  PMID 41492412
+   25 S100A9     strong biology  papers 20 drugs  0  PMID 39073916, 38448514, 25795566, 41295942
+   27 LGR4       plausible       papers  1 drugs  1  PMID 26379625
+   28 SPIB       plausible       papers  2 drugs  0  PMID 42276008, 35008767
+   29 CXCL14     strong biology  papers  5 drugs  0  PMID 38003215, 15973123, 27861181
+   30 SLC15A1    strong biology  papers  5 drugs  0  PMID 29111754, 38926732, 19462432
+   31 DERL3      plausible       papers  1 drugs  0  PMID 32000799
+   32 CP         strong biology  papers 15 drugs  0  PMID 41073059, 29330048, 40806068, 38553192
+   33 PTGDS      strong biology  papers  3 drugs  1  PMID 36733384, 42508656, 38041169
+   34 CCL4       strong biology  papers 12 drugs  0  PMID 42134318, 36341422, 18160345, 17088072
+   35 HNF4A      strong biology  papers 14 drugs  1  PMID 24415854, 24980432, 41452599, 33300557
+   36 CCL4L2     plausible       papers  1 drugs  0  PMID 38889269
+   37 KIT        bystander       papers  0 drugs 12  
+   38 CACNA1A    bystander       papers  0 drugs 12  
+   39 MUC1       strong biology  papers 17 drugs 16  PMID 17617560, 20332301, 22202458, 20084048
+   40 CXCL9      strong biology  papers 31 drugs  0  PMID 30393811, 26085826, 17584151, 43082721
+   41 CPS1       plausible       papers  1 drugs  1  PMID 20098637
+   42 CX3CR1     strong biology  papers 20 drugs  0  PMID 22045567, 33582183, 28842393, 27942903
+   43 DMBT1      strong biology  papers 13 drugs  0  PMID 17983803, 24223725, 26813944, 19189310
+   45 KRT18      strong biology  papers  3 drugs  0  PMID 26399787, 10747083
+   46 FCGR3A     strong biology  papers 11 drugs  2  PMID 41243474, 29333082, 27417569, 14987319
+   47 RBPMS      bystander       papers  0 drugs  0  
+   48 HSD17B2    bystander       papers  0 drugs  0  
+   49 MEP1A      strong biology  papers  4 drugs  0  PMID 19262505, 21071511, 22326557, 23269677
+   50 DEFA5      plausible       papers 12 drugs  0  PMID 37584007, 33690604, 11181568
+   51 MT1X       bystander       papers  0 drugs  0  
+   52 PTMA       bystander       papers  0 drugs  0  
+   53 IFI6       plausible       papers  1 drugs  0  PMID 36396672
+{'strong biology': 23, 'bystander': 15, 'plausible': 12} 
+validated/strong 23/50 vs control 8/50: OR 4.47, Fisher p 0.00218; credits spent 850

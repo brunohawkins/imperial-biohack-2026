@@ -1,0 +1,3022 @@
+{
+ "JCHAIN": {
+  "symbol": "JCHAIN",
+  "gene_id": "ENSG00000132465",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "STAT1": {
+  "symbol": "STAT1",
+  "gene_id": "ENSG00000115415",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "12171960": {
+    "title": "Activation of signal transducer and activator of transcription (STAT) 1 in human chronic inflammatory bowel disease",
+    "year": "2002",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34141714": {
+    "title": "An IFN-STAT Axis Augments Tissue Damage and Inflammation in a Mouse Model of Crohn's Disease",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "17262812": {
+    "title": "Genome-wide gene expression differences in Crohn's disease and ulcerative colitis from endoscopic pinch biopsies: insights into distinctive pathogenesis",
+    "year": "2007",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "35275975": {
+    "title": "Profound gene expression changes in the epithelial monolayer of active ulcerative colitis and Crohn's disease",
+    "year": "2022",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "22467146": {
+    "title": "Immune markers and differential signaling networks in ulcerative colitis and Crohn's disease",
+    "year": "2012",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "14517348": {
+    "title": "Inhibition of interferon gamma signaling by the short chain fatty acid butyrate",
+    "year": "2003",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "24818101": {
+    "title": "The Role of STAT1 for Crosstalk between Fibroblasts and Colon Cancer Cells",
+    "year": "2014",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "35913585": {
+    "title": "STAT1-mediated induction of Ly6c-expressing macrophages are involved in the pathogenesis of an acute colitis model",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "19698701": {
+    "title": "Novel immunomodulatory properties of cirsilineol through selective inhibition of IFN-gamma signaling in a murine model of inflammatory bowel disease",
+    "year": "2009",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "37391008": {
+    "title": "Eriocalyxin B ameliorated Crohn's disease-like colitis by restricting M1 macrophage polarization through JAK2/STAT1 signalling",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34112215": {
+    "title": "STAT1 epigenetically regulates LCP2 and TNFAIP2 by recruiting EP300 to contribute to the pathogenesis of inflammatory bowel disease",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "23726523": {
+    "title": "Leptin antagonist ameliorates chronic colitis in IL-10\u2212/\u2212 mice",
+    "year": "2013",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40055493": {
+    "title": "STAT1 mediates the pro-inflammatory role of GBP5 in colitis",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34293286": {
+    "title": "The role of alcohol dehydrogenase 1C in regulating inflammatory responses in ulcerative colitis",
+    "year": "2021",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "21796702": {
+    "title": "Coriolus versicolor suppresses inflammatory bowel disease by Inhibiting the expression of STAT1 and STAT6 associated with IFN-\u03b3 and IL-4 expression",
+    "year": "2011",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "33165509": {
+    "title": "Impaired IFN-\u03b3-dependent STAT3 Activation Is Associated With Dysregulation of Regulatory and Inflammatory Signaling in Monocytes of Ulcerative Colitis Patients",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29419930": {
+    "title": "STAT1 is a sex-specific tumor suppressor in colitis-associated colorectal cancer",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "30235866": {
+    "title": "Deficiency in STAT1 Signaling Predisposes Gut Inflammation and Prompts Colorectal Cancer Development",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "28342759": {
+    "title": "Activation of Epithelial Signal Transducer and Activator of Transcription 1 by Interleukin 28 Controls Mucosal Healing in Mice With Colitis and Is Increased in Mucosa of Patients With Inflammatory Bow",
+    "year": "2017",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34299314": {
+    "title": "STAT1 Is Required for Decreasing Accumulation of Granulocytic Cells via IL-17 during Initial Steps of Colitis-Associated Cancer",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "31182817": {
+    "title": "SARI attenuates colon inflammation by promoting STAT1 degradation in intestinal epithelial cells",
+    "year": "2019",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": false
+   },
+   "18381351": {
+    "title": "Suppressor of cytokine signaling-1 ameliorates dextran sulfate sodium-induced colitis in mice",
+    "year": "2008",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "22942432": {
+    "title": "Selective sequestration of STAT1 in the cytoplasm via phosphorylated SHP-2 ameliorates murine experimental colitis",
+    "year": "2012",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "30538296": {
+    "title": "Caspase-11 regulates the tumour suppressor function of STAT1 in a murine model of colitis-associated carcinogenesis",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "42209766": {
+    "title": "Macrophage USP9X attenuates colitis by restricting oncostatin M production via K27-linked deubiquitination of STAT1",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "37211384": {
+    "title": "PCSK6 mediates Th1 differentiation and promotes chronic colitis progression and mucosal barrier injury via STAT1",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "30796216": {
+    "title": "STAT1 signaling shields T cells from NK cell-mediated cytotoxicity",
+    "year": "2019",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "36868479": {
+    "title": "The IL-10 receptor inhibits cell extrinsic signals necessary for STAT1-dependent macrophage accumulation during colitis",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "B2M": {
+  "symbol": "B2M",
+  "gene_id": "ENSG00000166710",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "6765402": {
+    "title": "Increased serum beta-2-microglobulin level in patients with inflammatory bowel disease",
+    "year": "1982",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "32424999": {
+    "title": "Whole blood ACTB, B2M and GAPDH expression reflects activity of inflammatory bowel disease, advancement of colorectal cancer, and correlates with circulating inflammatory and angiogenic factors: Relev",
+    "year": "2020",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "24859296": {
+    "title": "Expression stability of common housekeeping genes is differently affected by bowel inflammation and cancer: implications for finding suitable normalizers for inflammatory bowel disease studies",
+    "year": "2014",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "MT-CO2": {
+  "symbol": "MT-CO2",
+  "gene_id": "ENSG00000198712",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "VIM": {
+  "symbol": "VIM",
+  "gene_id": "ENSG00000026025",
+  "drugs": [
+   {
+    "name": "PRITUMUMAB",
+    "chembl": "CHEMBL2108045",
+    "stage": "PHASE2",
+    "n_targets": 1,
+    "action": "OTHER"
+   }
+  ],
+  "trials": [],
+  "papers": {
+   "22929019": {
+    "title": "A role for vimentin in Crohn disease",
+    "year": "2012",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "26462276": {
+    "title": "Inflammation decreases keratin level in ulcerative colitis; inadequate restoration associates with increased risk of colitis-associated cancer",
+    "year": "2015",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "23304436": {
+    "title": "Murine colitis is mediated by vimentin",
+    "year": "2013",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "35399505": {
+    "title": "Vimentin Suppresses Inflammation and Tumorigenesis in the Mouse Intestine",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "33509285": {
+    "title": "Adherent invasive Escherichia coli (AIEC) strain LF82, but not Candida albicans, plays a profibrogenic role in the intestine",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "21418395": {
+    "title": "Analysis of intestinal fibrosis in chronic colitis in mice induced by dextran sulfate sodium",
+    "year": "2011",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   }
+  }
+ },
+ "MT-CO3": {
+  "symbol": "MT-CO3",
+  "gene_id": "ENSG00000198938",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "PIGR": {
+  "symbol": "PIGR",
+  "gene_id": "ENSG00000162896",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "25956706": {
+    "title": "Correlation of Biomarker Expression in Colonic Mucosa with Disease Phenotype in Crohn's Disease and Ulcerative Colitis",
+    "year": "2015",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "16911679": {
+    "title": "Contribution of polymeric immunoglobulin receptor to regulation of intestinal inflammation in dextran sulfate sodium-induced colitis",
+    "year": "2006",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "22466883": {
+    "title": "Reduced production of polymeric immunoglobulin receptor in murine dextran sodium sulfate-induced colitis",
+    "year": "2012",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "31853059": {
+    "title": "Somatic inflammatory gene mutations in human ulcerative colitis epithelium",
+    "year": "2019",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42107777": {
+    "title": "Restoring immunoglobulin A/polymeric immunoglobulin receptor transport axis for the oral treatment of inflammatory bowel disease",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "32697969": {
+    "title": "Somatic Evolution in Non-neoplastic IBD-Affected Colon",
+    "year": "2020",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "19079204": {
+    "title": "Signature biomarkers in Crohn's disease: toward a molecular classification",
+    "year": "2008",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "41023976": {
+    "title": "Lactobacillus johnsonii-derived extracellular vesicles restore mucosal immunity via taurine-linked Th17/Treg and IgA/IgG regulation in colitis",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "31853061": {
+    "title": "Frequent mutations that converge on the NFKBIZ pathway in ulcerative colitis",
+    "year": "2019",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40660288": {
+    "title": "Faecalibacterium prausnitzii enhances intestinal IgA response by host-microbe derived inecalcitol in colitis",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39581230": {
+    "title": "IgA facilitates the persistence of the mucosal pathogen Helicobacter pylori",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   }
+  }
+ },
+ "MT-ATP6": {
+  "symbol": "MT-ATP6",
+  "gene_id": "ENSG00000198899",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "RBP2": {
+  "symbol": "RBP2",
+  "gene_id": "ENSG00000114113",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "MT-CO1": {
+  "symbol": "MT-CO1",
+  "gene_id": "ENSG00000198804",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "TMSB4X": {
+  "symbol": "TMSB4X",
+  "gene_id": "ENSG00000205542",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "42606759": {
+    "title": "Recombinant human Thymosin \u03b24 ameliorates experimental colitis and intestinal fibrosis through suppression of mineralocorticoid receptor signaling",
+    "year": "2026",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   }
+  }
+ },
+ "SLC16A10": {
+  "symbol": "SLC16A10",
+  "gene_id": "ENSG00000112394",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "GPX2": {
+  "symbol": "GPX2",
+  "gene_id": "ENSG00000176153",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "18467915": {
+    "title": "Glutathione peroxidase 2 and aquaporin 8 as new markers for colonic inflammation in experimental colitis and inflammatory bowel diseases: an important role for H2O2?",
+    "year": "2008",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "26115075": {
+    "title": "GPx2 Induction Is Mediated Through STAT Transcription Factors During Acute Colitis",
+    "year": "2015",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "36934554": {
+    "title": "Oligosaccharides of Polygonatum Cyrtonema Hua ameliorates dextran sulfate sodium-induced colitis and regulates the gut microbiota",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40428318": {
+    "title": "Development and Experimental Validation of Machine Learning-Based Disulfidptosis-Related Ferroptosis Biomarkers in Inflammatory Bowel Disease",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34275090": {
+    "title": "Protective Effect of Saffron in Mouse Colitis Models Through Immune Modulation",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29401402": {
+    "title": "Potential of Lactobacillus plantarum ZDY2013 and Bifidobacterium bifidum WBIN03 in relieving colitis by gut microbiota, immune, and anti-oxidative stress",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "31765890": {
+    "title": "Distinct and overlapping functions of glutathione peroxidases 1 and 2 in limiting NF-\u03baB-driven inflammation through redox-active mechanisms",
+    "year": "2019",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "20872835": {
+    "title": "Colitis locus on chromosome 2 impacting the severity of early-onset disease in mice deficient in GPX1 and GPX2",
+    "year": "2010",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "20828612": {
+    "title": "Loss of GPx2 increases apoptosis, mitosis, and GPx1 expression in the intestine of mice",
+    "year": "2010",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   }
+  }
+ },
+ "FTH1": {
+  "symbol": "FTH1",
+  "gene_id": "ENSG00000167996",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "36745026": {
+    "title": "Myeloid FTH1 Deficiency Protects Mice From Colitis and Colitis-associated Colorectal Cancer via Reducing DMT1-Imported Iron and STAT3 Activation",
+    "year": "2023",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": false
+   },
+   "40609203": {
+    "title": "Propionate alleviated colitis by modulating iron homeostasis to inhibit ferroptosis and macrophage polarization",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "32540488": {
+    "title": "Ferroptosis mediated DSS-induced ulcerative colitis associated with Nrf2/HO-1 signaling pathway",
+    "year": "2020",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40527798": {
+    "title": "Correlations between genetically predicted iron-supplement drug targets and inflammatory bowel disease: A Mendelian randomization study",
+    "year": "2025",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "40822452": {
+    "title": "Baicalein ameliorates DSS-induced ulcerative colitis in mice by inhibiting ferroptosis and regulating gut microbiota",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42890558": {
+    "title": "Chronopharmacological effects of 5-aminosalicylic acid in the treatment of experimental colitis in mice",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39208524": {
+    "title": "Carthamin yellow alleviates dextran sodium sulfate-induced ulcerative colitis by repairing the intestinal barrier and activating the Nrf2/GPX4 axis",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "35631174": {
+    "title": "Supplementation with High or Low Iron Reduces Colitis Severity in an AOM/DSS Mouse Model",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "37210607": {
+    "title": "AMPK activation alleviated dextran sulfate sodium-induced colitis by inhibiting ferroptosis",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42441690": {
+    "title": "Five-flavor Sophora flavescens Enteric-coated Capsules Alleviate Experimental Colitis and Ferroptosis-related Changes",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "38798412": {
+    "title": "Myeloid NCOA4 sequesters KEAP1 to reduce ferroptosis for protection against salmonellosis in mice",
+    "year": "2024",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": false
+   },
+   "40783488": {
+    "title": "Periodontitis-associated Fusobacterium nucleatum promotes ulcerative colitis by ferroptosis-mediated gut barrier disruption",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42422585": {
+    "title": "AI-Powered Discovery of Rosmarinic Acid as a Novel Ferroptosis Inhibitor for Ulcerative Colitis via Targeting the ALOX15-VDAC1 Axis",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "38664443": {
+    "title": "Biological characteristics of molecular subtypes of ulcerative colitis characterized by ferroptosis and neutrophil infiltration",
+    "year": "2024",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "TSPAN8": {
+  "symbol": "TSPAN8",
+  "gene_id": "ENSG00000127324",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "OLFM4": {
+  "symbol": "OLFM4",
+  "gene_id": "ENSG00000102837",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "29740203": {
+    "title": "Olfactomedin-4 in digestive diseases: A mini-review",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "35487976": {
+    "title": "OLFM4 deficiency delays the progression of colitis to colorectal cancer by abrogating PMN-MDSCs recruitment",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40565156": {
+    "title": "Exploring the Clinical Implication of S100A9 in Ulcerative Colitis and Its Progression to Cancer: A Journey from Inflammation to Cancer",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "31179321": {
+    "title": "Quantitative Proteomic Analysis Reveals the Deregulation of Nicotinamide Adenine Dinucleotide Metabolism and CD38 in Inflammatory Bowel Disease",
+    "year": "2019",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "24155895": {
+    "title": "Identification of novel predictor classifiers for inflammatory bowel disease by gene expression profiling",
+    "year": "2013",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34939750": {
+    "title": "Integrative computational approach identifies immune-relevant biomarkers in ulcerative colitis",
+    "year": "2022",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "35705632": {
+    "title": "Identification of useful genes from multiple microarrays for ulcerative colitis diagnosis based on machine learning methods",
+    "year": "2022",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39075283": {
+    "title": "OLFM4 modulates intestinal inflammation by promoting IL-22+ILC3 in the gut",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "38384179": {
+    "title": "Molecular Activity of Inflammation and Epithelial-Mesenchymal Transition in the Microenvironment of Ulcerative Colitis",
+    "year": "2024",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "33490652": {
+    "title": "Notch and TNF-\u03b1 signaling promote cytoplasmic accumulation of OLFM4 in intestinal epithelium cells and exhibit a cell protective role in the inflamed mucosa of IBD patients",
+    "year": "2021",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42938361": {
+    "title": "OLFM4, LCN2 and FAM3B as Potential Biomarkers for Gut-Brain Axis Dysfunction in IBD-MDD Comorbidity",
+    "year": "2026",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "30137272": {
+    "title": "Genome-wide DNA Methylation in Treatment-nai\u0308ve Ulcerative Colitis",
+    "year": "2018",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "41080579": {
+    "title": "Impact of hypercoagulable state on Crohn's disease severity and progression: transcriptomic and single-cell analyses of the ileum",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "36577836": {
+    "title": "Olfactomedin 4 produces dysplasia but suppresses metastasis of colon cancer",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "20534456": {
+    "title": "Olfactomedin 4 down-regulates innate immunity against Helicobacter pylori infection",
+    "year": "2010",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "CXCR4": {
+  "symbol": "CXCR4",
+  "gene_id": "ENSG00000121966",
+  "drugs": [
+   {
+    "name": "ULOCUPLUMAB",
+    "chembl": "CHEMBL3039543",
+    "stage": "PHASE3",
+    "n_targets": 1,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "BURIXAFOR",
+    "chembl": "CHEMBL3545224",
+    "stage": "PHASE2",
+    "n_targets": 1,
+    "action": "ANTAGONIST"
+   },
+   {
+    "name": "BALIXAFORTIDE",
+    "chembl": "CHEMBL4802129",
+    "stage": "PHASE3",
+    "n_targets": 1,
+    "action": "ANTAGONIST"
+   },
+   {
+    "name": "MAVORIXAFOR",
+    "chembl": "CHEMBL518924",
+    "stage": "APPROVAL",
+    "n_targets": 1,
+    "action": "ANTAGONIST"
+   },
+   {
+    "name": "MSX-122",
+    "chembl": "CHEMBL3545330",
+    "stage": "PHASE1",
+    "n_targets": 1,
+    "action": "ANTAGONIST"
+   },
+   {
+    "name": "CTCE-9908",
+    "chembl": "CHEMBL3544949",
+    "stage": "PHASE1/PHASE2",
+    "n_targets": 1,
+    "action": "ANTAGONIST"
+   },
+   {
+    "name": "MOTIXAFORTIDE",
+    "chembl": "CHEMBL5095030",
+    "stage": "APPROVAL",
+    "n_targets": 1,
+    "action": "ANTAGONIST"
+   },
+   {
+    "name": "PLERIXAFOR",
+    "chembl": "CHEMBL18442",
+    "stage": "APPROVAL",
+    "n_targets": 1,
+    "action": "PARTIAL AGONIST"
+   }
+  ],
+  "trials": [],
+  "papers": {
+   "24687413": {
+    "title": "The role of polymorphisms of genes CXCL12/CXCR4 and MIF in the risk development IBD the Polish population",
+    "year": "2014",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "21087446": {
+    "title": "Increased numbers of immature plasma cells in peripheral blood specifically overexpress chemokine receptor CXCR3 and CXCR4 in patients with ulcerative colitis",
+    "year": "2010",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42222980": {
+    "title": "Pathological accumulation of aged neutrophils contributes to intestinal inflammation in inflammatory bowel disease",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "18716065": {
+    "title": "Blockade of CXCL12/CXCR4 axis ameliorates murine experimental colitis",
+    "year": "2008",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "19774645": {
+    "title": "CXCL12 is a constitutive and inflammatory chemokine in the intestinal immune system",
+    "year": "2010",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "23382785": {
+    "title": "Involvement of CXCR4/CXCR7/CXCL12 Interactions in Inflammatory bowel disease",
+    "year": "2013",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "25737719": {
+    "title": "Altered chemokine signalling in endothelial progenitor cells from acute ulcerative colitis patients",
+    "year": "2015",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34791293": {
+    "title": "Target-Based Small Molecule Drug Discovery Towards Novel Therapeutics for Inflammatory Bowel Diseases",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29218082": {
+    "title": "Functional characterization of CXCR4 in mediating the expression of protein C system in experimental ulcerative colitis",
+    "year": "2017",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "19568231": {
+    "title": "Reduced endothelial progenitor cell number and function in inflammatory bowel disease: a possible link to the pathogenesis",
+    "year": "2009",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39086048": {
+    "title": "CXCR4-Targeted 68 Ga-Pentixafor PET/CT Imaging in Inflammatory Bowel Disease",
+    "year": "2024",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "20556832": {
+    "title": "CXCR4 antagonist AMD3100 attenuates colonic damage in mice with experimental colitis",
+    "year": "2010",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "30678736": {
+    "title": "CXCL12/CXCR4 promotes inflammation-driven colorectal cancer progression through activation of RhoA signaling by sponging miR-133a-3p",
+    "year": "2019",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "30976426": {
+    "title": "Bone marrow-derived CXCR4-overexpressing MSCs display increased homing to intestine and ameliorate colitis-associated tumorigenesis in mice",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "30337690": {
+    "title": "CXCR7/CXCR4 heterodimer-induced histone demethylation: a new mechanism of colorectal tumorigenesis",
+    "year": "2018",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": false
+   },
+   "24122226": {
+    "title": "Over-expression of CXCR4 on mesenchymal stem cells protect against experimental colitis via immunomodulatory functions in impaired tissue",
+    "year": "2013",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "31286993": {
+    "title": "SDF-1/CXCR4 axis enhances the immunomodulation of human endometrial regenerative cells in alleviating experimental colitis",
+    "year": "2019",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "22073304": {
+    "title": "CXCR4 antagonist AMD3100 modulates claudin expression and intestinal barrier function in experimental colitis",
+    "year": "2011",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34804422": {
+    "title": "Pretreatment with licochalcone a enhances therapeutic activity of rat bone marrow mesenchymal stem cells in animal models of colitis",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "21537329": {
+    "title": "Targeted intestinal epithelial deletion of the chemokine receptor CXCR4 reveals important roles for extracellular-regulated kinase-1/2 in restitution",
+    "year": "2011",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34630738": {
+    "title": "H19 Overexpression Improved Efficacy of Mesenchymal Stem Cells in Ulcerative Colitis by Modulating the miR-141/ICAM-1 and miR-139/CXCR4 Axes",
+    "year": "2021",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "30617302": {
+    "title": "The recruitment of extra-intestinal cells to the injured mucosa promotes healing in radiation enteritis and chemical colitis in a mouse parabiosis model",
+    "year": "2019",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "41237459": {
+    "title": "Combination of CBD with minor cannabinoid CBDV suppresses CXCR4 via CB2 receptor and alleviates colitis in mice",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "S100A6": {
+  "symbol": "S100A6",
+  "gene_id": "ENSG00000197956",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "FABP5": {
+  "symbol": "FABP5",
+  "gene_id": "ENSG00000164687",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "38081366": {
+    "title": "Inhibition of FABP5 attenuates inflammatory bowel disease by modulating macrophage alternative activation",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40074327": {
+    "title": "GPR171 restrains intestinal inflammation by suppressing FABP5-mediated Th17 cell differentiation and lipid metabolism",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "ASS1": {
+  "symbol": "ASS1",
+  "gene_id": "ENSG00000130707",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "40739098": {
+    "title": "Metabolomics and proteomics reveal blocking argininosuccinate synthetase 1 alleviates colitis in mice",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42011575": {
+    "title": "Xianglian Pills ameliorate ulcerative colitis by regulating ASS1-mediated arginine metabolism: a study based on metabolomics",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "KLF5": {
+  "symbol": "KLF5",
+  "gene_id": "ENSG00000102554",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "17262812": {
+    "title": "Genome-wide gene expression differences in Crohn's disease and ulcerative colitis from endoscopic pinch biopsies: insights into distinctive pathogenesis",
+    "year": "2007",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "22675454": {
+    "title": "Kru\u0308ppel-like factor 5 protects against murine colitis and activates JAK-STAT signaling in vivo",
+    "year": "2012",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "42993374": {
+    "title": "E3 ubiquitin ligase WWP1 aggravates intestinal inflammation in CD\u2010like colitis: insights into KLF5 ubiquitination\u2010mediated NF\u2010\u03baB signaling regulation",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "35393949": {
+    "title": "KLF5 protects the intestinal epithelium against Th17 immune response in a murine colitis model",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "41972123": {
+    "title": "Integrative multi-omics dissection identifies ACO2, KLF5, and IMP4 as central regulators of the mitochondrial-immune axis in ulcerative colitis",
+    "year": "2026",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "36982414": {
+    "title": "Genome-Wide Analysis of Long Noncoding RNAs in Porcine Intestine during Weaning Stress",
+    "year": "2023",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "21078320": {
+    "title": "Kru\u0308ppel-like factor 5 protects against dextran sulfate sodium-induced colonic injury in mice by promoting epithelial repair",
+    "year": "2010",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   }
+  }
+ },
+ "RETN": {
+  "symbol": "RETN",
+  "gene_id": "ENSG00000104918",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "19084112": {
+    "title": "Resistin-like molecule alpha enhances myeloid cell activation and promotes colitis",
+    "year": "2008",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "19201890": {
+    "title": "Resistin-like molecule alpha decreases glucose tolerance during intestinal inflammation",
+    "year": "2009",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "18467915": {
+    "title": "Glutathione peroxidase 2 and aquaporin 8 as new markers for colonic inflammation in experimental colitis and inflammatory bowel diseases: an important role for H2O2?",
+    "year": "2008",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "27166517": {
+    "title": "Opposing roles of nuclear receptor HNF4\u03b1 isoforms in colitis and colitis-associated colon cancer",
+    "year": "2016",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "18300276": {
+    "title": "Resistin-like molecule beta regulates intestinal mucous secretion and curtails TNBS-induced colitis in mice",
+    "year": "2008",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": false
+   },
+   "26813339": {
+    "title": "The goblet cell-derived mediator RELM-\u03b2 drives spontaneous colitis in Muc2-deficient mice by promoting commensal microbial dysbiosis",
+    "year": "2016",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   }
+  }
+ },
+ "LEF1": {
+  "symbol": "LEF1",
+  "gene_id": "ENSG00000138795",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "41492412": {
+    "title": "Decoding ulcerative colitis pathogenesis through transcriptomics: from dysregulated gene networks to targeted intervention strategies",
+    "year": "2025",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   }
+  }
+ },
+ "S100A9": {
+  "symbol": "S100A9",
+  "gene_id": "ENSG00000163220",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "40565156": {
+    "title": "Exploring the Clinical Implication of S100A9 in Ulcerative Colitis and Its Progression to Cancer: A Journey from Inflammation to Cancer",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "11181568": {
+    "title": "Ulcerative colitis and Crohn's disease: distinctive gene expression profiles and novel susceptibility candidate genes",
+    "year": "2001",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "39073916": {
+    "title": "Core microbiome-associated proteins associated with ulcerative colitis interact with cytokines for synergistic or antagonistic effects on gut bacteria",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "38448514": {
+    "title": "Identified S100A9 as a target for diagnosis and treatment of ulcerative colitis by bioinformatics analysis",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "18729068": {
+    "title": "Phagocyte-specific S100 proteins are released from affected mucosa and promote immune responses during inflammatory bowel disease",
+    "year": "2008",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "33185247": {
+    "title": "Integrated analysis of DNA methylation and gene expression profiles identified S100A9 as a potential biomarker in ulcerative colitis",
+    "year": "2020",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "31563476": {
+    "title": "The value of mRNA expression of S100A8 and S100A9 as blood-based biomarkers of inflammatory bowel disease",
+    "year": "2019",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "25795566": {
+    "title": "High-resolution gene expression profiling using RNA sequencing in patients with inflammatory bowel disease and in mouse models of colitis",
+    "year": "2015",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "41295942": {
+    "title": "Fecal Detection of Calprotectin Subunits Links Inflammatory Bowel Disease Activity With Chronicity of Intestinal Inflammation",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40497975": {
+    "title": "Fh15 Reduces Colonic Inflammation and Leukocyte Infiltration in a Dextran Sulfate Sodium-Induced Ulcerative Colitis Mouse Model",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42888975": {
+    "title": "Noninvasive Biomarkers for Early Detection of Primary Sclerosing Cholangitis in Ulcerative Colitis",
+    "year": "2026",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34724662": {
+    "title": "Macrophage-Biomimetic Nanoparticles Ameliorate Ulcerative Colitis through Reducing Inflammatory Factors Expression",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40280281": {
+    "title": "Identification of S100A9 as a target for diagnosis and treatment of Crohn's Disease after Vedolizumab treatment failure",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "22962574": {
+    "title": "Interleukin-6 induces S100A9 expression in colonic epithelial cells through STAT3 activation in experimental ulcerative colitis",
+    "year": "2012",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "31541232": {
+    "title": "Transcriptomic Analysis and High-dimensional Phenotypic Mapping of Mononuclear Phagocytes in Mesenteric Lymph Nodes Reveal Differences Between Ulcerative Colitis and Crohn's Disease",
+    "year": "2020",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40024533": {
+    "title": "Fibroblast Growth Factor 20 Attenuates Colitis by Restoring Impaired Intestinal Epithelial Barrier Integrity and Modulating Macrophage Polarization via S100A9 in an NF-\u03baB-Dependent Manner",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "21228116": {
+    "title": "S100A8/A9 activate key genes and pathways in colon tumor progression",
+    "year": "2011",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "26431492": {
+    "title": "Chitinase 3-like 1 induces survival and proliferation of intestinal epithelial cells during chronic inflammation and colitis-associated cancer by regulating S100A9",
+    "year": "2015",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42371772": {
+    "title": "S100A8/A9-High Macrophages Activate Intestinal Fibroblasts via mCCL6/hCCL15-CCR1 Axis to Drive Intestinal Fibrosis in Crohn's Disease",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34758843": {
+    "title": "DSS-induced inflammation in the colon drives a proinflammatory signature in the brain that is ameliorated by prophylactic treatment with the S100A9 inhibitor paquinimod",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "LGR4": {
+  "symbol": "LGR4",
+  "gene_id": "ENSG00000205213",
+  "drugs": [
+   {
+    "name": "ROSMANTUZUMAB",
+    "chembl": "CHEMBL3990031",
+    "stage": "PHASE1",
+    "n_targets": 2,
+    "action": "INHIBITOR"
+   }
+  ],
+  "trials": [],
+  "papers": {
+   "26379625": {
+    "title": "LGR4 and Its Role in Intestinal Protection and Energy Metabolism",
+    "year": "2015",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "SPIB": {
+  "symbol": "SPIB",
+  "gene_id": "ENSG00000269404",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "42276008": {
+    "title": "The role of integrated gastro-rheumatological care in IBD-associated Spondyloarthritis in achieving joint-gut remission: Four-year outcomes from the real-world SPIB cohort",
+    "year": "2026",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "35008767": {
+    "title": "Dietary Interventions Ameliorate Infectious Colitis by Restoring the Microbiome and Promoting Stem Cell Proliferation in Mice",
+    "year": "2021",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "CXCL14": {
+  "symbol": "CXCL14",
+  "gene_id": "ENSG00000145824",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "25526479": {
+    "title": "DNA methylation profile of genes involved in inflammation and autoimmunity in inflammatory bowel disease",
+    "year": "2014",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42892644": {
+    "title": "CXCL14+ fibroblasts promote development of IBD-associated fibrosis and cancer by interacting with SPP1+ macrophages via collagen IV secretion",
+    "year": "2026",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "27861181": {
+    "title": "Genetic Risk for Inflammatory Bowel Disease Is a Determinant of Crohn's Disease Development in Chronic Granulomatous Disease",
+    "year": "2016",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "38003215": {
+    "title": "Data Mining Suggests That CXCL14 Gene Silencing in Colon Cancer Is Due to Promoter Methylation",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "15973123": {
+    "title": "cDNA array analysis of cytokines, chemokines, and receptors involved in the development of TNBS-induced colitis: homeostatic role of VIP",
+    "year": "2005",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "SLC15A1": {
+  "symbol": "SLC15A1",
+  "gene_id": "ENSG00000088386",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "19462432": {
+    "title": "PepT1 oligopeptide transporter (SLC15A1) gene polymorphism in inflammatory bowel disease",
+    "year": "2009",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "29687900": {
+    "title": "Function, Regulation, and Pathophysiological Relevance of the POT Superfamily, Specifically PepT1 in Inflammatory Bowel Disease",
+    "year": "2018",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29111754": {
+    "title": "Chemical Modulation of the Human Oligopeptide Transporter 1, hPepT1",
+    "year": "2017",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29687907": {
+    "title": "Proton Coupled Oligopeptide Transporter 1 (PepT1) Function, Regulation, and Influence on the Intestinal Homeostasis",
+    "year": "2018",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "38926732": {
+    "title": "Intestinal mRNA expression profiles associated with mucosal healing in ustekinumab-treated Crohn's disease patients: bioinformatics analysis and prospective cohort validation",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "DERL3": {
+  "symbol": "DERL3",
+  "gene_id": "ENSG00000099958",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "32000799": {
+    "title": "Whole transcriptional analysis identifies markers of B, T and plasma cell signaling pathways in the mesenteric adipose tissue associated with Crohn's disease",
+    "year": "2020",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "CP": {
+  "symbol": "CP",
+  "gene_id": "ENSG00000047457",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "41073059": {
+    "title": "Compatibility of cold herb CP and hot herb AZ in Huanglian Ganjiang decoction alleviates colitis mice through M1/M2 macrophage polarization balance via PDK4-mediated glucose metabolism reprogramming",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29330048": {
+    "title": "B cell activation in the cecal patches during the development of an experimental colitis model",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40806068": {
+    "title": "Cocoa Polyphenols Alter the Fecal Microbiome Without Mitigating Colitis in Mice Fed Healthy or Western Basal Diets",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "16927150": {
+    "title": "Protective effect of comaruman, a pectin of cinquefoil Comarum palustre L., on acetic acid-induced colitis in mice",
+    "year": "2006",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "38553192": {
+    "title": "An inulin-type fructan CP-A from Codonopsis pilosula attenuates experimental colitis in mice by promoting autophagy-mediated inactivation of NLRP3 inflammasome",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "22345661": {
+    "title": "Protective role of macrophage-derived ceruloplasmin in inflammatory bowel disease",
+    "year": "2012",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42571141": {
+    "title": "Cod Skin Collagen Peptides Alleviate Ulcerative Colitis by Regulating Gut Microbiota to Inhibit NLRP3 Inflammasome Activation",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "37087227": {
+    "title": "Alleviative effects of natural plant polysaccharides against DSS-induced ulcerative colitis via inhibiting inflammation and modulating gut microbiota",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "36313077": {
+    "title": "Collagen peptide promotes DSS-induced colitis by disturbing gut microbiota and regulation of macrophage polarization",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "36395977": {
+    "title": "Compatibility between cold-natured medicine CP and hot-natured medicine AZ synergistically mitigates colitis mice through attenuating inflammation and restoring gut barrier",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34590407": {
+    "title": "CP-25 exerts therapeutic effects in mice with dextran sodium sulfate-induced colitis by inhibiting GRK2 translocation to downregulate the TLR4-NF-\u03baB-NLRP3 inflammasome signaling pathway in macrophages",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "36139127": {
+    "title": "Soluble Protein Hydrolysate Ameliorates Gastrointestinal Inflammation and Injury in 2,4,6-Trinitrobenzene Sulfonic Acid-Induced Colitis in Mice",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "38492339": {
+    "title": "Protective effect of carbon dots as antioxidants on intestinal inflammation by regulating oxidative stress and gut microbiota in nematodes and mouse models",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "36869880": {
+    "title": "Effects of compound prebiotics as prophylactic and therapeutic supplementation in a mouse model of acute colitis",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "37277083": {
+    "title": "Cod (Gadus) skin collagen peptide powder reduces inflammation, restores mucosal barrier function, and inhibits fibrosis in dextran sodium sulfate-induced colitis in mice",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "PTGDS": {
+  "symbol": "PTGDS",
+  "gene_id": "ENSG00000107317",
+  "drugs": [
+   {
+    "name": "ANTRAFENINE",
+    "chembl": "CHEMBL345524",
+    "stage": "APPROVAL",
+    "n_targets": 1,
+    "action": "INHIBITOR"
+   }
+  ],
+  "trials": [],
+  "papers": {
+   "36733384": {
+    "title": "The role of intestinal immune cells and matrix metalloproteinases in inflammatory bowel disease",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42508656": {
+    "title": "Targeting chitinase-3-like protein-1 in pancolitis by a drug-repurposing approach",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "38041169": {
+    "title": "MLKL deficiency alleviates neuroinflammation and motor deficits in the \u03b1-synuclein transgenic mouse model of Parkinson's disease",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "CCL4": {
+  "symbol": "CCL4",
+  "gene_id": "ENSG00000275302",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "41300749": {
+    "title": "Integrative Bioinformatics Analysis Reveals Key Regulatory Genes and Therapeutic Targets in Ulcerative Colitis Pathogenesis",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42134318": {
+    "title": "ST8Sia6-dependent glycosylation restrains gut inflammation and pathogenic Th1 and Th17 programs",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40937162": {
+    "title": "Causal Association of Plasma Lipidome With Inflammatory Bowel Diseases and Mediating Role of Circulating Inflammatory Proteins: A Mendelian Randomization Study",
+    "year": "2025",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "40958322": {
+    "title": "Mendelian randomization study: Metabolites as mediators of inflammatory factors in ulcerative colitis",
+    "year": "2025",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "36341422": {
+    "title": "Role of periostin in inflammatory bowel disease development and synergistic effects mediated by the CCL5-CCR5 axis",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42510881": {
+    "title": "Macrophage-Centered Integration of Single-Cell and Bulk Transcriptomic Data Identifies CCL3, CCL4, and JUNB as Inflammatory Regulatory Signatures in Ulcerative Colitis",
+    "year": "2026",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "18160345": {
+    "title": "Bromelain treatment decreases secretion of pro-inflammatory cytokines and chemokines by colon biopsies in vitro",
+    "year": "2007",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "17088072": {
+    "title": "Local production of chemokines and prostaglandin E2 in the acute, chronic and recovery phase of murine experimental colitis",
+    "year": "2006",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "26701314": {
+    "title": "Cryopreserved Interleukin-4-Treated Macrophages Attenuate Murine Colitis in an Integrin \u03b27 - Dependent Manner",
+    "year": "2015",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29922289": {
+    "title": "Distinct Immunomodulatory Effects of Spermine Oxidase in Colitis Induced by Epithelial Injury or Infection",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39892795": {
+    "title": "Autophagy inhibitor 3-methyladenine mitigates the severity of colitis in aged mice by inhibiting autophagy",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40586774": {
+    "title": "CD131 contributes to ulcerative colitis pathogenesis by promoting macrophage infiltration",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "HNF4A": {
+  "symbol": "HNF4A",
+  "gene_id": "ENSG00000101076",
+  "drugs": [
+   {
+    "name": "ALVERINE",
+    "chembl": "CHEMBL253371",
+    "stage": "APPROVAL",
+    "n_targets": 2,
+    "action": "ACTIVATOR;ANTAGONIST"
+   }
+  ],
+  "trials": [],
+  "papers": {
+   "24415854": {
+    "title": "Hepatocyte nuclear factor 4-alpha involvement in liver and intestinal inflammatory networks",
+    "year": "2014",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "22914433": {
+    "title": "Association between genetic variants in the HNF4A gene and childhood-onset Crohn's disease",
+    "year": "2012",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "21300624": {
+    "title": "New IBD genetics: common pathways with other diseases",
+    "year": "2011",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "19915572": {
+    "title": "Genome-wide association study of ulcerative colitis identifies three new susceptibility loci, including the HNF4A region",
+    "year": "2009",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "26512799": {
+    "title": "Genes involved in the regulation of intestinal permeability and their role in ulcerative colitis",
+    "year": "2015",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "37526424": {
+    "title": "Spontaneous episodic inflammation in the intestines of mice lacking HNF4A is driven by microbiota and associated with early life microbiota alterations",
+    "year": "2023",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "32915959": {
+    "title": "Intestinal Receptor of SARS-CoV-2 in Inflamed IBD Tissue Seems Downregulated by HNF4A in Ileum and Upregulated by Interferon Regulating Factors in Colon",
+    "year": "2021",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "21831733": {
+    "title": "Association of FCGR2A, JAK2 or HNF4A variants with ulcerative colitis in Koreans",
+    "year": "2011",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "28885228": {
+    "title": "Genetic and Transcriptomic Bases of Intestinal Epithelial Barrier Dysfunction in Inflammatory Bowel Disease",
+    "year": "2017",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "24980432": {
+    "title": "Chromatin profiling reveals regulatory network shifts and a protective role for hepatocyte nuclear factor 4\u03b1 during colitis",
+    "year": "2014",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "41452599": {
+    "title": "HNF4A intestinal ablation positively influences the fate of ileal goblet cells during Salmonella typhimurium infection",
+    "year": "2025",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "33300557": {
+    "title": "Immunohistochemical analysis of HNF4A and \u03b2-catenin expression to predict low-grade dysplasia in the colitis-neoplastic sequence",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "35792863": {
+    "title": "Epithelial HNF4A shapes the intraepithelial lymphocyte compartment via direct regulation of immune signaling molecules",
+    "year": "2022",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34973414": {
+    "title": "Intestine-specific ablation of the Hepatocyte Nuclear Factor 4a (Hnf4a) gene in mice has minimal impact on serum lipids and ileum gene expression profile due to upregulation of its paralog Hnf4g",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   }
+  }
+ },
+ "CCL4L2": {
+  "symbol": "CCL4L2",
+  "gene_id": "ENSG00000276070",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "38889269": {
+    "title": "Gut Dysbiosis Drives Inflammatory Bowel Disease Through the CCL4L2-VSIR Axis in Glycogen Storage Disease",
+    "year": "2024",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "KIT": {
+  "symbol": "KIT",
+  "gene_id": "ENSG00000157404",
+  "drugs": [
+   {
+    "name": "BRIQUILIMAB",
+    "chembl": "CHEMBL5095110",
+    "stage": "PHASE2",
+    "n_targets": 1,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "AVAPRITINIB",
+    "chembl": "CHEMBL4204794",
+    "stage": "APPROVAL",
+    "n_targets": 2,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "RIPRETINIB",
+    "chembl": "CHEMBL4216467",
+    "stage": "APPROVAL",
+    "n_targets": 2,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "OSI-930",
+    "chembl": "CHEMBL1614710",
+    "stage": "PHASE1",
+    "n_targets": 4,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "SEMAXANIB",
+    "chembl": "CHEMBL276711",
+    "stage": "PHASE3",
+    "n_targets": 4,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "PEXIDARTINIB HYDROCHLORIDE",
+    "chembl": "CHEMBL3989973",
+    "stage": "APPROVAL",
+    "n_targets": 3,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "TANDUTINIB",
+    "chembl": "CHEMBL124660",
+    "stage": "PHASE2",
+    "n_targets": 3,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "AMUVATINIB",
+    "chembl": "CHEMBL2103851",
+    "stage": "PHASE2",
+    "n_targets": 4,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "CM-082",
+    "chembl": "CHEMBL3545427",
+    "stage": "PHASE2",
+    "n_targets": 4,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "PEXIDARTINIB",
+    "chembl": "CHEMBL3813873",
+    "stage": "APPROVAL",
+    "n_targets": 3,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "TELATINIB",
+    "chembl": "CHEMBL2079588",
+    "stage": "PHASE2",
+    "n_targets": 4,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "SERALUTINIB",
+    "chembl": "CHEMBL4650333",
+    "stage": "PHASE3",
+    "n_targets": 4,
+    "action": "INHIBITOR"
+   }
+  ],
+  "trials": [],
+  "papers": {}
+ },
+ "CACNA1A": {
+  "symbol": "CACNA1A",
+  "gene_id": "ENSG00000141837",
+  "drugs": [
+   {
+    "name": "ELPETRIGINE",
+    "chembl": "CHEMBL29919",
+    "stage": "PHASE1",
+    "n_targets": 8,
+    "action": "BLOCKER"
+   },
+   {
+    "name": "IMAGABALIN",
+    "chembl": "CHEMBL2103836",
+    "stage": "PHASE3",
+    "n_targets": 26,
+    "action": "MODULATOR"
+   },
+   {
+    "name": "ATAGABALIN",
+    "chembl": "CHEMBL593430",
+    "stage": "PHASE2",
+    "n_targets": 26,
+    "action": "MODULATOR"
+   },
+   {
+    "name": "PREGABALIN",
+    "chembl": "CHEMBL1059",
+    "stage": "APPROVAL",
+    "n_targets": 26,
+    "action": "MODULATOR"
+   },
+   {
+    "name": "BEPRIDIL HYDROCHLORIDE",
+    "chembl": "CHEMBL1200382",
+    "stage": "APPROVAL",
+    "n_targets": 26,
+    "action": "BLOCKER"
+   },
+   {
+    "name": "BEPRIDIL",
+    "chembl": "CHEMBL1008",
+    "stage": "APPROVAL",
+    "n_targets": 26,
+    "action": "BLOCKER"
+   },
+   {
+    "name": "SULOCTIDIL",
+    "chembl": "CHEMBL404849",
+    "stage": "APPROVAL",
+    "n_targets": 26,
+    "action": "BLOCKER"
+   },
+   {
+    "name": "GABAPENTIN ENACARBIL",
+    "chembl": "CHEMBL1628502",
+    "stage": "APPROVAL",
+    "n_targets": 26,
+    "action": "MODULATOR"
+   },
+   {
+    "name": "PHLOROGLUCINOL",
+    "chembl": "CHEMBL473159",
+    "stage": "APPROVAL",
+    "n_targets": 26,
+    "action": "BLOCKER"
+   },
+   {
+    "name": "GABAPENTIN",
+    "chembl": "CHEMBL940",
+    "stage": "APPROVAL",
+    "n_targets": 26,
+    "action": "MODULATOR"
+   },
+   {
+    "name": "TERODILINE",
+    "chembl": "CHEMBL363295",
+    "stage": "APPROVAL",
+    "n_targets": 31,
+    "action": "ANTAGONIST;BLOCKER"
+   },
+   {
+    "name": "TERODILINE HYDROCHLORIDE",
+    "chembl": "CHEMBL539770",
+    "stage": "APPROVAL",
+    "n_targets": 31,
+    "action": "ANTAGONIST;BLOCKER"
+   }
+  ],
+  "trials": [],
+  "papers": {}
+ },
+ "MUC1": {
+  "symbol": "MUC1",
+  "gene_id": "ENSG00000185499",
+  "drugs": [
+   {
+    "name": "SONTUZUMAB",
+    "chembl": "CHEMBL2108341",
+    "stage": "PHASE2",
+    "n_targets": 1,
+    "action": "OTHER"
+   },
+   {
+    "name": "HUHMFG1",
+    "chembl": "CHEMBL2109637",
+    "stage": "PHASE2",
+    "n_targets": 1,
+    "action": "OTHER"
+   },
+   {
+    "name": "GATIPOTUZUMAB",
+    "chembl": "CHEMBL4297560",
+    "stage": "PHASE2",
+    "n_targets": 1,
+    "action": "INHIBITOR"
+   },
+   {
+    "name": "AR-20.5",
+    "chembl": "CHEMBL2109364",
+    "stage": "PHASE1/PHASE2",
+    "n_targets": 1,
+    "action": "OTHER"
+   },
+   {
+    "name": "AS-1403",
+    "chembl": "CHEMBL2109360",
+    "stage": "PHASE1",
+    "n_targets": 1,
+    "action": "BINDING AGENT"
+   },
+   {
+    "name": "PEMTUMOMAB",
+    "chembl": "CHEMBL2109361",
+    "stage": "UNKNOWN",
+    "n_targets": 1,
+    "action": "BINDING AGENT"
+   },
+   {
+    "name": "EPITUMOMAB CITUXETAN",
+    "chembl": "CHEMBL2108592",
+    "stage": "UNKNOWN",
+    "n_targets": 1,
+    "action": "BINDING AGENT"
+   },
+   {
+    "name": "NACOLOMAB TAFENATOX",
+    "chembl": "CHEMBL2108151",
+    "stage": "UNKNOWN",
+    "n_targets": 1,
+    "action": "BINDING AGENT"
+   },
+   {
+    "name": "EPITUMOMAB",
+    "chembl": "CHEMBL2108403",
+    "stage": "UNKNOWN",
+    "n_targets": 1,
+    "action": "BINDING AGENT"
+   },
+   {
+    "name": "CMB-401",
+    "chembl": "CHEMBL2109284",
+    "stage": "UNKNOWN",
+    "n_targets": 1,
+    "action": "BINDING AGENT"
+   },
+   {
+    "name": "M170",
+    "chembl": "CHEMBL2109523",
+    "stage": "PHASE1",
+    "n_targets": 1,
+    "action": "BINDING AGENT"
+   },
+   {
+    "name": "HUPAM4",
+    "chembl": "CHEMBL2109365",
+    "stage": "UNKNOWN",
+    "n_targets": 1,
+    "action": "BINDING AGENT"
+   },
+   {
+    "name": "TECEMOTIDE",
+    "chembl": "CHEMBL3039544",
+    "stage": "PHASE3",
+    "n_targets": 1,
+    "action": "VACCINE ANTIGEN"
+   },
+   {
+    "name": "CANTUZUMAB RAVTANSINE",
+    "chembl": "CHEMBL1742998",
+    "stage": "PHASE2",
+    "n_targets": 16,
+    "action": "BINDING AGENT;INHIBITOR"
+   },
+   {
+    "name": "CANTUZUMAB MERTANSINE",
+    "chembl": "CHEMBL1742997",
+    "stage": "PHASE2",
+    "n_targets": 16,
+    "action": "BINDING AGENT;INHIBITOR"
+   },
+   {
+    "name": "SAR-566658",
+    "chembl": "CHEMBL2109635",
+    "stage": "PHASE2",
+    "n_targets": 16,
+    "action": "BINDING AGENT;INHIBITOR"
+   }
+  ],
+  "trials": [],
+  "papers": {
+   "36728756": {
+    "title": "Aberrant MUC Immunohistochemical Expressions in Inflammatory Bowel Diseases",
+    "year": "2022",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "17617560": {
+    "title": "Cutting edge: transgenic expression of human MUC1 in IL-10-/- mice accelerates inflammatory bowel disease and progression to colon cancer",
+    "year": "2007",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "41284256": {
+    "title": "Clinical Significance of Mucin Signatures in Inflammatory Bowel Diseases: A Systematic Review of Their Expression Patterns, Polymorphisms, and Post-translational Modifications",
+    "year": "2026",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "19025220": {
+    "title": "Aberrant expression of MUC1 mucin in pediatric inflammatory bowel disease",
+    "year": "2010",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "20332301": {
+    "title": "Vaccine against MUC1 antigen expressed in inflammatory bowel disease and cancer lessens colonic inflammation and prevents progression to colitis-associated colon cancer",
+    "year": "2010",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "22202458": {
+    "title": "The membrane-bound mucin Muc1 regulates T helper 17-cell responses and colitis in mice",
+    "year": "2011",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "20084048": {
+    "title": "Inflammation driven by overexpression of the hypoglycosylated abnormal mucin 1 (MUC1) links inflammatory bowel disease and pancreatitis",
+    "year": "2010",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39330996": {
+    "title": "The Intestinal Mucin Isoform Landscape Reveals Region-Specific Biomarker Panels for Inflammatory Bowel Disease Patient Stratification",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "42059166": {
+    "title": "Intestinal barrier dysfunction and differential CLDN8 and MUC1 expression in vedolizumab responsiveness among inflammatory bowel disease patients: a proof-of-concept study",
+    "year": "2026",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "22737601": {
+    "title": "Prevention of colitis-associated colon cancer using a vaccine to target abnormal expression of the MUC1 tumor antigen",
+    "year": "2012",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "28885228": {
+    "title": "Genetic and Transcriptomic Bases of Intestinal Epithelial Barrier Dysfunction in Inflammatory Bowel Disease",
+    "year": "2017",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "38339134": {
+    "title": "Mucin Expression Profiles in Ulcerative Colitis: New Insights on the Histological Mucosal Healing",
+    "year": "2024",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "33963246": {
+    "title": "Intestinal mucosa-derived DNA methylation signatures in the penetrating intestinal mucosal lesions of Crohn's disease",
+    "year": "2021",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "35809803": {
+    "title": "MUC1-mediated Macrophage Activation Promotes Colitis-associated Colorectal Cancer via Activating the Interleukin-6/ Signal Transducer and Activator of Transcription 3 Axis",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "32427590": {
+    "title": "MUC1-C drives stemness in progression of colitis to colorectal cancer",
+    "year": "2020",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "29285251": {
+    "title": "Abnormally glycosylated MUC1 establishes a positive feedback circuit of inflammatory cytokines, mediated by NF-\u03baB p65 and EzH2, in colitis-associated cancer",
+    "year": "2017",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "30266641": {
+    "title": "Modified apple polysaccharide influences MUC-1 expression to prevent ICR mice from colitis-associated carcinogenesis",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   }
+  }
+ },
+ "CXCL9": {
+  "symbol": "CXCL9",
+  "gene_id": "ENSG00000138755",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "39747981": {
+    "title": "Assessing inflammatory protein factors in inflammatory bowel Disease using multivariable mendelian randomization",
+    "year": "2025",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "40920365": {
+    "title": "Blood proteomic signatures associated with disease activity in inflammatory bowel diseases",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "30393811": {
+    "title": "CXCL9 chemokine in ulcerative colitis",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40587702": {
+    "title": "Causal relationship between inflammatory factors and inflammatory bowel disease: A bidirectional Mendelian randomization study combined with meta-analysis",
+    "year": "2025",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "40118817": {
+    "title": "Associations of 2923 plasma proteins with incident inflammatory bowel disease in a prospective cohort study and genetic analysis",
+    "year": "2025",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "41479641": {
+    "title": "Serum C-X-C motif chemokine ligand 9, interleukin 8, and interleukin 22 as key biomarkers in pediatric inflammatory bowel disease",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "17892861": {
+    "title": "Association of a CXCL9 polymorphism with pediatric Crohn's disease",
+    "year": "2007",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "41810436": {
+    "title": "Advances in non-invasive biomarkers for pediatric inflammatory bowel disease diagnosis",
+    "year": "2026",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "41078163": {
+    "title": "IBD Prediction Is Possible, but How Far Are We from Implementing It?",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "26085826": {
+    "title": "Application of Comparative Transcriptional Genomics to Identify Molecular Targets for Pediatric IBD",
+    "year": "2015",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "39827860": {
+    "title": "Identifying Novel Inflammatory Protein Biomarkers and Drug Targets of Inflammatory Bowel Disease by Integrating Mendelian Randomization, Bioinformatics, and Druggability Analysis",
+    "year": "2025",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "17584151": {
+    "title": "CXCR3 axis: role in inflammatory bowel disease and its therapeutic implication",
+    "year": "2007",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "21087446": {
+    "title": "Increased numbers of immature plasma cells in peripheral blood specifically overexpress chemokine receptor CXCR3 and CXCR4 in patients with ulcerative colitis",
+    "year": "2010",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39567902": {
+    "title": "Correlation between PDGF-BB and M1-type macrophage in inflammatory bowel disease: a case-control study",
+    "year": "2024",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "43082721": {
+    "title": "Pre-Treatment Immune Signatures and Cytokine Patterns Associated with Vedolizumab Response in Inflammatory Bowel Disease: A Pilot Study",
+    "year": "2026",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "24750209": {
+    "title": "Increased expression of CXCR3 axis components and matrix metalloproteinase in pediatric inflammatory bowel disease patients",
+    "year": "2014",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "33758351": {
+    "title": "Serum biomarkers confirming stable remission in inflammatory bowel disease",
+    "year": "2021",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34298022": {
+    "title": "Systemic Inflammation in Preclinical Ulcerative Colitis",
+    "year": "2021",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "36869704": {
+    "title": "Characterization of Intestinal Mesenchymal Stromal Cells From Patients With Inflammatory Bowel Disease for Autologous Cell Therapy",
+    "year": "2023",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "33930606": {
+    "title": "Transcriptomic Profiling of Collagenous Colitis Identifies Hallmarks of Nondestructive Inflammatory Bowel Disease",
+    "year": "2021",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "34964882": {
+    "title": "Gut Epithelial-derived CXCL9 Maintains Gut Homeostasis Through Preventing Overgrown E. coli",
+    "year": "2022",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "16804399": {
+    "title": "Chemokines involved in protection from colitis by CD4+CD25+ regulatory T cells",
+    "year": "2006",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29868034": {
+    "title": "The CXC Chemokine Receptor 3 Inhibits Autoimmune Cholangitis via CD8+ T Cells but Promotes Colitis via CD4+ T Cells",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "23582173": {
+    "title": "Interleukin-33 exacerbates acute colitis via interleukin-4 in mice",
+    "year": "2013",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "23117395": {
+    "title": "Dysregulated Tim-3 expression and its correlation with imbalanced CD4 helper T cell function in ulcerative colitis",
+    "year": "2012",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "40120774": {
+    "title": "Perforin Generated by CD8+ T Cells Exacerbates Inflammatory Bowel Disease-Induced Depression by Promoting CXCL9 Production in Intestinal Epithelial Cells",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "36635421": {
+    "title": "MANF ameliorates DSS-induced mouse colitis via restricting Ly6ChiCX3CR1int macrophage transformation and suppressing CHOP-BATF2 signaling pathway",
+    "year": "2023",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "38448514": {
+    "title": "Identified S100A9 as a target for diagnosis and treatment of ulcerative colitis by bioinformatics analysis",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "18533024": {
+    "title": "CXCL10+ T cells and NK cells assist in the recruitment and activation of CXCR3+ and CXCL11+ leukocytes during Mycobacteria-enhanced colitis",
+    "year": "2008",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "28842625": {
+    "title": "Umbilical cord-derived mesenchymal stem cell extracts reduce colitis in mice by re-polarizing intestinal macrophages",
+    "year": "2017",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "41320225": {
+    "title": "Single-cell multiomics reveals macrophage-derived IL-23 and CXCL9/10 drive pathogenic IFNG+IL17+ T cells in immunotherapy-related colitis",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   }
+  }
+ },
+ "CPS1": {
+  "symbol": "CPS1",
+  "gene_id": "ENSG00000021826",
+  "drugs": [
+   {
+    "name": "CARGLUMIC ACID",
+    "chembl": "CHEMBL1201780",
+    "stage": "APPROVAL",
+    "n_targets": 1,
+    "action": "POSITIVE ALLOSTERIC MODULATOR"
+   }
+  ],
+  "trials": [],
+  "papers": {
+   "20098637": {
+    "title": "Proteins That Underlie Neoplastic Progression of Ulcerative Colitis",
+    "year": "2009",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "CX3CR1": {
+  "symbol": "CX3CR1",
+  "gene_id": "ENSG00000168329",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "22045567": {
+    "title": "CX3CR1 regulates intestinal macrophage  homeostasis, bacterial translocation,  and colitogenic Th17 responses in mice",
+    "year": "2011",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "33582183": {
+    "title": "Dynamic role of macrophage CX3CR1 expression in inflammatory bowel disease",
+    "year": "2021",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "28842393": {
+    "title": "E6130, a Novel CX3C Chemokine Receptor 1 (CX3CR1) Modulator, Attenuates Mucosal Inflammation and Reduces CX3CR1+ Leukocyte Trafficking in Mice with Colitis",
+    "year": "2017",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "17285595": {
+    "title": "Exclusive increase of CX3CR1+CD28-CD4+ T cells in inflammatory bowel disease and their recruitment as intraepithelial lymphocytes",
+    "year": "2007",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29743615": {
+    "title": "Human intestinal pro-inflammatory CD11chighCCR2+CX3CR1+ macrophages, but not their tolerogenic CD11c-CCR2-CX3CR1- counterparts, are expanded in inflammatory bowel disease",
+    "year": "2018",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "22205271": {
+    "title": "Targeting leukocyte migration and adhesion in Crohn's disease and ulcerative colitis",
+    "year": "2011",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "27942903": {
+    "title": "Downregulation of CX3CR1 ameliorates experimental colitis: evidence for CX3CL1-CX3CR1-mediated immune cell recruitment",
+    "year": "2016",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39362935": {
+    "title": "Pravastatin prevents colitis-associated carcinogenesis by reducing CX3CR1high M2-like fibrocyte counts in the inflamed colon",
+    "year": "2024",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "25024136": {
+    "title": "CX3CR1+ mononuclear phagocytes support colitis-associated innate lymphoid cell production of IL-22",
+    "year": "2014",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "39563840": {
+    "title": "Expression of IL-7R\u03b1lowCX3CR1+ CD8+ T Cells and \u03b14\u03b27 Integrin Tagged T Cells Related to Mucosal Immunity in Children with Inflammatory Bowel Disease",
+    "year": "2024",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "22990622": {
+    "title": "Resident and pro-inflammatory macrophages in the colon represent alternative context-dependent fates of the same Ly6Chi monocyte precursors",
+    "year": "2012",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "17241867": {
+    "title": "Enhanced recruitment of CX3CR1+ T cells by mucosal endothelial cell-derived fractalkine in inflammatory bowel disease",
+    "year": "2006",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "20335311": {
+    "title": "Crucial involvement of the CX3CR1-CX3CL1 axis in dextran sulfate sodium-mediated acute colitis in mice",
+    "year": "2010",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "29909020": {
+    "title": "Diet Modifies Colonic Microbiota and CD4+ T-Cell Repertoire to Induce Flares of Colitis in Mice With Myeloid-Cell Expression of Interleukin 23",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "21341263": {
+    "title": "CX3CR1 defines functionally distinct intestinal mononuclear phagocyte subsets which maintain their respective functions during homeostatic and inflammatory conditions",
+    "year": "2011",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "29203542": {
+    "title": "Proinflammatory Role of Monocyte-Derived CX3CR1int Macrophages in Helicobacter hepaticus-Induced Colitis",
+    "year": "2018",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "28619710": {
+    "title": "Heme-oxygenase-1 Production by Intestinal CX3CR1+ Macrophages Helps to Resolve Inflammation and Prevents Carcinogenesis",
+    "year": "2017",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "30668715": {
+    "title": "Blockade of the fractalkine-CX3CR1 axis ameliorates experimental colitis by dislodging venous crawling monocytes",
+    "year": "2019",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "24129164": {
+    "title": "CX3CR1+ cells facilitate the activation of CD4 T cells in the colonic lamina propria during antigen-driven colitis",
+    "year": "2013",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "32755573": {
+    "title": "Lysophosphatidic Acid-Mediated GPR35 Signaling in CX3CR1+ Macrophages Regulates Intestinal Homeostasis",
+    "year": "2020",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   }
+  }
+ },
+ "DMBT1": {
+  "symbol": "DMBT1",
+  "gene_id": "ENSG00000187908",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "17983803": {
+    "title": "DMBT1 confers mucosal protection in vivo and a deletion variant is associated with Crohn's disease",
+    "year": "2007",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "23691218": {
+    "title": "A variant form of the human deleted in malignant brain tumor 1 (DMBT1) gene shows increased expression in inflammatory bowel diseases and interacts with dimeric trefoil factor 3 (TFF3)",
+    "year": "2013",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "34828659": {
+    "title": "Genetic Variants of DMBT1 and SFTPD and Disease Severity in Paediatric Inflammatory Bowel Disease-A Polish Population-Based Study",
+    "year": "2021",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "24223725": {
+    "title": "Intestinal DMBT1 expression is modulated by Crohn's disease-associated IL23R variants and by a DMBT1 variant which influences binding of the transcription factors CREB1 and ATF-2",
+    "year": "2013",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "26813944": {
+    "title": "Copy number variation of scavenger-receptor cysteine-rich domains within DMBT1 and Crohn's disease",
+    "year": "2016",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "17548659": {
+    "title": "Regulation of DMBT1 via NOD2 and TLR4 in intestinal epithelial cells modulates bacterial recognition and invasion",
+    "year": "2007",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "19189310": {
+    "title": "DMBT1 functions as pattern-recognition molecule for poly-sulfated and poly-phosphorylated ligands",
+    "year": "2009",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "23238132": {
+    "title": "Biomarkers of Therapeutic Response in the IL-23 Pathway in Inflammatory Bowel Disease",
+    "year": "2012",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "26542257": {
+    "title": "Elevated DMBT1 levels in neonatal gastrointestinal diseases",
+    "year": "2015",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "37322958": {
+    "title": "Identifying biomarkers associated with the diagnosis of ulcerative colitis via bioinformatics and machine learning",
+    "year": "2023",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "20824812": {
+    "title": "DMBT1 is a novel gene induced by IL-22 in ulcerative colitis",
+    "year": "2010",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "19453248": {
+    "title": "The genetics of Crohn's disease",
+    "year": "2009",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "22069308": {
+    "title": "A novel role for interleukin-27 (IL-27) as mediator of intestinal epithelial barrier protection mediated via differential signal transducer and activator of transcription (STAT) protein signaling and ",
+    "year": "2011",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "KRT18": {
+  "symbol": "KRT18",
+  "gene_id": "ENSG00000111057",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "2124983": {
+    "title": "Antibodies to cytoskeletal proteins in patients with Crohn's disease",
+    "year": "1990",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "26399787": {
+    "title": "Absence of keratin 8 or 18 promotes antimitochondrial autoantibody formation in aging male mice",
+    "year": "2015",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": false
+   },
+   "10747083": {
+    "title": "Keratin-dependent, epithelial resistance to tumor necrosis factor-induced apoptosis",
+    "year": "2000",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "FCGR3A": {
+  "symbol": "FCGR3A",
+  "gene_id": "ENSG00000203747",
+  "drugs": [
+   {
+    "name": "IMGATUZUMAB",
+    "chembl": "CHEMBL2109389",
+    "stage": "PHASE2",
+    "n_targets": 2,
+    "action": "ANTAGONIST;CROSS-LINKING AGENT;INHIBITOR"
+   },
+   {
+    "name": "BEMARITUZUMAB",
+    "chembl": "CHEMBL4802165",
+    "stage": "PHASE3",
+    "n_targets": 2,
+    "action": "BINDING AGENT;INHIBITOR"
+   }
+  ],
+  "trials": [],
+  "papers": {
+   "41243474": {
+    "title": "<italic>FCGR3A</italic> Drives Innate Immune Activation via M1 Macrophage Polarization in Pediatric IBD",
+    "year": "2025",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "29333082": {
+    "title": "A FCGR3A Polymorphism Predicts Anti-drug Antibodies in Chronic Inflammatory Bowel Disease Patients Treated With Anti-TNF",
+    "year": "2018",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "27417569": {
+    "title": "Systematic review: genetic biomarkers associated with anti-TNF treatment response in inflammatory bowel diseases",
+    "year": "2016",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "14987319": {
+    "title": "Association between polymorphism in IgG Fc receptor IIIa coding gene and biological response to infliximab in Crohn's disease",
+    "year": "2004",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "41030199": {
+    "title": "Decoding the Molecular Landscape of Inflammatory Bowel Disease: A Mendelian Randomization and Machine Learning Analysis",
+    "year": "2025",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "25516415": {
+    "title": "Assessment of the Influence of Inflammation and FCGR3A Genotype on Infliximab Pharmacokinetics and Time to Relapse in Patients with Crohn's Disease",
+    "year": "2015",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "17108815": {
+    "title": "Polymorphism in IgG Fc receptor gene FCGR3A and response to infliximab in Crohn's disease: a subanalysis of the ACCENT I study",
+    "year": "2006",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "41759997": {
+    "title": "Fc-gamma receptors type3A (rs396991) genotyping for predicting infliximab efficacy and immunogenicity in ulcerative colitis: An observational study of Iraqi cohort",
+    "year": "2026",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "23917248": {
+    "title": "Impact of allele copy number of polymorphisms in FCGR3A and FCGR3B genes on susceptibility to ulcerative colitis",
+    "year": "2013",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "40093944": {
+    "title": "Integrated Analysis of Ferroptosis and Immune Infiltration in Ulcerative Colitis Based on Bioinformatics",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "25966632": {
+    "title": "Association analysis of copy numbers of FC-gamma receptor genes for rheumatoid arthritis and other immune-mediated phenotypes",
+    "year": "2015",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   }
+  }
+ },
+ "RBPMS": {
+  "symbol": "RBPMS",
+  "gene_id": "ENSG00000157110",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "HSD17B2": {
+  "symbol": "HSD17B2",
+  "gene_id": "ENSG00000086696",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "MEP1A": {
+  "symbol": "MEP1A",
+  "gene_id": "ENSG00000112818",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "19262505": {
+    "title": "MEP1A allele for meprin A metalloprotease is a susceptibility gene for inflammatory bowel disease",
+    "year": "2009",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "21071511": {
+    "title": "Balance of meprin A and B in mice affects the progression of experimental inflammatory bowel disease",
+    "year": "2010",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "22326557": {
+    "title": "TNF-\u03b1-induced down-regulation of CDX2 suppresses MEP1A expression in colitis",
+    "year": "2012",
+    "functional": true,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "23269677": {
+    "title": "Post-transcriptional regulation of meprin \u03b1 by the RNA-binding proteins Hu antigen R (HuR) and tristetraprolin (TTP)",
+    "year": "2012",
+    "functional": true,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ },
+ "DEFA5": {
+  "symbol": "DEFA5",
+  "gene_id": "ENSG00000164816",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "37584007": {
+    "title": "The MYTHS of De novo Crohn's Disease After Restorative Proctocolectomy with Ileal Pouch-anal Anastomosis for Ulcerative Colitis",
+    "year": "2020",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "33690604": {
+    "title": "Linking bacterial enterotoxins and alpha defensin 5 expansion in the Crohn's colitis: A new insight into the etiopathogenetic and differentiation triggers driving colonic inflammatory bowel disease",
+    "year": "2021",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "11181568": {
+    "title": "Ulcerative colitis and Crohn's disease: distinctive gene expression profiles and novel susceptibility candidate genes",
+    "year": "2001",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "37854669": {
+    "title": "Ubiquitous Colonic Ileal Metaplasia Consistent with the Diagnosis of Crohn's Colitis among Indeterminate Colitis Cohorts",
+    "year": "2023",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39257990": {
+    "title": "Anti-DEFA5 Monoclonal Antibody Clones 1A8 and 4F5 Immunoreactive Bioassay for Diagnosing Inflammatory Bowel Disease",
+    "year": "2024",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "39883179": {
+    "title": "Functional characterization of novel anti-DEFA5 monoclonal antibody clones 1A8 and 4F5 in inflammatory bowel disease colitis tissues",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "41375691": {
+    "title": "Secure Ileal Pouch-Anal Anastomosis for Histologic Indeterminate Colitis",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "41067337": {
+    "title": "Structural and epitope characterization of anti-DEFA5 monoclonal antibodies clones 1A8 and 4F5 for inflammatory bowel disease subtype diagnostics",
+    "year": "2025",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "18394979": {
+    "title": "Single nucleotide polymorphisms in human Paneth cell defensin A5 may confer susceptibility to inflammatory bowel disease in a New Zealand Caucasian population",
+    "year": "2008",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "29040430": {
+    "title": "Transcriptomic Landscape of Treatment-Nai\u0308ve Ulcerative Colitis",
+    "year": "2018",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   },
+   "19850516": {
+    "title": "Innate antimicrobial host defense in small intestinal Crohn's disease",
+    "year": "2009",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   },
+   "18523026": {
+    "title": "Regional variation in gene expression in the healthy colon is dysregulated in ulcerative colitis",
+    "year": "2008",
+    "functional": false,
+    "genetic": true,
+    "strict_ibd": true
+   }
+  }
+ },
+ "MT1X": {
+  "symbol": "MT1X",
+  "gene_id": "ENSG00000187193",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "PTMA": {
+  "symbol": "PTMA",
+  "gene_id": "ENSG00000187514",
+  "drugs": [],
+  "trials": [],
+  "papers": {}
+ },
+ "IFI6": {
+  "symbol": "IFI6",
+  "gene_id": "ENSG00000126709",
+  "drugs": [],
+  "trials": [],
+  "papers": {
+   "36396672": {
+    "title": "A shared tissue transcriptome signature and pathways in psoriasis and ulcerative colitis",
+    "year": "2022",
+    "functional": false,
+    "genetic": false,
+    "strict_ibd": true
+   }
+  }
+ }
+}

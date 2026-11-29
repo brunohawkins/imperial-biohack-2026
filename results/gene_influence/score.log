@@ -1,0 +1,48 @@
+4618 genes (886 controls); programme genes tracked per type: {np.str_('Fibroblasts'): 292, np.str_('Macrophages CD163-lo'): 224, np.str_('Macrophages CD163-hi'): 785, np.str_('Macrophages ITGA4+'): 296}
+wrote outputs/scores/gene_influence.parquet
+ci95_upstream_diff_tf_bootstrap ci95_pairZ_tf_bootstrap    layer  n_pairs  n_tfs  auroc_upstream_diff_vs_random_pairs  auroc_upstream_diff_vs_same_tf_random_partner  auroc_antisym_influence_rankmatched  auroc_pairZ_target_vs_same_tf_nontarget  per_tf_auroc_median  per_tf_frac_above_0.5  n_tfs_per_tf_auroc  tf_upstream_mean  target_upstream_mean
+                    0.393-0.479             0.500-0.512 ft_final    10184    282                             0.436864                                       0.448765                             0.479084                                 0.505147             0.505715               0.528455                 246          0.314246              0.474845
+                                                          ft_mid    10184    282                             0.441274                                       0.445908                             0.475216                                 0.503627             0.507565               0.548780                 246          0.182187              0.362782
+                                                        zs_final    10184    282                             0.452022                                       0.462501                             0.498108                                 0.503361             0.503253               0.544715                 246          0.104024              0.287265
+                                                          zs_mid    10184    282                             0.443071                                       0.448509                             0.476418                                 0.502773             0.504624               0.520325                 246          0.126014              0.337308
+             regulator         target_set  n_targets  det  upstream  upstream_pct  out_z_program  in_z_program  mean_pairZ_targets  mean_pairZ_nontargets  auroc_targets_vs_nontargets  p_perm_targets
+                   TNF         ligand/TNF        182  195 -0.949983      0.121578       1.512482      2.462464            0.829514               0.450698                     0.486431        0.014985
+                  IL1B        ligand/IL1B        182 1085 -0.587504      0.182233       0.466743      1.054247            0.465304               0.257112                     0.578246        0.026973
+                   OSM         ligand/OSM         75   62  1.166485      0.797638       0.696294     -0.470191            0.121869               0.014034                     0.546399        0.245754
+                 STAT1 tf/ENSG00000115415        137 5865 19.339449      0.999732      17.881547     -1.457902           12.484597              12.216510                     0.505657        0.351648
+                  RELA tf/ENSG00000173039        350  729 -0.831878      0.138218      -1.006062     -0.174184           -0.284765              -0.268859                     0.499285        0.619381
+STAT1 (IFN-g hallmark)  ligand/STAT1_IFNG        187 5865 19.339449      0.999732      17.881547     -1.457902           14.897072              12.086163                     0.602682        0.000999
+             score                                           subset  n_scored  n_pos    auroc    auprc  null_auprc_mean  p_auprc  recall_at_100  p_recall100
+ upstream_ft_final all scored by that method (within influence set)      3726     81 0.562243 0.103382         0.088241 0.089910       0.012346     0.920080
+   upstream_ft_mid all scored by that method (within influence set)      3726     81 0.593449 0.109353         0.088336 0.047952       0.024691     0.683317
+ upstream_zs_final all scored by that method (within influence set)      3726     81 0.541324 0.093910         0.088424 0.263736       0.037037     0.454545
+   upstream_zs_mid all scored by that method (within influence set)      3726     81 0.586239 0.104814         0.088336 0.080919       0.024691     0.708292
+    out_z_ft_final all scored by that method (within influence set)      3726     81 0.603748 0.119127         0.088865 0.015984       0.049383     0.226773
+          neg_in_z all scored by that method (within influence set)      3726     81 0.466300 0.074831         0.088722 0.930070       0.000000     1.000000
+ upstream_filtered all scored by that method (within influence set)      3501     78 0.580233 0.122096         0.092184 0.011988       0.051282     0.258741
+gf_deletion_margin all scored by that method (within influence set)      1827     81 0.602814 0.138830         0.087122 0.001998       0.086420     0.198801
+      classifier_a all scored by that method (within influence set)      1830     81 0.684389 0.185993         0.087105 0.000999       0.098765     0.084915
+ upstream_ft_final                      genes with all three scores      1827     81 0.561936 0.103444         0.088379 0.097902       0.074074     0.383616
+gf_deletion_margin                      genes with all three scores      1827     81 0.602814 0.138830         0.087492 0.000999       0.086420     0.209790
+      classifier_a                      genes with all three scores      1827     81 0.684146 0.186040         0.087142 0.000999       0.098765     0.058941
+               list  proxy_hits_OTcrohn100  hit_recovery  pinnacle_positives  ifn_hallmark_genes  in_influence_set  shared_v3  shared_v5_final  shared_OT_crohn_top100  shared_knockout_pca  shared_classifier_a_top100  shared_gf_deletion_top100
+  upstream_ft_final                      3      1.569802                   1                   5               100          3                3                       3                    6                           3                         19
+    upstream_ft_mid                      0      0.000000                   2                   6               100          2                0                       0                    7                           2                          9
+  upstream_zs_final                      0      0.000000                   3                   5               100          3                0                       0                    3                           2                          5
+    upstream_zs_mid                      0      0.000000                   2                   5               100          2                0                       0                    6                           2                          7
+  upstream_filtered                      5      2.486634                   4                  12               100          4                5                       5                    8                           4                         19
+     out_z_ft_final                      3      1.459901                   4                   5               100          4                3                       3                    5                           4                         18
+                 v3                     49     27.150990                  36                  16                84        100               59                      49                    8                           8                          6
+           v5_final                     75     39.123267                  17                  15                84         59              100                      75                    8                          10                          5
+    OT_crohn_top100                    100     50.000000                  18                  14                83         49               75                     100                    6                           7                          4
+       knockout_pca                      6      2.842574                   4                  26               100          8                8                       6                  100                           8                         20
+classifier_a_top100                      7      3.849010                  10                   7                69          8               10                       7                    8                         100                          5
+ gf_deletion_top100                      4      2.175248                   5                  14                88          6                5                       4                   20                           5                        100
+            score    w  pre_registered  proxy_hits  v3_proxy_hits  hit_recovery  v3_hit_recovery  pinnacle_hits  v3_pinnacle  n_changed
+         upstream 0.10           False          49             49     27.153960         27.15099             35           36          7
+         upstream 0.25           False          48             49     26.774257         27.15099             29           36         21
+         upstream 0.50            True          42             49     23.851485         27.15099             22           36         42
+upstream_filtered 0.10           False          49             49     27.150990         27.15099             35           36          7
+upstream_filtered 0.25           False          48             49     26.771287         27.15099             31           36         19
+upstream_filtered 0.50           False          42             49     23.904950         27.15099             22           36         40
+wrote outputs/eval/gene_influence_heatmap.png

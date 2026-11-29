@@ -1,0 +1,13 @@
+score,n_scored,n_pos,n_neg,auroc,auprc,prevalence,recall_at_100,pos_in_top100,neg_in_top100,null_auprc_mean,p_auprc,null_recall100_mean,p_recall100,subset
+upstream_ft_final,3726,81,923,0.5622,0.1034,0.0807,0.0123,1,23,0.0882,0.0899,0.0293,0.9201,all scored by that method (within influence set)
+upstream_ft_mid,3726,81,923,0.5934,0.1094,0.0807,0.0247,2,29,0.0883,0.0480,0.0295,0.6833,all scored by that method (within influence set)
+upstream_zs_final,3726,81,923,0.5413,0.0939,0.0807,0.0370,3,28,0.0884,0.2637,0.0304,0.4545,all scored by that method (within influence set)
+upstream_zs_mid,3726,81,923,0.5862,0.1048,0.0807,0.0247,2,28,0.0883,0.0809,0.0301,0.7083,all scored by that method (within influence set)
+out_z_ft_final,3726,81,923,0.6037,0.1191,0.0807,0.0494,4,23,0.0889,0.0160,0.0304,0.2268,all scored by that method (within influence set)
+neg_in_z,3726,81,923,0.4663,0.0748,0.0807,0.0000,0,27,0.0887,0.9301,0.0290,1.0000,all scored by that method (within influence set)
+upstream_filtered,3501,78,856,0.5802,0.1221,0.0835,0.0513,4,24,0.0922,0.0120,0.0333,0.2587,all scored by that method (within influence set)
+gf_deletion_margin,1827,81,921,0.6028,0.1388,0.0808,0.0864,7,31,0.0871,0.0020,0.0595,0.1988,all scored by that method (within influence set)
+classifier_a,1830,81,923,0.6844,0.1860,0.0807,0.0988,8,21,0.0871,0.0010,0.0562,0.0849,all scored by that method (within influence set)
+upstream_ft_final,1827,81,921,0.5619,0.1034,0.0808,0.0741,6,49,0.0884,0.0979,0.0624,0.3836,genes with all three scores
+gf_deletion_margin,1827,81,921,0.6028,0.1388,0.0808,0.0864,7,31,0.0875,0.0010,0.0594,0.2098,genes with all three scores
+classifier_a,1827,81,921,0.6841,0.1860,0.0808,0.0988,8,21,0.0871,0.0010,0.0534,0.0589,genes with all three scores

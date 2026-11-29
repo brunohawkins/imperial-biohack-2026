@@ -1,0 +1,18 @@
+{
+ "n": 50,
+ "classes": {
+  "strong biology": 23,
+  "bystander": 15,
+  "plausible": 12
+ },
+ "good": 23,
+ "control_good": 8,
+ "control_n": 50,
+ "odds_ratio": 4.472222222222222,
+ "fisher_p": 0.0021844046200502534,
+ "control_classes": {
+  "bystander": 28,
+  "plausible": 14,
+  "strong biology": 8
+ }
+}

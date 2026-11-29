@@ -1,0 +1,49 @@
+{
+ "primary": "ft_final",
+ "n_genes": 4618,
+ "n_controls": 886,
+ "n_scored": 3726,
+ "program_sizes": {
+  "Fibroblasts": 292,
+  "Macrophages CD163-lo": 224,
+  "Macrophages CD163-hi": 785,
+  "Macrophages ITGA4+": 296
+ },
+ "corr_raw_out_vs_pos": -0.856027098658416,
+ "corr_z_out_vs_pos": -0.254216629829289,
+ "corr_upstream_vs_pos": -0.19962413770368004,
+ "corr_upstream_vs_logdet": -0.002353132558836457,
+ "layer_corr": {
+  "upstream_ft_final": {
+   "upstream_ft_final": 1.0,
+   "upstream_ft_mid": 0.849,
+   "upstream_zs_final": 0.827,
+   "upstream_zs_mid": 0.796
+  },
+  "upstream_ft_mid": {
+   "upstream_ft_final": 0.849,
+   "upstream_ft_mid": 1.0,
+   "upstream_zs_final": 0.776,
+   "upstream_zs_mid": 0.936
+  },
+  "upstream_zs_final": {
+   "upstream_ft_final": 0.827,
+   "upstream_ft_mid": 0.776,
+   "upstream_zs_final": 1.0,
+   "upstream_zs_mid": 0.849
+  },
+  "upstream_zs_mid": {
+   "upstream_ft_final": 0.796,
+   "upstream_ft_mid": 0.936,
+   "upstream_zs_final": 0.849,
+   "upstream_zs_mid": 1.0
+  }
+ },
+ "ifn_genes_scored": 202,
+ "ifn_upstream_mean": 0.7483168136538172,
+ "non_ifn_upstream_mean": 0.33263732675212515,
+ "ifn_upstream_auroc_vs_rest": 0.5960977624436677,
+ "gf_top100_ifn": 14,
+ "gf_margin_top100_in_set_upstream_mean": 1.7733167013186095,
+ "corr_upstream_vs_gf_margin": 0.05842661375432661
+}
