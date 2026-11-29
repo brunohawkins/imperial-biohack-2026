@@ -1,0 +1,101 @@
+rank,gene,p_hidden,ot_crohn_overall,in_v3,reactome_top_level
+1,NOD2,1.0,0.773,True,Disease; Immune System; Metabolism of proteins
+2,IL12B,1.0,0.744,True,Immune System
+3,ITGA4,1.0,0.723,True,Disease; Extracellular matrix organization; Gene expression (Transcription); Hemostasis; Immune System
+4,TYK2,1.0,0.691,True,Cell-Cell communication; Disease; Immune System; Signal Transduction
+5,JAK2,1.0,0.687,True,Cell Cycle; Cell-Cell communication; Chromatin organization; Disease; Hemostasis; Immune System; Signal Transduction
+6,IL10,1.0,0.642,True,Developmental Biology; Disease; Immune System
+7,IL23R,1.0,0.583,True,Immune System
+8,TNFSF15,1.0,0.561,True,Immune System
+9,GPR35,1.0,0.543,True,
+10,PTPN22,1.0,0.53,True,Immune System
+11,IL2RA,1.0,0.515,True,Gene expression (Transcription); Immune System; Signal Transduction
+12,SMAD3,1.0,0.508,True,Developmental Biology; Disease; Gene expression (Transcription); Immune System; Metabolism of proteins; Signal Transduction
+13,FUT2,1.0,0.504,True,Metabolism
+14,CD40,1.0,0.502,True,Immune System
+15,SH2B3,1.0,0.494,False,
+16,CDKAL1,1.0,0.489,False,
+17,NKX2-3,1.0,0.476,False,
+18,IRF5,1.0,0.46,True,Immune System
+19,PDGFB,1.0,0.454,False,
+20,CCL2,1.0,0.446,False,
+21,MAP3K8,1.0,0.443,True,
+22,ADCY7,1.0,0.434,True,Cellular responses to stimuli; Disease; Metabolism; Neuronal System; Signal Transduction; Transport of small molecules
+23,MST1,1.0,0.434,False,Signal Transduction
+24,PTGER4,1.0,0.429,False,
+25,INAVA,1.0,0.424,True,
+26,CARD9,1.0,0.414,True,Immune System
+27,PRDM1,1.0,0.403,True,
+28,NFKB1,1.0,0.386,False,
+29,PUS10,1.0,0.417,False,
+30,LACC1,0.955,0.523,True,
+31,NFKBIA,0.955,0.514,False,
+32,PTPN2,0.955,0.499,False,
+33,BACH2,0.955,0.497,True,Immune System
+34,JAZF1,0.955,0.493,True,
+35,FOSL2,0.955,0.487,False,
+36,IFNGR2,0.955,0.475,True,Disease; Immune System
+37,RASGRP1,0.955,0.474,True,Hemostasis; Immune System; Signal Transduction
+38,TAGAP,0.955,0.474,False,Signal Transduction
+39,RUNX3,0.955,0.469,False,
+40,GALC,0.955,0.463,False,
+41,FOS,0.955,0.461,False,
+42,GPR65,0.955,0.453,False,
+43,ZBTB38,0.955,0.453,True,
+44,NDFIP1,0.955,0.45,False,
+45,BANK1,0.955,0.433,False,
+46,SPRED2,0.955,0.389,False,
+47,IL27,0.955,0.459,False,
+48,SP140,0.955,0.455,False,
+49,IL12RB2,0.955,0.446,False,
+50,TNFSF8,0.955,0.44,False,
+51,BCL2L11,0.955,0.433,False,
+52,KLF3,0.955,0.429,False,
+53,SNX20,0.955,0.426,False,
+54,SLC7A10,0.955,0.418,False,
+55,IL18RAP,0.955,0.401,True,Immune System
+56,ZFP36L1,0.955,0.393,True,Metabolism of RNA
+57,TSPAN14,0.955,0.387,False,Immune System; Metabolism of proteins
+58,TNF,0.716,0.624,True,Developmental Biology; Immune System; Signal Transduction
+59,IL23A,0.716,0.611,True,Immune System
+60,NR3C1,0.716,0.61,True,Cellular responses to stimuli; Disease; Gene expression (Transcription); Metabolism of proteins; Signal Transduction
+61,ITGB7,0.716,0.599,True,Extracellular matrix organization; Immune System
+62,IL12A,0.716,0.599,True,Immune System
+63,PPAT,0.716,0.577,True,Metabolism
+64,JAK1,0.716,0.564,True,Cell-Cell communication; Disease; Immune System; Signal Transduction
+65,JAK3,0.716,0.559,True,Disease; Immune System; Signal Transduction
+66,STAT3,0.716,0.466,True,Cell-Cell communication; Cellular responses to stimuli; Developmental Biology; Disease; Immune System; Metabolism of proteins; Programmed Cell Death; Signal Transduction
+67,S1PR1,0.716,0.386,True,Disease; Immune System; Signal Transduction
+68,PPARG,0.716,0.385,True,Developmental Biology; Gene expression (Transcription); Metabolism; Metabolism of proteins; Signal Transduction
+69,S1PR5,0.716,0.384,True,Signal Transduction
+70,TNRC18,0.697,0.398,False,
+71,ATG16L1,0.672,0.449,True,Autophagy
+72,MMP9,0.672,0.438,True,Developmental Biology; Disease; Extracellular matrix organization; Immune System; Signal Transduction
+73,IL21,0.672,0.397,False,Immune System
+74,KSR1,0.672,0.435,False,Disease; Signal Transduction
+75,SLC39A8,0.672,0.432,True,Transport of small molecules
+76,ABO,0.672,0.431,False,
+77,CCDC122,0.672,0.427,False,
+78,RSPO3,0.672,0.426,False,
+79,ELMO1,0.672,0.424,False,
+80,PPP5C,0.672,0.424,False,DNA Repair; Signal Transduction
+81,GCKR,0.672,0.416,False,
+82,IRF1,0.672,0.398,False,
+83,CYLD,0.672,0.395,False,Immune System; Metabolism of proteins; Signal Transduction
+84,ITGB1,0.671,0.56,True,Cell-Cell communication; Cellular responses to stimuli; Developmental Biology; Disease; Extracellular matrix organization; Hemostasis; Immune System; Signal Transduction
+85,TRIM22,0.671,0.467,False,
+86,CSF2RB,0.671,0.456,True,Disease; Immune System; Metabolism of proteins; Signal Transduction
+87,IMPDH1,0.671,0.447,False,Disease; Drug ADME; Immune System; Metabolism
+88,IMPDH2,0.671,0.447,True,Disease; Drug ADME; Immune System; Metabolism
+89,SETBP1,0.652,0.414,False,
+90,BIRC3,0.652,0.409,False,
+91,CELA3B,0.652,0.408,False,
+92,SBNO2,0.652,0.406,False,
+93,ADCY3,0.652,0.384,False,Cellular responses to stimuli; Disease; Metabolism; Neuronal System; Sensory Perception; Signal Transduction; Transport of small molecules
+94,DENND1B,0.304,0.37,True,Vesicle-mediated transport
+95,TET2,0.045,0.0,True,Gene expression (Transcription); Reproduction
+96,RBX1,0.0,0.339,False,Cell Cycle; Cellular responses to stimuli; Circadian clock; DNA Repair; DNA Replication; Developmental Biology; Disease; Gene expression (Transcription); Immune System; Metabolism of proteins; Signal Transduction
+97,CAMK2G,0.0,0.338,False,Cellular responses to stimuli; Disease; Gene expression (Transcription); Immune System; Muscle contraction; Neuronal System; Signal Transduction; Transport of small molecules
+98,MAPK14,0.0,0.111,False,Cell Cycle; Cellular responses to stimuli; Developmental Biology; Disease; Gene expression (Transcription); Hemostasis; Immune System; Metabolism of RNA; Organelle biogenesis and maintenance; Signal Transduction
+99,HMOX1,0.0,0.0,False,Cellular responses to stimuli; Disease; Immune System; Metabolism; Protein localization; Transport of small molecules
+100,LCT,0.0,0.0,False,Digestion and absorption; Disease
