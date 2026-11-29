@@ -7,6 +7,20 @@ optimiser in `src/rank_final.py`. The submission, the rationale and the model ru
 
 A "surviving" list is a candidate hidden list that predicts 48 ± 2 hits for our first submission.
 
+## Update: the submission changed while this audit ran
+
+`final-v6` moved to a new design at `1728200`: a floor of 40, with the Crohn's-overall family sharing half the
+weight. Everything below was measured on the earlier floor-60 list, which is what "the committed list" means
+in this document. For the current `outputs/submission_final.csv`:
+
+- it still scores at least 40 under all 25 surviving lists (40, 42 and 44 at the low end), and 92 under
+  current Crohn's overall;
+- re-running `src/rank_final.py` with the widened candidate table changes 6 genes at ranks 79 to 99 (out
+  ADCY3, IL6R, LIPF, TNFRSF1A, TSPAN14, ZNF831; in CCDC122, OSMR, PRKCB, SI, TNRC18, TRIM22) and gains 0.8
+  expected hits, 72.1 to 73.0;
+- so the current list stands. Sections 2 and 3 describe a list that is no longer the submission; section 1
+  and the limits still apply.
+
 ## Verdict
 
 **The other Open Targets releases were the gap that mattered. The floor-60 guarantee no longer holds for the
