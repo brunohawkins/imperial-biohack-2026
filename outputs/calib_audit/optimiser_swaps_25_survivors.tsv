@@ -1,0 +1,139 @@
+floor	vs_floor	direction	gene	p_hidden	mechanism
+0	60	out	ADAM17	0.362	
+0	60	out	CAMK2G	0.064	
+0	60	out	DHFR	0.19	Antimetabolite / immunosuppression
+0	60	out	EGFR	0.362	
+0	60	out	MADCAM1	0.272	Integrin trafficking
+0	60	out	NCBP1	0.161	Antimetabolite / immunosuppression
+0	60	out	NR5A2	0.365	
+0	60	out	PDE4A	0.254	cAMP / PDE signalling
+0	60	out	PDE4B	0.254	cAMP / PDE signalling
+0	60	out	PDGFRA	0.161	Fibrosis / stromal remodelling
+0	60	out	PRKAB1	0.032	
+0	60	out	RIPK1	0.362	TNF signalling
+0	60	out	RORC	0.319	IL-23 / Th17 axis
+0	60	out	S1PR4	0.444	S1P / lymphocyte egress
+0	60	out	TGFB1	0.33	IL-10 / regulatory tolerance; Fibrosis / stromal remodelling
+0	60	out	TLR4	0.272	Innate sensing / autophagy
+0	60	out	TNFRSF1A	0.272	TNF signalling
+0	60	out	TNFSF11	0.222	
+0	60	out	VDR	0.19	
+0	60	in	BANK1	0.57	
+0	60	in	BCL2L11	0.477	
+0	60	in	CALM1	0.0	
+0	60	in	CYLD	0.462	
+0	60	in	ELMO1	0.477	
+0	60	in	FUT2	0.524	Epithelial barrier
+0	60	in	IL12A	0.541	IL-23 / Th17 axis
+0	60	in	IL12RB2	0.477	IL-23 / Th17 axis
+0	60	in	IL27	0.524	IL-6 / gp130 / OSM
+0	60	in	IRF1	0.585	
+0	60	in	KLF3	0.459	
+0	60	in	NDFIP1	0.635	
+0	60	in	RUNX3	0.491	
+0	60	in	SH2B3	0.556	
+0	60	in	SLC39A8	0.509	Metabolic / bile acid
+0	60	in	TNFSF8	0.541	TNF signalling
+0	60	in	TRIM22	0.611	
+0	60	in	ZBTB38	0.459	
+0	60	in	ZFP36L1	0.366	
+40	60	out	ADAM17	0.362	
+40	60	out	CAMK2G	0.064	
+40	60	out	DHFR	0.19	Antimetabolite / immunosuppression
+40	60	out	EGFR	0.362	
+40	60	out	MADCAM1	0.272	Integrin trafficking
+40	60	out	NCBP1	0.161	Antimetabolite / immunosuppression
+40	60	out	NR5A2	0.365	
+40	60	out	PDE4A	0.254	cAMP / PDE signalling
+40	60	out	PDE4B	0.254	cAMP / PDE signalling
+40	60	out	PDGFRA	0.161	Fibrosis / stromal remodelling
+40	60	out	PRKAB1	0.032	
+40	60	out	RIPK1	0.362	TNF signalling
+40	60	out	RORC	0.319	IL-23 / Th17 axis
+40	60	out	S1PR4	0.444	S1P / lymphocyte egress
+40	60	out	TGFB1	0.33	IL-10 / regulatory tolerance; Fibrosis / stromal remodelling
+40	60	out	TLR4	0.272	Innate sensing / autophagy
+40	60	out	TNFRSF1A	0.272	TNF signalling
+40	60	out	TNFSF11	0.222	
+40	60	out	VDR	0.19	
+40	60	in	BANK1	0.57	
+40	60	in	BCL2L11	0.477	
+40	60	in	CALM1	0.0	
+40	60	in	CYLD	0.462	
+40	60	in	ELMO1	0.477	
+40	60	in	FUT2	0.524	Epithelial barrier
+40	60	in	IL12A	0.541	IL-23 / Th17 axis
+40	60	in	IL12RB2	0.477	IL-23 / Th17 axis
+40	60	in	IL27	0.524	IL-6 / gp130 / OSM
+40	60	in	IRF1	0.585	
+40	60	in	KLF3	0.459	
+40	60	in	NDFIP1	0.635	
+40	60	in	RUNX3	0.491	
+40	60	in	SH2B3	0.556	
+40	60	in	SLC39A8	0.509	Metabolic / bile acid
+40	60	in	TNFSF8	0.541	TNF signalling
+40	60	in	TRIM22	0.611	
+40	60	in	ZBTB38	0.459	
+40	60	in	ZFP36L1	0.366	
+50	60	out	CAMK2G	0.064	
+50	60	out	CCL20	0.476	
+50	60	out	DHFR	0.19	Antimetabolite / immunosuppression
+50	60	out	MADCAM1	0.272	Integrin trafficking
+50	60	out	NCBP1	0.161	Antimetabolite / immunosuppression
+50	60	out	NR5A2	0.365	
+50	60	out	PDE4A	0.254	cAMP / PDE signalling
+50	60	out	PDE4B	0.254	cAMP / PDE signalling
+50	60	out	PDGFRA	0.161	Fibrosis / stromal remodelling
+50	60	out	PRKAB1	0.032	
+50	60	out	RORC	0.319	IL-23 / Th17 axis
+50	60	out	TLR4	0.272	Innate sensing / autophagy
+50	60	out	TNFRSF1A	0.272	TNF signalling
+50	60	out	TNFSF11	0.222	
+50	60	out	VDR	0.19	
+50	60	in	BANK1	0.57	
+50	60	in	CALM1	0.0	
+50	60	in	FUT2	0.524	Epithelial barrier
+50	60	in	IL12A	0.541	IL-23 / Th17 axis
+50	60	in	IL27	0.524	IL-6 / gp130 / OSM
+50	60	in	IRF1	0.585	
+50	60	in	NDFIP1	0.635	
+50	60	in	RUNX3	0.491	
+50	60	in	SH2B3	0.556	
+50	60	in	SLC39A8	0.509	Metabolic / bile acid
+50	60	in	SYK	0.33	
+50	60	in	TNFSF4	0.398	
+50	60	in	TNFSF8	0.541	TNF signalling
+50	60	in	TRIM22	0.611	
+50	60	in	ZFP36L1	0.366	
+55	60	out	CAMK2G	0.064	
+55	60	out	CCL20	0.476	
+55	60	out	DHFR	0.19	Antimetabolite / immunosuppression
+55	60	out	NR5A2	0.365	
+55	60	out	PDE4A	0.254	cAMP / PDE signalling
+55	60	out	PDE4B	0.254	cAMP / PDE signalling
+55	60	out	PDGFRA	0.161	Fibrosis / stromal remodelling
+55	60	out	PRKAB1	0.032	
+55	60	out	TNFSF11	0.222	
+55	60	out	VDR	0.19	
+55	60	in	BANK1	0.57	
+55	60	in	CALM1	0.0	
+55	60	in	ELMO1	0.477	
+55	60	in	IL12A	0.541	IL-23 / Th17 axis
+55	60	in	IRF1	0.585	
+55	60	in	NDFIP1	0.635	
+55	60	in	SH2B3	0.556	
+55	60	in	SYK	0.33	
+55	60	in	TNFSF4	0.398	
+55	60	in	TRIM22	0.611	
+58	60	out	CAMK2G	0.064	
+58	60	out	DHFR	0.19	Antimetabolite / immunosuppression
+58	60	out	NR5A2	0.365	
+58	60	out	PDGFRA	0.161	Fibrosis / stromal remodelling
+58	60	out	PRKAB1	0.032	
+58	60	out	VDR	0.19	
+58	60	in	BCL2L11	0.477	
+58	60	in	CALM1	0.0	
+58	60	in	ELMO1	0.477	
+58	60	in	NDFIP1	0.635	
+58	60	in	SYK	0.33	
+58	60	in	TNFSF4	0.398	

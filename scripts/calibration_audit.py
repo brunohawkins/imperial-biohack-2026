@@ -155,6 +155,280 @@ def jensen_diseases() -> dict[str, list[str]]:
     return out
 
 
+OLD_LAYOUT = "output/etl/parquet/associationByOverallIndirect/"
+CURRENT_RELEASE = "26.09"  # what the live API serves, and what the committed tables hold
+RANGE_RELEASES = (
+    "26.03",
+    "26.06",
+    CURRENT_RELEASE,
+)  # 2 GB or more each: only the id and score columns are read, by range request
+OLD_RELEASES = {
+    **dict.fromkeys(("22.06", "23.06", "23.12", "24.06", "24.09"), OLD_LAYOUT),
+    **dict.fromkeys(("25.03", "25.06", "25.09"), "output/association_by_overall_indirect/"),
+    **dict.fromkeys(("25.12", *RANGE_RELEASES), "output/association_overall_indirect/"),
+}
+FTP = "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/{}/{}"
+OLD_IDS = {
+    "EFO_0000384": "crohn",
+    "MONDO_0005011": "crohn",
+    "EFO_0003767": "ibd",
+    "MONDO_0005265": "ibd",
+    "EFO_0000729": "uc",
+    "MONDO_0005101": "uc",
+}
+
+
+def fetch_retry(url: str, cache: Path, attempts: int = 6) -> bytes:
+    """Fetch with pauses between attempts; raise the last error if every attempt fails."""
+    import time
+
+    for attempt in range(attempts):
+        try:
+            return fetch(url, cache)
+        except OSError:
+            if attempt == attempts - 1:
+                raise
+            time.sleep(2.0 * (attempt + 1))
+    raise AssertionError("unreachable")
+
+
+class RangeFile(io.RawIOBase):
+    """A remote file read by HTTP range requests, so that only the parquet columns asked for are downloaded."""
+
+    def __init__(self, url: str) -> None:
+        super().__init__()
+        self.url, self.pos = url, 0
+        request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "calibration-audit/1.0"})
+        with urllib.request.urlopen(request, timeout=120) as response:  # noqa: S310
+            self.size = int(response.headers["Content-Length"])
+
+    def seekable(self) -> bool:
+        """Report that the file supports seeking."""
+        return True
+
+    def readable(self) -> bool:
+        """Report that the file supports reading."""
+        return True
+
+    def tell(self) -> int:
+        """Return the current position."""
+        return self.pos
+
+    def seek(self, offset: int, whence: int = 0) -> int:
+        """Move to ``offset`` from the start (0), the current position (1) or the end (2)."""
+        self.pos = offset if whence == 0 else self.pos + offset if whence == 1 else self.size + offset
+        return self.pos
+
+    def read(self, size: int = -1) -> bytes:
+        """Fetch ``size`` bytes from the current position."""
+        size = self.size - self.pos if size is None or size < 0 else size
+        if size == 0:
+            return b""
+        headers = {"User-Agent": "calibration-audit/1.0", "Range": f"bytes={self.pos}-{self.pos + size - 1}"}
+        with urllib.request.urlopen(urllib.request.Request(self.url, headers=headers), timeout=300) as response:  # noqa: S310
+            data = response.read()
+        self.pos += len(data)
+        return data
+
+    def readinto(self, buffer: bytearray) -> int:
+        """Fill ``buffer`` from the current position and return the number of bytes read."""
+        data = self.read(len(buffer))
+        buffer[: len(data)] = data
+        return len(data)
+
+
+def older_open_targets() -> dict[str, list[str]]:
+    """Build overall top-100 lists for Crohn's, IBD and UC from other Open Targets releases (FTP parquet)."""
+    import re
+    import time
+    from concurrent.futures import ThreadPoolExecutor
+
+    import pyarrow.parquet as pq
+
+    symbols = (
+        pd.read_csv(ROOT / "data/reference/hgnc_gene_map.tsv", sep="\t")
+        .dropna(subset=["ensembl_gene_id"])
+        .drop_duplicates("ensembl_gene_id")
+        .set_index("ensembl_gene_id")["symbol"]
+    )
+
+    def read_part(source: Path | str) -> pd.DataFrame:
+        """Read the id and score columns of one part (a local path, or a URL read by range requests)."""
+        for attempt in range(5):
+            try:
+                file = pq.ParquetFile(RangeFile(source) if isinstance(source, str) else source)
+                names = [field.name for field in file.schema_arrow]
+                score = "score" if "score" in names else "associationScore"
+                frame = file.read(columns=["diseaseId", "targetId", score]).to_pandas().rename(columns={score: "score"})
+                return frame[frame["diseaseId"].isin(OLD_IDS)]
+            except OSError:
+                if attempt == 4:
+                    raise
+                time.sleep(2.0 * (attempt + 1))
+        raise AssertionError("unreachable")
+
+    out: dict[str, list[str]] = {}
+    for release, layout in OLD_RELEASES.items():
+        small = EXT / f"ot_{release}_ibd_rows.tsv"
+        if not small.exists():
+            folder, base = EXT / f"ot_{release}", FTP.format(release, layout)
+            folder.mkdir(parents=True, exist_ok=True)
+            listing = fetch(base, folder / "index.html").decode()
+            parts = sorted(set(re.findall(r'href="(part-[^"]+\.parquet)"', listing)))
+            with ThreadPoolExecutor(6) as pool:  # the FTP mirror refuses many parallel connections
+                if release in RANGE_RELEASES:
+                    frames = list(pool.map(lambda name, base=base: read_part(base + name), parts))
+                else:
+                    list(
+                        pool.map(lambda name, base=base, folder=folder: fetch_retry(base + name, folder / name), parts)
+                    )
+                    frames = [read_part(folder / name) for name in parts]
+            pd.concat(frames).to_csv(small, sep="\t", index=False)
+        rows = pd.read_csv(small, sep="\t")
+        rows["symbol"] = rows["targetId"].map(symbols)
+        rows["disease"] = rows["diseaseId"].map(OLD_IDS)
+        for disease, group in rows.dropna(subset=["symbol"]).groupby("disease"):
+            genes = top(group.sort_values("score", ascending=False).drop_duplicates("symbol"), "score")
+            if (
+                genes and release == CURRENT_RELEASE
+            ):  # the committed tables' own release: a check on this route, not a new candidate
+                repo = top(pd.read_csv(ROOT / f"data/priors/opentargets_{disease}.csv"), "ot_overall")
+                print(
+                    f"release {release} {disease}: {len(set(genes) & set(repo))} of {SIZE} genes shared with the committed table"
+                )
+            elif genes:
+                out[f"OT release {release} {disease} / overall"] = genes
+    return out
+
+
+def review_style() -> dict[str, list[str]]:
+    """Build lists the way a review or a 'genetic + clinical + experimental' recipe might: curated tables padded to 100.
+
+    The curated tables in the repo (clinical precedence, PINNACLE positives,
+    the 45 effector genes, trial targets) are shorter or longer than 100, so
+    each is ranked or padded with an Open Targets overall score.
+    """
+    ref, pri = ROOT / "data/reference", ROOT / "data/priors"
+    order = {
+        d: pd.read_csv(pri / f"opentargets_{d}.csv").sort_values("ot_overall", ascending=False)["symbol"].tolist()
+        for d in ("crohn", "ibd")
+    }
+    genetic = (
+        pd.read_csv(pri / "opentargets_crohn.csv")
+        .sort_values("ot_genetic_association", ascending=False)["symbol"]
+        .tolist()
+    )
+    clinical = (
+        pd.read_csv(ref / "opentargets_ibd_clinical_precedence.csv")
+        .sort_values("clinical_precedence_score", ascending=False)["gene_symbol"]
+        .tolist()
+    )
+    pinnacle = pd.read_csv(ref / "pinnacle_ibd_positives_114.tsv", sep="\t")
+    effector = (
+        pd.read_csv(ref / "krzak_45_ibd_effector_genes.csv").sort_values("rank_in_figure")["gene_symbol"].tolist()
+    )
+    curated = pd.read_csv(pri / "ibd_clinical_targets_curated.csv")["symbol"].tolist()
+    trials = pd.read_csv(pri / "amass_ibd_trial_targets.csv")
+    trials["phase"] = pd.to_numeric(
+        trials["max_phase"].astype(str).str.extract(r"(\d(?:\.\d)?)")[0], errors="coerce"
+    ).fillna(0)
+    trial_genes = (
+        trials.sort_values(["phase", "n_trials"], ascending=False)
+        .drop_duplicates("gene_symbol")["gene_symbol"]
+        .tolist()
+    )
+
+    def pad(genes: list[str], filler: list[str]) -> list[str] | None:
+        merged = list(dict.fromkeys([*genes, *filler]))
+        return merged[:SIZE] if len(merged) >= SIZE else None
+
+    def ranked(genes: list[str], by: list[str]) -> list[str]:
+        position = {g: i for i, g in enumerate(by)}
+        return sorted(set(genes), key=lambda g: (position.get(g, len(by)), g))
+
+    out = {
+        "review: clinical precedence, padded with Crohn overall": pad(clinical, order["crohn"]),
+        "review: clinical precedence, padded with IBD overall": pad(clinical, order["ibd"]),
+        "review: clinical precedence + 45 effector genes, padded with Crohn overall": pad(
+            [*clinical, *effector], order["crohn"]
+        ),
+        "review: curated clinical + 45 effector genes, padded with Crohn genetic": pad([*curated, *effector], genetic),
+        "review: 34 clinical + 33 Crohn genetic + 33 effector genes, padded with Crohn overall": pad(
+            [*clinical[:34], *genetic[:33], *effector[:33]], order["crohn"]
+        ),
+        "review: PINNACLE positives ranked by Crohn overall": pad(
+            ranked(pinnacle["gene_symbol"].tolist(), order["crohn"]), []
+        ),
+        "review: PINNACLE positives ranked by IBD overall": pad(
+            ranked(pinnacle["gene_symbol"].tolist(), order["ibd"]), []
+        ),
+        "review: PINNACLE positives by clinical phase, then Crohn overall": pad(
+            pinnacle.assign(o=pinnacle["gene_symbol"].map({g: i for i, g in enumerate(order["crohn"])}).fillna(1e9))
+            .sort_values(["max_clinical_phase", "o"], ascending=[False, True])["gene_symbol"]
+            .tolist(),
+            [],
+        ),
+        "review: trial targets by phase, padded with Crohn overall": pad(trial_genes, order["crohn"]),
+        "review: trial targets by phase, padded with IBD overall": pad(trial_genes, order["ibd"]),
+        "review: trial targets ranked by Crohn overall, padded": pad(
+            ranked(trial_genes, order["crohn"]), order["crohn"]
+        ),
+    }
+    return {name: genes for name, genes in out.items() if genes}
+
+
+def disgenet_membership(first: list[str]) -> pd.DataFrame:
+    """Count our first submission's genes in DisGeNET's IBD gene sets (public Enrichr copy: membership only, no scores)."""
+    url = "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=DisGeNET"
+    rows = []
+    for line in fetch(url, EXT / "enrichr_disgenet.txt").decode("utf-8", errors="replace").splitlines():
+        term, *genes = line.split("\t")
+        if term in (
+            "Crohn Disease",
+            "Inflammatory Bowel Diseases",
+            "Ulcerative Colitis",
+            "Crohn's disease of large bowel",
+            "Crohn's disease of the ileum",
+        ):
+            members = {g.split(",")[0] for g in genes if g}
+            rows.append(
+                {
+                    "disgenet_set": term,
+                    "genes": len(members),
+                    "first_submission_genes_in_set": len(set(first) & members),
+                }
+            )
+    return pd.DataFrame(rows)
+
+
+def de_baseline_table(candidates: dict[str, list[str]], names: list[str]) -> pd.DataFrame:
+    """Count the hits of a DE-only top 100 under each named list (the leaderboard's DE baseline scored 2).
+
+    Two reconstructions of that baseline are used: the atlas authors' DE table
+    and the team's own pseudobulk list (see ``rankopt.calibrate``).
+    """
+    from rankopt import calibrate
+
+    variants = calibrate.de_only_variants()
+    ids = (
+        pd.read_csv(ROOT / "data/reference/hgnc_gene_map.tsv", sep="\t")
+        .dropna(subset=["ensembl_gene_id"])
+        .drop_duplicates("symbol")
+        .set_index("symbol")["ensembl_gene_id"]
+    )
+    rows = []
+    for name in names:
+        members = set(ids.reindex(candidates[name]).dropna())
+        rows.append(
+            {
+                "survivor": name,
+                "de_hits_authors_table": len(members & set(variants[calibrate.PRIMARY])),
+                "de_hits_team_stand_in": len(members & set(variants[calibrate.STAND_IN])),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
 def main() -> None:
     """Score every candidate and write the tables."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
@@ -164,8 +438,8 @@ def main() -> None:
     args = parser.parse_args()
     EXT.mkdir(parents=True, exist_ok=True)
     v3 = set(first_submission())
-    candidates = repo_candidates()
-    for source in (live_open_targets, jensen_diseases):
+    candidates = repo_candidates() | review_style()
+    for source in (live_open_targets, jensen_diseases, older_open_targets):
         try:
             candidates |= source()
         except Exception as error:  # noqa: BLE001 - a missing external source must not hide the rest, and is reported
@@ -187,6 +461,15 @@ def main() -> None:
     table["in_window"] = table["error"] <= WINDOW
     table = table.sort_values(["error", "candidate"]).reset_index(drop=True)
     table.to_csv(OUT / "candidates.tsv", sep="\t", index=False)
+    de_baseline_table(candidates, table.loc[table["in_window"], "candidate"].tolist()).to_csv(
+        OUT / "de_baseline_by_survivor.tsv", sep="\t", index=False
+    )
+    try:
+        disgenet_membership(first_submission()).to_csv(OUT / "disgenet_membership.tsv", sep="\t", index=False)
+    except OSError as error:
+        if not args.offline:
+            raise
+        print(f"skipped DisGeNET membership: {error}")
     pd.DataFrame({name: pd.Series(genes) for name, genes in candidates.items()}).to_csv(
         OUT / "candidate_lists.tsv", sep="\t", index=False
     )

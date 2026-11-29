@@ -1,0 +1,26 @@
+survivor	de_hits_authors_table	de_hits_team_stand_in
+OT crohn / harmonic sum, no literature	2	8
+OT blend / min overall, Crohn + IBD	2	7
+OT crohn / harmonic sum, equal datatype weights	2	7
+OT crohn / overall	2	7
+OT crohn / overall, no HLA genes	2	7
+OT crohn / overall, protein-coding only	2	7
+OT ibd / overall, genes with genetic evidence	3	8
+OT live crohn (direct) / overall	2	7
+OT live crohn (indirect) / overall	2	7
+OT release 24.06 ibd / overall	4	5
+OT release 24.09 ibd / overall	4	5
+OT release 25.03 ibd / overall	3	5
+OT release 25.09 ibd / overall	4	7
+OT crohn / overall, small-molecule or antibody tractable	1	4
+OT crohn / overall, small-molecule tractable	2	4
+OT ibd / harmonic sum, no literature	3	7
+OT ibd / overall, antibody tractable	3	5
+OT ibd / overall, clinical-stage tractable	6	5
+OT release 25.03 crohn / overall	2	5
+OT release 25.03 uc / overall	3	6
+OT release 25.06 ibd / overall	2	6
+OT release 25.09 crohn / overall	2	7
+OT release 25.12 uc / overall	3	6
+OT release 26.03 uc / overall	3	7
+OT release 26.06 uc / overall	4	5

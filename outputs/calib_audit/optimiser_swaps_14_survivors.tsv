@@ -1,0 +1,153 @@
+floor	vs_floor	direction	gene	p_hidden	mechanism
+0	60	out	ADAM17	0.244	
+0	60	out	ALOX5	0.273	Eicosanoid / prostaglandin
+0	60	out	CAMK2G	0.109	
+0	60	out	CD6	0.298	
+0	60	out	CXCR2	0.468	Neutrophil recruitment
+0	60	out	DHFR	0.164	Antimetabolite / immunosuppression
+0	60	out	EGFR	0.244	
+0	60	out	IL10RA	0.244	IL-10 / regulatory tolerance
+0	60	out	IL10RB	0.244	IL-10 / regulatory tolerance
+0	60	out	IL6R	0.298	IL-6 / gp130 / OSM
+0	60	out	KCNH8	0.164	
+0	60	out	MADCAM1	0.189	Integrin trafficking
+0	60	out	MUC1	0.2	Epithelial barrier
+0	60	out	NCBP2	0.055	
+0	60	out	OSMR	0.244	IL-6 / gp130 / OSM
+0	60	out	PLAU	0.244	
+0	60	out	PRKAB1	0.055	
+0	60	out	PRKCB	0.298	T-cell costimulation
+0	60	out	RIPK1	0.244	TNF signalling
+0	60	out	RORC	0.189	IL-23 / Th17 axis
+0	60	out	SYK	0.189	
+0	60	out	TGFB1	0.244	IL-10 / regulatory tolerance; Fibrosis / stromal remodelling
+0	60	out	TLR4	0.164	Innate sensing / autophagy
+0	60	out	TNFRSF1A	0.298	TNF signalling
+0	60	out	TNFSF11	0.323	
+0	60	in	ABO	0.647	
+0	60	in	ADCY3	0.587	cAMP / PDE signalling
+0	60	in	BANK1	0.727	
+0	60	in	BCL2L11	0.756	
+0	60	in	C1orf141	0.567	
+0	60	in	CALM1	0.0	
+0	60	in	CCDC122	0.647	
+0	60	in	CELA3B	0.702	
+0	60	in	CYLD	0.732	
+0	60	in	ELF1	0.647	
+0	60	in	FOSL2	0.781	
+0	60	in	GCKR	0.647	
+0	60	in	IL12RB2	0.756	IL-23 / Th17 axis
+0	60	in	INAVA	0.781	
+0	60	in	IRF1	0.727	
+0	60	in	KLF3	0.647	
+0	60	in	SBNO2	0.647	
+0	60	in	SETBP1	0.647	
+0	60	in	SLC39A8	0.756	Metabolic / bile acid
+0	60	in	TAGAP	0.727	T-cell costimulation
+0	60	in	TNFSF8	0.756	TNF signalling
+0	60	in	TSPAN14	0.677	
+0	60	in	ZBTB38	0.727	
+0	60	in	ZFP36L1	0.567	
+0	60	in	ZNF831	0.677	
+40	60	out	ADAM17	0.244	
+40	60	out	ALOX5	0.273	Eicosanoid / prostaglandin
+40	60	out	CAMK2G	0.109	
+40	60	out	DHFR	0.164	Antimetabolite / immunosuppression
+40	60	out	EGFR	0.244	
+40	60	out	IL10RA	0.244	IL-10 / regulatory tolerance
+40	60	out	IL10RB	0.244	IL-10 / regulatory tolerance
+40	60	out	KCNH8	0.164	
+40	60	out	MADCAM1	0.189	Integrin trafficking
+40	60	out	MUC1	0.2	Epithelial barrier
+40	60	out	NCBP2	0.055	
+40	60	out	OSMR	0.244	IL-6 / gp130 / OSM
+40	60	out	PLAU	0.244	
+40	60	out	PRKAB1	0.055	
+40	60	out	PRKCB	0.298	T-cell costimulation
+40	60	out	RIPK1	0.244	TNF signalling
+40	60	out	RORC	0.189	IL-23 / Th17 axis
+40	60	out	SYK	0.189	
+40	60	out	TGFB1	0.244	IL-10 / regulatory tolerance; Fibrosis / stromal remodelling
+40	60	out	TLR4	0.164	Innate sensing / autophagy
+40	60	out	TNFRSF1A	0.298	TNF signalling
+40	60	in	BANK1	0.727	
+40	60	in	BCL2L11	0.756	
+40	60	in	CALM1	0.0	
+40	60	in	CELA3B	0.702	
+40	60	in	CYLD	0.732	
+40	60	in	ELF1	0.647	
+40	60	in	FOSL2	0.781	
+40	60	in	GCKR	0.647	
+40	60	in	IL12RB2	0.756	IL-23 / Th17 axis
+40	60	in	INAVA	0.781	
+40	60	in	IRF1	0.727	
+40	60	in	KLF3	0.647	
+40	60	in	SBNO2	0.647	
+40	60	in	SETBP1	0.647	
+40	60	in	SLC39A8	0.756	Metabolic / bile acid
+40	60	in	TAGAP	0.727	T-cell costimulation
+40	60	in	TNFSF8	0.756	TNF signalling
+40	60	in	TSPAN14	0.677	
+40	60	in	ZBTB38	0.727	
+40	60	in	ZFP36L1	0.567	
+40	60	in	ZNF831	0.677	
+50	60	out	CAMK2G	0.109	
+50	60	out	DHFR	0.164	Antimetabolite / immunosuppression
+50	60	out	IL10RA	0.244	IL-10 / regulatory tolerance
+50	60	out	KCNH8	0.164	
+50	60	out	MADCAM1	0.189	Integrin trafficking
+50	60	out	MUC1	0.2	Epithelial barrier
+50	60	out	NCBP2	0.055	
+50	60	out	PRKAB1	0.055	
+50	60	out	RORC	0.189	IL-23 / Th17 axis
+50	60	out	SYK	0.189	
+50	60	out	TLR4	0.164	Innate sensing / autophagy
+50	60	in	BCL2L11	0.756	
+50	60	in	CALM1	0.0	
+50	60	in	CYLD	0.732	
+50	60	in	FOSL2	0.781	
+50	60	in	IL12RB2	0.756	IL-23 / Th17 axis
+50	60	in	INAVA	0.781	
+50	60	in	SLC39A8	0.756	Metabolic / bile acid
+50	60	in	TAGAP	0.727	T-cell costimulation
+50	60	in	TNFSF8	0.756	TNF signalling
+50	60	in	ZBTB38	0.727	
+50	60	in	ZFP36L1	0.567	
+55	60	out	CAMK2G	0.109	
+55	60	out	DHFR	0.164	Antimetabolite / immunosuppression
+55	60	out	KCNH8	0.164	
+55	60	out	PRKAB1	0.055	
+55	60	out	SYK	0.189	
+55	60	out	TLR4	0.164	Innate sensing / autophagy
+55	60	in	BCL2L11	0.756	
+55	60	in	CALM1	0.0	
+55	60	in	FOSL2	0.781	
+55	60	in	INAVA	0.781	
+55	60	in	SLC39A8	0.756	Metabolic / bile acid
+55	60	in	TNFSF8	0.756	TNF signalling
+58	60	out	KCNH8	0.164	
+58	60	out	TLR4	0.164	Innate sensing / autophagy
+58	60	in	FOSL2	0.781	
+58	60	in	INAVA	0.781	
+61	60	out	IL27	0.836	IL-6 / gp130 / OSM
+61	60	out	IRF5	0.781	
+61	60	in	CYLD	0.732	
+61	60	in	S1PR4	0.164	S1P / lymphocyte egress
+62	60	out	IL27	0.836	IL-6 / gp130 / OSM
+62	60	out	NDFIP1	0.836	
+62	60	out	SNX20	0.836	
+62	60	in	CYLD	0.732	
+62	60	in	ICAM1	0.109	Integrin trafficking
+62	60	in	S1PR4	0.164	S1P / lymphocyte egress
+63	60	out	ELMO1	0.756	
+63	60	out	IL27	0.836	IL-6 / gp130 / OSM
+63	60	out	MADCAM1	0.189	Integrin trafficking
+63	60	out	NDFIP1	0.836	
+63	60	out	SNX20	0.836	
+63	60	out	SP140	0.756	T-cell costimulation
+63	60	in	CYLD	0.732	
+63	60	in	DNMT3A	0.109	Epigenetic state maintenance
+63	60	in	FCGR2A	0.334	Innate sensing / autophagy
+63	60	in	ICAM1	0.109	Integrin trafficking
+63	60	in	RBX1	0.109	Antimetabolite / immunosuppression
+63	60	in	S1PR4	0.164	S1P / lymphocyte egress
