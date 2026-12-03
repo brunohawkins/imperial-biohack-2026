@@ -1,0 +1,12 @@
+floor	feasible	expected_hits	worst_case_hits	hits_crohn_overall	survivors_at_the_floor	fewest_genes_changed	curated_mechanisms_of_24
+0	True	79.85	36.0	96.0	1.0	25.0	20.0
+40	True	78.79	40.0	92.0	1.0	21.0	21.0
+50	True	74.62	50.0	82.0	1.0	11.0	21.0
+55	True	71.99	55.0	77.0	1.0	6.0	21.0
+58	True	70.24	58.0	74.0	2.0	2.0	20.0
+60	True	69.0	60.0	72.0	3.0	0.0	20.0
+61	True	68.28	61.0	71.0	3.0	2.0	20.0
+62	True	67.5	62.0	70.0	5.0	3.0	20.0
+63	True	66.35	63.0	68.0	5.0	6.0	20.0
+64	False						
+65	False						

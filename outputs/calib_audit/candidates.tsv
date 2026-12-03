@@ -8,24 +8,50 @@ OT crohn / overall, protein-coding only	49	100	1	True
 OT ibd / overall, genes with genetic evidence	49	55	1	True
 OT live crohn (direct) / overall	49	99	1	True
 OT live crohn (indirect) / overall	49	100	1	True
+OT release 24.06 ibd / overall	47	46	1	True
+OT release 24.09 ibd / overall	47	46	1	True
+OT release 25.03 ibd / overall	49	56	1	True
+OT release 25.09 ibd / overall	49	55	1	True
 OT crohn / overall, small-molecule or antibody tractable	50	75	2	True
 OT crohn / overall, small-molecule tractable	46	55	2	True
 OT ibd / harmonic sum, no literature	50	52	2	True
 OT ibd / overall, antibody tractable	50	54	2	True
 OT ibd / overall, clinical-stage tractable	46	38	2	True
+OT release 25.03 crohn / overall	46	72	2	True
+OT release 25.03 uc / overall	50	42	2	True
+OT release 25.06 ibd / overall	50	59	2	True
+OT release 25.09 crohn / overall	50	76	2	True
+OT release 25.12 uc / overall	50	46	2	True
+OT release 26.03 uc / overall	50	45	2	True
+OT release 26.06 uc / overall	50	46	2	True
 OT crohn / overall, antibody tractable	45	60	3	False
 OT ibd / overall, small-molecule tractable	51	54	3	False
+OT release 23.12 ibd / overall	45	45	3	False
+OT release 25.06 uc / overall	45	40	3	False
+OT release 25.09 uc / overall	51	41	3	False
+OT release 26.03 crohn / overall	45	82	3	False
 OT uc / overall, small-molecule tractable	45	36	3	False
 OT ibd / genetic_association	44	57	4	False
 OT live ibd (indirect) / datatype:genetic_association	44	57	4	False
+OT release 25.12 ibd / overall	52	58	4	False
+OT release 26.06 crohn / overall	52	86	4	False
 OT uc / overall, antibody tractable	44	35	4	False
 OT blend / min overall, Crohn + IBD + UC	53	60	5	False
 OT blend / min overall, Crohn + UC	53	60	5	False
 OT ibd / harmonic sum, equal datatype weights	43	39	5	False
 OT live ibd (indirect) / datasource:gwas_credible_sets	43	62	5	False
+OT release 22.06 ibd / overall	43	47	5	False
+OT release 23.06 ibd / overall	43	47	5	False
+OT release 25.12 crohn / overall	43	78	5	False
 OT uc / harmonic sum, equal datatype weights	43	35	5	False
 OT uc / harmonic sum, no literature	53	43	5	False
+review: curated clinical + 45 effector genes, padded with Crohn genetic	53	57	5	False
+review: trial targets by phase, padded with IBD overall	53	29	5	False
 OT crohn / overall, clinical-stage tractable	42	38	6	False
+OT release 24.06 uc / overall	42	34	6	False
+OT release 24.09 uc / overall	42	34	6	False
+review: trial targets by phase, padded with Crohn overall	54	33	6	False
+review: trial targets ranked by Crohn overall, padded	54	33	6	False
 OT blend / mean overall, Crohn + IBD	55	89	7	False
 OT blend / mean overall, Crohn + UC	55	70	7	False
 OT live uc (direct) / overall	55	44	7	False
@@ -41,8 +67,20 @@ OT ibd / overall, small-molecule or antibody tractable	56	57	8	False
 OT live ibd (direct) / overall	40	44	8	False
 OT live ibd (indirect) / datasource:clinical_precedence	40	23	8	False
 OT live ibd (indirect) / datatype:clinical	40	23	8	False
+OT release 23.06 crohn / overall	40	56	8	False
+OT release 23.06 uc / overall	40	33	8	False
+OT release 23.12 crohn / overall	40	56	8	False
+OT release 23.12 uc / overall	40	33	8	False
+OT release 26.03 ibd / overall	56	62	8	False
+review: 34 clinical + 33 Crohn genetic + 33 effector genes, padded with Crohn overall	56	69	8	False
+OT release 22.06 crohn / overall	39	54	9	False
+OT release 22.06 uc / overall	39	33	9	False
+OT release 24.06 crohn / overall	39	55	9	False
+OT release 25.06 crohn / overall	39	70	9	False
 OT uc / overall, genes with genetic evidence	39	37	9	False
 OT crohn / overall, genes with genetic evidence	38	83	10	False
+OT release 24.09 crohn / overall	38	55	10	False
+review: clinical precedence + 45 effector genes, padded with Crohn overall	58	39	10	False
 OT crohn / clinical	37	23	11	False
 OT crohn / genetic_association	37	81	11	False
 OT live crohn (direct) / datasource:clinical_precedence	37	23	11	False
@@ -57,6 +95,7 @@ OT live uc (direct) / datasource:gwas_credible_sets	37	37	11	False
 OT live uc (direct) / datatype:genetic_association	37	37	11	False
 OT live uc (indirect) / datasource:gwas_credible_sets	37	37	11	False
 OT live uc (indirect) / datatype:genetic_association	37	37	11	False
+OT release 26.06 ibd / overall	59	60	11	False
 OT uc / genetic_association	37	37	11	False
 OT blend / mean overall, Crohn + IBD + UC	60	72	12	False
 OT blend / max overall, Crohn + IBD	61	65	13	False
@@ -67,11 +106,16 @@ OT ibd / overall, protein-coding only	61	65	13	False
 OT live ibd (direct) / datasource:gwas_credible_sets	35	41	13	False
 OT live ibd (direct) / datatype:genetic_association	35	41	13	False
 OT live ibd (indirect) / overall	61	65	13	False
+review: clinical precedence, padded with Crohn overall	62	58	14	False
 OT live uc (direct) / datasource:clinical_precedence	32	19	16	False
 OT live uc (direct) / datatype:clinical	32	19	16	False
 OT live uc (indirect) / datasource:clinical_precedence	32	19	16	False
 OT live uc (indirect) / datatype:clinical	32	19	16	False
 OT uc / clinical	32	19	16	False
+review: PINNACLE positives by clinical phase, then Crohn overall	31	16	17	False
+review: PINNACLE positives ranked by Crohn overall	31	16	17	False
+review: PINNACLE positives ranked by IBD overall	31	16	17	False
+review: clinical precedence, padded with IBD overall	65	48	17	False
 OT live ibd (indirect) / datasource:expression_atlas	21	14	27	False
 OT live ibd (indirect) / datatype:rna_expression	21	14	27	False
 OT crohn / literature	18	12	30	False
